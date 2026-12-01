@@ -1,0 +1,5 @@
+{% macro pager(pg, pages, total, base) %}{% if pages > 1 %}<nav class="pager" aria-label="Pages">
+{% if pg > 1 %}<a href="{{ base }}&p={{ pg - 1 }}">&larr; Back</a>{% endif %}
+{% for i in range(1, pages + 1) %}{% if i == 1 or i == pages or (i >= pg - 2 and i <= pg + 2) %}{% if i == pg %}<span class="cur">{{ i }}</span>{% else %}<a href="{{ base }}&p={{ i }}">{{ i }}</a>{% endif %}{% elif i == pg - 3 or i == pg + 3 %}<span>…</span>{% endif %}{% endfor %}
+{% if pg < pages %}<a href="{{ base }}&p={{ pg + 1 }}">Next &rarr;</a>{% endif %}
+<small style="opacity:.65">{{ total }} in all</small></nav>{% endif %}{% endmacro %}

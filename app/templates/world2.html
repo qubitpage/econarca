@@ -1,0 +1,23 @@
+{% extends layout %}{% block title %}Econarca: {{ t("A country you build by working.") }}{% endblock %}{% block body %}
+<section class="w-hero" style="--art:url('/static/town/worldmap-1920.webp')">
+  <h1>{{ t("A country you build by working.") }}</h1>
+  <p>{{ t("Offer a service, sell what you make, hire a builder. The work is real, the pay is in USDC, and the citizens run the nation.") }}</p>
+  {% if not user %}<p><a class="t-btn big" href="/register">{{ t("Become a citizen") }}</a> <a class="t-btn ghost" href="/guide">{{ t("How it works") }}</a></p>{% endif %}
+</section>
+<h2>{{ t("Choose your country") }}</h2>
+<div class="wmap" data-wmap data-sel="{{ sel or '' }}">
+  <div class="wmap-tools">
+    <input type="search" data-wfind placeholder="{{ t('Find a country') }}" aria-label="{{ t('Find a country') }}" list="w-names">
+    <datalist id="w-names">{% for code, d in data.items() %}<option value="{{ d.n }}">{% if d.v != d.n %}<option value="{{ d.v }}">{% endif %}{% endfor %}</datalist>
+    <span class="wmap-conts">{% for k in conts %}<button type="button" class="alt small" data-cont="{{ k.key }}">{{ t(k.name) }}</button>{% endfor %}</span>
+  </div>
+  <div class="wmap-view" data-wview tabindex="0" aria-label="{{ t('World map. Drag to move, scroll or pinch to zoom, tap a country.') }}"><p class="wmap-load">{{ t("Loading the map") }}</p></div>
+  <div class="wmap-zoom"><button type="button" data-z="1" aria-label="{{ t('Zoom in') }}">+</button><button type="button" data-z="-1" aria-label="{{ t('Zoom out') }}">&minus;</button><button type="button" data-z="0" aria-label="{{ t('Whole world') }}">&#9711;</button></div>
+  <article class="wcard" data-wcard hidden></article>
+</div>
+<details class="wlist"><summary>{{ t("All countries as a list") }}</summary>
+{% for k in conts %}{% set ns = data.items()|selectattr("1.k", "equalto", k.key)|list %}{% if ns %}<h3>{{ t(k.name) }}</h3><p>{% for code, d in ns %}<a class="tag" href="/enter/{{ code|lower }}">{{ d.n }}</a>{% endfor %}</p>{% endif %}{% endfor %}
+</details>
+<script type="application/json" id="w-data">{{ {"c": data, "t": {"enter": t("Enter"), "capital": t("Capital"), "language": t("Language"), "citizens": t("Citizens"), "tax": t("Tax on services"), "close": t("Close")}}|tojson }}</script>
+<script src="/static/world.js?v={{ VERSION }}" defer></script>
+{% endblock %}

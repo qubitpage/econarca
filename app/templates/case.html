@@ -1,0 +1,79 @@
+{% extends layout %}{% block title %}{{ t("Case") }} {{ "%06d"|format(o.id) }} - Econarca{% endblock %}{% block body %}
+{% set stage = o.dispute_stage if o.status == "disputed" else ("closed" if o.dispute_stage else "") %}
+<nav class="crumbs"><a href="/orders">{{ t("Orders") }}</a> <span>/</span> <a href="/court">{{ t("Resolution centre") }}</a> <span>/</span> {{ t("Case") }} {{ "%06d"|format(o.id) }}</nav>
+<h1 class="case-title">{{ o.title }}</h1>
+<ol class="case-steps" aria-label="{{ t('Where the case is') }}">
+  {% for key, name in [("open", "Case opened"), ("talk", "Buyer and seller talk"), ("panel", "Reviewers decide"), ("proposed", "Time to appeal"), ("closed", "Closed")] %}
+  {% set order = ["", "talk", "panel", "staff", "proposed", "closed"] %}
+  <li class="{% if (key == 'open' and stage) or (key == 'talk' and stage in ('panel','staff','proposed','closed')) or (key == 'panel' and stage in ('proposed','closed')) or (key == 'proposed' and stage == 'closed') %}done{% elif key == stage or (key == 'panel' and stage == 'staff') %}now{% endif %}">{{ t(name) }}{% if key == 'panel' and stage == 'staff' %} <small>({{ t("staff") }})</small>{% endif %}</li>{% endfor %}
+</ol>
+{% if o.status == "disputed" and o.dispute_deadline %}<p class="case-clock">{{ t("Next step on") }} <b>{{ o.dispute_deadline.strftime("%Y-%m-%d %H:%M") }} UTC</b>.
+  {% if stage == "talk" %}{{ t("If the seller does not answer by then, the money goes back to the buyer automatically.") }}{% elif stage == "proposed" %}{{ t("If nobody appeals by then, the decision takes effect.") }}{% elif stage == "panel" %}{{ t("If the reviewers do not finish by then, Econarca staff decide.") }}{% endif %}</p>{% endif %}
+
+{% if not stage and role == "buyer" and o.status in ("paid", "delivered") %}
+<section class="plate case-open"><h2>{{ t("Open a case") }}</h2>
+<p class="soft">{{ t("First write to the seller: most problems end there. Open a case when talking did not help. The money stays in escrow until the case is settled.") }}</p>
+<form method="post" action="/case/{{ o.id }}/open" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="k-kind">{{ t("What kind of problem?") }}</label><select id="k-kind" name="kind">{% for k, v in C.KINDS.items() %}<option value="{{ k }}">{{ t(v) }}</option>{% endfor %}</select>
+<label for="k-agreed">{{ t("What was agreed") }}</label><textarea id="k-agreed" name="agreed" maxlength="2000" rows="3" placeholder="{{ t('The offer, the price, the date, what was included.') }}"></textarea>
+<label for="k-asked">{{ t("What was asked or changed later") }}</label><textarea id="k-asked" name="asked" maxlength="2000" rows="2"></textarea>
+<label for="k-wrong">{{ t("What went wrong") }}</label><textarea id="k-wrong" name="reason" required minlength="10" maxlength="2000" rows="4"></textarea>
+<label for="k-files">{{ t("Evidence: photos of the goods or the work, screenshots of messages (up to 8)") }}</label><input id="k-files" type="file" name="files" accept="image/jpeg,image/png,image/webp" multiple>
+<button class="warn">{{ t("Open the case") }}</button></form></section>
+{% endif %}
+
+<div class="case-grid">
+<section class="plate case-offer"><h2>{{ t("The offer, as it was") }}</h2>
+  {% set s = o.offer_snapshot or {} %}
+  <p><b>{{ s.title or o.title }}</b><br><span class="money">{{ (s.price or o.price)|usdc }} USDC</span>{% if s.city %} &middot; {{ s.city|place }}{% endif %}</p>
+  {% if s.description %}<div class="case-desc">{{ s.description|rich }}</div>{% endif %}
+  {% if o.dispute_agreed %}<h3>{{ t("What was agreed") }}</h3><p>{{ o.dispute_agreed }}</p>{% endif %}
+  {% if o.dispute_asked %}<h3>{{ t("What was asked or changed later") }}</h3><p>{{ o.dispute_asked }}</p>{% endif %}
+  <dl class="facts"><div><dt>{{ t("Buyer") }}</dt><dd>{{ o.buyer_name if role != "reviewer" else t("Buyer") }}</dd></div><div><dt>{{ t("Seller") }}</dt><dd>{{ o.seller_name if role != "reviewer" else t("Seller") }}</dd></div>
+  <div><dt>{{ t("Ordered") }}</dt><dd>{{ o.created_at.strftime("%Y-%m-%d") }}</dd></div>{% if o.dispute_kind %}<div><dt>{{ t("Problem") }}</dt><dd>{{ t(C.KINDS.get(o.dispute_kind, "Something else")) }}</dd></div>{% endif %}
+  {% if o.tracking_number %}<div><dt>{{ o.tracking_carrier or t("Carrier") }}</dt><dd>{{ o.tracking_number }}</dd></div>{% endif %}</dl>
+</section>
+<section class="case-time"><h2>{{ t("Case file") }}</h2>
+<ol class="timeline">{% for e in ev %}<li class="r-{{ e.role }} k-{{ e.kind }}"><span class="who">{% if e.role == "system" %}Econarca{% elif e.role == "staff" %}{{ t("Econarca staff") }}{% elif role == "reviewer" %}{{ t(e.role|capitalize) }}{% else %}{{ e.display_name }}{% endif %}</span>
+  <small>{{ e.created_at.strftime("%d %b %H:%M") }}</small>
+  <b>{{ t({"opened": "Opened the case", "evidence": "Added evidence", "refund": "Returned the money", "offer_partial": "Offered a partial refund", "offer_fix": "Offered to fix it",
+       "reject": "Answered and disagreed", "accept": "Accepted the offer", "decline": "Declined the offer", "escalate": "Asked for a decision", "panel": "Reviewers chosen",
+       "staff": "Sent to Econarca staff", "decided": "Reviewers decided", "appeal": "Appealed", "staff_decision": "Staff decided", "auto": "Automatic decision", "replaced": "Reviewer replaced", "closed": "Case closed"}.get(e.kind, e.kind)) }}</b>
+  {% if e.amount %}<span class="money">{{ e.amount|usdc }} USDC</span>{% endif %}
+  {% if e.body %}<div>{{ e.body|rich }}</div>{% endif %}
+  {% if e.files %}<div class="case-files">{% for k in e.files %}<a href="{{ photo(k, 'l') }}" target="_blank" rel="noopener"><img src="{{ photo(k) }}" alt="{{ t('Evidence') }}" width="120" height="90" loading="lazy"></a>{% endfor %}</div>{% endif %}</li>
+{% else %}<li class="empty">{{ t("Nothing on the file yet.") }}</li>{% endfor %}</ol>
+
+{% if o.status == "disputed" %}
+  {% if role == "seller" and stage == "talk" %}<section class="plate"><h3>{{ t("Your answer") }}</h3>
+  <form method="post" action="/case/{{ o.id }}/answer" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="a-choice">{{ t("What do you offer?") }}</label><select id="a-choice" name="choice">{% for k, v in [("refund", "Return all the money"), ("partial", "Return part of the money"), ("fix", "Fix the problem by a date"), ("reject", "I disagree: here is my side")] %}<option value="{{ k }}">{{ t(v) }}</option>{% endfor %}</select>
+  <label for="a-amount">{{ t("Amount to return (only for a partial refund)") }}</label><input id="a-amount" name="amount" inputmode="decimal" placeholder="0.00">
+  <label for="a-body">{{ t("Explain") }}</label><textarea id="a-body" name="body" maxlength="3000" rows="4"></textarea>
+  <label for="a-files">{{ t("Evidence (up to 8 photos)") }}</label><input id="a-files" type="file" name="files" accept="image/jpeg,image/png,image/webp" multiple>
+  <button>{{ t("Send my answer") }}</button></form></section>{% endif %}
+  {% if role == "buyer" and offer and offer.kind in ("offer_partial", "offer_fix") and stage == "talk" %}<section class="plate case-offerbox"><h3>{{ t("The seller's offer") }}</h3>
+  <p>{% if offer.kind == "offer_partial" %}{{ t("Return part of the money") }}: <b class="money">{{ offer.amount|usdc }} USDC</b>{% else %}{{ t("Fix the problem by a date") }}{% endif %}</p>
+  <form class="inline" method="post" action="/case/{{ o.id }}/accept" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}"><button>{{ t("Accept") }}</button></form>
+  <form class="inline" method="post" action="/case/{{ o.id }}/decline" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Decline") }}</button></form></section>{% endif %}
+  {% if role in ("buyer", "seller") and stage == "talk" %}<form method="post" action="/case/{{ o.id }}/escalate" enctype="multipart/form-data" class="case-esc"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <button class="alt">{{ t("Ask for a decision") }}</button> <small>{{ t("Possible after the seller answers, or after three days.") }}</small></form>{% endif %}
+  {% if role in ("buyer", "seller") and stage == "proposed" %}<section class="plate"><h3>{{ t("Appeal the decision") }}</h3>
+  <p class="soft">{{ t("Only with new facts. Econarca staff will review the whole case.") }}</p>
+  <form method="post" action="/case/{{ o.id }}/appeal" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <textarea name="body" required minlength="20" maxlength="3000" rows="4" aria-label="{{ t('Appeal the decision') }}"></textarea>
+  <input type="file" name="files" accept="image/jpeg,image/png,image/webp" multiple aria-label="{{ t('Evidence') }}"><button class="warn">{{ t("Appeal") }}</button></form></section>{% endif %}
+  {% if role in ("buyer", "seller") and stage in ("talk", "panel", "staff") %}<details class="plate"><summary>{{ t("Add evidence") }}</summary>
+  <form method="post" action="/case/{{ o.id }}/evidence" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <textarea name="body" maxlength="3000" rows="3" aria-label="{{ t('Add evidence') }}"></textarea><input type="file" name="files" accept="image/jpeg,image/png,image/webp" multiple aria-label="{{ t('Evidence') }}">
+  <button class="small">{{ t("Add to the case file") }}</button></form></details>{% endif %}
+  {% if role == "reviewer" and stage == "panel" %}{% set mine = jury|selectattr("user_id", "equalto", user.id)|first %}{% if mine and not mine.vote %}<section class="plate"><h3>{{ t("Your decision") }}</h3>
+  <form method="post" action="/case/{{ o.id }}/vote" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <select name="decision" aria-label="{{ t('Your decision') }}">{% for k, v in C.DECISIONS.items() %}<option value="{{ k }}">{{ t(v) }}</option>{% endfor %}</select>
+  <label for="v-r">{{ t("Your reason") }}</label><textarea id="v-r" name="reason" required minlength="10" maxlength="1500" rows="4"></textarea>
+  <small>{{ t("Decide on the evidence and on what was agreed. The names of the buyer and the seller are hidden from you.") }}</small><br><button>{{ t("Cast my vote") }}</button></form></section>{% endif %}{% endif %}
+{% endif %}
+</section>
+</div>
+<p class="case-law"><a href="/court/rules">{{ t("How cases are decided, and the laws that protect you") }}</a></p>
+{% endblock %}

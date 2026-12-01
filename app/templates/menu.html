@@ -1,0 +1,11 @@
+{% extends layout %}{% block title %}{{ t("Menu") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Menu") }}</h1>
+<p class="soft" style="max-width:60ch">{{ t("Everything in Econarca, and what each part is for.") }} <a href="/guide">{{ t("How it works") }}</a></p>
+{% for title, rows in sections %}<h2>{{ t(title) }}</h2>
+<div class="mlist">{% for r in rows %}<a class="plate mrow" href="{{ r.url }}"><b>{{ t(r.name) }}</b><span>{{ t(r.what) }}</span></a>{% endfor %}</div>{% endfor %}
+<h2>{{ t("Help") }}</h2>
+<div class="mlist"><a class="plate mrow" href="/guide"><b>{{ t("How it works") }}</b><span>{{ t("What Econarca is, your first ten minutes, and how a purchase works.") }}</span></a>
+<a class="plate mrow" href="?tour=1"><b>{{ t("Show me around") }}</b><span>{{ t("A short tour of the menu. It takes half a minute.") }}</span></a>
+<a class="plate mrow" href="mailto:{{ SUPPORT_EMAIL }}"><b>{{ SUPPORT_EMAIL }}</b><span>{{ t("Write to us when something is unclear or does not work.") }}</span></a></div>
+{% if not user %}<p style="margin-top:22px"><a class="btn" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+{% endblock %}

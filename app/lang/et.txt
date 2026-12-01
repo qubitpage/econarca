@@ -1,0 +1,2378 @@
+0|Turud
+1|Rahakott
+2|Tellimused
+3|Rahvad
+4|Läbipaistvus
+5|Logi sisse
+6|Registreeru
+7|Logi välja
+8|Minu profiil
+9|Müü
+10|Pilootprojekt: ainult test-USDC. Päris raha pole.
+11|Kaugteenused
+12|Kohapealne töö
+13|Poed
+14|Isiklikud asjad
+15|Kohalik
+16|Uusimad kuulutused
+17|Siin pole veel midagi.
+18|E-post
+19|Parool
+20|Kuvatav nimi
+21|Rahvus
+22|Loo konto
+23|Saldo
+24|Võta 1000 test-USDC-d
+25|Ajalugu
+26|Uus kuulutus
+27|Turg
+28|Pealkiri
+29|Kirjeldus
+30|Hind (USDC)
+31|Avalda
+32|Osta kohe
+33|Müüja
+34|Hind
+35|Platvormi tasu
+36|Rahva maks
+37|Müüja saab
+38|Ostja
+39|Olek
+40|Märgi tarnituks
+41|Kinnita kättesaamine
+42|Tagasta raha ostjale
+43|Vedaja
+44|Jälgimisnumber
+45|Kodanikud
+46|Riigikassa
+47|Toodang
+48|Teenuste maks
+49|Kaupade maks
+50|Salvesta
+51|Minust
+52|Oskused ja ametid
+53|Kvalifikatsioonid
+54|Lisa kvalifikatsioon
+55|Väljaandja
+56|Aasta
+57|Link tõendile (https)
+58|deklareeritud
+59|kontrollitud
+60|Lõpetatud tellimused
+61|Kuulutused
+62|Sulge kuulutus
+63|makstud
+64|tarnitud
+65|lõpetatud
+66|tagastatud
+67|vaidlustatud
+68|Riik, mida ehitad oma tööga.
+69|Paku teenust, müü seda, mida teed, palka ehitaja. Töö on päris, palk makstakse USDC-s ja rahvast juhivad kodanikud.
+71|Liitu
+72|Mina
+73|Riik
+74|Kodanik alates
+75|Disain, kood, tõlked, õpetamine: veebis tehtav töö.
+76|Ehitajad, torulukksepad, elektrikud, koristajad: töö sinu aadressil.
+77|Uued kaubad kodanike endi poodidest.
+78|Kasutatud asjad, kodanikult kodanikule.
+79|Toit, tooted ja teenused sinu lähedal.
+80|Siin pole veel kuulutusi. Sinu oma võib olla esimene.
+81|Liikumisi veel pole. Alustamiseks võta test-USDC.
+82|Tellimusi veel pole. Osta või müü midagi ja see ilmub siia.
+83|Kvalifikatsioone pole veel lisatud.
+84|Minu avalik leht
+85|Ostmiseks logi sisse
+86|tõend
+87|Jagamine
+88|Tellimus makstud
+89|Tellimus vabastatud
+90|Tellimus tagastatud
+91|Pearaamatu kontroll
+92|Väljastatud test-USDC
+93|Kõigil kontodel
+94|Kodanike rahakottides
+95|Tagatiskontol
+96|Rahvaste riigikassades
+97|Kogutud platvormi tasud
+98|Iga väljastatud ühik on arvestatud.
+99|Pearaamatus on lahknevus. Haldajat on teavitatud.
+100|Maailm
+101|Vali, kuhu siseneda
+102|avatud riiki
+103|avatakse hiljem
+104|Sisene
+105|Pealinn
+106|Keel
+107|Linnad
+108|Riigid
+109|Vaheta riiki
+110|Kogu manner
+111|Puuduta riiki kaardil või loendis.
+112|Linn või asula
+113|Millega tegeled?
+114|Amet
+115|Asutused
+116|Kogu
+117|Euroopa
+118|Põhja-Ameerika
+119|Lõuna-Ameerika
+120|Aafrika
+121|Aasia
+122|Okeaania
+123|Näita kõiki riike
+124|Näita ainult minu riiki
+125|Siin valivad kodanikud kuberneri ja hääletavad riigi maksude üle.
+126|Hoiab iga lõpetatud tellimuse maksu. Kodanikud otsustavad, kuidas see kulutatakse.
+127|Igal avatud riigil on oma kodanikud, riigikassa ja maksud. Piloodi kasvades avatakse uusi riike.
+128|Kodanik
+129|Põllumees või kasvataja
+130|Ehitaja
+131|Elektrik, torulukksepp või paigaldaja
+132|Käsitööline või tootja
+133|Disainer, programmeerija või veebispetsialist
+134|Poepidaja
+135|Pagar, kokk või restoranipidaja
+136|Kuller või autojuht
+137|Importija või eksportija
+138|Kasutatud kaupade müüja
+139|Minu konto
+140|Passiandmed
+141|Turvalisus
+142|Praegune parool
+143|Uus parool
+144|Muuda parooli
+145|Vähemalt 8 märki.
+146|Eemalda
+147|Näita
+148|Peida
+149|Juba kodanik?
+150|Oled siin uus?
+151|Riiki ei saa pärast liitumist muuta.
+152|Sisse logitud kui
+153|Kodaniku number
+154|Lisa kvalifikatsioon
+155|Saad valitud riigi kodanikuks. Pilootprojekt kasutab ainult test-USDC-d.
+156|Vale e-post või parool.
+157|Profiil salvestatud.
+158|Parool muudetud.
+159|Praegune parool on vale.
+160|Paroolis peab olema vähemalt 8 märki
+161|Liiga palju katseid. Oota 15 minutit ja proovi uuesti.
+162|Tere tulemast, kodanik. Alustamiseks võta test-USDC.
+163|See riik pole veel avatud.
+164|Vali avatud riik
+165|Rahakotis pole piisavalt USDC-d.
+166|Kvalifikatsioon lisati deklareerituna.
+167|Kvalifikatsioon eemaldati.
+168|See e-post on juba registreeritud
+169|Rahakotti lisati 1000 test-USDC-d.
+170|Makstud tagatiskontole. Müüjal paluti tarnida.
+171|Märgitud tarnituks.
+172|Kinnitatud. Raha tagatiskontolt maksti müüjale.
+173|Raha tagastati ostjale.
+174|Vaidlusi lahendab loosiga valitud kolmeliikmeline kodanike žürii.
+175|Avatud kaasused
+176|Žüriide menetletud kaasused
+177|Antud žüriihääled
+178|Sinu häält ootavad kaasused
+179|Kaasus
+180|Tellitud
+181|Ostja ütleb
+182|Müüja vastab
+183|Vastust veel pole.
+184|Sinu otsus
+185|Tagasta raha ostjale
+186|Maksa müüjale
+187|Sinu põhjendus
+188|Ostja ja müüja nimed on žürii eest peidetud. Kaasuse otsustavad kaks häält.
+189|Anna hääl
+190|Ükski kaasus ei oota sind.
+191|Oled osalenud
+192|Sinu kaasused
+193|Otsustab kolmeliikmeline kodanike žürii.
+194|on hääletanud.
+195|Žürii jaoks pole veel piisavalt kodanikke: otsustab haldaja.
+196|Kuidas kohus töötab
+197|Ostja avab vaidluse. Raha jääb tagatiskontole.
+198|Kahest riigist valitakse loosiga kolm kodanikku. Pooled ja demokodanikud ei saa olla žüriiliikmed.
+199|Müüja saab vastata. Iga žüriiliige loeb mõlemat poolt ja hääletab kirjaliku põhjendusega.
+200|Kaks häält otsustavad: raha läheb tagasi ostjale või müüjale.
+201|Müüja saab endiselt raha tagastada või ostja kinnitada.
+202|Vasta vaidlusele
+203|kaasust ootab sinu häält.
+204|Kodanike žüriide lahendatud vaidlused.
+205|Sinu hääl on salvestatud. Aitäh osalemast.
+206|Sinu vastus on toimikus.
+207|Statistikaamet
+208|Statistika
+209|Templid
+210|kõrgeim
+211|Kogu majanduse avalikud arvud, arvutatud pearaamatust. Demokodanike tehingud on kaasatud ja kasutavad test-USDC-d.
+212|Kaubandus 30 päevaga
+213|Raha ringluskiirus
+214|Varanduse jaotus (Gini)
+215|Kaubandus päevas
+216|Lõpetatud tellimused päevas
+217|Uued kodanikud päevas
+218|kodanikku
+219|demokodanikku
+220|Keskmine hind turu järgi
+221|Kus raha on
+222|Raha ringluskiirus: 30 päeva kaubandus jagatud ringluses oleva USDC-ga. Gini: 0 tähendab, et kõigil on võrdselt, 1, et ühel kodanikul on kõik.
+223|Kogu majanduse avalikud arvud.
+224|Esimene müük
+225|Esimene ost
+226|Valija
+227|Kümme tellimust
+228|Kvalifitseeritud
+229|Ettevõtluses
+230|Olnud ametis
+231|Žüriiliige
+232|Ettevõtte omanik
+233|Minu kuulutused
+234|Muuda ettevõtte lehte
+235|tellimust
+236|suletud
+237|Sulge
+238|Ava uuesti
+239|Kustuta
+240|Kas kustutada see kuulutus jäädavalt?
+241|Sul pole veel kuulutusi.
+242|Muuda kuulutust
+243|Fotod
+244|Kaanepilt
+245|Lisa fotosid
+246|veel lubatud
+247|Foto vahetamiseks märgi vanal Eemalda ja lisa uus.
+248|Kas tühistada see tellimus ja saada raha tagasi?
+249|Tühista tellimus
+250|Vaidlus
+251|Raha jääb tagatiskontole. Müüja võib raha tagastada või ostja kinnitada; ülejäänu otsustab kodanike kohus.
+252|Midagi on valesti
+253|Mis läks valesti?
+254|Ava vaidlus
+255|Eemalda pilt
+256|Kas kustutada ettevõtte leht? Sinu kuulutused jäävad alles.
+257|Kustuta ettevõtte leht
+258|Eemalda foto
+259|tühistatud
+260|Tellimus tühistati. Sinu USDC on taas rahakotis.
+261|Vaidlus avatud. Raha jääb tagatiskontole, kuni see on lahendatud.
+262|Arvustus eemaldati.
+263|Kuulutus uuendati.
+264|Kuulutus avati uuesti.
+265|Kuulutus suleti. Võid selle igal ajal uuesti avada.
+266|Kuulutus kustutati.
+267|Foto eemaldati.
+268|Pilt eemaldati.
+269|Ettevõtte leht kustutati. Sinu kuulutused jäävad profiilile.
+270|Tellimus tühistatud
+271|Postitused
+272|Edetabelid
+273|Sõnumid
+274|Sõnum
+275|Kõik riigid
+276|Lähiümbrus
+277|Kogu riik
+278|Kõik
+279|Järjestus
+280|Uusimad
+281|Enim meeldinud
+282|Madalaim hind
+283|Pöial püsti
+284|Pöial alla
+285|Arvustused
+286|Arvustusi veel pole. Arvustuse saavad kirjutada ainult lõpetatud tellimusega ostjad.
+287|Küsi kõigepealt müüjalt
+288|Fotod (kuni 6)
+289|Fotode suurust muudetakse automaatselt. Esimene on kaanepilt.
+290|Loo oma ettevõtte leht
+291|Vedaja (tuvastatakse automaatselt)
+292|Sinu arvustus
+293|Kirjuta arvustus
+294|Tärnid
+295|Kuidas läks?
+296|Kontrolli, mida sinu CV-st lugesime
+297|Midagi ei salvestata enne, kui kinnitad. Paranda kõik, mis on vale. CV-faili ennast ei säilitata.
+298|Pealkiri
+299|Salvesta minu profiilile
+300|Loobu
+301|Lisa
+302|Sinu ettevõtte leht
+303|Ettevõtte nimi
+304|Mida pakud?
+305|Pood, töökoda, vastuvõtt, taluputka: üks leht, mis koondab kõik, mida pakud. Vaja on ainult nime; ülejäänu lisa, millal soovid.
+306|Ettevõttest (valikuline)
+307|Pilt või logo (valikuline)
+308|Vaata avalikku lehte
+309|Tooted
+310|Teenused
+311|Tooted ja teenused
+312|Toit ja kohalikud tooted
+313|Muuda
+314|Pakkumisel
+315|Ettevõte
+316|ootab vastust
+317|soovib sinuga ühendust võtta
+318|Vestlusi veel pole. Kasuta kuulutusel nuppu Küsi müüjalt või profiilil Sõnum.
+319|Teave
+320|Kõik sõnumid
+321|See on demokodanik, kes ei saa sõnumitele vastata.
+322|See vestlus on suletud.
+323|Sinu taotlus ootab. Saad uuesti kirjutada, kui see on vastu võetud.
+324|Tutvusta end. Esimene sõnum on kontaktitaotlus.
+325|Kirjuta sõnum
+326|Saada
+327|Edetabelid ja statistika
+328|Ringluses olev USDC
+329|Maine
+330|Kogutakse lõpetatud tellimuste, heade arvustuste, kontrollitud kvalifikatsioonide, hääletamise ja ametis olemisega. Tagastused vähendavad seda.
+331|Kellelgi pole veel punkte.
+332|Avalik panus
+333|Lõpetatud müükidelt riigikassasse makstud maks.
+334|Makse pole veel makstud.
+335|Riikide liiga
+336|Kaubandus turu järgi
+337|Uustulnuk
+338|Elanik
+339|Usaldusväärne kodanik
+340|Meister
+341|Rahva tugisammas
+342|Sinu foto
+343|Laadi foto üles
+344|Täida minu profiil CV põhjal
+345|CV-fail (PDF, Word .docx või tekst)
+346|Loe minu CV-d
+347|Loeme selle läbi, näitame, mida leidsime, ja sina kinnitad. Faili ei säilitata.
+348|Plaatimismeister, 12 aastat kogemust
+349|Lingid sinu teistele lehtedele
+350|Leht sinu poe, töökoja või vastuvõtu jaoks. See on nähtav sinu profiilil ja koondab kõik, mida pakud.
+351|Foto salvestatud.
+352|Sinu ettevõtte leht on salvestatud.
+353|Aitäh. Sinu arvustus on avalik.
+354|Profiil täideti sinu CV põhjal. Kontrolli seda ja paranda kõik, mis on vale.
+355|Pass
+356|Ava pass
+357|Puuduta avamiseks
+358|Demo
+359|Tere tulemast, kodanik. See on sinu pass. Ava see.
+360|Muuda minu andmeid
+361|Kuberner
+362|Kuberneri veel pole
+363|Oled hääletanud.
+364|Hääleta või kandideeri.
+365|Sinu riik, selle maksud ja mis on kassas.
+366|Register
+367|Sinu andmed ja kvalifikatsioonid.
+368|registreeritud
+369|Osta teenuseid, kaupu ja kohalikke tooteid.
+370|Töökoda
+371|Paku teenust või toodet.
+372|avaldatud
+373|Postkontor
+374|Tellimused, tarned ja jälgimisnumbrid.
+375|Sinu USDC iga liikumisega.
+376|Kohus
+377|Kodanike žüriide lahendatavad vaidlused. Avatakse hiljem.
+378|Toll
+379|Kaubandus riikide vahel. Avatakse hiljem.
+380|Sinu esimesed sammud
+381|Võta test-USDC
+382|Ütle, kus elad ja millega tegeled
+383|Paku teenust või toodet
+384|Hääleta kuberneri poolt
+385|Osta või müü üks kord
+386|Üks kodanik esitas sind kuberneriks.
+387|Vasta kogus
+388|Kodanikud valivad kuberneri igal kuul. Kuberner määrab maksud kindlates piirides.
+389|Otsustavad esimesed valimised.
+390|Muuda makse
+391|Piirid: teenused 1–5%, kaubad 0,5–2%. Kehtib ainult uutele tellimustele.
+392|Valimised
+393|Sulguvad
+394|antud häält
+395|häält
+396|Esitaja
+397|Sinu hääl
+398|Hääleta
+399|Kandidaate veel pole. Ole esimene.
+400|esitas sind kuberneriks.
+401|Nõustu
+402|Keeldu
+403|Võta kandidatuur tagasi
+404|Kandideeri
+405|Mida teed kubernerina?
+406|Esita teine kodanik
+407|Number on igas passis. Kodanik peab nõustuma, enne kui ta nimekirjas ilmub.
+408|Esita
+409|Siin saavad hääletada ainult selle riigi kodanikud.
+410|Riigiteataja
+411|Midagi pole veel avaldatud.
+412|Kandideerid kuberneriks.
+413|Ettepanek saadetud. See ilmub nimekirja, kui kodanik nõustub.
+414|Ettepanekust keelduti.
+415|Sa ei ole enam kandidaat.
+416|Sinu hääl on salvestatud. Saad seda muuta valimiste sulgemiseni.
+417|Maksud uuendati ja avaldati riigiteatajas.
+418|peatatud
+419|See konto on peatatud. Kirjuta aadressile support@econarca.com.
+420|Otsi
+421|Kategooria
+422|Kõik kategooriad
+423|Otsi kuulutusi
+424|Disain
+425|Programmeerimine
+426|Kirjutamine ja tõlkimine
+427|Õpetamine
+428|Äri ja raamatupidamine
+429|Foto ja video
+430|Ehitus ja remont
+431|Torutööd
+432|Elektritööd
+433|Maalritööd
+434|Köögid ja paigaldus
+435|Aed
+436|Koristamine
+437|Kodu
+438|Rõivad
+439|Käsitöö
+440|Toit ja jook
+441|Elektroonika
+442|Ilu
+443|Rattad ja sport
+444|Muusika
+445|Raamatud
+446|Mööbel
+447|Pagariäri
+448|Puu- ja köögiviljad
+449|Piimatooted ja munad
+450|Toidud
+451|Mesi ja moosid
+452|Muu
+453|Kutsu
+454|Sinu kutselink
+455|Jaga seda linki. Inimesed, kes selle kaudu liituvad, on sinu toodud kodanikud.
+456|Sinu toodud kodanikud
+457|Veel mitte kedagi.
+458|Igal kuul jagatakse 49% platvormi kasumist kodanike vahel panuse järgi: vahendustasud sinu toodud kodanikelt (nende esimesed 24 kuud) pluss 70% sinu enda müügi vahendustasudest, mida suurendatakse lojaalsuse eest. Ainult registreerumise eest ei maksta midagi.
+459|liitus
+460|Imporditollimaks
+461|Teisest riigist ostetud kaupadelt makstakse imporditollimaksu ostja riigile. Iga valitsus määrab oma määra, 0–5%.
+462|Eksport
+463|Import
+464|Kaubandus riikide vahel
+465|Vabastatakse müüjale automaatselt
+466|kui sa ei ava vaidlust.
+467|Kustuta minu konto
+468|Sinu profiil, kuulutused, sõnumid ja ettevõtte leht eemaldatakse. Tellimused ja arvustused jäävad alles ilma sinu nimeta. Seda ei saa tagasi võtta.
+469|Lõpeta või tühista kõigepealt oma avatud tellimused.
+470|Konto kustutatud.
+471|Imporditollimaks %
+472|lõpetatud müüki
+473|Kopeeri
+474|Etappidena maksmine (valikuline)
+475|Sammudena tehtava töö jaoks. Ostja maksab kõik tagatiskontole ja vabastab iga etapi, kui see on valmis.
+476|Etapp
+477|Osa %
+478|Igal etapil peab olema nimi ja osa protsentides.
+479|Etapid on ainult teenustele ja kohapealsele tööle.
+480|Kasuta kaks kuni neli etappi, igaüks vähemalt 5%, kokku 100%.
+481|Seda etappi ei saa vabastada.
+482|Vabasta etapid järjest.
+483|Makstakse etappidena
+484|Vabasta see etapp
+485|vabastatud
+486|tagatiskontol
+487|Etapp vabastati müüjale.
+488|Tagastatud ostjale
+489|Ajaleht
+490|Kodanike teadaanded ja tööpakkumised riigiteataja kõrval.
+491|Teadaanne
+492|Tööpakkumine
+493|Otsitakse
+494|Sündmus
+495|Kõik
+496|Avalda teadaanne
+497|Liik
+498|Tekst
+499|Selle riigi ajalehes saavad avaldada ainult selle kodanikud.
+500|Anna teadaandele pealkiri.
+501|Vali teadaande liik.
+502|Piirang on kolm teadaannet päevas.
+503|Sinu teadaanne on ajalehes.
+504|Teadaanne eemaldati.
+505|Teadaandeid veel pole. Avalda esimene.
+506|Loe ajalehte
+507|Riigiteataja
+508|Ühing
+509|Ühing on avalik nimi ja meeskond. Igaüks saab endiselt tasu oma kuulutuste eest.
+510|Kutsed
+511|kutsub sind liituma ühinguga
+512|Asuta ühing
+513|Ühingu nimi
+514|Ühingust
+515|Asuta ühing
+516|Inimesed
+517|Asutaja
+518|Liige
+519|kutsutud
+520|Kutsu kodanik
+521|Muuda ühingut
+522|Kas sulgeda see ühing? Selle kuulutused jäävad müüjatele.
+523|Sulge ühing
+524|Lahku ühingust
+525|Selle nime all ei pakuta veel midagi.
+526|Paku seda ühingu nime all
+527|Pakub
+528|Töötab
+529|Kutsu minu ühingusse
+530|kutset ootab sinu vastust.
+531|Tööta teistega ühe nime all.
+532|Ühing asutatud. Kutsu inimesed, kellega töötad.
+533|Salvestatud.
+534|Kutse saadetud. See ilmub nende passi.
+535|Tere tulemast ühingusse.
+536|Kutsest keelduti.
+537|Lahkusid ühingust.
+538|Eemaldatud ühingust.
+539|Ühing suletud.
+540|Anna ühingule nimi.
+541|Kuulud juba ühingusse. Lahku sellest kõigepealt.
+542|Selle nimega ühing on juba olemas.
+543|Seda saab teha ainult asutaja.
+544|Ühelgi kodanikul pole seda numbrit.
+545|Ühingus võib praegu olla kuni 50 inimest.
+546|See kutse pole enam avatud.
+547|Asutaja ei saa lahkuda. Sulge selle asemel ühing.
+548|Linnapea
+549|Linnapead veel pole
+550|Linnapea räägib linna nimel. Teda valivad igal kuul siin elavad kodanikud.
+551|Linnapea valitakse, kui siin elab kolm kodanikku.
+552|kodanikku elab siin
+553|Mida teed linnapeana?
+554|Siin osalemiseks lisa oma linn andmetesse.
+555|Siin ei ela veel kedagi.
+556|Selle linna kuulutused
+557|Sellest linnast ei pakuta veel midagi.
+558|Seda saavad teha ainult selles linnas elavad kodanikud.
+559|Oled kandidaatide nimekirjas.
+560|Kandidatuur tagasi võetud.
+561|Sinu hääl on salvestatud.
+562|Seda kandidaati pole nimekirjas.
+563|Teatatud vahendustasu muudatus
+564|Uued määrad kehtivad tellimustele, mis on ostetud alates
+565|Täna
+566|Linn, alev või küla
+567|Kirjuta oma linn, alev või küla. Loendi kitsendamiseks lisa vald või maakond.
+568|Kohanimed: GeoNames, CC BY 4.0.
+569|Grupid
+570|Kogunege ameti, huvi või koha ümber. Postita, kommenteeri ja tutvu teiste liikmetega.
+571|liitumistaotlust ootab sinu vastust.
+572|Otsi gruppe
+573|Teema
+574|Kõik teemad
+575|Ainult minu riik
+576|Minu grupid
+577|Kogu maailm
+578|suletud grupp
+579|liiget
+580|taotletud
+581|Ükski grupp ei sobi. Loo esimene.
+582|Loo grupp
+583|Grupi nimi
+584|Millest grupp räägib?
+585|Kellele see on?
+586|Suletud grupp: inimesed taotlevad liitumist ja postitusi loevad ainult liikmed
+587|Loo grupp
+588|Lõi
+589|Liitumiseks logi sisse
+590|Taotle liitumist
+591|Liitu grupiga
+592|Võta taotlus tagasi
+593|Lahku grupist
+594|Kõik grupid
+595|Jaga midagi grupiga
+596|Foto (valikuline)
+597|Postita
+598|See on suletud grupp. Selle postitusi loevad ainult liikmed.
+599|Kirjuta kommentaar
+600|Kas eemaldada see postitus?
+601|Eemalda postitus
+602|Midagi pole veel postitatud. Ole esimene.
+603|Liikmed
+604|Omanik
+605|Muuda gruppi
+606|Kas kustutada see grupp ja selle postitused?
+607|Kustuta grupp
+608|gruppi, kuhu kuulud.
+609|Tutvu sama ameti või huviga inimestega.
+610|Ametid ja ehitus
+611|Põllumajandus ja aiandus
+612|Toit ja kokkamine
+613|Tehnoloogia
+614|Käsitöö ja meisterdamine
+615|Kohalik elu
+616|Kultuur ja kunst
+617|Sport ja loodus
+618|Õppimine ja keeled
+619|Grupp loodud. Jaga selle lehte, et inimesi kaasata.
+620|Oled grupis.
+621|Taotlus saadetud. Grupi omanik otsustab.
+622|Lahkusid grupist.
+623|Eemaldatud grupist.
+624|Grupp kustutatud.
+625|Anna grupile nimi.
+626|Selle nimega grupp on juba olemas.
+627|Võid juhtida kuni viit gruppi.
+628|Seda saab teha ainult grupi omanik.
+629|Liitu kõigepealt grupiga.
+630|Seda gruppi pole enam olemas.
+631|Omanik ei saa lahkuda. Kustuta selle asemel grupp.
+632|Kirjuta midagi või lisa foto.
+633|Piirang on kakskümmend postitust päevas.
+634|Seda postitust pole enam olemas.
+635|Kirjuta kõigepealt kommentaar.
+636|Sa ei saa seda postitust eemaldada.
+637|Sa ei saa seda kommentaari eemaldada.
+638|Ost ja müük
+639|Minu riik
+640|Kogu majandus
+641|Abi
+642|Osta
+643|Minu ettevõtte leht
+644|Riigi avaleht
+645|Minu linn
+646|Menüü
+647|Kuidas see töötab
+648|Näita mulle ümbrust
+649|Kõik, mida pakutakse: teenused, kohapealne töö, poekaubad, kasutatud asjad ja kohalik toit. Filtreeri riigi, linna, turu või kategooria järgi.
+650|Paku teenust, tööd, mida oskad teha, toodet või midagi, mida enam ei vaja. Hinna määrad sina; ostjad maksavad tagatiskontole.
+651|Muuda, peata või kustuta, mida pakud, ja vaheta selle fotosid.
+652|Mida ostsid ja mida müüsid. Siin märgid tarnituks, kinnitad, vabastad etapi, tühistad, tagastad raha või avad vaidluse.
+653|Sinu saldo ja iga sissetulev ja väljaminev makse. Piloodis saad siit tasuta test-USDC-d.
+654|Privaatsed vestlused. Uus kontakt küsib kõigepealt; sina nõustud või keeldud.
+655|Avalik leht sinu poe, töökoja või teenuse jaoks koos sinu kuulutustega.
+656|Tööta teistega ühe nime all. Kutsu inimesi; igaüks saab endiselt tasu oma kuulutuste eest.
+657|Sinu riigi viis turgu, riigikassa, kuberner ja uusimad kuulutused.
+658|Vali igal kuul kuberner, kandideeri ja vaata kuberneri määratud makse.
+659|Kodanike teadaanded, tööpakkumised ja sündmused riigiteataja kõrval.
+660|Sinu linna või küla inimesed ja kuulutused ning selle valitud linnapea.
+661|Ostja ja müüja vaidlused vaatavad läbi kolm loosiga valitud kodanikku. Sind võidakse kutsuda.
+662|Imporditollimaks, mida iga riik välismaalt ostetud kaupadelt võtab, ja riikidevaheline kaubandus.
+663|Parima mainega kodanikud, suurimad panustajad ja riikide võrdlus.
+664|Sinu kutselink ja igakuine boonus, mida jagatakse päris kaubandust toovate kodanikega.
+665|Sinu kodu: identiteet, maine, teenitud templid ja uksed igasse asutusse.
+666|Foto, koht, amet, kvalifikatsioonid, CV, sotsiaalmeedia lingid ja parool.
+667|Kuidas teised kodanikud sind näevad.
+668|Kaart: mandrid, riigid ja linnad. Sisene mis tahes avatud riiki ja vaata ringi.
+669|Kõik riigid koos kodanike, toodangu ja maksumääradega.
+670|Tõend, et iga rahaühik on arvestatud, ja iga teatatud vahendustasu muudatus.
+671|Kõik Econarcas ja milleks iga osa on.
+672|Mis on Econarca, sinu esimesed kümme minutit ja kuidas ost käib.
+673|Lühike ringkäik menüüs. See võtab pool minutit.
+674|Kirjuta meile, kui miski on ebaselge või ei tööta.
+675|Kuidas Econarca töötab
+676|Econarca on rahvas, kes kaupleb omavahel päris asjadega: teenuste, kohapealse töö, poekaupade, kasutatud asjade ja kohaliku toiduga.
+677|Oled oma riigi kodanik. Kodanikud valivad kuberneri, maksavad müüdu pealt väikest maksu ja lahendavad vaidlused oma kohtus.
+678|Piloodi ajal on kogu raha test-USDC. Siin ei maksa ega teeni veel miski päris raha.
+679|Sinu esimesed kümme minutit
+680|Hangi pass
+681|Registreeru, vali oma riik ja linn, alev või küla.
+682|Ava Rahakott ja võta tasuta testraha, et ostmist proovida.
+683|Ütle, millega tegeled
+684|Lisa amet, oskused, foto ja kvalifikatsioonid või laadi üles CV.
+685|Paku midagi
+686|Ava Müü ja avalda teenus, töö, toode või ese koos fotode ja hinnaga.
+687|Osta midagi
+688|Leia see jaotisest Osta ja maksa. Raha ootab tagatiskontol, kuni saad selle, mille eest maksid.
+689|Osale
+690|Hääleta kuberneri poolt, liitu grupiga, loe ajalehte.
+691|Kuidas ost käib
+692|Maksad. Raha lahkub rahakotist ja ootab tagatiskontol. Müüja ei saa seda veel puudutada.
+693|Müüja tarnib ja märgib tellimuse tarnituks, pakkidel koos jälgimisnumbriga.
+694|Kinnitad ja müüja saab tasu. Kui sa 7 päeva jooksul midagi ei tee, vabastatakse tellimus ise.
+695|Kui midagi on valesti, ava vaidlus. Müüja võib raha tagastada või otsustab kolmeliikmeline kodanike žürii.
+696|Kuhu raha läheb
+697|Ostja maksab kuulutatud hinna. Müüja saab selle miinus platvormi vahendustasu ja riigi maks; mõlemad on enne ostu igal kuulutusel näha.
+698|Maks läheb müüja riigi riigikassasse. Määrad on avalikud ja kuberner saab neid muuta ainult kindlates piirides.
+699|Mida iga menüü teeb
+700|Küsimusi? Kirjuta aadressile
+701|Tere tulemast Econarcasse
+702|Kõik, mida kodanikud pakuvad, sinu lähedal või kus iganes.
+703|Paku oma tööd, tooteid või asju, mida enam ei vaja.
+704|Jälgi, mida ostsid ja müüsid. Kinnita või ava vaidlus.
+705|Sinu identiteet ja uksed sinu riigi asutustesse.
+706|See on sinu saldo. Puuduta rahakoti avamiseks.
+707|Iga Econarca osa koos reaga selle kohta, milleks see on. Ka juhend on siin.
+708|Edasi
+709|Jäta vahele
+710|Valmis
+711|Mis leht see on?
+712|Ettevõtted
+713|Ettevõtted ja spetsialistid
+714|Poed, töökojad, talud ja spetsialistid riigi, linna ja ameti järgi.
+715|Spetsialistid
+716|Valdkond
+717|Kõik valdkonnad
+718|Amet
+719|Kõik ametid
+720|Nimi või teenus
+721|pakub
+722|Veel keegi ei sobi. Muuda filtreid.
+723|Ükski ettevõte ei sobi. Muuda filtreid või loo oma.
+724|Amet või tegevusala
+725|Vali lähim
+726|Teenused või tooted, komadega eraldatud (valikuline)
+727|Ametiga ilmub sinu leht ettevõtete kataloogis selle ameti ja sinu linna all.
+728|Ehitus ja renoveerimine
+729|Ehitaja
+730|Müürsepp
+731|Puusepp ja tisler
+732|Katusemeister
+733|Plaatija
+734|Krohvija ja kipsplaadipaigaldaja
+735|Maaler
+736|Põrandapaigaldaja
+737|Akende ja uste paigaldaja
+738|Soojustus ja fassaadid
+739|Betoon ja vundamendid
+740|Tellingute paigaldaja
+741|Lammutus ja kaevetööd
+742|Sillutamine ja haljastus
+743|Arhitekt
+744|Konstruktor
+745|Maamõõtja
+746|Objektijuht
+747|Sisearhitekt
+748|Paigaldus ja koduremont
+749|Torulukksepp
+750|Elektrik
+751|Küttepaigaldaja
+752|Gaasipaigaldaja
+753|Kliimaseadmed ja ventilatsioon
+754|Päikesepaneelide paigaldaja
+755|Lukksepp
+756|Kodumasinate remont
+757|Majahoidja
+758|Korstnapühkija
+759|Kahjuritõrje
+760|Signalisatsiooni ja kaamerate paigaldaja
+761|Kaevude puurimine ja veesüsteemid
+762|Liftitehnik
+763|Koristus, aed ja majapidamine
+764|Kodukoristus
+765|Kontorite ja äriruumide koristus
+766|Akende pesu
+767|Vaipade ja pehme mööbli puhastus
+768|Pesu ja triikimine
+769|Aednik
+770|Arborist
+771|Majapidajanna
+772|Kolimine
+773|Prügi ja ehitusjäätmete vedu
+774|Lumekoristus
+775|Sõidukid ja transport
+776|Automehaanik
+777|Autoelektrik
+778|Kere- ja värvitööd
+779|Rehvitöökoda
+780|Autopesu ja põhjalik puhastus
+781|Tehnoülevaatus
+782|Mootorrataste remont
+783|Jalgrataste remont
+784|Takso ja eraautojuht
+785|Kuller ja kojuvedu
+786|Veoautotransport
+787|Bussijuht
+788|Puksiir ja teeabi
+789|Sõiduõpetaja
+790|Autode ja kaubikute rent
+791|Põllumajandusmasinate remont
+792|Paatide remont ja hooldus
+793|Põllumajandus, metsandus ja kalandus
+794|Teraviljakasvataja
+795|Köögiviljakasvataja
+796|Puuviljakasvataja
+797|Loomakasvataja
+798|Piimatootja
+799|Linnud ja munad
+800|Mesinik
+801|Viinamarjakasvataja
+802|Karjane
+803|Kalur ja kalakasvataja
+804|Metsatööline
+805|Taimekasvandus
+806|Põllumajandusteenused
+807|Seenekasvataja
+808|Ürtide ja lillede kasvataja
+809|Agronoom
+810|Kondiitriäri ja tordid
+811|Lihunik
+812|Juustumeister
+813|Restoran
+814|Kohvik
+815|Kiirtoit ja kaasavõetav toit
+816|Toitlustus
+817|Kokk
+818|Baarmen ja barista
+819|Kelner
+820|Hoidised ja kodune toit
+821|Õlletehas, veinitalu või piiritusetehas
+822|Toidupood
+823|Turuputka
+824|Mölder
+825|Jäätis ja maiustused
+826|Poed ja kaubad
+827|Rõivad ja jalatsid
+828|Elektroonika ja telefonid
+829|Arvutid ja tarvikud
+830|Kodu- ja aiakaubad
+831|Ehitusmaterjalid
+832|Tööriistad ja rauakaubad
+833|Raamatud ja kirjatarbed
+834|Mänguasjad ja lastekaubad
+835|Spordikaubad
+836|Kosmeetika ja parfüümid
+837|Ehted ja kellad
+838|Lilled ja taimed
+839|Lemmikloomatarbed
+840|Apteek ja tervisetooted
+841|Antiik ja kollektsiooniesemed
+842|Autovaruosad
+843|Kasutatud kaupade pood
+844|Kingitused ja suveniirid
+845|Muusikariistad
+846|E-pood
+847|Käsitöö ja tootmine
+848|Rätsep ja õmbleja
+849|Kingsepp
+850|Mööblimeister
+851|Sepp ja metallitööline
+852|Keevitaja
+853|Pottsepp ja keraamika
+854|Klaasipuhuja
+855|Kullassepp
+856|Nahakäsitööline
+857|Polsterdaja
+858|Trükikoda
+859|Kiviraidur
+860|Kudumine ja tekstiil
+861|Küünalde ja seepide valmistaja
+862|Mänguasjameister
+863|Treial ja CNC-operaator
+864|3D-printimine
+865|Pakendite tootja
+866|Tehasetööline
+867|Kellassepp
+868|Telefonide ja elektroonika remont
+869|Tehnoloogia ja tarkvara
+870|Tarkvaraarendaja
+871|Veebiarendaja
+872|Mobiilirakenduste arendaja
+873|Mänguarendaja
+874|Andmeanalüütik
+875|Tehisintellekti ja masinõppe insener
+876|Süsteemiadministraator
+877|Küberturvalisuse spetsialist
+878|IT-tugi ja arvutiremont
+879|Võrgupaigaldaja
+880|Andmebaaside administraator
+881|Tarkvaratestija
+882|UX- ja UI-disainer
+883|Elektroonika ja manussüsteemide insener
+884|Robootikainsener
+885|Pilve- ja majutusteenused
+886|Disain, meedia ja kunst
+887|Graafiline disainer
+888|Illustraator
+889|Fotograaf
+890|Videograaf ja videotoimetaja
+891|Animaator ja 3D-kunstnik
+892|Muusik
+893|Laulja
+894|DJ ja helitehnik
+895|Näitleja ja esineja
+896|Maalikunstnik ja skulptor
+897|Kirjanik ja tekstikirjutaja
+898|Ajakirjanik
+899|Tõlkija ja tõlk
+900|Häälnäitleja
+901|Moedisainer
+902|Tätoveerija
+903|Toimetaja ja korrektor
+904|Turundus ja müük
+905|Digiturundus
+906|Sotsiaalmeedia haldur
+907|SEO-spetsialist
+908|Reklaam
+909|Avalikud suhted
+910|Müügiesindaja
+911|Turu-uuringud
+912|Ürituste korraldaja
+913|Brändikonsultant
+914|Kõnekeskus ja klienditugi
+915|Äri, rahandus ja õigus
+916|Raamatupidaja
+917|Pearaamatupidaja abi
+918|Maksunõustaja
+919|Audiitor
+920|Advokaat
+921|Notar
+922|Finantsnõustaja
+923|Kindlustusagent
+924|Ärikonsultant
+925|Värbamine ja personalitöö
+926|Projektijuht
+927|Virtuaalassistent
+928|Sekretär ja kontorihaldus
+929|Kinnisvaramaakler
+930|Kinnisvarahaldur
+931|Tollimaakler
+932|Laenu- ja hüpoteegivahendaja
+933|Ettevõtte asutaja või juht
+934|Haridus ja koolitus
+935|Õpetaja
+936|Eraõpetaja
+937|Keeleõpetaja
+938|Muusikaõpetaja
+939|Lasteaiaõpetaja
+940|Ülikooli õppejõud
+941|Kutseõpetaja
+942|Spordi treener
+943|Tantsuõpetaja
+944|Eksamiteks ettevalmistus
+945|Eripedagoog
+946|Raamatukoguhoidja
+947|Veebikursuste looja
+948|Tervis ja hooldus
+949|Arst
+950|Hambaarst
+951|Õde
+952|Proviisor
+953|Füsioterapeut
+954|Psühholoog ja terapeut
+955|Optometrist
+956|Toitumisnõustaja
+957|Ämmaemand
+958|Eakate hooldus
+959|Lapsehoidja
+960|Massöör
+961|Loomaarst
+962|Hambatehnik
+963|Kiirabitöötaja
+964|Logopeed
+965|Bioanalüütik
+966|Ilu ja heaolu
+967|Juuksur
+968|Habemeajaja
+969|Kosmeetik
+970|Maniküür ja pediküür
+971|Grimeerija
+972|Spaa ja saun
+973|Personaaltreener
+974|Jooga- ja pilatesejuhendaja
+975|Turism, majutus ja üritused
+976|Hotell või külalistemaja
+977|Maaturism
+978|Giid
+979|Reisibüroo
+980|Ürituste planeerija
+981|Pulmateenused
+982|Lasteürituste korraldaja
+983|Ruumide rent
+984|Kämping
+985|Mäe- ja suusagiid
+986|Administraator
+987|Energia, tööstus ja keskkond
+988|Elektriinsener
+989|Mehaanikainsener
+990|Keemiainsener
+991|Ehitusinsener
+992|Tööstustehnik
+993|Kaevandused ja karjäärid
+994|Nafta ja gaas
+995|Taastuvenergia
+996|Vesi ja kanalisatsioon
+997|Ringlussevõtt ja jäätmekäitlus
+998|Keskkonnanõustaja
+999|Laborant
+1000|Kvaliteedikontrollija
+1001|Töökeskkonnaspetsialist
+1002|Logistika ja kaubandus
+1003|Laotöötaja
+1004|Ekspediitor
+1005|Hulgimüüja
+1006|Pakkija
+1007|Dispetšer
+1008|Postiteenused
+1009|Laeva- ja sadamateenused
+1010|Lennuteenused
+1011|Raudteeteenused
+1012|Tõstukijuht
+1013|Avalik teenistus ja kogukond
+1014|Riigiametnik
+1015|Sotsiaaltöötaja
+1016|Turvatöötaja
+1017|Päästja
+1018|Politseinik
+1019|Kaitsevägi
+1020|Vaimulik
+1021|Heategevus- või mittetulundusühingu töötaja
+1022|Matuseteenused
+1023|Kogukonna korraldaja
+1024|Loomad ja lemmikloomad
+1025|Koerte koolitaja
+1026|Lemmikloomade trimmija
+1027|Lemmikloomade hoidmine ja koerte jalutamine
+1028|Loomakasvataja-aretaja
+1029|Ratsakool ja tall
+1030|Rautsepp
+1031|Teadus ja uurimistöö
+1032|Teadur
+1033|Bioloog
+1034|Keemik
+1035|Füüsik
+1036|Matemaatik ja statistik
+1037|Geoloog
+1038|Majandusteadlane
+1039|Ajaloolane ja arheoloog
+1040|Meteoroloog
+1041|Üliõpilane
+1042|Pensionär
+1043|Kodune
+1044|Tööotsija
+1045|Lihttööline
+1046|Hooajatööline
+1047|Vabakutseline
+1048|Muu amet
+1049|Näita minu ettevõtte lehte Google'is ja teistes otsingumootorites
+1050|Näita minu profiili Google'is ja teistes otsingumootorites
+1051|Näita minu kuulutusi Google'is ja teistes otsingumootorites
+1052|Otsustad sina. Lülita mis tahes valik igal ajal välja; otsingumootorid eemaldavad lehe järgmisel külastusel.
+1053|Saadan…
+1054|Laadin üles
+1055|Foto on suurem kui 20 MB. Vali väiksem.
+1056|Ei saadetud. Kontrolli ühendust ja proovi uuesti.
+1057|mis asutus see on
+1058|Milleks see on
+1059|Kes seda juhib
+1060|Mida saad siin teha
+1061|Raha
+1062|Sinu rahva kodu: selle turud, asutused ja inimesed.
+1063|Kodanikud. Nad valivad igal kuul kuberneri; riiki ei oma keegi.
+1064|Sirvi viit turgu, sisene asutustesse, tutvu ettevõtete ja gruppidega, loe ajalehte.
+1065|Väike maks igalt müügilt läheb riigikassasse. Kodanikud otsustavad, kuidas see kulutatakse.
+1066|Kus riiki juhitakse: valimised, maksud ja riigiteataja.
+1067|Kuberner, kelle kodanikud valivad üheks kuuks, igaühel üks hääl.
+1068|Hääleta, kandideeri, esita teine kodanik ja loe iga otsust riigiteatajast.
+1069|Kuberner määrab müügimaksu (teenused 1–5%, kaubad 0,5–2%) ja imporditollimaksu (0–5%). Raha läheb riigikassasse, mitte kunagi kubernerile.
+1070|Riigi avalik raha: iga kogutud ja iga kulutatud ühik, avalikult.
+1071|Kuberner esitab iga makse; kodanikud kiidavad selle hääletusel heaks või lükkavad tagasi.
+1072|Vaata, kust raha tuli, hääleta kulutuste ettepanekute üle ja kontrolli iga makset.
+1073|Lubatud on ainult viis eesmärki: toetused uustulnukatele, kohalike müüjate tutvustamine, koolitus, võistluste auhinnad ja avalikud tööd. Kubernerile ei saa sealt maksta.
+1074|Kus lahendatakse ostja ja müüja erimeelsus.
+1075|Igale kaasusele kolm loosiga valitud kodanikku. Mitte haldaja, mitte kuberner.
+1076|Kui sind kutsutakse, loe mõlemat poolt ja hääleta. Kui oled vaidluses, esita oma seisukoht tellimuse juures.
+1077|Vaidlustatud makse jääb tagatiskontole, kuni žürii otsustab, kes selle saab. Žüriiliikmetele veel ei maksta.
+1078|Riikidevaheline piir: mida iga riik võtab välismaalt ostetud kaupadelt.
+1079|Iga riigi kuberner määrab selle imporditollimaksu vahemikus 0–5%.
+1080|Võrdle tollimakse ja vaata, kui palju iga riik teistele müüb ja neilt ostab.
+1081|Tollimaksu maksab ostja lisaks hinnale ja see läheb ostja riigi riigikassasse. Teenused liiguvad üle piiride vabalt.
+1082|Riigi teadetetahvel: teadaanded, tööpakkumised, otsingud ja sündmused.
+1083|Iga kodanik võib avaldada kuni kolm teadaannet päevas. Kõrval olev riigiteataja on ametlik kirje.
+1084|Avalda teadaanne, vasta sellele sõnumiga ja jälgi, mida valitsus otsustas.
+1085|Avaldamine on tasuta.
+1086|Kogu majanduse avalikud arvud, kõigile ühesugused.
+1087|Keegi neid ei muuda: need arvutatakse pearaamatust ja tellimustest.
+1088|Vaata, kui palju toodetakse ja kaubeldakse, kus ja kuidas riigid võrdlevad.
+1089|Iga näidatud summa on piloodi ajal test-USDC-s.
+1090|Sinu linn, alev või küla: inimesed, ettevõtted ja kuulutused.
+1091|Linnapea, kes valitakse igal kuul, kui siin elab kolm kodanikku.
+1092|Leia kohalikke ettevõtteid ja naabreid, kandideeri linnapeaks, hääleta.
+1093|Linnal pole veel oma eelarvet; avalikku raha hoiab riigikassa.
+1094|Tõend, et raha klapib.
+1095|Pearaamat ise: iga makse kirjutatakse kaks korda ja summad peavad klappima.
+1096|Kontrolli, et väljastatud raha võrdub hoitava rahaga, ja vaata iga teatatud vahendustasu muudatust.
+1097|Platvormi vahendustasu (1,5–5% olenevalt turust) katab serverid, arenduse ja toe; 49% kasumist jagatakse kodanikega panuse boonuse kaudu.
+1098|Iga riik kulutab oma riigikassat ainult avaliku hääletusega: kuberner esitab makse ja kodanikud kiidavad selle heaks või lükkavad tagasi.
+1099|Riigi avalik raha: kust see tuli ja kulutused, mille üle kodanikud hääletavad.
+1100|Ootab hääletust
+1101|Tulud allikate kaupa
+1102|Maks:
+1103|Kokku kogutud
+1104|Välja makstud
+1105|Kulutuste ettepanekud
+1106|Ettepanek läheb läbi, kui poolthääli on rohkem kui vastuhääli ja hääletajaid on vähemalt kolm. Siis tehakse makse automaatselt.
+1107|saajale
+1108|Hääletus sulgub
+1109|Poolt
+1110|Vastu
+1111|Võta ettepanek tagasi
+1112|Ettepanekuid veel pole.
+1113|Esita makse
+1114|Eesmärk
+1115|Summa (USDC)
+1116|Saaja (kodaniku number)
+1117|Miks see makse?
+1118|Üks makse võib olla kuni 30% riigikassast.
+1119|Kuberner ei saa olla saaja.
+1120|Otsustatud ettepanekud
+1121|Ühtegi makset pole veel tehtud.
+1122|Viimased liikumised
+1123|Midagi pole veel liikunud.
+1124|Toetused uustulnukatele
+1125|Kohalike müüjate tutvustamine
+1126|Koolitus
+1127|Võistluste auhinnad
+1128|Avalikud tööd
+1129|tagasi lükatud
+1130|aegunud
+1131|tagasi võetud
+1132|Makset saab esitada ainult kuberner.
+1133|Vali eesmärk.
+1134|Saaja peab olema selle riigi kodanik.
+1135|Selgita makset ühe-kahe lausega.
+1136|Sisesta summa, mille riigikassa suudab katta.
+1137|Korraga võib olla avatud kuni kolm ettepanekut.
+1138|See ettepanek on suletud.
+1139|Saaja ei saa selle makse üle hääletada.
+1140|Ettepanek avaldatud. Kodanikud saavad hääletada kolm päeva.
+1141|Ettepanek tagasi võetud.
+1142|Minu avaliku lehe aadress
+1143|Minu ettevõtte lehe aadress
+1144|Tähed, numbrid ja sidekriipsud. See on link, mida jagad.
+1145|Jagamise link
+1146|Lisa toode või teenus
+1147|Kasuta aadressis 3–30 tähte, numbrit või sidekriipsu.
+1148|See aadress on võetud. Vali teine.
+1149|Kasuta ettevõtte aadressis 3–40 tähte, numbrit või sidekriipsu.
+1150|Kesk-Ameerika ja Kariibi meri
+1151|Olen tööks saadaval
+1152|Milline töö, millal ja kus
+1153|Plaatimine ja maalritööd, nädalavahetustel, kuni 30 km Tartust
+1154|Ettevõtte lehte pole vaja. Töötajaid otsivad kodanikud näevad sind jaotises Ettevõtted, Spetsialistid, Tööks saadaval.
+1155|Näita minu CV-d avalikul lehel
+1156|Näita minu profiili ja CV-d Google'is ja teistes otsingumootorites
+1157|Minu CV
+1158|Töökogemus, haridus ja keeled. Lisa need käsitsi või loe need oma CV-failist jaotises Passiandmed.
+1159|Töökogemus
+1160|Haridus
+1161|Keeled
+1162|Lisa töökogemus
+1163|Lisa haridus
+1164|Lisa keel
+1165|Tase
+1166|emakeel, vabalt, B2
+1167|Ametikoht
+1168|Kursus või kraad
+1169|Tööandja
+1170|Kool või ülikool
+1171|Linn ja riik
+1172|Alates aastast
+1173|Kuni aastani
+1174|tühi = praeguseni
+1175|Mida tegid
+1176|Mida õppisid
+1177|Lisa CV-sse
+1178|praegu
+1179|Tööks saadaval
+1180|Ainult sina näed siin oma CV-d. Lülita see jaotises Minu andmed sisse, et kõik seda näeksid.
+1181|Me ei leidnud sellest failist kuupäevadega töö- ega hariduseridu. Saad need lisada käsitsi jaotises Minu CV.
+1182|Kirjuta vähemalt pealkiri.
+1183|Sinu CV-s on juba 60 rida. Eemalda kõigepealt üks.
+1184|Lisatud CV-sse.
+1185|CV rida salvestatud.
+1186|Eemaldatud CV-st.
+1187|Riigikassas
+1188|Iga lõpetatud tellimus maksab riigile väikest maksu ja välismaised ostjad maksavad imporditollimaksu. See raha ootab siin, kuni kodanikud otsustavad, kuidas seda kulutada.
+1189|Kust see tuleb
+1190|Välja makstud kodanike otsusel
+1191|Kuidas raha kulutatakse
+1192|Keegi ei kuluta riigikassat üksi. Iga voor läbib viis sammu, igaühel oma tähtaeg, ja iga samm on avalik.
+1193|Praegu, kuni
+1194|Voor
+1195|Loe allolevaid ettepanekuid ja toeta neid, mida soovid. Kui ettepanekute päevad lõpevad, lähevad edasi viis enim toetatut.
+1196|Selle vooru eelarve
+1197|pool riigikassast
+1198|Kuberner ja nõukogu otsustavad, kui palju vooru eelarvest igaüks viiest saab. Summad lähevad kodanike hääletusele, kui kuberner ja nõukogu enamus on alla kirjutanud. Kui nad ei otsusta õigel ajal, määratakse summad proportsionaalselt toetusega, mille iga ettepanek sai.
+1199|Seni määratud
+1200|taotletud
+1201|Salvesta ja allkirjasta summad
+1202|Allkirjasta jaotus
+1203|Allkirjastanud
+1204|/
+1205|Nii teevad kuberner ja nõukogu ettepaneku raha jagada. Hääleta poolt väljamakseks, vastu, et raha jääks riigikassasse. Otsustab vähemalt 51% kaalutud häältest; hääletama peab vähemalt viis kodanikku.
+1206|Kuberner ei otsustanud õigel ajal, seega määrati summad proportsionaalselt toetusega.
+1207|Kokku
+1208|hääletajat
+1209|Poolt, maksa välja
+1210|Vastu, hoia raha
+1211|Saad seda muuta hääletuse sulgemiseni.
+1212|Sinu häälel on kaal
+1213|See kasvab koos sinu mainega, kuni kolm korda.
+1214|Ettepanekud
+1215|Viis finalisti
+1216|Raha läheb
+1217|toetus
+1218|Võta tagasi
+1219|Toetatud
+1220|Selles voorus pole veel ettepanekuid. Esimese võib esitada iga kodanik, kelle aste on Elanik.
+1221|Tee ettepanek raha kasutamiseks
+1222|Milleks raha on?
+1223|Mille eest raha maksab ja mida kodanikud saavad?
+1224|Kes raha saab?
+1225|Selle riigi ettevõte
+1226|Kodanik
+1227|Taotletud summa (USDC)
+1228|Kuni vooru eelarveni
+1229|Üks ettepanek kodaniku kohta vooru kohta. Kuberner ja nõukogu ei saa raha saada.
+1230|Avalda ettepanek
+1231|Ettepaneku tegemiseks on vaja astet Elanik (20 mainepunkti) ja 14 päeva kodakondsust. Seni saad ettepanekuid toetada.
+1232|Kuberner ja nõukogu
+1233|Valitud kuberner nimetab kuni neli nõunikku. Koos määravad nad summad 3. sammus; keegi neist ei tohi voorust raha saada ega selle üle hääletada.
+1234|vaata profiili
+1235|Kuberneri veel pole: summad määratakse proportsionaalselt toetusega.
+1236|nõunik
+1237|Nõunikke pole nimetatud.
+1238|Nimeta nõunik
+1239|Võltskontode vastu
+1240|Iga hääl arvestatakse kodaniku maine järgi, 1–3-kordselt. Uus konto ilma lõpetatud tellimuse, hääle või žüriiteenistuseta loeb 0.
+1241|Kontod loevad alates oma 14. päevast.
+1242|Mitu samast võrgust registreeritud kontot loevad kokku ühe korra.
+1243|See, kes raha saaks, ei saa seda toetada ega selle poolt hääletada, samuti mitte tema võrgu kontod.
+1244|Kuberner ja nõukogu ei saa raha voorudest, mille üle nad otsustavad.
+1245|Iga makse on avalik kanne pearaamatus koos saaja nimega.
+1246|Mida iga eesmärk tähendab
+1247|Kuhu raha läks
+1248|Varasemad voorud
+1249|Viimased liikumised riigikassa kontol
+1250|Uus ahi külapagariäri jaoks
+1251|Kodaniku number või avalik aadress, näiteks EA00000012
+1252|Kodaniku number või avalik aadress
+1253|Toetused ettevõtetele
+1254|Raha kodaniku ettevõtte alustamiseks või kasvatamiseks: tööriistad, kaubavaru, töökoda, veebileht.
+1255|Abi uustulnukatele
+1256|Esimene tõuge äsja saabunud kodanikele: nende esimesed tööriistad või esimene kuulutus.
+1257|Töö, mis tehakse kõigi jaoks linnas või külas ja makstakse selle teinud kodanikule: koristus, remont, istutamine.
+1258|Koolitused ja kursused
+1259|Kursus, tund või tunnistus kodanikele, kes tahavad ametit õppida.
+1260|Reklaam, mis toob ostjaid riigi müüjateni.
+1261|Võistlused ja auhinnad
+1262|Võistlus auhindadega: parim pood, parim foto, kuu parim arvustus.
+1263|Kogukond ja kultuur
+1264|Üritused, grupid, kohalikud ajalehed ja muu, mis kodanikke kokku toob.
+1265|Iga kodanik teeb ettepaneku, kuidas raha kasutada ja kes selle saab. Kodanikud toetavad ettepanekuid, mis neile meeldivad.
+1266|Viis finalisti
+1267|Edasi lähevad viis enim toetatud ettepanekut.
+1268|Summad
+1269|Kuberner ja nõukogu määravad, kui palju igaüks viiest saab.
+1270|Kodanike hääletus
+1271|Iga kodanik hääletab jaotuse üle. Otsustab vähemalt 51% kaalutud häältest.
+1272|Makse
+1273|Raha läheb riigikassast igale nimetatud isikule avalikus pearaamatus.
+1274|Nõukogu nimetab ainult kuberner.
+1275|Kuberner juba juhib nõukogu.
+1276|Nõukogus on kuni neli nõunikku.
+1277|Nõunik peab olema selle riigi mainega kodanik.
+1278|Nõunik ei tohi olla registreeritud kuberneri enda võrgust.
+1279|Seda saab teha ainult kuberner või nõunik.
+1280|Selle vooru ettepanekud on suletud. Järgmine voor avatakse pärast hääletust.
+1281|Ettepaneku tegemiseks on vaja astet Elanik (20 mainepunkti) ja 14 päeva kodakondsust.
+1282|Vali, milleks raha on.
+1283|Anna ettepanekule pealkiri ja selgita mõne lausega, mille eest raha maksab ja mida kodanikud saavad.
+1284|Sul on selles voorus juba ettepanek.
+1285|Sellist ettevõtte lehte pole olemas.
+1286|Raha peab minema selle riigi kodanikule või ettevõttele.
+1287|Kuberner ja nõukogu ei saa raha voorust, mille üle nad otsustavad.
+1288|Selle ettepaneku toetamine on suletud.
+1289|Sa ei saa toetada ettepanekut, mis maksab sulle või sinu võrgule.
+1290|Tagasi võtta saab ainult autor ja ainult siis, kui ettepanekud on avatud.
+1291|Summad määratakse ainult vooru 3. sammus.
+1292|Summad määrab ainult kuberner.
+1293|Määra summa vähemalt ühele ettepanekule.
+1294|Allkirjastamiseks pole veel jaotust.
+1295|Jaotust allkirjastavad ainult nõukogu liikmed.
+1296|Praegu pole jaotust, mille üle hääletada.
+1297|Kuberner ja nõukogu määravad summad; hääletus kuulub teistele kodanikele.
+1298|Sa saaksid sellest jaotusest raha, seega sa selle üle ei hääleta.
+1299|Osalevad ainult selle riigi kodanikud.
+1300|See konto ei osale.
+1301|Sinu hääl loeb alates sinu 14. kodakondsuse päevast.
+1302|Sinu hääl loeb, kui sul on maine: lõpetatud tellimus, hääl või žüriiteenistus.
+1303|Ettepanek avaldatud. Kodanikud saavad seda toetada ettepanekute päevade lõpuni.
+1304|Toetus tagasi võetud.
+1305|Summad salvestatud ja allkirjastatud. Need lähevad kodanike hääletusele, kui nõukogu enamus on alla kirjutanud.
+1306|Allkirjastasid jaotuse.
+1307|Sinu hääl on salvestatud. Saad seda muuta hääletuse sulgemiseni.
+1308|Nõunik nimetatud.
+1309|Eemaldatud nõukogust.
+1310|Kodanikud. Igaüks esitab kasutusviisi, viis enim toetatut lähevad edasi, kuberner ja tema nõukogu määravad summad ning kõik kodanikud hääletavad jaotuse üle.
+1311|Tee ettepanek (toetus ettevõttele, avalikud tööd, koolitus ja muu), toeta ettepanekuid, hääleta jaotuse üle ja kontrolli iga makset.
+1312|Seitse eesmärki, toetustest ettevõtetele kuni kogukonna ja kultuurini. Kuberner ja nõukogu ei saa raha ning hääled on kaalutud mainega, nii et võltskontod ei loe.
+1313|Riigi avalik raha: kust see tuleb, kuidas kodanikud otsustavad seda kulutada ja kuhu see läks.
+1314|Mis sind täna ootab, sinu raha ja sinu riik.
+1315|Tere
+1316|Ootab sind
+1317|kuni
+1318|Sinu raha
+1319|Sinu pakkumised
+1320|Avatud tellimused
+1321|Miski ei oota sind. Paku midagi või vaata, mida naabrid müüvad.
+1322|Tarnimist ootavad tellimused
+1323|Kinnitamist ootavad tarned
+1324|Sinu otsust ootavad kaasused
+1325|Lugemata sõnumid
+1326|Hääleta riigikassa jaotuse üle
+1327|Toeta riigikassa ettepanekut
+1328|Fotosid veel pole. Fotodega kuulutused müüvad paremini.
+1329|Müüja pole fotosid lisanud.
+1330|Kuidas müümine käib
+1331|Avaldad
+1332|Sinu pakkumine ilmub valitud turule, sinu riiki ja sinu ettevõtte lehele.
+1333|Ostja maksab tagatiskontole
+1334|Raha hoitakse turvaliselt, kuni töö või kaup on tarnitud. Vahepeal ei saa keegi seda kulutada.
+1335|Tarnid
+1336|Märgi tellimus tarnituks. Suurte tööde puhul jaga hind etappideks; iga etapp makstakse, kui see on valmis.
+1337|Saad tasu
+1338|Kui ostja kinnitab või automaatselt 7 päeva pärast, kui kaebust pole.
+1339|Tasud turu järgi
+1340|Sinu riik võtab iga lõpetatud müügi pealt ka väikese maksu, mille määrab valitud kuberner. See läheb riigikassasse.
+1341|Avaleht
+1342|Econarcas on lühike hooldus. Võid ringi vaadata; muudatused on peatatud.
+1343|Linn
+1344|Väljak
+1345|Vana kujundus
+1346|Saadan.
+1347|Linn:
+1348|Puuduta hoonet, et siseneda.
+1349|Linnaväljakul
+1350|Kohad linnas
+1351|Vali oma riik
+1352|Leia riik
+1353|Maailmakaart. Lohista liigutamiseks, keri või näpista suumimiseks, puuduta riiki.
+1354|Laadin kaarti
+1355|Suumi sisse
+1356|Suumi välja
+1357|Kogu maailm
+1358|Kõik riigid loendina
+1359|Mis on uut sinu töös või sinu linnas?
+1360|Foto
+1361|Postita kui
+1362|et postitada, meeldimisi anda ja kommenteerida.
+1363|kommentaari
+1364|Väljakul on vaikne. Postita esimesena.
+1365|Vanemad postitused
+1366|Linnas ringi
+1367|Teata sellest ka linnaväljakul
+1368|Paar sõna väljakule (valikuline)
+1369|Raekoda
+1370|Vali kuberner, jälgi nõukogu tööd ja selle määratud makse.
+1371|Riigi raha: mis tuli sisse ja milleks kodanikud otsustasid seda kulutada.
+1372|Kohtumaja
+1373|Kolm loosiga valitud kodanikku lahendavad ostja ja müüja vaidlusi.
+1374|Viis letti: töö veebis, töö sinu aadressil, poed, kasutatud asjad, kohalik toit.
+1375|Gildimaja
+1376|Iga riigi ettevõte ja spetsialist, ameti ja linna järgi.
+1377|Linnaväljak
+1378|Mida kodanikud ja ettevõtted täna postitavad. Ütle midagi, anna meeldimine, kommenteeri.
+1379|Sinu tellimused: tarni, kinnita, vabasta etapp, ava vaidlus.
+1380|Pank
+1381|Sinu rahakott: saldo, iga makse, piloodis tasuta testraha.
+1382|Teadaanded, tööd ja sündmused riigiteataja kõrval.
+1383|Klubimajad
+1384|Grupid ameti, hobi või koha ümber.
+1385|Sadam
+1386|Kaubandus teiste riikidega ja tollimaks, mida iga riik võtab.
+1387|Observatoorium
+1388|Kogu majanduse arvud, arvutatud pearaamatust.
+1389|See konto ei saa postitada.
+1390|Vaba koht
+1391|Kuberner nimetab kuni neli nõunikku hea mainega kodanike seast. Koos määravad nad, kui palju iga eelarve kasutus saab; seejärel hääletavad kodanikud.
+1392|Nõukogu valimised
+1393|Neli kohta. Igal kodanikul on nõukogu valimisel üks hääl; valitakse neli enim hääli saanut.
+1394|Kandideeri nõukogusse
+1395|Kelle nimel räägid nõukogus?
+1396|Igal valimisel võid kandideerida ühele ametikohale. Nõukogusse kandideerimine eemaldab sind kubernerikandidaatide nimekirjast.
+1397|Nõukogu liige
+1398|Kodanikud valivad nõukogu neli liiget, igaühel üks hääl, et nõukogu räägiks rohkemate kui ainult enamuse nimel. Koos kuberneriga määravad nad, kui palju iga eelarve kasutus saab; seejärel hääletavad kodanikud.
+1399|Kodanikud valivad igal kuul kuberneri ja neli nõukogu liiget. Koos määravad nad summad 3. sammus; keegi neist ei tohi voorust raha saada ega selle üle hääletada.
+1400|Astu tagasi
+1401|Nõukogu pole veel valitud. Järgmised valimised täidavad kohad.
+1402|Kandideerid nõukogusse.
+1403|Astusid nõukogust tagasi.
+1404|Nõukogu liikmed valivad kodanikud. Tagasi astuda saab ainult liige ise.
+1405|Teine riik
+1406|Postitad teise riigi väljakule. Seda saad teha kolm korda päevas.
+1407|Ole sõbralik ja püsi teemas. Jämedad sõnad, korduvad postitused ja linkide üleujutus peatatakse automaatselt.
+1408|muudetud
+1409|Valikud
+1410|Reaktsioonid
+1411|Jaga
+1412|Link kopeeritud.
+1413|Oled siin
+1414|Eelmine foto
+1415|Järgmine foto
+1416|Täisekraan
+1417|kuu
+1418|Pilootprojekt: hinnad on test-USDC-s. Päris raha siin omanikku ei vaheta; kui kohtute isiklikult, võite kokku leppida ka kohalikus valuutas maksmises.
+1419|ettevõte:
+1420|üksikasjad
+1421|Jaga ühes oma grupis
+1422|Grupp
+1423|Paar sõna (valikuline)
+1424|Jaga grupis
+1425|Veel sellelt müüjalt
+1426|Kopeeri link
+1427|Kus tööd tehakse või kus asja näha saab. Ostjad otsivad linna järgi.
+1428|Kirjuta nii palju kui vaja. Tühi rida alustab uut lõiku; rida, mis algab märgiga -, muutub loendi punktiks.
+1429|Fotod (kuni 12)
+1430|Mõnda sõna ei aktsepteeritud. Rahulikum versioon on väljal: kontrolli seda ja postita uuesti.
+1431|Ühes postituses on liiga palju linke. Jäta alles kuni kolm.
+1432|Palun ära kirjuta kõike suurtähtedega.
+1433|Palun ära korda sama märki või sõna mitu korda.
+1434|Oled selle teksti juba postitanud. Muuda seda või postita midagi uut.
+1435|Teise riigi väljakule saad postitada kolm korda päevas.
+1436|Seda postitust saab muuta ainult autor.
+1437|Oled selle kommentaari siia juba kirjutanud.
+1438|Liiga palju kommentaare lühikese ajaga. Oota veidi ja proovi uuesti.
+1439|Seda kommentaari saab muuta ainult autor.
+1440|Oled selle teksti selles grupis juba postitanud.
+1441|Seda pakkumist on selles grupis viimase seitsme päeva jooksul jagatud.
+1442|Sisesta kehtiv summa
+1443|Summa peab olema vahemikus 0,01 kuni 1 000 000
+1444|Sisesta kehtiv e-posti aadress
+1445|Sisesta kuvatav nimi
+1446|See tellimus ei ole vaidluses.
+1447|Test-USDC jagamine on praegu suletud.
+1448|Selle konto test-USDC on juba võetud
+1449|Administraatori kontot ei saa veebilehelt kustutada.
+1450|Kuulutust ei leitud
+1451|Sa ei saa osta oma kuulutust
+1452|Seda tellimust ei saa märkida tarnituks
+1453|Seda tellimust ei saa kinnitada
+1454|Selle tellimuse eest ei saa raha tagastada
+1455|Tühistada saab ainult tellimust, mida pole veel tarnitud.
+1456|Ütle ühe-kahe lausega, mis läks valesti.
+1457|Selle tellimuse kohta ei saa vaidlust avada.
+1458|Vali turg
+1459|Sisesta pealkiri
+1460|Sisesta linn, alev või küla, kus seda pakutakse.
+1461|Mõnda sõna pealkirjas või kirjelduses ei aktsepteeritud. Palun sõnasta need ümber.
+1462|See pakkumine pole enam saadaval.
+1463|Sisesta esitatava inimese kodaniku number.
+1464|Tundmatu toiming.
+1465|Vali kõigepealt oma CV-fail.
+1466|Sellest CV-st ei leitud midagi kasutatavat. Täida väljad käsitsi või proovi PDF-i päris tekstiga.
+1467|Vale parool. Midagi ei muudetud.
+1468|Kirjuta selle muudatuse põhjus. Midagi ei muudetud.
+1469|See ei paista olevat Google'i kinnituskood.
+1470|Majad ja korterid
+1471|Autod ja sõidukid
+1472|Korterid, majad, krundid ja kontorid müüki või üürile, omanikelt ja maakleritelt.
+1473|Autod, mootorrattad, kaubikud ja varuosad, omanikelt ja müüjatelt.
+1474|Tarkvara ja rakendused
+1475|Tarkvaralitsentsid
+1476|Korterid
+1477|Majad
+1478|Krundid
+1479|Kontorid ja äriruumid
+1480|Toad
+1481|Suvemajad
+1482|Autod
+1483|Mootorrattad
+1484|Kaubikud ja veokid
+1485|Põllumajandusmasinad
+1486|Varuosad ja tarvikud
+1487|Paadid
+1488|Müük või üür
+1489|Pind (m²)
+1490|Korrus
+1491|Ehitusaasta
+1492|Küte
+1493|Mark
+1494|Mudel
+1495|Läbisõit
+1496|Kütus
+1497|Käigukast
+1498|Müügil
+1499|Üürile, kuus
+1500|Bensiin
+1501|Diisel
+1502|Hübriid
+1503|Elektriline
+1504|Vedelgaas (LPG)
+1505|Manuaal
+1506|Automaat
+1507|Meeldib
+1508|Armastan
+1509|Naljakas
+1510|Üllatav
+1511|Kurb
+1512|Tubli
+1513|Vaidluste lahendamise keskus
+1514|Kus kaasus on
+1515|Töötajad
+1516|Järgmine samm
+1517|Kui müüja selleks ajaks ei vasta, läheb raha automaatselt ostjale tagasi.
+1518|Kui keegi selleks ajaks edasi ei kaeba, jõustub otsus.
+1519|Kui hindajad selleks ajaks ei lõpeta, otsustavad Econarca töötajad.
+1520|Ava kaasus
+1521|Kirjuta kõigepealt müüjale: enamik probleeme lõpeb seal. Ava kaasus, kui vestlus ei aidanud. Raha jääb tagatiskontole, kuni kaasus on lahendatud.
+1522|Mis laadi probleem?
+1523|Mis oli kokku lepitud
+1524|Pakkumine, hind, kuupäev, mis kuulus hinna sisse.
+1525|Mida hiljem paluti või muudeti
+1526|Mis läks valesti
+1527|Tõendid: fotod kaubast või tööst, ekraanipildid sõnumitest (kuni 8)
+1528|Ava kaasus
+1529|Pakkumine, nagu see oli
+1530|Probleem
+1531|Kaasuse toimik
+1532|Econarca töötajad
+1533|Tõendid
+1534|Toimikus pole veel midagi.
+1535|Sinu vastus
+1536|Tagastatav summa (ainult osalise tagastuse korral)
+1537|Selgita
+1538|Tõendid (kuni 8 fotot)
+1539|Saada vastus
+1540|Müüja pakkumine
+1541|Tagasta osa rahast
+1542|Paranda probleem kuupäevaks
+1543|Palu otsust
+1544|Võimalik pärast müüja vastust või kolme päeva möödudes.
+1545|Kaeba otsus edasi
+1546|Ainult uute asjaoludega. Econarca töötajad vaatavad kogu kaasuse üle.
+1547|Kaeba edasi
+1548|Lisa tõendeid
+1549|Lisa toimikusse
+1550|Otsusta tõendite ja kokkulepitu põhjal. Ostja ja müüja nimed on sinu eest peidetud.
+1551|Kuidas kaasusi otsustatakse ja seadused, mis sind kaitsevad
+1552|Suletud kaasused
+1553|Lahendatud poolte vahel
+1554|Kvalifitseeritud hindajad
+1555|Kuidas probleem lahendatakse
+1556|Kõigepealt vestlus
+1557|Kirjuta tellimuse juurest teisele poolele. Enamik probleeme lõpeb seal.
+1558|Ava kaasus tõenditega
+1559|Ütle, mis oli kokku lepitud, mida hiljem paluti ja mis läks valesti; lisa fotod. Raha jääb tagatiskontole.
+1560|Müüjal on kolm päeva
+1561|Tagastus, osaline tagastus, parandus kuupäevaks või oma seisukoht koos tõenditega. Vastuse puudumine tähendab automaatset tagastust.
+1562|Otsustavad kvalifitseeritud hindajad
+1563|Kui olete endiselt eri meelt, otsustavad kolm pika ja puhta ajalooga hindajat: tagastus, makse müüjale või jagamine. Mitte loosiga.
+1564|Edasikaebus töötajatele
+1565|Kahe päeva jooksul, uute asjaoludega. Suure väärtusega tellimused lähevad alati Econarca töötajatele.
+1566|Sinu kaasused
+1567|Hakka hindajaks
+1568|Hindajad on pika ja puhta ajalooga kodanikud. Neid valitakse igaks kaasuseks kogemuse järgi samal turul ja selle järgi, kui vähe kaasusi neil hiljuti on olnud, mitte kunagi loosiga ega siis, kui nad on kummagi poolega kaubelnud.
+1569|Kodanik vähemalt 90 päeva
+1570|Vähemalt 10 lõpetatud tellimust
+1571|Viimase aasta jooksul ühtegi kaotatud kaasust
+1572|Oled hindajate nimekirjas.
+1573|Lahku nimekirjast
+1574|Hindaja juhend
+1575|Otsusta ainult kokkulepitu ja toimikus olevate tõendite põhjal.
+1576|Tarnetõendi puudumine on müüja kahjuks; vea tõendi puudumine on ostja kahjuks.
+1577|Vali jagamine, kui mõlemal poolel on osaliselt õigus.
+1578|Ära kunagi võta pooltega ühendust. Teata igast huvide konfliktist ja ära hääleta.
+1579|Lugesin juhendi läbi ja järgin seda.
+1580|Liitu hindajatega
+1581|Sa ei saa veel kaasusi hinnata: vaata, mis veel puudu on.
+1582|Econarca viib ostjad ja müüjad kokku. Iga tellimuse leping on ostja ja müüja vahel; Econarca ei ole selle pool ega vastuta kaupade ega töö eest. Econarca hoiab raha tagatiskontol ja korraldab õiglase, dokumenteeritud menetluse, et otsustada, kes selle saab.
+1583|Sammud ja nende tähtajad
+1584|Ostja avab kaasuse tõenditega. Pakkumine, nagu see oli tellimuse maksmise ajal, säilitatakse toimikus.
+1585|Müüjal on vastamiseks 3 päeva. Vastuse puudumisel tagastatakse ostjale raha automaatselt.
+1586|Kui kokkulepet ei saavutata, otsustavad kolm kvalifitseeritud hindajat 3 päeva jooksul: tagastus, makse müüjale või jagamine.
+1587|Otsus jõustub 2 päeva pärast, kui kumbki pool ei kaeba uute asjaoludega edasi; siis otsustavad Econarca töötajad.
+1588|Tellimused alates 500 USDC-st ja kaasused, millel pole piisavalt kvalifitseeritud hindajaid, otsustavad Econarca töötajad.
+1589|Kes saab hinnata
+1590|Kodanik vähemalt 90 päeva, vähemalt 10 lõpetatud tellimusega ja ilma viimase aasta kaotatud kaasuseta, kes on lugenud hindaja juhendit. Mitte kunagi keegi, kes on kummagi poolega kaubelnud või registreerunud samast võrgust. Hindajad näevad kaasust ilma poolte nimedeta.
+1591|Kehtivad seadused
+1592|ELi tarbijaõiguste direktiiv 2011/83/EL: kui ostad ettevõtjalt kaugteel, on sul tavaliselt 14 päeva lepingust taganemiseks.
+1593|ELi kaupade müügi direktiiv (EL) 2019/771: ettevõtjalt ostetud kaup peab vastama lepingule, vähemalt kaheaastase seadusjärgse garantiiga.
+1594|ELi digiteenuste määrus (EL) 2022/2065: kauplemisplatvormid peavad tuvastama kauplejad (artikkel 30) ning pakkuma kaebuste süsteemi (artikkel 20) ja juurdepääsu sertifitseeritud kohtuvälisele vaidluste lahendamisele platvormi otsuste kohta (artikkel 21).
+1595|Kahe eraisiku vahelised müügid ei kuulu tavaliselt tarbijaõiguse alla; otsustavad nendevaheline kokkulepe ja tõendid.
+1596|Kehtib ka riiklik tarbijaõigus: Rumeenias tarbijakaitseamet ANPC ja tsiviilseadustik; igas riigis selle oma tarbijakaitseasutus ja kohtud.
+1597|ELi veebipõhine vaidluste lahendamise platvorm suleti 20. juulil 2025. Tarbijavaidluses ettevõtjaga saad endiselt pöörduda oma riigi heakskiidetud kohtuvälise vaidluste lahendamise organi poole või Euroopa Tarbijakeskuse poole, kui müüja on teises ELi riigis.
+1598|Econarca otsus ei võta sinult õigust pöörduda kohtusse või tarbijakaitseasutusse.
+1599|Piloodi ajal on kogu raha test-USDC. Jurist vaatab need reeglid üle enne päris raha sisselülitamist.
+1600|Ava kaasuse toimik
+1601|Kirjuta müüjale
+1602|Midagi on valesti: ava kaasus
+1603|Mis on Econarca?
+1604|Econarca on turuplats ja kodanike rahvas: inimesed riigis {country} pakuvad teenuseid, tööd aadressil, kaupu, kinnisvara ja autosid ning juhivad oma riigikassat, raekoda ja vaidluste lahendamise keskust.
+1605|Kuidas leida tööd või kliente riigis {country}?
+1606|Saa kodanikuks, vali oma amet ja linn ning avalda, mida pakud. Ostjad otsivad turu, ameti ja linna järgi; sinu ettevõtte leht ja CV aitavad neil sind valida.
+1607|Kuidas minu raha on kaitstud?
+1608|Ostja maksab tagatiskontole. Raha jõuab müüjani, kui ostja kinnitab, pärast vabastamisaega või pärast vaidluste lahendamise keskuse otsust.
+1609|Kui palju see maksab?
+1610|Avaldamine on tasuta. Väike vahendustasu võetakse ainult lõpetatud müükidelt ja riigi maks, mille määrab selle valitud kuberner, läheb tema riigikassasse. Kõik määrad on avalikud läbipaistvuse lehel.
+1611|Kas see on päris raha?
+1612|Veel mitte: pilootprojekt kasutab test-USDC-d. Päris USDC lülitatakse sisse, kui Econarcal on piisavalt kodanikke, et see oleks mõttekas. Kui kohtute isiklikult, võite kokku leppida ka kohalikus valuutas maksmises väljaspool platvormi.
+1613|Kes juhib riiki {country} Econarcas?
+1614|Selle kodanikud: igal kuul valivad nad kuberneri ja neli nõukogu liiget ning hääletavad, kuidas riigikassat kulutada.
+1615|Küsimused Econarca kohta riigis {country}
+1616|Päris USDC: veel mitte
+1617|Täna on iga Econarca saldo test-USDC-s: sellel pole väärtust ja seda ei saa välja võtta. Siiski saad sellega avaldada, osta, müüa ja kasutada kõiki teenuseid. Kui kohtud ostja või müüjaga isiklikult, võite kokku leppida kohalikus valuutas maksmises väljaspool platvormi; Econarca seda raha ei käitle.
+1618|Päris USDC lülitatakse sisse, kui Econarcal on piisavalt kodanikke, et see oleks mõttekas. Siis saad väljamakseid oma rahakottidesse. Juba praegu saad siia salvestada oma USDC-aadressid, ka mitu, ja need igal ajal eemaldada. Econarca ei küsi kunagi sinu privaatvõtmeid ega taastamissõnu.
+1619|Lisa USDC-aadress
+1620|Võrk
+1621|Aadress
+1622|Nimi (valikuline)
+1623|Näiteks: telefoni rahakott
+1624|Salvesta aadress
+1625|Õiguslikud andmed
+1626|Ettevõtted ja registreeritud füüsilisest isikust ettevõtjad saavad näidata oma ametlikke andmeid. Need kontrollitakse kohe avalikust registrist: ANAF Rumeenias, VIES ELi käibemaksukohustuslase numbritele.
+1627|Kinnitanud
+1628|kuupäeval
+1629|Juriidiline nimi
+1630|Registrikood (CUI, registreerimisnumber)
+1631|Käibemaksukohustuslase number
+1632|Salvesta ja kontrolli
+1633|Kontrollitud ettevõte
+1634|Reg-kood
+1635|KMKR
+1636|kontrollimata
+1637|Avas kaasuse
+1638|Lisas tõendeid
+1639|Tagastas raha
+1640|Pakkus osalist tagastust
+1641|Pakkus parandust
+1642|Vastas ja ei nõustunud
+1643|Nõustus pakkumisega
+1644|Keeldus pakkumisest
+1645|Palus otsust
+1646|Hindajad valitud
+1647|Saadetud Econarca töötajatele
+1648|Hindajad otsustasid
+1649|Kaebas edasi
+1650|Töötajad otsustasid
+1651|Automaatne otsus
+1652|Kaasus suletud
+1653|Kaasus avatud
+1654|Ostja ja müüja vestlevad
+1655|Hindajad otsustavad
+1656|Edasikaebuse aeg
+1657|Suletud
+1658|Tagasta kogu raha
+1659|Ma ei nõustu: siin on minu seisukoht
+1660|Otsustavad Econarca töötajad
+1661|See kaasus on juba suletud.
+1662|Toimikusse saavad lisada ainult ostja ja müüja.
+1663|Sellele kaasusele saab vastata ainult müüja.
+1664|Kaasus on juba hindajate käes.
+1665|Paku osa hinnast: rohkem kui mitte midagi ja vähem kui kogu hind.
+1666|Ütle, mida parandad ja milleks.
+1667|Selgita oma seisukohta ühe-kahe lausega.
+1668|Müüja pakkumisele saab vastata ainult ostja.
+1669|Ükski pakkumine ei oota vastust.
+1670|Loe kõigepealt hindaja juhend ja märgi kast.
+1671|Otsust saavad paluda ainult ostja ja müüja.
+1672|Müüjal on enne otsuse palumist vastamiseks kolm päeva.
+1673|Vali üks otsustest.
+1674|Põhjenda ühe-kahe lausega.
+1675|See kaasus ei oota hindajaid.
+1676|Sa ei ole selle kaasuse hindaja või oled juba hääletanud.
+1677|Edasi kaevata saavad ainult ostja ja müüja.
+1678|Pole otsust, mida edasi kaevata.
+1679|Edasikaebus vajab uusi asjaolusid: selgita neid mõne lausega.
+1680|ANAF-i registris pole selle CUI-ga ettevõtet.
+1681|Mitteaktiivne maksumaksja ANAF-i registris.
+1682|Selle riigi käibemaksuregister ei vasta praegu. Proovi hiljem uuesti.
+1683|Registrit ei õnnestunud tabada. Proovi hiljem uuesti.
+1684|Selle riigi jaoks pole veel ühendatud tasuta avalikku registrit. Numbrid on näidatud nii, nagu need sisestasid.
+1685|Loo kõigepealt oma ettevõtte leht.
+1686|Sisesta registrikood või käibemaksukohustuslase number.
+1687|Vali aadressi võrk.
+1688|See ei paista olevat selle võrgu aadress. Kopeeri see uuesti oma rahakotirakendusest.
+1689|Kuni kümme aadressi. Eemalda kõigepealt üks.
+1690|See aadress on juba sinu loendis.
+1691|Seda aadressi pole sinu loendis.
+1692|Postitatud linnaväljakule.
+1693|Jagatud grupis.
+1694|Ei tarnitud
+1695|Ei vasta kirjeldusele
+1696|Töö pole lõpetatud
+1697|Halb kvaliteet
+1698|Midagi muud
+1699|Jaga raha pooleks
+1700|Mida müüja pakkus, nagu see oli kaasuse avamisel (kuulutus võib hiljem muutuda).
+1701|Seitse turgu: töö veebis, töö sinu aadressil, poed, kasutatud asjad, kohalik toit, kinnisvara ja autod.
+1702|Hindaja
+1703|Ostja ja müüja vaidlused lahendatakse kõigepealt vestlusega, seejärel kolme pika ja puhta ajalooga kvalifitseeritud hindaja poolt. Mitte kunagi loosiga.
+1704|Kui midagi on valesti, ava kaasus. Müüja võib raha tagastada või otsustavad kolm kvalifitseeritud hindajat.
+1705|Igale kaasusele kolm pika ja puhta ajalooga kvalifitseeritud hindajat. Mitte loosiga, mitte haldaja, mitte kuberner.
+1706|Vaidlustatud makse jääb tagatiskontole, kuni kaasus on otsustatud. Hindajatele veel ei maksta.
+1707|Kvalifitseeritud hindajad lahendavad ostja ja müüja vaidlusi tõendite põhjal.
+1708|Unustasid parooli?
+1709|Vaata oma e-posti.
+1710|Kui selle aadressiga on konto seotud, saatsime lingi uue parooli valimiseks. See kehtib ühe tunni.
+1711|Kui see ei jõua mõne minuti jooksul kohale, vaata rämpsposti kausta.
+1712|Sisesta oma konto e-posti aadress. Saadame sulle lingi uue parooli valimiseks.
+1713|Saada link
+1714|Vali uus parool
+1715|See link on aegunud või juba kasutatud. Telli uus.
+1716|Saada uus link
+1717|Kõigist teistest selle kontoga sisse logitud seadmetest logitakse välja.
+1718|Salvesta uus parool
+1719|Autentimiskood
+1720|6-kohaline kood sinu autentimisrakendusest
+1721|Viis vale koodi lukustavad selle sammu 15 minutiks. Kaotasid telefoni? Kirjuta aadressil support@econarca.com.
+1722|Kontakt ja veateated
+1723|Aitäh. Sinu sõnum on kätte saadud.
+1724|Number
+1725|Loeme iga teate läbi. Kui vajame rohkem infot, vastame sinu e-postile; vaata ka rämpsposti kausta.
+1726|Leidsid midagi, mis ei tööta või näeb vale välja? Kirjuta, mida tegid ja mis juhtus. Ekraanipildid aitavad väga.
+1727|Millega on tegemist?
+1728|Midagi ei tööta (viga)
+1729|Küsimus
+1730|Idee
+1731|Sinu e-post
+1732|Leht, kus see juhtus (valikuline)
+1733|Mis juhtus?
+1734|Ekraanipildid või fotod (kuni 4)
+1735|Neid näeb ainult meie meeskond. Peida enne saatmist paroolid ja privaatsed andmed.
+1736|kinnitatud
+1737|Kinnita oma e-post: saatsime lingi aadressile
+1738|Kui see pole kohale jõudnud, vaata rämpsposti kausta.
+1739|Saada uuesti
+1740|Autentimiskood (valikuline)
+1741|Sees
+1742|Sisselogimine küsib pärast parooli 6-kohalist koodi sinu autentimisrakendusest.
+1743|Lülita autentimisrakendus välja
+1744|Praegune 6-kohaline kood
+1745|Lülita välja
+1746|Teine samm kaitseb sinu kontot ka siis, kui keegi saab sinu parooli teada. Lisa see võti autentimisrakendusse (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) ja kinnita koodiga.
+1747|Võti
+1748|Ava autentimisrakenduses selles telefonis
+1749|Rakenduses kuvatav 6-kohaline kood
+1750|Hoia võtme koopiat turvalises kohas. Kui kaotad telefoni, kirjuta aadressil support@econarca.com ja me lähtestame selle pärast seda, kui oleme veendunud, et see oled sina.
+1751|Lülita sisse
+1752|Teata veast
+1753|Saatsime sel tunnil juba kolm e-kirja. Oota veidi ja vaata rämpsposti kausta.
+1754|Kinnita kõigepealt oma e-post. Saatsime sulle lingi; kui see pole kohale jõudnud, vaata rämpsposti kausta või saada see oma profiilist uuesti.
+1755|Liiga palju katseid. Oota tund aega ja proovi uuesti.
+1756|Autentimisrakendus on juba sees.
+1757|Autentimisrakendus on juba väljas.
+1758|Kirjelda mõne sõnaga, mis juhtus.
+1759|Saatsid täna palju teateid. Aitäh; loeme need läbi, enne kui tuleb juurde.
+1760|Logi uuesti sisse: koodisamm aegus 10 minutiga.
+1761|Sinu e-post on kinnitatud. Aitäh.
+1762|Saatsime e-kirja uuesti. Kui see ei jõua mõne minuti jooksul kohale, vaata rämpsposti kausta.
+1763|Sinu uus parool on salvestatud. Logi sisse selle abil.
+1764|Autentimisrakendus on sees. Sisselogimine küsib edaspidi koodi.
+1765|Autentimisrakendus on väljas.
+1766|Kirjuta Econarca meeskonnale või teata veast ekraanipiltidega.
+1767|Saatsime sulle e-kirja aadressi kinnitamiseks. Kui see ei jõua mõne minuti jooksul kohale, vaata rämpsposti kausta.
+1768|Kinnita oma e-post Econarca jaoks
+1769|Lähtesta oma Econarca parool
+1770|Kirjuta meile või teata veast ekraanipiltidega, et saaksime selle parandada.
+1771|Tere, {name}!
+1772|Kinnita oma e-posti aadress Econarca jaoks, avades selle lingi:
+1773|Link kehtib 48 tundi. Kui sa kontot ei loonud, ignoreeri seda e-kirja.
+1774|Keegi taotles sinu Econarca konto parooli lähtestamist. Uue parooli valimiseks ava see link:
+1775|Link kehtib ühe tunni ja seda saab kasutada ainult korra. Kui see ei olnud sina, ignoreeri seda e-kirja; sinu parool jääb samaks.
+1776|{country} Econarcas: kodanike pakutavad teenused, kohapealne töö, poed, kasutatud asjad ja kohalik toit.
+1777|{country} Econarcas: linn, mida ehitad tööd tehes.
+1778|Econarca, {country}: mida kodanikud ja ettevõtted postitavad.
+1779|{country} Econarcas: pakutavad teenused, töö ja kaubad.
+1780|{city}, {country}: kodanikud, ettevõtted ja kuulutused Econarcas.
+1781|Avalik raha, {country} Econarcas: kust see tuleb, kuidas kodanikud otsustavad selle kulutada ja kuhu see läks.
+1782|Kuidas Econarca lahendab vaidlusi ostjate ja müüjate vahel ning millised seadused kaitsevad mõlemat poolt.
+1784|online turuplats, teenused, vabakutseline töö, kohalik töö, ost ja müük, kasutatud asjad, kohalik toit, poed, majandusmäng, kodanikud, valimised
+1785|Teenused, töö ja kaubad: {country}
+1786|Sinu ettevõtte leht on valmis. Lisa, mida pakud: iga kuulutus ilmub siin ja on Googlest leitav.
+1787|Sinu ettevõtte leht on nüüd ühing. Kutsu inimesed, kellega koos töötad.
+1788|Ühing on suletud. Sinu ettevõtte leht jääb alles.
+1789|Näita ka turul, mitte ainult minu ettevõtte lehel
+1790|Mõlemal juhul on see sinu ettevõtte lehel ja Googlest leitav.
+1791|See on avaldatud sinu ettevõtte lehel
+1792|Meeskond
+1793|Midagi pole veel pakkumisel. Lisa oma esimene toode või teenus: see ilmub siia ja on Googlest leitav.
+1794|Töötad selle nime all koos teistega? Tee see leht ühinguks ja kutsu nad. Iga inimene saab ikka tasu oma kuulutuste eest.
+1795|Tee see ühinguks
+1796|Ühing on sinu ettevõtte leht koos meeskonnaga. Müümiseks pole seda vaja: sinu ettevõtte leht on piisav. Tee see ühinguks, kui töötad koos teistega ühe nime all.
+1797|Selle ettevõtte leht luuakse koos sellega.
+1798|Sinu leht selle jaoks, mida müüd või pakud, Googlest leitav. Lisa meeskond, et see ühinguks teha.
+1799|ainult sinu ettevõtte lehel
+1800|Blokeeri
+1801|Eemalda blokeering
+1802|Blokeeritud kodanikud
+1803|Sõnum kustutatud
+1804|Oled selle kodaniku blokeerinud. Ta ei saa sulle kirjutada.
+1805|Kedagi pole blokeeritud.
+1806|Blokeeritud. Ta ei saa sulle enam kirjutada.
+1807|Blokeering eemaldatud.
+1808|Sõnumit saab muuta ainult saatja.
+1809|See sõnum on kustutatud.
+1810|{name} valiti kuberneriks.
+1811|Valimised lõppesid häälteta. Ametikoht jääb samaks.
+1812|Ükski nõukogu kandidaat ei saanud hääli. Nõukogu jääb samaks.
+1813|Nõukogusse valitud: {names}.
+1814|{name} kandideerib kuberneriks.
+1815|{name} kandideerib nõukogusse.
+1816|{name} võttis ettepaneku vastu ja kandideerib kuberneriks.
+1817|Teistest riikidest ostetud kaupade tollimaks seati {duty}%. Ainult uued tellimused.
+1818|Maksud seati {services}% teenustele ja {goods}% kaupadele. Ainult uued tellimused.
+1819|Haldaja seadis maksud {services}% teenustele ja {goods}% kaupadele. Ainult uued tellimused.
+1820|{name} valiti linna {city} linnapeaks.
+1821|{name} kandideerib linna {city} linnapeaks.
+1822|Juhtum {case} suletud: raha tagastati ostjale.
+1823|Juhtum {case} suletud: müüjale maksti.
+1824|Juhtum {case} suletud: raha jagati ostja ja müüja vahel.
+1825|{name} valiti kuberneriks (näidisvalitsus).
+1826|{name} lahkus nõukogust.
+1827|Uus ettepanek eelarvevoorus {round}: „{title}”, {amount} USDC saajale {name}.
+1828|Eelarvevoor {round}: {amount} USDC jaotus määrati automaatselt toetuse järgi. Kodanikud hääletavad {days} päeva.
+1829|Eelarvevoor {round}: {amount} USDC jaotuse määrasid kuberner ja nõukogu. Kodanikud hääletavad {days} päeva.
+1830|Eelarvevoor {round} lõppes otsuseta: ühelgi ettepanekul polnud toetust. Uus voor on avatud.
+1831|Eelarvevoor {round}: edasi läheb {count} ettepanekut. Kuberner ja nõukogu määravad summad {amount} USDC piires.
+1832|Eelarvevoor {round} aegus: hääletas vähem kui {min} kodanikku. Raha jääb riigikassasse.
+1833|Eelarvevoor {round} lükati tagasi: {pct}% poolt. Raha jääb riigikassasse.
+1834|Eelarvevoor {round} võeti vastu {pct}% poolthäältega: riigikassast maksti {amount} USDC.
+1835|Kogu majandus
+1836|Hinnad ajas
+1837|Hinnaindeks: iga turu keskmine hind võrreldes selle esimese kauplemisnädalaga (= 100), viimased 12 nädalat.
+1838|Hindade muutuse näitamiseks pole veel piisavalt kauplemist.
+1839|Seda lehte pole olemas
+1840|Aadress võib olla valesti kirjutatud või on omanik lehe eemaldanud.
+1841|Meil läks midagi valesti
+1842|Midagi ei läinud kaduma ja raha ei liikunud. Mine tagasi ja proovi uuesti; kui saatsid fotot, proovi väiksemat.
+1843|Fail on liiga suur
+1844|Fotod võivad olla kuni 20 MB. Vali väiksem ja proovi uuesti.
+1845|Vorm aegus
+1846|Mine tagasi, laadi leht uuesti ja saada uuesti. Midagi ei muutunud.
+1847|Seda ei saa teha
+1848|Mine tagasi ja proovi uuesti.
+1849|Tagasi
+1850|Kui see kordub, kirjuta aadressile {email} ja ütle, mida sa tegid. Kood {code}.
+1851|Hindaja vahetati välja
+1852|Kasumit arvestatakse riigiti: sinu riigis teenitu jagatakse ainult selle kodanike vahel ja sulle loevad ainult kodanikud, kelle oled kutsunud oma riigis.
+1853|esitas sind nõukogusse.
+1854|Kodanikunumber või täisnimi
+1855|Ühelgi selle riigi kodanikul pole sellist nime ega numbrit.
+1985|Liiga palju päringuid
+1986|Oota minut ja proovi uuesti.
+1856|Valge raamat
+1857|Küsimused ja vastused
+1858|Kuidas Econarcat kasutada
+1859|Platvormi vahendustasu turgude kaupa
+1860|Viimati uuendatud
+1861|Küsimused, mida inimesed Econarca kohta küsivad: turvalisus, tasud, igakuine boonus, valimised, vaidlused, krüpteerimine ja päris USDC.
+1862|Samm-sammult: saa kodanikuks, müü, osta turvaliselt, ava ettevõtte leht, lahenda probleem, hääleta, kasuta riigikassat, kutsu inimesi ja kaitse oma kontot.
+1863|Mis on Econarca, milliseid probleeme see lahendab, kuidas toimivad selle majandus, kasumi jagamine ja valitsemine, selle turvalisus ning päris USDC plaan.
+1864|Mis on Econarca
+1865|Econarca on turg ja kodanike rahvus igas maailma riigis.
+1866|Inimesed pakuvad teenuseid, tööd kohapeal, poekaupu, kasutatud asju, kohalikku toitu, kodusid ja sõidukeid ning ostjad maksavad tagatiskonto kaudu.
+1867|Iga Econarca riiki juhivad selle enda kodanikud: igal kuul valivad nad kuberneri ja nõukogu, hääletavad riigikassa kasutamise üle ja lahendavad vaidlusi kvalifitseeritud hindajate kaudu.
+1868|Selle on loonud ja seda haldab Qubitpage. Katseperioodil on iga saldo test-USDC: miski ei maksa veel ega too päris raha.
+1869|Probleemid, millega inimesed täna silmitsi seisavad
+1870|Ausat tööd ja ausaid kliente on raske leida. Kohalikud meistrid, talunikud ja väikesed poed sõltuvad suurtest platvormidest, mis võtavad kõrgeid tasusid, peidavad reegleid ja võivad konto selgituseta sulgeda.
+1871|Teineteist mittetundvatel ostjatel ja müüjatel pole turvalist maksmise viisi: üks pool võtab alati riski saata esimesena raha või kaup.
+1872|Riikidevahelised maksed on aeglased ja kallid ning paljudel pole pangakontot ega kaarti, mis töötaks välismaal.
+1873|Võltsarvustused, võltskontod ja ebaselged vaidlused muudavad veebikaubanduse ebaturvaliseks.
+1874|Kodanikud näevad harva, kuidas avalikku raha kogutakse ja kulutatakse, ning neil on selles vähe sõnaõigust.
+1875|Mida Econarca lahendab
+1876|Tagatiskonto iga tellimuse jaoks: ostja raha ootab neutraalsel kontol ja jõuab müüjani alles siis, kui ostja kinnitab, kui vabastamisaeg möödub või pärast vaidluse otsust.
+1877|Madalad, avalikud tasud: väike vahendustasu võetakse ainult lõpetatud müükidelt ja iga turu määr näidatakse enne ostmist või müümist.
+1878|Üks valuuta kõigile: hinnad ja maksed USDC-s, digitaalses dollaris, et ehitaja Rumeenias ja klient Brasiilias saaksid kaubelda ilma valuutavahetuspunktideta.
+1879|Õiglased vaidlused: kõigepealt räägivad pooled omavahel; siis otsustavad pika ja puhta ajalooga hindajad; suure väärtusega juhtumid ja edasikaebused lähevad töötajatele. Mitte kunagi loosiga.
+1880|Läbipaistev avalik raha: iga riigi väike müügimaks läheb tema enda riigikassasse ja kodanikud otsustavad selle kasutamise avalikes eelarvevoorudes, mida igaüks saab pearaamatus jälgida.
+1881|Osa kasumist neile, kes seda ehitavad: 49% platvormi kasumist jagatakse igal kuul kodanikega, kes toovad päris kaubandust, riik riigi kaupa.
+1882|Kuidas majandus toimib
+1883|Iga makse kirjutatakse kaks korda kahekordsesse raamatupidamisse, nii et kõigi kontode summa klapib alati. Igaüks saab seda kontrollida lehel Läbipaistvus.
+1884|Kui tellimus lõpeb, saab müüja hinna, millest on maha arvatud platvormi vahendustasu ja riigi maks.
+1885|Platvormi vahendustasu maksab serverite, arenduse ja toe eest. See, mis jääb pärast kulusid, on kasum.
+1886|Arvestust peetakse riik riigi kaupa. 49% iga riigi kasumist jagatakse ainult selle riigi kodanike vahel; operaator jätab endale 51%.
+1887|Sinu osa sõltub vahendustasudest, mis tulevad sinu oma riigis toodud kodanikelt (nende esimesel 24 kuul), pluss 70% sinu enda müükide vahendustasudest, korrutatuna lojaalsusega, mis kasvab 24 kuu jooksul 1,0-lt 2,0-ni.
+1888|Keegi ei saa üle 5% riigi fondist, kui panustajaid on palju; mida laeni jõudnud kodanik ei saa, läheb teistele. Ainult registreerumine ei too midagi.
+1889|Kuidas riik ennast valitseb
+1890|Igal kuul valivad kodanikud kuberneri ja neljaliikmelise nõukogu. Igaüks võib kandideerida ja igaüks võib esitada teise kodaniku, kes ilmub nimekirja alles pärast nõustumist.
+1891|Hääli loetakse üks inimese kohta: samast võrgust registreeritud kontod loetakse koos üks kord.
+1892|Kuberner määrab riigi maksud kindlates piirides: teenused 1–5%, kaubad 0,5–2%, imporditollimaks 0–5%. Muudatused kehtivad ainult uutele tellimustele ja avaldatakse ametlikus väljaandes.
+1893|Riigikassa kulutatakse eelarvevoorudes: kodanikud pakuvad kasutusi, viis enim toetust saanut liiguvad edasi, kuberner ja nõukogu määravad summad ning kõik kodanikud hääletavad kogu jaotuse üle.
+1894|Riigikassa hääli kaalutakse maine järgi 1,0-st 3,0-ni, nii et võltskontod on väärtusetud ja keegi ei saa hääletada enda kasuks.
+1895|Turvalisus ja tehnoloogia
+1896|Econarca töötab oma pühendatud serveritel, Pythoni (FastAPI) ja PostgreSQL andmebaasiga veebiserveri Caddy taga.
+1897|Kõik ühendused kasutavad TLS 1.3 hübriidse kvantjärgse võtmevahetusega (X25519 koos ML-KEM-768-ga), nii et salvestatud liiklus jääb kaitstuks ka tulevaste kvantarvutite eest.
+1898|Serveritele pääseb ligi ainult Ed25519 võtmetega SSH kaudu, mis pakub esimesena kvantjärgset võtmevahetust; paroolidega neile sisse logida ei saa.
+1899|Paroolid salvestatakse scryptiga kõrge hinnaga ja mitte kunagi loetaval kujul. Sisselogimine lukustub pärast korduvaid valesid katseid ning sisse saab lülitada teise sammu autentimisrakendusega; administraatorid kasutavad seda.
+1900|Iga vorm on kaitstud võltsimise eest, üleslaaditud fotod kodeeritakse ümber ning ranged turvapäised takistavad saidi raami panemist või võõraste skriptide laadimist.
+1901|Avalikud tasumäärad, pearaamatu kontroll ja statistika on kõigile avatud.
+1902|Päris USDC: plaan
+1903|Päris USDC lülitatakse sisse, kui Econarcal on piisavalt kodanikke, et see oleks mõttekas. Seni on kõik testraha.
+1904|Siis on igal kodanikul Econarcas isiklik rahakott. Täidad selle, saates USDC-d oma rahakotist või börsilt mõnes toetatud võrgus.
+1905|Kulutad seda Econarcas nagu täna: hind läheb tagatiskontole ja jõuab müüjani, kui tellimus lõpeb.
+1906|Võid igal ajal välja võtta rahakotti salvestatud USDC aadressidele. Sealt võid selle alles jätta, saata kellele tahes või vahetada kohaliku raha vastu börsil või USDC-d aktsepteeriva kaardiga, kus see on lubatud.
+1907|Suured tagatissummad hoitakse plokiahelas kaks-kolmest-kontodel, isikukontroll järgib iga riigi seadust ja Econarca ei küsi kunagi sinu privaatvõtmeid ega taastesõnu.
+1908|Kas Econarca on turvaline?
+1909|Maksed ootavad tagatiskontol, kuni tellimus on valmis, iga saldot kontrollib kahekordne raamatupidamine, ühendused kasutavad kvantjärgset krüpteerimist ja vaidlusi otsustavad kvalifitseeritud hindajad või töötajad. Katseperioodil kasutatakse ainult test-USDC-d, nii et päris raha pole ohus.
+1910|Kas Econarca on tasuta?
+1911|Liitumine, avaldamine ja sirvimine on tasuta. Väike vahendustasu võetakse ainult lõpetatud müükidelt; iga turu määr on avalik.
+1912|Mis on USDC?
+1913|USDC on digitaalne dollar: üks USDC peaks olema väärt ühe USA dollari. Econarca kasutab seda, et eri riikide inimesed saaksid kaubelda ühes valuutas. Katseperioodil on kõik USDC testraha.
+1914|Kuidas Econarcas raha teenida?
+1915|Müü teenuseid, tööd, kaupu või asju, mida enam ei vaja; tööta ettevõttele Econarcas; võida riigikassa toetusi; ja saa igakuist panuseboonust, kui tood oma riiki päris kaubandust.
+1916|Kuidas igakuine boonus toimib?
+1917|Igal kuul jagatakse 49% platvormi kasumist sinu riigis selle kodanike vahel panuse järgi: sinu enda müükide vahendustasud loevad 70% ulatuses ja sinu riigis toodud kodanike vahendustasud loevad täielikult nende esimesel 24 kuul. Lojaalsus suurendab sinu osa kahe aastaga kuni kahekordseks.
+1918|Miks jagatakse kasumit riik riigi kaupa?
+1919|Et riigis teenitu jääks inimestele, kes selle lõid. Paljude liikmetega riik ei saa võtta väiksema riigi osa.
+1920|Milliseid tasusid ma maksan?
+1921|Ostja maksab märgitud hinna. Müüja saab selle, millest on maha arvatud turu platvormi vahendustasu ja riigi maks. Mõlemad summad on näidatud igal kuulutusel enne ostmist.
+1922|Kuidas on mu raha ostes kaitstud?
+1923|Sinu makse ootab tagatiskontol. Müüja saab selle, kui kinnitad kättesaamist, kui vabastamisaeg möödub kaebuseta või pärast vaidluse otsust.
+1924|Mis juhtub, kui tellimusega läheb midagi valesti?
+1925|Ava juhtum oma tellimusest. Müüjal on vastamiseks kolm päeva; kui te ei lepi kokku, otsustavad kolm kvalifitseeritud hindajat; uute faktidega võid kaevata töötajatele.
+1926|Kes juhib minu riiki Econarcas?
+1927|Selle kodanikud. Igal kuul valivad nad kuberneri ja neljaliikmelise nõukogu, kes määravad maksud kindlates piirides ja otsustavad riigikassa summad, mille üle kõik kodanikud seejärel hääletavad.
+1928|Kas võin esitada kellegi teise kuberneriks või nõukokku?
+1929|Jah. Esita Assambleel teine kodanik passinumbri või täisnime järgi. Ta ilmub nimekirja alles pärast nõustumist.
+1930|Kas võltskontod võivad võita valimisi või hääletusi?
+1931|Ei. Hääli loetakse üks inimese kohta, samast võrgust pärit kontod loetakse koos üks kord ning riigikassa hääletused nõuavad vähemalt 14 päeva vanust tõelise mainega kontot.
+1932|Kuidas turvalisemalt sisse logida?
+1933|Lülita oma kontol sisse teine samm: pärast parooli sisestad koodi autentimisrakendusest.
+1934|Kas Econarca kasutab kvantjärgset krüpteerimist?
+1935|Jah. Sait lepib kokku hübriidse võtmevahetuse X25519 koos ML-KEM-768-ga ning serverite SSH pakub esimesena kvantjärgset võtmevahetust.
+1936|Milline tehnoloogia Econarcat käitab?
+1937|Python koos FastAPI-ga, kahekordse raamatupidamisega PostgreSQL andmebaas ja veebiserver Caddy Ubuntu Linuxi serveritel.
+1938|Kas saan Econarcat kasutada oma keeles?
+1939|Jah. Econarca on saadaval 77 keeles ja avaneb sinu riigi keeles; saad seda muuta iga lehe allosas.
+1940|Kas saan kaubelda teiste riikide inimestega?
+1941|Jah. Teenuseid saab osta kõikjalt. Teisest riigist pärit kaupadele võib kehtida ostja riigi määratud imporditollimaks, mis näidatakse enne maksmist.
+1942|Kuidas päris USDC toimima hakkab?
+1944|Kuidas saan päris USDC-d kulutada väljaspool Econarcat?
+1945|Võta see välja oma rahakotti, seejärel saada kellele tahes, jäta alles või vaheta kohaliku raha vastu börsil või USDC-d aktsepteeriva kaardiga, kus seadus lubab.
+1946|Kas Econarca küsib kunagi mu privaatvõtmeid?
+1947|Mitte kunagi. Econarca ei küsi kunagi sinu privaatvõtmeid ega taastesõnu.
+1948|Kes on Econarca taga?
+1949|Econarca on loonud ja seda haldab Qubitpage. Kontakt: support@econarca.com.
+70|Saa kodanikuks
+1950|Vajuta Saa kodanikuks.
+1951|Sisesta nimi, e-post ja parool ning vali oma riik ja linn, alev või küla.
+1952|Võta Rahakotist oma tasuta test-USDC.
+1953|Müü teenust või toodet
+1954|Ava Müü.
+1955|Vali turg, kirjuta selge pealkiri ja kirjeldus, lisa fotod ja määra hind.
+1956|Avalda. Sinu kuulutus ilmub sinu riigi turule ja sinu ettevõtte lehele.
+1957|Osta turvaliselt
+1958|Leia vajalik Turult või Ettevõtete kataloogist.
+1959|Loe kuulutusel näidatud tasusid ja vajuta Osta.
+1960|Sinu raha ootab tagatiskontol. Kinnita, kui oled saanud selle, mille eest maksid.
+1961|Ava ettevõtte leht
+1962|Ava Minu ettevõtte leht ja lisa oma amet, linn, teenused ja fotod.
+1963|Lisa ettevõtte registrikood, et see kontrollitaks ja näidataks kinnitatud ettevõttena.
+1964|Kutsu oma meeskond, et sellest saaks ettevõte.
+1965|Lahenda probleem
+1966|Ava tellimus ja vali Ava juhtum.
+1967|Kirjuta, milles kokku lepiti ja mis läks valesti, ning lisa fotod.
+1968|Oota müüja vastust; kui sa ei nõustu, palu otsust.
+1969|Hääleta ja kandideeri
+1970|Ava oma riigi Assamblee.
+1971|Hääleta ühe kuberneri ja ühe nõukogu liikme poolt; häält saad muuta, kuni valimised suletakse.
+1972|Kandideeri ise või esita teine kodanik passinumbri või nime järgi.
+1973|Osale riigikassas
+1974|Ava Riigikassa.
+1975|Paku kasutust: toetus ettevõttele, avalikud tööd, koolitus või auhinnad, koos saaja ja summaga.
+1976|Toeta meeldivaid ettepanekuid ja hääleta lõpliku jaotuse üle.
+1977|Kutsu inimesi ja teeni boonust
+1978|Ava Kutsu ja kopeeri oma link.
+1979|Jaga seda oma riigi inimestega, kes müüvad päris asju.
+1980|Igal kuul saad oma osa oma riigi 49% fondist, mis on näha Rahakotis.
+1981|Kaitse oma kontot
+1982|Ava konto seaded.
+1983|Lülita sisse teine samm ja skanni kood autentimisrakendusega.
+1984|Sellest ajast küsib sisselogimine pärast parooli kuuekohalist koodi.
+1943|Päris USDC lülitatakse sisse, kui Econarcal on piisavalt kodanikke, et see oleks mõttekas. Siis täidad oma Econarca rahakoti oma USDC rahakotist või börsilt, maksad tagatiskonto kaudu nagu täna ja võtad välja salvestatud aadressidele, millal soovid.
+1987|Mall lisab kuulutuse vormi sinu enda väljad, näiteks telefonide tehnilised andmed või autode andmed. Selle CSV-s on iga välja jaoks veerg, nii et saad täita palju tooteid tabelis ja need importida.
+1988|Konto
+1989|Lisa päris USDC-d
+1990|Kokku lisatud
+1991|AliExpress ja Alibaba: tootenimekirja eksport müüjakeskusest.
+1992|Kõik päris USDC tehingud Econarcas
+1993|Näita uusi tooteid ka põhivoos (päevase limiidi piires)
+1994|Amazon: Laoseis, Laoseisu aruanded, aruanne Kõik kuulutused või laoseisu fail.
+1995|Summa
+1996|Mis tahes seisukord
+1997|Mis tahes tabel, kus on pealkirja ja hinna veerg.
+1998|Rakenda
+1999|Tagasi
+2000|Plokiahel
+2001|CarphaCom poed: Tooted, Ekspordi CSV-ks ja laadi see siia üles.
+2002|Muuda protsendi võrra, näiteks 10 või -15
+2003|Muuda põhikategooriat
+2004|Muuda hinda % võrra
+2005|Kontrolli veerge
+2006|Vali
+2007|Vali, mitu tahad lisada. Täidad samal lehel vormi vormi järel: fotod, pealkiri, kirjeldus, hind ja kus see näha on. Salvesta ja järgmine avaneb sama turu, kategooria ja kohaga.
+2008|Valin hiljem
+2009|Vali tegevus
+2010|Kood
+2011|Värv / suurus
+2012|Värvid (komadega eraldatud)
+2013|Seisukord
+2014|Loo mitu
+2015|Loo mitu kuulutust
+2016|Kustutada see mall?
+2017|Kustutada {n} kuulutust jäädavalt?
+2018|Üksikasjad
+2019|Laadi alla selle CSV
+2020|Laadi alla näidis-CSV
+2021|Varasemad impordid
+2022|Econarca aadress
+2023|Econarca sobitas sinu veerud oma väljadega. Muuda valed ära; kohustuslikud on ainult pealkiri ja hind.
+2024|Muuda ükshaaval
+2025|Muuda malli
+2026|Iga päris USDC ülekanne Econarca ja plokiahela vahel koos lingiga, et seda avalikus uurijas kontrollida.
+2027|Malli näide
+2028|Ekspordi CSV-ks
+2029|Väljad, üks reale
+2030|Fail
+2031|Fail (CSV, TSV, Excel .xlsx, JSON või XML, kuni 5000 toodet)
+2032|Lõpeta
+2033|Saatja
+2034|Ka Google Merchanti tootevood (XML) töötavad.
+2035|Kas need on juba tabelis?
+2036|Kõrgeim hind
+2037|Mitu kuulutust
+2038|Kasutan vaikimisi
+2039|Impordi failist
+2040|Impordi kuulutusi
+2041|Impordi kuulutusi failist
+2042|Impordi {n} toodet
+2043|Sama faili uuesti importimine uuendab sama koodiga toodete hinda, laoseisu ja teksti koopiate tegemise asemel.
+2044|Kuulutuste mallid
+2045|Laadi rohkem
+2046|Nende toodete põhikategooria (otsingu ja põhivoo jaoks)
+2047|Põhivoog täna: kasutatud {n}/{max}. Limiiti ületavad kuulutused jäävad sinu poodi ja otsingusse.
+2048|Minu USDC aadressid
+2049|Minu plokiahela ülekanded
+2050|Minu poe kategooriad
+2051|Nimi
+2052|Uus
+2053|Uus kategooria
+2054|Uus hind USDC-s
+2055|Uus mall
+2056|Ülekandeid veel pole.
+2057|Midagi ei leitud. Proovi teisi sõnu või muud kategooriat.
+2058|Vanimad
+2059|Ainult USDC selles võrgus. Muud mündid või võrgud lähevad kaduma. Plokiahela ülekandeid ei saa tagasi võtta.
+2060|Ainult minu poes
+2061|Ainult minu omad
+2062|Aktiivsed
+2063|Lehed
+2064|Sisse makstud
+2065|Telefonid
+2066|Pildid
+2067|Faili pildid laaditakse taustal alla; need ilmuvad kuulutustele mõne minuti jooksul.
+2068|PrestaShop ja OpenCart: kataloogi eksport CSV-ks.
+2069|Eelvaade
+2070|Eelmine
+2071|Faili hinnad on valuutas {c}. Mitu USDC-d on 1 {c}?
+2072|Toote andmed: kood, laoseis, seisukord, värvid, suurused
+2073|Tooted on alati näha sinu poes ja otsingus. Faili kategooriad muutuvad sinu poe kategooriateks.
+2074|Pane poe kategooriasse
+2075|Kiirmuutmine
+2076|Loe faili
+2077|Päris USDC
+2078|Päris USDC pole veel sisse lülitatud. Praegu on kõik Econarcas test-USDC; see leht täitub, kui päris USDC algab.
+2079|Lahenduskeskuse reeglid
+2080|Rida
+2081|Read
+2082|Vahele jäetud read
+2083|Read, mis jäetakse vahele
+2084|Salvesta ja lõpeta
+2085|Salvesta ja järgmine
+2086|Salvesta esmalt allpool üks oma USDC aadressidest.
+2087|Salvesta mall
+2088|Otsi nime või koodi järgi
+2089|Vaata minu kuulutusi
+2090|Vali
+2091|Vali kõik sellel lehel
+2092|Müü päris USDC eest
+2093|Saada USDC {net} võrgus sellele aadressile ühelt allpool salvestatud aadressidest. See lisatakse saldole pärast mõnda kinnitust.
+2094|Määra hind
+2095|Määra laoseis
+2096|Poe kategooria
+2097|Poe kategooria nimi (tühi = puudub)
+2098|Shopify: Products, Export.
+2099|Näita põhivoos
+2100|Suurused (komadega eraldatud)
+2101|Vahele jäetud
+2102|Läbi müüdud
+2103|Algus
+2104|Laoseis
+2105|Laoseis (tühi = ei loeta)
+2106|Peatu siin
+2107|Tugi
+2108|Mall (valikuline)
+2109|Mallid ja kategooriad
+2110|Mallid ja poe kategooriad
+2111|Test-USDC
+2112|Econarca aadressi saldo uurijas peab alati katma kõigi kodanike päris USDC; pearaamatu kontroll lehel Läbipaistvus näitab raamatupidamise sisemust.
+2113|Pitser joonistatakse uuesti iga kord, kui kodanik liitub.
+2114|See import tühistati.
+2115|Märgi esmalt vähemalt üks kuulutus.
+2116|Minu aadressile
+2117|Ülekanded
+2118|Lülita esmalt oma kontol sisse teine samm (autentimiskood).
+2119|USDC uurija
+2120|Uuenda eelvaadet
+2121|Uuendatud
+2122|Laadi üles tootefail oma teisest poest või ise täidetud tabel. Econarca tunneb veerud ise ära; sina kontrollid neid ja näed eelvaadet enne, kui midagi avaldatakse.
+2123|Kasuta kõiki {n} tulemust
+2124|Kasuta üht minu mallidest
+2125|Mis
+2126|Millal
+2127|Millal (UTC)
+2128|Kust fail võib tulla
+2129|Värvide või suuruste korral valib ostja enne maksmist ühe. Laoseisu korral näitab kuulutus nulli juures Läbi müüdud.
+2130|Kokku välja võetud
+2131|WooCommerce: Tooted, Ekspordi (CSV).
+2132|Kirjuta igale reale välja nimi. Loendi jaoks lisa koolon ja komadega eraldatud valikud, numbrite jaoks (number) ja lõppu *, kui see on kohustuslik. Näide: Värv: Must, Valge *
+2133|Sinu kood (SKU)
+2134|Sinu riik arvatakse internetiaadressi järgi, et sait avaneks sinu keeles; mõlemat saad igal ajal muuta.
+2135|Sinu enda kategooriad, mis on näha poe lehel. Econarca põhikategooriad jäävad otsingu ja põhivoo jaoks samaks.
+2136|eBay: Seller Hub, Aruanded, Allalaadimised, aktiivsed kuulutused (CSV) või File Exchange fail.
+2137|välja
+2138|kuulutust
+2139|looja
+2140|pole failis
+2141|pole veel määratud
+2142|leht {p}/{n}
+2143|ettepaneku tegi
+2144|päris
+2145|päris USDC
+2146|voor
+2147|töötajad
+2148|laoseis
+2149|test-USDC
+2150|jah
+2151|{a} uut kuulutust, {b} uuendatud, {c} vahele jäetud.
+2152|{a} toodet on valmis, {b} rida jäetakse vahele.
+2153|{n} kuulutust
+2154|{n} rida
+2155|Turundus ja sotsiaalmeedia
+2156|Õigus ja paberimajandus
+2157|Muusika ja heli
+2158|Haldus ja klienditugi
+2159|Kolimine ja transport
+2160|Seadmete ja telefonide remont
+2161|Juuksed ja ilu
+2162|Hooldus ja lapsehoid
+2163|Üritused ja toitlustus
+2164|Arvutiabi
+2165|Autoremont
+2166|Telefonid ja tarvikud
+2167|Arvutid ja tahvelarvutid
+2168|Kodumasinad
+2169|Aed ja tee-ise
+2170|Tööriistad
+2171|Beebid ja lapsed
+2172|Mänguasjad ja mängud
+2173|Jalanõud ja kotid
+2174|Raamatud, filmid ja muusika
+2175|Kontor ja kool
+2176|Autoosad ja tarvikud
+2177|Kunst ja kogumisesemed
+2178|Tööstus ja äri
+2179|Peod ja kingitused
+2180|Kodu ja aed
+2181|Joogid
+2182|Liha ja kala
+2183|Kohalik käsitöö
+2184|Uus, muu (avatud pakend)
+2185|Taastatud
+2186|Kasutatud
+2187|Varuosadeks või katki
+2188|Sinu osa
+2189|Kõik, mis loeb sinu osa jaoks panustajate fondist, ja kõik, mis ei loe, kuupäevadega. Väljamaksed lähevad sinu Econarca saldole.
+2190|Kuidas sinu osa arvutatakse
+2191|Sinu enda müügid: kui ostja raha vabastatakse sulle, jätab Econarca endale oma vahendustasu. 70% sellest tasust loetakse sulle punktideks.
+2192|Sinu kutsutud inimesed: kui sinu kutsutud kodanik, kes elab sinu riigis, müüb midagi, loetakse kogu vahendustasu sulle punktideks selle kodaniku esimese 24 kuu jooksul.
+2193|Lojaalsus: sinu punkte korrutatakse esimesel kodanikukuul 1,0-ga ja see kasvab ühtlaselt 24 kuuga 2,0-ni.
+2194|Riigi fond: igal kuul jagatakse {p}% sinu riigis teenitud kasumist selle kodanike vahel nende punktide järgi. Kui panustajaid on 20 või rohkem, ei saa keegi üle 5% fondist.
+2195|Millal: müük loeb selles kuus, kui raha vabastati müüjale. See kuu makstakse välja {d} päeva pärast selle lõppu, kui Econarca on selle üle vaadanud. Tagastatud või tühistatud müügid ei loe kunagi ja müük, mis on veel hoiul või vaidluses, loeb alles siis, kui raha vabastatakse.
+2196|Näide algusest lõpuni
+2197|Märtsis müüd toote 200 USDC eest. Poodides on vahendustasu {r}%, nii et Econarca jätab endale {f} USDC: saad {p} punkti (70%).
+2198|Ana, kelle sa kutsusid, müüb märtsis 500 USDC eest. Econarca jätab endale {f} USDC: saad {f} punkti (100%, see on tema 3. kuu).
+2199|Oled olnud kodanik 12 kuud, nii et lojaalsus on 1,5: ({a} + {b}) x 1,5 = {c} punkti.
+2200|Sinu riigi kõigil kodanikel on märtsis kokku {t} punkti ja riigi märtsi fond on 1000 USDC. Sinu osa: {c} / {t} = 1%, ehk 10,00 USDC.
+2201|Märts lõpeb 31. märtsil; pärast {d}-päevast ootamist saab kuu välja maksta alates 30. aprillist. Kui Econarca on selle üle vaadanud, jõuab sinu saldole 10,00 USDC. Kui Ana ostjale oleks raha tagastatud, ei loeks tema müük ja saaksid vähem.
+2202|Econarca kontrollib iga väljamakset enne selle tegemist ja võib väljamakse kinni pidada, näiteks kui näeb võltsmüüke omavahel seotud kontode vahel. Pelgalt registreerumise eest ei maksta midagi.
+2203|Kuu kaupa
+2204|Kuu
+2205|Sinu müügid: vahendustasu
+2206|Kutsutud kodanikud: vahendustasu
+2207|Lojaalsus
+2208|Punktid
+2209|Väljamakse
+2210|sel kuul mitte midagi
+2211|kontrollimisel
+2212|alates
+2213|Punkte veel pole. Need algavad sinu esimesest vabastatud müügist või sinu kutsutud kodaniku esimesest müügist.
+2214|Müügid, mis loevad sinu jaoks
+2215|Müük
+2216|Vahendustasu
+2217|Olek
+2218|Loeb kuus
+2219|sina
+2220|test
+2221|vaidluses
+2222|väljamakse alates
+2223|ei loe
+2224|kui raha vabastatakse
+2225|Veel mitte midagi.
+2226|Liitus
+2227|Loeb sinu jaoks kuni
+2228|Lõpetatud müügid
+2229|Vahendustasu neilt
+2230|elab teises riigis: ei loe
+2231|Saadud väljamaksed
+2232|Makstud
+2233|Võrgutasud ja Econarca vahendustasud
+2234|On kaks erinevat kulu ja neid ei segata kunagi.
+2235|Econarca vahendustasu
+2236|Protsent igast müügist, mille Econarca jätab endale, kui raha vabastatakse müüjale. Määrad on avalikud lehel Läbipaistvus. Osa vahendustasude kasumist jagatakse panustavate kodanikega.
+2237|Võrgutasu
+2238|USDC on plokiahelas. Iga ülekanne plokiahelas maksab väikese tasu, mis makstakse võrgule (mitte Econarcale). Econarca kasutatavas võrgus on see tavaliselt murdosa sendist; Econarca näitab tasu enne, kui kinnitad.
+2239|Mis juhtub
+2240|Plokiahelas?
+2241|Võrgutasu
+2242|Lisad USDC-d oma rahakotist või börsilt oma Econarca aadressile
+2243|Sinu rahakott või börs maksab ülekande sinu aadressile. Teisaldamine Econarca hoiurahakotti maksab teise väikese tasu, mis arvatakse saadud summast maha.
+2244|Ostad midagi: raha läheb hoiule
+2245|ei
+2246|puudub: USDC on juba Econarca hoiurahakotis; muutuvad ainult kanded
+2247|Raha vabastatakse müüjale
+2248|puudub
+2249|Ostjale tagastatakse raha
+2250|Saad oma osa panustajate fondist
+2251|puudub: see jõuab sinu Econarca saldole
+2252|Saadad USDC-d välja: oma rahakotti, teisele inimesele või börsile
+2253|maksad sina, näidatakse enne kinnitamist ja lisatakse summale
+2254|Econarca hoiab iga kodaniku USDC-d oma hoiurahakotis, seega ostud, müügid, tagastused ja väljamaksed Econarcas ei liiguta plokiahelas münte ega maksa võrgutasu. Plokiahelat kasutatakse ainult siis, kui USDC tuleb sisse või läheb välja. Iga selline ülekanne on näha avalikus uurijas.
+2255|Võta USDC vastu
+2256|Sinu isiklik USDC aadress. Saada sinna USDC-d mis tahes rahakotist või börsilt, ainult võrgus {net}.
+2257|Võrgutasu: võrk võtab saatjalt tasu ülekande eest sellele aadressile. Seejärel teisaldab Econarca USDC oma hoiurahakotti, mis maksab praegu umbes {f} USDC; see arvatakse saadud summast maha. Econarca ei jäta sellest midagi endale.
+2258|Hangi oma USDC aadress, et võtta raha vastu mis tahes rahakotist või börsilt.
+2259|Loo minu USDC aadress
+2260|Saada USDC
+2261|Aadressile: sinu oma rahakott, teise inimese rahakott või börs
+2262|Võrgutasu praegu: {f} USDC, lisatakse summale ja makstakse võrgule, mitte Econarcale.
+2263|Kokku sinu saldolt maha
+2264|võrgutasu
+2265|Pelgalt registreerumise eest ei maksta midagi.
+2266|Sinu osa: kuidas see arvutatakse, näitega
+2267|Võrgutasud
+2268|Sinu isiklik USDC aadress on valmis.
+2269|Isiklikud aadressid pole veel valmis. Proovi hiljem uuesti.
+2270|See on aadress Econarca sees. Kodanikule maksmiseks kasuta Econarcat ennast: see ei maksa võrgutasu.
+2271|Aadress peab olema 0x ja sellele järgnevad 40 tähte ja numbrit.
+2272|Teisaldatud hoiurahakotti
+2273|Teisaldamise eest makstud võrgutasu
+2274|Sinu saldo peab katma summa ja võrgutasu.
+2275|Müügikirju ei soovi.
+2276|Soovimatud pakkumised veebiteenuste, SEO, turunduse ja muu sellise kohta lähevad automaatselt musta nimekirja ja neist teatatakse saatja e-postiteenuse pakkujale kui rämpspostist.
+2277|Econarca ehitab ja haldab neid teenuseid ise. Kui tahad oma SEO- või turundusoskusi tõestada, saa kodanikuks ja too siia päris inimesi, kes siin kauplevad: teenid nende tehingutelt vahendustasu, ja ainult nii makstakse Econarcas teenuste eest.
+2278|Econarca on uuendus, mida saad aidata ehitada parema elu nimel, või võid lihtsalt edasi minna.
+2279|Sõnumeid ja teateid saavad saata ainult Econarca kontoga kodanikud. Logi esmalt sisse või saa kodanikuks.
+2280|Rämpspostikontroll: kirjuta liitmise tulemus
+2281|Sõnum näib automaatne ja seda ei saadetud.
+2282|Kontroll aegus. Lahenda uus liitmine ja saada uuesti.
+2283|Vorm saadeti liiga kiiresti. Oota veidi ja saada uuesti.
+2284|Tulemus pole õige. Proovi uut liitmist.
+2285|Ainult päris inimesed.
+2286|Iga konto kuulub päris inimesele või ettevõttele, kellel on päris identiteet. Meie süsteemide rämpspostitamiseks loodud kontod kustutatakse, keelatakse eluaegselt ja neist teatatakse ametivõimudele.
+2287|Kuni sa pole oma isikut isikutunnistuse või ettevõtte dokumentidega kinnitanud, saad ühistel lehtedel, näiteks voos, postitada vaid kord kahe päeva jooksul.
+2288|Registreerun oma päris identiteediga ja nõustun nende reeglitega.
+2289|Kinnita, et registreerud oma päris identiteediga ja nõustud rämpspostivastaste reeglitega.
+2290|Rämpskirjad veebiteenuste, SEO või turunduse kohta lähevad musta nimekirja ja neist teatatakse automaatselt. Tahad oma oskusi tõestada? Saa kodanikuks, too kauplevaid päris inimesi ja teeni vahendustasu.
+2291|Teadaanded
+2292|Ahela ID
+2293|Econarca saadab ainult võrgus {net}. Kontrolli, et rahakott või börs, kuhu saadad, võtab USDC-d vastu võrgus {net}; muidu võib raha kaduma minna.
+2294|Vastuvõttev aadress võtab USDC-d vastu võrgus {net}.
+2295|Kinnita, et vastuvõttev aadress võtab USDC-d selles võrgus vastu.
+2296|Mängusisene toll ja päris toll on kaks eri asja.
+2297|Econarca impordi- ja ekspordimaksud on osa mängust: iga riigi kodanike valitud kuberner määrab määra ja raha läheb selle riigi riigikassasse, mida jagatakse kodanike vahel kõigi heaks.
+2298|Päris tollimaksud, käibemaks ja reeglid päris riikide vahel saadetavatele füüsilistele kaupadele on eraldi. Need määravad päris riigid väljaspool Econarcat ning ostja ja müüja peavad neid järgima. Econarca neid ei kogu ja mängusisene toll neid ei asenda.
+2299|Imporditoll on ostja riigi mängusisene toll. Päris tollimaksud ja maksud füüsiliste kaupade saatmisel on eraldi ja järgivad päris riikide reegleid.
+2300|Rohkem
+2301|See on mängusisene toll; see läheb sinu riigi riigikassasse. Füüsiliste kaupade päris tolli määravad päris riigid, mitte meie.
+2302|mängus, riigikassasse; päris toll on eraldi
+2303|Vahetuskursid
+2304|Kui palju on 1 USDC päris valuutades. USDC on digitaalne dollar: 1 USDC saab vahetada 1 USA dollari vastu. Kursid muutuvad iga päev; sinu pank või börs võib anda veidi teistsuguse kursi.
+2305|Valuuta
+2306|sinu riik
+2307|Kui palju on 1 USDC eurodes, dollarites, jeenides ja kõigis teistes valuutades, uuendatakse iga päev.
+2308|Kinnita oma isik
+2309|Econarca on päris inimestele ja päris ettevõtetele. Kinnitatud kodanikud postitavad vabalt; seni saad ühistel lehtedel, näiteks voos ja väljakul, postitada kord kahe päeva jooksul.
+2310|Sinu isik on kinnitatud.
+2311|Sinu dokumendid ootavad kontrolli.
+2312|Saad e-kirja, kui need on kontrollitud.
+2313|Sinu viimaseid dokumente ei aktsepteeritud.
+2314|Kinnitan
+2315|iseennast, isikut tõendava dokumendiga
+2316|oma ettevõtet, selle registreerimisdokumentidega
+2317|Täielik ametlik nimi, või ettevõtte registreeritud nimi
+2318|Dokument
+2319|Isikutunnistus
+2320|Juhiluba
+2321|Äriregistri väljavõte
+2322|Ettevõtte registrikood (ainult ettevõtted)
+2323|Fotod dokumendist: esikülg, tagakülg ja foto, kus hoiad seda käes (kuni 3)
+2324|Neid fotosid näeb ainult Econarca kontrollimeeskond. Need kustutatakse 30 päeva pärast otsust; alles jääb ainult tulemus.
+2325|Saada kontrolli
+2326|Kinnitatud isik
+2327|Aitäh. Sinu dokumendid ootavad kontrolli; saad sõnumi, kui need on kontrollitud.
+2328|Kuni sinu isik pole kinnitatud, saad siin postitada kord kahe päeva jooksul. Kinnita oma isik, et rohkem postitada.
+2329|Sinu isik on juba kinnitatud.
+2330|Sinu dokumendid ootavad juba kontrolli.
+2331|Kirjuta oma täielik ametlik nimi, või ettevõtte registreeritud nimi.
+2332|Kirjuta ettevõtte registrikood.
+2333|Lisa foto dokumendist.
+2334|Väljamaksed sinu kontolt on peatatud, kuni Econarca seda kontrollib. Kirjuta toele, kui vajad abi.
+2335|Väljavõetav: {a} USDC. Hiljutistest müükidest kinni peetud: {h} USDC, vabaneb {d}.
+2336|Müügist saadud raha saab välja võtta {n} päeva pärast seda, kui ostja raha on sulle vabastatud. Uued müüjad ootavad 14 päeva; pärast 90 päeva ja 10 lõpetatud müüki ilma kaotatud vaidluseta on ooteaeg 7 päeva. See kaitseb ostjaid ja ausaid müüjaid pettuste eest.
+2337|Osa sinu saldost pärineb hiljutistest müükidest ja on veel kinni peetud. Saad selle välja võtta, kui kinnipidamine lõpeb; kuupäev on sinu rahakotis.
+2338|Makstud, ootab müüjat
+2339|Tellimust valmistatakse ette
+2340|Saadetud
+2341|Kätte toimetatud
+2342|Kätte saadud
+2343|Olek kulleri juures
+2344|Valmistan tellimust ette
+2345|Pakkide puhul sisesta kulleri või posti jälgimisnumber. Econarca jälgib pakki ja märgib tellimuse kätte toimetatuks, kui kuller seda teeb.
+2346|Üle antud isiklikult, ilma kullerita
+2347|Märgi saadetuks
+2348|Seda tellimust ei saa praegu muuta.
+2349|Sisesta kulleri või posti jälgimisnumber või vali isiklik üleandmine.
+2350|Ostja näeb, et valmistad tellimust ette.
+2351|Märgitud saadetuks. Ostja saab pakki jälgida.
+2352|Arve
+2353|Arved
+2354|Kui ettevõte müüb Econarcas, koostatakse müügi lõppemisel automaatselt arve mõlema poole andmete ja summaga USDC-s ning kummagi poole kohalikus valuutas sel hetkel. Müüja ja ostja leiavad selle siit ning saavad selle printida või PDF-ina salvestada.
+2355|Sinu arveandmed
+2356|Registri- või KMKR-number (valikuline)
+2357|Kui jätad tühjaks, kasutab Econarca sinu kinnitatud isikut, poelehe ettevõtteandmeid ning sinu linna ja riiki.
+2358|Kuupäev
+2359|Test
+2360|Arveid veel pole. Need ilmuvad, kui ettevõtte müük lõpeb.
+2361|Oma müükide kohta arvete koostamiseks ava poeleht.
+2362|Poeleht
+2363|Prindi või salvesta PDF-ina
+2364|Test-USDC: päris raha ei makstud. See ei ole maksudokument.
+2365|Registri- või KMKR-number
+2366|Isik kinnitatud Econarcas
+2367|Kogus
+2368|Väärtus kohalikus valuutas müügi hetkel
+2369|USDC on digitaalne dollar (1 USDC = 1 USA dollar). Kursid salvestatud {at}, allikas: {src}. Maksuamet võib nõuda oma ametlikku kurssi (näiteks keskpanga tolle päeva kurssi).
+2370|Econarca koostas automaatselt andmetest, mille müüja ja ostja oma profiilides andsid. Müüja vastutab oma riigi arveldus- ja maksureeglite, näiteks riiklike e-arve süsteemide järgimise eest.
+2371|Mängusisene imporditoll (riigi riigikassa Econarcas, mitte päris maks)
+2372|Salvestatud. Uued arved kasutavad neid andmeid.
+2373|Summa ei saa olla suurem, kui ettepanek küsis.
+2374|Summad kokku ületavad vooru eelarve.
+2375|Postitus muudetud.
+2376|Kommentaar muudetud.
+2377|Teade muudetud.
+2378|Seda teadet saab muuta ainult autor.

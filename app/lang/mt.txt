@@ -1,0 +1,2378 @@
+0|Swieq
+1|Kartiera
+2|Ordnijiet
+3|Nazzjonijiet
+4|Trasparenza
+5|Idħol
+6|Irreġistra
+7|Oħroġ
+8|Il-profil tiegħi
+9|Biegħ
+10|Pilota: USDC tat-test biss. M'hemmx flus veri involuti.
+11|Servizzi mill-bogħod
+12|Xogħol fuq il-post
+13|Ħwienet
+14|Oġġetti użati
+15|Lokali
+16|L-aħħar riklami
+17|Għad m'hemm xejn hawn.
+18|Email
+19|Password
+20|Isem li jidher
+21|Nazzjon
+22|Oħloq kont
+23|Bilanċ
+24|Ikseb 1,000 USDC tat-test
+25|Storja
+26|Riklam ġdid
+27|Suq
+28|Titlu
+29|Deskrizzjoni
+30|Prezz (USDC)
+31|Ippubblika
+32|Ixtri issa
+33|Bejjiegħ
+34|Prezz
+35|Tariffa tal-pjattaforma
+36|Taxxa tan-nazzjon
+37|Il-bejjiegħ jirċievi
+38|Xerrej
+39|Status
+40|Immarka bħala kkunsinnat
+41|Ikkonferma li wasal
+42|Irrimborsa lix-xerrej
+43|Kurrier
+44|Numru tat-traċċar
+45|Ċittadini
+46|Teżor
+47|Produzzjoni
+48|Taxxa fuq is-servizzi
+49|Taxxa fuq l-oġġetti
+50|Issejvja
+51|Dwari
+52|Ħiliet u snajja'
+53|Kwalifiki
+54|Żid kwalifika
+55|Min ħarġu
+56|Sena
+57|Link tal-prova (https)
+58|iddikjarata
+59|ivverifikata
+60|Ordnijiet mitmuma
+61|Riklami
+62|Agħlaq ir-riklam
+63|imħallas
+64|ikkunsinnat
+65|mitmum
+66|irrimborsat
+67|f'tilwima
+68|Pajjiż li tibni bix-xogħol tiegħek.
+69|Offri servizz, biegħ dak li tagħmel, qabbad bennej. Ix-xogħol huwa reali, il-ħlas huwa f'USDC, u ċ-ċittadini jmexxu n-nazzjon.
+71|Ingħaqad
+72|Jien
+73|Pajjiż
+74|Ċittadin minn
+75|Disinn, kodiċi, traduzzjoni, tagħlim: xogħol ikkunsinnat online.
+76|Bennejja, plamers, elettriċisti, nadif: xogħol fl-indirizz tiegħek.
+77|Oġġetti ġodda mill-ħwienet taċ-ċittadini stess.
+78|Oġġetti użati, mibjugħa minn ċittadin għal ċittadin.
+79|Ikel, prodotti u servizzi qribek.
+80|Għad m'hemmx riklami hawn. Tiegħek jista' jkun l-ewwel.
+81|Għad m'hemmx movimenti. Ikseb l-USDC tat-test biex tibda.
+82|Għad m'hemmx ordnijiet. Ixtri jew biegħ xi ħaġa u tidher hawn.
+83|Għad ma żidt l-ebda kwalifika.
+84|Ara l-paġna pubblika tiegħi
+85|Idħol biex tixtri
+86|prova
+87|Distributur tal-USDC tat-test
+88|Ordni mħallsa
+89|Ordni rilaxxata
+90|Ordni rimborsata
+91|Verifika tar-reġistru
+92|USDC tat-test maħruġa
+93|Miżmuma fil-kontijiet kollha
+94|Fil-kartieri taċ-ċittadini
+95|Fil-kont ta' garanzija
+96|Fit-teżori tan-nazzjonijiet
+97|Tariffi tal-pjattaforma miġbura
+98|Kull unità maħruġa hija kontabbilizzata.
+99|Nuqqas ta' qbil fir-reġistru. L-operatur ġie avżat.
+100|Dinja
+101|Agħżel minn fejn tidħol
+102|pajjiżi miftuħa
+103|jinfetaħ aktar tard
+104|Idħol
+105|Belt kapitali
+106|Lingwa
+107|Bliet
+108|Pajjiżi
+109|Ibdel il-pajjiż
+110|Il-kontinent kollu
+111|Mess pajjiż fuq il-mappa jew fil-lista.
+112|Belt jew raħal
+113|X'tagħmel?
+114|Professjoni
+115|Istituzzjonijiet
+116|Assemblea
+117|Ewropa
+118|Amerika ta' Fuq
+119|Amerika t'Isfel
+120|Afrika
+121|Asja
+122|Oċeanja
+123|Uri l-pajjiżi kollha
+124|Uri l-pajjiż tiegħi biss
+125|Iċ-ċittadini se jeleġġu gvernatur hawn u jivvotaw fuq it-taxxi tal-pajjiż.
+126|Iżomm it-taxxa minn kull ordni mitmuma. Iċ-ċittadini jiddeċiedu kif tintefaq.
+127|Kull pajjiż miftuħ għandu ċ-ċittadini, it-teżor u t-taxxi tiegħu. Aktar pajjiżi jinfetħu hekk kif jikber il-pilota.
+128|Ċittadin
+129|Bidwi jew kultivatur
+130|Bennej
+131|Elettriċista, plamer jew installatur
+132|Artiġjan
+133|Disinjatur, programmatur jew professjonist online
+134|Sid ta' ħanut
+135|Furnar, kok jew sid ta' ristorant
+136|Kurrier jew xufier
+137|Importatur jew esportatur
+138|Bejjiegħ ta' oġġetti użati
+139|Il-kont tiegħi
+140|Dettalji tal-passaport
+141|Sigurtà
+142|Password attwali
+143|Password ġdida
+144|Ibdel il-password
+145|Mill-inqas 8 karattri.
+146|Neħħi
+147|Uri
+148|Aħbi
+149|Diġà ċittadin?
+150|Ġdid hawn?
+151|Ma tistax tibdel il-pajjiż tiegħek wara li tingħaqad.
+152|Dħalt bħala
+153|Numru taċ-ċittadin
+154|Żid kwalifika
+155|Tingħaqad bħala ċittadin tal-pajjiż li tagħżel. Il-pilota juża biss USDC tat-test.
+156|Email jew password ħżiena.
+157|Il-profil ġie ssejvjat.
+158|Il-password inbidlet.
+159|Il-password attwali hija ħażina.
+160|Il-password trid tkun mill-inqas 8 karattri
+161|Wisq tentattivi. Stenna 15-il minuta u erġa' pprova.
+162|Merħba, ċittadin. Ikseb l-USDC tat-test biex tibda.
+163|Dan il-pajjiż għadu mhux miftuħ.
+164|Agħżel pajjiż li huwa miftuħ
+165|M'hemmx biżżejjed USDC fil-kartiera tiegħek.
+166|Kwalifika miżjuda bħala ddikjarata.
+167|Kwalifika mneħħija.
+168|Din l-email diġà rreġistrata
+169|1,000 USDC tat-test żdiedu mal-kartiera tiegħek.
+170|Imħallas fil-kont ta' garanzija. Il-bejjiegħ ġie mgħarraf biex jikkunsinna.
+171|Immarkat bħala kkunsinnat.
+172|Ikkonfermat. Il-flus mill-kont ta' garanzija ġew rilaxxati lill-bejjiegħ.
+173|Irrimborsat lix-xerrej.
+174|It-tilwimiet jiġu ġġudikati minn ġurija ta' tliet ċittadini magħżula bix-xorti.
+175|Każijiet miftuħa
+176|Każijiet mismugħa mill-ġuriji
+177|Voti tal-ġurija mitfugħa
+178|Każijiet li qed jistennew il-vot tiegħek
+179|Każ
+180|Ordnat
+181|Ix-xerrej jgħid
+182|Il-bejjiegħ iwieġeb
+183|Għad m'hemmx tweġiba.
+184|Id-deċiżjoni tiegħek
+185|Irritorna l-flus lix-xerrej
+186|Ħallas lill-bejjiegħ
+187|Ir-raġuni tiegħek
+188|L-ismijiet tax-xerrej u tal-bejjiegħ huma moħbija mill-ġurija. Żewġ voti jiddeċiedu l-każ.
+189|Itfa' l-vot tiegħi
+190|L-ebda każ ma qed jistennik.
+191|Servejt f'ġurija f'
+192|Il-każijiet tiegħek
+193|Ġurija ta' tliet ċittadini qed tiddeċiedi.
+194|ivvotaw.
+195|Għad m'hemmx biżżejjed ċittadini għal ġurija: l-operatur se jiddeċiedi.
+196|Kif taħdem il-qorti
+197|Ix-xerrej jiftaħ tilwima. Il-flus jibqgħu fil-kont ta' garanzija.
+198|Tliet ċittadini miż-żewġ pajjiżi jintgħażlu bix-xorti. Il-partijiet u ċ-ċittadini tad-dimostrazzjoni ma jistgħux ikunu ġurati.
+199|Il-bejjiegħ jista' jwieġeb. Kull ġurat jaqra ż-żewġ naħat u jivvota b'raġuni bil-miktub.
+200|Żewġ voti jiddeċiedu: il-flus imorru lura għand ix-xerrej, jew għand il-bejjiegħ.
+201|Il-bejjiegħ xorta jista' jirrimborsa, jew ix-xerrej jista' jikkonferma.
+202|Wieġeb għat-tilwima
+203|każ(ijiet) qed jistennew il-vot tiegħek.
+204|Tilwimiet iġġudikati minn ġuriji ta' ċittadini.
+205|Il-vot tiegħek ġie rreġistrat. Grazzi tas-servizz.
+206|It-tweġiba tiegħek tinsab fil-fajl tal-każ.
+207|Uffiċċju tal-istatistika
+208|Statistika
+209|Timbri
+210|l-ogħla
+211|Ċifri pubbliċi tal-ekonomija kollha, magħduda mir-reġistru. Il-kummerċ taċ-ċittadini tad-dimostrazzjoni huwa inkluż u juża USDC tat-test.
+212|Kummerċ f'30 jum
+213|Veloċità tal-flus
+214|Tixrid tal-ġid (Gini)
+215|Kummerċ kuljum
+216|Ordnijiet mitmuma kuljum
+217|Ċittadini ġodda kuljum
+218|ċittadini
+219|ċittadini tad-dimostrazzjoni
+220|Prezz medju skont is-suq
+221|Fejn qegħdin il-flus
+222|Veloċità tal-flus: il-kummerċ f'30 jum maqsum bl-USDC fiċ-ċirkolazzjoni. Gini: 0 ifisser li kulħadd għandu l-istess, 1 ifisser li ċittadin wieħed għandu kollox.
+223|Ċifri pubbliċi tal-ekonomija kollha.
+224|L-ewwel bejgħ
+225|L-ewwel xiri
+226|Votant
+227|Għaxar ordnijiet
+228|Ikkwalifikat
+229|Fin-negozju
+230|Kellu kariga
+231|Ġurat
+232|Sid ta' negozju
+233|Ir-riklami tiegħi
+234|Editja l-paġna tan-negozju
+235|ordnijiet
+236|magħluq
+237|Agħlaq
+238|Erġa' iftaħ
+239|Ħassar
+240|Tħassar dan ir-riklam għal kollox?
+241|Għad m'għandek l-ebda riklam.
+242|Editja r-riklam
+243|Ritratti
+244|Qoxra
+245|Żid ritratti
+246|oħra permessi
+247|Biex tissostitwixxi ritratt, immarka Neħħi fuq il-qadim u żid il-ġdid.
+248|Tikkanċella din l-ordni u tieħu l-flus lura?
+249|Ikkanċella l-ordni
+250|Tilwima
+251|Il-flus jibqgħu fil-kont ta' garanzija. Il-bejjiegħ jista' jirrimborsa, jew ix-xerrej jista' jikkonferma; qorti taċ-ċittadini tiddeċiedi l-bqija.
+252|Hemm xi ħaġa ħażina
+253|X'mar ħażin?
+254|Iftaħ tilwima
+255|Neħħi l-istampa
+256|Tħassar il-paġna tan-negozju? Ir-riklami tiegħek jibqgħu.
+257|Ħassar il-paġna tan-negozju
+258|Neħħi r-ritratt
+259|ikkanċellat
+260|L-ordni ġiet ikkanċellata. L-USDC tiegħek reġgħu lura fil-kartiera.
+261|Tilwima miftuħa. Il-flus jibqgħu fil-kont ta' garanzija sakemm tiġi solvuta.
+262|Ir-reviżjoni tneħħiet.
+263|Ir-riklam ġie aġġornat.
+264|Ir-riklam reġa' nfetaħ.
+265|Ir-riklam ingħalaq. Tista' terġa' tiftħu meta trid.
+266|Ir-riklam tħassar.
+267|Ir-ritratt tneħħa.
+268|L-istampa tneħħiet.
+269|Il-paġna tan-negozju tħassret. Ir-riklami tiegħek jibqgħu fuq il-profil tiegħek.
+270|Ordni kkanċellata
+271|Feed
+272|Klassifiki
+273|Messaġġi
+274|Messaġġ
+275|Il-pajjiżi kollha
+276|Iż-żona lokali
+277|Il-pajjiż kollu
+278|Kollox
+279|Ordna
+280|L-aktar ġodda
+281|L-aktar maħbuba
+282|L-irħas prezz
+283|Saba' 'l fuq
+284|Saba' 'l isfel
+285|Reviżjonijiet
+286|Għad m'hemmx reviżjonijiet. Ix-xerrejja biss li temmew ordni jistgħu jiktbu waħda.
+287|Staqsi lill-bejjiegħ l-ewwel
+288|Ritratti (sa 6)
+289|Ir-ritratti jiġu mċekkna awtomatikament. L-ewwel wieħed huwa l-qoxra.
+290|Waqqaf il-paġna tan-negozju tiegħek
+291|Kurrier (misjub awtomatikament)
+292|Ir-reviżjoni tiegħek
+293|Ikteb reviżjoni
+294|Stilel
+295|Kif kien?
+296|Iċċekkja x'qrajna mis-CV tiegħek
+297|Xejn ma jiġi ssejvjat qabel ma tikkonferma. Ikkoreġi kull ma hu ħażin. Il-fajl tas-CV innifsu ma jinżammx.
+298|Intestatura
+299|Issejvja fil-profil tiegħi
+300|Ikkanċella
+301|Żid
+302|Il-paġna tan-negozju tiegħek
+303|Isem in-negozju
+304|X'toffri?
+305|Ħanut, workshop, prattika, stand ta' razzett: paġna waħda li tiġbor dak li toffri. Meħtieġ biss l-isem; żid il-bqija meta trid.
+306|Dwar in-negozju (mhux obbligatorju)
+307|Stampa jew logo (mhux obbligatorju)
+308|Ara l-paġna pubblika
+309|Prodotti
+310|Servizzi
+311|Prodotti u servizzi
+312|Ikel u prodotti lokali
+313|Editja
+314|Offruti
+315|Negozju
+316|qed jistenna tweġiba
+317|irid jikkuntattjak
+318|Għad m'hemmx konversazzjonijiet. Uża Staqsi lill-bejjiegħ fuq riklam, jew Messaġġ fuq profil.
+319|Dwar
+320|Il-messaġġi kollha
+321|Dan huwa ċittadin tad-dimostrazzjoni u ma jistax iwieġeb messaġġi.
+322|Din il-konversazzjoni hija magħluqa.
+323|It-talba tiegħek qed tistenna. Tista' tikteb mill-ġdid ladarba tiġi aċċettata.
+324|Introduċi lilek innifsek. L-ewwel messaġġ huwa talba għal kuntatt.
+325|Ikteb messaġġ
+326|Ibgħat
+327|Klassifiki u statistika
+328|USDC fiċ-ċirkolazzjoni
+329|Reputazzjoni
+330|Tinkiseb b'ordnijiet mitmuma, reviżjonijiet tajba, kwalifiki ivverifikati, votazzjoni u kariga. Ir-rimborsi jbaxxuha.
+331|Għad ħadd m'għandu punti.
+332|Kontribut pubbliku
+333|Taxxa mħallsa fit-teżor nazzjonali permezz ta' bejgħ mitmum.
+334|Għad ma tħallsux taxxi.
+335|Kampjonat tal-pajjiżi
+336|Kummerċ skont is-suq
+337|Ġdid
+338|Resident
+339|Ċittadin fdat
+340|Mgħallem
+341|Pilastru tan-nazzjon
+342|Ir-ritratt tiegħek
+343|Tella' ritratt
+344|Imla l-profil tiegħi mis-CV
+345|Fajl tas-CV (PDF, Word .docx jew test)
+346|Aqra s-CV tiegħi
+347|Naqrawh, nurulek x'sibna u inti tikkonferma. Il-fajl ma jinżammx.
+348|Mgħallem tal-madum, 12-il sena esperjenza
+349|Links għall-paġni l-oħra tiegħek
+350|Paġna għall-ħanut, il-workshop jew il-prattika tiegħek. Tidher fuq il-profil tiegħek u tiġbor dak li toffri.
+351|Ir-ritratt ġie ssejvjat.
+352|Il-paġna tan-negozju tiegħek ġiet issejvjata.
+353|Grazzi. Ir-reviżjoni tiegħek hija pubblika.
+354|Il-profil imtela mis-CV tiegħek. Iċċekkjah u kkoreġi kull ma hu ħażin.
+355|Passaport
+356|Iftaħ il-passaport tiegħek
+357|Mess biex tiftaħ
+358|Dimostrazzjoni
+359|Merħba, ċittadin. Dan huwa l-passaport tiegħek. Iftaħu.
+360|Editja d-dettalji tiegħi
+361|Gvernatur
+362|Għad m'hemmx gvernatur
+363|Ivvotajt.
+364|Ivvota jew ikkontesta bħala kandidat.
+365|Il-pajjiż tiegħek, it-taxxi tiegħu u dak li għandu.
+366|Reġistru
+367|Id-dettalji u l-kwalifiki tiegħek.
+368|fil-fajl
+369|Ixtri servizzi, oġġetti u prodotti lokali.
+370|Workshop
+371|Offri servizz jew prodott.
+372|riklamati
+373|Posta
+374|Ordnijiet, kunsinni u numri tat-traċċar.
+375|L-USDC tiegħek, b'kull moviment imniżżel.
+376|Qorti
+377|Tilwimiet iġġudikati minn ġuriji ta' ċittadini. Tinfetaħ aktar tard.
+378|Dwana
+379|Kummerċ bejn il-pajjiżi. Tinfetaħ aktar tard.
+380|L-ewwel passi tiegħek
+381|Ikseb l-USDC tat-test
+382|Għid fejn tgħix u x'tagħmel
+383|Offri servizz jew prodott
+384|Ivvota għal gvernatur
+385|Ixtri jew biegħ darba
+386|Ċittadin ippropona lilek bħala gvernatur.
+387|Wieġeb fl-Assemblea
+388|Iċ-ċittadini jeleġġu l-gvernatur kull xahar. Il-gvernatur jistabbilixxi t-taxxi f'limiti fissi.
+389|L-ewwel elezzjoni tiddeċiedi.
+390|Ibdel it-taxxi
+391|Limiti: servizzi 1 sa 5%, oġġetti 0.5 sa 2%. Japplika biss għal ordnijiet ġodda.
+392|Elezzjoni
+393|Tagħlaq fi
+394|voti mitfugħa
+395|voti
+396|Propost minn
+397|Il-vot tiegħek
+398|Ivvota
+399|Għad m'hemmx kandidati. Kun l-ewwel.
+400|ippropona lilek bħala gvernatur.
+401|Aċċetta
+402|Irrifjuta
+403|Irtira l-kandidatura tiegħi
+404|Ikkontesta bħala kandidat
+405|X'se tagħmel bħala gvernatur?
+406|Ipproponi ċittadin ieħor
+407|In-numru jinsab fuq kull passaport. Iċ-ċittadin irid jaċċetta qabel ma jidher fil-lista.
+408|Ipproponi
+409|Iċ-ċittadini ta' dan il-pajjiż biss jistgħu jivvotaw hawn.
+410|Gazzetta
+411|Għad ma ġie ppubblikat xejn.
+412|Qed tikkontesta għal gvernatur.
+413|Proposta mibgħuta. Tidher fil-lista ladarba ċ-ċittadin jaċċetta.
+414|Proposta rrifjutata.
+415|M'għadekx kandidat.
+416|Il-vot tiegħek ġie rreġistrat. Tista' tbiddlu sakemm tagħlaq l-elezzjoni.
+417|It-taxxi ġew aġġornati u ppubblikati fil-gazzetta.
+418|sospiż
+419|Dan il-kont huwa sospiż. Ikteb lil support@econarca.com.
+420|Fittex
+421|Kategorija
+422|Il-kategoriji kollha
+423|Fittex ir-riklami
+424|Disinn
+425|Programmar
+426|Kitba u traduzzjoni
+427|Tagħlim
+428|Negozju u kontabilità
+429|Ritratti u vidjo
+430|Bini u tiswijiet
+431|Plamberija
+432|Elettriku
+433|Żebgħa
+434|Kċejjen u twaħħil
+435|Ġnien
+436|Tindif
+437|Dar
+438|Ħwejjeġ
+439|Snajja'
+440|Ikel u xorb
+441|Elettronika
+442|Sbuħija
+443|Roti u sport
+444|Mużika
+445|Kotba
+446|Għamara
+447|Forn
+448|Frott u ħaxix
+449|Prodotti tal-ħalib u bajd
+450|Ikliet
+451|Għasel u preservi
+452|Oħrajn
+453|Stieden
+454|Il-link tal-istedina tiegħek
+455|Aqsam dan il-link. Min jingħaqad permezz tiegħu huwa ċittadin introdott minnek.
+456|Ċittadini li introduċejt
+457|Għad ħadd.
+458|Kull xahar, 49% tal-profitt tal-pjattaforma jinqasam bejn iċ-ċittadini skont il-kontribut: kummissjonijiet minn ċittadini li introduċejt (l-ewwel 24 xahar tagħhom) flimkien ma' 70% tal-kummissjonijiet fuq il-bejgħ tiegħek, miżjuda bil-lealtà. Xejn ma jitħallas għar-reġistrazzjonijiet biss.
+459|ingħaqad
+460|Dazju fuq l-importazzjoni
+461|L-oġġetti mixtrija minn pajjiż ieħor iħallsu dazju fuq l-importazzjoni lill-pajjiż tax-xerrej. Kull gvern jistabbilixxi r-rata tiegħu, minn 0 sa 5%.
+462|Esportazzjonijiet
+463|Importazzjonijiet
+464|Kummerċ bejn il-pajjiżi
+465|Jiġi rilaxxat lill-bejjiegħ awtomatikament fi
+466|sakemm ma tiftaħx tilwima.
+467|Ħassar il-kont tiegħi
+468|Il-profil, ir-riklami, il-messaġġi u l-paġna tan-negozju tiegħek jitneħħew. L-ordnijiet u r-reviżjonijiet jibqgħu mingħajr ismek. Dan ma jistax jitreġġa' lura.
+469|L-ewwel temm jew ikkanċella l-ordnijiet miftuħa tiegħek.
+470|Il-kont tħassar.
+471|Dazju fuq l-importazzjoni %
+472|bejgħ mitmum
+473|Ikkopja
+474|Ħlas f'stadji (mhux obbligatorju)
+475|Għal xogħol li jsir f'passi. Ix-xerrej iħallas kollox fil-kont ta' garanzija u jirrilaxxa kull stadju meta jitlesta.
+476|Stadju
+477|Sehem %
+478|Kull stadju jeħtieġ isem u sehem f'perċentwal.
+479|L-istadji huma biss għal servizzi u xogħol fuq il-post.
+480|Uża minn żewġ sa erba' stadji ta' mill-inqas 5% kull wieħed li jlaħħqu 100%.
+481|Dan l-istadju ma jistax jiġi rilaxxat.
+482|Irrilaxxa l-istadji f'ordni.
+483|Imħallas f'stadji
+484|Irrilaxxa dan l-istadju
+485|rilaxxat
+486|fil-kont ta' garanzija
+487|L-istadju ġie rilaxxat lill-bejjiegħ.
+488|Irritornat lix-xerrej
+489|Gazzetta taċ-ċittadini
+490|Avviżi u offerti ta' xogħol miċ-ċittadini, ħdejn il-gazzetta uffiċjali.
+491|Avviż
+492|Offerta ta' xogħol
+493|Jinfittex
+494|Avveniment
+495|Kollha
+496|Ippubblika avviż
+497|Tip
+498|Test
+499|Iċ-ċittadini ta' dan il-pajjiż biss jistgħu jippubblikaw fil-gazzetta tiegħu.
+500|Agħti titlu lill-avviż.
+501|Agħżel tip ta' avviż.
+502|Il-limitu huwa tliet avviżi kuljum.
+503|L-avviż tiegħek jinsab fil-gazzetta.
+504|L-avviż tneħħa.
+505|Għad m'hemmx avviżi. Kun l-ewwel li tippubblika wieħed.
+506|Aqra l-gazzetta
+507|Gazzetta uffiċjali
+508|Kumpanija
+509|Kumpanija hija isem pubbliku u tim. Kull persuna xorta titħallas għar-riklami tagħha.
+510|Stediniet
+511|qed jistiednek tingħaqad ma'
+512|Waqqaf kumpanija
+513|Isem il-kumpanija
+514|Dwar il-kumpanija
+515|Waqqaf il-kumpanija
+516|Nies
+517|Fundatur
+518|Membru
+519|mistieden
+520|Stieden ċittadin
+521|Editja l-kumpanija
+522|Tagħlaq din il-kumpanija? Ir-riklami tagħha jibqgħu mal-bejjiegħa tagħhom.
+523|Agħlaq il-kumpanija
+524|Itlaq mill-kumpanija
+525|Għad m'hemm xejn offrut taħt dan l-isem.
+526|Offri dan taħt isem il-kumpanija
+527|Offrut minn
+528|Jaħdem ma'
+529|Stieden fil-kumpanija tiegħi
+530|stedina/i qed jistennew it-tweġiba tiegħek.
+531|Aħdem ma' oħrajn taħt isem wieħed.
+532|Il-kumpanija twaqqfet. Stieden lin-nies li taħdem magħhom.
+533|Issejvjat.
+534|L-istedina ntbagħtet. Tidher fuq il-passaport tagħhom.
+535|Merħba fil-kumpanija.
+536|L-istedina ġiet irrifjutata.
+537|Tlaqt mill-kumpanija.
+538|Imneħħi mill-kumpanija.
+539|Il-kumpanija ngħalqet.
+540|Agħti isem lill-kumpanija.
+541|Diġà tagħmel parti minn kumpanija. L-ewwel itlaq minnha.
+542|Diġà teżisti kumpanija b'dan l-isem.
+543|Il-fundatur biss jista' jagħmel dan.
+544|L-ebda ċittadin m'għandu dak in-numru.
+545|Għalissa kumpanija tista' jkollha sa 50 persuna.
+546|Din l-istedina m'għadhiex miftuħa.
+547|Il-fundatur ma jistax jitlaq. Minflok agħlaq il-kumpanija.
+548|Sindku
+549|Għad m'hemmx sindku
+550|Is-sindku jitkellem f'isem il-belt. Jiġi elett kull xahar miċ-ċittadini li jgħixu hawn.
+551|Sindku jiġi elett ladarba jgħixu hawn tliet ċittadini.
+552|ċittadini jgħixu hawn
+553|X'se tagħmel bħala sindku?
+554|Daħħal il-belt tiegħek fid-dettalji biex tieħu sehem hawn.
+555|Għad ħadd ma jgħix hawn.
+556|Riklami minn din il-belt
+557|Għad m'hemm xejn offrut minn din il-belt.
+558|Iċ-ċittadini li jgħixu f'din il-belt biss jistgħu jagħmlu dan.
+559|Inti fil-lista tal-kandidati.
+560|Kandidatura rtirata.
+561|Il-vot tiegħek ġie rreġistrat.
+562|Dan il-kandidat mhuwiex fil-lista.
+563|Bidla mħabbra fil-kummissjoni
+564|Ir-rati l-ġodda japplikaw għal ordnijiet mixtrija minn
+565|Illum
+566|Belt jew raħal
+567|Ikteb il-belt jew ir-raħal tiegħek. Żid il-kunsill lokali jew ir-reġjun biex tnaqqas il-lista.
+568|Ismijiet tal-postijiet: GeoNames, CC BY 4.0.
+569|Gruppi
+570|Inġabar ma' oħrajn madwar sengħa, interess jew post. Ippubblika, ikkummenta u ltaqa' mal-membri l-oħra.
+571|talba/iet biex jingħaqdu qed jistennew it-tweġiba tiegħek.
+572|Fittex gruppi
+573|Suġġett
+574|Is-suġġetti kollha
+575|Il-pajjiż tiegħi biss
+576|Il-gruppi tiegħi
+577|Madwar id-dinja
+578|grupp magħluq
+579|membri
+580|mitlub
+581|L-ebda grupp ma jaqbel. Ibda l-ewwel wieħed.
+582|Ibda grupp
+583|Isem il-grupp
+584|Dwar xiex inhu l-grupp?
+585|Għal min hu?
+586|Grupp magħluq: in-nies jitolbu biex jingħaqdu u l-membri biss jaqraw il-postijiet
+587|Ibda l-grupp
+588|Mibdi minn
+589|Idħol biex tingħaqad
+590|Itlob biex tingħaqad
+591|Ingħaqad mal-grupp
+592|Irtira t-talba
+593|Itlaq mill-grupp
+594|Il-gruppi kollha
+595|Aqsam xi ħaġa mal-grupp
+596|Ritratt (mhux obbligatorju)
+597|Ippowstja
+598|Dan huwa grupp magħluq. Il-postijiet tiegħu jaqrawhom il-membri biss.
+599|Ikteb kumment
+600|Tneħħi dan il-post?
+601|Neħħi l-post
+602|Għad ma ġie ppowstjat xejn. Kun l-ewwel.
+603|Membri
+604|Sid
+605|Editja l-grupp
+606|Tħassar dan il-grupp u l-postijiet tiegħu?
+607|Ħassar il-grupp
+608|grupp(i) li tagħmel parti minnhom.
+609|Ltaqa' ma' nies li għandhom l-istess sengħa jew interess bħalek.
+610|Snajja' u kostruzzjoni
+611|Biedja u ġardinaġġ
+612|Ikel u tisjir
+613|Teknoloġija
+614|Snajja' u ħolqien
+615|Ħajja lokali
+616|Kultura u arti
+617|Sport u natura
+618|Tagħlim u lingwi
+619|Il-grupp inħoloq. Aqsam il-paġna tiegħu biex iddaħħal in-nies.
+620|Inti fil-grupp.
+621|It-talba ntbagħtet. Is-sid tal-grupp jiddeċiedi.
+622|Tlaqt mill-grupp.
+623|Imneħħi mill-grupp.
+624|Il-grupp tħassar.
+625|Agħti isem lill-grupp.
+626|Diġà jeżisti grupp b'dan l-isem.
+627|Tista' tmexxi sa ħames gruppi.
+628|Is-sid tal-grupp biss jista' jagħmel dan.
+629|L-ewwel ingħaqad mal-grupp.
+630|Dan il-grupp m'għadux jeżisti.
+631|Is-sid ma jistax jitlaq. Minflok ħassar il-grupp.
+632|Ikteb xi ħaġa jew żid ritratt.
+633|Il-limitu huwa għoxrin post kuljum.
+634|Dan il-post m'għadux jeżisti.
+635|L-ewwel ikteb kumment.
+636|Ma tistax tneħħi dan il-post.
+637|Ma tistax tneħħi dan il-kumment.
+638|Ixtri u biegħ
+639|Il-pajjiż tiegħi
+640|L-ekonomija kollha
+641|Għajnuna
+642|Ixtri
+643|Il-paġna tan-negozju tiegħi
+644|Paġna ewlenija tal-pajjiż
+645|Il-belt tiegħi
+646|Menu
+647|Kif jaħdem
+648|Urini madwar
+649|Kull ma hu offrut: servizzi, xogħol fuq il-post, oġġetti tal-ħwienet, oġġetti użati u ikel lokali. Iffiltra skont il-pajjiż, il-belt, is-suq jew il-kategorija.
+650|Offri servizz, xogħol li tista' tagħmel, prodott jew xi ħaġa li m'għadekx teħtieġ. Inti tiffissa l-prezz; ix-xerrejja jħallsu fil-kont ta' garanzija.
+651|Editja, ippawża jew ħassar dak li toffri, u ibdel ir-ritratti tiegħu.
+652|Dak li xtrajt u dak li biegħt. Immarka bħala kkunsinnat, ikkonferma, irrilaxxa stadju, ikkanċella, irrimborsa jew iftaħ tilwima hawn.
+653|Il-bilanċ tiegħek u kull ħlas li jidħol u joħroġ. Fil-pilota tikseb USDC tat-test b'xejn hawn.
+654|Konversazzjonijiet privati. Kuntatt ġdid jistaqsi l-ewwel; inti taċċetta jew tirrifjuta.
+655|Paġna pubblika għall-ħanut, il-workshop jew is-servizz tiegħek, bir-riklami tiegħek fuqha.
+656|Aħdem ma' oħrajn taħt isem wieħed. Stieden in-nies; kull wieħed xorta jitħallas għar-riklami tiegħu.
+657|Il-ħames swieq tal-pajjiż tiegħek, it-teżor tiegħu, il-gvernatur u l-aħħar riklami.
+658|Eleġġi l-gvernatur kull xahar, ikkontesta bħala kandidat, u ara t-taxxi li jistabbilixxi l-gvernatur.
+659|Avviżi, offerti ta' xogħol u avvenimenti miċ-ċittadini, ħdejn il-gazzetta uffiċjali.
+660|In-nies u r-riklami tal-belt jew tar-raħal tiegħek, u s-sindku elett tagħhom.
+661|It-tilwimiet bejn xerrej u bejjiegħ jiġu ġġudikati minn tliet ċittadini magħżula bix-xorti. Tista' tiġi msejjaħ biex isservi.
+662|Id-dazju fuq l-importazzjoni li kull pajjiż jitlob fuq oġġetti mixtrija mill-barra, u l-kummerċ bejn il-pajjiżi.
+663|Iċ-ċittadini bl-aħjar reputazzjoni, l-akbar kontributuri, u kif jitqabblu l-pajjiżi.
+664|Il-link tal-istedina tiegħek, u l-bonus ta' kull xahar maqsum maċ-ċittadini li jġibu kummerċ reali.
+665|Id-dar tiegħek: identità, reputazzjoni, it-timbri li qlajt u l-bibien għal kull istituzzjoni.
+666|Ritratt, post, professjoni, kwalifiki, CV, links soċjali u password.
+667|Kif jarawk iċ-ċittadini l-oħra.
+668|Il-mappa: kontinenti, pajjiżi u bliet. Idħol f'kull pajjiż miftuħ biex tħares madwarek.
+669|Il-pajjiżi kollha biċ-ċittadini, il-produzzjoni u r-rati tat-taxxa tagħhom.
+670|Prova li kull unità ta' flus hija kontabbilizzata, u kull bidla mħabbra fil-kummissjoni.
+671|Kollox f'Econarca, u għal xiex inhi kull parti.
+672|X'inhi Econarca, l-ewwel għaxar minuti tiegħek, u kif jaħdem xiri.
+673|Dawra qasira fil-menu. Tieħu nofs minuta.
+674|Iktbilna meta xi ħaġa mhix ċara jew ma taħdimx.
+675|Kif taħdem Econarca
+676|Econarca hija nazzjon ta' nies li jinnegozjaw affarijiet reali bejniethom: servizzi, xogħol fuq il-post, oġġetti tal-ħwienet, oġġetti użati u ikel lokali.
+677|Inti ċittadin tal-pajjiż tiegħek. Iċ-ċittadini jeleġġu gvernatur, iħallsu taxxa żgħira fuq dak li jbigħu, u jsolvu t-tilwimiet permezz tal-qorti tagħhom.
+678|Matul il-pilota l-flus kollha huma USDC tat-test. Xejn hawn għadu ma jiswa jew ma jdaħħal flus veri.
+679|L-ewwel għaxar minuti tiegħek
+680|Ikseb il-passaport tiegħek
+681|Irreġistra, agħżel il-pajjiż tiegħek u l-belt jew ir-raħal tiegħek.
+682|Iftaħ il-Kartiera u ħu l-flus tat-test b'xejn, biex tkun tista' tipprova tixtri.
+683|Għid x'tagħmel
+684|Żid il-professjoni, il-ħiliet, ritratt u l-kwalifiki tiegħek, jew tella' s-CV tiegħek.
+685|Offri xi ħaġa
+686|Iftaħ Biegħ u irreklama servizz, xogħol, prodott jew oġġett, b'ritratti u prezz.
+687|Ixtri xi ħaġa
+688|Sibha f'Ixtri u ħallas. Il-flus jistennew fil-kont ta' garanzija sakemm tirċievi dak li ħallast għalih.
+689|Ħu sehem
+690|Ivvota għall-gvernatur tiegħek, ingħaqad ma' grupp, aqra l-gazzetta.
+691|Kif jaħdem xiri
+692|Tħallas. Il-flus joħorġu mill-kartiera tiegħek u jistennew fil-kont ta' garanzija. Il-bejjiegħ għadu ma jistax imissom.
+693|Il-bejjiegħ jikkunsinna u jimmarka l-ordni bħala kkunsinnata, b'numru tat-traċċar għall-pakketti.
+694|Tikkonferma u l-bejjiegħ jitħallas. Jekk ma tagħmel xejn għal 7 ijiem, l-ordni tiġi rilaxxata waħedha.
+695|Jekk xi ħaġa ma tkunx sew, iftaħ tilwima. Il-bejjiegħ jista' jirrimborsak, jew ġurija ta' tliet ċittadini tiddeċiedi.
+696|Fejn imorru l-flus
+697|Ix-xerrej iħallas il-prezz imniżżel. Il-bejjiegħ jirċevih bla l-kummissjoni tal-pjattaforma u t-taxxa tal-pajjiż; it-tnejn jidhru fuq kull riklam qabel ma tixtri.
+698|It-taxxa tmur fit-teżor tal-pajjiż tal-bejjiegħ. Ir-rati huma pubbliċi, u l-gvernatur jista' jibdilhom biss f'limiti fissi.
+699|X'jagħmel kull menu
+700|Mistoqsijiet? Ikteb lil
+701|Merħba f'Econarca
+702|Kull ma joffru ċ-ċittadini, qribek jew kullimkien.
+703|Offri x-xogħol tiegħek, il-prodotti tiegħek jew affarijiet li m'għadekx teħtieġ.
+704|Segwi dak li xtrajt u biegħt. Ikkonferma, jew iftaħ tilwima.
+705|L-identità tiegħek u l-bibien għall-istituzzjonijiet tal-pajjiż tiegħek.
+706|Dan huwa l-bilanċ tiegħek. Missu biex tiftaħ il-kartiera.
+707|Kull parti ta' Econarca, b'linja dwar għal xiex inhi. Il-gwida tinsab hemm ukoll.
+708|Li jmiss
+709|Aqbeż
+710|Lest
+711|X'inhi din il-paġna?
+712|Negozji
+713|Negozji u professjonisti
+714|Ħwienet, workshops, irziezet u professjonisti skont il-pajjiż, il-belt u s-sengħa.
+715|Professjonisti
+716|Qasam
+717|L-oqsma kollha
+718|Sengħa
+719|Is-snajja' kollha
+720|Isem jew servizz
+721|joffri
+722|Għad ħadd ma jaqbel. Ibdel il-filtri.
+723|L-ebda negozju ma jaqbel. Ibdel il-filtri jew oħloq tiegħek.
+724|Sengħa jew industrija
+725|Agħżel l-eqreb waħda
+726|Servizzi jew prodotti, separati b'virgoli (mhux obbligatorju)
+727|B'sengħa, il-paġna tiegħek tidher fid-direttorju tan-negozji taħt dik is-sengħa u l-belt tiegħek.
+728|Kostruzzjoni u rinnovazzjoni
+729|Bennej ġenerali
+730|Bennej tal-ġebel u briks
+731|Mastrudaxxa u xogħol tal-injam
+732|Bennej tal-bjut
+733|Madum
+734|Kisi u gypsum
+735|Żebbiegħ u dekoratur
+736|Installatur tal-art
+737|Twaħħil ta' twieqi u bibien
+738|Insulazzjoni u faċċati
+739|Konkrit u pedamenti
+740|Armar ta' scaffolding
+741|Twaqqigħ u tħaffir
+742|Kuntrattur tal-pavimentar u l-landscaping
+743|Perit
+744|Inġinier strutturali
+745|Surveyor tal-art
+746|Maniġer tas-sit
+747|Disinjatur tal-interjuri
+748|Installazzjonijiet u tiswijiet tad-dar
+749|Plamer
+750|Elettriċista
+751|Inġinier tat-tisħin
+752|Installatur tal-gass
+753|Arja kkundizzjonata u ventilazzjoni
+754|Installatur tal-pannelli solari
+755|Serraturi
+756|Tiswija ta' apparat tad-dar
+757|Handyman
+758|Naddaf taċ-ċmieni
+759|Kontroll tal-pesti
+760|Installatur ta' allarmi u kameras
+761|Tħaffir ta' bjar u sistemi tal-ilma
+762|Tekniku tal-lifts
+763|Tindif, ġnien u dar
+764|Tindif tad-djar
+765|Tindif ta' uffiċċji u postijiet kummerċjali
+766|Tindif tat-twieqi
+767|Tindif ta' twapet u tapizzerija
+768|Ħasil u mogħdija
+769|Ġardinar
+770|Kirurgu tas-siġar
+771|Housekeeper
+772|Ġarr tal-għamara
+773|Tneħħija ta' skart u debris
+774|Tneħħija tas-silġ
+775|Vetturi u trasport
+776|Mekkaniku tal-karozzi
+777|Elettriċista tal-karozzi
+778|Body shop u żebgħa tal-karozzi
+779|Servizz tat-tajers
+780|Ħasil u valeting tal-karozzi
+781|Spezzjoni tal-vetturi
+782|Tiswija tal-muturi
+783|Tiswija tar-roti
+784|Taxi u xufier privat
+785|Kurrier u konsenja
+786|Ġarr tal-merkanzija
+787|Xufier tal-karozza tal-linja
+788|Irmonk u għajnuna fit-triq
+789|Għalliem tas-sewqan
+790|Kiri ta' karozzi u vannijiet
+791|Tiswija ta' makkinarju agrikolu
+792|Tiswija u servizzi tad-dgħajjes
+793|Biedja, foresterija u sajd
+794|Bidwi tal-uċuħ
+795|Kultivatur tal-ħaxix
+796|Kultivatur tal-frott
+797|Raħħal tal-bhejjem
+798|Raħħal tal-ħalib
+799|Tjur u bajd
+800|Naħħal
+801|Kultivatur tad-dwieli
+802|Ragħaj
+803|Sajjied u trobbija tal-ħut
+804|Forestier u qtugħ tas-siġar
+805|Mixtla
+806|Kuntrattur agrikolu
+807|Kultivatur tal-faqqiegħ
+808|Kultivatur tal-ħxejjex aromatiċi u l-fjuri
+809|Agronomu
+810|Ħelu u kejkijiet
+811|Biċċier
+812|Produttur tal-ġobon
+813|Ristorant
+814|Kafetterija
+815|Fast food u take-away
+816|Catering
+817|Kok
+818|Barman u barista
+819|Wejter
+820|Preservi u ikel magħmul id-dar
+821|Birrerija, inbid jew distillerija
+822|Ħanut tal-merċa
+823|Stall tas-suq
+824|Mitħna
+825|Ġelat u ħelu
+826|Ħwienet u oġġetti
+827|Ħwejjeġ u żraben
+828|Elettronika u mobiles
+829|Kompjuters u aċċessorji
+830|Oġġetti tad-dar u tal-ġnien
+831|Materjali tal-bini
+832|Għodda u hardware
+833|Kotba u kartolerija
+834|Ġugarelli u oġġetti tat-tfal
+835|Oġġetti tal-isport
+836|Kożmetiċi u fwejjaħ
+837|Ġojjelli u arloġġi
+838|Fjuri u pjanti
+839|Oġġetti għall-annimali domestiċi
+840|Spiżerija u prodotti tas-saħħa
+841|Antikitajiet u oġġetti tal-kollezzjoni
+842|Spare parts tal-karozzi
+843|Ħanut tal-oġġetti użati
+844|Rigali u souvenirs
+845|Strumenti mużikali
+846|Ħanut online
+847|Snajja' u manifattura
+848|Ħajjat u ħajjata
+849|Skarpan
+850|Mastrudaxxa tal-għamara
+851|Ħaddied u ħaddiem tal-metall
+852|Welder
+853|Fuħħari u ċeramika
+854|Ħaddiem tal-ħġieġ
+855|Deheb u ġojjellier
+856|Ħaddiem tal-ġilda
+857|Tapizzier
+858|Stamperija
+859|Skalpellin
+860|Innittjar u tessuti
+861|Produttur tax-xemgħat u s-sapun
+862|Produttur tal-ġugarelli
+863|Makkinista u operatur CNC
+864|Stampar 3D
+865|Produttur tal-ippakkjar
+866|Operatur tal-fabbrika
+867|Tiswija ta' arloġġi
+868|Tiswija ta' mobiles u elettronika
+869|Teknoloġija u software
+870|Żviluppatur tas-software
+871|Żviluppatur tal-web
+872|Żviluppatur tal-apps tal-mobile
+873|Żviluppatur tal-logħob
+874|Analista tad-data
+875|Inġinier tal-IA u t-tagħlim awtomatiku
+876|Amministratur tas-sistemi
+877|Speċjalista taċ-ċibersigurtà
+878|Appoġġ tal-IT u tiswija tal-kompjuters
+879|Installatur tan-netwerks
+880|Amministratur tad-databases
+881|Tester tas-software
+882|Disinjatur UX u UI
+883|Inġinier tal-elettronika u s-sistemi integrati
+884|Inġinier tar-robotika
+885|Servizzi tal-cloud u l-hosting
+886|Disinn, media u arti
+887|Disinjatur grafiku
+888|Illustratur
+889|Fotografu
+890|Videografu u editur tal-vidjo
+891|Animatur u artist 3D
+892|Mużiċist
+893|Kantant
+894|DJ u tekniku tal-ħoss
+895|Attur u artist tal-palk
+896|Pittur u skultur
+897|Kittieb u copywriter
+898|Ġurnalist
+899|Traduttur u interpretu
+900|Artist tal-vuċi
+901|Disinjatur tal-moda
+902|Artist tat-tatwaġġi
+903|Editur u proofreader
+904|Marketing u bejgħ
+905|Marketing diġitali
+906|Maniġer tal-midja soċjali
+907|Speċjalista tal-SEO
+908|Reklamar
+909|Relazzjonijiet pubbliċi
+910|Aġent tal-bejgħ
+911|Riċerka tas-suq
+912|Promotur tal-avvenimenti
+913|Konsulent tal-marka
+914|Call centre u appoġġ lill-klijenti
+915|Negozju, finanzi u liġi
+916|Accountant
+917|Bookkeeper
+918|Konsulent tat-taxxa
+919|Awditur
+920|Avukat
+921|Nutar
+922|Konsulent finanzjarju
+923|Aġent tal-assigurazzjoni
+924|Konsulent tan-negozju
+925|Reklutaġġ u riżorsi umani
+926|Maniġer tal-proġetti
+927|Assistent virtwali
+928|Segretarju u amministrazzjoni tal-uffiċċju
+929|Aġent tal-proprjetà
+930|Maniġer tal-proprjetà
+931|Sensar tad-dwana
+932|Sensar tas-self u tal-ipoteki
+933|Fundatur jew maniġer ta' kumpanija
+934|Edukazzjoni u taħriġ
+935|Għalliem tal-iskola
+936|Tutur privat
+937|Għalliem tal-lingwi
+938|Għalliem tal-mużika
+939|Għalliem tal-kindergarten
+940|Lettur universitarju
+941|Trejner vokazzjonali
+942|Kowċ tal-isport
+943|Għalliem taż-żfin
+944|Preparazzjoni għall-eżamijiet
+945|Edukatur tal-bżonnijiet speċjali
+946|Librar
+947|Kreatur ta' korsijiet online
+948|Saħħa u kura
+949|Tabib
+950|Dentist
+951|Infermier
+952|Spiżjar
+953|Fiżjoterapista
+954|Psikologu u terapista
+955|Ottiku
+956|Dietista
+957|Qabla
+958|Kura tal-anzjani
+959|Babysitter u nanny
+960|Terapista tal-massaġġi
+961|Veterinarju
+962|Tekniku dentali
+963|Paramediku
+964|Terapista tal-ilsien
+965|Tekniku tal-laboratorju mediku
+966|Sbuħija u benesseri
+967|Parrukkier
+968|Barbier
+969|Estetista
+970|Manikjur u pedikjur
+971|Artist tal-make-up
+972|Spa u sawna
+973|Trejner personali
+974|Għalliem tal-yoga u l-pilates
+975|Turiżmu, ospitalità u avvenimenti
+976|Lukanda jew guesthouse
+977|Turiżmu rurali
+978|Gwida turistika
+979|Aġent tal-ivvjaġġar
+980|Organizzatur tal-avvenimenti
+981|Servizzi tat-tieġ
+982|Animatur għat-tfal
+983|Kiri ta' postijiet
+984|Kampeġġ
+985|Gwida tal-muntanji u l-iskijjar
+986|Riċeviment
+987|Enerġija, industrija u ambjent
+988|Inġinier elettriku
+989|Inġinier mekkaniku
+990|Inġinier kimiku
+991|Inġinier ċivili
+992|Tekniku industrijali
+993|Minjieri u barrieri
+994|Żejt u gass
+995|Enerġija rinnovabbli
+996|Ilma u drenaġġ
+997|Riċiklaġġ u ġestjoni tal-iskart
+998|Konsulent ambjentali
+999|Tekniku tal-laboratorju
+1000|Spettur tal-kwalità
+1001|Uffiċjal tas-saħħa u s-sigurtà
+1002|Loġistika u kummerċ
+1003|Ħaddiem tal-maħżen
+1004|Spedizzjonier
+1005|Bejjiegħ bl-ingrossa
+1006|Ippakkjar
+1007|Dispaċċ
+1008|Servizzi postali
+1009|Servizzi tat-tbaħħir u tal-port
+1010|Servizzi tal-avjazzjoni
+1011|Servizzi tal-ferrovija
+1012|Operatur tal-forklift
+1013|Servizz pubbliku u komunità
+1014|Impjegat taċ-ċivil
+1015|Ħaddiem soċjali
+1016|Gwardjan tas-sigurtà
+1017|Pompier u salvataġġ
+1018|Uffiċjal tal-pulizija
+1019|Militari
+1020|Kleru
+1021|Ħaddiem tal-karità u NGO
+1022|Servizzi funebri
+1023|Organizzatur tal-komunità
+1024|Annimali u annimali domestiċi
+1025|Trejner tal-klieb
+1026|Groomer tal-annimali
+1027|Min jieħu ħsieb l-annimali u jimxi l-klieb
+1028|Min irabbi l-annimali
+1029|Skola tar-riding u stalel
+1030|Ħaddied taż-żwiemel
+1031|Xjenza u riċerka
+1032|Riċerkatur
+1033|Bijologu
+1034|Kimiku
+1035|Fiżiku
+1036|Matematiku u statistiku
+1037|Ġeologu
+1038|Ekonomista
+1039|Storiku u arkeologu
+1040|Meteoroloġista
+1041|Student
+1042|Pensjonant
+1043|Jieħu ħsieb id-dar
+1044|Qed infittex xogħol
+1045|Ħaddiem ġenerali
+1046|Ħaddiem staġjonali
+1047|Freelancer
+1048|Okkupazzjoni oħra
+1049|Uri l-paġna tan-negozju tiegħi f'Google u f'magni tat-tiftix oħra
+1050|Uri l-profil tiegħi f'Google u f'magni tat-tiftix oħra
+1051|Uri r-riklami tiegħi f'Google u f'magni tat-tiftix oħra
+1052|Inti tiddeċiedi. Itfi kwalunkwe wieħed meta trid; il-magni tat-tiftix ineħħu l-paġna fiż-żjara li jmiss tagħhom.
+1053|Qed jintbagħat…
+1054|Qed jittella'
+1055|Ir-ritratt huwa akbar minn 20 MB. Agħżel wieħed iżgħar.
+1056|Ma ntbagħatx. Iċċekkja l-konnessjoni u erġa' pprova.
+1057|x'inhi din l-istituzzjoni
+1058|Għal xiex inhi
+1059|Min imexxiha
+1060|X'tista' tagħmel hawn
+1061|Il-flus
+1062|Id-dar tan-nazzjon tiegħek: is-swieq, l-istituzzjonijiet u n-nies tiegħu.
+1063|Iċ-ċittadini. Jeleġġu gvernatur kull xahar; ħadd m'hu sid ta' pajjiż.
+1064|Ibbrawżja l-ħames swieq, iftaħ l-istituzzjonijiet, iltaqa' ma' negozji u gruppi, aqra l-gazzetta.
+1065|Taxxa żgħira fuq kull bejgħ tmur fit-teżor tal-pajjiż. Iċ-ċittadini jiddeċiedu kif tintefaq.
+1066|Fejn jitmexxa l-pajjiż: elezzjonijiet, taxxi u l-gazzetta uffiċjali.
+1067|Il-gvernatur, elett għal xahar miċ-ċittadini, vot wieħed kull wieħed.
+1068|Ivvota, ikkontesta bħala kandidat, ipproponi ċittadin ieħor, u aqra kull deċiżjoni fil-gazzetta.
+1069|Il-gvernatur jistabbilixxi t-taxxa fuq il-bejgħ (servizzi 1 sa 5%, oġġetti 0.5 sa 2%) u d-dazju fuq l-importazzjoni (0 sa 5%). Il-flus imorru fit-teżor, qatt għand il-gvernatur.
+1070|Il-flus pubbliċi tal-pajjiż: kull unità miġbura u kull unità minfuqa, fil-beraħ.
+1071|Il-gvernatur jipproponi kull ħlas; iċ-ċittadini japprovawh jew jirrifjutawh bil-vot.
+1072|Ara minn fejn ġew il-flus, ivvota fuq proposti ta' nfiq, u ċċekkja kull ħlas.
+1073|Ħames skopijiet biss huma permessi: għotjiet għal dawk ġodda, promozzjoni tal-bejjiegħa lokali, taħriġ, premjijiet ta' kompetizzjonijiet u xogħlijiet pubbliċi. Il-gvernatur ma jistax jitħallas minnu.
+1074|Fejn jiġi solvut nuqqas ta' qbil bejn xerrej u bejjiegħ.
+1075|Tliet ċittadini magħżula bix-xorti għal kull każ. Mhux l-operatur, mhux il-gvernatur.
+1076|Jekk tissejjaħ, aqra ż-żewġ naħat u ivvota. Jekk int f'tilwima, ippreżenta l-każ tiegħek fuq l-ordni.
+1077|Il-ħlas ikkontestat jibqa' fil-kont ta' garanzija sakemm il-ġurija tiddeċiedi min jirċevih. Il-ġurati għadhom ma jitħallsux.
+1078|Il-fruntiera bejn il-pajjiżi: x'jitlob kull wieħed fuq oġġetti mixtrija mill-barra.
+1079|Il-gvernatur ta' kull pajjiż jistabbilixxi d-dazju fuq l-importazzjoni tiegħu, bejn 0 u 5%.
+1080|Qabbel id-dazji u ara kemm kull pajjiż ibigħ lill-oħrajn u kemm jixtri minnhom.
+1081|Id-dazju jħallsu x-xerrej fuq il-prezz u jmur fit-teżor tal-pajjiż tax-xerrej. Is-servizzi jaqsmu l-fruntieri b'xejn.
+1082|It-tabella tal-avviżi tal-pajjiż: avviżi, offerti ta' xogħol, talbiet u avvenimenti.
+1083|Kull ċittadin jista' jippubblika, sa tliet avviżi kuljum. Il-gazzetta ħdejhom hija r-reġistru uffiċjali.
+1084|Ippubblika avviż, wieġeb għal wieħed b'messaġġ, u segwi x'iddeċieda l-gvern.
+1085|Il-pubblikazzjoni hija b'xejn.
+1086|Iċ-ċifri pubbliċi tal-ekonomija kollha, l-istess għal kulħadd.
+1087|Ħadd ma jeditjahom: jingħaddu mir-reġistru u mill-ordnijiet.
+1088|Ara kemm jiġi prodott u nnegozjat, fejn, u kif jitqabblu l-pajjiżi.
+1089|Kull ammont muri huwa USDC tat-test matul il-pilota.
+1090|Il-belt jew ir-raħal tiegħek: in-nies, in-negozji u r-riklami tiegħu.
+1091|Sindku elett kull xahar, ladarba jgħixu hawn tliet ċittadini.
+1092|Sib negozji u ġirien lokali, ikkontesta għal sindku, ivvota.
+1093|Belt għad m'għandhiex baġit tagħha; il-flus pubbliċi jinżammu fit-teżor tal-pajjiż.
+1094|Il-prova li l-flus jaqblu.
+1095|Ir-reġistru nnifsu: kull ħlas jinkiteb darbtejn, u t-totali għandhom jaqblu.
+1096|Iċċekkja li l-flus maħruġa huma ugwali għall-flus miżmuma, u ara kull bidla mħabbra fil-kummissjoni.
+1097|Il-kummissjoni tal-pjattaforma (1.5 sa 5% skont is-suq) tħallas għas-servers, l-iżvilupp u l-appoġġ; 49% tal-profitt jinqasam maċ-ċittadini permezz tal-bonus tal-kontribut.
+1098|Kull pajjiż jonfoq it-teżor tiegħu biss b'vot pubbliku: il-gvernatur jipproponi ħlas u ċ-ċittadini japprovawh jew jirrifjutawh.
+1099|Il-flus pubbliċi tal-pajjiż: minn fejn ġew, u l-infiq li fuqu jivvotaw iċ-ċittadini.
+1100|Qed jistenna vot
+1101|Dħul skont is-sors
+1102|Taxxa fuq:
+1103|Total miġbur
+1104|Imħallas
+1105|Proposti ta' nfiq
+1106|Proposta tgħaddi b'aktar iva milli le u mill-inqas tliet votanti. Imbagħad il-ħlas isir awtomatikament.
+1107|lil
+1108|Il-votazzjoni tagħlaq fi
+1109|Iva
+1110|Le
+1111|Irtira l-proposta
+1112|Għad m'hemmx proposti.
+1113|Ipproponi ħlas
+1114|Skop
+1115|Ammont (USDC)
+1116|Riċevitur (numru taċ-ċittadin)
+1117|Għaliex dan il-ħlas?
+1118|Ħlas wieħed jista' jkun l-aktar 30% tat-teżor.
+1119|Il-gvernatur ma jistax ikun ir-riċevitur.
+1120|Proposti deċiżi
+1121|Għad ma sar l-ebda ħlas.
+1122|L-aħħar movimenti
+1123|Għad ma ċċaqlaq xejn.
+1124|Għotjiet għal dawk ġodda
+1125|Promozzjoni tal-bejjiegħa lokali
+1126|Taħriġ
+1127|Premjijiet ta' kompetizzjonijiet
+1128|Xogħlijiet pubbliċi
+1129|irrifjutata
+1130|skadiet
+1131|irtirata
+1132|Il-gvernatur biss jista' jipproponi ħlas.
+1133|Agħżel skop.
+1134|Ir-riċevitur irid ikun ċittadin ta' dan il-pajjiż.
+1135|Spjega l-ħlas f'sentenza jew tnejn.
+1136|Daħħal ammont li t-teżor ikun jista' jkopri.
+1137|Sa tliet proposti jistgħu jkunu miftuħa fl-istess ħin.
+1138|Din il-proposta hija magħluqa.
+1139|Ir-riċevitur ma jistax jivvota fuq dan il-ħlas.
+1140|Proposta ppubblikata. Iċ-ċittadini jistgħu jivvotaw għal tlett ijiem.
+1141|Proposta rtirata.
+1142|Indirizz tal-paġna pubblika tiegħi
+1143|Indirizz tal-paġna tan-negozju tiegħi
+1144|Ittri, numri u streki. Dan huwa l-link li taqsam.
+1145|Link biex taqsam
+1146|Żid prodott jew servizz
+1147|Uża 3 sa 30 ittra, numru jew strieka għall-indirizz tiegħek.
+1148|Dan l-indirizz huwa meħud. Agħżel ieħor.
+1149|Uża 3 sa 40 ittra, numru jew strieka għall-indirizz tan-negozju tiegħek.
+1150|L-Amerika Ċentrali u l-Karibew
+1151|Disponibbli għax-xogħol
+1152|Liema xogħol, meta u fejn
+1153|Madum u żebgħa, fi tmiem il-ġimgħa, sa 30 km mill-Belt Valletta
+1154|M'għandekx bżonn paġna tan-negozju. Iċ-ċittadini li jfittxu ħaddiema jarawk taħt Negozji, Professjonisti, Disponibbli għax-xogħol.
+1155|Uri s-CV tiegħi fuq il-paġna pubblika tiegħi
+1156|Uri l-profil u s-CV tiegħi f'Google u f'magni tat-tiftix oħra
+1157|Is-CV tiegħi
+1158|Esperjenza tax-xogħol, edukazzjoni u lingwi. Żidhom bl-idejn jew aqrahom mill-fajl tas-CV tiegħek f'Dettalji tal-passaport.
+1159|Esperjenza tax-xogħol
+1160|Edukazzjoni
+1161|Lingwi
+1162|Żid esperjenza tax-xogħol
+1163|Żid edukazzjoni
+1164|Żid lingwa
+1165|Livell
+1166|nattiv, fluwenti, B2
+1167|Titlu tax-xogħol
+1168|Kors jew lawrja
+1169|Min iħaddem
+1170|Skola jew università
+1171|Belt u pajjiż
+1172|Mis-sena
+1173|Sas-sena
+1174|vojt = sal-lum
+1175|X'għamilt
+1176|X'studjajt
+1177|Żid mas-CV tiegħi
+1178|issa
+1179|Disponibbli għax-xogħol
+1180|Inti biss tara s-CV tiegħek hawn. Ixgħelu fid-Dettalji tiegħi biex turih lil kulħadd.
+1181|Ma sibniex linji datati ta' xogħol jew edukazzjoni f'dan il-fajl. Tista' żżidhom bl-idejn taħt Is-CV tiegħi.
+1182|Ikteb mill-inqas it-titlu.
+1183|Is-CV tiegħek diġà għandu 60 linja. L-ewwel neħħi waħda.
+1184|Miżjud mas-CV tiegħek.
+1185|Linja tas-CV issejvjata.
+1186|Imneħħi mis-CV tiegħek.
+1187|Fit-teżor
+1188|Kull ordni mitmuma tħallas taxxa żgħira lill-pajjiż, u x-xerrejja minn barra jħallsu dazju fuq l-importazzjoni. Dawk il-flus jistennew hawn sakemm iċ-ċittadini jiddeċiedu kif jonfquhom.
+1189|Minn fejn jiġu
+1190|Imħallsa b'deċiżjoni taċ-ċittadini
+1191|Kif jintefqu l-flus
+1192|Ħadd ma jonfoq it-teżor waħdu. Kull rawnd jgħaddi minn ħames passi, kull wieħed b'data ta' skadenza, u kull pass huwa pubbliku.
+1193|Issa, sa
+1194|Rawnd
+1195|Aqra l-proposti hawn taħt u appoġġja dawk li trid. Meta jintemmu l-ġranet tal-proposti, il-ħamsa bl-akbar appoġġ jgħaddu 'l quddiem.
+1196|Baġit ta' dan ir-rawnd
+1197|nofs it-teżor
+1198|Il-gvernatur u l-kunsill jiddeċiedu kemm mill-baġit tar-rawnd jirċievi kull wieħed mill-ħamsa. L-ammonti jmorru għall-vot taċ-ċittadini meta jiffirmawhom il-gvernatur u maġġoranza tal-kunsill. Jekk ma jiddeċidux fil-ħin, l-ammonti jiġu stabbiliti skont l-appoġġ li rċeviet kull proposta.
+1199|Stabbilit s'issa
+1200|mitlub
+1201|Issejvja u iffirma l-ammonti
+1202|Iffirma t-tqassim
+1203|Iffirmat minn
+1204|/
+1205|Hekk il-gvernatur u l-kunsill jipproponu li jinqasmu l-flus. Ivvota iva biex jitħallsu, le biex il-flus jibqgħu fit-teżor. Mill-inqas 51% tal-voti peżati jiddeċiedu; mill-inqas ħames ċittadini għandhom jivvotaw.
+1206|Il-gvernatur ma ddeċidiex fil-ħin, għalhekk l-ammonti ġew stabbiliti skont l-appoġġ.
+1207|Total
+1208|votanti
+1209|Iva, ħallas
+1210|Le, żomm il-flus
+1211|Tista' tibdlu sakemm tagħlaq il-votazzjoni.
+1212|Leħnek jgħodd
+1213|Jikber mar-reputazzjoni tiegħek, sa tliet darbiet.
+1214|Proposti
+1215|Il-ħamsa finali
+1216|Il-flus imorru għand
+1217|appoġġ
+1218|Irtira
+1219|Appoġġjata
+1220|Għad m'hemmx proposta f'dan ir-rawnd. Kull ċittadin bil-grad ta' Resident jista' jagħmel l-ewwel waħda.
+1221|Ipproponi kif jintużaw il-flus
+1222|Għal xiex huma l-flus?
+1223|Għal xiex se jħallsu l-flus, u x'jieħdu ċ-ċittadini?
+1224|Min jirċievi l-flus?
+1225|Negozju ta' dan il-pajjiż
+1226|Ċittadin
+1227|Ammont mitlub (USDC)
+1228|Sal-baġit tar-rawnd
+1229|Proposta waħda għal kull ċittadin f'kull rawnd. Il-gvernatur u l-kunsill ma jistgħux jirċievu flus.
+1230|Ippubblika l-proposta
+1231|Biex tipproponi, għandek bżonn il-grad ta' Resident (20 punt ta' reputazzjoni) u 14-il jum bħala ċittadin. Sa dakinhar tista' tappoġġja proposti.
+1232|Gvernatur u kunsill
+1233|Il-gvernatur elett jaħtar sa erba' konsulenti. Flimkien jistabbilixxu l-ammonti fil-pass 3; ħadd minnhom ma jista' jirċievi flus minn rawnd jew jivvota fuqu.
+1234|ara l-profil
+1235|Għad m'hemmx gvernatur: l-ammonti jiġu stabbiliti skont l-appoġġ.
+1236|konsulent
+1237|L-ebda konsulent maħtur.
+1238|Aħtar konsulent
+1239|Kontra kontijiet foloz
+1240|Kull leħen jgħodd skont ir-reputazzjoni taċ-ċittadin, minn darba sa tliet darbiet. Kont ġdid mingħajr ordni mitmuma, vot jew servizz fil-ġurija jgħodd 0.
+1241|Il-kontijiet jgħoddu mill-14-il jum tagħhom.
+1242|Diversi kontijiet irreġistrati mill-istess netwerk jgħoddu darba waħda flimkien.
+1243|Min jirċievi l-flus ma jistax jappoġġjahom jew jivvota għalihom, u lanqas il-kontijiet min-netwerk tiegħu.
+1244|Il-gvernatur u l-kunsill ma jistgħux jirċievu flus mir-rawnds li jiddeċiedu.
+1245|Kull ħlas huwa entrata pubblika fir-reġistru, bl-isem ta' min irċevih.
+1246|Xi jfisser kull skop
+1247|Fejn marru l-flus
+1248|Rawnds preċedenti
+1249|L-aħħar movimenti tal-kont tat-teżor
+1250|Forn ġdid għall-forn tar-raħal
+1251|Numru taċ-ċittadin jew indirizz pubbliku, pereżempju EA00000012
+1252|Numru taċ-ċittadin jew indirizz pubbliku
+1253|Għotjiet għan-negozji
+1254|Flus biex jibda jew jikber negozju ta' ċittadin: għodda, stokk, workshop, sit web.
+1255|Għajnuna għal dawk ġodda
+1256|L-ewwel imbuttatura għal ċittadini li għadhom kemm waslu: l-ewwel għodda jew l-ewwel riklam tagħhom.
+1257|Xogħol magħmul għal kulħadd f'belt jew raħal, imħallas liċ-ċittadin li jagħmlu: tindif, tiswijiet, tħawwil.
+1258|Taħriġ u korsijiet
+1259|Kors, lezzjoni jew ċertifikat għal ċittadini li jridu jitgħallmu sengħa.
+1260|Reklamar li jġib xerrejja għall-bejjiegħa tal-pajjiż.
+1261|Kompetizzjonijiet u premjijiet
+1262|Kompetizzjoni bi premjijiet: l-aħjar ħanut, l-aħjar ritratt, l-aħjar reviżjoni tax-xahar.
+1263|Komunità u kultura
+1264|Avvenimenti, gruppi, gazzetti lokali u affarijiet oħra li jġibu ċ-ċittadini flimkien.
+1265|Kull ċittadin jipproponi kif jintużaw il-flus u min jirċevihom. Iċ-ċittadini jappoġġjaw il-proposti li jogħġbuhom.
+1266|Il-ħamsa finali
+1267|Il-ħames proposti bl-akbar appoġġ jgħaddu 'l quddiem.
+1268|Ammonti
+1269|Il-gvernatur u l-kunsill jistabbilixxu kemm jirċievi kull wieħed mill-ħamsa.
+1270|Vot taċ-ċittadini
+1271|Kull ċittadin jivvota fuq it-tqassim. Mill-inqas 51% tal-voti peżati jiddeċiedu.
+1272|Ħlas
+1273|Il-flus imorru mit-teżor għal kull persuna msemmija, fir-reġistru pubbliku.
+1274|Il-gvernatur biss jaħtar il-kunsill.
+1275|Il-gvernatur diġà jmexxi l-kunsill.
+1276|Il-kunsill għandu l-aktar erba' konsulenti.
+1277|Konsulent irid ikun ċittadin ta' dan il-pajjiż b'reputazzjoni.
+1278|Konsulent ma jistax ikun irreġistrat min-netwerk tal-gvernatur stess.
+1279|Il-gvernatur jew il-konsulent biss jistgħu jagħmlu dan.
+1280|Il-proposti huma magħluqa għal dan ir-rawnd. Ir-rawnd li jmiss jinfetaħ wara l-vot.
+1281|Biex tipproponi, għandek bżonn il-grad ta' Resident (20 punt ta' reputazzjoni) u 14-il jum bħala ċittadin.
+1282|Agħżel għal xiex huma l-flus.
+1283|Agħti titlu lill-proposta u spjega fi ftit sentenzi għal xiex se jħallsu l-flus u x'jieħdu ċ-ċittadini.
+1284|Diġà għandek proposta f'dan ir-rawnd.
+1285|Dik il-paġna tan-negozju ma teżistix.
+1286|Il-flus iridu jmorru għand ċittadin jew negozju ta' dan il-pajjiż.
+1287|Il-gvernatur u l-kunsill ma jistgħux jirċievu flus minn rawnd li jiddeċiedu huma.
+1288|L-appoġġ huwa magħluq għal din il-proposta.
+1289|Ma tistax tappoġġja proposta li tħallsek lilek jew lin-netwerk tiegħek.
+1290|L-awtur biss jista' jirtira, u biss waqt li l-proposti huma miftuħa.
+1291|L-ammonti jiġu stabbiliti biss fil-pass 3 ta' rawnd.
+1292|Il-gvernatur biss jistabbilixxi l-ammonti.
+1293|Agħti ammont lil mill-inqas proposta waħda.
+1294|Għad m'hemmx tqassim x'tiffirma.
+1295|Il-membri tal-kunsill biss jiffirmaw it-tqassim.
+1296|M'hemmx tqassim x'tivvota fuqu issa.
+1297|Il-gvernatur u l-kunsill jistabbilixxu l-ammonti; il-vot jappartjeni liċ-ċittadini l-oħra.
+1298|Tirċievi flus minn dan it-tqassim, għalhekk ma tivvotax fuqu.
+1299|Iċ-ċittadini ta' dan il-pajjiż biss jieħdu sehem.
+1300|Dan il-kont ma jiħux sehem.
+1301|Leħnek jgħodd mill-14-il jum tiegħek bħala ċittadin.
+1302|Leħnek jgħodd ladarba jkollok reputazzjoni: ordni mitmuma, vot jew servizz fil-ġurija.
+1303|Proposta ppubblikata. Iċ-ċittadini jistgħu jappoġġjawha sakemm jintemmu l-ġranet tal-proposti.
+1304|Appoġġ irtirat.
+1305|Ammonti ssejvjati u ffirmati. Imorru għall-vot taċ-ċittadini meta maġġoranza tal-kunsill tkun iffirmat.
+1306|Iffirmajt it-tqassim.
+1307|Il-vot tiegħek ġie rreġistrat. Tista' tbiddlu sakemm tagħlaq il-votazzjoni.
+1308|Konsulent maħtur.
+1309|Imneħħi mill-kunsill.
+1310|Iċ-ċittadini. Kulħadd jipproponi użu, il-ħamsa bl-akbar appoġġ jgħaddu 'l quddiem, il-gvernatur u l-kunsill tiegħu jistabbilixxu l-ammonti, u ċ-ċittadini kollha jivvotaw fuq it-tqassim.
+1311|Ipproponi użu (għotja lil negozju, xogħlijiet pubbliċi, taħriġ u aktar), appoġġja proposti, ivvota fuq it-tqassim, u ċċekkja kull ħlas.
+1312|Seba' skopijiet, minn għotjiet għan-negozji sa komunità u kultura. Il-gvernatur u l-kunsill ma jistgħux jirċievu flus, u l-voti huma peżati skont ir-reputazzjoni biex il-kontijiet foloz ma jgħoddu għal xejn.
+1313|Il-flus pubbliċi tal-pajjiż: minn fejn jiġu, kif iċ-ċittadini jiddeċiedu li jonfquhom, u fejn marru.
+1314|X'qed jistennik illum, il-flus tiegħek u l-pajjiż tiegħek.
+1315|Bonġu
+1316|Qed jistennik
+1317|sa
+1318|Il-flus tiegħek
+1319|L-offerti tiegħek
+1320|Ordnijiet miftuħa
+1321|Xejn ma qed jistennik. Offri xi ħaġa, jew ara x'qed ibigħu l-ġirien tiegħek.
+1322|Ordnijiet biex jiġu kkunsinnati
+1323|Kunsinni biex jiġu kkonfermati
+1324|Każijiet li qed jistennew il-verdett tiegħek
+1325|Messaġġi mhux moqrija
+1326|Ivvota fuq it-tqassim tat-teżor
+1327|Appoġġja proposta tat-teżor
+1328|Għad m'hemmx ritratti. Ir-riklami bir-ritratti jinbiegħu aħjar.
+1329|Il-bejjiegħ ma żiedx ritratti.
+1330|Kif jaħdem il-bejgħ
+1331|Tippubblika
+1332|L-offerta tiegħek tidher fis-suq li tagħżel, fil-pajjiż tiegħek u fuq il-paġna tan-negozju tiegħek.
+1333|Ix-xerrej iħallas fil-kont ta' garanzija
+1334|Il-flus jinżammu b'mod sigur sakemm ix-xogħol jew l-oġġetti jiġu kkunsinnati. Ħadd ma jista' jonfoqhom sadanittant.
+1335|Tikkunsinna
+1336|Immarka l-ordni bħala kkunsinnata. Għal xogħlijiet kbar, aqsam il-prezz fi stadji; kull stadju jitħallas meta jitlesta.
+1337|Titħallas
+1338|Meta x-xerrej jikkonferma, jew awtomatikament wara 7 ijiem mingħajr ilment.
+1339|Tariffi, skont is-suq
+1340|Il-pajjiż tiegħek jieħu wkoll taxxa żgħira fuq kull bejgħ mitmum, stabbilita mill-gvernatur elett. Tmur fit-teżor.
+1341|Paġna ewlenija
+1342|Econarca qed issirilha manutenzjoni għal ftit ħin. Tista' tħares madwarek; il-bidliet huma sospiżi.
+1343|Belt
+1344|Pjazza
+1345|Disinn antik
+1346|Qed jintbagħat.
+1347|Il-belt:
+1348|Mess bini biex tidħol.
+1349|Fil-pjazza tal-belt
+1350|Postijiet fil-belt
+1351|Agħżel il-pajjiż tiegħek
+1352|Sib pajjiż
+1353|Mappa tad-dinja. Kaxkar biex iċċaqlaq, irrombla jew oqros biex tkabbar, mess pajjiż.
+1354|Il-mappa qed titgħabba
+1355|Kabbar
+1356|Ċekken
+1357|Id-dinja kollha
+1358|Il-pajjiżi kollha bħala lista
+1359|X'hemm ġdid fix-xogħol tiegħek jew fil-belt tiegħek?
+1360|Ritratt
+1361|Ippowstja bħala
+1362|biex tippowstja, tagħti like u tikkummenta.
+1363|kummenti
+1364|Il-pjazza hija kwieta. Kun l-ewwel li tippowstja.
+1365|Postijiet eqdem
+1366|Madwar il-belt
+1367|Ħabbru wkoll fil-pjazza tal-belt
+1368|Ftit kliem għall-pjazza (mhux obbligatorju)
+1369|Sala tal-belt
+1370|Eleġġi l-gvernatur, ara l-kunsill jaħdem u t-taxxi li jistabbilixxu.
+1371|Il-flus tal-pajjiż: x'daħal, u fuq xiex iddeċidew iċ-ċittadini li jonfquhom.
+1372|Qorti
+1373|Tliet ċittadini magħżula bix-xorti jsolvu t-tilwimiet bejn xerrej u bejjiegħ.
+1374|Ħames stalls: xogħol online, xogħol fl-indirizz tiegħek, ħwienet, oġġetti użati, ikel lokali.
+1375|Sala tal-korporazzjonijiet
+1376|Kull negozju u professjonist tal-pajjiż, skont is-sengħa u l-belt.
+1377|Pjazza tal-belt
+1378|Dak li jippowstjaw iċ-ċittadini u n-negozji llum. Għid xi ħaġa, agħti like, ikkummenta.
+1379|L-ordnijiet tiegħek: ikkunsinna, ikkonferma, irrilaxxa stadju, iftaħ tilwima.
+1380|Bank
+1381|Il-kartiera tiegħek: bilanċ, kull ħlas, flus tat-test b'xejn fil-pilota.
+1382|Avviżi, xogħlijiet u avvenimenti, ħdejn il-gazzetta uffiċjali.
+1383|Każini
+1384|Gruppi madwar sengħa, passatemp jew post.
+1385|Port
+1386|Kummerċ ma' pajjiżi oħra u d-dazju li jitlob kull wieħed.
+1387|Osservatorju
+1388|Iċ-ċifri tal-ekonomija kollha, magħduda mir-reġistru.
+1389|Dan il-kont ma jistax jippowstja.
+1390|Siġġu vojt
+1391|Il-gvernatur jaħtar sa erba' konsulenti minn ċittadini b'reputazzjoni tajba. Flimkien jistabbilixxu kemm jieħu kull użu tal-baġit; imbagħad jivvotaw iċ-ċittadini.
+1392|Elezzjoni tal-kunsill
+1393|Erba' siġġijiet. Kull ċittadin għandu vot wieħed għall-kunsill; jiġu eletti l-erbgħa bl-aktar voti.
+1394|Ikkontesta għall-kunsill
+1395|F'isem min se titkellem fil-kunsill?
+1396|Tista' tikkontesta għal kariga waħda f'kull elezzjoni. Jekk tikkontesta għall-kunsill titneħħa mil-lista tal-gvernatur.
+1397|Membru tal-kunsill
+1398|Iċ-ċittadini jeleġġu l-erba' membri tal-kunsill, vot wieħed kull wieħed, biex il-kunsill jitkellem għal aktar mill-maġġoranza. Mal-gvernatur jistabbilixxu kemm jieħu kull użu tal-baġit; imbagħad jivvotaw iċ-ċittadini.
+1399|Iċ-ċittadini jeleġġu l-gvernatur u l-erba' membri tal-kunsill kull xahar. Flimkien jistabbilixxu l-ammonti fil-pass 3; ħadd minnhom ma jista' jirċievi flus minn rawnd jew jivvota fuqu.
+1400|Irriżenja
+1401|Għad ma ġie elett l-ebda kunsill. L-elezzjoni li jmiss timla s-siġġijiet.
+1402|Qed tikkontesta għall-kunsill.
+1403|Irriżenjajt mill-kunsill.
+1404|Il-membri tal-kunsill jiġu eletti miċ-ċittadini. Il-membru biss jista' jirriżenja.
+1405|Pajjiż ieħor
+1406|Qed tippowstja fil-pjazza ta' pajjiż ieħor. Tista' tagħmel dan tliet darbiet kuljum.
+1407|Kun ġentili u żomm mas-suġġett. Kliem goff, postijiet ripetuti u għargħar ta' links jitwaqqfu awtomatikament.
+1408|editjat
+1409|Għażliet
+1410|Reazzjonijiet
+1411|Aqsam
+1412|Il-link ġie kkupjat.
+1413|Int qiegħed hawn
+1414|Ritratt preċedenti
+1415|Ritratt li jmiss
+1416|Skrin sħiħ
+1417|xahar
+1418|Pilota: il-prezzijiet huma f'USDC tat-test. L-ebda flus veri ma jgħaddu minn id għal id hawn; jekk tiltaqgħu personalment tistgħu wkoll taqblu li tħallsu bil-munita lokali.
+1419|għal
+1420|dettalji
+1421|Aqsam f'wieħed mill-gruppi tiegħek
+1422|Grupp
+1423|Ftit kliem (mhux obbligatorju)
+1424|Aqsam fil-grupp
+1425|Aktar minn dan il-bejjiegħ
+1426|Ikkopja l-link
+1427|Fejn isir ix-xogħol jew fejn jista' jinħareġ l-oġġett. Ix-xerrejja jfittxu skont il-belt.
+1428|Ikteb kemm għandek bżonn. Linja vojta tibda paragrafu ġdid; linja li tibda b'- issir punt f'lista.
+1429|Ritratti (sa 12)
+1430|Xi kliem ma ġiex aċċettat. Verżjoni aktar kalma tinsab fil-kaxxa: iċċekkjaha u erġa' ppowstja.
+1431|Wisq links f'post wieħed. Żomm l-aktar tlieta.
+1432|Jekk jogħġbok tiktibx kollox b'ittri kbar.
+1433|Jekk jogħġbok tirrepetix l-istess karattru jew kelma ħafna drabi.
+1434|Diġà ppowstjajt dan it-test. Ibdlu jew ippowstja xi ħaġa ġdida.
+1435|Tista' tippowstja fil-pjazza ta' pajjiż ieħor tliet darbiet kuljum.
+1436|L-awtur biss jista' jibdel dan il-post.
+1437|Diġà ktibt dan il-kumment hawn.
+1438|Wisq kummenti fi ftit ħin. Stenna ftit u erġa' pprova.
+1439|L-awtur biss jista' jibdel dan il-kumment.
+1440|Diġà ppowstjajt dan it-test f'dan il-grupp.
+1441|Din l-offerta ġiet maqsuma f'dan il-grupp fl-aħħar sebat ijiem.
+1442|Daħħal ammont validu
+1443|L-ammont irid ikun bejn 0.01 u 1,000,000
+1444|Daħħal indirizz tal-email validu
+1445|Daħħal isem li jidher
+1446|Din l-ordni mhijiex f'tilwima.
+1447|Id-distributur tal-USDC tat-test huwa magħluq għalissa.
+1448|L-USDC tat-test diġà ttieħdu għal dan il-kont
+1449|Kont tal-amministratur ma jistax jitħassar mis-sit.
+1450|Ir-riklam ma nstabx
+1451|Ma tistax tixtri r-riklam tiegħek stess
+1452|Din l-ordni ma tistax tiġi mmarkata bħala kkunsinnata
+1453|Din l-ordni ma tistax tiġi kkonfermata
+1454|Din l-ordni ma tistax tiġi rimborsata
+1455|Ordni li għadha ma ġietx ikkunsinnata biss tista' tiġi kkanċellata.
+1456|Għid x'mar ħażin, f'sentenza jew tnejn.
+1457|Ma tistax tiftaħ tilwima fuq din l-ordni.
+1458|Agħżel suq
+1459|Daħħal titlu
+1460|Daħħal il-belt jew ir-raħal fejn dan huwa offrut.
+1461|Xi kliem fit-titlu jew fid-deskrizzjoni ma ġiex aċċettat. Jekk jogħġbok erġa' iktbu.
+1462|Din l-offerta m'għadhiex disponibbli.
+1463|Daħħal in-numru taċ-ċittadin tal-persuna li qed tipproponi.
+1464|Azzjoni mhux magħrufa.
+1465|L-ewwel agħżel il-fajl tas-CV tiegħek.
+1466|Ma nstab xejn utli f'dan is-CV. Imla l-oqsma bl-idejn, jew ipprova PDF b'test veru.
+1467|Password ħażina. Xejn ma nbidel.
+1468|Ikteb ir-raġuni għal din il-bidla. Xejn ma nbidel.
+1469|Dan ma jidhirx kodiċi ta' verifika ta' Google.
+1470|Djar u appartamenti
+1471|Karozzi u vetturi
+1472|Appartamenti, djar, art u uffiċċji, għall-bejgħ jew għall-kiri, mis-sidien u l-aġenziji.
+1473|Karozzi, muturi, vannijiet u spare parts, mis-sidien u n-negozjanti.
+1474|Software u apps
+1475|Liċenzji tas-software
+1476|Appartamenti
+1477|Djar
+1478|Art
+1479|Uffiċċji u ħwienet
+1480|Kmamar
+1481|Djar tal-vaganzi
+1482|Karozzi
+1483|Muturi
+1484|Vannijiet u trakkijiet
+1485|Makkinarju agrikolu
+1486|Spare parts u aċċessorji
+1487|Dgħajjes
+1488|Għall-bejgħ jew għall-kiri
+1489|Erja (m²)
+1490|Sular
+1491|Sena tal-bini
+1492|Tisħin
+1493|Għamla
+1494|Mudell
+1495|Kilometri
+1496|Fjuwil
+1497|Gerbox
+1498|Għall-bejgħ
+1499|Għall-kiri, kull xahar
+1500|Petrol
+1501|Diżil
+1502|Ibridu
+1503|Elettriku
+1504|LPG
+1505|Manwali
+1506|Awtomatiku
+1507|Jogħġobni
+1508|Inħobb
+1509|Tad-daħk
+1510|Sorpriża
+1511|Imdejjaq
+1512|Prosit
+1513|Ċentru għas-soluzzjoni tat-tilwimiet
+1514|Fejn jinsab il-każ
+1515|Persunal
+1516|Il-pass li jmiss
+1517|Jekk il-bejjiegħ ma jwiġibx sa dak il-ħin, il-flus imorru lura għand ix-xerrej awtomatikament.
+1518|Jekk ħadd ma jappella sa dak il-ħin, id-deċiżjoni tidħol fis-seħħ.
+1519|Jekk l-evalwaturi ma jlestux sa dak il-ħin, jiddeċiedi l-persunal ta' Econarca.
+1520|Iftaħ każ
+1521|L-ewwel ikteb lill-bejjiegħ: il-biċċa l-kbira tal-problemi jintemmu hemm. Iftaħ każ jekk il-konversazzjoni ma għenitx. Il-flus jibqgħu fil-kont ta' garanzija sakemm il-każ jiġi solvut.
+1522|X'tip ta' problema?
+1523|Fuq xiex ftehemtu
+1524|L-offerta, il-prezz, id-data, x'kien inkluż fil-prezz.
+1525|X'intalab jew inbidel wara
+1526|X'mar ħażin
+1527|Provi: ritratti tal-oġġett jew tax-xogħol, screenshots tal-messaġġi (sa 8)
+1528|Iftaħ il-każ
+1529|L-offerta kif kienet
+1530|Il-problema
+1531|Fajl tal-każ
+1532|Persunal ta' Econarca
+1533|Provi
+1534|Għad m'hemm xejn fil-fajl tal-każ.
+1535|It-tweġiba tiegħek
+1536|Ammont biex jiġi rimborsat (għal rimbors parzjali biss)
+1537|Spjega
+1538|Provi (sa 8 ritratti)
+1539|Ibgħat it-tweġiba
+1540|L-offerta tal-bejjiegħ
+1541|Irrimborsa parti mill-flus
+1542|Irranġa l-problema sa data
+1543|Itlob deċiżjoni
+1544|Possibbli wara t-tweġiba tal-bejjiegħ jew wara tlett ijiem.
+1545|Appella mid-deċiżjoni
+1546|Biss b'fatti ġodda. Il-persunal ta' Econarca jirrevedi l-każ kollu.
+1547|Appella
+1548|Żid provi
+1549|Żid mal-fajl tal-każ
+1550|Iddeċiedi abbażi tal-provi u ta' dak li ntlaħaq ftehim dwaru. L-ismijiet tax-xerrej u tal-bejjiegħ huma moħbija minnek.
+1551|Kif jiġu deċiżi l-każijiet, u l-liġijiet li jipproteġuk
+1552|Każijiet magħluqa
+1553|Solvuti bejn il-partijiet
+1554|Evalwaturi kwalifikati
+1555|Kif tiġi solvuta problema
+1556|L-ewwel konversazzjoni
+1557|Ikteb lill-parti l-oħra mill-ordni. Il-biċċa l-kbira tal-problemi jintemmu hemm.
+1558|Iftaħ każ bil-provi
+1559|Għid fuq xiex ftehemtu, x'intalab wara u x'mar ħażin; żid ritratti. Il-flus jibqgħu fil-kont ta' garanzija.
+1560|Il-bejjiegħ għandu tlett ijiem
+1561|Rimbors, rimbors parzjali, tiswija sa data, jew il-pożizzjoni tiegħu bil-provi. L-ebda tweġiba tfisser rimbors awtomatiku.
+1562|Jiddeċiedu evalwaturi kwalifikati
+1563|Jekk xorta ma taqblux, jiddeċiedu tliet evalwaturi bi storja twila u nadifa: rimbors, ħlas lill-bejjiegħ, jew qsim. Mhux bix-xorti.
+1564|Appell lill-persunal
+1565|Fi żmien jumejn, b'fatti ġodda. L-ordnijiet ta' valur għoli dejjem imorru għand il-persunal ta' Econarca.
+1566|Il-każijiet tiegħek
+1567|Sir evalwatur
+1568|L-evalwaturi huma ċittadini bi storja twila u nadifa. Jintgħażlu għal kull każ skont l-esperjenza fl-istess suq u skont kemm ftit każijiet kellhom dan l-aħħar; qatt bix-xorti, u qatt jekk innegozjaw ma' xi waħda mill-partijiet.
+1569|Ċittadin għal mill-inqas 90 jum
+1570|Mill-inqas 10 ordnijiet mitmuma
+1571|L-ebda każ mitluf fl-aħħar sena
+1572|Inti fil-lista tal-evalwaturi.
+1573|Itlaq mil-lista
+1574|Gwida tal-evalwatur
+1575|Iddeċiedi biss fuq dak li ntlaħaq ftehim dwaru u l-provi fil-fajl tal-każ.
+1576|Nuqqas ta' prova tal-kunsinna jmur kontra l-bejjiegħ; nuqqas ta' prova tad-difett imur kontra x-xerrej.
+1577|Agħżel qsim meta ż-żewġ partijiet għandhom parzjalment raġun.
+1578|Qatt tikkuntattja lill-partijiet. Iddikjara kull kunflitt ta' interess u tivvotax.
+1579|Qrajt il-gwida u se nsegwiha.
+1580|Ingħaqad mal-evalwaturi
+1581|Għadek ma tistax tevalwa każijiet: ara x'għad jonqos.
+1582|Econarca tlaqqa' xerrejja u bejjiegħa. Il-kuntratt għal kull ordni huwa bejn ix-xerrej u l-bejjiegħ; Econarca mhix parti fih u mhix responsabbli għall-oġġetti jew għax-xogħol. Econarca żżomm il-flus fil-kont ta' garanzija u tmexxi proċess ġust u dokumentat biex tiddeċiedi min jirċevihom.
+1583|Il-passi u l-iskadenzi tagħhom
+1584|Ix-xerrej jiftaħ każ bil-provi. L-offerta, kif kienet meta tħallset l-ordni, tinżamm fil-fajl tal-każ.
+1585|Il-bejjiegħ għandu 3 ijiem biex iwieġeb. Jekk ma jwiġibx, ix-xerrej jiġi rimborsat awtomatikament.
+1586|Jekk ma jintlaħaqx ftehim, tliet evalwaturi kwalifikati jiddeċiedu fi żmien 3 ijiem: rimbors, ħlas lill-bejjiegħ, jew qsim.
+1587|Id-deċiżjoni tidħol fis-seħħ wara jumejn jekk l-ebda parti ma tappella b'fatti ġodda; imbagħad jiddeċiedi l-persunal ta' Econarca.
+1588|Ordnijiet minn 500 USDC 'il fuq u każijiet mingħajr biżżejjed evalwaturi kwalifikati jiġu deċiżi mill-persunal ta' Econarca.
+1589|Min jista' jevalwa
+1590|Ċittadin għal mill-inqas 90 jum, b'mill-inqas 10 ordnijiet mitmuma u l-ebda każ mitluf fl-aħħar sena, li qara l-gwida tal-evalwatur. Qatt xi ħadd li nnegozja ma' xi waħda mill-partijiet jew irreġistra mill-istess netwerk. L-evalwaturi jaraw il-każ mingħajr l-ismijiet tal-partijiet.
+1591|Liġijiet li japplikaw
+1592|Direttiva tal-UE dwar id-drittijiet tal-konsumatur 2011/83/UE: meta tixtri minn kummerċjant mill-bogħod, normalment għandek 14-il jum biex tirtira mill-kuntratt.
+1593|Direttiva tal-UE dwar il-bejgħ ta' oġġetti (UE) 2019/771: l-oġġetti mixtrija minn kummerċjant iridu jkunu konformi mal-kuntratt, b'garanzija legali ta' mill-inqas sentejn.
+1594|Att tal-UE dwar is-Servizzi Diġitali (UE) 2022/2065: is-swieq online iridu jidentifikaw il-kummerċjanti (Artikolu 30) u joffru sistema ta' lmenti (Artikolu 20) u aċċess għal soluzzjoni ċertifikata tat-tilwimiet barra mill-qorti dwar id-deċiżjonijiet tal-pjattaforma (Artikolu 21).
+1595|Il-bejgħ bejn żewġ individwi privati normalment mhuwiex kopert mil-liġi tal-konsumatur; jiddeċiedu l-ftehim tagħhom u l-provi.
+1596|Tapplika wkoll il-liġi nazzjonali tal-konsumatur: fir-Rumanija l-awtorità tal-protezzjoni tal-konsumatur ANPC u l-Kodiċi Ċivili; f'kull pajjiż l-awtorità tal-protezzjoni tal-konsumatur u l-qrati tiegħu.
+1597|Il-pjattaforma online tal-UE għas-soluzzjoni tat-tilwimiet ingħalqet fl-20 ta' Lulju 2025. F'tilwima tal-konsumatur ma' kummerċjant xorta tista' tmur għand korp approvat ta' soluzzjoni barra mill-qorti f'pajjiżek, jew għand iċ-Ċentru Ewropew tal-Konsumatur jekk il-bejjiegħ ikun f'pajjiż ieħor tal-UE.
+1598|Deċiżjoni ta' Econarca ma tneħħilekx id-dritt li tmur il-qorti jew għand awtorità tal-konsumatur.
+1599|Matul il-pilota l-flus kollha huma USDC tat-test. Avukat se jirrevedi dawn ir-regoli qabel ma jinxtegħlu l-flus veri.
+1600|Iftaħ il-fajl tal-każ
+1601|Ikteb lill-bejjiegħ
+1602|Hemm xi ħaġa ħażina: iftaħ każ
+1603|X'inhi Econarca?
+1604|Econarca hija suq u nazzjon ta' ċittadini: in-nies f'{country} joffru servizzi, xogħol fl-indirizz, oġġetti, proprjetà u karozzi, u jmexxu t-teżor, is-sala tal-belt u ċ-ċentru għas-soluzzjoni tat-tilwimiet tagħhom.
+1605|Kif issib xogħol jew klijenti f'{country}?
+1606|Sir ċittadin, agħżel il-professjoni u l-belt tiegħek u ippubblika dak li toffri. Ix-xerrejja jfittxu skont is-suq, il-professjoni u l-belt; il-paġna tan-negozju u s-CV tiegħek jgħinuhom jagħżluk.
+1607|Kif huma protetti l-flus tiegħi?
+1608|Ix-xerrej iħallas fil-kont ta' garanzija. Il-flus jaslu għand il-bejjiegħ meta x-xerrej jikkonferma, wara ż-żmien tar-rilaxx, jew wara deċiżjoni taċ-ċentru għas-soluzzjoni tat-tilwimiet.
+1609|Kemm tiswa?
+1610|Il-pubblikazzjoni hija b'xejn. Kummissjoni żgħira tittieħed biss fuq bejgħ mitmum, u t-taxxa tal-pajjiż, stabbilita mill-gvernatur elett tiegħu, tmur fit-teżor tiegħu. Ir-rati kollha huma pubbliċi fuq il-paġna tat-trasparenza.
+1611|Dawn huma flus veri?
+1612|Għadhom le: il-pilota juża USDC tat-test. L-USDC veru jinxtegħel meta Econarca jkollha biżżejjed ċittadini biex ikun jagħmel sens. Jekk tiltaqgħu personalment, tistgħu wkoll taqblu li tħallsu bil-munita lokali barra mill-pjattaforma.
+1613|Min imexxi {country} fuq Econarca?
+1614|Iċ-ċittadini tiegħu: kull xahar jeleġġu gvernatur u erba' membri tal-kunsill u jivvotaw kif jintefaq it-teżor.
+1615|Mistoqsijiet dwar Econarca f'{country}
+1616|USDC veri: għadhom le
+1617|Illum kull bilanċ ta' Econarca huwa f'USDC tat-test: m'għandux valur u ma jistax jiġi rtirat. Madankollu tista' tippubblika, tixtri, tbigħ u tuża s-servizzi kollha bih. Jekk tiltaqa' ma' xerrej jew bejjiegħ personalment, tistgħu taqblu li tħallsu bil-munita lokali barra mill-pjattaforma; Econarca ma timmaniġġjax dawk il-flus.
+1618|L-USDC veru jinxtegħel meta Econarca jkollha biżżejjed ċittadini biex ikun jagħmel sens. Imbagħad tkun tista' tirċievi ħlasijiet fil-kartieri tiegħek. Diġà tista' tissejvja l-indirizzi USDC tiegħek hawn, anke diversi, u tneħħihom meta trid. Econarca qatt mhi se titolbok iċ-ċwievet privati jew il-frażijiet ta' rkupru tiegħek.
+1619|Żid indirizz USDC
+1620|Netwerk
+1621|Indirizz
+1622|Isem (mhux obbligatorju)
+1623|Pereżempju: kartiera tal-mobile
+1624|Issejvja l-indirizz
+1625|Dettalji legali
+1626|Il-kumpaniji u l-persuni li jaħdmu għal rashom irreġistrati jistgħu juru d-dettalji uffiċjali tagħhom. Jiġu ċċekkjati minnufih fir-reġistru pubbliku: ANAF fir-Rumanija, VIES għan-numri tal-VAT tal-UE.
+1627|Ikkonfermat minn
+1628|fi
+1629|Isem legali
+1630|Numru tar-reġistrazzjoni (CUI, numru tal-kumpanija)
+1631|Numru tal-VAT
+1632|Issejvja u ċċekkja
+1633|Kumpanija ċċekkjata
+1634|Nru tar-reġ.
+1635|VAT
+1636|mhux iċċekkjat
+1637|Fetaħ il-każ
+1638|Żied provi
+1639|Irrimborsa l-flus
+1640|Offra rimbors parzjali
+1641|Offra tiswija
+1642|Wieġeb u ma qabilx
+1643|Aċċetta l-offerta
+1644|Irrifjuta l-offerta
+1645|Talab deċiżjoni
+1646|Evalwaturi magħżula
+1647|Mibgħut lill-persunal ta' Econarca
+1648|L-evalwaturi ddeċidew
+1649|Appella
+1650|Il-persunal iddeċieda
+1651|Deċiżjoni awtomatika
+1652|Każ magħluq
+1653|Każ miftuħ
+1654|Ix-xerrej u l-bejjiegħ qed jitkellmu
+1655|Jiddeċiedu l-evalwaturi
+1656|Żmien tal-appell
+1657|Magħluq
+1658|Irrimborsa l-flus kollha
+1659|Ma naqbilx: din hija l-pożizzjoni tiegħi
+1660|Jiddeċiedi l-persunal ta' Econarca
+1661|Dan il-każ diġà magħluq.
+1662|Ix-xerrej u l-bejjiegħ biss jistgħu jżidu mal-fajl tal-każ.
+1663|Il-bejjiegħ biss jista' jwieġeb għal dan il-każ.
+1664|Il-każ diġà qiegħed għand l-evalwaturi.
+1665|Offri parti mill-prezz: aktar minn xejn u inqas mill-prezz kollu.
+1666|Għid x'se tirranġa u sa liema data.
+1667|Spjega l-pożizzjoni tiegħek f'sentenza jew tnejn.
+1668|Ix-xerrej biss jista' jwieġeb għall-offerta tal-bejjiegħ.
+1669|L-ebda offerta ma qed tistenna tweġiba.
+1670|L-ewwel aqra l-gwida tal-evalwatur u immarka l-kaxxa.
+1671|Ix-xerrej u l-bejjiegħ biss jistgħu jitolbu deċiżjoni.
+1672|Il-bejjiegħ għandu tlett ijiem biex iwieġeb qabel ma tkun tista' tintalab deċiżjoni.
+1673|Agħżel waħda mid-deċiżjonijiet.
+1674|Agħti r-raġuni f'sentenza jew tnejn.
+1675|Dan il-każ mhux qed jistenna l-evalwaturi.
+1676|Mintix evalwatur ta' dan il-każ jew diġà vvotajt.
+1677|Ix-xerrej u l-bejjiegħ biss jistgħu jappellaw.
+1678|M'hemmx deċiżjoni x'tappella minnha.
+1679|Appell jeħtieġ fatti ġodda: spjegahom fi ftit sentenzi.
+1680|M'hemmx kumpanija b'dan is-CUI fir-reġistru ANAF.
+1681|Kontribwent inattiv fir-reġistru ANAF.
+1682|Ir-reġistru tal-VAT ta' dan il-pajjiż mhux qed iwieġeb bħalissa. Erġa' pprova aktar tard.
+1683|Ir-reġistru ma setax jintlaħaq. Erġa' pprova aktar tard.
+1684|Għad m'hemmx reġistru pubbliku b'xejn imqabbad għal dan il-pajjiż. In-numri jidhru kif daħħaltom.
+1685|L-ewwel oħloq il-paġna tan-negozju tiegħek.
+1686|Daħħal numru tar-reġistrazzjoni jew numru tal-VAT.
+1687|Agħżel in-netwerk tal-indirizz.
+1688|Dan ma jidhirx indirizz ta' dak in-netwerk. Erġa' kkupjah mill-app tal-kartiera tiegħek.
+1689|Sa għaxar indirizzi. L-ewwel neħħi wieħed.
+1690|Dan l-indirizz diġà jinsab fil-lista tiegħek.
+1691|Dan l-indirizz mhuwiex fil-lista tiegħek.
+1692|Ippowstjat fil-pjazza tal-belt.
+1693|Maqsum fil-grupp.
+1694|Ma ġiex ikkunsinnat
+1695|Mhux kif deskritt
+1696|Xogħol mhux mitmum
+1697|Kwalità ħażina
+1698|Xi ħaġa oħra
+1699|Aqsam il-flus bin-nofs
+1700|Dak li offra l-bejjiegħ, kif kien meta nfetaħ il-każ (ir-riklam jista' jinbidel wara).
+1701|Seba' swieq: xogħol online, xogħol fl-indirizz tiegħek, ħwienet, oġġetti użati, ikel lokali, proprjetà u karozzi.
+1702|Evalwatur
+1703|It-tilwimiet bejn xerrej u bejjiegħ jiġu solvuti l-ewwel b'konversazzjoni, imbagħad minn tliet evalwaturi kwalifikati bi storja twila u nadifa. Qatt bix-xorti.
+1704|Jekk xi ħaġa ma tkunx sew, iftaħ każ. Il-bejjiegħ jista' jirrimborsa l-flus, jew jiddeċiedu tliet evalwaturi kwalifikati.
+1705|Tliet evalwaturi kwalifikati bi storja twila u nadifa għal kull każ. Mhux bix-xorti, mhux l-operatur, mhux il-gvernatur.
+1706|Il-ħlas ikkontestat jibqa' fil-kont ta' garanzija sakemm jiġi deċiż il-każ. L-evalwaturi għadhom ma jitħallsux.
+1707|Evalwaturi kwalifikati jsolvu t-tilwimiet bejn xerrej u bejjiegħ abbażi tal-provi.
+1708|Insejt il-password?
+1709|Iċċekkja l-email tiegħek.
+1710|Jekk kont juża dan l-indirizz, ibgħatna link biex tagħżel password ġdida. Taħdem għal siegħa.
+1711|Jekk ma jaslux fi ftit minuti, iċċekkja l-folder tal-ispam.
+1712|Daħħal l-email tal-kont tiegħek. Se nibagħtulek link biex tagħżel password ġdida.
+1713|Ibgħat il-link
+1714|Agħżel password ġdida
+1715|Dan il-link skada jew intuża diġà. Itlob wieħed ġdid.
+1716|Ibgħat link ġdid
+1717|Apparati oħra li daħlu f'dan il-kont se joħorġu.
+1718|Issejvja l-password il-ġdida
+1719|Kodiċi tal-authenticator
+1720|Kodiċi ta' 6 ċifri mill-app tal-authenticator tiegħek
+1721|Ħames kodiċijiet ħżiena jimblokkaw dan il-pass għal 15-il minuta. Tlift it-telefon? Ikteb lil support@econarca.com.
+1722|Kuntatt u rapporti ta' bugs
+1723|Grazzi. Irċevejna l-messaġġ tiegħek.
+1724|Numru
+1725|Naqraw kull rapport. Jekk neħtieġu aktar dettalji, nirrispondu fuq l-email tiegħek; iċċekkja wkoll il-folder tal-ispam.
+1726|Sibt xi ħaġa li ma taħdimx, jew tidher ħażina? Għidilna x'għamilt u x'ġara. L-iskrinxots jgħinu ħafna.
+1727|Dwar xiex hu?
+1728|Xi ħaġa ma taħdimx (bug)
+1729|Mistoqsija
+1730|Idea
+1731|L-email tiegħek
+1732|Il-paġna fejn ġara (mhux obbligatorju)
+1733|X'ġara?
+1734|Skrinxots jew ritratti (sa 4)
+1735|Il-tim tagħna biss jista' jarahom. Aħbi l-passwords u d-dettalji privati qabel tibgħathom.
+1736|ikkonfermat
+1737|Ikkonferma l-email tiegħek: bgħatna link lil
+1738|Jekk ma wasalx, iċċekkja l-folder tal-ispam.
+1739|Ibgħatha mill-ġdid
+1740|Kodiċi tal-authenticator (mhux obbligatorju)
+1741|Mixgħul
+1742|Id-dħul jitlob kodiċi ta' 6 ċifri mill-app tal-authenticator tiegħek wara l-password.
+1743|Itfi l-authenticator
+1744|Il-kodiċi attwali ta' 6 ċifri
+1745|Itfi
+1746|It-tieni pass iżomm il-kont tiegħek sigur anke jekk xi ħadd isir jaf il-password tiegħek. Żid din iċ-ċavetta ma' app tal-authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), imbagħad ikkonferma b'kodiċi.
+1747|Ċavetta
+1748|Iftaħ f'app tal-authenticator fuq dan it-telefon
+1749|Il-kodiċi ta' 6 ċifri li turi l-app
+1750|Żomm kopja taċ-ċavetta x'imkien sigur. Jekk titlef it-telefon, ikteb lil support@econarca.com u nerġgħu nissettjawha wara li nivverifikaw li int.
+1751|Qabbad
+1752|Irrapporta bug
+1753|Diġà bgħatna tliet emails f'din is-siegħa. Stenna ftit, u iċċekkja l-folder tal-ispam.
+1754|L-ewwel ikkonferma l-email tiegħek. Bgħatnielek link; jekk ma wasalx, iċċekkja l-folder tal-ispam jew ibgħatha mill-ġdid mill-profil tiegħek.
+1755|Wisq tentattivi. Stenna siegħa u erġa' pprova.
+1756|L-authenticator diġà mixgħul.
+1757|L-authenticator diġà mitfi.
+1758|Iddeskrivi f'ftit kliem x'ġara.
+1759|Bgħatt ħafna rapporti llum. Grazzi; se naqrawhom qabel ma jaslu aktar.
+1760|Idħol mill-ġdid: il-pass tal-kodiċi skada wara 10 minuti.
+1761|L-email tiegħek hi kkonfermata. Grazzi.
+1762|Bgħatna l-email mill-ġdid. Jekk ma tasalx fi ftit minuti, iċċekkja l-folder tal-ispam.
+1763|Il-password il-ġdida tiegħek ġiet issejvjata. Idħol biha.
+1764|L-authenticator mixgħul. Minn issa d-dħul se jitlob kodiċi.
+1765|L-authenticator mitfi.
+1766|Ikteb lil Econarca, jew irrapporta bug b'skrinxots.
+1767|Bgħatnielek email biex nikkonfermaw l-indirizz tiegħek. Jekk ma tasalx fi ftit minuti, iċċekkja l-folder tal-ispam.
+1768|Ikkonferma l-email tiegħek għal Econarca
+1769|Irrisetja l-password tiegħek ta' Econarca
+1770|Ikteb lilna, jew irrapporta bug b'skrinxots biex inkunu nistgħu nsewwuh.
+1771|Bonġu {name},
+1772|Ikkonferma l-indirizz tal-email tiegħek għal Econarca billi tiftaħ dan il-link:
+1773|Il-link jaħdem għal 48 siegħa. Jekk ma ħloqtx kont, injora din l-email.
+1774|Xi ħadd talab li jirrisetja l-password tal-kont tiegħek ta' Econarca. Biex tagħżel password ġdida, iftaħ dan il-link:
+1775|Il-link jaħdem għal siegħa u jista' jintuża darba biss. Jekk ma kontx int, injora din l-email; il-password tiegħek tibqa' l-istess.
+1776|{country}: servizzi, xogħol fuq il-post, oġġetti tal-ħwienet, oġġetti użati u ikel lokali offruti miċ-ċittadini fuq Econarca.
+1777|{country}: belt li tibni billi taħdem, fuq Econarca.
+1778|{country}: dak li jippostjaw iċ-ċittadini u n-negozji fuq Econarca.
+1779|{country}: servizzi, xogħol u oġġetti fuq Econarca.
+1780|{city}, {country}: ċittadini, negozji u anunzji fuq Econarca.
+1781|{country}: il-flus pubbliċi fuq Econarca. Minn fejn jaslu, kif iċ-ċittadini jiddeċiedu li jonfquhom u fejn marru.
+1782|Kif Econarca issolvi l-problemi bejn ix-xerrejja u l-bejjiegħa, u l-liġijiet li jipproteġu lit-tnejn.
+1784|suq online, servizzi, xogħol freelance, xogħol lokali, xiri u bejgħ, oġġetti użati, ikel lokali, ħwienet, logħba tal-ekonomija, ċittadini, elezzjonijiet
+1785|{country}: servizzi, xogħol u oġġetti
+1786|Il-paġna tan-negozju tiegħek hija lesta. Żid dak li toffri: kull elenku jidher hawn u jista' jinstab fuq Google.
+1787|Il-paġna tan-negozju tiegħek issa hija kumpanija. Stieden lin-nies li taħdem magħhom.
+1788|Il-kumpanija magħluqa. Il-paġna tan-negozju tiegħek tibqa'.
+1789|Uriha wkoll fis-suq, mhux biss fuq il-paġna tan-negozju tiegħi
+1790|Fi kwalunkwe każ tkun fuq il-paġna tan-negozju tiegħek u tista' tinstab fuq Google.
+1791|Ġie ppubblikat fuq il-paġna tan-negozju tiegħek
+1792|Tim
+1793|Għad m'hemm xejn offrut. Żid l-ewwel prodott jew servizz tiegħek: jidher hawn u jista' jinstab fuq Google.
+1794|Taħdem ma' oħrajn taħt isem wieħed? Agħmel din il-paġna kumpanija u stiedinhom. Kull persuna xorta titħallas għall-elenki tagħha stess.
+1795|Agħmilha kumpanija
+1796|Kumpanija hija l-paġna tan-negozju tiegħek b'tim. Ma teħtieġhiex biex tbigħ: il-paġna tan-negozju tiegħek biżżejjed. Agħmilha kumpanija meta taħdem ma' oħrajn taħt isem wieħed.
+1797|Il-paġna tan-negozju tagħha tinħoloq magħha.
+1798|Il-paġna tiegħek għal dak li tbigħ jew toffri, li tinstab fuq Google. Żid tim biex issir kumpanija.
+1799|biss fuq il-paġna tan-negozju tiegħek
+1800|Imblokka
+1801|Neħħi l-imblokk
+1802|Ċittadini imblukkati
+1803|Messaġġ imħassar
+1804|Imblokkajt lil dan iċ-ċittadin. Ma jistax jiktiblek.
+1805|Ħadd mhu imblukkat.
+1806|Imblukkat. Ma jistax jiktiblek aktar.
+1807|L-imblokk tneħħa.
+1808|Il-messaġġ jista' jbiddlu biss min bagħtu.
+1809|Dan il-messaġġ tħassar.
+1810|{name} ġie elett gvernatur.
+1811|L-elezzjoni għalqet mingħajr voti. Il-kariga tibqa' kif kienet.
+1812|L-ebda kandidat għall-kunsill ma kiseb voti. Il-kunsill jibqa' kif kien.
+1813|Eletti fil-kunsill: {names}.
+1814|{name} qed jikkontesta għal gvernatur.
+1815|{name} qed jikkontesta għall-kunsill.
+1816|{name} aċċetta proposta u qed jikkontesta għal gvernatur.
+1817|Id-dazju tal-importazzjoni ġie stabbilit għal {duty}% fuq oġġetti mixtrija minn pajjiżi oħra. Ordnijiet ġodda biss.
+1818|It-taxxi ġew stabbiliti għal {services}% fuq servizzi u {goods}% fuq oġġetti. Ordnijiet ġodda biss.
+1819|L-operatur stabbilixxa t-taxxi għal {services}% fuq servizzi u {goods}% fuq oġġetti. Ordnijiet ġodda biss.
+1820|{name} ġie elett sindku ta' {city}.
+1821|{name} qed jikkontesta għal sindku ta' {city}.
+1822|Każ {case} magħluq: flus lura lix-xerrej.
+1823|Każ {case} magħluq: il-bejjiegħ tħallas.
+1824|Każ {case} magħluq: flus maqsuma bejn ix-xerrej u l-bejjiegħ.
+1825|{name} ġie elett gvernatur (gvern ta' dimostrazzjoni).
+1826|{name} telaq mill-kunsill.
+1827|Proposta ġdida fir-rawnd tal-baġit {round}: "{title}", {amount} USDC lil {name}.
+1828|Rawnd tal-baġit {round}: it-tqassim ta' {amount} USDC ġie stabbilit awtomatikament skont l-appoġġ. Iċ-ċittadini jivvotaw għal {days} jiem.
+1829|Rawnd tal-baġit {round}: it-tqassim ta' {amount} USDC stabbilewh il-gvernatur u l-kunsill. Iċ-ċittadini jivvotaw għal {days} jiem.
+1830|Ir-rawnd tal-baġit {round} għalaq mingħajr deċiżjoni: l-ebda proposta ma kellha appoġġ. Infetaħ rawnd ġdid.
+1831|Rawnd tal-baġit {round}: {count} proposti jgħaddu. Il-gvernatur u l-kunsill jistabbilixxu l-ammonti fi ħdan {amount} USDC.
+1832|Ir-rawnd tal-baġit {round} skada: ivvotaw inqas minn {min} ċittadini. Il-flus jibqgħu fit-teżor.
+1833|Ir-rawnd tal-baġit {round} ġie miċħud: {pct}% iva. Il-flus jibqgħu fit-teżor.
+1834|Ir-rawnd tal-baġit {round} għadda b'{pct}% iva: tħallsu {amount} USDC mit-teżor.
+1835|L-ekonomija kollha
+1836|Prezzijiet maż-żmien
+1837|Indiċi tal-prezzijiet: il-prezz medju ta' kull suq meta mqabbel mal-ewwel ġimgħa ta' kummerċ tiegħu (= 100), l-aħħar 12-il ġimgħa.
+1838|Għad m'hemmx biżżejjed kummerċ biex jintwerew il-prezzijiet maż-żmien.
+1839|Din il-paġna ma teżistix
+1840|L-indirizz jista' jkun miktub ħażin, jew is-sid neħħa l-paġna.
+1841|Xi ħaġa marret ħażin min-naħa tagħna
+1842|Xejn ma ntilef u l-ebda flus ma ċċaqilqu. Mur lura u erġa' pprova; jekk kont qed tibgħat ritratt, ipprova wieħed iżgħar.
+1843|Il-fajl huwa kbir wisq
+1844|Ir-ritratti jistgħu jkunu sa 20 MB. Agħżel wieħed iżgħar u erġa' pprova.
+1845|Il-formola skadiet
+1846|Mur lura, erġa' tella' l-paġna u ibgħatha mill-ġdid. Xejn ma nbidel.
+1847|Dan ma jistax isir
+1848|Mur lura u erġa' pprova.
+1849|Lura
+1850|Jekk jibqa' jiġri, ikteb lil {email} u għid x'kont qed tagħmel. Kodiċi {code}.
+1851|Ir-reviżur ġie sostitwit
+1852|Il-profitt jingħadd pajjiż b'pajjiż: dak li jinqala' f'pajjiżek jinqasam biss bejn iċ-ċittadini tiegħu, u għalik jgħoddu biss iċ-ċittadini li stidint f'pajjiżek stess.
+1853|ipproponiek għall-kunsill.
+1854|Numru taċ-ċittadin jew isem sħiħ
+1855|L-ebda ċittadin ta' dan il-pajjiż m'għandu dak l-isem jew numru.
+1985|Wisq talbiet
+1986|Stenna minuta u erġa' pprova.
+1856|Dokument abjad
+1857|Mistoqsijiet u tweġibiet
+1858|Kif tuża Econarca
+1859|Kummissjoni tal-pjattaforma skont is-suq
+1860|L-aħħar aġġornament
+1861|Mistoqsijiet li n-nies jagħmlu dwar Econarca: sigurtà, tariffi, il-bonus ta' kull xahar, elezzjonijiet, tilwim, kriptaġġ u USDC veru.
+1862|Pass pass: sir ċittadin, biegħ, ixtri b'mod sigur, iftaħ paġna tan-negozju, solvi problema, ivvota, uża t-teżor, stieden nies u ipproteġi l-kont tiegħek.
+1863|X'inhi Econarca, liema problemi ssolvi, kif jaħdmu l-ekonomija, il-qsim tal-profitt u l-gvern tagħha, is-sigurtà tagħha u l-pjan għal USDC veru.
+1864|X'inhi Econarca
+1865|Econarca hija suq u nazzjon ta' ċittadini f'kull pajjiż tad-dinja.
+1866|In-nies joffru servizzi, xogħol f'indirizz, oġġetti tal-ħwienet, affarijiet użati, ikel lokali, djar u vetturi, u x-xerrejja jħallsu permezz ta' kont ta' garanzija.
+1867|Kull pajjiż fuq Econarca jmexxuh iċ-ċittadini tiegħu stess: kull xahar jeleġġu gvernatur u kunsill, jivvutaw dwar kif jintefaq it-teżor tagħhom u jsolvu t-tilwim permezz ta' reviżuri kwalifikati.
+1868|Bnietha u tħaddimha Qubitpage. Matul il-pilota kull bilanċ huwa USDC tat-test: xejn għadu ma jiswa jew idaħħal flus veri.
+1869|Il-problemi li jiffaċċjaw in-nies illum
+1870|Diffiċli ssib xogħol onest u klijenti onesti. Is-sengħa lokali, il-bdiewa u l-ħwienet żgħar jiddependu fuq pjattaformi kbar li jieħdu tariffi għoljin, jaħbu r-regoli u jistgħu jagħlqu kont mingħajr spjegazzjoni.
+1871|Xerrejja u bejjiegħa li ma jafux lil xulxin m'għandhom l-ebda mod sigur kif iħallsu: naħa waħda dejjem tieħu r-riskju li tibgħat l-ewwel il-flus jew il-merkanzija.
+1872|Il-ħlasijiet bejn il-pajjiżi huma bil-mod u għaljin, u ħafna nies m'għandhomx kont bankarju jew karta li taħdem barra.
+1873|Reviżjonijiet foloz, kontijiet foloz u tilwim mhux ċar jagħmlu l-kummerċ onlajn jidher mhux sigur.
+1874|Iċ-ċittadini rarament jaraw kif jinġabru u jintefqu l-flus pubbliċi, u ftit għandhom x'jgħidu dwarhom.
+1875|X'issolvi Econarca
+1876|Garanzija għal kull ordni: il-flus tax-xerrej jistennew f'kont newtrali u jaslu għand il-bejjiegħ biss meta x-xerrej jikkonferma, meta jgħaddi l-ħin tar-rilaxx, jew wara deċiżjoni f'tilwima.
+1877|Tariffi baxxi u pubbliċi: kummissjoni żgħira tittieħed biss minn bejgħ komplut, u r-rata ta' kull suq tintwera qabel ma tixtri jew tbigħ.
+1878|Munita waħda għal kulħadd: prezzijiet u ħlasijiet f'USDC, dollaru diġitali, biex bennej fir-Rumanija u klijent fil-Brażil jinnegozjaw mingħajr uffiċċji tal-kambju.
+1879|Tilwim ġust: l-ewwel jitkellmu ż-żewġ naħat; imbagħad jiddeċiedu reviżuri b'rekord twil u nadif; każijiet ta' valur għoli u appelli jmorru għand l-istaff. Qatt bix-xorti.
+1880|Flus pubbliċi trasparenti: it-taxxa żgħira fuq il-bejgħ ta' kull pajjiż tmur fit-teżor tiegħu stess, u ċ-ċittadini jiddeċiedu kif tintefaq f'rawnds pubbliċi tal-baġit li kulħadd jista' jsegwi fil-ktieb tal-kontijiet.
+1881|Sehem mill-profitt għan-nies li jibnuha: 49% tal-profitt tal-pjattaforma jinqasam kull xahar maċ-ċittadini li jġibu kummerċ veru, pajjiż b'pajjiż.
+1882|Kif taħdem l-ekonomija
+1883|Kull ħlas jinkiteb darbtejn f'ktieb tal-kontijiet b'entrata doppja, għalhekk it-total tal-kontijiet kollha dejjem jaqbel. Kulħadd jista' jiċċekkjah fil-paġna Trasparenza.
+1884|Meta ordni titlesta, il-bejjiegħ jirċievi l-prezz bla l-kummissjoni tal-pjattaforma u t-taxxa tal-pajjiż.
+1885|Il-kummissjoni tal-pjattaforma tħallas is-servers, l-iżvilupp u l-appoġġ. Dak li jibqa' wara l-ispejjeż huwa l-profitt.
+1886|Il-kontijiet jinżammu pajjiż b'pajjiż. 49% tal-profitt ta' kull pajjiż jinqasam biss bejn iċ-ċittadini ta' dak il-pajjiż; l-operatur iżomm 51%.
+1887|Is-sehem tiegħek jiddependi mill-kummissjonijiet taċ-ċittadini li ġibt f'pajjiżek (l-ewwel 24 xahar tagħhom) flimkien ma' 70% tal-kummissjonijiet fuq il-bejgħ tiegħek, immultiplikati bil-lealtà, li tikber minn 1.0 għal 2.0 matul 24 xahar.
+1888|Ħadd ma jieħu aktar minn 5% tal-fond ta' pajjiż meta jkun hemm ħafna kontributuri; dak li ċittadin fil-limitu ma jistax jieħu jmur għand l-oħrajn. Ir-reġistrazzjonijiet waħedhom ma jdaħħlu xejn.
+1889|Kif pajjiż jiggverna lilu nnifsu
+1890|Kull xahar iċ-ċittadini jeleġġu gvernatur u kunsill ta' erbgħa. Kulħadd jista' joħroġ għall-elezzjoni, u kulħadd jista' jipproponi ċittadin ieħor, li jidher fil-lista biss wara li jaċċetta.
+1891|Il-voti jingħaddu wieħed għal kull persuna: kontijiet irreġistrati mill-istess netwerk jingħaddu flimkien darba.
+1892|Il-gvernatur jiffissa t-taxxi tal-pajjiż f'limiti fissi: servizzi minn 1 sa 5%, oġġetti minn 0.5 sa 2%, dazju fuq l-importazzjoni minn 0 sa 5%. Il-bidliet japplikaw biss għal ordnijiet ġodda u jiġu ppubblikati fil-gazzetta.
+1893|It-teżor jintefaq f'rawnds tal-baġit: iċ-ċittadini jipproponu użi, il-ħamsa bl-akbar appoġġ jgħaddu, il-gvernatur u l-kunsill jiffissaw l-ammonti, u ċ-ċittadini kollha jivvutaw fuq id-distribuzzjoni kollha.
+1894|Il-voti fuq it-teżor jitqiesu skont ir-reputazzjoni, minn 1.0 sa 3.0, għalhekk kontijiet foloz ma jiswew xejn, u ħadd ma jista' jivvota għall-benefiċċju tiegħu stess.
+1895|Sigurtà u teknoloġija
+1896|Econarca taħdem fuq is-servers dedikati tagħha stess, b'Python (FastAPI) u database PostgreSQL wara s-server tal-web Caddy.
+1897|Il-konnessjonijiet kollha jużaw TLS 1.3 bi skambju ibridu ta' ċwievet post-kwantistiku (X25519 ma' ML-KEM-768), għalhekk it-traffiku rreġistrat jibqa' protett anke kontra kompjuters kwantistiċi futuri.
+1898|Is-servers jintlaħqu biss b'ċwievet Ed25519 fuq SSH li joffri l-ewwel skambju ta' ċwievet post-kwantistiku; il-passwords ma jistgħux jintużaw biex tidħol fihom.
+1899|Il-passwords jinħażnu bi scrypt bi spiża għolja u qatt f'forma li tinqara. Id-dħul jiġi msakkar wara tentattivi ħżiena ripetuti, u jista' jinxtegħel it-tieni pass b'app ta' awtentikazzjoni; l-amministraturi jużawh.
+1900|Kull formola hija protetta kontra l-falsifikazzjoni, ir-ritratti mtellgħa jiġu kkodifikati mill-ġdid, u headers stretti tas-sigurtà jwaqqfu lis-sit milli jitqiegħed f'qafas jew jgħabbi skripts barranin.
+1901|Ir-rati pubbliċi tat-tariffi, il-verifika tal-ktieb tal-kontijiet u l-istatistika huma miftuħa għal kulħadd.
+1902|USDC veru: il-pjan
+1903|L-USDC veru jinxtegħel meta Econarca jkollha biżżejjed ċittadini biex ikun jagħmel sens. Sa dakinhar kollox huwa flus tat-test.
+1904|Imbagħad kull ċittadin ikollu kartiera personali fuq Econarca. Timliha billi tibgħat USDC mill-kartiera tiegħek jew minn borża, fuq wieħed min-netwerks appoġġjati.
+1905|Tonfoqha fuq Econarca bħal illum: il-prezz imur fil-garanzija u jasal għand il-bejjiegħ meta l-ordni titlesta.
+1906|Tista' tiġbed fi kwalunkwe ħin għall-indirizzi USDC li ssejvjajt fil-kartiera. Minn hemm tista' żżommhom, tibgħathom lil kulħadd jew tbiddilhom fi flus lokali f'borża jew b'karta li taċċetta USDC, fejn dan huwa permess.
+1907|Garanziji kbar jinżammu f'kontijiet tnejn-minn-tlieta fuq il-blockchain, il-verifiki tal-identità jsegwu l-liġi ta' kull pajjiż, u Econarca qatt mhi se titlob iċ-ċwievet privati jew il-kliem ta' rkupru tiegħek.
+1908|Econarca hija sigura?
+1909|Il-ħlasijiet jistennew fil-garanzija sakemm l-ordni titlesta, kull bilanċ jiġi ċċekkjat minn ktieb tal-kontijiet b'entrata doppja, il-konnessjonijiet jużaw kriptaġġ post-kwantistiku, u t-tilwim jiddeċiduh reviżuri kwalifikati jew l-istaff. Matul il-pilota jintuża biss USDC tat-test, għalhekk l-ebda flus veri mhuma f'riskju.
+1910|Econarca hija b'xejn?
+1911|Is-sħubija, il-pubblikazzjoni u l-esplorazzjoni huma b'xejn. Kummissjoni żgħira tittieħed biss minn bejgħ komplut; ir-rata ta' kull suq hija pubblika.
+1912|X'inhu USDC?
+1913|USDC huwa dollaru diġitali: USDC wieħed suppost jiswa dollaru Amerikan wieħed. Econarca tużah biex nies f'pajjiżi differenti jinnegozjaw f'munita waħda. Fil-pilota l-USDC kollu huwa flus tat-test.
+1914|Kif naqla' l-flus fuq Econarca?
+1915|Biegħ servizzi, xogħol, oġġetti jew affarijiet li m'għadekx teħtieġ; aħdem għal kumpanija fuq Econarca; irbaħ għotjiet mit-teżor; u irċievi l-bonus ta' kontribuzzjoni ta' kull xahar meta ġġib kummerċ veru f'pajjiżek.
+1916|Kif jaħdem il-bonus ta' kull xahar?
+1917|Kull xahar 49% tal-profitt tal-pjattaforma f'pajjiżek jinqasam bejn iċ-ċittadini tiegħu skont il-kontribuzzjoni: il-kummissjonijiet fuq il-bejgħ tiegħek jingħaddu b'70%, u l-kummissjonijiet minn ċittadini li ġibt f'pajjiżek jingħaddu kollha matul l-ewwel 24 xahar tagħhom. Il-lealtà tgħolli s-sehem tiegħek sa darbtejn f'sentejn.
+1918|Għaliex il-profitt jinqasam pajjiż b'pajjiż?
+1919|Biex dak li jinqala' f'pajjiż jibqa' għand in-nies li ħolquh. Pajjiż b'ħafna membri ma jistax jieħu s-sehem ta' pajjiż iżgħar.
+1920|Liema tariffi se nħallas?
+1921|Ix-xerrej iħallas il-prezz elenkat. Il-bejjiegħ jirċevih bla l-kummissjoni tal-pjattaforma tas-suq u t-taxxa tal-pajjiż. Iż-żewġ ammonti jintwerew fuq kull reklam qabel ma tixtri.
+1922|Kif huma protetti flusi meta nixtri?
+1923|Il-ħlas tiegħek jistenna fil-garanzija. Il-bejjiegħ jiksbu meta tikkonferma l-kunsinna, meta jgħaddi l-ħin tar-rilaxx mingħajr ilment, jew wara deċiżjoni f'tilwima.
+1924|X'jiġri jekk xi ħaġa tmur ħażin f'ordni?
+1925|Iftaħ każ mill-ordni tiegħek. Il-bejjiegħ għandu tlett ijiem biex iwieġeb; jekk ma taqblux, jiddeċiedu tliet reviżuri kwalifikati; tista' tappella lill-istaff b'fatti ġodda.
+1926|Min imexxi pajjiżi fuq Econarca?
+1927|Iċ-ċittadini tiegħu. Kull xahar jeleġġu gvernatur u kunsill ta' erbgħa, li jiffissaw it-taxxi f'limiti fissi u jiddeċiedu l-ammonti tat-teżor li mbagħad jivvutaw fuqhom iċ-ċittadini kollha.
+1928|Nista' nipproponi lil xi ħadd ieħor bħala gvernatur jew għall-kunsill?
+1929|Iva. Fl-Assemblea, ipproponi ċittadin ieħor bin-numru tal-passaport jew bl-isem sħiħ. Jidher fil-lista biss wara li jaċċetta.
+1930|Kontijiet foloz jistgħu jirbħu elezzjonijiet jew voti?
+1931|Le. Il-voti jingħaddu wieħed għal kull persuna, kontijiet mill-istess netwerk jingħaddu flimkien darba, u l-voti tat-teżor jeħtieġu kont ta' mill-inqas 14-il jum b'reputazzjoni vera.
+1932|Kif nidħol b'mod aktar sigur?
+1933|Ixgħel it-tieni pass fil-kont tiegħek: wara l-password iddaħħal kodiċi minn app ta' awtentikazzjoni.
+1934|Econarca tuża kriptaġġ post-kwantistiku?
+1935|Iva. Is-sit jinnegozja skambju ibridu ta' ċwievet X25519 ma' ML-KEM-768, u l-SSH tas-servers joffri l-ewwel skambju ta' ċwievet post-kwantistiku.
+1936|Liema teknoloġija tħaddem Econarca?
+1937|Python ma' FastAPI, database PostgreSQL b'ktieb tal-kontijiet b'entrata doppja u s-server tal-web Caddy fuq servers Ubuntu Linux.
+1938|Nista' nuża Econarca bil-lingwa tiegħi?
+1939|Iva. Econarca hija disponibbli f'77 lingwa u tiftaħ bil-lingwa ta' pajjiżek; tista' tbiddilha fil-qiegħ ta' kull paġna.
+1940|Nista' ninnegozja ma' nies f'pajjiżi oħra?
+1941|Iva. Is-servizzi jistgħu jinxtraw minn kullimkien. Oġġetti minn pajjiż ieħor jistgħu jkollhom id-dazju fuq l-importazzjoni ffissat mill-pajjiż tax-xerrej, li jintwera qabel ma tħallas.
+1942|Kif se jaħdem l-USDC veru?
+1943|L-USDC veru jinxtegħel meta Econarca jkollha biżżejjed ċittadini biex ikun jagħmel sens. timla l-kartiera tiegħek fuq Econarca mill-kartiera USDC tiegħek jew minn borża, tħallas permezz tal-garanzija bħal illum u tiġbed għall-indirizzi ssejvjati tiegħek meta trid.
+1944|Kif nista' nonfoq USDC veru barra minn Econarca?
+1945|Iġbdu fil-kartiera tiegħek, imbagħad ibgħatu lil kulħadd, żommu jew ibdlu fi flus lokali f'borża jew b'karta li taċċetta USDC, fejn il-liġi tippermetti.
+1946|Econarca qatt se titlob iċ-ċwievet privati tiegħi?
+1947|Qatt. Econarca qatt ma titlob iċ-ċwievet privati jew il-kliem ta' rkupru tiegħek.
+1948|Min hemm wara Econarca?
+1949|Econarca bnietha u tħaddimha Qubitpage. Kuntatt: support@econarca.com.
+70|Sir ċittadin
+1950|Agħfas Sir ċittadin.
+1951|Daħħal ismek, l-email u password, u agħżel il-pajjiż u l-belt, il-lokalità jew ir-raħal tiegħek.
+1952|Ġib l-USDC tat-test b'xejn fil-Kartiera.
+1953|Biegħ servizz jew prodott
+1954|Iftaħ Biegħ.
+1955|Agħżel is-suq, ikteb titlu u deskrizzjoni ċari, żid ritratti u ffissa l-prezz.
+1956|Ippubblika. Ir-reklam tiegħek jidher fis-suq ta' pajjiżek u fil-paġna tan-negozju tiegħek.
+1957|Ixtri b'mod sigur
+1958|Sib dak li għandek bżonn fis-Suq jew fid-Direttorju tan-negozji.
+1959|Aqra t-tariffi murija fir-reklam u agħfas Ixtri.
+1960|Flusek jistennew fil-garanzija. Ikkonferma meta tirċievi dak li ħallast għalih.
+1961|Iftaħ paġna tan-negozju
+1962|Iftaħ Il-paġna tan-negozju tiegħi u żid is-sengħa, il-belt, is-servizzi u r-ritratti tiegħek.
+1963|Żid in-numru tar-reġistrazzjoni tal-kumpanija biex tiġi ċċekkjata u murija bħala kumpanija vverifikata.
+1964|Stieden lit-tim tiegħek biex issir kumpanija.
+1965|Solvi problema
+1966|Iftaħ l-ordni u agħżel Iftaħ każ.
+1967|Għid x'kien miftiehem u x'mar ħażin, u żid ritratti.
+1968|Stenna t-tweġiba tal-bejjiegħ; jekk ma taqbilx, itlob deċiżjoni.
+1969|Ivvota u oħroġ għall-elezzjoni
+1970|Iftaħ l-Assemblea ta' pajjiżek.
+1971|Ivvota għal gvernatur wieħed u membru tal-kunsill wieħed; tista' tbiddel il-vot sakemm tagħlaq l-elezzjoni.
+1972|Oħroġ bħala kandidat, jew ipproponi ċittadin ieħor bin-numru tal-passaport jew bl-isem.
+1973|Ipparteċipa fit-teżor
+1974|Iftaħ it-Teżor.
+1975|Ipproponi użu: għotja għal negozju, xogħlijiet pubbliċi, taħriġ jew premjijiet, bir-riċevitur u l-ammont.
+1976|Appoġġja l-proposti li jogħġbuk u ivvota fuq id-distribuzzjoni finali.
+1977|Stieden nies u aqla' l-bonus
+1978|Iftaħ Stieden u kkopja l-link tiegħek.
+1979|Aqsmu ma' nies f'pajjiżek li jbigħu affarijiet veri.
+1980|Kull xahar tirċievi s-sehem tiegħek mill-fond ta' 49% ta' pajjiżek, muri fil-Kartiera.
+1981|Ipproteġi l-kont tiegħek
+1982|Iftaħ is-settings tal-kont.
+1983|Ixgħel it-tieni pass u skennja l-kodiċi b'app ta' awtentikazzjoni.
+1984|Minn dakinhar, id-dħul jitlob il-kodiċi ta' sitt ċifri wara l-password.
+1987|Mudell iżid il-qasam tiegħek stess mal-formola tar-riklam, pereżempju l-ispeċifikazzjonijiet tat-telefowns jew id-dettalji tal-karozzi. Is-CSV tiegħu għandu kolonna għal kull qasam, biex tkun tista' timla ħafna prodotti f'folja u timportahom.
+1988|Kont
+1989|Żid USDC veri
+1990|Miżjud b'kollox
+1991|AliExpress u Alibaba: esportazzjoni tal-lista tal-prodotti miċ-ċentru tal-bejjiegħ.
+1992|It-tranżazzjonijiet kollha b'USDC veri fuq Econarca
+1993|Uri l-prodotti l-ġodda wkoll fil-feed ewlieni (fil-limitu ta' kuljum)
+1994|Amazon: Inventarju, Rapporti tal-inventarju, ir-rapport Ir-riklami kollha jew fajl tal-inventarju.
+1995|Ammont
+1996|Kwalunkwe kundizzjoni
+1997|Kwalunkwe folja b'kolonna għat-titlu u oħra għall-prezz.
+1998|Applika
+1999|Lura
+2000|Blockchain
+2001|Ħwienet CarphaCom: Prodotti, Esporta f'CSV, imbagħad tellgħu hawn.
+2002|Ibdel b'perċentwal, pereżempju 10 jew -15
+2003|Ibdel il-kategorija ewlenija
+2004|Ibdel il-prezz b'%
+2005|Iċċekkja l-kolonni
+2006|Agħżel
+2007|Agħżel kemm trid iżżid. Timla formola wara l-oħra fl-istess paġna: ritratti, titlu, deskrizzjoni, prezz u fejn jidher. Issejvja, u li jmiss jinfetaħ bl-istess suq, kategorija u post.
+2008|Nagħżel aktar tard
+2009|Agħżel x'tagħmel
+2010|Kodiċi
+2011|Kulur / daqs
+2012|Kuluri (separati b'virgola)
+2013|Kundizzjoni
+2014|Oħloq diversi
+2015|Oħloq diversi riklami
+2016|Tħassar dan il-mudell?
+2017|Tħassar għal kollox {n} riklami?
+2018|Dettalji
+2019|Niżżel is-CSV tiegħu
+2020|Niżżel is-CSV ta' eżempju
+2021|Importazzjonijiet preċedenti
+2022|Indirizz ta' Econarca
+2023|Econarca qabblet il-kolonni tiegħek mal-oqsma tagħha. Ibdel dawk żbaljati; it-titlu u l-prezz biss huma obbligatorji.
+2024|Editja wieħed wieħed
+2025|Editja l-mudell
+2026|Kull trasferiment ta' USDC veri bejn Econarca u l-blockchain, b'link biex tiċċekkjah fl-esploratur pubbliku.
+2027|Eżempju għall-mudell
+2028|Esporta f'CSV
+2029|Oqsma, wieħed għal kull linja
+2030|Fajl
+2031|Fajl (CSV, TSV, Excel .xlsx, JSON jew XML, sa 5000 prodott)
+2032|Spiċċa
+2033|Minn
+2034|Il-feeds tal-prodotti ta' Google Merchant (XML) jaħdmu wkoll.
+2035|Diġà għandek f'folja?
+2036|L-ogħla prezz
+2037|Kemm riklami
+2038|Nuża b'mod awtomatiku
+2039|Importa minn fajl
+2040|Importa riklami
+2041|Importa riklami minn fajl
+2042|Importa {n} prodotti
+2043|Jekk timporta l-istess fajl mill-ġdid, jiġu aġġornati l-prezz, l-istokk u t-test tal-prodotti bl-istess kodiċi minflok isiru kopji.
+2044|Mudelli tar-riklami
+2045|Ġib aktar
+2046|Kategorija ewlenija għal dawn il-prodotti (għat-tfittxija u l-feed ewlieni)
+2047|Feed ewlieni llum: użati {n} minn {max}. Ir-riklami lil hinn mil-limitu jibqgħu fil-ħanut tiegħek u fit-tfittxija.
+2048|L-indirizzi USDC tiegħi
+2049|It-trasferimenti tiegħi fuq il-blockchain
+2050|Il-kategoriji tal-ħanut tiegħi
+2051|Isem
+2052|Ġdid
+2053|Kategorija ġdida
+2054|Prezz ġdid f'USDC
+2055|Mudell ġdid
+2056|Għad m'hemmx trasferimenti.
+2057|Xejn ma jaqbel. Ipprova kliem ieħor jew kategorija oħra.
+2058|L-eqdem
+2059|USDC biss fuq dan in-netwerk. Muniti jew netwerks oħra jintilfu. It-trasferimenti fuq blockchain ma jistgħux jitħassru.
+2060|Fil-ħanut tiegħi biss
+2061|Tiegħi biss
+2062|Miftuħa
+2063|Paġni
+2064|Iddepożitat
+2065|Telefowns
+2066|Stampi
+2067|L-istampi mill-fajl jitniżżlu fl-isfond; jidhru fuq ir-riklami fi ftit minuti.
+2068|PrestaShop u OpenCart: esportazzjoni tal-katalgu f'CSV.
+2069|Dehra minn qabel
+2070|Ta' qabel
+2071|Il-prezzijiet fil-fajl huma f'{c}. Kemm USDC jagħmel 1 {c}?
+2072|Dettalji tal-prodott: kodiċi, stokk, kundizzjoni, kuluri, daqsijiet
+2073|Il-prodotti dejjem jidhru fil-ħanut tiegħek u fit-tfittxija. Il-kategoriji mill-fajl isiru l-kategoriji tal-ħanut tiegħek.
+2074|Poġġi fil-kategorija tal-ħanut
+2075|Editjar malajr
+2076|Aqra l-fajl
+2077|USDC veri
+2078|L-USDC veri għadu mhux mixgħul. Għalissa kollox fuq Econarca huwa USDC tal-prova; din il-paġna timtela meta jibda l-USDC veru.
+2079|Regoli taċ-ċentru tar-riżoluzzjoni
+2080|Ringiela
+2081|Ringieli
+2082|Ringieli maqbuża
+2083|Ringieli li se jinqabżu
+2084|Issejvja u spiċċa
+2085|Issejvja u li jmiss
+2086|L-ewwel issejvja hawn taħt wieħed mill-indirizzi USDC tiegħek.
+2087|Issejvja l-mudell
+2088|Fittex bl-isem jew bil-kodiċi
+2089|Ara r-riklami tiegħi
+2090|Agħżel
+2091|Agħżel kollox f'din il-paġna
+2092|Biegħ għal USDC veri
+2093|Ibgħat USDC fuq in-netwerk {net} lil dan l-indirizz, minn wieħed mill-indirizzi ssejvjati hawn taħt. Jiżdied mal-bilanċ tiegħek wara ftit konfermi.
+2094|Issettja l-prezz
+2095|Issettja l-istokk
+2096|Kategorija tal-ħanut
+2097|Isem il-kategorija tal-ħanut (vojt = xejn)
+2098|Shopify: Products, Export.
+2099|Uri fil-feed ewlieni
+2100|Daqsijiet (separati b'virgola)
+2101|Maqbuża
+2102|Spiċċa
+2103|Bidu
+2104|Stokk
+2105|Stokk (vojt = ma jingħaddx)
+2106|Ieqaf hawn
+2107|Appoġġ
+2108|Mudell (mhux obbligatorju)
+2109|Mudelli u kategoriji
+2110|Mudelli u kategoriji tal-ħanut
+2111|USDC tal-prova
+2112|Il-bilanċ tal-indirizz ta' Econarca fl-esploratur irid dejjem ikopri l-USDC veri taċ-ċittadini kollha; il-verifika tar-reġistru fil-paġna Trasparenza turi l-ġewwa tal-kotba.
+2113|Is-siġill jerġa' jinġibed kull darba li jingħaqad ċittadin.
+2114|Din l-importazzjoni ġiet ikkanċellata.
+2115|L-ewwel immarka mill-inqas riklam wieħed.
+2116|Lejn l-indirizz tiegħi
+2117|Trasferimenti
+2118|L-ewwel ixgħel it-tieni pass (kodiċi tal-awtentikatur) fil-kont tiegħek.
+2119|Esploratur USDC
+2120|Aġġorna d-dehra minn qabel
+2121|Aġġornat
+2122|Tella' l-fajl tal-prodotti mill-ħanut l-ieħor tiegħek jew tabella li mlejt int. Econarca tagħraf il-kolonni waħedha; int tiċċekkjahom u tara dehra minn qabel qabel ma jiġi ppubblikat xejn.
+2123|Uża r-riżultati kollha {n}
+2124|Uża wieħed mill-mudelli tiegħi
+2125|X'hiex
+2126|Meta
+2127|Meta (UTC)
+2128|Minn fejn jista' jiġi l-fajl
+2129|B'kuluri jew daqsijiet, ix-xerrej jagħżel wieħed qabel iħallas. Bi stokk, ir-riklam juri Spiċċa meta jasal għal żero.
+2130|Irtirat b'kollox
+2131|WooCommerce: Prodotti, Esporta (CSV).
+2132|Ikteb isem ta' qasam fuq kull linja. Żid żewġ punti u għażliet separati b'virgola għal lista, (numru) għan-numri, u * fl-aħħar jekk huwa obbligatorju. Eżempju: Kulur: Iswed, Abjad *
+2133|Il-kodiċi tiegħek (SKU)
+2134|Il-pajjiż tiegħek jiġi stmat mill-indirizz tal-internet biex is-sit jinfetaħ bil-lingwa tiegħek; tista' tibdel it-tnejn meta trid.
+2135|Il-kategoriji tiegħek stess, murija fil-paġna tal-ħanut tiegħek. Il-kategoriji ewlenin ta' Econarca jibqgħu l-istess għat-tfittxija u l-feed ewlieni.
+2136|eBay: Seller Hub, Rapporti, Downloads, riklami attivi (CSV) jew fajl File Exchange.
+2137|oqsma
+2138|riklami
+2139|magħmul minn
+2140|mhux fil-fajl
+2141|għadu mhux issettjat
+2142|paġna {p} minn {n}
+2143|propost minn
+2144|veru
+2145|USDC veri
+2146|rawnd
+2147|staff
+2148|stokk
+2149|USDC tal-prova
+2150|iva
+2151|{a} riklami ġodda, {b} aġġornati, {c} maqbuża.
+2152|{a} prodotti lesti, {b} ringieli se jinqabżu.
+2153|{n} riklami
+2154|{n} ringieli
+2155|Marketing u midja soċjali
+2156|Legali u karti
+2157|Mużika u awdjo
+2158|Amministrazzjoni u servizz lill-klijenti
+2159|Ġarr u trasport
+2160|Tiswija ta' apparat u telefowns
+2161|Xagħar u sbuħija
+2162|Kura u żamma tat-tfal
+2163|Avvenimenti u catering
+2164|Għajnuna bil-kompjuter
+2165|Tiswija tal-karozzi
+2166|Telefowns u aċċessorji
+2167|Kompjuters u tablets
+2168|Apparat tad-dar
+2169|Ġnien u agħmel int
+2170|Għodda
+2171|Trabi u tfal
+2172|Ġugarelli u logħob
+2173|Żraben u boroż
+2174|Kotba, films u mużika
+2175|Uffiċċju u skola
+2176|Partijiet u aċċessorji tal-karozzi
+2177|Arti u oġġetti tal-kollezzjoni
+2178|Industrija u negozju
+2179|Festi u rigali
+2180|Dar u ġnien
+2181|Xorb
+2182|Laħam u ħut
+2183|Snajja' lokali
+2184|Ġdid, ieħor (kaxxa miftuħa)
+2185|Rinnovat
+2186|Użat
+2187|Għall-partijiet jew ma jaħdimx
+2188|Is-sehem tiegħek
+2189|Kull ma jgħodd għas-sehem tiegħek mill-fond tal-kontributuri, u kull ma ma jgħoddx, bid-dati. Il-pagamenti jidħlu fil-bilanċ tiegħek fuq Econarca.
+2190|Kif jinħadem is-sehem tiegħek
+2191|Il-bejgħ tiegħek: meta l-flus tax-xerrej jiġu rilaxxati lilek, Econarca żżomm il-kummissjoni tagħha. 70% ta' dik il-kummissjoni jgħoddu bħala punti għalik.
+2192|Nies li stedint: meta ċittadin li stedint, u li jgħix f'pajjiżek, ibigħ xi ħaġa, il-kummissjoni kollha tgħodd bħala punti għalik fl-ewwel 24 xahar ta' dak iċ-ċittadin.
+2193|Lealtà: il-punti tiegħek jiġu mmultiplikati b'1,0 fl-ewwel xahar tiegħek bħala ċittadin u jitilgħu b'mod ugwali sa 2,0 wara 24 xahar.
+2194|Il-fond tal-pajjiż: kull xahar, {p}% tal-profitt magħmul f'pajjiżek jinqasam bejn iċ-ċittadini tiegħu skont il-punti tagħhom. Meta jkun hemm 20 kontributur jew aktar, ħadd ma jieħu aktar minn 5% tal-fond.
+2195|Meta: bejgħ jgħodd fix-xahar meta l-flus ġew rilaxxati lill-bejjiegħ. Dak ix-xahar jitħallas {d} jiem wara li jispiċċa, wara li Econarca tkun iċċekkjatu. Bejgħ rimborsat jew ikkanċellat qatt ma jgħodd, u bejgħ li għadu f'depożitu jew f'tilwima jgħodd biss meta l-flus jiġu rilaxxati.
+2196|Eżempju mill-bidu sal-aħħar
+2197|F'Marzu tbigħ prodott għal 200 USDC. Il-kummissjoni fil-ħwienet hija {r}%, għalhekk Econarca żżomm {f} USDC: tieħu {p} punti (70%).
+2198|Ana, li stedint, tbigħ għal 500 USDC f'Marzu. Econarca żżomm {f} USDC: tieħu {f} punti (100%, huwa t-3 xahar tagħha).
+2199|Ilek ċittadin 12-il xahar, għalhekk il-lealtà hija 1,5: ({a} + {b}) x 1,5 = {c} punti.
+2200|Iċ-ċittadini kollha ta' pajjiżek flimkien għandhom {t} punti f'Marzu u l-fond tal-pajjiż għal Marzu huwa 1,000 USDC. Is-sehem tiegħek: {c} / {t} = 1%, jiġifieri 10,00 USDC.
+2201|Marzu jispiċċa fil-31 ta' Marzu; wara l-istennija ta' {d} jiem ix-xahar jista' jitħallas mit-30 ta' April. Meta Econarca tkun iċċekkjatu, 10,00 USDC jidħlu fil-bilanċ tiegħek. Li kieku x-xerrej ta' Ana ħa l-flus lura, il-bejgħ tagħha ma kienx jgħodd u kont tieħu inqas.
+2202|Econarca tiċċekkja kull pagament qabel isir u tista' żżomm pagament, pereżempju meta tara bejgħ falz bejn kontijiet marbuta. Xejn ma jitħallas għar-reġistrazzjoni biss.
+2203|Xahar b'xahar
+2204|Xahar
+2205|Il-bejgħ tiegħek: kummissjoni
+2206|Ċittadini mistiedna: kummissjoni
+2207|Lealtà
+2208|Punti
+2209|Pagament
+2210|xejn dan ix-xahar
+2211|qed jiġi ċċekkjat
+2212|minn
+2213|Għad m'għandekx punti. Jibdew bl-ewwel bejgħ rilaxxat tiegħek jew bl-ewwel bejgħ ta' ċittadin li stedint.
+2214|Bejgħ li jgħodd għalik
+2215|Bejgħ
+2216|Kummissjoni
+2217|Stat
+2218|Jgħodd f'
+2219|int
+2220|prova
+2221|f'tilwima
+2222|jitħallas minn
+2223|ma jgħoddx
+2224|meta l-flus jiġu rilaxxati
+2225|Għad xejn.
+2226|Ingħaqad
+2227|Jgħodd għalik sa
+2228|Bejgħ komplut
+2229|Kummissjoni minnhom
+2230|jgħix f'pajjiż ieħor: ma jgħoddx
+2231|Pagamenti riċevuti
+2232|Imħallas fi
+2233|Tariffi tan-netwerk u kummissjonijiet ta' Econarca
+2234|Hemm żewġ spejjeż differenti, u qatt ma jitħalltu.
+2235|Il-kummissjoni ta' Econarca
+2236|Perċentwal ta' kull bejgħ li Econarca żżomm meta l-flus jiġu rilaxxati lill-bejjiegħ. Ir-rati huma pubbliċi fil-paġna Trasparenza. Parti mill-profitt mill-kummissjonijiet tinqasam maċ-ċittadini li jikkontribwixxu.
+2237|It-tariffa tan-netwerk
+2238|L-USDC jeżisti fuq blockchain. Kull trasferiment fuq il-blockchain jiswa tariffa żgħira mħallsa lin-netwerk (mhux lil Econarca). Fuq in-netwerk li tuża Econarca normalment hija frazzjoni ta' ċenteżmu; Econarca turi t-tariffa qabel ma tikkonferma.
+2239|X'jiġri
+2240|Fuq il-blockchain?
+2241|Tariffa tan-netwerk
+2242|Iżżid USDC mill-kartiera tiegħek jew minn borża fl-indirizz tiegħek fuq Econarca
+2243|Il-kartiera jew il-borża tiegħek tħallas għat-trasferiment lejn l-indirizz tiegħek. Li jiġi mċaqlaq fil-kartiera tad-depożitu ta' Econarca jiswa tieni tariffa żgħira, li titnaqqas mill-ammont riċevut.
+2244|Tixtri xi ħaġa: il-flus imorru f'depożitu
+2245|le
+2246|xejn: l-USDC diġà jinsab fil-kartiera tad-depożitu ta' Econarca; jinbidlu biss ir-rekords
+2247|Il-flus jiġu rilaxxati lill-bejjiegħ
+2248|xejn
+2249|Ix-xerrej jieħu l-flus lura
+2250|Tieħu s-sehem tiegħek mill-fond tal-kontributuri
+2251|xejn: jidħol fil-bilanċ tiegħek fuq Econarca
+2252|Tibgħat USDC 'il barra: lill-kartiera tiegħek, lil persuna oħra jew lil borża
+2253|tħallasha int, tintwera qabel tikkonferma u tiżdied mal-ammont
+2254|Econarca żżomm l-USDC ta' kull ċittadin fil-kartiera tad-depożitu tagħha stess, għalhekk xiri, bejgħ, rimborsi u pagamenti ġewwa Econarca ma jċaqilqux muniti fuq il-blockchain u ma jiswewx tariffa tan-netwerk. Il-blockchain jintuża biss meta l-USDC jidħol jew joħroġ. Kull trasferiment bħal dan jidher fl-esploratur pubbliku.
+2255|Irċievi USDC
+2256|L-indirizz personali tal-USDC tiegħek. Ibgħat USDC lilu minn kwalunkwe kartiera jew borża, fuq in-netwerk {net} biss.
+2257|Tariffa tan-netwerk: in-netwerk jiċċarġja lil min jibgħat għat-trasferiment lejn dan l-indirizz. Imbagħad Econarca tċaqlaq l-USDC fil-kartiera tad-depożitu tagħha, li issa jiswa madwar {f} USDC; dan jitnaqqas mill-ammont riċevut. Econarca ma żżomm xejn minnu.
+2258|Ikseb l-indirizz tal-USDC tiegħek biex tirċievi flus minn kwalunkwe kartiera jew borża.
+2259|Oħloq l-indirizz tal-USDC tiegħi
+2260|Ibgħat USDC
+2261|Lejn l-indirizz: il-kartiera tiegħek, il-kartiera ta' persuna oħra jew borża
+2262|Tariffa tan-netwerk issa: {f} USDC, tiżdied mal-ammont u titħallas lin-netwerk, mhux lil Econarca.
+2263|Total imnaqqas mill-bilanċ tiegħek
+2264|tariffa tan-netwerk
+2265|Xejn ma jitħallas għar-reġistrazzjoni biss.
+2266|Is-sehem tiegħek: kif jinħadem, b'eżempju
+2267|Tariffi tan-netwerk
+2268|L-indirizz personali tal-USDC tiegħek huwa lest.
+2269|L-indirizzi personali għadhom mhumiex lesti. Erġa' pprova aktar tard.
+2270|Dan huwa indirizz ġewwa Econarca. Biex tħallas ċittadin, uża lil Econarca nfisha: ma tiswiex tariffa tan-netwerk.
+2271|L-indirizz irid ikun 0x segwit minn 40 ittra u numru.
+2272|Imċaqlaq fil-kartiera tad-depożitu
+2273|Tħallset tariffa tan-netwerk għaċ-ċaqliq
+2274|Il-bilanċ tiegħek irid ikopri l-ammont u t-tariffa tan-netwerk.
+2275|L-ebda email tal-bejgħ.
+2276|Offerti mhux mitluba ta' servizzi tal-web, SEO, marketing u simili jitpoġġew awtomatikament fuq il-lista s-sewda u jiġu rrappurtati bħala spam lill-fornitur tal-email ta' min jibgħat.
+2277|Econarca tibni u tmexxi dawn is-servizzi hi stess. Jekk trid tipprova l-ħiliet tiegħek fl-SEO jew fil-marketing, sir ċittadin u ġib nies veri li jinnegozjaw hawn: taqla' kummissjoni fuq it-tranżazzjonijiet tagħhom, u dan huwa l-uniku mod kif jitħallsu s-servizzi fuq Econarca.
+2278|Econarca hija innovazzjoni li tista' tgħin tibni għal ħajja aħjar, jew tista' sempliċement tkompli għaddej.
+2279|Iċ-ċittadini b'kont Econarca biss jistgħu jibagħtu messaġġi u rapporti. L-ewwel idħol jew sir ċittadin.
+2280|Kontroll tal-ispam: ikteb ir-riżultat tas-somma
+2281|Il-messaġġ jidher awtomatiku u ma ntbagħatx.
+2282|Il-kontroll skada. Solvi s-somma l-ġdida u ibgħat mill-ġdid.
+2283|Il-formola ntbagħtet malajr wisq. Stenna ftit u ibgħat mill-ġdid.
+2284|Ir-riżultat mhux tajjeb. Ipprova s-somma l-ġdida.
+2285|Nies veri biss.
+2286|Kull kont jappartjeni lil persuna jew kumpanija vera b'identità vera. Il-kontijiet maħluqa biex jibagħtu spam lis-sistemi tagħna jitħassru, jiġu pprojbiti għal dejjem u jiġu rrappurtati lill-awtoritajiet.
+2287|Sakemm tivverifika l-identità tiegħek b'dokument tal-identità jew bid-dokumenti tal-kumpanija, tista' tippostja fuq paġni komuni bħall-feed darba kull jumejn biss.
+2288|Qed nirreġistra bl-identità vera tiegħi u naċċetta dawn ir-regoli.
+2289|Ikkonferma li qed tirreġistra bl-identità vera tiegħek u taċċetta r-regoli kontra l-ispam.
+2290|L-emails spam dwar servizzi tal-web, SEO jew marketing jitpoġġew fuq il-lista s-sewda u jiġu rrappurtati awtomatikament. Trid tipprova l-ħiliet tiegħek? Sir ċittadin, ġib nies veri li jinnegozjaw, u aqla' kummissjonijiet.
+2291|Avviżi
+2292|ID tal-katina
+2293|Econarca tibgħat fuq in-netwerk {net} biss. Iċċekkja li l-portafoll jew il-borża fejn qed tibgħat jaċċetta USDC fuq {net}; inkella l-flus jistgħu jintilfu.
+2294|L-indirizz li jirċievi jaċċetta USDC fuq {net}.
+2295|Ikkonferma li l-indirizz li jirċievi jaċċetta USDC fuq dan in-netwerk.
+2296|Id-dazju tal-logħba u d-dwana vera huma żewġ affarijiet differenti.
+2297|Id-dazji tal-importazzjoni u l-esportazzjoni ta' Econarca huma parti mil-logħba: il-gvernatur ta' kull pajjiż, elett miċ-ċittadini, jiffissa r-rata, u l-flus imorru fit-teżor ta' dak il-pajjiż, li jinqasam fost iċ-ċittadini għall-ġid ta' kulħadd.
+2298|Id-dazji tad-dwana veri, il-VAT u r-regoli għal oġġetti fiżiċi mibgħuta bejn pajjiżi veri huma separati. Jiffissawhom il-pajjiżi veri barra minn Econarca, u x-xerrej u l-bejjiegħ iridu jimxu magħhom. Econarca ma tiġborhomx, u d-dazju tal-logħba ma jissostitwixxihomx.
+2299|Id-dazju tal-importazzjoni huwa d-dazju tal-logħba tal-pajjiż tax-xerrej. Id-dazji tad-dwana u t-taxxi veri għall-bgħit ta' oġġetti fiżiċi huma separati u jimxu mar-regoli tal-pajjiżi veri.
+2300|Aktar
+2301|Dan huwa d-dazju tal-logħba; imur fit-teżor ta' pajjiżek. Id-dwana vera fuq oġġetti fiżiċi jiffissawha l-pajjiżi veri, mhux hawn.
+2302|fil-logħba, għat-teżor; id-dwana vera hija separata
+2303|Rati tal-kambju
+2304|Kemm jiswa 1 USDC f'muniti veri. L-USDC huwa dollaru diġitali: 1 USDC jista' jinbidel ma' 1 dollaru Amerikan. Ir-rati jinbidlu kuljum; il-bank jew il-borża tiegħek jistgħu jagħtu rata kemxejn differenti.
+2305|Munita
+2306|pajjiżek
+2307|Kemm jiswa 1 USDC f'euro, dollari, yen u l-muniti l-oħra kollha, aġġornat kuljum.
+2308|Ivverifika l-identità tiegħek
+2309|Econarca hija għal nies veri u kumpaniji veri. Iċ-ċittadini vverifikati jippostjaw liberament; sa dakinhar tista' tippostja fuq paġni komuni bħall-feed u l-pjazza darba kull jumejn.
+2310|L-identità tiegħek ġiet ivverifikata.
+2311|Id-dokumenti tiegħek qed jistennew li jiġu riveduti.
+2312|Tirċievi email meta jiġu riveduti.
+2313|Id-dokumenti tiegħek tal-aħħar ma ġewx aċċettati.
+2314|Qed nivverifika
+2315|lili nnifsi, b'dokument tal-identità
+2316|il-kumpanija tiegħi, bid-dokumenti tar-reġistrazzjoni tagħha
+2317|Isem legali sħiħ, jew l-isem reġistrat tal-kumpanija
+2318|Dokument
+2319|Karta tal-identità
+2320|Liċenzja tas-sewqan
+2321|Ċertifikat tar-reġistrazzjoni tal-kumpanija
+2322|Numru tar-reġistrazzjoni tal-kumpanija (kumpaniji biss)
+2323|Ritratti tad-dokument: quddiem, wara u ritratt tiegħek iżżommu (sa 3)
+2324|It-tim tar-reviżjoni ta' Econarca biss jara dawn ir-ritratti. Jitħassru 30 jum wara d-deċiżjoni; jinżamm ir-riżultat biss.
+2325|Ibgħat għar-reviżjoni
+2326|Identità vverifikata
+2327|Grazzi. Id-dokumenti tiegħek qed jistennew li jiġu riveduti; tirċievi messaġġ meta jiġu riveduti.
+2328|Sakemm l-identità tiegħek tiġi vverifikata, tista' tippostja hawn darba kull jumejn. Ivverifika l-identità tiegħek biex tippostja aktar.
+2329|L-identità tiegħek diġà ġiet ivverifikata.
+2330|Id-dokumenti tiegħek diġà qed jistennew li jiġu riveduti.
+2331|Ikteb l-isem legali sħiħ tiegħek, jew l-isem reġistrat tal-kumpanija.
+2332|Ikteb in-numru tar-reġistrazzjoni tal-kumpanija.
+2333|Żid ritratt tad-dokument.
+2334|Il-ġbid mill-kont tiegħek huwa sospiż waqt li Econarca qed tiċċekkjah. Ikteb lis-sapport jekk għandek bżonn għajnuna.
+2335|Disponibbli għall-ġbid: {a} USDC. Miżmum minn bejgħ riċenti: {h} USDC, ħieles fil-{d}.
+2336|Il-flus minn bejgħ jistgħu jinġibdu {n} jiem wara li l-flus tax-xerrej jiġu rilaxxati lilek. Il-bejjiegħa l-ġodda jistennew 14-il jum; wara 90 jum u 10 bejgħ mitmum mingħajr tilwima mitlufa, l-istennija hija ta' 7 ijiem. Dan jipproteġi lix-xerrejja u lill-bejjiegħa onesti mill-frodi.
+2337|Parti mill-bilanċ tiegħek ġejja minn bejgħ riċenti u għadha miżmuma. Tista' tiġbidha meta tispiċċa ż-żamma; id-data tidher fil-portafoll tiegħek.
+2338|Imħallas, qed jistenna lill-bejjiegħ
+2339|L-ordni qed titħejja
+2340|Mibgħut
+2341|Ikkunsinnat
+2342|Riċevut
+2343|Status għand il-kurrier
+2344|Qed inħejji l-ordni
+2345|Għall-pakketti, daħħal in-numru tat-traċċar mill-kurrier jew mill-posta. Econarca ssegwi l-pakkett u timmarka l-ordni bħala kkunsinnata meta jagħmel hekk il-kurrier.
+2346|Mogħti personalment, mingħajr kurrier
+2347|Immarka bħala mibgħut
+2348|Din l-ordni ma tistax tinbidel issa.
+2349|Daħħal in-numru tat-traċċar mill-kurrier jew mill-posta, jew agħżel kunsinna personali.
+2350|Ix-xerrej jara li qed tħejji l-ordni.
+2351|Immarkat bħala mibgħut. Ix-xerrej jista' jsegwi l-pakkett.
+2352|Fattura
+2353|Fatturi
+2354|Meta negozju jbigħ fuq Econarca, tinħareġ fattura awtomatikament meta jitlesta l-bejgħ, bid-dettalji taż-żewġ partijiet u l-ammont f'USDC u fil-munita lokali ta' kull parti f'dak il-mument. Il-bejjiegħ u x-xerrej isibuha hawn u jistgħu jistampawha jew isalvawha bħala PDF.
+2355|Id-dettalji tal-fattura tiegħek
+2356|Numru tat-taxxa jew tal-VAT (mhux obbligatorju)
+2357|Jekk tħallih vojt, Econarca tuża l-identità vverifikata tiegħek, id-dettalji tal-kumpanija mill-paġna tal-ħanut tiegħek u l-belt u l-pajjiż tiegħek.
+2358|Data
+2359|Test
+2360|Għad m'hemm l-ebda fattura. Jidhru meta jitlesta bejgħ ta' negozju.
+2361|Biex toħroġ fatturi għall-bejgħ tiegħek, iftaħ paġna ta' ħanut.
+2362|Paġna tal-ħanut
+2363|Stampa jew salva bħala PDF
+2364|USDC tat-test: ma tħallsux flus veri. Dan mhuwiex dokument tat-taxxa.
+2365|Numru tat-taxxa jew tal-VAT
+2366|Identità vverifikata fuq Econarca
+2367|Kwantità
+2368|Valur f'munita lokali fil-mument tal-bejgħ
+2369|L-USDC huwa dollaru diġitali (1 USDC = 1 dollaru Amerikan). Ir-rati ġew irreġistrati fil-{at}, sors: {src}. L-awtorità tat-taxxa tiegħek tista' titlob ir-rata uffiċjali tagħha (pereżempju r-rata tal-bank ċentrali ta' dik il-ġurnata).
+2370|Maħruġa awtomatikament minn Econarca mid-dettalji li l-bejjiegħ u x-xerrej taw fil-profili tagħhom. Il-bejjiegħ huwa responsabbli biex jimxi mar-regoli tal-fatturar u tat-taxxa ta' pajjiżu, bħas-sistemi nazzjonali tal-fatturi elettroniċi.
+2371|Dazju tal-importazzjoni fil-logħba (teżor tal-pajjiż fuq Econarca, mhux taxxa vera)
+2372|Salvat. Il-fatturi l-ġodda jużaw dawn id-dettalji.
+2373|Ammont ma jistax ikun aktar minn dak li talbet il-proposta.
+2374|L-ammonti flimkien jaqbżu l-baġit tar-rawnd.
+2375|Il-post inbidel.
+2376|Il-kumment inbidel.
+2377|L-avviż inbidel.
+2378|L-awtur biss jista' jibdel dan l-avviż.

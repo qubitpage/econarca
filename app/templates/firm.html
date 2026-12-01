@@ -1,0 +1,15 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ f.name }} - Econarca{% endblock %}{% block body %}
+<header class="chead keep">
+  <span class="acc-seal" data-seal="firm-{{ f.id }}" data-layers="7" data-w="1.3"></span>
+  <div><h1>{{ f.name }}</h1><p class="soft" style="margin:4px 0 0">{{ t("Company") }}, <a href="/c/{{ f.nation_code }}">{{ f.nation_name }}</a><br>
+  {{ t("Founder") }}: <a href="/profile/{{ f.founder_id }}">{{ f.founder_name }}</a></p></div>
+</header>
+{% if f.about %}<p style="white-space:pre-wrap;max-width:60ch;margin-top:18px">{{ f.about }}</p>{% endif %}
+
+<div class="acc" style="margin-top:22px">
+{% include "_team.html" %}
+<section><h2 style="margin-top:0">{{ t("On offer") }}</h2>
+{% if rows %}{% include "_cards.html" %}{% else %}<p class="empty">{{ t("Nothing on offer under this name yet.") }}</p>{% endif %}
+{% if me_ and me_.accepted %}<p><a class="btn" href="/listings/new">{{ t("New listing") }}</a></p>{% endif %}</section>
+</div>
+{% endblock %}

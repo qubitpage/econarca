@@ -1,0 +1,21 @@
+{% extends layout %}{% block title %}{{ t("Import listings") }} - Econarca{% endblock %}{% block body %}
+<header class="chead"><div><h1>{{ t("Import listings from a file") }}</h1></div><a class="btn switch" href="/my/listings">{{ t("My listings") }}</a></header>
+<section class="plate" style="max-width:760px">
+<p>{{ t("Upload the product file from your other shop or a table you filled in. Econarca recognises the columns by itself; you check them and see a preview before anything is published.") }}</p>
+<form method="post" action="/listings/import" enctype="multipart/form-data" data-upload><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="i-f">{{ t("File (CSV, TSV, Excel .xlsx, JSON or XML, up to 5000 products)") }}</label><input id="i-f" type="file" name="file" required accept=".csv,.tsv,.txt,.xlsx,.json,.xml">
+<button>{{ t("Read the file") }}</button></form>
+<h2>{{ t("Where the file can come from") }}</h2>
+<ul class="soft">
+<li>{{ t("eBay: Seller Hub, Reports, Downloads, active listings (CSV), or a File Exchange file.") }}</li>
+<li>{{ t("Amazon: Inventory, Inventory reports, All listings report, or an inventory flat file.") }}</li>
+<li>{{ t("WooCommerce: Products, Export (CSV).") }} {{ t("Shopify: Products, Export.") }} {{ t("PrestaShop and OpenCart: catalogue export to CSV.") }}</li>
+<li>{{ t("AliExpress and Alibaba: product list export from the seller centre.") }} {{ t("Google Merchant product feeds (XML) work too.") }}</li>
+<li>{{ t("CarphaCom shops: Products, Export to CSV, then upload it here.") }}</li>
+<li>{{ t("Any spreadsheet with a title and a price column.") }}</li></ul>
+<p><a class="btn small" href="/listings/import/example.csv">{{ t("Download the example CSV") }}</a>{% for tp in tpls %} <a class="btn small alt" href="/listings/import/example.csv?t={{ tp.id }}">{{ t("Example for template") }}: {{ tp.name }}</a>{% endfor %}</p>
+<p class="soft">{{ t("Importing the same file again updates the price, stock and text of products with the same code instead of making copies.") }}</p>
+</section>
+{% if hist %}<section class="plate" style="max-width:760px"><h2>{{ t("Earlier imports") }}</h2><div class="tw"><table><tr><th>{{ t("File") }}</th><th>{{ t("From") }}</th><th>{{ t("Rows") }}</th><th>{{ t("New") }}</th><th>{{ t("Updated") }}</th><th>{{ t("Skipped") }}</th><th></th></tr>
+{% for h in hist %}<tr><td><small>{{ h.file }}</small></td><td>{{ h.source }}</td><td>{{ h.rows }}</td><td>{{ h.created }}</td><td>{{ h.updated }}</td><td>{{ h.failed }}</td><td><a href="/listings/import/{{ h.id }}">{{ t("Open") }}</a></td></tr>{% endfor %}</table></div></section>{% endif %}
+{% endblock %}

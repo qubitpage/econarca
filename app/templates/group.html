@@ -1,0 +1,52 @@
+{% extends layout %}{% block title %}{{ g.name }} - Econarca{% endblock %}{% block body %}
+<header class="chead keep">
+  <span class="acc-seal" data-seal="club-{{ g.id }}" data-layers="7" data-w="1.3"></span>
+  <div><h1>{{ g.name }}</h1><p class="soft" style="margin:4px 0 0">{{ t(TOPICS.get(g.topic, "Other")) }}, {% if g.nation_code %}<a href="/c/{{ g.nation_code }}">{{ g.nation_name }}</a>{% else %}{{ t("Worldwide") }}{% endif %}, {{ g.members }} {{ t("members") }}{% if g.closed %}, {{ t("closed group") }}{% endif %}<br>
+  {{ t("Started by") }} <a href="/profile/{{ g.owner_id }}">{{ g.owner_name }}</a>{% if g.owner_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}</p></div>
+</header>
+{% if g.about %}<p style="white-space:pre-wrap;max-width:60ch;margin-top:18px">{{ g.about }}</p>{% endif %}
+<p style="margin-top:14px">
+{% if not user %}<a class="btn" href="/login">{{ t("Sign in to join") }}</a>
+{% elif not m %}<form class="inline" method="post" action="/group/{{ g.id }}/join"><input type="hidden" name="csrf" value="{{ csrf }}"><button>{{ t("Ask to join") if g.closed else t("Join the group") }}</button></form>
+{% elif not m.accepted %}<span class="tag">{{ t("requested") }}</span> <form class="inline" method="post" action="/group/{{ g.id }}/leave"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Withdraw the request") }}</button></form>
+{% elif not owner %}<form class="inline" method="post" action="/group/{{ g.id }}/leave"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Leave the group") }}</button></form>{% endif %}
+ <a href="/groups">{{ t("All groups") }}</a></p>
+<div class="gcols">
+<section>
+  {% if inside %}<form class="plate gpost" method="post" action="/group/{{ g.id }}/post" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="gp-body">{{ t("Share something with the group") }}</label><textarea id="gp-body" name="body" maxlength="3000" style="min-height:90px"></textarea>
+  <label for="gp-photo">{{ t("Photo (optional)") }}</label><input id="gp-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp">
+  <button>{{ t("Post") }}</button></form>{% endif %}
+  {% if posts is none %}<p class="empty">{{ t("This is a closed group. Its posts are read by members only.") }}</p>
+  {% else %}{% for p in posts %}<article class="plate gitem" id="p{{ p.id }}">
+    <p class="g-by">{% if p.author_photo %}<img class="avatar" src="{{ photo(p.author_photo) }}" alt="" width="36" height="36">{% endif %}<b><a href="/profile/{{ p.author_id }}">{{ p.display_name }}</a></b>{% if p.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %} <small>{{ p.created_at.strftime("%Y-%m-%d %H:%M") }}{% if p.edited_at %} &middot; {{ t("edited") }}{% endif %}</small></p>
+    {% if p.body %}<div class="g-text">{{ p.body|rich }}</div>{% endif %}
+{% if p.listing_id and p.listing_title %}<a class="sq-offer" href="/listing/{{ p.listing_id }}">{% if p.listing_photo %}<img src="{{ photo(p.listing_photo) }}" alt="" width="64" height="64">{% endif %}<span>{{ t("On offer") }}{% if p.listing_city %}, {{ p.listing_city }}{% endif %}</span><b>{{ p.listing_title }}</b><em>{{ p.listing_price|usdc }} USDC</em></a>{% endif %}
+    {% if p.photo %}<img class="g-photo" src="{{ photo(p.photo, 'l') }}" alt="" loading="lazy" width="1280" height="960">{% endif %}
+    {% for x in p.comments %}<div class="g-com"><b><a href="/profile/{{ x.author_id }}">{{ x.display_name }}</a></b>{% if x.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %} <span>{{ x.body }}</span>{% if x.edited_at %} <small>({{ t("edited") }})</small>{% endif %}
+      {% if user and x.author_id == user.id %}<details class="sq-edit"><summary>{{ t("Edit") }}</summary><form method="post" action="/group/comment/{{ x.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><input name="body" required maxlength="1000" value="{{ x.body }}" aria-label="{{ t('Edit') }}"><button class="small">{{ t("Save") }}</button></form></details>{% endif %}
+      {% if user and (x.author_id == user.id or owner or user.is_admin) %}<form class="inline" method="post" action="/group/comment/{{ x.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove") }}</button></form>{% endif %}</div>{% endfor %}
+    {% if inside %}<form class="g-reply" method="post" action="/group/post/{{ p.id }}/comment"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <input name="body" required maxlength="1000" placeholder="{{ t('Write a comment') }}" aria-label="{{ t('Write a comment') }}"><button class="small">{{ t("Send") }}</button></form>{% endif %}
+    {% if user and p.author_id == user.id %}<details class="sq-edit"><summary>{{ t("Edit") }}</summary><form method="post" action="/group/post/{{ p.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><textarea name="body" maxlength="3000" rows="4" aria-label="{{ t('Edit') }}">{{ p.body }}</textarea><button class="small">{{ t("Save") }}</button></form></details>{% endif %}
+    {% if user and (p.author_id == user.id or owner or user.is_admin) %}<form method="post" action="/group/post/{{ p.id }}/remove" data-confirm="{{ t('Remove this post?') }}" style="margin-top:8px"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove post") }}</button></form>{% endif %}
+  </article>{% else %}<p class="empty">{{ t("Nothing posted yet. Be the first.") }}</p>{% endfor %}{% endif %}
+</section>
+<aside class="plate"><h2 style="margin-top:0">{{ t("Members") }}</h2>
+  {% for p in people %}<div class="qrow"><div><b><a href="/profile/{{ p.id }}">{{ p.display_name }}</a></b>{% if p.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}{% if p.role == "owner" %} <span class="tag">{{ t("Owner") }}</span>{% elif not p.accepted %} <span class="tag">{{ t("requested") }}</span>{% endif %}<br>
+    <small>{{ t(PROFESSIONS.get(p.profession, PROFESSIONS["citizen"])[0]) }}{% if p.city %}, {{ p.city|place }}{% endif %}</small></div>
+    {% if owner and p.role != "owner" %}<div>{% if not p.accepted %}<form class="inline" method="post" action="/group/{{ g.id }}/approve"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="citizen" value="{{ p.id }}"><button class="small">{{ t("Accept") }}</button></form>
+    <form class="inline" method="post" action="/group/{{ g.id }}/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="citizen" value="{{ p.id }}"><button class="alt small">{{ t("Decline") }}</button></form>
+    {% else %}<form class="inline" method="post" action="/group/{{ g.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="citizen" value="{{ p.id }}"><button class="alt small">{{ t("Remove") }}</button></form>{% endif %}</div>{% endif %}</div>{% endfor %}
+  {% if owner %}<details><summary>{{ t("Edit the group") }}</summary>
+  <form method="post" action="/group/{{ g.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="ge-name">{{ t("Name of the group") }}</label><input id="ge-name" name="name" required minlength="3" maxlength="80" value="{{ g.name }}">
+  <label for="ge-topic">{{ t("Topic") }}</label><select id="ge-topic" name="topic">{% for key, tname in TOPICS.items() %}<option value="{{ key }}"{% if g.topic == key %} selected{% endif %}>{{ t(tname) }}</option>{% endfor %}</select>
+  <label for="ge-about">{{ t("What is the group about?") }}</label><textarea id="ge-about" name="about" maxlength="2000" style="min-height:90px">{{ g.about }}</textarea>
+  <label class="chk"><input type="checkbox" name="closed" value="1"{% if g.closed %} checked{% endif %}> {{ t("Closed group: people ask to join and only members read the posts") }}</label>
+  <button>{{ t("Save") }}</button></form></details>{% endif %}
+  {% if owner or (user and user.is_admin) %}<form method="post" action="/group/{{ g.id }}/delete" data-confirm="{{ t('Delete this group and its posts?') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Delete the group") }}</button></form>{% endif %}
+</aside>
+</div>
+<section class="share-sec"><h2>{{ t("Share") }}</h2>{% set share_url = SITE_URL ~ request.url.path %}{% set share_title = g.name %}{% include "_share.html" %}</section>
+{% endblock %}

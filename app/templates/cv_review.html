@@ -1,0 +1,24 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Check what we read from your CV") }}</h1>
+<p class="soft" style="margin:10px 0 0;max-width:40em">{{ t("Nothing is saved until you confirm. Correct anything that is wrong. The CV file itself is not kept.") }}</p>
+<form class="narrow" style="margin-top:20px;max-width:680px" method="post" action="/me/cv/apply"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="c-h">{{ t("Headline") }}</label><input id="c-h" name="headline" value="{{ found.headline }}" maxlength="100">
+<label for="c-b">{{ t("About me") }}</label><textarea id="c-b" name="bio" maxlength="2000">{{ found.bio }}</textarea>
+<label for="c-s">{{ t("Skills and trades") }}</label><input id="c-s" name="skills" value="{{ found.skills }}" maxlength="500">
+{% for key, v in found.socials.items() %}<label for="c-{{ key }}">{{ SOCIALS[key] }}</label><input id="c-{{ key }}" name="s_{{ key }}" value="{{ v }}">{% endfor %}
+{% for kind, pre, label, rows in [("work", "w", "Work experience", found.work), ("edu", "e", "Education", found.edu)] %}{% if rows %}<h2>{{ t(label) }}</h2>
+{% for it in rows %}{% set p = pre ~ loop.index0 ~ "_" %}<fieldset class="cvpick"><input type="hidden" name="{{ p }}kind" value="{{ kind }}">
+<label class="chk"><input type="checkbox" name="{{ p }}on" value="1" checked> {{ t("Add to my CV") }}</label>
+<input name="{{ p }}title" value="{{ it.title }}" maxlength="140" aria-label="{{ t('Job title') if kind == 'work' else t('Course or degree') }}">
+<div class="two"><input name="{{ p }}org" value="{{ it.org }}" maxlength="140" placeholder="{{ t('Employer') if kind == 'work' else t('School or university') }}" aria-label="{{ t('Employer') if kind == 'work' else t('School or university') }}">
+<input name="{{ p }}place" value="{{ it.place }}" maxlength="80" placeholder="{{ t('City and country') }}" aria-label="{{ t('City and country') }}"></div>
+<div class="two"><input name="{{ p }}start" value="{{ it.start or '' }}" maxlength="4" inputmode="numeric" placeholder="{{ t('From year') }}" aria-label="{{ t('From year') }}">
+<input name="{{ p }}end" value="{{ it.end or '' }}" maxlength="4" inputmode="numeric" placeholder="{{ t('empty = until now') }}" aria-label="{{ t('To year') }}"></div>
+<textarea name="{{ p }}body" maxlength="700" rows="3" aria-label="{{ t('What you did') if kind == 'work' else t('What you studied') }}">{{ it.body }}</textarea></fieldset>{% endfor %}{% endif %}{% endfor %}
+{% if found.langs %}<h2>{{ t("Languages") }}</h2>{% for x in found.langs %}<div class="qpick" style="grid-template-columns:24px 1fr"><input type="hidden" name="l{{ loop.index0 }}_kind" value="lang">
+<input type="checkbox" name="l{{ loop.index0 }}_on" value="1" checked aria-label="{{ t('Add') }}"><input name="l{{ loop.index0 }}_title" value="{{ x }}" maxlength="60" aria-label="{{ t('Language') }}"></div>{% endfor %}{% endif %}
+{% if found.quals %}<h2>{{ t("Qualifications") }}</h2>{% for q in found.quals %}<div class="qpick"><input type="checkbox" name="q{{ loop.index0 }}_on" value="1" checked aria-label="{{ t('Add') }}">
+<input name="q{{ loop.index0 }}_title" value="{{ q.title }}" maxlength="160" aria-label="{{ t('Title') }}"><input name="q{{ loop.index0 }}_year" value="{{ q.year }}" maxlength="4" inputmode="numeric" aria-label="{{ t('Year') }}"></div>{% endfor %}{% endif %}
+{% if not (found.work or found.edu) %}<p class="soft">{{ t("We could not find dated work or education lines in this file. You can add them by hand under My CV.") }}</p>{% endif %}
+<button>{{ t("Save to my profile") }}</button> <a href="/me" style="margin-left:12px;color:#2D46C7">{{ t("Cancel") }}</a></form>
+{% endblock %}

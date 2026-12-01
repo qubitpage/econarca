@@ -1,0 +1,3 @@
+{% if b and b.pages > 1 %}<nav class="pages" aria-label="{{ t('Pages') }}">{% if b.page > 1 %}<a href="{{ b.link(b.page - 1) }}" rel="prev">&larr; {{ t("Previous") }}</a>{% endif %}
+{% set ns = namespace(last=0) %}{% for n in b.nums %}{% if n - ns.last > 1 %}<span>&hellip;</span>{% endif %}{% if n == b.page %}<b aria-current="page">{{ n }}</b>{% else %}<a href="{{ b.link(n) }}">{{ n }}</a>{% endif %}{% set ns.last = n %}{% endfor %}
+{% if b.page < b.pages %}<a href="{{ b.link(b.page + 1) }}" rel="next">{{ t("Next") }} &rarr;</a>{% endif %}</nav>{% endif %}

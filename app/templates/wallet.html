@@ -1,0 +1,59 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Wallet") }}</h1>
+<div class="wtop"><div class="wnote"><div class="plate banknote" style="margin-top:22px">
+  <div class="bn-foil"></div>
+  <div class="bn-seal" data-seal="citizen-{{ user.id }}" data-layers="8" data-w=".8"></div>
+  <div class="bn-label">{{ t("Balance") }}</div>
+  <div class="bn-value">{{ my_balance|usdc }}</div>
+  <div class="bn-unit">USDC</div>
+  <div class="bn-serial">EA{{ "%08d"|format(user.id) }}</div>
+</div>
+{% if not user.faucet_used %}<form method="post" action="/wallet/faucet"><input type="hidden" name="csrf" value="{{ csrf }}"><button>{{ t("Claim 1,000 test USDC") }}</button></form>{% endif %}</div>
+<div class="whist"><h2>{{ t("History") }}</h2>
+{% if rows %}<table>{% for r in rows %}<tr><td>{{ t(r.kind.replace("_", " ")|capitalize) }}<br><small>{% if r.ref.startswith("order:") %}No. {{ "%06d"|format(r.ref[6:].split(":")[0]|int) }}, {% endif %}{{ r.created_at.strftime("%Y-%m-%d %H:%M") }}</small></td>
+<td class="num money {{ 'pos' if r.amount > 0 else 'neg' }}">{{ "+" if r.amount > 0 else "-" }}{{ (r.amount if r.amount > 0 else -r.amount)|usdc }}</td></tr>{% endfor %}</table>
+{% else %}<p class="empty">{{ t("No movements yet. Claim your test USDC to start.") }}</p>{% endif %}</div></div>
+{% if real and rd %}<section class="plate real" id="usdc"><h2>{{ t("Real USDC") }}</h2>
+<p class="l-price money">{{ rd.balance|usdc }} <small>USDC</small></p>
+{% if rd.paused %}<p class="warnbox plate">{{ t("Withdrawals from your account are paused while Econarca checks it. Write to support if you need help.") }}</p>
+{% elif rd.held %}<p class="soft">{{ t("Available to withdraw: {a} USDC. Held from recent sales: {h} USDC, free on {d}.").replace("{a}", rd.avail|usdc).replace("{h}", rd.held|usdc).replace("{d}", rd.held_until.strftime("%Y-%m-%d")) }}
+<br><small>{{ t("Money from a sale can be withdrawn {n} days after the buyer's money is released to you. New sellers wait 14 days; after 90 days and 10 completed sales without a lost dispute the wait is 7 days. This protects buyers and honest sellers from fraud.").replace("{n}", rd.hold_days|string) }}</small></p>{% endif %}
+<form class="inline" method="post" action="/wallet/mode"><input type="hidden" name="csrf" value="{{ csrf }}">{{ t("I use by default") }}:
+<button name="mode" value="test" class="small{% if user.money_mode != 'usdc' %} on{% else %} alt{% endif %}">{{ t("Test USDC") }}</button>
+<button name="mode" value="usdc" class="small{% if user.money_mode == 'usdc' %} on{% else %} alt{% endif %}">{{ t("Real USDC") }}</button></form>
+<h3>{{ t("Receive USDC") }}</h3>
+<p class="netbadge"><b>{{ t("Network") }}:</b> {{ rd.net.name }} <small>({{ t("chain ID") }} {{ rd.net.chain_id }})</small> &middot; USDC</p>
+{% if rd.personal %}<p>{{ t("Your personal USDC address. Send USDC to it from any wallet or exchange, on the {net} network only.").replace("{net}", rd.net.name) }}</p>
+<p><code class="addr-big">{{ rd.personal }}</code> <button type="button" class="alt small" data-copy-text="{{ rd.personal }}" onclick="navigator.clipboard&&navigator.clipboard.writeText(this.dataset.copyText)">{{ t("Copy") }}</button></p>
+<p class="soft">{{ t("Network fee: the network charges the sender for the transfer to this address. Econarca then moves the USDC into its escrow wallet, which costs about {f} USDC now; that is taken from the amount received. Econarca keeps none of it.").replace("{f}", rd.dfee|usdc) }}</p>
+{% elif rd.seed %}<form method="post" action="/wallet/myaddress"><input type="hidden" name="csrf" value="{{ csrf }}"><p>{{ t("Get your own USDC address to receive money from any wallet or exchange.") }}</p><button>{{ t("Create my USDC address") }}</button></form>
+{% else %}<p>{{ t("Send USDC on the {net} network to this address, from one of the addresses saved below. It is added to your balance after a few confirmations.").replace("{net}", rd.net.name) }}</p><p><code class="addr-big">{{ rd.address or t("not set yet") }}</code></p>{% endif %}
+<p class="soft">{{ t("Only USDC on this network. Other coins or networks are lost. Transfers on a blockchain cannot be undone.") }}</p>
+<h3>{{ t("Send USDC") }}</h3>
+<p class="netbadge"><b>{{ t("Network") }}:</b> {{ rd.net.name }} <small>({{ t("chain ID") }} {{ rd.net.chain_id }})</small> &middot; USDC</p>
+<p class="soft">{{ t("Econarca sends on the {net} network only. Check that the wallet or exchange you send to accepts USDC on {net}; if it does not, the money can be lost.").replace("{net}", rd.net.name) }}</p>
+{% if not user.totp_on %}<p>{{ t("Turn on the second step (authenticator code) in your account first.") }} <a href="/me#security">{{ t("Account") }}</a></p>
+{% else %}<form method="post" action="/wallet/withdraw" id="wform"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="w-t">{{ t("To address: your own wallet, another person's wallet or an exchange") }}</label><input id="w-t" name="to" list="w-saved" maxlength="42" spellcheck="false" placeholder="0x..." required>
+<datalist id="w-saved">{% for a in addr if a.address.startswith("0x") %}<option value="{{ a.address }}">{{ a.label or NETWORKS[a.network] }}</option>{% endfor %}</datalist>
+<label for="w-a">{{ t("Amount (USDC)") }}</label><input id="w-a" name="amount" inputmode="decimal" required data-fee="{{ rd.wfee }}">
+<p class="soft" id="w-sum">{{ t("Network fee now: {f} USDC, added to the amount and paid to the network, not to Econarca.").replace("{f}", rd.wfee|usdc) }}</p>
+<label class="check"><input type="checkbox" name="netok" value="1" required> {{ t("The receiving address accepts USDC on {net}.").replace("{net}", rd.net.name) }}</label>
+<label for="w-c">{{ t("Authenticator code") }}</label><input id="w-c" name="code" inputmode="numeric" autocomplete="one-time-code" required>
+<button>{{ t("Send") }}</button></form>
+<script>(function(){var a=document.getElementById("w-a"),s=document.getElementById("w-sum");if(!a||!s)return;var fee=+a.dataset.fee/1e6,base=s.textContent,w={{ {"total": t("Total taken from your balance"), "fee": t("network fee")}|tojson }};a.addEventListener("input",function(){var v=parseFloat(a.value.replace(",","."));s.textContent=isNaN(v)?base:(w.total+": "+(v+fee).toFixed(2)+" USDC ("+v.toFixed(2)+" + "+fee.toFixed(2)+" "+w.fee+")")});})();</script>{% endif %}
+{% if rd.rows %}<h3>{{ t("My blockchain transfers") }}</h3><div class="tw"><table><tr><th>{{ t("When") }}</th><th>{{ t("What") }}</th><th>{{ t("Amount") }}</th><th>{{ t("Status") }}</th><th></th></tr>
+{% for r in rd.rows %}<tr><td><small>{{ r.at.strftime("%Y-%m-%d %H:%M") }}</small></td><td>{{ t({"deposit": "Added", "withdrawal": "Withdrawn", "sweep": "Moved into the escrow wallet", "sweep_gas": "Network fee paid for the move"}.get(r.kind, r.kind)) }}{% if r.fee %} <small>({{ t("network fee") }} {{ r.fee|usdc }})</small>{% endif %}</td><td class="num">{{ r.amount|usdc }}</td><td>{{ t(r.status) }}</td><td>{% if r.tx_hash %}<a href="{{ rd.link(r.network, r.tx_hash) }}" rel="noopener" target="_blank">{{ r.tx_hash[:10] }}…</a>{% endif %}</td></tr>{% endfor %}</table></div>{% endif %}
+<p><a href="/explorer">{{ t("All real USDC transactions on Econarca") }}</a> · <a href="/fees">{{ t("Network fees and Econarca commissions") }}</a></p>
+</section>{% endif %}
+<section class="plate real" id="real"><h2>{% if real %}{{ t("My USDC addresses") }}{% else %}{{ t("Real USDC: not yet") }}{% endif %}</h2>
+{% if not real %}<p>{{ t("Today every balance on Econarca is test USDC: it has no value and cannot be withdrawn. You can still publish, buy, sell and use every service with it. If you meet a buyer or seller in person, you may agree to pay in local money outside the platform; Econarca does not handle that money.") }}</p>
+<p>{{ t("Real USDC will be switched on once Econarca has enough citizens for it to make sense. Then you will be able to receive payouts to your own wallets. You can keep your USDC addresses here now, several if you like, and remove them at any time. Econarca never asks for your private keys or recovery words.") }}</p>{% endif %}
+{% if addr %}<ul class="addr">{% for a in addr %}<li><b>{{ NETWORKS[a.network] }}</b> <code>{{ a.address[:8] }}...{{ a.address[-6:] }}</code>{% if a.label %} &middot; {{ a.label }}{% endif %}
+  <form class="inline" method="post" action="/wallet/address"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="remove" value="{{ a.id }}"><button class="alt small">{{ t("Remove") }}</button></form></li>{% endfor %}</ul>{% endif %}
+<details><summary>{{ t("Add a USDC address") }}</summary><form method="post" action="/wallet/address"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="ad-n">{{ t("Network") }}</label><select id="ad-n" name="network">{% for k, v in NETWORKS.items() %}<option value="{{ k }}">{{ v }}</option>{% endfor %}</select>
+<label for="ad-a">{{ t("Address") }}</label><input id="ad-a" name="address" required maxlength="60" autocomplete="off" spellcheck="false">
+<label for="ad-l">{{ t("Name (optional)") }}</label><input id="ad-l" name="label" maxlength="60" placeholder="{{ t('For example: my phone wallet') }}">
+<button>{{ t("Save the address") }}</button></form></details></section>
+{% endblock %}

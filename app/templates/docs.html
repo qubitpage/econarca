@@ -1,0 +1,17 @@
+{% extends layout %}{% block title %}{{ t(title) }} - Econarca{% endblock %}{% block body %}
+<nav class="crumbs" aria-label="{{ t('You are here') }}"><a href="/">{{ t("Town") }}</a> <span aria-hidden="true">/</span> <a href="/guide">{{ t("How Econarca works") }}</a> <span aria-hidden="true">/</span> {{ t(title) }}</nav>
+<h1>{{ t(title) }}</h1>
+<p class="mfilter docnav">{% for k, label, url in [("whitepaper", "White paper", "/whitepaper"), ("faq", "Questions and answers", "/faq"), ("howto", "How to use Econarca", "/how-to")] %}<a class="tag"{% if k == mode %} aria-current="page"{% endif %} href="{{ url }}">{{ t(label) }}</a>{% endfor %}</p>
+{% if mode == "whitepaper" %}
+<article class="plate guide doc">
+{% for h, ps in sections %}<section id="s{{ loop.index }}"><h2>{{ t(h) }}</h2>{% for p in ps %}<p>{{ t(p) }}</p>{% endfor %}
+{% if loop.index == 4 %}<table style="max-width:520px"><caption class="soft" style="text-align:left">{{ t("Platform commission by market") }}</caption>{% for key, name in MARKETS.items() %}<tr><td>{{ t(name) }}</td><td class="num">{{ "%.1f"|format(fees.get(key, 0) / 100) }}%</td></tr>{% endfor %}</table>{% endif %}
+</section>{% endfor %}
+<p class="soft">{{ t("Last updated") }}: 2026-11-30 · <a href="/transparency">{{ t("Transparency") }}</a> · <a href="/stats">{{ t("Statistics office") }}</a> · <a href="/court/rules">{{ t("Resolution centre rules") }}</a></p>
+</article>
+{% elif mode == "faq" %}
+<div class="plate guide doc">{% for q, a in faq %}<details class="qa"{% if loop.first %} open{% endif %}><summary><h2 style="display:inline;font-size:1.05em;margin:0">{{ t(q) }}</h2></summary><p>{{ t(a) }}</p></details>{% endfor %}</div>
+{% else %}
+<div class="plate guide doc">{% for h, steps in howto %}<section id="h{{ loop.index }}"><h2>{{ t(h) }}</h2><ol class="gsteps">{% for s in steps %}<li><span>{{ t(s) }}</span></li>{% endfor %}</ol></section>{% endfor %}</div>
+{% endif %}
+{% endblock %}

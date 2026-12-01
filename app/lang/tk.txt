@@ -1,0 +1,2378 @@
+0|Bazarlar
+1|Gapjyk
+2|Sargytlar
+3|Ýurtlar
+4|Aýdyňlyk
+5|Gir
+6|Hasaba dur
+7|Çyk
+8|Meniň profilim
+9|Sat
+10|Synag: diňe synag USDC. Hakyky pul ýok.
+11|Uzakdan hyzmatlar
+12|Ýerinde iş
+13|Dükanlar
+14|Şahsy zatlar
+15|Ýerli
+16|Iň täze bildirişler
+17|Bu ýerde entek hiç zat ýok.
+18|E-poçta
+19|Açar söz
+20|Görkezilýän at
+21|Ýurt
+22|Hasap döret
+23|Galyndy
+24|1 000 synag USDC al
+25|Taryh
+26|Täze bildiriş
+27|Bazar
+28|Ady
+29|Beýany
+30|Bahasy (USDC)
+31|Çap et
+32|Häzir satyn al
+33|Satyjy
+34|Bahasy
+35|Platforma tölegi
+36|Ýurt salgydy
+37|Satyjy alýar
+38|Alyjy
+39|Ýagdaýy
+40|Gowşuryldy diýip bellik et
+41|Alnandygyny tassykla
+42|Alyja yzyna gaýtar
+43|Daşaýjy
+44|Yzarlaýyş belgisi
+45|Raýatlar
+46|Gazna
+47|Önümçilik
+48|Hyzmatlara salgyt
+49|Harytlara salgyt
+50|Ýatda sakla
+51|Men hakda
+52|Ussatlyklar we hünärler
+53|Kärler we sertifikatlar
+54|Sertifikat goş
+55|Beren edara
+56|Ýyly
+57|Subutnama baglanyşygy (https)
+58|yglan edilen
+59|barlanan
+60|Tamamlanan sargytlar
+61|Bildirişler
+62|Bildirişi ýap
+63|tölendi
+64|gowşuryldy
+65|tamamlandy
+66|yzyna gaýtaryldy
+67|jedelli
+68|Işläp gurýan ýurduň.
+69|Hyzmat hödürle, öz ýasanyňy sat, gurluşykçy hakyna tut. Iş hakyky, töleg USDC-de, ýurdy bolsa raýatlar dolandyrýar.
+71|Goşul
+72|Men
+73|Ýurt
+74|Raýat bolan senesi
+75|Dizaýn, kod, terjime, okatmak: onlaýn tabşyrylýan iş.
+76|Gurluşykçylar, santehnikler, elektrikler, arassaçylar: seniň salgyňda edilýän iş.
+77|Raýatlaryň öz dükanlaryndan täze harytlar.
+78|Ulanylan zatlar, raýatdan raýata satylýar.
+79|Iýmit, önümler we golaýyňdaky hyzmatlar.
+80|Bu ýerde entek bildiriş ýok. Seniňki birinji bolup biler.
+81|Entek hereket ýok. Başlamak üçin synag USDC-ňi al.
+82|Entek sargyt ýok. Bir zat satyn al ýa-da sat, ol şu ýerde görüner.
+83|Entek sertifikat goşulmady.
+84|Köpçülik sahypamy gör
+85|Satyn almak üçin gir
+86|subutnama
+87|Kran
+88|Sargyt tölendi
+89|Sargyt boşadyldy
+90|Sargyt yzyna gaýtaryldy
+91|Kitap barlagy
+92|Çykarylan synag USDC
+93|Ähli hasaplarda saklanýar
+94|Raýatlaryň gapjyklarynda
+95|Kepillik hasabynda
+96|Ýurtlaryň gaznalarynda
+97|Ýygnalan platforma tölegleri
+98|Çykarylan her birlik hasaba alnandyr.
+99|Kitapda gabat gelmezlik. Operatora habar berildi.
+100|Dünýä
+101|Nireden girjekdigiňi saýla
+102|açyk ýurt
+103|soňrak açylar
+104|Gir
+105|Paýtagt
+106|Dil
+107|Şäherler
+108|Ýurtlar
+109|Ýurdy çalyş
+110|Tutuş materik
+111|Kartada ýa-da sanawda bir ýurda bas.
+112|Şäher ýa-da şäherçe
+113|Näme iş edýärsiň?
+114|Hünär
+115|Edaralar
+116|Mejlis
+117|Ýewropa
+118|Demirgazyk Amerika
+119|Günorta Amerika
+120|Afrika
+121|Aziýa
+122|Okeaniýa
+123|Ähli ýurtlary görkez
+124|Diňe öz ýurdumy görkez
+125|Raýatlar bu ýerde häkim saýlarlar we ýurduň salgytlary barada ses bererler.
+126|Her tamamlanan sargydyň salgydyny saklaýar. Ony nämä harçlamalydygyny raýatlar çözýär.
+127|Her açyk ýurduň öz raýatlary, gaznasy we salgytlary bar. Synag ösdügiçe has köp ýurt açylar.
+128|Raýat
+129|Daýhan ýa-da ösdüriji
+130|Gurluşykçy
+131|Elektrik, santehnik ýa-da gurnaýjy
+132|Hünärmen ýa-da ussa
+133|Dizaýner, programmist ýa-da onlaýn hünärmen
+134|Dükançy
+135|Çörekçi, aşpez ýa-da restoran eýesi
+136|Kurýer ýa-da sürüji
+137|Import ýa-da eksport edýän
+138|Ulanylan zat satyjy
+139|Meniň hasabym
+140|Pasport maglumatlary
+141|Howpsuzlyk
+142|Häzirki açar söz
+143|Täze açar söz
+144|Açar sözi çalyş
+145|Azyndan 8 nyşan.
+146|Aýyr
+147|Görkez
+148|Gizle
+149|Eýýäm raýatmy?
+150|Bu ýerde täzemi?
+151|Goşulanyňdan soň ýurduňy çalyşyp bolmaýar.
+152|Giren hasap
+153|Raýat belgisi
+154|Sertifikat goş
+155|Saýlan ýurduň raýaty hökmünde goşulýarsyň. Synagda diňe synag USDC ulanylýar.
+156|Nädogry e-poçta ýa-da açar söz.
+157|Profil ýatda saklandy.
+158|Açar söz çalşyldy.
+159|Häzirki açar söz nädogry.
+160|Açar söz azyndan 8 nyşandan ybarat bolmaly
+161|Synanyşyk köp boldy. 15 minut garaş we täzeden synan.
+162|Hoş geldiň, raýat. Başlamak üçin synag USDC-ňi al.
+163|Bu ýurt entek açyk däl.
+164|Açyk ýurt saýla
+165|Gapjygyňda USDC ýeterlik däl.
+166|Sertifikat yglan edilen hökmünde goşuldy.
+167|Sertifikat aýryldy.
+168|Bu e-poçta eýýäm hasaba alnan
+169|Gapjygyňa 1 000 synag USDC goşuldy.
+170|Kepillik hasabyna tölendi. Satyja gowşurmak tabşyryldy.
+171|Gowşuryldy diýip bellendi.
+172|Tassyklandy. Kepillik hasabyndaky pul satyja geçirildi.
+173|Alyja yzyna gaýtaryldy.
+174|Jedeller bije bilen saýlanan üç raýatdan ybarat eminler topary tarapyndan çözülýär.
+175|Açyk işler
+176|Eminleriň seren işleri
+177|Eminleriň beren sesleri
+178|Seniň sesiňe garaşýan işler
+179|Iş
+180|Sargyt edildi
+181|Alyjy aýdýar
+182|Satyjy jogap berýär
+183|Entek jogap ýok.
+184|Seniň kararyň
+185|Puly alyja gaýtar
+186|Satyja töle
+187|Seniň sebäbiň
+188|Alyjynyň we satyjynyň atlary eminlerden gizlenýär. Iki ses işi çözýär.
+189|Sesimi ber
+190|Saňa garaşýan iş ýok.
+191|Sen emin bolup gatnaşdyň:
+192|Öz işleriň
+193|Üç raýatdan ybarat eminler topary karar berýär.
+194|ses berdi.
+195|Eminler topary üçin entek raýat ýeterlik däl: operator karar berer.
+196|Kazyýet nähili işleýär
+197|Alyjy jedel açýar. Pul kepillik hasabynda galýar.
+198|Iki ýurtdan üç raýat bije bilen saýlanýar. Taraplar we demo raýatlar emin bolup bilmeýär.
+199|Satyjy jogap berip biler. Her emin iki tarapy hem okaýar we ýazmaça sebäp bilen ses berýär.
+200|Iki ses çözýär: pul alyja ýa-da satyja gidýär.
+201|Satyjy henizem puly gaýtaryp biler ýa-da alyjy tassyklap biler.
+202|Jedele jogap ber
+203|iş seniň sesiňe garaşýar.
+204|Jedeller raýat eminleri tarapyndan çözülýär.
+205|Sesiň hasaba alyndy. Gatnaşanyň üçin sag bol.
+206|Jogabyň iş bukjasynda.
+207|Statistika edarasy
+208|Statistika
+209|Möhürler
+210|iň ýokary
+211|Tutuş ykdysadyýetiň köpçülikleýin görkezijileri, kitapdan hasaplanan. Demo raýatlaryň söwdasy hem goşulan we synag USDC ulanýar.
+212|30 günde söwda
+213|Puluň tizligi
+214|Baýlygyň paýlanyşy (Jini)
+215|Gündelik söwda
+216|Gündelik tamamlanan sargytlar
+217|Gündelik täze raýatlar
+218|raýat
+219|demo raýat
+220|Bazar boýunça ortaça baha
+221|Pul nirede
+222|Puluň tizligi: 30 günlük söwda dolanyşykdaky USDC-ä bölünýär. Jini: 0 her kesiň deň saklaýandygyny, 1 bir raýatyň hemme zady saklaýandygyny aňladýar.
+223|Tutuş ykdysadyýetiň köpçülikleýin görkezijileri.
+224|Ilkinji satuw
+225|Ilkinji satyn alyş
+226|Saýlawçy
+227|On sargyt
+228|Sertifikatly
+229|Işewürlikde
+230|Wezipe eýeledi
+231|Emin
+232|Iş eýesi
+233|Meniň bildirişlerim
+234|Iş sahypasyny üýtget
+235|sargyt
+236|ýapyk
+237|Ýap
+238|Täzeden aç
+239|Poz
+240|Bu bildirişi hemişelik pozmalymy?
+241|Entek bildirişiň ýok.
+242|Bildirişi üýtget
+243|Suratlar
+244|Örtük
+245|Surat goş
+246|ýene goşup bolar
+247|Suraty çalyşmak üçin könesinde Aýyr belläp, täzesini goş.
+248|Bu sargydy ýatyryp, puly yzyna almalymy?
+249|Sargydy ýatyr
+250|Jedel
+251|Pul kepillik hasabynda galýar. Satyjy puly gaýtaryp biler ýa-da alyjy tassyklap biler; galanyny raýat kazyýeti çözer.
+252|Bir zat nädogry
+253|Näme nädogry boldy?
+254|Jedel aç
+255|Suraty aýyr
+256|Iş sahypasyny pozmalymy? Bildirişleriň galýar.
+257|Iş sahypasyny poz
+258|Suraty aýyr
+259|ýatyryldy
+260|Sargyt ýatyryldy. USDC-ň gapjygyňa gaýdyp geldi.
+261|Jedel açyldy. Pul çözülýänçä kepillik hasabynda galýar.
+262|Syn aýryldy.
+263|Bildiriş täzelendi.
+264|Bildiriş täzeden açyldy.
+265|Bildiriş ýapyldy. Ony islän wagtyň täzeden açyp bilersiň.
+266|Bildiriş pozuldy.
+267|Surat aýryldy.
+268|Surat aýryldy.
+269|Iş sahypasy pozuldy. Bildirişleriň profiliňde galýar.
+270|Sargyt ýatyryldy
+271|Lenta
+272|Derejeler
+273|Hatlar
+274|Hat ýaz
+275|Ähli ýurtlar
+276|Ýerli sebit
+277|Tutuş ýurt
+278|Hemmesi
+279|Tertip
+280|Iň täzeler
+281|Iň halananlar
+282|Iň arzan baha
+283|Halaýaryn
+284|Halamaýaryn
+285|Synlar
+286|Entek syn ýok. Diňe sargydy tamamlan alyjylar syn ýazyp biler.
+287|Ilki satyjydan sora
+288|Suratlar (6-a çenli)
+289|Suratlar awtomatik kiçeldilýär. Birinjisi örtük bolýar.
+290|Iş sahypaňy döret
+291|Daşaýjy (awtomatik tapyldy)
+292|Seniň synyň
+293|Syn ýaz
+294|Ýyldyzlar
+295|Nähili boldy?
+296|CV-ňden okanlarymyzy barla
+297|Tassyklaýançaň hiç zat ýatda saklanmaýar. Nädogry zady düzet. CV faýlynyň özi saklanmaýar.
+298|Gysga tanyşdyryş
+299|Profilime ýatda sakla
+300|Ýatyr
+301|Goş
+302|Seniň iş sahypaň
+303|Işiň ady
+304|Näme hödürleýärsiň?
+305|Dükan, ussahana, kabinet, daýhan önümleri: hödürleýän zatlaryňy jemleýän bir sahypa. Diňe ady gerek; galanyny islän wagtyň goş.
+306|Iş barada (hökmany däl)
+307|Surat ýa-da logotip (hökmany däl)
+308|Köpçülik sahypasyny gör
+309|Harytlar
+310|Hyzmatlar
+311|Harytlar we hyzmatlar
+312|Iýmit we ýerli önümler
+313|Üýtget
+314|Hödürlenýär
+315|Iş
+316|jogaba garaşýar
+317|seniň bilen habarlaşmak isleýär
+318|Entek söhbetdeşlik ýok. Bildirişde Satyjydan sora ýa-da profilde Hat ýaz ulan.
+319|Barada
+320|Ähli hatlar
+321|Bu demo raýat, hatlara jogap berip bilmeýär.
+322|Bu söhbetdeşlik ýapyk.
+323|Haýyşyň garaşýar. Kabul edilenden soň ýene ýazyp bilersiň.
+324|Özüňi tanyşdyr. Ilkinji hat habarlaşmak haýyşydyr.
+325|Hat ýaz
+326|Iber
+327|Derejeler we statistika
+328|Dolanyşykdaky USDC
+329|Abraý
+330|Tamamlanan sargytlar, gowy synlar, barlanan sertifikatlar, ses bermek we wezipe eýelemek bilen gazanylýar. Yzyna gaýtarmalar ony peseldýär.
+331|Entek hiç kimiň ballary ýok.
+332|Jemgyýete goşant
+333|Tamamlanan satuwlar arkaly döwlet gaznasyna tölenen salgyt.
+334|Entek salgyt tölenmedi.
+335|Ýurtlar ligasy
+336|Bazar boýunça söwda
+337|Täze gelen
+338|Ýaşaýjy
+339|Ynamly raýat
+340|Ussat
+341|Ýurduň diregi
+342|Seniň suratyň
+343|Surat ýükle
+344|Profilimi CV-den doldur
+345|CV faýly (PDF, Word .docx ýa-da tekst)
+346|CV-mi oka
+347|Ony okaýarys, tapanlarymyzy görkezýäris we sen tassyklaýarsyň. Faýl saklanmaýar.
+348|Ussat kafelçi, 12 ýyllyk tejribe
+349|Beýleki sahypalaryňa baglanyşyklar
+350|Dükanyň, ussahanaň ýa-da kabinetiň üçin sahypa. Ol profiliňde görünýär we hödürleýän zatlaryňy jemleýär.
+351|Surat ýatda saklandy.
+352|Iş sahypaň ýatda saklandy.
+353|Sag bol. Synyň köpçülige açyk.
+354|Profil CV-ňden dolduryldy. Barla we nädogry zady düzet.
+355|Pasport
+356|Pasportyňy aç
+357|Açmak üçin bas
+358|Demo
+359|Hoş geldiň, raýat. Bu seniň pasportyň. Ony aç.
+360|Maglumatlarymy üýtget
+361|Häkim
+362|Entek häkim ýok
+363|Sen ses berdiň.
+364|Ses ber ýa-da dalaşgär bol.
+365|Seniň ýurduň, onuň salgytlary we saklaýan zatlary.
+366|Hasaba alyş
+367|Seniň maglumatlaryň we sertifikatlaryň.
+368|bukjada
+369|Hyzmatlary, harytlary we ýerli önümleri satyn al.
+370|Ussahana
+371|Hyzmat ýa-da haryt hödürle.
+372|goýlan
+373|Poçta
+374|Sargytlar, gowşurmalar we yzarlaýyş belgileri.
+375|Seniň USDC-ň, her hereketi bilen.
+376|Kazyýet
+377|Jedeller raýat eminleri tarapyndan çözülýär. Soňrak açylar.
+378|Gümrük
+379|Ýurtlaryň arasyndaky söwda. Soňrak açylar.
+380|Ilkinji ädimleriň
+381|Synag USDC-ňi al
+382|Nirede ýaşaýandygyňy we näme iş edýändigiňi aýt
+383|Hyzmat ýa-da haryt hödürle
+384|Häkim üçin ses ber
+385|Bir gezek satyn al ýa-da sat
+386|Bir raýat seni häkimlige hödürledi.
+387|Mejlisde jogap ber
+388|Raýatlar her aý häkim saýlaýarlar. Häkim salgytlary kesgitli çäklerde belleýär.
+389|Ilkinji saýlaw çözer.
+390|Salgytlary üýtget
+391|Çäkler: hyzmatlar 1-den 5%-e çenli, harytlar 0,5-den 2%-e çenli. Diňe täze sargytlara degişli.
+392|Saýlaw
+393|Ýapylýan senesi
+394|berlen ses
+395|ses
+396|Hödürlän
+397|Seniň sesiň
+398|Ses ber
+399|Entek dalaşgär ýok. Birinji bol.
+400|seni häkimlige hödürledi.
+401|Kabul et
+402|Ret et
+403|Dalaşgärligimi yzyna al
+404|Dalaşgär bol
+405|Häkim hökmünde näme etjek?
+406|Başga raýaty hödürle
+407|Belgi her pasportda bar. Raýat sanawda görünmezden öň kabul etmeli.
+408|Hödürle
+409|Bu ýerde diňe şu ýurduň raýatlary ses berip biler.
+410|Resmi neşir
+411|Entek hiç zat çap edilmedi.
+412|Sen häkimlige dalaşgär.
+413|Hödürleme iberildi. Raýat kabul edenden soň sanawda görüner.
+414|Hödürleme ret edildi.
+415|Sen indi dalaşgär däl.
+416|Sesiň hasaba alyndy. Saýlaw ýapylýança ony üýtgedip bilersiň.
+417|Salgytlar täzelendi we resmi neşirde çap edildi.
+418|togtadylan
+419|Bu hasap togtadyldy. support@econarca.com salgysyna ýaz.
+420|Gözle
+421|Kategoriýa
+422|Ähli kategoriýalar
+423|Bildirişleri gözle
+424|Dizaýn
+425|Programmirleme
+426|Ýazmak we terjime
+427|Okatmak
+428|Işewürlik we buhgalteriýa
+429|Surat we wideo
+430|Gurluşyk we abatlaýyş
+431|Santehnika
+432|Elektrik işleri
+433|Reňklemek
+434|Aşhanalar we gurnamak
+435|Bag
+436|Arassalamak
+437|Öý
+438|Egin-eşik
+439|Elde ýasalanlar
+440|Iýmit we içgi
+441|Elektronika
+442|Gözellik
+443|Welosipedler we sport
+444|Saz
+445|Kitaplar
+446|Mebel
+447|Çörek önümleri
+448|Miweler we gök önümler
+449|Süýt önümleri we ýumurtga
+450|Naharlar
+451|Bal we konserwalar
+452|Beýlekiler
+453|Çagyr
+454|Çakylyk baglanyşygyň
+455|Bu baglanyşygy paýlaş. Onuň üsti bilen goşulanlar seniň tanyşdyran raýatlaryň bolar.
+456|Seniň tanyşdyran raýatlaryň
+457|Entek hiç kim.
+458|Her aý platformanyň girdejisiniň 49%-i raýatlaryň arasynda goşandyna görä paýlanýar: tanyşdyran raýatlaryňdan alnan komissiýalar (olaryň ilkinji 24 aýy) we öz satuwlaryňdaky komissiýalaryň 70%-i, wepalylyk bilen artýar. Diňe hasaba durmak üçin hiç zat tölenmeýär.
+459|goşuldy
+460|Import pajy
+461|Başga ýurtdan satyn alnan harytlar alyjynyň ýurduna import pajyny töleýär. Her hökümet öz derejesini 0-dan 5%-e çenli belleýär.
+462|Eksport
+463|Import
+464|Ýurtlaryň arasyndaky söwda
+465|Satyja awtomatik geçirilýän senesi
+466|jedel açmasaň.
+467|Hasabymy poz
+468|Profiliň, bildirişleriň, hatlaryň we iş sahypaň aýrylýar. Sargytlar we synlar adyň bolmazdan galýar. Muny yzyna gaýtaryp bolmaýar.
+469|Ilki açyk sargytlaryňy tamamla ýa-da ýatyr.
+470|Hasap pozuldy.
+471|Import pajy %
+472|tamamlanan satuw
+473|Göçür
+474|Tapgyrlaýyn töleg (hökmany däl)
+475|Ädimme-ädim edilýän iş üçin. Alyjy ähli puly kepillik hasabyna töleýär we her tapgyry tamamlananda boşadýar.
+476|Tapgyr
+477|Paýy %
+478|Her tapgyryň ady we göterimde paýy bolmaly.
+479|Tapgyrlar diňe hyzmatlar we ýerinde iş üçin.
+480|Her biri azyndan 5% bolan, jemi 100% edýän iki-dört tapgyr ulan.
+481|Bu tapgyry boşadyp bolmaýar.
+482|Tapgyrlary tertip boýunça boşat.
+483|Tapgyrlaýyn tölendi
+484|Bu tapgyry boşat
+485|boşadyldy
+486|kepillik hasabynda
+487|Tapgyr satyja boşadyldy.
+488|Alyja gaýtaryldy
+489|Gazet
+490|Raýatlaryň bildirişleri we iş teklipleri, resmi neşiriň ýanynda.
+491|Bildiriş
+492|Iş teklibi
+493|Gözlenýär
+494|Çäre
+495|Hemmesi
+496|Bildiriş goý
+497|Görnüşi
+498|Tekst
+499|Bu ýurduň gazetinde diňe onuň raýatlary ýazyp biler.
+500|Bildirişe at ber.
+501|Bildirişiň görnüşini saýla.
+502|Günde üç bildiriş çäk.
+503|Bildirişiň gazetde.
+504|Bildiriş aýryldy.
+505|Entek bildiriş ýok. Birinji bolup goý.
+506|Gazeti oka
+507|Resmi neşir
+508|Kompaniýa
+509|Kompaniýa köpçülikleýin at we toparydyr. Her kim öz bildirişleri üçin aýratyn tölegini alýar.
+510|Çakylyklar
+511|seni goşulmaga çagyrýar
+512|Kompaniýa döret
+513|Kompaniýanyň ady
+514|Kompaniýa barada
+515|Kompaniýany döret
+516|Adamlar
+517|Esaslandyryjy
+518|Agza
+519|çagyryldy
+520|Raýat çagyr
+521|Kompaniýany üýtget
+522|Bu kompaniýany ýapmalymy? Onuň bildirişleri satyjylarynda galýar.
+523|Kompaniýany ýap
+524|Kompaniýadan çyk
+525|Bu at bilen entek hiç zat hödürlenmeýär.
+526|Muny kompaniýanyň ady bilen hödürle
+527|Hödürleýän
+528|Işleýän ýeri
+529|Kompaniýama çagyr
+530|çakylyk seniň jogabyňa garaşýar.
+531|Başgalar bilen bir at astynda işle.
+532|Kompaniýa döredildi. Bile işleýän adamlaryňy çagyr.
+533|Ýatda saklandy.
+534|Çakylyk iberildi. Ol olaryň pasportynda görünýär.
+535|Kompaniýa hoş geldiň.
+536|Çakylyk ret edildi.
+537|Sen kompaniýadan çykdyň.
+538|Kompaniýadan aýryldy.
+539|Kompaniýa ýapyldy.
+540|Kompaniýa at ber.
+541|Sen eýýäm bir kompaniýa degişli. Ilki ondan çyk.
+542|Bu atly kompaniýa eýýäm bar.
+543|Muny diňe esaslandyryjy edip biler.
+544|Bu belgili raýat ýok.
+545|Häzirlikçe kompaniýada 50 adama çenli bolup biler.
+546|Bu çakylyk indi açyk däl.
+547|Esaslandyryjy çykyp bilmeýär. Onuň ýerine kompaniýany ýap.
+548|Şäher häkimi
+549|Entek şäher häkimi ýok
+550|Şäher häkimi şäheriň adyndan gürleýär. Her aý şu ýerde ýaşaýan raýatlar tarapyndan saýlanýar.
+551|Şu ýerde üç raýat ýaşanda şäher häkimi saýlanýar.
+552|raýat şu ýerde ýaşaýar
+553|Şäher häkimi hökmünde näme etjek?
+554|Bu ýerde gatnaşmak üçin maglumatlaryňda şäheriňi görkez.
+555|Bu ýerde entek hiç kim ýaşamaýar.
+556|Bu şäheriň bildirişleri
+557|Bu şäherden entek hiç zat hödürlenmeýär.
+558|Muny diňe şu şäherde ýaşaýan raýatlar edip biler.
+559|Sen dalaşgärleriň sanawynda.
+560|Dalaşgärlik yzyna alyndy.
+561|Sesiň hasaba alyndy.
+562|Bu dalaşgär sanawda ýok.
+563|Yglan edilen komissiýa üýtgemesi
+564|Täze derejeler şu seneden satyn alnan sargytlara degişli:
+565|Şu gün
+566|Şäher, şäherçe ýa-da oba
+567|Şäheriňi, şäherçäňi ýa-da obaňy ýaz. Sanawy daraltmak üçin etraby ýa-da welaýaty goş.
+568|Ýer atlary: GeoNames, CC BY 4.0.
+569|Toparlar
+570|Hünäriň, gyzyklanmaň ýa-da ýeriň töwereginde jemlen. Ýaz, teswir ber we beýleki agzalar bilen tanyş.
+571|goşulmak haýyşy seniň jogabyňa garaşýar.
+572|Toparlary gözle
+573|Mowzuk
+574|Ähli mowzuklar
+575|Diňe meniň ýurdum
+576|Meniň toparlarym
+577|Bütin dünýä
+578|ýapyk topar
+579|agza
+580|haýyş edildi
+581|Gabat gelýän topar ýok. Birinjisini döret.
+582|Topar döret
+583|Toparyň ady
+584|Topar näme barada?
+585|Kim üçin?
+586|Ýapyk topar: adamlar goşulmak üçin haýyş edýärler we ýazgylary diňe agzalar okaýar
+587|Topary döret
+588|Döreden
+589|Goşulmak üçin gir
+590|Goşulmagy haýyş et
+591|Topara goşul
+592|Haýyşy yzyna al
+593|Topardan çyk
+594|Ähli toparlar
+595|Topar bilen bir zat paýlaş
+596|Surat (hökmany däl)
+597|Ýaz
+598|Bu ýapyk topar. Onuň ýazgylaryny diňe agzalar okaýar.
+599|Teswir ýaz
+600|Bu ýazgyny aýyrmalymy?
+601|Ýazgyny aýyr
+602|Entek hiç zat ýazylmady. Birinji bol.
+603|Agzalar
+604|Eýesi
+605|Topary üýtget
+606|Bu topary we onuň ýazgylaryny pozmalymy?
+607|Topary poz
+608|topara degişlisiň.
+609|Hünäriňi ýa-da gyzyklanmaňy paýlaşýan adamlar bilen tanyş.
+610|Hünärler we gurluşyk
+611|Ekerançylyk we bagbançylyk
+612|Iýmit we aşpezlik
+613|Tehnologiýa
+614|Elde ýasamak
+615|Ýerli durmuş
+616|Medeniýet we sungat
+617|Sport we açyk howa
+618|Okuw we diller
+619|Topar döredildi. Adamlary getirmek üçin onuň sahypasyny paýlaş.
+620|Sen toparda.
+621|Haýyş iberildi. Toparyň eýesi karar berýär.
+622|Sen topardan çykdyň.
+623|Topardan aýryldy.
+624|Topar pozuldy.
+625|Topara at ber.
+626|Bu atly topar eýýäm bar.
+627|Bäş topara çenli dolandyryp bilersiň.
+628|Muny diňe toparyň eýesi edip biler.
+629|Ilki topara goşul.
+630|Bu topar indi ýok.
+631|Eýesi çykyp bilmeýär. Onuň ýerine topary poz.
+632|Bir zat ýaz ýa-da surat goş.
+633|Günde ýigrimi ýazgy çäk.
+634|Bu ýazgy indi ýok.
+635|Ilki teswir ýaz.
+636|Bu ýazgyny aýyryp bilmeýärsiň.
+637|Bu teswiri aýyryp bilmeýärsiň.
+638|Satyn al we sat
+639|Meniň ýurdum
+640|Tutuş ykdysadyýet
+641|Kömek
+642|Satyn al
+643|Meniň iş sahypam
+644|Ýurduň baş sahypasy
+645|Meniň şäherim
+646|Menýu
+647|Nähili işleýär
+648|Maňa tanyşdyr
+649|Hödürlenýän ähli zat: hyzmatlar, ýerinde iş, dükan harytlary, ulanylan zatlar we ýerli iýmit. Ýurt, şäher, bazar ýa-da kategoriýa boýunça süz.
+650|Hyzmat, edip bilýän işiňi, haryt ýa-da indi gerek däl zadyňy hödürle. Bahany sen belleýärsiň; alyjylar kepillik hasabyna töleýär.
+651|Hödürleýän zatlaryňy üýtget, togtat ýa-da poz we suratlaryny çalyş.
+652|Näme satyn alandygyň we näme satandygyň. Gowşuryldy diýip bellemek, tassyklamak, tapgyry boşatmak, ýatyrmak, puly gaýtarmak ýa-da jedel açmak şu ýerde.
+653|Galyndyň we her giriş-çykyş tölegi. Synagda mugt synag USDC-ni şu ýerde alýarsyň.
+654|Şahsy söhbetdeşlikler. Täze habarlaşyk ilki soraýar; sen kabul edýärsiň ýa-da ret edýärsiň.
+655|Dükanyň, ussahanaň ýa-da hyzmatyň üçin köpçülik sahypasy, bildirişleriň bilen.
+656|Başgalar bilen bir at astynda işle. Adamlary çagyr; her kim öz bildirişleri üçin aýratyn tölegini alýar.
+657|Ýurduňyň bäş bazary, gaznasy, häkimi we iň täze bildirişleri.
+658|Her aý häkim saýla, dalaşgär bol we häkimiň bellän salgytlaryny gör.
+659|Raýatlaryň goýan bildirişleri, iş teklipleri we çäreleri, resmi neşiriň ýanynda.
+660|Şäheriňiň ýa-da obaňyň adamlary we bildirişleri hem-de saýlanan şäher häkimi.
+661|Alyjy bilen satyjynyň arasyndaky jedeller bije bilen saýlanan üç raýat tarapyndan çözülýär. Seni hem çagyryp bilerler.
+662|Her ýurduň daşary ýurtdan satyn alnan harytlara alýan import pajy we ýurtlaryň arasyndaky söwda.
+663|Iň gowy abraýly raýatlar, iň uly goşant goşanlar we ýurtlaryň deňeşdirilişi.
+664|Çakylyk baglanyşygyň we hakyky söwda getirýän raýatlar bilen paýlaşylýan aýlyk bonus.
+665|Seniň öýüň: şahsyýet, abraý, gazanan möhürleriň we her edara barýan gapylar.
+666|Surat, ýer, hünär, sertifikatlar, CV, sosial baglanyşyklar we açar söz.
+667|Beýleki raýatlar seni nähili görýär.
+668|Karta: materikler, ýurtlar we şäherler. Töweregi görmek üçin islendik açyk ýurda gir.
+669|Ähli ýurtlar, raýatlary, önümçiligi we salgyt derejeleri bilen.
+670|Her pul birliginiň hasaba alnandygynyň subutnamasy we yglan edilen islendik komissiýa üýtgemesi.
+671|Econarca-daky ähli zat we her bölegiň näme üçindigi.
+672|Econarca näme, ilkinji on minudyň we satyn alyş nähili işleýär.
+673|Menýu boýunça gysga syýahat. Ýarym minut alýar.
+674|Bir zat düşnüksiz bolsa ýa-da işlemese bize ýaz.
+675|Econarca nähili işleýär
+676|Econarca biri-biri bilen hakyky zatlary söwda edýän adamlaryň ýurdudyr: hyzmatlar, ýerinde iş, dükan harytlary, ulanylan zatlar we ýerli iýmit.
+677|Sen öz ýurduňyň raýatysyň. Raýatlar häkim saýlaýar, satýan zatlaryna az salgyt töleýär we jedelleri öz kazyýeti arkaly çözýär.
+678|Synag döwründe ähli pul synag USDC. Bu ýerde entek hiç zat hakyky pul talap etmeýär ýa-da gazandyrmaýar.
+679|Ilkinji on minudyň
+680|Pasportyňy al
+681|Hasaba dur, ýurduňy we şäheriňi, şäherçäňi ýa-da obaňy saýla.
+682|Gapjygy aç we mugt synag puluny al, şeýdip satyn almagy synap bilersiň.
+683|Näme iş edýändigiňi aýt
+684|Hünäriňi, ussatlyklaryňy, suratyňy we sertifikatlaryňy goş ýa-da CV-ňi ýükle.
+685|Bir zat hödürle
+686|Saty aç we hyzmaty, işi, harydy ýa-da zady suratlar we baha bilen goý.
+687|Bir zat satyn al
+688|Ony Satyn al bölüminde tap we töle. Pul tölän zadyňy alýançaň kepillik hasabynda garaşýar.
+689|Gatnaş
+690|Häkimiň üçin ses ber, topara goşul, gazeti oka.
+691|Satyn alyş nähili işleýär
+692|Sen töleýärsiň. Pul gapjygyňdan çykýar we kepillik hasabynda garaşýar. Satyjy entek oňa degip bilmeýär.
+693|Satyjy gowşurýar we sargydy gowşuryldy diýip belleýär, posylkalar üçin yzarlaýyş belgisi bilen.
+694|Sen tassyklaýarsyň we satyja tölenýär. 7 günüň dowamynda hiç zat etmeseň, sargyt özbaşdak boşadylýar.
+695|Bir zat nädogry bolsa, jedel aç. Satyjy puluňy gaýtaryp biler ýa-da üç raýatdan ybarat eminler topary karar berer.
+696|Pul nirä gidýär
+697|Alyjy görkezilen bahany töleýär. Satyjy ony platforma komissiýasy we ýurduň salgydy aýrylyp alýar; ikisi hem satyn almazdan öň her bildirişde görkezilýär.
+698|Salgyt satyjynyň ýurdunyň gaznasyna gidýär. Derejeler açyk, häkim olary diňe kesgitli çäklerde üýtgedip biler.
+699|Her menýu näme edýär
+700|Soragyň barmy? Ýaz:
+701|Econarca-a hoş geldiň
+702|Raýatlaryň hödürleýän ähli zady, golaýyňda ýa-da islendik ýerde.
+703|Işiňi, önümleriňi ýa-da indi gerek däl zatlaryňy hödürle.
+704|Satyn alanyňy we satanyňy yzarla. Tassykla ýa-da jedel aç.
+705|Seniň şahsyýetiň we ýurduňyň edaralaryna gapylar.
+706|Bu seniň galyndyň. Gapjygy açmak üçin oňa bas.
+707|Econarca-nyň her bölegi, näme üçindigi barada bir setir bilen. Gollanma hem şu ýerde.
+708|Indiki
+709|Geç
+710|Taýýar
+711|Bu sahypa näme?
+712|Kärhanalar
+713|Kärhanalar we hünärmenler
+714|Ýurt, şäher we hünär boýunça dükanlar, ussahanalar, fermalar we hünärmenler.
+715|Hünärmenler
+716|Pudak
+717|Ähli pudaklar
+718|Hünär
+719|Ähli hünärler
+720|At ýa-da hyzmat
+721|hödürleýär
+722|Entek gabat gelýän ýok. Süzgüçleri üýtget.
+723|Gabat gelýän kärhana ýok. Süzgüçleri üýtget ýa-da öz kärhanaňy döret.
+724|Hünär ýa-da pudak
+725|Iň ýakynyny saýla
+726|Hyzmatlar ýa-da harytlar, otur bilen aýrylan (hökmany däl)
+727|Hünär görkezseň, sahypaň kärhanalar sanawynda şol hünäriň we şäheriňiň astynda görüner.
+728|Gurluşyk we bejeriş
+729|Umumy gurluşykçy
+730|Kerpiç örüji we daşçy
+731|Agaç ussasy
+732|Üçek ussasy
+733|Kafelçi
+734|Suwagçy we gipsokarton gurnaýjy
+735|Reňkçi we bezegçi
+736|Pol düşeýji
+737|Penjire we gapy gurnaýjy
+738|Ýylylyk saklaýjy we fasad gurnaýjy
+739|Beton we binýat
+740|Iskele gurnaýjy
+741|Ýykmak we ýer gazmak
+742|Ýol örtügi we landşaft potratçysy
+743|Arhitektor
+744|Gurluşyk konstruksiýa inženeri
+745|Ýer ölçeýji
+746|Gurluşyk meýdançasynyň ýolbaşçysy
+747|Interýer dizaýneri
+748|Gurnamalar we öý abatlaýyş
+749|Santehnik
+750|Elektrik
+751|Ýyladyş inženeri
+752|Gaz ussasy
+753|Kondisioner we howa çalşygy
+754|Gün paneli gurnaýjy
+755|Gulpçy
+756|Öý enjamlaryny abatlaýjy
+757|Öý ussasy
+758|Mor arassalaýjy
+759|Zyýankeşlere garşy göreş
+760|Signalizasiýa we kamera gurnaýjy
+761|Guýy gazmak we suw ulgamlary
+762|Lift tehnigi
+763|Arassaçylyk, bag we öý hojalygy
+764|Öý arassalamak
+765|Ofis we täjirçilik arassaçylygy
+766|Penjire arassalamak
+767|Haly we ýumşak mebel arassalamak
+768|Kir ýuwmak we ütüklemek
+769|Bagban
+770|Agaç kesiji
+771|Öý hyzmatkäri
+772|Göçmek
+773|Galyndylary we gurluşyk zibilini äkitmek
+774|Gar arassalamak
+775|Ulaglar we transport
+776|Awtomehanik
+777|Awtoelektrik
+778|Kuzow abatlaýyş we reňklemek
+779|Şina hyzmaty
+780|Awtoulag ýuwmak we arassalamak
+781|Tehniki gözden geçiriş
+782|Motosikl abatlaýyş
+783|Welosiped abatlaýyş
+784|Taksi we hususy sürüji
+785|Kurýer we eltip bermek
+786|Ýük daşamak
+787|Awtobus sürüjisi
+788|Ewakuator we ýolda kömek
+789|Sürüjilik mugallymy
+790|Awtoulag we mikroawtobus kärendesi
+791|Oba hojalyk tehnikasyny abatlaýyş
+792|Gaýyk abatlaýyş we hyzmatlary
+793|Oba hojalygy, tokaý we balykçylyk
+794|Däne ekerançysy
+795|Gök önüm ösdüriji
+796|Miwe ösdüriji
+797|Maldar
+798|Süýt fermeri
+799|Guşçylyk we ýumurtga
+800|Arytutar
+801|Üzümçi
+802|Çopan
+803|Balykçy we balyk ösdüriji
+804|Tokaýçy we agaç taýýarlaýjy
+805|Nahalhana
+806|Oba hojalyk potratçysy
+807|Kömelek ösdüriji
+808|Ösümlik we gül ösdüriji
+809|Agronom
+810|Konditer önümleri we tortlar
+811|Gassap
+812|Peýnir öndüriji
+813|Restoran
+814|Kafe
+815|Çalt nahar we alyp gitmek
+816|Keýtering
+817|Aşpez
+818|Barmen we barista
+819|Ofisiant
+820|Konserwalar we öýde taýýarlanan iýmit
+821|Piwo, şerap ýa-da spirt öndürýän kärhana
+822|Azyk dükany
+823|Bazar sergisi
+824|Degirmençi
+825|Doňdurma we süýjüler
+826|Dükanlar we harytlar
+827|Egin-eşik we aýakgap
+828|Elektronika we telefonlar
+829|Kompýuterler we esbaplar
+830|Öý we bag harytlary
+831|Gurluşyk materiallary
+832|Gurallar we demir önümleri
+833|Kitaplar we kanselýariýa
+834|Oýnawaçlar we çaga harytlary
+835|Sport harytlary
+836|Kosmetika we atyr
+837|Şaý-sep we sagatlar
+838|Güller we ösümlikler
+839|Öý haýwanlary üçin harytlar
+840|Dermanhana we saglyk önümleri
+841|Gadymy we kolleksiýa zatlary
+842|Awtoşaýlar
+843|Ulanylan zatlar dükany
+844|Sowgatlar we ýadygärlikler
+845|Saz gurallary
+846|Onlaýn dükan
+847|Hünärmentçilik we önümçilik
+848|Tikinçi
+849|Aýakgap ussasy
+850|Mebel ussasy
+851|Demirçi we metal ussasy
+852|Kebşirleýji
+853|Küýzegär we keramika
+854|Aýna ussasy
+855|Zergär
+856|Deri ussasy
+857|Ýumşak mebel ussasy
+858|Çaphana
+859|Daş ussasy
+860|Örme we dokma
+861|Şem we sabyn öndüriji
+862|Oýnawaç ussasy
+863|Stanokçy we CNC operatory
+864|3D çap
+865|Gaplama öndüriji
+866|Zawod operatory
+867|Sagat abatlaýyş
+868|Telefon we elektronika abatlaýyş
+869|Tehnologiýa we programma üpjünçiligi
+870|Programma üpjünçiligi öndüriji
+871|Web öndüriji
+872|Mobil programma öndüriji
+873|Oýun öndüriji
+874|Maglumat analitigi
+875|Emeli aň we maşyn öwrenişi inženeri
+876|Ulgam administratory
+877|Kiberhowpsuzlyk hünärmeni
+878|IT goldawy we kompýuter abatlaýyş
+879|Tor gurnaýjy
+880|Maglumat bazasynyň administratory
+881|Programma üpjünçiligi synagçysy
+882|UX we UI dizaýneri
+883|Elektronika we içine gurlan ulgamlar inženeri
+884|Robototehnika inženeri
+885|Bulut we hosting hyzmatlary
+886|Dizaýn, media we sungat
+887|Grafiki dizaýner
+888|Illýustrator
+889|Suratçy
+890|Wideooperator we wideo montažçy
+891|Animator we 3D suratkeş
+892|Sazanda
+893|Aýdymçy
+894|DJ we ses tehnigi
+895|Aktýor we çykyş ediji
+896|Suratkeş we heýkeltaraş
+897|Ýazyjy we kopiraýter
+898|Žurnalist
+899|Terjimeçi
+900|Ses beriji
+901|Moda dizaýneri
+902|Tatuirowka ussasy
+903|Redaktor we korrektor
+904|Marketing we satuw
+905|Sanly marketing
+906|Sosial media dolandyryjysy
+907|SEO hünärmeni
+908|Mahabat
+909|Jemgyýetçilik bilen gatnaşyklar
+910|Satuw agenti
+911|Bazar barlagy
+912|Çäre guramaçysy
+913|Brend maslahatçysy
+914|Jaň merkezi we müşderi goldawy
+915|Işewürlik, maliýe we hukuk
+916|Buhgalter
+917|Hasapçy
+918|Salgyt maslahatçysy
+919|Auditor
+920|Hukukçy
+921|Notarius
+922|Maliýe maslahatçysy
+923|Ätiýaçlandyryş agenti
+924|Işewürlik maslahatçysy
+925|Işe almak we işgärler bölümi
+926|Taslama dolandyryjysy
+927|Wirtual kömekçi
+928|Sekretar we ofis dolandyryşy
+929|Gozgalmaýan emläk agenti
+930|Emläk dolandyryjysy
+931|Gümrük brokeri
+932|Karz we ipoteka brokeri
+933|Kompaniýa esaslandyryjysy ýa-da ýolbaşçysy
+934|Bilim we okuw
+935|Mekdep mugallymy
+936|Hususy mugallym
+937|Dil mugallymy
+938|Saz mugallymy
+939|Çagalar bagynyň terbiýeçisi
+940|Uniwersitet mugallymy
+941|Hünär okuwy mugallymy
+942|Sport tälimçisi
+943|Tans mugallymy
+944|Ekzamenlere taýýarlyk
+945|Aýratyn zerurlykly çagalaryň mugallymy
+946|Kitaphanaçy
+947|Onlaýn kurs dörediji
+948|Saglyk we alada
+949|Lukman
+950|Diş lukmany
+951|Şepagat uýasy
+952|Derman hünärmeni
+953|Fizioterapewt
+954|Psiholog we terapewt
+955|Optik
+956|Diýetolog
+957|Akuşerka
+958|Garrylara alada
+959|Çaga seredýän
+960|Massažçy
+961|Weterinar
+962|Diş tehnigi
+963|Feldşer
+964|Logoped
+965|Lukmançylyk laboratoriýa tehnigi
+966|Gözellik we saglyk
+967|Saç düzediji
+968|Dellek
+969|Kosmetolog
+970|Manikýur we pedikýur
+971|Grim ussasy
+972|Spa we sauna
+973|Şahsy tälimçi
+974|Ýoga we pilates mugallymy
+975|Syýahatçylyk, myhmansöýerlik we çäreler
+976|Myhmanhana ýa-da myhman jaýy
+977|Oba syýahatçylygy
+978|Gid
+979|Syýahat agenti
+980|Çäre meýilleşdiriji
+981|Toý hyzmatlary
+982|Çagalar üçin güýmenje
+983|Zal kärendesi
+984|Kemping
+985|Dag we lyža gidi
+986|Kabul ediji
+987|Energetika, senagat we daşky gurşaw
+988|Elektrik inženeri
+989|Mehanika inženeri
+990|Himiýa inženeri
+991|Raýat gurluşyk inženeri
+992|Senagat tehnigi
+993|Magdan we karýer
+994|Nebit we gaz
+995|Gaýtadan dikeldilýän energiýa
+996|Suw we kanalizasiýa
+997|Gaýtadan işlemek we galyndylary dolandyrmak
+998|Daşky gurşaw maslahatçysy
+999|Laboratoriýa tehnigi
+1000|Hil gözegçisi
+1001|Zähmet howpsuzlygy hünärmeni
+1002|Logistika we söwda
+1003|Ammar işgäri
+1004|Ýük ekspeditory
+1005|Lomaý söwdagär
+1006|Gaplaýjy
+1007|Dispetçer
+1008|Poçta hyzmatlary
+1009|Gämi we port hyzmatlary
+1010|Awiasiýa hyzmatlary
+1011|Demir ýol hyzmatlary
+1012|Ýük göteriji operatory
+1013|Döwlet gullugy we jemgyýet
+1014|Döwlet gullukçysy
+1015|Sosial işgär
+1016|Garawul
+1017|Ýangyn söndüriji we halas ediji
+1018|Polisiýa işgäri
+1019|Harby
+1020|Ruhany
+1021|Haýyr-sahawat we jemgyýetçilik guramasynyň işgäri
+1022|Jaýlamak hyzmatlary
+1023|Jemgyýetçilik guramaçysy
+1024|Haýwanlar we öý haýwanlary
+1025|It türgenleşdiriji
+1026|Öý haýwanlaryna ideg ediji
+1027|Öý haýwanlaryna seredýän we it gezdiriji
+1028|Haýwan köpeldiji
+1029|At münmek mekdebi we atşana
+1030|Nalçy
+1031|Ylym we barlag
+1032|Barlagçy
+1033|Biolog
+1034|Himik
+1035|Fizik
+1036|Matematik we statistik
+1037|Geolog
+1038|Ykdysatçy
+1039|Taryhçy we arheolog
+1040|Meteorolog
+1041|Talyp
+1042|Pensiýaçy
+1043|Öý hojalykçy
+1044|Iş gözleýän
+1045|Umumy işçi
+1046|Möwsümleýin işçi
+1047|Frilanser
+1048|Başga käri
+1049|Iş sahypamy Google-da we beýleki gözleg ulgamlarynda görkez
+1050|Profilimi Google-da we beýleki gözleg ulgamlarynda görkez
+1051|Bildirişlerimi Google-da we beýleki gözleg ulgamlarynda görkez
+1052|Sen karar berýärsiň. Islendigini islän wagtyň öçür; gözleg ulgamlary sahypany indiki gezek gelenlerinde aýyrýar.
+1053|Iberilýär…
+1054|Ýüklenýär
+1055|Surat 20 MB-dan uly. Kiçirägini saýla.
+1056|Iberilmedi. Birikmäňi barla we täzeden synan.
+1057|bu edara näme
+1058|Näme üçin
+1059|Kim dolandyrýar
+1060|Bu ýerde näme edip bilersiň
+1061|Pul
+1062|Ýurduňyň öýi: onuň bazarlary, edaralary we adamlary.
+1063|Raýatlar. Olar her aý häkim saýlaýarlar; ýurt hiç kimiň eýeçiliginde däl.
+1064|Bäş bazara göz aýla, edaralary aç, kärhanalar we toparlar bilen tanyş, gazeti oka.
+1065|Her satuwdan alynýan az salgyt ýurduň gaznasyna gidýär. Onuň nämä harçlanýandygyny raýatlar çözýär.
+1066|Ýurduň dolandyrylýan ýeri: saýlawlar, salgytlar we resmi neşir.
+1067|Raýatlar tarapyndan bir aýlyk saýlanan häkim, her kese bir ses.
+1068|Ses ber, dalaşgär bol, başga raýaty hödürle we her karary resmi neşirde oka.
+1069|Häkim satuwlara salgyt (hyzmatlar 1-den 5%-e çenli, harytlar 0,5-den 2%-e çenli) we import pajyny (0-dan 5%-e çenli) belleýär. Pul gazna gidýär, hiç haçan häkime däl.
+1070|Ýurduň jemgyýetçilik puly: ýygnalan we harçlanan her birlik açykdan-açyk.
+1071|Häkim her tölegi teklip edýär; raýatlar ony ses bilen kabul edýär ýa-da ret edýär.
+1072|Puluň nireden gelendigini gör, harçlamak teklipleri boýunça ses ber we her tölegi barla.
+1073|Diňe bäş maksada rugsat berilýär: täze gelenlere grantlar, ýerli satyjylary öňe sürmek, okuw, bäsleşik baýraklary we jemgyýetçilik işleri. Häkime ondan töleg edilip bilinmez.
+1074|Alyjy bilen satyjynyň arasyndaky düşünişmezligiň çözülýän ýeri.
+1075|Her iş üçin bije bilen saýlanan üç raýat. Operator däl, häkim däl.
+1076|Seni çagyrsalar, iki tarapy hem oka we ses ber. Jedeliň bar bolsa, pikiriňi sargytda beýan et.
+1077|Jedelli töleg eminler kimiň aljakdygyny çözýänçä kepillik hasabynda galýar. Eminlere entek töleg edilmeýär.
+1078|Ýurtlaryň arasyndaky serhet: her biriniň daşary ýurtdan alnan harytlar üçin alýan tölegi.
+1079|Her ýurduň häkimi import pajyny 0 bilen 5% aralygynda belleýär.
+1080|Pajlary deňeşdir we her ýurduň beýlekilere näçe satýandygyny we olardan näçe satyn alýandygyny gör.
+1081|Paj alyjy tarapyndan bahanyň üstüne tölenýär we alyjynyň ýurdunyň gaznasyna gidýär. Hyzmatlar serhetden mugt geçýär.
+1082|Ýurduň bildiriş tagtasy: bildirişler, iş teklipleri, gözleg bildirişleri we çäreler.
+1083|Islendik raýat günde üç bildirişe çenli goýup biler. Olaryň ýanyndaky resmi neşir resmi ýazgydyr.
+1084|Bildiriş goý, birine hat bilen jogap ber we hökümetiň näme karar berendigini yzarla.
+1085|Bildiriş goýmak mugt.
+1086|Tutuş ykdysadyýetiň köpçülikleýin görkezijileri, hemme kes üçin birmeňzeş.
+1087|Olary hiç kim üýtgetmeýär: kitapdan we sargytlardan hasaplanýar.
+1088|Näçe öndürilýändigini we söwda edilýändigini, nirede we ýurtlaryň nähili deňeşdirilýändigini gör.
+1089|Synag döwründe görkezilen her mukdar synag USDC.
+1090|Seniň şäheriň, şäherçäň ýa-da obaň: onuň adamlary, kärhanalary we bildirişleri.
+1091|Bu ýerde üç raýat ýaşanda her aý saýlanýan şäher häkimi.
+1092|Ýerli kärhanalary we goňşulary tap, şäher häkimligine dalaşgär bol, ses ber.
+1093|Şäheriň entek öz býujeti ýok; jemgyýetçilik puly ýurduň gaznasynda saklanýar.
+1094|Puluň deňdigini subut edýän ýer.
+1095|Kitabyň özi: her töleg iki gezek ýazylýar we jemler gabat gelmeli.
+1096|Çykarylan puluň saklanýan pula deňdigini barla we yglan edilen islendik komissiýa üýtgemesini gör.
+1097|Platforma komissiýasy (bazara görä 1,5-den 5%-e çenli) serwerler, işläp düzmek we goldaw üçin töleýär; girdejiniň 49%-i goşant bonusy arkaly raýatlar bilen paýlaşylýar.
+1098|Her ýurt gaznasyny diňe köpçülikleýin ses bilen harçlaýar: häkim tölegi teklip edýär, raýatlar ony kabul edýär ýa-da ret edýär.
+1099|Ýurduň jemgyýetçilik puly: nireden gelendigi we raýatlaryň ses berýän harçlamalary.
+1100|Ses berişlige garaşýar
+1101|Çeşmeler boýunça girdeji
+1102|Salgyt:
+1103|Jemi ýygnalan
+1104|Tölendi
+1105|Harçlamak teklipleri
+1106|Teklip “hawa” sesleri “ýok” seslerinden köp bolsa we azyndan üç adam ses berse kabul edilýär. Soňra töleg awtomatik edilýär.
+1107|Alyjy:
+1108|Ses beriş ýapylýan senesi
+1109|Hawa
+1110|Ýok
+1111|Teklibi yzyna al
+1112|Entek teklip ýok.
+1113|Töleg teklip et
+1114|Maksady
+1115|Mukdary (USDC)
+1116|Alyjy (raýat belgisi)
+1117|Bu töleg näme üçin?
+1118|Bir töleg gaznanyň iň köp 30%-i bolup biler.
+1119|Häkim alyjy bolup bilmez.
+1120|Çözülen teklipler
+1121|Entek hiç hili töleg edilmedi.
+1122|Iň soňky hereketler
+1123|Entek hiç zat hereket etmedi.
+1124|Täze gelenlere grantlar
+1125|Ýerli satyjylary öňe sürmek
+1126|Okuw
+1127|Bäsleşik baýraklary
+1128|Jemgyýetçilik işleri
+1129|ret edildi
+1130|möhleti geçdi
+1131|yzyna alyndy
+1132|Tölegi diňe häkim teklip edip biler.
+1133|Maksat saýla.
+1134|Alyjy şu ýurduň raýaty bolmaly.
+1135|Tölegi bir-iki sözlem bilen düşündir.
+1136|Gaznanyň ýetirip biljek mukdaryny ýaz.
+1137|Bir wagtda üç teklibe çenli açyk bolup biler.
+1138|Bu teklip ýapyk.
+1139|Alyjy bu töleg boýunça ses berip bilmez.
+1140|Teklip çap edildi. Raýatlar üç günüň dowamynda ses berip bilerler.
+1141|Teklip yzyna alyndy.
+1142|Köpçülik sahypamyň salgysy
+1143|Iş sahypamyň salgysy
+1144|Harplar, sanlar we defisler. Bu seniň paýlaşýan baglanyşygyň.
+1145|Paýlaşmak üçin baglanyşyk
+1146|Haryt ýa-da hyzmat goş
+1147|Salgyň üçin 3-den 30-a çenli harp, san ýa-da defis ulan.
+1148|Bu salgy eýýäm alnan. Başgasyny saýla.
+1149|Işiňiň salgysy üçin 3-den 40-a çenli harp, san ýa-da defis ulan.
+1150|Merkezi Amerika we Karib deňzi
+1151|Işe taýýar
+1152|Haýsy iş, haçan we nirede
+1153|Kafel we reňk işleri, dynç günleri, Kluž-dan 30 km aralykda
+1154|Iş sahypasy gerek däl. Işçi gözleýän raýatlar seni Kärhanalar, Hünärmenler, Işe taýýar bölüminde görýärler.
+1155|CV-mi köpçülik sahypamda görkez
+1156|Profilimi we CV-mi Google-da we beýleki gözleg ulgamlarynda görkez
+1157|Meniň CV-m
+1158|Iş tejribesi, bilim we diller. Olary el bilen goş ýa-da Pasport maglumatlarynda CV faýlyňdan okat.
+1159|Iş tejribesi
+1160|Bilim
+1161|Diller
+1162|Iş tejribesini goş
+1163|Bilim goş
+1164|Dil goş
+1165|Derejesi
+1166|ene dili, erkin, B2
+1167|Wezipesi
+1168|Kurs ýa-da derejesi
+1169|Iş beriji
+1170|Mekdep ýa-da uniwersitet
+1171|Şäher we ýurt
+1172|Haýsy ýyldan
+1173|Haýsy ýyla çenli
+1174|boş = häzire çenli
+1175|Näme etdiň
+1176|Näme okadyň
+1177|CV-me goş
+1178|häzir
+1179|Işe taýýar
+1180|Bu ýerde CV-ňi diňe sen görýärsiň. Hemmelere görkezmek üçin ony Meniň maglumatlarymda aç.
+1181|Bu faýlda senesi görkezilen iş ýa-da bilim setirlerini tapyp bilmedik. Olary Meniň CV-m bölüminde el bilen goşup bilersiň.
+1182|Iň bolmanda wezipäni ýaz.
+1183|CV-ňde eýýäm 60 setir bar. Ilki birini aýyr.
+1184|CV-ňe goşuldy.
+1185|CV setiri ýatda saklandy.
+1186|CV-ňden aýryldy.
+1187|Gaznada
+1188|Her tamamlanan sargyt ýurda az salgyt töleýär, daşary ýurtdan alyjylar bolsa import pajyny töleýär. Ol pul raýatlar ony nähili harçlamalydygyny çözýänçä şu ýerde garaşýar.
+1189|Nireden gelýär
+1190|Raýatlaryň karary bilen tölendi
+1191|Pul nähili harçlanýar
+1192|Gaznany hiç kim ýeke özi harçlamaýar. Her tapgyr bäş ädimden geçýär, her biriniň möhleti bar we her ädim açyk.
+1193|Häzir, möhleti:
+1194|Tapgyr
+1195|Aşakdaky teklipleri oka we isleýänleriňi goldap çyk. Teklip günleri tamamlananda iň köp goldaw alan bäşisi öňe geçýär.
+1196|Bu tapgyryň býujeti
+1197|gaznanyň ýarysy
+1198|Häkim we geňeş tapgyryň býujetinden bäşleriň her birine näçe berilmelidigini çözýär. Häkim we geňeşiň köplügi gol çekenden soň mukdarlar raýatlaryň sesine goýulýar. Eger olar wagtynda karar bermeseler, mukdarlar her teklibiň alan goldawyna proporsional bellenýär.
+1199|Häzire çenli bellenen
+1200|soralan
+1201|Mukdarlary ýatda sakla we gol çek
+1202|Paýlanyşa gol çek
+1203|Gol çekenler
+1204|/
+1205|Häkim we geňeş puly şeýle paýlamagy teklip edýär. Tölemek üçin “hawa”, puly gaznada saklamak üçin “ýok” diý. Agramly sesleriň azyndan 51%-i çözýär; azyndan bäş raýat ses bermeli.
+1206|Häkim wagtynda karar bermedi, şonuň üçin mukdarlar goldawa proporsional bellendi.
+1207|Jemi
+1208|ses beren
+1209|Hawa, töle
+1210|Ýok, puly sakla
+1211|Ses beriş ýapylýança ony üýtgedip bilersiň.
+1212|Seniň sesiň möhüm
+1213|Ol abraýyň bilen üç esse çenli artýar.
+1214|Teklipler
+1215|Soňky bäşlik
+1216|Pul gidýär:
+1217|goldaw
+1218|Yzyna al
+1219|Goldadyň
+1220|Bu tapgyrda entek teklip ýok. Ýaşaýjy derejeli islendik raýat birinjisini edip biler.
+1221|Puly nähili ulanmalydygyny teklip et
+1222|Pul näme üçin?
+1223|Pul nämäniň tölegine gider we raýatlar näme alar?
+1224|Puly kim alar?
+1225|Bu ýurduň kärhanasy
+1226|Raýat
+1227|Soralan mukdar (USDC)
+1228|Tapgyryň býujetine çenli
+1229|Her raýata her tapgyrda bir teklip. Häkim we geňeş pul alyp bilmez.
+1230|Teklibi çap et
+1231|Teklip etmek üçin Ýaşaýjy derejesi (20 abraý baly) we 14 günlük raýatlyk gerek. Oňa çenli teklipleri goldap bilersiň.
+1232|Häkim we geňeş
+1233|Saýlanan häkim dört geňeşçä çenli belleýär. Olar bilelikde 3-nji ädimde mukdarlary kesgitleýärler; olaryň hiç biri tapgyrdan pul alyp ýa-da oňa ses berip bilmez.
+1234|profili gör
+1235|Entek häkim ýok: mukdarlar goldawa proporsional bellenýär.
+1236|geňeşçi
+1237|Geňeşçi bellenmedi.
+1238|Geňeşçi bellemek
+1239|Galp hasaplara garşy
+1240|Her ses raýatyň abraýyna görä 1-den 3 essä çenli hasaplanýar. Tamamlanan sargydy, sesi ýa-da eminlik borjy bolmadyk täze hasap 0 hasaplanýar.
+1241|Hasaplar 14-nji gününden hasaplanýar.
+1242|Bir torda hasaba alnan birnäçe hasap bilelikde bir gezek hasaplanýar.
+1243|Pul aljak adam ony goldap ýa-da oňa ses berip bilmez, onuň torundaky hasaplar hem.
+1244|Häkim we geňeş özleriniň karar berýän tapgyrlaryndan pul alyp bilmez.
+1245|Her töleg kitapda puly alanyň ady bilen açyk ýazgydyr.
+1246|Her maksat näme aňladýar
+1247|Pul nirä gitdi
+1248|Geçen tapgyrlar
+1249|Gazna hasabynyň iň soňky hereketleri
+1250|Oba çörekhanasy üçin täze peç
+1251|Raýat belgisi ýa-da köpçülik salgysy, meselem EA00000012
+1252|Raýat belgisi ýa-da köpçülik salgysy
+1253|Kärhanalar üçin grantlar
+1254|Raýatyň işini başlamak ýa-da ösdürmek üçin pul: gurallar, haryt ätiýaçlygy, ussahana, web sahypa.
+1255|Täze gelenlere kömek
+1256|Ýaňy gelen raýatlar üçin ilkinji itergi: ilkinji gurallary ýa-da ilkinji bildirişi.
+1257|Şäherde ýa-da obada hemme kes üçin edilen iş, ony edýän raýata tölenýär: arassalamak, abatlamak, agaç oturtmak.
+1258|Okuw we kurslar
+1259|Hünär öwrenmek isleýän raýatlar üçin kurs, sapak ýa-da sertifikat.
+1260|Ýurduň satyjylaryna alyjy getirýän mahabat.
+1261|Bäsleşikler we baýraklar
+1262|Baýrakly bäsleşik: aýyň iň gowy dükany, iň gowy suraty, iň gowy syny.
+1263|Jemgyýet we medeniýet
+1264|Çäreler, toparlar, ýerli gazetler we raýatlary jemleýän beýleki zatlar.
+1265|Islendik raýat puly nähili ulanmalydygyny we kimiň almalydygyny teklip edýär. Raýatlar halaýan tekliplerini goldaýarlar.
+1266|Soňky bäşlik
+1267|Iň köp goldaw alan bäş teklip öňe geçýär.
+1268|Mukdarlar
+1269|Häkim we geňeş bäşleriň her biriniň näçe aljakdygyny belleýär.
+1270|Raýatlaryň sesi
+1271|Her raýat paýlanyş boýunça ses berýär. Agramly sesleriň azyndan 51%-i çözýär.
+1272|Töleg
+1273|Pul gaznadan atlary görkezilen her kese açyk kitapda geçýär.
+1274|Geňeşi diňe häkim belleýär.
+1275|Häkim eýýäm geňeşe ýolbaşçylyk edýär.
+1276|Geňeşde iň köp dört geňeşçi bolup biler.
+1277|Geňeşçi şu ýurduň abraýly raýaty bolmaly.
+1278|Geňeşçi häkimiň öz torunda hasaba alnan bolup bilmez.
+1279|Muny diňe häkim ýa-da geňeşçi edip biler.
+1280|Bu tapgyr üçin teklipler ýapyk. Indiki tapgyr ses berişlikden soň açylýar.
+1281|Teklip etmek üçin Ýaşaýjy derejesi (20 abraý baly) we 14 günlük raýatlyk gerek.
+1282|Puluň näme üçindigini saýla.
+1283|Teklibe at ber we puluň nämäniň tölegine gidýändigini we raýatlaryň näme alýandygyny birnäçe sözlem bilen düşündir.
+1284|Bu tapgyrda eýýäm teklibiň bar.
+1285|Beýle iş sahypasy ýok.
+1286|Pul şu ýurduň raýatyna ýa-da kärhanasyna gitmeli.
+1287|Häkim we geňeş özleriniň karar berýän tapgyryndan pul alyp bilmez.
+1288|Bu teklibi goldamak ýapyk.
+1289|Saňa ýa-da öz toruňa töleýän teklibi goldap bilmeýärsiň.
+1290|Diňe awtor we diňe teklipler açyk wagty yzyna alyp biler.
+1291|Mukdarlar diňe tapgyryň 3-nji ädiminde bellenýär.
+1292|Mukdarlary diňe häkim belleýär.
+1293|Iň bolmanda bir teklibe mukdar ber.
+1294|Entek gol çekiljek paýlanyş ýok.
+1295|Paýlanyşa diňe geňeş agzalary gol çekýär.
+1296|Häzir ses beriljek paýlanyş ýok.
+1297|Mukdarlary häkim we geňeş belleýär; ses beriş beýleki raýatlara degişli.
+1298|Bu paýlanyşdan pul aljakdygyň sebäpli, oňa ses bermeýärsiň.
+1299|Diňe şu ýurduň raýatlary gatnaşýar.
+1300|Bu hasap gatnaşmaýar.
+1301|Sesiň raýatlygyňyň 14-nji gününden hasaplanýar.
+1302|Abraýyň bolanda sesiň hasaplanýar: tamamlanan sargyt, ses ýa-da eminlik borjy.
+1303|Teklip çap edildi. Raýatlar ony teklip günleri tamamlanýança goldap bilerler.
+1304|Goldaw yzyna alyndy.
+1305|Mukdarlar ýatda saklandy we gol çekildi. Geňeşiň köplügi gol çekende olar raýatlaryň sesine goýulýar.
+1306|Sen paýlanyşa gol çekdiň.
+1307|Sesiň hasaba alyndy. Ses beriş ýapylýança ony üýtgedip bilersiň.
+1308|Geňeşçi bellendi.
+1309|Geňeşden aýryldy.
+1310|Raýatlar. Islendik kes ulanyş teklip edýär, iň köp goldanan bäşisi öňe geçýär, häkim we onuň geňeşi mukdarlary belleýär, ähli raýatlar paýlanyş boýunça ses berýär.
+1311|Ulanyş teklip et (kärhana grant, jemgyýetçilik işleri, okuw we başgalar), teklipleri goldap çyk, paýlanyş boýunça ses ber we her tölegi barla.
+1312|Kärhanalar üçin grantlardan jemgyýet we medeniýete çenli ýedi maksat. Häkim we geňeş pul alyp bilmez, sesler abraýa görä agramlanýar, şonuň üçin galp hasaplar hiç zat hasaplanmaýar.
+1313|Ýurduň jemgyýetçilik puly: nireden gelýändigi, raýatlaryň ony nähili harçlamagy çözýändigi we nirä gidendigi.
+1314|Şu gün saňa garaşýan zatlar, puluň we ýurduň.
+1315|Salam
+1316|Saňa garaşýar
+1317|möhleti:
+1318|Seniň puluň
+1319|Seniň teklipleriň
+1320|Açyk sargytlar
+1321|Saňa garaşýan hiç zat ýok. Bir zat hödürle ýa-da goňşularyňyň näme satýandygyny gör.
+1322|Gowşurylmaly sargytlar
+1323|Tassyklanmaly gowşurmalar
+1324|Seniň kararyňa garaşýan işler
+1325|Okalmadyk hatlar
+1326|Gazna paýlanyşy boýunça ses ber
+1327|Gazna teklibini goldap çyk
+1328|Entek surat ýok. Suratly bildirişler has gowy satylýar.
+1329|Satyjy surat goşmady.
+1330|Satuw nähili işleýär
+1331|Sen çap edýärsiň
+1332|Teklibiň saýlan bazaryňda, ýurduňda we iş sahypaňda görünýär.
+1333|Alyjy kepillik hasabyna töleýär
+1334|Pul iş ýa-da harytlar gowşurylýança howpsuz saklanýar. Arada hiç kim ony harçlap bilmez.
+1335|Sen gowşurýarsyň
+1336|Sargydy gowşuryldy diýip belle. Uly işler üçin bahany tapgyrlara böl; her tapgyr tamamlananda tölenýär.
+1337|Saňa tölenýär
+1338|Alyjy tassyklanda ýa-da şikaýatsyz 7 günden soň awtomatik.
+1339|Tölegler, bazar boýunça
+1340|Ýurduň hem her tamamlanan satuwdan saýlanan häkimiň bellän az salgydyny alýar. Ol gazna gidýär.
+1341|Baş sahypa
+1342|Econarca gysga wagtlyk tehniki hyzmatda. Töweregi görüp bilersiň; üýtgetmeler togtadyldy.
+1343|Şäher
+1344|Meýdan
+1345|Köne dizaýn
+1346|Iberilýär.
+1347|Şäher:
+1348|Içine girmek üçin bir bina bas.
+1349|Şäher meýdanynda
+1350|Şäherdäki ýerler
+1351|Ýurduňy saýla
+1352|Ýurt tap
+1353|Dünýä kartasy. Süýşürmek üçin çek, ulaltmak üçin aýla ýa-da iki barmak bilen giňelt, ýurda bas.
+1354|Karta ýüklenýär
+1355|Ulalt
+1356|Kiçelt
+1357|Tutuş dünýä
+1358|Ähli ýurtlar sanaw görnüşinde
+1359|Işiňde ýa-da şäheriňde näme täzelik bar?
+1360|Surat
+1361|Kimiň adyndan ýazmaly
+1362|ýazmak, halamak we teswir ýazmak üçin.
+1363|teswir
+1364|Meýdan ümsüm. Birinji bolup ýaz.
+1365|Öňki ýazgylar
+1366|Şäherde
+1367|Muny şäher meýdanynda hem yglan et
+1368|Meýdan üçin birnäçe söz (hökmany däl)
+1369|Häkimlik
+1370|Häkim saýla, geňeşiň işini we olaryň bellän salgytlaryny gör.
+1371|Ýurduň puly: näme girdi we raýatlar ony nämä harçlamagy karar etdi.
+1372|Kazyýet binasy
+1373|Bije bilen saýlanan üç raýat alyjy bilen satyjynyň arasyndaky jedelleri çözýär.
+1374|Bäş söwda ýeri: onlaýn iş, seniň salgyňda iş, dükanlar, ulanylan zatlar, ýerli iýmit.
+1375|Hünärmenler öýi
+1376|Ýurduň ähli kärhanalary we hünärmenleri, hünär we şäher boýunça.
+1377|Şäher meýdany
+1378|Raýatlaryň we kärhanalaryň şu gün ýazýanlary. Bir zat aýt, hala, teswir ýaz.
+1379|Seniň sargytlaryň: gowşur, tassykla, tapgyry boşat, jedel aç.
+1380|Bank
+1381|Seniň gapjygyň: galyndy, her töleg, synagda mugt synag puly.
+1382|Bildirişler, işler we çäreler, resmi neşiriň ýanynda.
+1383|Klub jaýlary
+1384|Hünäriň, hobiniň ýa-da ýeriň töweregindäki toparlar.
+1385|Port
+1386|Beýleki ýurtlar bilen söwda we olaryň her biriniň alýan pajy.
+1387|Obserwatoriýa
+1388|Kitapdan hasaplanan tutuş ykdysadyýetiň görkezijileri.
+1389|Bu hasap ýazgy goýup bilmeýär.
+1390|Boş orun
+1391|Häkim abraýly raýatlardan dört geňeşçä çenli belleýär. Olar bilelikde býujetiň her ulanylyşynyň näçe aljakdygyny kesgitleýärler; soňra raýatlar ses berýär.
+1392|Geňeş saýlawy
+1393|Dört orun. Her raýatyň geňeş saýlawynda bir sesi bar; iň köp ses alan dördüsi saýlanýar.
+1394|Geňeşe dalaşgär bol
+1395|Geňeşde kimiň adyndan gürlejek?
+1396|Her saýlawda bir wezipä dalaşgär bolup bilersiň. Geňeşe dalaşgär bolmak seni häkimlik sanawyndan aýyrýar.
+1397|Geňeş agzasy
+1398|Raýatlar dört geňeş agzasyny, her kese bir ses bilen saýlaýarlar, şeýdip geňeş diňe köplügiň adyndan gürlemeýär. Häkim bilen bilelikde olar býujetiň her ulanylyşynyň näçe aljakdygyny kesgitleýärler; soňra raýatlar ses berýär.
+1399|Raýatlar her aý häkimi we dört geňeş agzasyny saýlaýarlar. Olar bilelikde 3-nji ädimde mukdarlary kesgitleýärler; olaryň hiç biri tapgyrdan pul alyp ýa-da oňa ses berip bilmez.
+1400|Wezipeden çekil
+1401|Entek geňeş saýlanmady. Indiki saýlaw orunlary doldurar.
+1402|Sen geňeşe dalaşgär.
+1403|Sen geňeşden çekildiň.
+1404|Geňeş agzalaryny raýatlar saýlaýar. Diňe agzanyň özi çekilip biler.
+1405|Başga ýurt
+1406|Sen başga ýurduň meýdanynda ýazýarsyň. Muny günde üç gezek edip bilersiň.
+1407|Mylakatly bol we mowzukdan çykma. Gödek sözler, gaýtalanýan ýazgylar we köp sanly baglanyşyklar awtomatik saklanýar.
+1408|üýtgedildi
+1409|Mümkinçilikler
+1410|Duýgular
+1411|Paýlaş
+1412|Baglanyşyk göçürildi.
+1413|Sen şu ýerde
+1414|Öňki surat
+1415|Indiki surat
+1416|Doly ekran
+1417|aý
+1418|Synag: bahalar synag USDC-de. Bu ýerde hakyky pul elden ele geçmeýär; ýüzbe-ýüz duşuşsaňyz, ýerli pul bilen tölemek barada hem ylalaşyp bilersiňiz.
+1419|kompaniýa:
+1420|jikme-jiklikler
+1421|Toparlaryňyň birinde paýlaş
+1422|Topar
+1423|Birnäçe söz (hökmany däl)
+1424|Toparda paýlaş
+1425|Bu satyjydan başga zatlar
+1426|Baglanyşygy göçür
+1427|Işiň edilýän ýa-da zadyň görülip bilinýän ýeri. Alyjylar şäher boýunça gözleýärler.
+1428|Näçe gerek bolsa şonça ýaz. Boş setir täze abzas başlaýar; - bilen başlanýan setir sanawyň bendine öwrülýär.
+1429|Suratlar (12-ä çenli)
+1430|Käbir sözler kabul edilmedi. Has ýumşak görnüşi meýdançada: barla we täzeden ýaz.
+1431|Bir ýazgyda baglanyşyk köp. Iň köp üçüsini galdyr.
+1432|Hemme zady baş harplar bilen ýazma.
+1433|Şol bir nyşany ýa-da sözi köp gezek gaýtalama.
+1434|Bu teksti eýýäm ýazdyň. Ony üýtget ýa-da täze bir zat ýaz.
+1435|Başga ýurduň meýdanynda günde üç gezek ýazyp bilersiň.
+1436|Bu ýazgyny diňe awtor üýtgedip biler.
+1437|Bu teswiri bu ýerde eýýäm ýazdyň.
+1438|Gysga wagtda teswir köp. Biraz garaş we täzeden synan.
+1439|Bu teswiri diňe awtor üýtgedip biler.
+1440|Bu teksti bu toparda eýýäm ýazdyň.
+1441|Bu teklip soňky ýedi günde bu toparda paýlaşyldy.
+1442|Dogry mukdar ýaz
+1443|Mukdar 0,01 bilen 1 000 000 aralygynda bolmaly
+1444|Dogry e-poçta salgysyny ýaz
+1445|Görkezilýän ady ýaz
+1446|Bu sargyt jedelli däl.
+1447|Synag USDC bölümi häzirlikçe ýapyk.
+1448|Bu hasap üçin synag USDC eýýäm alyndy
+1449|Administrator hasabyny saýtdan pozup bolmaýar.
+1450|Bildiriş tapylmady
+1451|Öz bildirişiňi satyn alyp bilmeýärsiň
+1452|Bu sargydy gowşuryldy diýip bellemek bolmaýar
+1453|Bu sargydy tassyklap bolmaýar
+1454|Bu sargydyň puluny gaýtaryp bolmaýar
+1455|Diňe entek gowşurylmadyk sargydy ýatyryp bolýar.
+1456|Näme nädogry bolandygyny bir-iki sözlem bilen aýt.
+1457|Bu sargyt boýunça jedel açyp bolmaýar.
+1458|Bazar saýla
+1459|At ýaz
+1460|Muny hödürleýän şäheriňi, şäherçäňi ýa-da obaňy ýaz.
+1461|Adyndaky ýa-da beýanyndaky käbir sözler kabul edilmedi. Olary täzeden ýaz.
+1462|Bu teklip indi elýeterli däl.
+1463|Hödürleýän adamyňyň raýat belgisini ýaz.
+1464|Näbelli hereket.
+1465|Ilki CV faýlyňy saýla.
+1466|Bu CV-de ulanyp boljak hiç zat tapylmady. Meýdanlary el bilen doldur ýa-da hakyky tekstli PDF synap gör.
+1467|Nädogry açar söz. Hiç zat üýtgemedi.
+1468|Bu üýtgetmäniň sebäbini ýaz. Hiç zat üýtgemedi.
+1469|Bu Google tassyklama koduna meňzemeýär.
+1470|Jaýlar we öýler
+1471|Awtoulaglar we ulag serişdeleri
+1472|Satlyk ýa-da kärende kwartiralar, jaýlar, ýer we ofisler, eýelerinden we agentliklerden.
+1473|Awtoulaglar, motosikller, mikroawtobuslar we şaýlar, eýelerinden we dilerlerden.
+1474|Programmalar we goşmaçalar
+1475|Programma ygtyýarnamalary
+1476|Kwartiralar
+1477|Jaýlar
+1478|Ýer
+1479|Ofisler we dükanlar
+1480|Otaglar
+1481|Dynç alyş jaýlary
+1482|Awtoulaglar
+1483|Motosikller
+1484|Mikroawtobuslar we ýük maşynlary
+1485|Oba hojalyk tehnikasy
+1486|Şaýlar we esbaplar
+1487|Gaýyklar
+1488|Satlyk ýa-da kärende
+1489|Meýdany (m²)
+1490|Gat
+1491|Gurlan ýyly
+1492|Ýyladyş
+1493|Markasy
+1494|Modeli
+1495|Kilometr
+1496|Ýangyç
+1497|Tizlik gutusy
+1498|Satlyk
+1499|Kärende, aýda
+1500|Benzin
+1501|Dizel
+1502|Gibrid
+1503|Elektrik
+1504|Suwuk gaz (LPG)
+1505|Mehaniki
+1506|Awtomatik
+1507|Halaýaryn
+1508|Söýýärin
+1509|Gülkünç
+1510|Geň
+1511|Gynançly
+1512|Berekella
+1513|Jedelleri çözmek merkezi
+1514|Iş nirede
+1515|Işgärler
+1516|Indiki ädimiň möhleti:
+1517|Eger satyjy şol wagta çenli jogap bermese, pul awtomatik alyja gaýdyp barýar.
+1518|Eger şol wagta çenli hiç kim şikaýat etmese, karar güýje girýär.
+1519|Eger bahalandyryjylar şol wagta çenli işi tamamlamasalar, Econarca işgärleri karar berýär.
+1520|Iş aç
+1521|Ilki satyja ýaz: köp meseleler şol ýerde çözülýär. Gürrüňdeşlik kömek etmese, iş aç. Iş çözülýänçä pul kepillik hasabynda galýar.
+1522|Nähili mesele?
+1523|Näme barada ylalaşyldy
+1524|Teklip, baha, sene, oňa näme girýändigi.
+1525|Soňra näme soraldy ýa-da üýtgedildi
+1526|Näme nädogry boldy
+1527|Subutnamalar: harytlaryň ýa-da işiň suratlary, hatlaryň skrinşotlary (8-e çenli)
+1528|Işi aç
+1529|Teklip, öňki ýagdaýynda
+1530|Mesele
+1531|Iş bukjasy
+1532|Econarca işgärleri
+1533|Subutnamalar
+1534|Bukjada entek hiç zat ýok.
+1535|Seniň jogabyň
+1536|Gaýtarylmaly mukdar (diňe bölekleýin gaýtarmak üçin)
+1537|Düşündir
+1538|Subutnamalar (8 surata çenli)
+1539|Jogabymy iber
+1540|Satyjynyň teklibi
+1541|Puluň bir bölegini gaýtar
+1542|Meseläni belli bir senä çenli düzet
+1543|Karar sora
+1544|Satyjy jogap berenden soň ýa-da üç günden soň mümkin.
+1545|Karara şikaýat et
+1546|Diňe täze faktlar bilen. Econarca işgärleri tutuş işe täzeden serederler.
+1547|Şikaýat et
+1548|Subutnama goş
+1549|Iş bukjasyna goş
+1550|Subutnamalara we näme barada ylalaşylandygyna esaslanyp karar ber. Alyjynyň we satyjynyň atlary senden gizlenýär.
+1551|Işler nähili çözülýär we seni goraýan kanunlar
+1552|Ýapyk işler
+1553|Iki tarapyň arasynda çözüldi
+1554|Tejribeli bahalandyryjylar
+1555|Mesele nähili çözülýär
+1556|Ilki gürleş
+1557|Sargydyň sahypasyndan beýleki tarapa ýaz. Köp meseleler şol ýerde çözülýär.
+1558|Subutnamalar bilen iş aç
+1559|Näme barada ylalaşylandygyny, soňra näme soralandygyny we näme nädogry bolandygyny aýt; surat goş. Pul kepillik hasabynda galýar.
+1560|Satyjynyň üç güni bar
+1561|Puly gaýtarmak, bölekleýin gaýtarmak, belli bir senä çenli düzetmek ýa-da subutnamalar bilen öz pikirini aýtmak. Jogap bermezlik puluň awtomatik gaýtarylmagyny aňladýar.
+1562|Tejribeli bahalandyryjylar karar berýär
+1563|Henizem razy bolmasaň, uzak we arassa geçmişi bolan üç bahalandyryjy karar berýär: puly gaýtarmak, satyja tölemek ýa-da bölmek. Bije bilen däl.
+1564|Işgärlere şikaýat
+1565|Iki günüň dowamynda, täze faktlar bilen. Gymmat sargytlar hemişe Econarca işgärlerine gidýär.
+1566|Seniň işleriň
+1567|Bahalandyryjy bol
+1568|Bahalandyryjylar uzak we arassa geçmişi bolan raýatlardyr. Olar her iş üçin şol bazardaky tejribesine we soňky döwürde näçe az işi bolandygyna görä saýlanýar, hiç haçan bije bilen däl we taraplaryň biri bilen söwda eden bolsalar hiç haçan.
+1569|Azyndan 90 gün raýat
+1570|Azyndan 10 tamamlanan sargyt
+1571|Soňky ýylda utulan iş ýok
+1572|Sen bahalandyryjylaryň sanawynda.
+1573|Sanawdan çyk
+1574|Bahalandyryjynyň gollanmasy
+1575|Diňe näme barada ylalaşylandygyna we bukjadaky subutnamalara esaslanyp karar ber.
+1576|Gowşurylandygynyň subutnamasynyň ýoklugy satyjynyň garşysyna, kemçiligiň subutnamasynyň ýoklugy alyjynyň garşysyna hasaplanýar.
+1577|Iki tarap hem bölekleýin hak bolsa, bölmegi saýla.
+1578|Taraplar bilen hiç haçan habarlaşma. Islendik bähbitler çaknyşygyny habar ber we ses berme.
+1579|Gollanmany okadym we oňa eýererin.
+1580|Bahalandyryjylara goşul
+1581|Entek işlere seredip bilmeýärsiň: entek nämäniň ýetmeýändigini gör.
+1582|Econarca alyjylary we satyjylary birleşdirýär. Her sargydyň şertnamasy alyjy bilen satyjynyň arasyndadyr; Econarca onuň tarapy däl we harytlar ýa-da iş üçin jogapkär däl. Econarca-nyň edýän işi puly kepillik hasabynda saklamak we puluň kime degişlidigini kesgitlemek üçin adalatly, resminamalaşdyrylan tertibi alyp barmakdyr.
+1583|Ädimler we olaryň möhletleri
+1584|Alyjy subutnamalar bilen iş açýar. Sargyt tölenen wagtyndaky teklip bukjada saklanýar.
+1585|Satyjynyň jogap bermek üçin 3 güni bar. Jogap bolmasa, pul awtomatik alyja gaýtarylýar.
+1586|Ylalaşyk bolmasa, üç tejribeli bahalandyryjy 3 günüň dowamynda karar berýär: puly gaýtarmak, satyja tölemek ýa-da bölmek.
+1587|Karar 2 günden soň güýje girýär, eger taraplaryň biri täze faktlar bilen şikaýat etmese; şeýle bolsa Econarca işgärleri karar berýär.
+1588|500 USDC we ondan ýokary sargytlar we tejribeli bahalandyryjylary ýeterlik bolmadyk işler boýunça Econarca işgärleri karar berýär.
+1589|Kim seredip biler
+1590|Azyndan 90 gün raýat bolan, azyndan 10 tamamlanan sargydy bolan, soňky ýylda hiç bir işi utdurmadyk we bahalandyryjynyň gollanmasyny okan raýat. Taraplaryň biri bilen söwda eden ýa-da şol bir torda hasaba alnan adam hiç haçan däl. Bahalandyryjylar işi taraplaryň atlary bolmazdan görýärler.
+1591|Ulanylýan kanunlar
+1592|ÝB-niň Sarp edijileriň hukuklary baradaky 2011/83/EU direktiwasy: kärhanadan aralykdan satyn alanyňda, adatça ýüz öwürmek üçin 14 günüň bolýar.
+1593|ÝB-niň Harytlary satmak baradaky (EU) 2019/771 direktiwasy: kärhanadan satyn alnan harytlar şertnama laýyk bolmaly, azyndan iki ýyllyk kanuny kepillik bilen.
+1594|ÝB-niň Sanly hyzmatlar baradaky (EU) 2022/2065 kanuny: söwda meýdançalary kärhana satyjylaryny kesgitlemeli (30-njy madda) we şikaýat ulgamyny (20-nji madda) hem-de platformanyň kararlary üçin sertifikatlaşdyrylan kazyýetden daşary jedel çözmäge elýeterliligi (21-nji madda) hödürlemeli.
+1595|Iki hususy adamyň arasyndaky satuwlar adatça sarp edijiler baradaky kanun bilen gurşalmaýar; olaryň arasyndaky ylalaşyk we subutnamalar çözýär.
+1596|Milli sarp edijiler baradaky kanun hem ulanylýar: Rumyniýada sarp edijileri goraýan ANPC edarasy we Raýat kodeksi; her ýurtda onuň öz sarp edijileri goraýan edarasy we kazyýetleri.
+1597|ÝB-niň onlaýn jedel çözmek platformasy 2025-nji ýylyň 20-nji iýulynda ýapyldy. Kärhana satyjy bilen sarp ediji jedeli üçin henizem öz ýurduňdaky ykrar edilen alternatiw jedel çözmek edarasyna ýa-da başga ÝB ýurdundaky satyjy üçin Ýewropa sarp edijiler merkezine ýüz tutup bilersiň.
+1598|Econarca-daky karar seniň kazyýete ýa-da sarp edijileri goraýan edara ýüz tutmak hukugyňy elden almaýar.
+1599|Synag döwründe ähli pul synag USDC. Hakyky pul açylmazdan öň bu düzgünlere hukukçy serer.
+1600|Iş bukjasyny aç
+1601|Satyja ýaz
+1602|Bir zat nädogry: iş aç
+1603|Econarca näme?
+1604|Econarca söwda meýdançasy we raýatlaryň ýurdudyr: {country} ýurdundaky adamlar hyzmatlary, salgyda edilýän işi, harytlary, jaýlary we awtoulaglary hödürleýärler we öz gaznasyny, häkimligini we jedelleri çözmek merkezini dolandyrýarlar.
+1605|{country} ýurdunda nädip iş ýa-da müşderi tapmaly?
+1606|Raýat bol, hünäriňi we şäheriňi saýla we hödürleýän zadyňy çap et. Alyjylar bazar, hünär we şäher boýunça gözleýärler; iş sahypaň we CV-ň olara seni saýlamaga kömek edýär.
+1607|Meniň pulum nähili goralýar?
+1608|Alyjy kepillik hasabyna töleýär. Pul satyja alyjy tassyklanda, boşadylyş möhletinden soň ýa-da jedelleri çözmek merkeziniň kararyndan soň ýetýär.
+1609|Bu näçä düşýär?
+1610|Çap etmek mugt. Diňe tamamlanan satuwlardan az komissiýa alynýar, ýurduň saýlanan häkiminiň bellän salgydy bolsa onuň gaznasyna gidýär. Ähli derejeler aýdyňlyk sahypasynda açyk.
+1611|Bu hakyky pulmy?
+1612|Entek däl: synag synag USDC bilen işleýär. Hakyky USDC Econarca-da manysy boljak ýaly ýeterlik raýat bolanda açylar. Ýüzbe-ýüz duşuşsaňyz, platformadan daşarda ýerli pul bilen tölemek barada hem ylalaşyp bilersiňiz.
+1613|Econarca-da {country} ýurdyny kim dolandyrýar?
+1614|Onuň raýatlary: olar her aý häkimi we dört geňeş agzasyny saýlaýarlar we gaznanyň nähili harçlanýandygy barada ses berýärler.
+1615|{country} ýurdunda Econarca barada soraglar
+1616|Hakyky USDC: entek däl
+1617|Häzir Econarca-daky her galyndy synag USDC: onuň gymmaty ýok we ony çykaryp bolmaýar. Onuň bilen henizem çap edip, satyn alyp, satyp we her hyzmaty ulanyp bilersiň. Alyjy ýa-da satyjy bilen ýüzbe-ýüz duşuşsaň, platformadan daşarda ýerli pul bilen tölemek barada ylalaşyp bilersiňiz; Econarca ol pul bilen işlemeýär.
+1618|Hakyky USDC Econarca-da manysy boljak ýaly ýeterlik raýat bolanda açylar. Şonda tölegleri öz gapjyklaryňa alyp bilersiň. USDC salgylaryňy häzir şu ýerde saklap bilersiň, isleseň birnäçesini, we islän wagtyň aýyryp bilersiň. Econarca hiç haçan hususy açarlaryňy ýa-da dikeldiş sözleriňi soramaýar.
+1619|USDC salgysyny goş
+1620|Tor
+1621|Salgy
+1622|At (hökmany däl)
+1623|Meselem: telefonymdaky gapjyk
+1624|Salgyny ýatda sakla
+1625|Hukuk maglumatlary
+1626|Kompaniýalar we hasaba alnan ýeke telekeçiler resmi maglumatlaryny görkezip bilerler. Olar derrew köpçülikleýin sanaw bilen barlanýar: Rumyniýada ANAF, ÝB-niň GBS belgileri üçin VIES.
+1627|Tassyklan:
+1628|sene:
+1629|Hukuk ady
+1630|Kompaniýanyň belgisi (CUI, hasaba alyş belgisi)
+1631|GBS belgisi
+1632|Ýatda sakla we barla
+1633|Tassyklanan kompaniýa
+1634|Kompaniýa belgisi
+1635|GBS
+1636|barlanmadyk
+1637|Işi açdy
+1638|Subutnama goşdy
+1639|Puly gaýtardy
+1640|Bölekleýin gaýtarmagy teklip etdi
+1641|Düzetmegi teklip etdi
+1642|Jogap berdi we razy bolmady
+1643|Teklibi kabul etdi
+1644|Teklibi ret etdi
+1645|Karar sorady
+1646|Bahalandyryjylar saýlandy
+1647|Econarca işgärlerine iberildi
+1648|Bahalandyryjylar karar berdi
+1649|Şikaýat etdi
+1650|Işgärler karar berdi
+1651|Awtomatik karar
+1652|Iş ýapyldy
+1653|Iş açyldy
+1654|Alyjy we satyjy gürleşýär
+1655|Bahalandyryjylar karar berýär
+1656|Şikaýat wagty
+1657|Ýapyk
+1658|Ähli puly gaýtar
+1659|Men razy däl: meniň pikirim şeýle
+1660|Econarca işgärleri karar berýär
+1661|Bu iş eýýäm ýapyk.
+1662|Iş bukjasyna diňe alyjy we satyjy goşup biler.
+1663|Bu işe diňe satyjy jogap berip biler.
+1664|Iş eýýäm bahalandyryjylarda.
+1665|Bahanyň bir bölegini teklip et: hiç zatdan köp we tutuşyndan az.
+1666|Nämäni we haçana çenli düzetjekdigiňi aýt.
+1667|Pikiriňi bir-iki sözlem bilen düşündir.
+1668|Satyjynyň teklibine diňe alyjy jogap berip biler.
+1669|Jogaba garaşýan teklip ýok.
+1670|Ilki bahalandyryjynyň gollanmasyny oka we gutujyga bellik goý.
+1671|Karary diňe alyjy we satyjy sorap biler.
+1672|Karar soralmazdan öň satyjynyň jogap bermek üçin üç güni bar.
+1673|Kararlaryň birini saýla.
+1674|Sebäbiňi bir-iki sözlem bilen aýt.
+1675|Bu iş bahalandyryjylara garaşmaýar.
+1676|Sen bu işiň bahalandyryjysy däl ýa-da eýýäm ses berdiň.
+1677|Diňe alyjy we satyjy şikaýat edip biler.
+1678|Şikaýat ediljek karar ýok.
+1679|Şikaýat täze faktlary talap edýär: olary birnäçe sözlem bilen düşündir.
+1680|ANAF sanawynda bu CUI belgili kompaniýa ýok.
+1681|ANAF sanawynda işjeň däl salgyt töleýji.
+1682|Bu ýurduň GBS sanawy häzir jogap bermeýär. Soňrak täzeden synan.
+1683|Sanawa birigip bolmady. Soňrak täzeden synan.
+1684|Bu ýurt üçin entek mugt köpçülikleýin sanaw birikdirilmedi. Belgiler girizişiň ýaly görkezilýär.
+1685|Ilki iş sahypaňy döret.
+1686|Kompaniýa belgisini ýa-da GBS belgisini ýaz.
+1687|Salgynyň toruny saýla.
+1688|Bu şol tordaky salga meňzemeýär. Ony gapjyk programmaňdan täzeden göçür.
+1689|Iň köp on salgy. Ilki birini aýyr.
+1690|Bu salgy eýýäm sanawyňda bar.
+1691|Bu salgy sanawyňda ýok.
+1692|Şäher meýdanynda ýazyldy.
+1693|Toparda paýlaşyldy.
+1694|Gowşurylmady
+1695|Beýanyna laýyk däl
+1696|Iş tamamlanmady
+1697|Hili pes
+1698|Başga zat
+1699|Puly deň böl
+1700|Satyjynyň teklip eden zady, iş açylan wagtyndaky ýagdaýynda (bildiriş soňra üýtgäp biler).
+1701|Ýedi bazar: onlaýn iş, seniň salgyňda iş, dükanlar, ulanylan zatlar, ýerli iýmit, jaýlar we awtoulaglar.
+1702|Bahalandyryjy
+1703|Alyjy bilen satyjynyň arasyndaky jedeller ilki gürrüňdeşlik, soňra uzak we arassa geçmişi bolan üç tejribeli bahalandyryjy arkaly çözülýär. Hiç haçan bije bilen däl.
+1704|Bir zat nädogry bolsa, iş aç. Satyjy puluňy gaýtaryp biler ýa-da üç tejribeli bahalandyryjy karar berer.
+1705|Her iş üçin uzak we arassa geçmişi bolan üç tejribeli bahalandyryjy. Bije bilen däl, operator däl, häkim däl.
+1706|Jedelli töleg iş çözülýänçä kepillik hasabynda galýar. Bahalandyryjylara entek töleg edilmeýär.
+1707|Tejribeli bahalandyryjylar alyjy bilen satyjynyň arasyndaky jedelleri subutnamalara esaslanyp çözýär.
+1708|Açar sözüňizi unutdyňyzmy?
+1709|E-poçtaňyzy barlaň.
+1710|Bu salgy bilen hasap bar bolsa, täze açar söz saýlamak üçin baglanyşyk iberdik. Baglanyşyk bir sagat işleýär.
+1711|Birnäçe minutda gelmese, spam bukjasyny barlaň.
+1712|Hasabyňyzyň e-poçtasyny giriziň. Täze açar söz saýlamak üçin size baglanyşyk ibereris.
+1713|Baglanyşygy iber
+1714|Täze açar söz saýlaň
+1715|Bu baglanyşygyň möhleti gutaran ýa-da ol eýýäm ulanylan. Täzesini soraň.
+1716|Täze baglanyşyk iber
+1717|Bu hasaba giren beýleki enjamlardan çykarylýar.
+1718|Täze açar sözi sakla
+1719|Authenticator kody
+1720|Authenticator programmasyndaky 6 sanly kod
+1721|Bäş gezek ýalňyş kod girizseňiz, bu ädim 15 minutlyk gulplanýar. Telefonyňyzy ýitirdiňizmi? support@econarca.com salgysyna ýazyň.
+1722|Habarlaşmak we ýalňyşlyk habary
+1723|Sag boluň. Habaryňyz kabul edildi.
+1724|Belgisi
+1725|Her habary okaýarys. Goşmaça maglumat gerek bolsa, e-poçtaňyza jogap ýazarys; spam bukjasyny hem barlaň.
+1726|Işlemeýän ýa-da nädogry görünýän bir zat tapdyňyzmy? Näme edeniňizi we näme bolanyny ýazyň. Skrinşotlar köp kömek edýär.
+1727|Bu näme barada?
+1728|Bir zat işlemeýär (ýalňyşlyk)
+1729|Sorag
+1730|Pikir
+1731|E-poçtaňyz
+1732|Ýalňyşlyk bolan sahypa (hökmany däl)
+1733|Näme boldy?
+1734|Skrinşotlar ýa-da suratlar (4-e çenli)
+1735|Diňe toparymyz görüp biler. Iberilmezden öň açar sözleri we şahsy maglumatlary gizläň.
+1736|tassyklandy
+1737|E-poçtaňyzy tassyklaň: baglanyşygy şu salga iberdik:
+1738|Gelmedik bolsa, spam bukjasyny barlaň.
+1739|Gaýtadan iber
+1740|Authenticator kody (hökmany däl)
+1741|Açyk
+1742|Girişde açar sözden soň authenticator programmasyndaky 6 sanly kod soralýar.
+1743|Authenticator-y ýap
+1744|Häzirki 6 sanly kod
+1745|Ýap
+1746|Ikinji ädim, kimdir açar sözüňizi bilse hem, hasabyňyzy goraýar. Bu açary authenticator programmasyna goşuň (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), soň kod bilen tassyklaň.
+1747|Açar
+1748|Şu telefondaky authenticator programmasynda aç
+1749|Programmanyň görkezen 6 sanly kody
+1750|Açaryň nusgasyny ygtybarly ýerde saklaň. Telefonyňyzy ýitirseňiz, support@econarca.com salgysyna ýazyň; özüňiz ekeniňizi barlanymyzdan soň täzeden guraris.
+1751|Aç
+1752|Ýalňyşlyk habar ber
+1753|Şu sagatda eýýäm üç hat iberdik. Birneme garaşyň we spam bukjasyny barlaň.
+1754|Ilki bilen e-poçtaňyzy tassyklaň. Size baglanyşyk iberdik; gelmedik bolsa, spam bukjasyny barlaň ýa-da profiliňizden gaýtadan iberiň.
+1755|Gaty köp synanyşyk. Bir sagat garaşyp, gaýtadan synanyşyň.
+1756|Authenticator eýýäm açyk.
+1757|Authenticator eýýäm ýapyk.
+1758|Näme bolanyny birnäçe söz bilen ýazyň.
+1759|Şu gün köp habar iberdiňiz. Sag boluň; täzeleri gelmänkä olary okarys.
+1760|Täzeden giriň: kod ädiminiň möhleti 10 minutdan soň gutardy.
+1761|E-poçtaňyz tassyklandy. Sag boluň.
+1762|Haty gaýtadan iberdik. Birnäçe minutda gelmese, spam bukjasyny barlaň.
+1763|Täze açar sözüňiz saklandy. Ol bilen giriň.
+1764|Authenticator açyk. Şu wagtdan bäri girişde kod soralar.
+1765|Authenticator ýapyk.
+1766|Econarca-a ýazyň ýa-da skrinşotlar bilen ýalňyşlyk habar ediň.
+1767|Salgyňyzy tassyklamak üçin size hat iberdik. Birnäçe minutda gelmese, spam bukjasyny barlaň.
+1768|Econarca üçin e-poçtaňyzy tassyklaň
+1769|Econarca açar sözüňizi täzeden guruň
+1770|Bize ýazyň ýa-da düzedip bilmegimiz üçin skrinşotlar bilen ýalňyşlyk habar ediň.
+1771|Salam, {name},
+1772|Şu baglanyşygy açyp, Econarca üçin e-poçta salgyňyzy tassyklaň:
+1773|Baglanyşyk 48 sagat işleýär. Hasap açmadyk bolsaňyz, bu haty äsgermäň.
+1774|Kimdir Econarca hasabyňyzyň açar sözüni täzeden gurmagy sorady. Täze açar söz saýlamak üçin şu baglanyşygy açyň:
+1775|Baglanyşyk bir sagat işleýär we diňe bir gezek ulanylýar. Bu siz bolmadyk bolsaňyz, bu haty äsgermäň; açar sözüňiz üýtgemeýär.
+1776|{country}: Econarca-da raýatlaryň hödürleýän hyzmatlary, ýerinde iş, dükan harytlary, ulanylan zatlar we ýerli iýmit.
+1777|{country}: Econarca-da işläp gurulýan şäher.
+1778|{country}: raýatlar we kärhanalar Econarca-da näme ýerleşdirýär.
+1779|{country}: Econarca-daky hyzmatlar, iş we harytlar.
+1780|{city}, {country}: Econarca-daky raýatlar, kärhanalar we bildirişler.
+1781|{country}: Econarca-daky jemgyýetçilik pullary. Nireden gelýär, raýatlar nädip sarp etmegi kesgitleýär we nirä gitdi.
+1782|Econarca alyjylar bilen satyjylaryň arasyndaky meseleleri nädip çözýär we iki tarapy hem goraýan kanunlar.
+1784|onlaýn bazar, hyzmatlar, frilanser iş, ýerli iş, satyn almak we satmak, ulanylan zatlar, ýerli iýmit, dükanlar, ykdysady oýun, raýatlar, saýlawlar
+1785|{country}: hyzmatlar, iş we harytlar
+1786|Seniň iş sahypaň taýyn. Hödürleýänleriňi goş: her bir bildiriş şu ýerde görünýär we Google arkaly tapylyp bilner.
+1787|Seniň iş sahypaň indi kompaniýa boldy. Bilelikde işleýän adamlaryňy çagyr.
+1788|Kompaniýa ýapyldy. Seniň iş sahypaň galýar.
+1789|Diňe meniň iş sahypamda däl, bazarda hem görkez
+1790|Haýsy ýagdaýda-da ol seniň iş sahypaňda bolýar we Google arkaly tapylyp bilner.
+1791|Ol seniň iş sahypaňda çap edildi
+1792|Topar
+1793|Heniz hiç zat hödürlenenok. Ilkinji önümiňi ýa-da hyzmatyňy goş: ol şu ýerde görünýär we Google arkaly tapylyp bilner.
+1794|Başgalar bilen bir at astynda işleýärsiňmi? Bu sahypany kompaniýa et we olary çagyr. Her adam özüniň bildirişleri üçin henizem tölenýär.
+1795|Kompaniýa et
+1796|Kompaniýa toparly iş sahypaň. Satmak üçin oňa zerurlyk ýok: iş sahypaň ýeterlik. Başgalar bilen bir at astynda işlände ony kompaniýa et.
+1797|Onuň iş sahypasy bilelikde döredilýär.
+1798|Satýan ýa-da hödürleýän zatlaryň üçin sahypaň, Google arkaly tapylýar. Kompaniýa etmek üçin topar goş.
+1799|diňe seniň iş sahypaňda
+1800|Petikle
+1801|Petikden aýyr
+1802|Petiklenen raýatlar
+1803|Hat pozuldy
+1804|Siz bu raýaty petiklediňiz. Ol size ýazyp bilmeýär.
+1805|Hiç kim petiklenmedi.
+1806|Petiklendi. Ol indi size ýazyp bilmeýär.
+1807|Petikden aýryldy.
+1808|Haty diňe iberen üýtgedip biler.
+1809|Bu hat pozuldy.
+1810|{name} häkim saýlandy.
+1811|Saýlaw sessiz ýapyldy. Wezipe öňküsi ýaly galýar.
+1812|Geňeşe hiç bir dalaşgär ses almady. Geňeş öňküsi ýaly galýar.
+1813|Geňeşe saýlananlar: {names}.
+1814|{name} häkimlige dalaşgär.
+1815|{name} geňeşe dalaşgär.
+1816|{name} teklibi kabul etdi we häkimlige dalaşgär.
+1817|Başga ýurtlardan satyn alnan harytlar üçin import pajy {duty}% bellenildi. Diňe täze sargytlar.
+1818|Salgytlar hyzmatlara {services}% we harytlara {goods}% bellenildi. Diňe täze sargytlar.
+1819|Operator salgytlary hyzmatlara {services}% we harytlara {goods}% belledi. Diňe täze sargytlar.
+1820|{name} {city} şäheriniň häkimi saýlandy.
+1821|{name} {city} şäheriniň häkimligine dalaşgär.
+1822|{case} belgili iş ýapyldy: pul alyja gaýtaryldy.
+1823|{case} belgili iş ýapyldy: satyja tölendi.
+1824|{case} belgili iş ýapyldy: pul alyjy bilen satyjynyň arasynda bölündi.
+1825|{name} häkim saýlandy (synag hökümeti).
+1826|{name} geňeşden çykdy.
+1827|{round} belgili býudjet tapgyrynda täze teklip: "{title}", {name} üçin {amount} USDC.
+1828|{round} belgili býudjet tapgyry: {amount} USDC paýlanyşy goldawa görä awtomatik bellenildi. Raýatlar {days} gün ses berýär.
+1829|{round} belgili býudjet tapgyry: {amount} USDC paýlanyşyny häkim we geňeş belledi. Raýatlar {days} gün ses berýär.
+1830|{round} belgili býudjet tapgyry kararsyz ýapyldy: hiç bir teklip goldaw almady. Täze tapgyr açyldy.
+1831|{round} belgili býudjet tapgyry: {count} teklip öňe gidýär. Häkim we geňeş mukdarlary {amount} USDC çäginde belleýär.
+1832|{round} belgili býudjet tapgyry güýjüni ýitirdi: {min} raýatdan az ses berdi. Pul gaznada galýar.
+1833|{round} belgili býudjet tapgyry ret edildi: {pct}% hawa. Pul gaznada galýar.
+1834|{round} belgili býudjet tapgyry {pct}% hawa bilen kabul edildi: gaznadan {amount} USDC tölendi.
+1835|Tutuş ykdysadyýet
+1836|Wagtyň dowamynda bahalar
+1837|Baha indeksi: her bazaryň ortaça bahasy onuň ilkinji söwda hepdesi (= 100) bilen deňeşdirilende, soňky 12 hepde.
+1838|Wagtyň dowamynda bahalary görkezmek üçin entek ýeterlik söwda ýok.
+1839|Beýle sahypa ýok
+1840|Salgy ýalňyş ýazylan bolmagy ýa-da eýesi sahypany aýran bolmagy mümkin.
+1841|Biziň tarapymyzda bir zat nädogry boldy
+1842|Hiç zat ýitmedi we pul hereket etmedi. Yza gaýdyp, ýene bir gezek synanyşyň; surat iberýän bolsaňyz, kiçiräk birini synap görüň.
+1843|Faýl gaty uly
+1844|Suratlar 20 MB çenli bolup biler. Kiçiräk birini saýlap, täzeden synanyşyň.
+1845|Formanyň möhleti geçdi
+1846|Yza gaýdyň, sahypany täzeden ýükläň we ýene iberiň. Hiç zat üýtgemedi.
+1847|Muny edip bolmaýar
+1848|Yza gaýdyp, täzeden synanyşyň.
+1849|Yza
+1850|Gaýtalansa, {email} salgysyna ýazyň we näme edýändigiňizi aýdyň. Kod {code}.
+1851|Seredçi çalşyryldy
+1852|Girdeji ýurtma-ýurt hasaplanýar: ýurduňyzda gazanylan diňe onuň raýatlarynyň arasynda paýlanýar we size diňe öz ýurduňyzda çagyran raýatlaryňyz hasaplanýar.
+1853|sizi geňeşe hödürledi.
+1854|Raýat belgisi ýa-da doly ady
+1855|Bu ýurduň hiç bir raýatynyň beýle ady ýa-da belgisi ýok.
+1985|Gaty köp haýyş
+1986|Bir minut garaşyň we täzeden synanyşyň.
+1856|Ak kitap
+1857|Soraglar we jogaplar
+1858|Econarca-dan nädip peýdalanmaly
+1859|Bazarlar boýunça platformanyň komissiýasy
+1860|Soňky täzelenme
+1861|Adamlaryň Econarca barada berýän soraglary: howpsuzlyk, tölegler, aýlyk bonus, saýlawlar, jedeller, şifrlemek we hakyky USDC.
+1862|Ädimme-ädim: raýat boluň, satyň, howpsuz satyn alyň, iş sahypasyny açyň, meseläni çözüň, ses beriň, gaznany ulanyň, adamlary çagyryň we hasabyňyzy goraň.
+1863|Econarca näme, haýsy meseleleri çözýär, onuň ykdysadyýeti, girdejini paýlamagy we dolandyrylyşy nähili işleýär, howpsuzlygy we hakyky USDC meýilnamasy.
+1864|Econarca näme
+1865|Econarca — dünýäniň her ýurdunda bazar we raýatlaryň milleti.
+1866|Adamlar hyzmatlary, salgydaky işi, dükan harytlaryny, ulanylan zatlary, ýerli iýmiti, öýleri we ulaglary hödürleýärler, alyjylar bolsa bitarap kepillik hasaby arkaly töleýärler.
+1867|Econarca-daky her ýurdy onuň raýatlary dolandyrýar: her aý häkimi we geňeşi saýlaýarlar, gaznanyň nähili sarp edilmeli bolşuna ses berýärler we jedelleri ökde hünärmenler arkaly çözýärler.
+1868|Ony Qubitpage döretdi we dolandyrýar. Synag döwründe her galyndy — synag USDC: häzirlikçe hiç zat hakyky pula degmeýär we hakyky pul getirmeýär.
+1869|Adamlaryň şu gün ýüzbe-ýüz bolýan meseleleri
+1870|Dogruçyl iş we dogruçyl müşderi tapmak kyn. Ýerli ussalar, daýhanlar we kiçi dükanlar ýokary töleg alýan, düzgünleri gizleýän we hasaby düşündirişsiz ýapyp bilýän uly platformalara bagly.
+1871|Biri-birini tanamaýan alyjylaryň we satyjylaryň howpsuz töleg usuly ýok: bir tarap hemişe pul ýa-da harydy ilki ibermek bilen töwekgelçilik edýär.
+1872|Serhetleriň üsti bilen tölegler haýal we gymmat, köp adamyň daşary ýurtda işleýän bank hasaby ýa-da kartasy ýok.
+1873|Ýalan teswirler, ýalan hasaplar we düşnüksiz jedeller onlaýn söwdany howply edýär.
+1874|Raýatlar döwlet pulunyň nähili ýygnalýandygyny we sarp edilýändigini seýrek görýärler we oňa az täsir edýärler.
+1875|Econarca näme çözýär
+1876|Her sargyt üçin kepillik: alyjynyň puly bitarap hasapda garaşýar we diňe alyjy tassyklandan, boşatmak möhleti geçenden ýa-da jedel kararyndan soň satyja ýetýär.
+1877|Pes, açyk tölegler: diňe tamamlanan satuwlardan kiçi komissiýa alynýar we her bazaryň derejesi satyn almazdan ýa-da satmazdan öň görkezilýär.
+1878|Hemmeler üçin bir pul birligi: bahalar we tölegler sanly dollar bolan USDC-de, şonuň üçin Rumyniýadaky gurluşykçy bilen Braziliýadaky müşderi pul çalyşmazdan söwda edip bilýär.
+1879|Adalatly jedeller: ilki iki tarap gürleşýär; soňra uzyn we arassa taryhy bolan hünärmenler karar berýär; gymmat işler we şikaýatlar işgärlere geçýär. Hiç haçan bije bilen däl.
+1880|Açyk döwlet puly: her ýurduň kiçi satuw salgydy öz gaznasyna gidýär, raýatlar bolsa ony her kimiň kitapda yzarlap bilýän açyk býudjet tapgyrlarynda nähili sarp etmelidigini karar edýärler.
+1881|Ony gurýanlar üçin girdeji paýy: platformanyň girdejisiniň 49%-i her aý hakyky söwda getirýän raýatlar bilen ýurt boýunça paýlaşylýar.
+1882|Ykdysadyýet nähili işleýär
+1883|Her töleg goşa ýazgy kitabyna iki gezek ýazylýar, şonuň üçin ähli hasaplaryň jemi hemişe deň gelýär. Muny her kim Açyklyk sahypasynda barlap biler.
+1884|Sargyt tamamlananda satyjy bahany platformanyň komissiýasy we ýurduň salgydy aýrylyp alýar.
+1885|Platformanyň komissiýasy serwerleri, işläp düzmegi we goldawy töleýär. Çykdajylardan soň galany — girdeji.
+1886|Hasaplar ýurt boýunça alnyp barylýar. Her ýurduň girdejisiniň 49%-i diňe şol ýurduň raýatlarynyň arasynda paýlanýar; operator 51%-ini saklaýar.
+1887|Siziň paýyňyz öz ýurduňyza getiren raýatlaryňyzyň komissiýalaryna (olaryň ilkinji 24 aýy) we öz satuwlaryňyzyň komissiýalarynyň 70%-ine bagly bolup, 24 aýda 1,0-dan 2,0-a çenli ösýän wepalylyga köpeldilýär.
+1888|Goşant goşýanlar köp bolanda hiç kim ýurduň gaznasynyň 5%-inden köpüni almaýar; çäge ýeten raýatyň alyp bilmeýäni beýlekilere gidýär. Diňe hasaba durmak hiç zat bermeýär.
+1889|Ýurt özüni nähili dolandyrýar
+1890|Her aý raýatlar häkimi we dört adamlyk geňeşi saýlaýarlar. Her kim dalaşgär bolup biler we her kim başga bir raýaty hödürläp biler, ol diňe razylyk berenden soň sanawda peýda bolýar.
+1891|Sesler bir adama bir ses hasaplanýar: bir torly hasaplar bilelikde bir gezek hasaplanýar.
+1892|Häkim ýurduň salgytlaryny bellenen çäklerde belleýär: hyzmatlar 1-den 5%-e çenli, harytlar 0,5-den 2%-e çenli, import pajy 0-dan 5%-e çenli. Üýtgeşmeler diňe täze sargytlara degişli we býulletende çap edilýär.
+1893|Gazna býudjet tapgyrlarynda sarp edilýär: raýatlar maksatlary hödürleýärler, iň köp goldanan bäşisi öňe geçýär, häkim we geňeş mukdarlary belleýärler we ähli raýatlar tutuş paýlanyşa ses berýärler.
+1894|Gazna sesleri abraýa görä 1,0-dan 3,0-a çenli agramlandyrylýar, şonuň üçin ýalan hasaplar hiç zada degmeýär we hiç kim öz peýdasyna ses berip bilmeýär.
+1895|Howpsuzlyk we tehnologiýa
+1896|Econarca öz aýratyn serwerlerinde Python (FastAPI) we Caddy web serweriniň aňyrsyndaky PostgreSQL maglumat bazasy bilen işleýär.
+1897|Ähli birikmeler gibrid post-kwant açar alyş-çalşygy (X25519 bilen ML-KEM-768) bilen TLS 1.3 ulanýar, şonuň üçin ýazylan trafik geljekdäki kwant kompýuterlerinden hem goragly galýar.
+1898|Serwerlere diňe Ed25519 açarlary bilen, ilki post-kwant açar alyş-çalşygyny hödürleýän SSH arkaly girip bolýar; parol bilen girmek mümkin däl.
+1899|Parollar ýokary bahaly scrypt arkaly saklanýar we hiç haçan okalýan görnüşde däl. Birnäçe nädogry synanyşykdan soň giriş petiklenýär we tassyklaýjy programma bilen ikinji ädimi açyp bolýar; administratorlar ony ulanýarlar.
+1900|Her forma galplaşdyrmakdan goralýar, ýüklenen suratlar täzeden kodlanýar we berk howpsuzlyk sözbaşylary saýty çarçuwa salmaga ýa-da daşky skriptleri ýüklemäge ýol bermeýär.
+1901|Açyk töleg derejeleri, kitap barlagy we statistika hemmeler üçin açyk.
+1902|Hakyky USDC: meýilnama
+1903|Hakyky USDC Econarca-da manysy boljak ýaly ýeterlik raýat bolanda açylar. Oňa çenli hemme zat synag puly.
+1904|Şonda her raýatyň Econarca-da şahsy gapjygy bolar. Ony goldanýan torlaryň birinde öz gapjygyňyzdan ýa-da biržadan USDC iberip doldurýarsyňyz.
+1905|Ony Econarca-da şu günki ýaly sarp edýärsiňiz: baha kepillige gidýär we sargyt tamamlananda satyja ýetýär.
+1906|Islän wagtyňyz gapjygyňyzda saklanan USDC salgylaryna çykaryp bilersiňiz. Ol ýerden ony saklap, islendik adama iberip ýa-da rugsat berlen ýerde biržada ýa-da USDC kabul edýän karta bilen ýerli pula çalşyp bilersiňiz.
+1907|Uly kepillik mukdarlary blokçeýndäki üçden-iki hasaplarda saklanar, şahsyýet barlaglary her ýurduň kanunyna laýyk bolar we Econarca hiç haçan şahsy açarlaryňyzy ýa-da dikeltmek sözleriňizi soramaz.
+1908|Econarca howpsuzmy?
+1909|Tölegler sargyt tamamlanýança kepillikde garaşýar, her galyndy goşa ýazgy kitaby bilen barlanýar, birikmeler post-kwant şifrlemesini ulanýar we jedelleri ökde hünärmenler ýa-da işgärler çözýär. Synag döwründe diňe synag USDC ulanylýar, şonuň üçin hakyky pul howp astynda däl.
+1910|Econarca mugtmy?
+1911|Goşulmak, ýerleşdirmek we görmek mugt. Diňe tamamlanan satuwlardan kiçi komissiýa alynýar; her bazaryň derejesi açyk.
+1912|USDC näme?
+1913|USDC — sanly dollar: bir USDC bir ABŞ dollaryna deň bolmaly. Econarca dürli ýurtlardaky adamlaryň bir pul birliginde söwda etmegi üçin ony ulanýar. Synag döwründe ähli USDC synag puly.
+1914|Econarca-da nädip pul gazanyp bilerin?
+1915|Hyzmatlary, işi, harytlary ýa-da indi gerek däl zatlaryňyzy satyň; Econarca-daky kompaniýada işläň; gaznanyň grantlaryny gazanyň; ýurduňyza hakyky söwda getireniňizde aýlyk goşant bonusyny alyň.
+1916|Aýlyk bonus nähili işleýär?
+1917|Her aý ýurduňyzdaky platformanyň girdejisiniň 49%-i onuň raýatlarynyň arasynda goşanda görä paýlanýar: öz satuwlaryňyzyň komissiýalary 70% bilen hasaplanýar, ýurduňyza getiren raýatlaryňyzyň komissiýalary bolsa olaryň ilkinji 24 aýynda doly hasaplanýar. Wepalylyk paýyňyzy iki ýylda iki esse çenli artdyrýar.
+1918|Näme üçin girdeji ýurt boýunça paýlanýar?
+1919|Ýurtda gazanylan zat ony döreden adamlarda galar ýaly. Agzasy köp ýurt kiçi ýurduň paýyny alyp bilmeýär.
+1920|Haýsy tölegleri töleýärin?
+1921|Alyjy görkezilen bahany töleýär. Satyjy ondan bazaryň platforma komissiýasy we ýurduň salgydy aýrylanyny alýar. Iki mukdar hem satyn almazdan öň her bildirişde görkezilýär.
+1922|Satyn alanymda pulum nädip goralýar?
+1923|Tölegiňiz kepillikde garaşýar. Satyjy ony siz eltip berlenini tassyklanyňyzda, boşatmak möhleti şikaýatsyz geçende ýa-da jedel kararyndan soň alýar.
+1924|Sargytda bir zat nädogry bolsa näme bolýar?
+1925|Sargydyňyzdan iş açyň. Satyjynyň jogap bermek üçin üç güni bar; razy bolmasaňyz, üç ökde hünärmen karar berýär; täze faktlar bilen işgärlere şikaýat edip bilersiňiz.
+1926|Econarca-da meniň ýurdumy kim dolandyrýar?
+1927|Onuň raýatlary. Her aý olar häkimi we dört adamlyk geňeşi saýlaýarlar, olar salgytlary bellenen çäklerde belleýärler we soňra ähli raýatlaryň ses berýän gazna mukdarlaryny kesgitleýärler.
+1928|Häkimlige ýa-da geňeşe başga birini hödürläp bilerinmi?
+1929|Hawa. Ýygnakda başga bir raýaty pasport belgisi ýa-da doly ady boýunça hödürläň. Ol diňe razylyk berenden soň sanawda peýda bolýar.
+1930|Ýalan hasaplar saýlawda ýa-da ses berişlikde ýeňip bilermi?
+1931|Ýok. Sesler bir adama bir ses hasaplanýar, bir torly hasaplar bilelikde bir gezek hasaplanýar we gazna ses berişlikleri hakyky abraýy bolan azyndan 14 günlük hasaby talap edýär.
+1932|Nädip has howpsuz girip bilerin?
+1933|Hasabyňyzda ikinji ädimi açyň: paroldan soň tassyklaýjy programmanyň koduny girizýärsiňiz.
+1934|Econarca post-kwant şifrlemesini ulanýarmy?
+1935|Hawa. Saýt gibrid X25519 bilen ML-KEM-768 açar alyş-çalşygyny ylalaşýar, serwerleriň SSH-i bolsa ilki post-kwant açar alyş-çalşygyny hödürleýär.
+1936|Econarca-ny haýsy tehnologiýa işledýär?
+1937|FastAPI bilen Python, goşa ýazgy kitaby bolan PostgreSQL maglumat bazasy we Ubuntu Linux serwerlerindäki Caddy web serweri.
+1938|Econarca-ny öz dilimde ulanyp bilerinmi?
+1939|Hawa. Econarca 77 dilde elýeterli we ýurduňyzyň dilinde açylýar; ony her sahypanyň aşagynda üýtgedip bilersiňiz.
+1940|Başga ýurtlardaky adamlar bilen söwda edip bilerinmi?
+1941|Hawa. Hyzmatlary islendik ýerden satyn alyp bolýar. Başga ýurtdan gelýän harytlara alyjynyň ýurdunyň belleýän import pajy degişli bolup biler, ol tölegden öň görkezilýär.
+1942|Hakyky USDC nähili işlär?
+1943|Hakyky USDC Econarca-da manysy boljak ýaly ýeterlik raýat bolanda açylar. Şonda Econarca gapjygyňyzy öz USDC gapjygyňyzdan ýa-da biržadan doldurarsyňyz, şu günki ýaly kepillik arkaly tölärsiňiz we islän wagtyňyz saklanan salgylara çykararsyňyz.
+1944|Hakyky USDC-ni Econarca-dan daşarda nädip sarp etmeli?
+1945|Ony öz gapjygyňyza çykaryň, soňra islendik adama iberiň, saklaň ýa-da kanunyň rugsat berýän ýerinde biržada ýa-da USDC kabul edýän karta bilen ýerli pula çalşyň.
+1946|Econarca haçanda bolsa şahsy açarlarymy sorarmy?
+1947|Hiç haçan. Econarca hiç haçan şahsy açarlaryňyzy ýa-da dikeltmek sözleriňizi soramaýar.
+1948|Econarca-nyň aňyrsynda kim dur?
+1949|Econarca-ny Qubitpage döretdi we dolandyrýar. Habarlaşmak: support@econarca.com.
+70|Raýat boluň
+1950|Raýat bolmak düwmesine basyň.
+1951|Adyňyzy, e-poçtaňyzy we paroly giriziň, ýurduňyzy we şäheriňizi, şäherçäňizi ýa-da obaňyzy saýlaň.
+1952|Gapjykda mugt synag USDC alyň.
+1953|Hyzmat ýa-da haryt satyň
+1954|Satmak bölümini açyň.
+1955|Bazary saýlaň, düşnükli at we beýan ýazyň, surat goşuň we baha belläň.
+1956|Ýerleşdiriň. Bildirişiňiz ýurduňyzyň bazarynda we iş sahypaňyzda peýda bolýar.
+1957|Howpsuz satyn alyň
+1958|Gerekli zady Bazarda ýa-da Kärhanalar katalogynda tapyň.
+1959|Bildirişde görkezilen tölegleri okaň we Satyn almak düwmesine basyň.
+1960|Puluňyz kepillikde garaşýar. Tölän zadyňyzy alanyňyzda tassyklaň.
+1961|Iş sahypasyny açyň
+1962|Meniň iş sahypam bölümini açyň we kärüňizi, şäheriňizi, hyzmatlaryňyzy we suratlaryňyzy goşuň.
+1963|Barlanyp, tassyklanan kompaniýa hökmünde görkezilmegi üçin kompaniýanyň hasaba alyş belgisini goşuň.
+1964|Ony kompaniýa öwürmek üçin toparyňyzy çagyryň.
+1965|Meseläni çözüň
+1966|Sargydy açyň we Iş açmak saýlaň.
+1967|Näme ylalaşylandygyny we näme nädogry bolandygyny ýazyň we surat goşuň.
+1968|Satyjynyň jogabyna garaşyň; razy bolmasaňyz, karar soraň.
+1969|Ses beriň we dalaşgär boluň
+1970|Ýurduňyzyň Ýygnagyny açyň.
+1971|Bir häkime we bir geňeş agzasyna ses beriň; saýlaw ýapylýança sesiňizi üýtgedip bilersiňiz.
+1972|Özüňiz dalaşgär boluň ýa-da başga bir raýaty pasport belgisi ýa-da ady boýunça hödürläň.
+1973|Gazna gatnaşyň
+1974|Gaznany açyň.
+1975|Maksat hödürläň: kärhana üçin grant, jemgyýetçilik işleri, okuw ýa-da baýraklar, alyjy we mukdar bilen.
+1976|Halaýan teklipleriňizi goldaň we soňky paýlanyşa ses beriň.
+1977|Adamlary çagyryň we bonus gazanyň
+1978|Çagyryş bölümini açyň we salgyňyzy göçüriň.
+1979|Ony ýurduňyzda hakyky zatlary satýan adamlar bilen paýlaşyň.
+1980|Her aý ýurduňyzyň 49% gaznasyndan paýyňyzy alýarsyňyz, ol Gapjygyňyzda görkezilýär.
+1981|Hasabyňyzy goraň
+1982|Hasap sazlamalaryny açyň.
+1983|Ikinji ädimi açyň we kody tassyklaýjy programma bilen skanirläň.
+1984|Şondan soň giriş paroldan soň alty sanly kody talap edýär.
+1987|Şablon bildiriş formasyna öz meýdançalaryňyzy goşýar, meselem telefonlaryň aýratynlyklaryny ýa-da awtoulaglaryň maglumatlaryny. Onuň CSV faýlynda her meýdança üçin bir sütün bar, şonuň üçin tablisada köp haryt doldurup, olary import edip bilersiňiz.
+1988|Hasap
+1989|Hakyky USDC goş
+1990|Jemi goşuldy
+1991|AliExpress we Alibaba: satyjy merkezinden haryt sanawynyň eksporty.
+1992|Econarca-daky hakyky USDC bilen ähli amallar
+1993|Täze harytlary esasy lentada hem görkez (gündelik çägiň içinde)
+1994|Amazon: Ätiýaçlyk, Ätiýaçlyk hasabatlary, Ähli bildirişler hasabaty ýa-da ätiýaçlyk faýly.
+1995|Mukdar
+1996|Islendik ýagdaý
+1997|Ady we bahasy sütüni bolan islendik tablisa.
+1998|Ulan
+1999|Yza
+2000|Blokçeýn
+2001|CarphaCom dükanlary: Harytlar, CSV-e eksport, soňra şu ýere ýükläň.
+2002|Göterim bilen üýtget, meselem 10 ýa-da -15
+2003|Esasy kategoriýany üýtget
+2004|Bahany % üýtget
+2005|Sütünleri barlaň
+2006|Saýla
+2007|Näçesini goşmak isleýändigiňizi saýlaň. Şol bir sahypada formalary biri-biriniň yzyndan doldurýarsyňyz: suratlar, at, düşündiriş, baha we nirede görkezilýändigi. Ýatda saklaň, indikisi şol bir bazar, kategoriýa we ýer bilen açylýar.
+2008|Soňra saýlaryn
+2009|Hereketi saýlaň
+2010|Kod
+2011|Reňk / ölçeg
+2012|Reňkler (otur bilen aýrylan)
+2013|Ýagdaýy
+2014|Birnäçesini döret
+2015|Birnäçe bildiriş döret
+2016|Bu şablon pozulsynmy?
+2017|{n} bildiriş hemişelik pozulsynmy?
+2018|Jikme-jiklikler
+2019|Onuň CSV-sini ýükläp al
+2020|Nusga CSV-ni ýükläp al
+2021|Öňki importlar
+2022|Econarca salgysy
+2023|Econarca sütünleriňizi öz meýdançalary bilen gabat getirdi. Ýalňyşlaryny üýtgediň; diňe at we baha hökmany.
+2024|Birme-bir redaktirle
+2025|Şablony redaktirle
+2026|Econarca bilen blokçeýniň arasyndaky hakyky USDC-niň her geçirimi, açyk gözlegçide barlamak üçin baglanyşyk bilen.
+2027|Şablon üçin mysal
+2028|CSV-e eksport
+2029|Meýdançalar, her setire bir
+2030|Faýl
+2031|Faýl (CSV, TSV, Excel .xlsx, JSON ýa-da XML, 5000 haryda çenli)
+2032|Tamamla
+2033|Kimden
+2034|Google Merchant haryt akymlary (XML) hem işleýär.
+2035|Olar eýýäm tablisadamy?
+2036|Iň ýokary baha
+2037|Näçe bildiriş
+2038|Adaty ýagdaýda ulanýaryn
+2039|Faýldan import
+2040|Bildirişleri import et
+2041|Bildirişleri faýldan import et
+2042|{n} harydy import et
+2043|Şol bir faýly gaýtadan import etmek nusga döretmän, kody birmeňzeş harytlaryň bahasyny, ätiýaçlygyny we tekstini täzeleýär.
+2044|Bildiriş şablonlary
+2045|Ýene ýükle
+2046|Bu harytlaryň esasy kategoriýasy (gözleg we esasy lenta üçin)
+2047|Şu günki esasy lenta: {max}-dan {n} ulanyldy. Çäkden geçen bildirişler dükanyňyzda we gözlegde galýar.
+2048|Meniň USDC salgylarym
+2049|Meniň blokçeýn geçirimlerim
+2050|Dükanymyň kategoriýalary
+2051|Ady
+2052|Täze
+2053|Täze kategoriýa
+2054|USDC-de täze baha
+2055|Täze şablon
+2056|Entek geçirim ýok.
+2057|Hiç zat tapylmady. Başga sözleri ýa-da başga kategoriýany synap görüň.
+2058|Iň köneler
+2059|Bu torda diňe USDC. Başga teňňeler ýa-da torlar ýitýär. Blokçeýn geçirimlerini yzyna gaýtaryp bolmaýar.
+2060|Diňe meniň dükanymda
+2061|Diňe meniňki
+2062|Işjeň
+2063|Sahypalar
+2064|Goýuldy
+2065|Telefonlar
+2066|Suratlar
+2067|Faýldaky suratlar fonda ýüklenýär; birnäçe minutdan bildirişlerde peýda bolýar.
+2068|PrestaShop we OpenCart: katalogyň CSV-e eksporty.
+2069|Öňünden görmek
+2070|Öňki
+2071|Faýldaky bahalar {c}-da. 1 {c} näçe USDC?
+2072|Haryt maglumatlary: kod, ätiýaçlyk, ýagdaý, reňkler, ölçegler
+2073|Harytlar hemişe dükanyňyzda we gözlegde görünýär. Faýldaky kategoriýalar dükanyňyzyň kategoriýalaryna öwrülýär.
+2074|Dükan kategoriýasyna goý
+2075|Çalt redaktirle
+2076|Faýly oka
+2077|Hakyky USDC
+2078|Hakyky USDC entek açylmady. Häzirlikçe Econarca-daky hemme zat synag USDC; hakyky USDC başlanda bu sahypa doldurylar.
+2079|Jedelleri çözmek merkeziniň düzgünleri
+2080|Setir
+2081|Setirler
+2082|Geçilen setirler
+2083|Geçiljek setirler
+2084|Ýatda sakla we tamamla
+2085|Ýatda sakla we indiki
+2086|Ilki aşakda öz USDC salgylaryňyzyň birini ýatda saklaň.
+2087|Şablony ýatda sakla
+2088|At ýa-da kod boýunça gözle
+2089|Bildirişlerimi gör
+2090|Saýla
+2091|Sahypadakylaryň hemmesini saýla
+2092|Hakyky USDC-e sat
+2093|{net} torunda aşakda ýatda saklanan salgylaryň birinden bu salga USDC iberiň. Birnäçe tassyklamadan soň balansyňyza goşulýar.
+2094|Bahany belle
+2095|Ätiýaçlygy belle
+2096|Dükan kategoriýasy
+2097|Dükan kategoriýasynyň ady (boş = ýok)
+2098|Shopify: Products, Export.
+2099|Esasy lentada görkez
+2100|Ölçegler (otur bilen aýrylan)
+2101|Geçildi
+2102|Satylyp gutardy
+2103|Başy
+2104|Ätiýaçlyk
+2105|Ätiýaçlyk (boş = sanalmaýar)
+2106|Şu ýerde dur
+2107|Goldaw
+2108|Şablon (hökmany däl)
+2109|Şablonlar we kategoriýalar
+2110|Şablonlar we dükan kategoriýalary
+2111|Synag USDC
+2112|Gözlegçidäki Econarca salgysynyň balansy hemişe ähli raýatlaryň hakyky USDC-ni örtmeli; Açyklyk sahypasyndaky kitap barlagy hasaplaryň içini görkezýär.
+2113|Raýat goşulan her gezek möhür täzeden çekilýär.
+2114|Bu import ýatyryldy.
+2115|Ilki azyndan bir bildirişi belläň.
+2116|Meniň salgyma
+2117|Geçirimler
+2118|Ilki hasabyňyzda ikinji ädimi (tassyklaýjy kod) açyň.
+2119|USDC gözlegçisi
+2120|Öňünden görmegi täzele
+2121|Täzelendi
+2122|Beýleki dükanyňyzyň haryt faýlyny ýa-da özüňiz dolduran tablisany ýükläň. Econarca sütünleri özi tanaýar; siz olary barlaýarsyňyz we bir zat çap edilmezden öň öňünden görýärsiňiz.
+2123|Ähli {n} netijäni ulan
+2124|Şablonlarymyň birini ulan
+2125|Näme
+2126|Haçan
+2127|Haçan (UTC)
+2128|Faýl nireden gelip biler
+2129|Reňkler ýa-da ölçegler bolsa, alyjy tölemezden öň birini saýlaýar. Ätiýaçlyk bolsa, nolda bildiriş Satylyp gutardy diýip görkezýär.
+2130|Jemi çykaryldy
+2131|WooCommerce: Harytlar, Eksport (CSV).
+2132|Her setire bir meýdançanyň adyny ýazyň. Sanaw üçin iki nokat we otur bilen aýrylan saýlawlary, sanlar üçin (san), hökmany bolsa ahyryna * goşuň. Mysal: Reňk: Gara, Ak *
+2133|Siziň kodyňyz (SKU)
+2134|Sahypa siziň diliňizde açylar ýaly ýurduňyz internet salgyňyzdan çaklanýar; ikisini hem islän wagtyňyz üýtgedip bilersiňiz.
+2135|Dükan sahypaňyzda görkezilýän öz kategoriýalaryňyz. Econarca-nyň esasy kategoriýalary gözleg we esasy lenta üçin üýtgemeýär.
+2136|eBay: Seller Hub, Hasabatlar, Ýüklemeler, işjeň bildirişler (CSV) ýa-da File Exchange faýly.
+2137|meýdança
+2138|bildiriş
+2139|döreden
+2140|faýlda ýok
+2141|entek bellenmedi
+2142|sahypa {p} / {n}
+2143|teklip eden
+2144|hakyky
+2145|hakyky USDC
+2146|tapgyr
+2147|işgärler
+2148|ätiýaçlyk
+2149|synag USDC
+2150|hawa
+2151|{a} täze bildiriş, {b} täzelendi, {c} geçildi.
+2152|{a} haryt taýýar, {b} setir geçiler.
+2153|{n} bildiriş
+2154|{n} setir
+2155|Marketing we sosial media
+2156|Hukuk we resminamalar
+2157|Aýdym-saz we audio
+2158|Dolandyryş we müşderi goldawy
+2159|Göçüş we ulag
+2160|Enjam we telefon abatlaýyş
+2161|Saç we gözellik
+2162|Ideg we çaga seretmek
+2163|Çäreler we keýtering
+2164|Kompýuter kömegi
+2165|Awtoulag abatlaýyş
+2166|Telefonlar we esbaplar
+2167|Kompýuterler we planşetler
+2168|Öý enjamlary
+2169|Bag we özüň et
+2170|Gurallar
+2171|Bäbekler we çagalar
+2172|Oýunjaklar we oýunlar
+2173|Aýakgap we sumkalar
+2174|Kitaplar, filmler we aýdym-saz
+2175|Edara we mekdep
+2176|Awtoulag şaýlary we esbaplar
+2177|Sungat we kolleksiýa zatlary
+2178|Senagat we iş
+2179|Baýramlar we sowgatlar
+2180|Öý we bag
+2181|Içgiler
+2182|Et we balyk
+2183|Ýerli senetçilik
+2184|Täze, başga (açylan gap)
+2185|Dikeldilen
+2186|Ulanylan
+2187|Şaýlyk üçin ýa-da näsaz
+2188|Seniň paýyň
+2189|Goşant goşýanlaryň gaznasyndan seniň paýyňa hasaplanýan we hasaplanmaýan ähli zat, seneleri bilen. Tölegler Econarca balansyňa düşýär.
+2190|Paýyň nähili hasaplanýar
+2191|Öz satuwlaryň: alyjynyň puly saňa boşadylanda Econarca öz komissiýasyny alýar. Şol komissiýanyň 70%-i seniň üçin bal hasaplanýar.
+2192|Seniň çagyran adamlaryň: seniň çagyran we seniň ýurduňda ýaşaýan raýatyň bir zat satanda, şol raýatyň ilkinji 24 aýynda tutuş komissiýa seniň üçin bal hasaplanýar.
+2193|Wepalylyk: ballaryň raýatlygyň ilkinji aýynda 1,0-a köpeldilýär we 24 aýda deň ösüp 2,0-a ýetýär.
+2194|Ýurduň gaznasy: her aý seniň ýurduňda gazanylan peýdanyň {p}%-i onuň raýatlarynyň arasynda ballaryna görä paýlanýar. Goşant goşýanlar 20 ýa-da ondan köp bolsa, hiç kim gaznanyň 5%-inden köpüni almaýar.
+2195|Haçan: satuw pul satyja boşadylan aýda hasaplanýar. Şol aý gutarandan {d} gün soň, Econarca barlandan soň tölenýär. Yzyna gaýtarylan ýa-da ýatyrylan satuwlar hiç haçan hasaplanmaýar, entek amanatda ýa-da jedelde duran satuw bolsa diňe pul boşadylanda hasaplanýar.
+2196|Başyndan ahyryna çenli mysal
+2197|Mart aýynda sen harydy 200 USDC-a satýarsyň. Dükanlarda komissiýa {r}%, şonuň üçin Econarca {f} USDC alýar: sen {p} bal alýarsyň (70%).
+2198|Seniň çagyran Anaň martda 500 USDC-lik satuw edýär. Econarca {f} USDC alýar: sen {f} bal alýarsyň (100%, bu onuň 3-nji aýy).
+2199|Sen 12 aý bäri raýat, şonuň üçin wepalylyk 1,5: ({a} + {b}) x 1,5 = {c} bal.
+2200|Ýurduňyň ähli raýatlarynda martda jemi {t} bal bar, ýurduň mart gaznasy bolsa 1 000 USDC. Seniň böleginiň: {c} / {t} = 1%, ýagny 10,00 USDC.
+2201|Mart 31-nji martda gutarýar; {d} gün garaşandan soň aýy 30-njy aprelden başlap tölemek bolýar. Econarca barlandan soň 10,00 USDC balansyňa düşýär. Eger Ananyň alyjysyna pul yzyna gaýtarylan bolsa, onuň satuwy hasaplanmazdy we sen azrak alardyň.
+2202|Econarca her tölegi etmezden öň barlaýar we tölegi saklap biler, mysal üçin baglanyşykly hasaplaryň arasynda galp satuwlary görse. Diňe hasaba durmak üçin hiç zat tölenmeýär.
+2203|Aýma-aý
+2204|Aý
+2205|Satuwlaryň: komissiýa
+2206|Çagyrylan raýatlar: komissiýa
+2207|Wepalylyk
+2208|Ballar
+2209|Töleg
+2210|bu aý hiç zat ýok
+2211|barlanýar
+2212|başlap
+2213|Entek bal ýok. Olar seniň ilkinji boşadylan satuwyňdan ýa-da seniň çagyran raýatyňyň ilkinji satuwyndan başlaýar.
+2214|Seniň üçin hasaplanýan satuwlar
+2215|Satuw
+2216|Komissiýa
+2217|Ýagdaýy
+2218|Hasaplanýan aýy
+2219|sen
+2220|synag
+2221|jedelde
+2222|töleg başlanýar
+2223|hasaplanmaýar
+2224|pul boşadylanda
+2225|Entek hiç zat ýok.
+2226|Goşuldy
+2227|Seniň üçin şu senä çenli hasaplanýar
+2228|Tamamlanan satuwlar
+2229|Olardan komissiýa
+2230|başga ýurtda ýaşaýar: hasaplanmaýar
+2231|Alnan tölegler
+2232|Tölendi
+2233|Tor tölegleri we Econarca komissiýalary
+2234|Iki dürli çykdajy bar, olar hiç haçan garyşdyrylmaýar.
+2235|Econarca komissiýasy
+2236|Her satuwyň göterimi; ony Econarca pul satyja boşadylanda alýar. Nyrhlar Açyklyk sahypasynda köpçülige açyk. Komissiýalardan gelýän peýdanyň bir bölegi goşant goşýan raýatlar bilen paýlaşylýar.
+2237|Tor tölegi
+2238|USDC blokçeýnde bar. Blokçeýndäki her geçirim tora (Econarca-a däl) tölenýän kiçi tölege düşýär. Econarca-nyň ulanýan torunda bu adatça sentiň bir bölegi; Econarca tassyklamazdan öň tölegi görkezýär.
+2239|Näme bolýar
+2240|Blokçeýnde?
+2241|Tor tölegi
+2242|Öz gapjygyňdan ýa-da biržadan Econarca salgyňa USDC goşýarsyň
+2243|Gapjygyň ýa-da biržaň salgyňa geçirimi töleýär. Ony Econarca-nyň amanat gapjygyna geçirmek ikinji kiçi tölege düşýär, ol alnan mukdardan aýrylýar.
+2244|Bir zat satyn alýarsyň: pul amanata gidýär
+2245|ýok
+2246|ýok: USDC eýýäm Econarca-nyň amanat gapjygynda; diňe ýazgylar üýtgeýär
+2247|Pul satyja boşadylýar
+2248|ýok
+2249|Alyja pul yzyna gaýtarylýar
+2250|Goşant goşýanlaryň gaznasyndan paýyňy alýarsyň
+2251|ýok: Econarca balansyňa düşýär
+2252|USDC-ni daşaryk iberýärsiň: öz gapjygyňa, başga adama ýa-da birža
+2253|sen töleýärsiň, tassyklamazdan öň görkezilýär we mukdara goşulýar
+2254|Econarca her raýatyň USDC-sini öz amanat gapjygynda saklaýar, şonuň üçin Econarca içindäki satyn almalar, satuwlar, yzyna gaýtarmalar we tölegler blokçeýnde teňňe süýşürmeýär we tor tölegini talap etmeýär. Blokçeýn diňe USDC girende ýa-da çykanda ulanylýar. Her şeýle geçirim açyk gözlegçide görkezilýär.
+2255|USDC kabul et
+2256|Seniň şahsy USDC salgyň. Oňa islendik gapjykdan ýa-da biržadan USDC iber, diňe {net} torunda.
+2257|Tor tölegi: tor bu salga geçirim üçin iberijiden töleg alýar. Soňra Econarca USDC-ni öz amanat gapjygyna geçirýär, bu häzir takmynan {f} USDC durýar; ol alnan mukdardan aýrylýar. Econarca ondan hiç zat almaýar.
+2258|Islendik gapjykdan ýa-da biržadan pul almak üçin öz USDC salgyňy al.
+2259|Meniň USDC salgymy döret
+2260|USDC iber
+2261|Salga: öz gapjygyň, başga adamyň gapjygy ýa-da birža
+2262|Häzirki tor tölegi: {f} USDC, mukdara goşulýar we Econarca-a däl, tora tölenýär.
+2263|Balansyňdan jemi aýrylýar
+2264|tor tölegi
+2265|Diňe hasaba durmak üçin hiç zat tölenmeýär.
+2266|Seniň paýyň: nähili hasaplanýar, mysal bilen
+2267|Tor tölegleri
+2268|Seniň şahsy USDC salgyň taýýar.
+2269|Şahsy salgylar entek taýýar däl. Soňrak gaýtadan synanyş.
+2270|Bu Econarca içindäki salgy. Raýata tölemek üçin Econarca-nyň özüni ulan: tor tölegi ýok.
+2271|Salgy 0x we ondan soň 40 harp we sandan ybarat bolmaly.
+2272|Amanat gapjygyna geçirildi
+2273|Geçirmek üçin tor tölegi tölendi
+2274|Balansyň mukdary we tor tölegini ýapmaly.
+2275|Satuw hatlary kabul edilmeýär.
+2276|Web hyzmatlary, SEO, marketing we şuňa meňzeş soralmadyk teklipler awtomatik usulda gara sanawa goşulýar we iberijiniň poçta üpjünçisine spam hökmünde habar berilýär.
+2277|Econarca bu hyzmatlary özi döredýär we dolandyrýar. SEO ýa-da marketingdäki ussatlygyňyzy subut etmek isleseňiz, raýat boluň we şu ýerde söwda edýän hakyky adamlary getiriň: olaryň geleşiklerinden komissiýa alýarsyňyz, we Econarca-da hyzmatlar diňe şu ýol bilen tölenýär.
+2278|Econarca has gowy durmuş üçin gurmaga kömek edip biljek täzeligiňizdir, ýa-da ýöne geçip gidip bilersiňiz.
+2279|Habar we arzalary diňe Econarca hasaby bolan raýatlar iberip bilýär. Ilki giriň ýa-da raýat boluň.
+2280|Spam barlagy: goşmanyň netijesini ýazyň
+2281|Habar awtomatik ýaly görünýär we iberilmedi.
+2282|Barlagyň möhleti geçdi. Täze mysaly çözüp, gaýtadan iberiň.
+2283|Görnüş örän çalt iberildi. Biraz garaşyp, gaýtadan iberiň.
+2284|Netije nädogry. Täze mysaly synap görüň.
+2285|Diňe hakyky adamlar.
+2286|Her hasap hakyky şahsyýeti bolan hakyky adama ýa-da kompaniýa degişlidir. Ulgamlarymyza spam ibermek üçin açylan hasaplar pozulýar, ömürlik gadagan edilýär we häkimiýetlere habar berilýär.
+2287|Şahsyýetiňizi şahsyýetnama ýa-da kompaniýanyň resminamalary bilen tassyklaýançaňyz, lenta ýaly umumy sahypalarda diňe iki günde bir gezek ýerleşdirip bilersiňiz.
+2288|Hakyky şahsyýetim bilen hasaba alynýaryn we bu düzgünleri kabul edýärin.
+2289|Hakyky şahsyýetiňiz bilen hasaba alynýandygyňyzy we spama garşy düzgünleri kabul edýändigiňizi tassyklaň.
+2290|Web hyzmatlary, SEO ýa-da marketing barada spam hatlar gara sanawa goşulýar we awtomatik habar berilýär. Ussatlygyňyzy subut etmek isleýärsiňizmi? Raýat boluň, söwda edýän hakyky adamlary getiriň we komissiýa gazanyň.
+2291|Bildirişler
+2292|Zynjyr ID
+2293|Econarca diňe {net} ulgamynda iberýär. Iberýän gapjygyňyzyň ýa-da biržaňyzyň {net} ulgamynda USDC kabul edýändigini barlaň; ýogsa pul ýitip biler.
+2294|Kabul ediji salgy {net} ulgamynda USDC kabul edýär.
+2295|Kabul ediji salgynyň bu ulgamda USDC kabul edýändigini tassyklaň.
+2296|Oýundaky gümrük ýygymy bilen hakyky gümrük iki dürli zat.
+2297|Econarca-nyň import we eksport ýygymlary oýnuň bir bölegi: her ýurduň raýatlar tarapyndan saýlanan häkimi möçberi kesgitleýär, pul bolsa şol ýurduň gaznasyna düşýär we hemmeleriň peýdasy üçin raýatlaryň arasynda paýlanýar.
+2298|Hakyky ýurtlaryň arasynda iberilýän maddy harytlaryň hakyky gümrük ýygymlary, GBS we düzgünleri aýratyndyr. Olary hakyky döwletler Econarca-dan daşarda kesgitleýär, alyjy bilen satyjy olary berjaý etmeli. Econarca olary ýygnamaýar, oýundaky ýygym olaryň ornuny tutmaýar.
+2299|Import ýygymy alyjynyň ýurdunyň oýundaky ýygymydyr. Maddy harytlary ibermegiň hakyky gümrük ýygymlary we salgytlary aýratyn bolup, hakyky ýurtlaryň düzgünlerine tabyndyr.
+2300|Has köp
+2301|Bu oýundaky ýygym; ol ýurduňyzyň gaznasyna düşýär. Maddy harytlar üçin hakyky gümrügi bu ýerde däl, hakyky ýurtlar kesgitleýär.
+2302|oýunda, gazna; hakyky gümrük aýratyn
+2303|Walýuta hümmetleri
+2304|1 USDC hakyky walýutalarda näçe durýar. USDC sanly dollardyr: 1 USDC-ni 1 ABŞ dollaryna çalşyp bolýar. Hümmetler her gün üýtgeýär; bankyňyz ýa-da biržaňyz biraz başga hümmet berip biler.
+2305|Walýuta
+2306|ýurduňyz
+2307|1 USDC ýewro, dollar, ýen we beýleki ähli walýutalarda näçe durýar, her gün täzelenýär.
+2308|Şahsyýetiňizi tassyklaň
+2309|Econarca hakyky adamlar we hakyky kompaniýalar üçin. Tassyklanan raýatlar erkin ýerleşdirýär; oňa çenli lenta we meýdança ýaly umumy sahypalarda iki günde bir gezek ýerleşdirip bilersiňiz.
+2310|Şahsyýetiňiz tassyklandy.
+2311|Resminamalaryňyz barlagy garaşýar.
+2312|Barlanandan soň elektron hat alarsyňyz.
+2313|Soňky resminamalaryňyz kabul edilmedi.
+2314|Tassyklaýaryn
+2315|özümi, şahsyýetnama bilen
+2316|kompaniýamy, onuň hasaba alyş resminamalary bilen
+2317|Doly kanuny ady, ýa-da kompaniýanyň hasaba alnan ady
+2318|Resminama
+2319|Şahsyýetnama
+2320|Sürüjilik şahadatnamasy
+2321|Kompaniýany hasaba alyş şahadatnamasy
+2322|Kompaniýanyň hasaba alyş belgisi (diňe kompaniýalar)
+2323|Resminamanyň suratlary: öňi, yzy we ony tutup duran suratyňyz (3-e çenli)
+2324|Bu suratlary diňe Econarca-nyň barlag topary görýär. Olar karardan 30 gün soň pozulýar; diňe netije saklanýar.
+2325|Barlaga iber
+2326|Şahsyýeti tassyklanan
+2327|Sag boluň. Resminamalaryňyz barlagy garaşýar; barlanandan soň habar alarsyňyz.
+2328|Şahsyýetiňiz tassyklanýança bu ýerde iki günde bir gezek ýerleşdirip bilersiňiz. Has köp ýerleşdirmek üçin şahsyýetiňizi tassyklaň.
+2329|Şahsyýetiňiz eýýäm tassyklandy.
+2330|Resminamalaryňyz eýýäm barlagy garaşýar.
+2331|Doly kanuny adyňyzy, ýa-da kompaniýanyň hasaba alnan adyny ýazyň.
+2332|Kompaniýanyň hasaba alyş belgisini ýazyň.
+2333|Resminamanyň suratyny goşuň.
+2334|Econarca hasabyňyzy barlaýarka pul çykarmak togtadyldy. Kömek gerek bolsa, goldaw gullugyna ýazyň.
+2335|Çykarmak mümkin: {a} USDC. Soňky satuwlardan saklanan: {h} USDC, {d} boşaýar.
+2336|Satuwdan gelen puly alyjynyň puly size boşadylandan {n} gün soň çykaryp bolýar. Täze satyjylar 14 gün garaşýar; 90 gün we jedelde utulman 10 satuw tamamlanandan soň garaşmak 7 gün. Bu alyjylary we dogruçyl satyjylary galplykdan goraýar.
+2337|Galyndyňyzyň bir bölegi soňky satuwlardan we heniz saklanýar. Saklamak gutaranda çykaryp bilersiňiz; senesi gapjygyňyzda.
+2338|Tölendi, satyja garaşýar
+2339|Sargyt taýýarlanýar
+2340|Iberildi
+2341|Eltildi
+2342|Alyndy
+2343|Kurýerdäki ýagdaý
+2344|Sargydy taýýarlaýaryn
+2345|Posylkalar üçin kurýeriň ýa-da poçtanyň yzarlaýyş belgisini giriziň. Econarca posylkany yzarlaýar we kurýer eltende sargydy eltildi diýip belleýär.
+2346|Şahsy tabşyryldy, kurýersiz
+2347|Iberildi diýip bellemek
+2348|Bu sargydy häzir üýtgedip bolmaýar.
+2349|Kurýeriň ýa-da poçtanyň yzarlaýyş belgisini giriziň ýa-da şahsy tabşyrmagy saýlaň.
+2350|Alyjy sargydy taýýarlaýandygyňyzy görýär.
+2351|Iberildi diýip bellendi. Alyjy posylkany yzarlap biler.
+2352|Hasap-faktura
+2353|Hasap-fakturalar
+2354|Bir kärhana Econarca-da satanda, satuw tamamlananda iki tarapyň maglumatlary we mukdary USDC-de hem-de şol pursatdaky her tarapyň ýerli walýutasynda görkezilen hasap-faktura awtomatik ýazylýar. Satyjy we alyjy ony şu ýerden tapýar, çap edip ýa-da PDF görnüşinde saklap bilýär.
+2355|Hasap-faktura maglumatlaryňyz
+2356|Salgyt ýa-da GBS belgisi (hökmany däl)
+2357|Boş goýsaňyz, Econarca tassyklanan şahsyýetiňizi, dükan sahypaňyzdaky kompaniýa maglumatlaryny we şäheriňizi hem-de ýurduňyzy ulanýar.
+2358|Sene
+2359|Synag
+2360|Heniz hasap-faktura ýok. Kärhananyň satuwy tamamlananda peýda bolýar.
+2361|Satuwlaryňyz üçin hasap-faktura ýazmak üçin dükan sahypasyny açyň.
+2362|Dükan sahypasy
+2363|Çap et ýa-da PDF görnüşinde sakla
+2364|Synag USDC: hakyky pul tölenmedi. Bu salgyt resminamasy däl.
+2365|Salgyt ýa-da GBS belgisi
+2366|Şahsyýeti Econarca-da tassyklanan
+2367|Sany
+2368|Satuw pursatyndaky ýerli walýutadaky bahasy
+2369|USDC sanly dollardyr (1 USDC = 1 ABŞ dollary). Hümmetler {at} ýazyldy, çeşme: {src}. Salgyt edaraňyz öz resmi hümmetini (meselem, şol günki merkezi bankyň hümmetini) talap edip biler.
+2370|Satyjy we alyjy öz profillerinde beren maglumatlary esasynda Econarca tarapyndan awtomatik ýazyldy. Satyjy öz ýurdunyň hasap-faktura we salgyt düzgünlerini, meselem milli elektron hasap-faktura ulgamlaryny berjaý etmäge jogapkärdir.
+2371|Oýundaky import ýygymy (Econarca-daky ýurduň gaznasy, hakyky salgyt däl)
+2372|Saklandy. Täze hasap-fakturalar bu maglumatlary ulanýar.
+2373|Mukdar teklibiň soranyndan köp bolup bilmez.
+2374|Mukdarlaryň jemi tapgyryň býudjetinden geçýär.
+2375|Ýazgy üýtgedildi.
+2376|Teswir üýtgedildi.
+2377|Bildiriş üýtgedildi.
+2378|Bu bildirişi diňe awtory üýtgedip biler.

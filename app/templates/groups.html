@@ -1,0 +1,30 @@
+{% extends layout %}{% block title %}{{ t("Groups") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Groups") }}</h1>
+<p class="soft intro" style="max-width:60ch">{{ t("Gather around a trade, an interest or a place. Post, comment and meet the other members.") }}</p>
+{% if wait %}<p class="flash">{{ wait }} {{ t("request(s) to join wait for your answer.") }}</p>{% endif %}
+<form class="gfilter" method="get" action="/groups">
+  <input name="q" value="{{ q }}" maxlength="60" placeholder="{{ t('Search groups') }}" aria-label="{{ t('Search groups') }}">
+  <select name="t" aria-label="{{ t('Topic') }}"><option value="">{{ t("All topics") }}</option>{% for key, tname in TOPICS.items() %}<option value="{{ key }}"{% if tp == key %} selected{% endif %}>{{ t(tname) }}</option>{% endfor %}</select>
+  {% if here %}<label class="chk"><input type="checkbox" name="c" value="{{ here }}"{% if n %} checked{% endif %}> {{ t("Only my country") }}</label>{% endif %}
+  {% if user %}<label class="chk"><input type="checkbox" name="mine" value="1"{% if mine %} checked{% endif %}> {{ t("My groups") }}</label>{% endif %}
+  <button class="alt">{{ t("Search") }}</button>
+</form>
+<div class="glist">
+{% for g in rows %}<a class="plate grow" href="/group/{{ g.id }}">
+  <span class="g-seal" data-seal="club-{{ g.id }}" data-layers="5" data-w="1.6"></span>
+  <span class="g-main"><b>{{ g.name }}</b>
+  <small>{{ t(TOPICS.get(g.topic, "Other")) }}, {{ g.nation_name if g.nation_name else t("Worldwide") }}{% if g.closed %}, {{ t("closed group") }}{% endif %}{% if g.owner_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}</small>
+  {% if g.about %}<small class="g-about">{{ g.about|truncate(120) }}</small>{% endif %}</span>
+  <span class="g-count"><b>{{ g.members }}</b><small>{{ t("members") }}</small>{% if g.id in own %}<i>{{ t("joined") if own[g.id] else t("requested") }}</i>{% endif %}</span>
+</a>{% else %}<p class="empty">{{ t("No groups match. Start the first one.") }}</p>{% endfor %}
+</div>
+{% if user %}<details class="plate" style="max-width:640px;margin-top:22px"{% if not rows %} open{% endif %}><summary>{{ t("Start a group") }}</summary>
+<form method="post" action="/groups"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="g-name">{{ t("Name of the group") }}</label><input id="g-name" name="name" required minlength="3" maxlength="80">
+<label for="g-topic">{{ t("Topic") }}</label><select id="g-topic" name="topic">{% for key, tname in TOPICS.items() %}<option value="{{ key }}">{{ t(tname) }}</option>{% endfor %}</select>
+<label for="g-about">{{ t("What is the group about?") }}</label><textarea id="g-about" name="about" maxlength="2000" style="min-height:90px"></textarea>
+<label for="g-scope">{{ t("Who is it for?") }}</label><select id="g-scope" name="scope"><option value="world">{{ t("Worldwide") }}</option><option value="country">{{ user.nation_name }}</option></select>
+<label class="chk"><input type="checkbox" name="closed" value="1"> {{ t("Closed group: people ask to join and only members read the posts") }}</label>
+<button>{{ t("Start the group") }}</button></form></details>
+{% else %}<p style="margin-top:18px"><a class="btn" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+{% endblock %}

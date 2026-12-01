@@ -1,0 +1,17 @@
+{% macro cv_when(it) %}{% if it.start_year %}{{ it.start_year }}{% if it.end_year != it.start_year %} &ndash; {{ it.end_year or t("now") }}{% endif %}{% elif it.end_year %}{{ it.end_year }}{% endif %}{% endmacro %}
+{% macro cv_form(action, kind, it, n) %}<form method="post" action="{{ action }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="kind" value="{{ kind }}">
+{% if kind == "lang" %}<div class="two"><div><label for="cv-t{{ n }}">{{ t("Language") }}</label><input id="cv-t{{ n }}" name="title" value="{{ it.title if it else '' }}" required maxlength="60"></div>
+<div><label for="cv-o{{ n }}">{{ t("Level") }}</label><input id="cv-o{{ n }}" name="org" value="{{ it.org if it else '' }}" maxlength="60" placeholder="{{ t('native, fluent, B2') }}"></div></div>
+{% else %}<label for="cv-t{{ n }}">{{ t("Job title") if kind == "work" else t("Course or degree") }}</label><input id="cv-t{{ n }}" name="title" value="{{ it.title if it else '' }}" required maxlength="140">
+<div class="two"><div><label for="cv-o{{ n }}">{{ t("Employer") if kind == "work" else t("School or university") }}</label><input id="cv-o{{ n }}" name="org" value="{{ it.org if it else '' }}" maxlength="140"></div>
+<div><label for="cv-p{{ n }}">{{ t("City and country") }}</label><input id="cv-p{{ n }}" name="place" value="{{ it.place if it else '' }}" maxlength="80"></div></div>
+<div class="two"><div><label for="cv-a{{ n }}">{{ t("From year") }}</label><input id="cv-a{{ n }}" name="start" value="{{ (it.start_year or '') if it else '' }}" inputmode="numeric" maxlength="4"></div>
+<div><label for="cv-b{{ n }}">{{ t("To year") }}</label><input id="cv-b{{ n }}" name="end" value="{{ (it.end_year or '') if it else '' }}" inputmode="numeric" maxlength="4" placeholder="{{ t('empty = until now') }}"></div></div>
+<label for="cv-d{{ n }}">{{ t("What you did") if kind == "work" else t("What you studied") }}</label><textarea id="cv-d{{ n }}" name="body" maxlength="700" rows="3">{{ it.body if it else '' }}</textarea>
+{% endif %}<button class="{{ 'alt small' if it else '' }}">{{ t("Save") if it else t("Add to my CV") }}</button></form>{% endmacro %}
+{% macro cv_show(cvi) %}
+{% for kind, label in [("work", "Work experience"), ("edu", "Education")] %}{% if cvi[kind] %}<h2>{{ t(label) }}</h2>
+<ol class="cvt">{% for it in cvi[kind] %}<li><span class="cvy">{{ cv_when(it) }}</span><div><b>{{ it.title }}</b>{% if it.org or it.place %}<small>{{ it.org }}{% if it.org and it.place %}, {% endif %}{{ it.place }}</small>{% endif %}
+{% if it.body %}<p>{{ it.body }}</p>{% endif %}</div></li>{% endfor %}</ol>{% endif %}{% endfor %}
+{% if cvi.lang %}<h2>{{ t("Languages") }}</h2><p>{% for it in cvi.lang %}<span class="tag">{{ it.title }}{% if it.org %} &middot; {{ it.org }}{% endif %}</span>{% endfor %}</p>{% endif %}
+{% endmacro %}

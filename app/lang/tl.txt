@@ -1,0 +1,2378 @@
+0|Mga Pamilihan
+1|Wallet
+2|Mga order
+3|Mga bansa
+4|Transparency
+5|Mag-sign in
+6|Magrehistro
+7|Mag-sign out
+8|Aking profile
+9|Magbenta
+10|Pilot: test USDC lang. Walang totoong pera.
+11|Mga remote na serbisyo
+12|Trabahong on-site
+13|Mga tindahan
+14|Mga personal na gamit
+15|Lokal
+16|Mga pinakabagong listing
+17|Wala pa rito.
+18|Email
+19|Password
+20|Pangalang ipapakita
+21|Bansa
+22|Gumawa ng account
+23|Balanse
+24|Kunin ang 1,000 test USDC
+25|Kasaysayan
+26|Bagong listing
+27|Pamilihan
+28|Pamagat
+29|Paglalarawan
+30|Presyo (USDC)
+31|I-publish
+32|Bilhin na
+33|Nagbebenta
+34|Presyo
+35|Bayad sa platform
+36|Buwis ng bansa
+37|Matatanggap ng nagbebenta
+38|Mamimili
+39|Katayuan
+40|Markahang naihatid
+41|Kumpirmahing natanggap
+42|I-refund ang mamimili
+43|Courier
+44|Tracking number
+45|Mga mamamayan
+46|Kabang-yaman
+47|Output
+48|Buwis sa mga serbisyo
+49|Buwis sa mga paninda
+50|I-save
+51|Tungkol sa akin
+52|Mga kasanayan at hanapbuhay
+53|Mga kwalipikasyon
+54|Magdagdag ng kwalipikasyon
+55|Nag-isyu
+56|Taon
+57|Link ng patunay (https)
+58|idineklara
+59|nasuri
+60|Mga natapos na order
+61|Mga listing
+62|Isara ang listing
+63|bayad na
+64|naihatid
+65|natapos
+66|na-refund
+67|may hindi pagkakasundo
+68|Isang bansang itinatayo sa pamamagitan ng paggawa.
+69|Mag-alok ng serbisyo, ibenta ang gawa mo, kumuha ng tagagawa. Totoo ang trabaho, USDC ang bayad, at ang mga mamamayan ang namamahala sa bansa.
+71|Sumali
+72|Ako
+73|Bansa
+74|Mamamayan mula
+75|Disenyo, code, pagsasalin, pagtuturo: trabahong inihahatid online.
+76|Mga karpintero, tubero, elektrisyan, tagalinis: trabahong ginagawa sa address mo.
+77|Mga bagong paninda mula sa sariling tindahan ng mga mamamayan.
+78|Mga gamit na, ibinebenta mula mamamayan sa mamamayan.
+79|Pagkain, ani at mga serbisyo malapit sa iyo.
+80|Wala pang listing dito. Ikaw ang maaaring maging una.
+81|Wala pang galaw. Kunin ang test USDC mo para magsimula.
+82|Wala pang order. Bumili o magbenta ng kahit ano at lalabas ito rito.
+83|Wala pang naidagdag na kwalipikasyon.
+84|Tingnan ang public page ko
+85|Mag-sign in para bumili
+86|patunay
+87|Faucet
+88|Nabayaran ang order
+89|Na-release ang order
+90|Na-refund ang order
+91|Pagsusuri ng ledger
+92|Naisyu na test USDC
+93|Hawak sa lahat ng account
+94|Nasa wallet ng mga mamamayan
+95|Nasa garantiyang account
+96|Nasa kabang-yaman ng mga bansa
+97|Nakolektang bayad sa platform
+98|Bawat naisyung yunit ay may tala.
+99|Hindi tugma ang ledger. Naabisuhan na ang operator.
+100|Mundo
+101|Piliin kung saan papasok
+102|mga bansang bukas
+103|magbubukas pa lang
+104|Pumasok
+105|Kabisera
+106|Wika
+107|Mga lungsod
+108|Mga bansa
+109|Palitan ang bansa
+110|Buong kontinente
+111|Pindutin ang isang bansa sa mapa o sa listahan.
+112|Lungsod o bayan
+113|Ano ang ginagawa mo?
+114|Propesyon
+115|Mga institusyon
+116|Asembleya
+117|Europa
+118|Hilagang Amerika
+119|Timog Amerika
+120|Africa
+121|Asya
+122|Oceania
+123|Ipakita ang lahat ng bansa
+124|Ipakita lang ang bansa ko
+125|Ang mga mamamayan ay maghahalal dito ng gobernador at boboto sa mga buwis ng bansa.
+126|Dito napupunta ang buwis mula sa bawat natapos na order. Ang mga mamamayan ang magpapasya kung paano ito gagastusin.
+127|Ang bawat bukas na bansa ay may sariling mga mamamayan, kabang-yaman at buwis. Mas marami pang bansa ang magbubukas habang lumalaki ang pilot.
+128|Mamamayan
+129|Magsasaka o nagtatanim
+130|Tagapagtayo
+131|Elektrisyan, tubero o tagakabit
+132|Manggagawa o gumagawa ng produkto
+133|Designer, programmer o online na propesyonal
+134|May-ari ng tindahan
+135|Panadero, kusinero o may-ari ng restawran
+136|Courier o drayber
+137|Importer o exporter
+138|Nagbebenta ng gamit na
+139|Aking account
+140|Detalye ng pasaporte
+141|Seguridad
+142|Kasalukuyang password
+143|Bagong password
+144|Palitan ang password
+145|Hindi bababa sa 8 character.
+146|Alisin
+147|Ipakita
+148|Itago
+149|Mamamayan ka na ba?
+150|Bago ka rito?
+151|Hindi na mapapalitan ang bansa mo pagkatapos mong sumali.
+152|Naka-sign in bilang
+153|Numero ng mamamayan
+154|Magdagdag ng kwalipikasyon
+155|Sasali ka bilang mamamayan ng bansang pipiliin mo. Test USDC lang ang gamit sa pilot.
+156|Maling email o password.
+157|Na-save ang profile.
+158|Napalitan ang password.
+159|Mali ang kasalukuyang password.
+160|Ang password ay dapat hindi bababa sa 8 character
+161|Masyadong maraming pagsubok. Maghintay ng 15 minuto at subukan ulit.
+162|Maligayang pagdating, mamamayan. Kunin ang test USDC mo para magsimula.
+163|Hindi pa bukas ang bansang ito.
+164|Pumili ng bansang bukas
+165|Kulang ang USDC sa wallet mo.
+166|Naidagdag ang kwalipikasyon bilang idineklara.
+167|Naalis ang kwalipikasyon.
+168|Nakarehistro na ang email na ito
+169|Naidagdag sa wallet mo ang 1,000 test USDC.
+170|Naibayad sa garantiyang account. Sinabihan na ang nagbebenta na ihatid ito.
+171|Namarkahang naihatid.
+172|Kumpirmado. Na-release na sa nagbebenta ang pera mula sa garantiyang account.
+173|Na-refund sa mamimili.
+174|Ang mga hindi pagkakasundo ay hinahatulan ng hurado ng tatlong mamamayang pinili sa palabunutan.
+175|Mga bukas na kaso
+176|Mga kasong dininig ng hurado
+177|Mga nai-cast na boto ng hurado
+178|Mga kasong naghihintay ng boto mo
+179|Kaso
+180|Inorder
+181|Sabi ng mamimili
+182|Sagot ng nagbebenta
+183|Wala pang sagot.
+184|Ang desisyon mo
+185|Ibalik ang pera sa mamimili
+186|Bayaran ang nagbebenta
+187|Ang dahilan mo
+188|Nakatago sa hurado ang mga pangalan ng mamimili at nagbebenta. Dalawang boto ang magpapasya sa kaso.
+189|I-cast ang boto ko
+190|Walang kasong naghihintay sa iyo.
+191|Naglingkod ka na sa
+192|Sarili mong mga kaso
+193|Isang hurado ng tatlong mamamayan ang nagpapasya.
+194|ang nakaboto.
+195|Kulang pa ang mga mamamayan para sa hurado: ang operator ang magpapasya.
+196|Paano gumagana ang korte
+197|Nagbubukas ng hindi pagkakasundo ang mamimili. Nananatili ang pera sa garantiyang account.
+198|Tatlong mamamayan mula sa dalawang bansa ang pinipili sa palabunutan. Hindi maaaring maging hurado ang mga sangkot at ang mga demo na mamamayan.
+199|Maaaring sumagot ang nagbebenta. Binabasa ng bawat hurado ang magkabilang panig at bumoboto na may nakasulat na dahilan.
+200|Dalawang boto ang magpapasya: ibabalik ang pera sa mamimili, o ibibigay sa nagbebenta.
+201|Maaari pa ring mag-refund ang nagbebenta, o kumpirmahin ng mamimili.
+202|Sagutin ang hindi pagkakasundo
+203|kaso ang naghihintay ng boto mo.
+204|Mga hindi pagkakasundong hinahatulan ng mga hurado ng mamamayan.
+205|Naitala ang boto mo. Salamat sa paglilingkod.
+206|Nasa talaan ng kaso ang sagot mo.
+207|Tanggapan ng estadistika
+208|Estadistika
+209|Mga selyo
+210|pinakamataas
+211|Mga pampublikong bilang ng buong ekonomiya, binibilang mula sa ledger. Kasama ang mga kalakalan ng mga demo na mamamayan at test USDC ang gamit.
+212|Kalakalan sa 30 araw
+213|Bilis ng pera
+214|Pagkakahati ng yaman (Gini)
+215|Kalakalan bawat araw
+216|Mga natapos na order bawat araw
+217|Mga bagong mamamayan bawat araw
+218|mga mamamayan
+219|mga demo na mamamayan
+220|Karaniwang presyo ayon sa pamilihan
+221|Nasaan ang pera
+222|Bilis ng pera: ang kalakalan sa 30 araw na hinati sa USDC na umiikot. Gini: 0 ay ibig sabihin pare-pareho ang hawak ng lahat, 1 ay isang mamamayan ang may hawak ng lahat.
+223|Mga pampublikong bilang ng buong ekonomiya.
+224|Unang benta
+225|Unang bili
+226|Botante
+227|Sampung order
+228|Kwalipikado
+229|May negosyo
+230|Nanungkulan
+231|Miyembro ng hurado
+232|May-ari ng negosyo
+233|Aking mga listing
+234|I-edit ang pahina ng negosyo
+235|mga order
+236|sarado
+237|Isara
+238|Buksan ulit
+239|Burahin
+240|Burahin nang tuluyan ang listing na ito?
+241|Wala ka pang listing.
+242|I-edit ang listing
+243|Mga larawan
+244|Cover
+245|Magdagdag ng larawan
+246|pa ang puwede
+247|Para palitan ang larawan, lagyan ng tsek ang Alisin sa luma at magdagdag ng bago.
+248|Kanselahin ang order na ito at bawiin ang pera?
+249|Kanselahin ang order
+250|Hindi pagkakasundo
+251|Nananatili ang pera sa garantiyang account. Maaaring mag-refund ang nagbebenta, o kumpirmahin ng mamimili; ang korte ng mga mamamayan ang magpapasya sa iba pa.
+252|May problema
+253|Ano ang nangyari?
+254|Magbukas ng hindi pagkakasundo
+255|Alisin ang larawan
+256|Burahin ang pahina ng negosyo? Mananatili ang mga listing mo.
+257|Burahin ang pahina ng negosyo
+258|Alisin ang larawan
+259|kinansela
+260|Nakansela ang order. Bumalik na sa wallet mo ang USDC mo.
+261|Nabuksan ang hindi pagkakasundo. Nananatili ang pera sa garantiyang account hanggang maayos ito.
+262|Naalis ang review.
+263|Na-update ang listing.
+264|Binuksan muli ang listing.
+265|Naisara ang listing. Maaari mo itong buksan muli anumang oras.
+266|Nabura ang listing.
+267|Naalis ang larawan.
+268|Naalis ang larawan.
+269|Nabura ang pahina ng negosyo. Mananatili ang mga listing mo sa profile mo.
+270|Nakansela ang order
+271|Feed
+272|Mga ranggo
+273|Mga mensahe
+274|Mensahe
+275|Lahat ng bansa
+276|Lokal na lugar
+277|Buong bansa
+278|Lahat
+279|Order
+280|Pinakabago
+281|Pinakamaraming like
+282|Pinakamababang presyo
+283|Thumbs up
+284|Thumbs down
+285|Mga review
+286|Wala pang review. Ang mga mamimiling nakatapos ng order lang ang makakasulat nito.
+287|Magtanong muna sa nagbebenta
+288|Mga larawan (hanggang 6)
+289|Awtomatikong binabago ang laki ng mga larawan. Ang una ang magiging cover.
+290|I-set up ang pahina ng negosyo mo
+291|Courier (awtomatikong nahanap)
+292|Ang review mo
+293|Magsulat ng review
+294|Mga bituin
+295|Kumusta ito?
+296|Suriin ang nabasa namin sa CV mo
+297|Walang masa-save hangga't hindi mo kinukumpirma. Itama ang anumang mali. Hindi itinatabi ang mismong CV file.
+298|Headline
+299|I-save sa profile ko
+300|Kanselahin
+301|Idagdag
+302|Ang pahina ng negosyo mo
+303|Pangalan ng negosyo
+304|Ano ang iniaalok mo?
+305|Tindahan, talyer, klinika, puwesto sa bukid: isang pahina na nagtitipon ng iniaalok mo. Ang pangalan lang ang kailangan; idagdag ang iba kung kailan mo gusto.
+306|Tungkol sa negosyo (opsyonal)
+307|Larawan o logo (opsyonal)
+308|Tingnan ang public page
+309|Mga produkto
+310|Mga serbisyo
+311|Mga produkto at serbisyo
+312|Pagkain at lokal na ani
+313|I-edit
+314|Iniaalok
+315|Negosyo
+316|naghihintay ng sagot
+317|gustong makipag-ugnayan sa iyo
+318|Wala pang usapan. Gamitin ang Magtanong sa nagbebenta sa isang listing, o Mensahe sa isang profile.
+319|Tungkol dito
+320|Lahat ng mensahe
+321|Isa itong demo na mamamayan at hindi makakasagot sa mga mensahe.
+322|Sarado na ang usapang ito.
+323|Naghihintay ang hiling mo. Makakasulat ka ulit kapag tinanggap ito.
+324|Magpakilala ka. Ang unang mensahe ay hiling na makipag-ugnayan.
+325|Magsulat ng mensahe
+326|Ipadala
+327|Mga ranggo at estadistika
+328|USDC na umiikot
+329|Katayuan
+330|Nakukuha sa mga natapos na order, magagandang review, nasuring kwalipikasyon, pagboto at pagkakaroon ng tungkulin. Ibinababa ito ng mga refund.
+331|Wala pang puntos ang sinuman.
+332|Ambag sa publiko
+333|Buwis na naibayad sa pambansang kabang-yaman mula sa mga natapos na benta.
+334|Wala pang naibayad na buwis.
+335|Liga ng mga bansa
+336|Kalakalan ayon sa pamilihan
+337|Baguhan
+338|Residente
+339|Mapagkakatiwalaang mamamayan
+340|Master
+341|Haligi ng bansa
+342|Ang larawan mo
+343|Mag-upload ng larawan
+344|Punan ang profile ko mula sa CV ko
+345|CV file (PDF, Word .docx o text)
+346|Basahin ang CV ko
+347|Babasahin namin ito, ipapakita ang nakita namin, at ikaw ang magkukumpirma. Hindi itinatabi ang file.
+348|Master tiler, 12 taong karanasan
+349|Mga link sa iba mo pang pahina
+350|Isang pahina para sa tindahan, talyer o klinika mo. Lalabas ito sa profile mo at tinitipon nito ang iniaalok mo.
+351|Na-save ang larawan.
+352|Na-save ang pahina ng negosyo mo.
+353|Salamat. Pampubliko na ang review mo.
+354|Napunan ang profile mula sa CV mo. Suriin ito at itama ang anumang mali.
+355|Pasaporte
+356|Buksan ang pasaporte mo
+357|Pindutin para buksan
+358|Demo
+359|Maligayang pagdating, mamamayan. Ito ang pasaporte mo. Buksan ito.
+360|I-edit ang mga detalye ko
+361|Gobernador
+362|Wala pang gobernador
+363|Bumoto ka na.
+364|Bumoto o tumakbo bilang kandidato.
+365|Ang bansa mo, ang mga buwis nito at ang laman nito.
+366|Rehistro
+367|Ang mga detalye at kwalipikasyon mo.
+368|nasa talaan
+369|Bumili ng mga serbisyo, paninda at lokal na ani.
+370|Talyer
+371|Mag-alok ng serbisyo o produkto.
+372|nakalista
+373|Koreo
+374|Mga order, paghahatid at tracking number.
+375|Ang USDC mo, kasama ang bawat galaw.
+376|Korte
+377|Mga hindi pagkakasundong hinahatulan ng mga hurado ng mamamayan. Magbubukas sa susunod.
+378|Customs
+379|Kalakalan sa pagitan ng mga bansa. Magbubukas sa susunod.
+380|Ang mga unang hakbang mo
+381|Kunin ang test USDC mo
+382|Sabihin kung saan ka nakatira at ano ang ginagawa mo
+383|Mag-alok ng serbisyo o produkto
+384|Bumoto para sa gobernador
+385|Bumili o magbenta kahit minsan
+386|Inirekomenda ka ng isang mamamayan bilang gobernador.
+387|Sumagot sa Asembleya
+388|Naghahalal ang mga mamamayan ng gobernador bawat buwan. Ang gobernador ang nagtatakda ng mga buwis sa loob ng takdang limitasyon.
+389|Ang unang halalan ang magpapasya.
+390|Baguhin ang mga buwis
+391|Mga limitasyon: serbisyo 1 hanggang 5%, paninda 0.5 hanggang 2%. Sa mga bagong order lang ito ilalapat.
+392|Halalan
+393|Magsasara sa
+394|mga botong naitala
+395|mga boto
+396|Inirekomenda ni
+397|Ang boto mo
+398|Bumoto
+399|Wala pang kandidato. Ikaw ang maging una.
+400|ay nagrekomenda sa iyo bilang gobernador.
+401|Tanggapin
+402|Tanggihan
+403|Bawiin ang kandidatura ko
+404|Tumakbo bilang kandidato
+405|Ano ang gagawin mo bilang gobernador?
+406|Magrekomenda ng ibang mamamayan
+407|Nasa bawat pasaporte ang numero. Kailangang tanggapin ito ng mamamayan bago siya lumabas sa listahan.
+408|Irekomenda
+409|Mga mamamayan lang ng bansang ito ang makakaboto rito.
+410|Gaseta
+411|Wala pang nailathala.
+412|Tumatakbo ka bilang gobernador.
+413|Naipadala ang rekomendasyon. Lalabas ito sa listahan kapag tinanggap ng mamamayan.
+414|Tinanggihan ang rekomendasyon.
+415|Hindi ka na kandidato.
+416|Naitala ang boto mo. Maaari mo itong palitan hanggang magsara ang halalan.
+417|Na-update ang mga buwis at nailathala sa gaseta.
+418|sinuspinde
+419|Suspendido ang account na ito. Sumulat sa support@econarca.com.
+420|Maghanap
+421|Kategorya
+422|Lahat ng kategorya
+423|Maghanap ng mga listing
+424|Disenyo
+425|Programming
+426|Pagsulat at pagsasalin
+427|Pagtuturo
+428|Negosyo at accounting
+429|Litrato at video
+430|Konstruksyon at pagkukumpuni
+431|Tubo
+432|Elektrikal
+433|Pagpipintura
+434|Kusina at pagkakabit
+435|Hardin
+436|Paglilinis
+437|Bahay
+438|Damit
+439|Mga gawang-kamay
+440|Pagkain at inumin
+441|Elektroniks
+442|Kagandahan
+443|Bisikleta at sports
+444|Musika
+445|Mga libro
+446|Muwebles
+447|Panaderya
+448|Prutas at gulay
+449|Gatas at itlog
+450|Mga lutong pagkain
+451|Pulot at mga de-latang pagkain
+452|Iba pa
+453|Mag-imbita
+454|Ang link ng imbitasyon mo
+455|Ibahagi ang link na ito. Ang mga sasali gamit nito ay ang mga mamamayang ipinakilala mo.
+456|Mga mamamayang ipinakilala mo
+457|Wala pa.
+458|Bawat buwan, 49% ng kita ng platform ay hinahati sa mga mamamayan ayon sa kontribusyon: mga komisyon mula sa mga mamamayang ipinakilala mo (sa unang 24 buwan nila) kasama ang 70% ng mga komisyon sa sarili mong mga benta, na pinalalaki ng katapatan. Walang bayad para sa pag-sign up lang.
+459|sumali
+460|Buwis sa pag-angkat
+461|Ang mga paninda mula sa ibang bansa ay may buwis sa pag-angkat na binabayaran sa bansa ng mamimili. Bawat pamahalaan ang nagtatakda ng sarili nitong rate, mula 0 hanggang 5%.
+462|Mga pag-export
+463|Mga pag-angkat
+464|Kalakalan sa pagitan ng mga bansa
+465|Awtomatikong ire-release sa nagbebenta sa
+466|maliban kung magbubukas ka ng hindi pagkakasundo.
+467|Burahin ang account ko
+468|Tatanggalin ang profile, mga listing, mensahe at pahina ng negosyo mo. Mananatili ang mga order at review nang walang pangalan mo. Hindi na ito mababawi.
+469|Tapusin o kanselahin muna ang mga bukas mong order.
+470|Nabura ang account.
+471|Buwis sa pag-angkat %
+472|mga natapos na benta
+473|Kopyahin
+474|Bayad nang paunti-unti (opsyonal)
+475|Para sa trabahong ginagawa nang paunti-unti. Binabayaran ng mamimili ang lahat sa garantiyang account at nire-release ang bawat yugto kapag tapos na ito.
+476|Yugto
+477|Bahagi %
+478|Kailangan ng pangalan at bahagi sa porsyento ang bawat yugto.
+479|Para lang sa mga serbisyo at on-site na trabaho ang mga yugto.
+480|Gumamit ng dalawa hanggang apat na yugto na may hindi bababa sa 5% bawat isa at may kabuuang 100%.
+481|Hindi mai-release ang yugtong ito.
+482|I-release ang mga yugto nang sunud-sunod.
+483|Binayaran nang paunti-unti
+484|I-release ang yugtong ito
+485|na-release
+486|nasa garantiyang account
+487|Na-release ang yugto sa nagbebenta.
+488|Ibinalik sa mamimili
+489|Pahayagan
+490|Mga abiso at alok na trabaho mula sa mga mamamayan, kasama ng opisyal na gaseta.
+491|Abiso
+492|Alok na trabaho
+493|Hinahanap
+494|Kaganapan
+495|Lahat
+496|Mag-post ng abiso
+497|Uri
+498|Teksto
+499|Mga mamamayan lang ng bansang ito ang puwedeng mag-post sa pahayagan nito.
+500|Lagyan ng pamagat ang abiso.
+501|Pumili ng uri ng abiso.
+502|Tatlong abiso kada araw ang limitasyon.
+503|Nasa pahayagan na ang abiso mo.
+504|Naalis ang abiso.
+505|Wala pang abiso. Ikaw ang maging unang mag-post.
+506|Basahin ang pahayagan
+507|Opisyal na gaseta
+508|Kumpanya
+509|Ang kumpanya ay isang pampublikong pangalan at isang koponan. Bawat tao ay binabayaran pa rin para sa sarili niyang mga listing.
+510|Mga imbitasyon
+511|ay nag-imbita sa iyong sumali sa
+512|Magtatag ng kumpanya
+513|Pangalan ng kumpanya
+514|Tungkol sa kumpanya
+515|Itatag ang kumpanya
+516|Mga tao
+517|Tagapagtatag
+518|Miyembro
+519|inimbitahan
+520|Mag-imbita ng mamamayan
+521|I-edit ang kumpanya
+522|Isara ang kumpanyang ito? Mananatili ang mga listing nito sa kani-kanilang nagbebenta.
+523|Isara ang kumpanya
+524|Umalis sa kumpanya
+525|Wala pang iniaalok sa ilalim ng pangalang ito.
+526|Ialok ito sa ilalim ng pangalan ng kumpanya
+527|Iniaalok ni
+528|Nagtatrabaho sa
+529|Imbitahin sa kumpanya ko
+530|imbitasyong naghihintay ng sagot mo.
+531|Magtrabaho kasama ng iba sa ilalim ng iisang pangalan.
+532|Naitatag ang kumpanya. Imbitahan ang mga kasama mo sa trabaho.
+533|Na-save.
+534|Naipadala ang imbitasyon. Lalabas ito sa pasaporte nila.
+535|Maligayang pagdating sa kumpanya.
+536|Tinanggihan ang imbitasyon.
+537|Umalis ka na sa kumpanya.
+538|Naalis sa kumpanya.
+539|Nasara ang kumpanya.
+540|Lagyan ng pangalan ang kumpanya.
+541|Kabilang ka na sa isang kumpanya. Umalis ka muna rito.
+542|May kumpanya nang may ganitong pangalan.
+543|Ang tagapagtatag lang ang makakagawa niyan.
+544|Walang mamamayang may numerong iyon.
+545|Hanggang 50 tao muna ang puwede sa isang kumpanya.
+546|Hindi na bukas ang imbitasyong ito.
+547|Hindi makakaalis ang tagapagtatag. Isara na lang ang kumpanya.
+548|Alkalde
+549|Wala pang alkalde
+550|Ang alkalde ang nagsasalita para sa lungsod. Hinahalal bawat buwan ng mga mamamayang nakatira rito.
+551|Hinahalal ang alkalde kapag tatlong mamamayan na ang nakatira rito.
+552|mga mamamayang nakatira rito
+553|Ano ang gagawin mo bilang alkalde?
+554|Itakda ang lungsod mo sa mga detalye mo para makasali rito.
+555|Wala pang nakatira rito.
+556|Mga listing mula sa lungsod na ito
+557|Wala pang iniaalok mula sa lungsod na ito.
+558|Mga mamamayang nakatira sa lungsod na ito lang ang makakagawa niyan.
+559|Nasa listahan ka ng mga kandidato.
+560|Binawi ang kandidatura.
+561|Naitala ang boto mo.
+562|Wala sa listahan ang kandidatong ito.
+563|Inanunsyong pagbabago sa komisyon
+564|Ang mga bagong rate ay ilalapat sa mga order na binili mula
+565|Ngayon
+566|Lungsod, bayan o nayon
+567|I-type ang lungsod, bayan o nayon mo. Idagdag ang munisipalidad o probinsya para paliitin ang listahan.
+568|Mga pangalan ng lugar: GeoNames, CC BY 4.0.
+569|Mga grupo
+570|Magtipon sa paligid ng isang hanapbuhay, hilig o lugar. Mag-post, mag-comment at makilala ang ibang miyembro.
+571|hiling na sumali ang naghihintay ng sagot mo.
+572|Maghanap ng mga grupo
+573|Paksa
+574|Lahat ng paksa
+575|Bansa ko lang
+576|Aking mga grupo
+577|Sa buong mundo
+578|saradong grupo
+579|mga miyembro
+580|hiniling
+581|Walang grupong tugma. Magsimula ng una.
+582|Magsimula ng grupo
+583|Pangalan ng grupo
+584|Tungkol saan ang grupo?
+585|Para kanino ito?
+586|Saradong grupo: humihiling ang mga tao na sumali at ang mga miyembro lang ang nakakabasa ng mga post
+587|Simulan ang grupo
+588|Sinimulan ni
+589|Mag-sign in para sumali
+590|Humiling na sumali
+591|Sumali sa grupo
+592|Bawiin ang hiling
+593|Umalis sa grupo
+594|Lahat ng grupo
+595|Magbahagi ng bagay sa grupo
+596|Larawan (opsyonal)
+597|I-post
+598|Saradong grupo ito. Ang mga miyembro lang ang nakakabasa ng mga post nito.
+599|Magsulat ng komento
+600|Alisin ang post na ito?
+601|Alisin ang post
+602|Wala pang nai-post. Ikaw ang maging una.
+603|Mga miyembro
+604|May-ari
+605|I-edit ang grupo
+606|Burahin ang grupong ito at ang mga post nito?
+607|Burahin ang grupo
+608|grupong kinabibilangan mo.
+609|Makilala ang mga taong kapareho mo ng hanapbuhay o hilig.
+610|Mga hanapbuhay at konstruksyon
+611|Pagsasaka at paghahalaman
+612|Pagkain at pagluluto
+613|Teknolohiya
+614|Mga gawang-kamay at paggawa
+615|Buhay sa lugar
+616|Kultura at sining
+617|Sports at outdoors
+618|Pag-aaral at mga wika
+619|Nagawa ang grupo. Ibahagi ang pahina nito para makaakit ng mga tao.
+620|Nasa grupo ka na.
+621|Naipadala ang hiling. Ang may-ari ng grupo ang magpapasya.
+622|Umalis ka na sa grupo.
+623|Naalis sa grupo.
+624|Nabura ang grupo.
+625|Lagyan ng pangalan ang grupo.
+626|May grupo nang may ganitong pangalan.
+627|Hanggang limang grupo ang puwede mong patakbuhin.
+628|Ang may-ari lang ng grupo ang makakagawa niyan.
+629|Sumali muna sa grupo.
+630|Wala na ang grupong ito.
+631|Hindi makakaalis ang may-ari. Burahin na lang ang grupo.
+632|Magsulat ng kahit ano o magdagdag ng larawan.
+633|Dalawampung post kada araw ang limitasyon.
+634|Wala na ang post na ito.
+635|Magsulat muna ng komento.
+636|Hindi mo maaalis ang post na ito.
+637|Hindi mo maaalis ang komentong ito.
+638|Bumili at magbenta
+639|Aking bansa
+640|Ang buong ekonomiya
+641|Tulong
+642|Bumili
+643|Aking pahina ng negosyo
+644|Home ng bansa
+645|Aking lungsod
+646|Menu
+647|Paano ito gumagana
+648|Ipasyal mo ako
+649|Lahat ng iniaalok: mga serbisyo, on-site na trabaho, paninda sa tindahan, mga gamit na at lokal na pagkain. I-filter ayon sa bansa, lungsod, pamilihan o kategorya.
+650|Mag-alok ng serbisyo, trabahong kaya mong gawin, produkto o bagay na hindi mo na kailangan. Ikaw ang magtatakda ng presyo; nagbabayad ang mga mamimili sa garantiyang account.
+651|I-edit, i-pause o burahin ang iniaalok mo, at palitan ang mga larawan nito.
+652|Ang mga binili mo at ang mga naibenta mo. Dito mo mamarkahang naihatid, kukumpirmahin, ire-release ang yugto, kakanselahin, ire-refund o magbubukas ng hindi pagkakasundo.
+653|Ang balanse mo at bawat bayad na pumasok at lumabas. Sa pilot, dito mo kukunin ang libreng test USDC.
+654|Mga pribadong usapan. Ang bagong makikipag-ugnayan ay hihingi muna; ikaw ang tatanggap o tatanggi.
+655|Isang pampublikong pahina para sa tindahan, talyer o serbisyo mo, kasama ang mga listing mo.
+656|Magtrabaho kasama ng iba sa ilalim ng iisang pangalan. Mag-imbita ng mga tao; bawat isa ay binabayaran pa rin para sa sarili niyang mga listing.
+657|Ang limang pamilihan ng bansa mo, ang kabang-yaman nito, ang gobernador nito at ang mga pinakabagong listing.
+658|Maghalal ng gobernador bawat buwan, tumakbo bilang kandidato, at tingnan ang mga buwis na itinakda ng gobernador.
+659|Mga abiso, alok na trabaho at kaganapang ipinost ng mga mamamayan, kasama ng opisyal na gaseta.
+660|Ang mga tao at listing ng lungsod o nayon mo, at ang inihalal nitong alkalde.
+661|Ang mga hindi pagkakasundo ng mamimili at nagbebenta ay hinahatulan ng tatlong mamamayang pinili sa palabunutan. Maaari kang tawagin para maglingkod.
+662|Ang buwis sa pag-angkat na sinisingil ng bawat bansa sa mga paninda mula sa ibang bansa, at ang kalakalan sa pagitan ng mga bansa.
+663|Ang mga mamamayang may pinakamataas na katayuan, ang pinakamalalaking nag-ambag, at kung paano maihahambing ang mga bansa.
+664|Ang link ng imbitasyon mo, at ang buwanang bonus na hinahati sa mga mamamayang nagdadala ng totoong kalakalan.
+665|Ang tahanan mo: pagkakakilanlan, katayuan, mga selyong nakuha mo at mga pinto papunta sa bawat institusyon.
+666|Larawan, lugar, propesyon, kwalipikasyon, CV, social link at password.
+667|Kung paano ka nakikita ng ibang mamamayan.
+668|Ang mapa: mga kontinente, bansa at lungsod. Pumasok sa anumang bukas na bansa para maglibot.
+669|Lahat ng bansa kasama ang mga mamamayan, output at rate ng buwis nila.
+670|Patunay na may tala ang bawat yunit ng pera, at anumang inanunsyong pagbabago sa komisyon.
+671|Ang lahat sa Econarca, at kung para saan ang bawat bahagi.
+672|Ano ang Econarca, ang una mong sampung minuto, at kung paano gumagana ang pagbili.
+673|Isang maikling paglilibot sa menu. Kalahating minuto lang.
+674|Sumulat sa amin kapag may hindi malinaw o hindi gumagana.
+675|Paano gumagana ang Econarca
+676|Ang Econarca ay isang bansa ng mga taong nagpapalitan ng totoong bagay: mga serbisyo, trabaho on-site, paninda sa tindahan, mga gamit na at lokal na pagkain.
+677|Mamamayan ka ng bansa mo. Ang mga mamamayan ay naghahalal ng gobernador, nagbabayad ng maliit na buwis sa ibinebenta nila, at nagreresolba ng mga hindi pagkakasundo sa pamamagitan ng sarili nilang korte.
+678|Sa panahon ng pilot, test USDC ang lahat ng pera. Wala pang gastos o kitang totoong pera rito.
+679|Ang una mong sampung minuto
+680|Kunin ang pasaporte mo
+681|Magrehistro, piliin ang bansa mo at ang lungsod, bayan o nayon mo.
+682|Buksan ang Wallet at kunin ang libreng test na pera para masubukan mong bumili.
+683|Sabihin kung ano ang ginagawa mo
+684|Idagdag ang propesyon, kasanayan, larawan at kwalipikasyon mo, o i-upload ang CV mo.
+685|Mag-alok ng bagay
+686|Buksan ang Magbenta at maglista ng serbisyo, trabaho, produkto o gamit, may mga larawan at presyo.
+687|Bumili ng bagay
+688|Hanapin ito sa Bumili at magbayad. Nananatili ang pera sa garantiyang account hanggang matanggap mo ang binayaran mo.
+689|Makilahok
+690|Bumoto para sa gobernador mo, sumali sa grupo, magbasa ng pahayagan.
+691|Paano gumagana ang isang pagbili
+692|Magbabayad ka. Aalis ang pera sa wallet mo at maghihintay sa garantiyang account. Hindi pa ito mahahawakan ng nagbebenta.
+693|Ihahatid ng nagbebenta at mamarkahan niyang naihatid ang order, na may tracking number para sa mga parcel.
+694|Kukumpirmahin mo at mababayaran ang nagbebenta. Kung wala kang gagawin sa loob ng 7 araw, kusang ire-release ang order.
+695|Kung may mali, magbukas ng hindi pagkakasundo. Maaaring i-refund ka ng nagbebenta, o magpapasya ang hurado ng tatlong mamamayan.
+696|Saan napupunta ang pera
+697|Binabayaran ng mamimili ang nakalistang presyo. Natatanggap ito ng nagbebenta nang bawas ang komisyon ng platform at ang buwis ng bansa; makikita ang dalawa sa bawat listing bago ka bumili.
+698|Napupunta ang buwis sa kabang-yaman ng bansa ng nagbebenta. Pampubliko ang mga rate, at ang gobernador ay maaari lang magbago ng mga ito sa loob ng takdang limitasyon.
+699|Ano ang ginagawa ng bawat menu
+700|May tanong? Sumulat sa
+701|Maligayang pagdating sa Econarca
+702|Lahat ng iniaalok ng mga mamamayan, malapit sa iyo o saanman.
+703|Ialok ang trabaho mo, ang mga produkto mo o mga bagay na hindi mo na kailangan.
+704|Subaybayan ang mga binili at naibenta mo. Kumpirmahin, o magbukas ng hindi pagkakasundo.
+705|Ang pagkakakilanlan mo at ang mga pinto papunta sa mga institusyon ng bansa mo.
+706|Ito ang balanse mo. Pindutin para buksan ang wallet.
+707|Bawat bahagi ng Econarca, na may isang linya kung para saan ito. Nandito rin ang gabay.
+708|Susunod
+709|Laktawan
+710|Tapos na
+711|Ano ang pahinang ito?
+712|Mga negosyo
+713|Mga negosyo at propesyonal
+714|Mga tindahan, talyer, bukid at propesyonal ayon sa bansa, lungsod at hanapbuhay.
+715|Mga propesyonal
+716|Larangan
+717|Lahat ng larangan
+718|Hanapbuhay
+719|Lahat ng hanapbuhay
+720|Pangalan o serbisyo
+721|nag-aalok
+722|Wala pang tugma. Palitan ang mga filter.
+723|Walang negosyong tugma. Palitan ang mga filter o gumawa ng sa iyo.
+724|Hanapbuhay o industriya
+725|Piliin ang pinakamalapit
+726|Mga serbisyo o produkto, pinaghihiwalay ng kuwit (opsyonal)
+727|Kapag may hanapbuhay, lalabas ang pahina mo sa direktoryo ng mga negosyo sa ilalim ng hanapbuhay na iyon at ng lungsod mo.
+728|Konstruksyon at renobasyon
+729|Pangkalahatang tagapagtayo
+730|Mason at tagapagtayo ng bato
+731|Karpintero
+732|Tagapagbubong
+733|Tagalatag ng tiles
+734|Tagapagplaster at tagakabit ng drywall
+735|Pintor at dekorador
+736|Tagakabit ng sahig
+737|Tagakabit ng bintana at pinto
+738|Tagakabit ng insulation at fasade
+739|Kongkreto at pundasyon
+740|Tagapagtayo ng iskapolds
+741|Pagwawasak at paghuhukay
+742|Kontratista ng paving at landscaping
+743|Arkitekto
+744|Inhinyerong estruktural
+745|Land surveyor
+746|Tagapamahala ng proyekto sa lugar
+747|Interior designer
+748|Mga instalasyon at pagkukumpuni sa bahay
+749|Tubero
+750|Elektrisyan
+751|Inhinyero ng heating
+752|Tagakabit ng gas
+753|Air conditioning at bentilasyon
+754|Tagakabit ng solar panel
+755|Locksmith
+756|Tagapag-ayos ng appliance
+757|Gawa-gawa sa bahay
+758|Tagalinis ng tsimenea
+759|Pagkontrol ng peste
+760|Tagakabit ng alarm at camera
+761|Pagbabarena ng balon at mga sistema ng tubig
+762|Teknisyan ng elevator
+763|Paglilinis, hardin at gawaing-bahay
+764|Paglilinis ng bahay
+765|Paglilinis ng opisina at komersyal
+766|Paglilinis ng bintana
+767|Paglilinis ng karpet at upholstery
+768|Labada at plantsa
+769|Hardinero
+770|Tagaputol ng puno
+771|Kasambahay
+772|Paglilipat ng gamit
+773|Pagtatapon ng basura at durog na bato
+774|Pag-aalis ng niyebe
+775|Mga sasakyan at transportasyon
+776|Mekaniko ng sasakyan
+777|Elektrisyan ng sasakyan
+778|Body shop at pagpipintura ng sasakyan
+779|Serbisyo ng gulong
+780|Car wash at detailing
+781|Inspeksyon ng sasakyan
+782|Pagkukumpuni ng motorsiklo
+783|Pagkukumpuni ng bisikleta
+784|Taxi at pribadong drayber
+785|Courier at paghahatid
+786|Trak at hauling
+787|Drayber ng bus
+788|Paghatak at tulong sa daan
+789|Instruktor sa pagmamaneho
+790|Paupahang kotse at van
+791|Pagkukumpuni ng makinarya sa bukid
+792|Pagkukumpuni at serbisyo ng bangka
+793|Pagsasaka, kagubatan at pangingisda
+794|Magsasaka ng pananim
+795|Tagatanim ng gulay
+796|Tagatanim ng prutas
+797|Magsasaka ng hayop
+798|Magsasaka ng gatasan
+799|Manok at itlog
+800|Tagapag-alaga ng pukyutan
+801|Tagatanim ng ubas
+802|Pastol
+803|Mangingisda at tagapag-alaga ng isda
+804|Tagapamahala ng gubat at magtotroso
+805|Nursery ng halaman
+806|Kontratista sa bukid
+807|Tagatanim ng kabute
+808|Tagatanim ng halamang gamot at bulaklak
+809|Agronomo
+810|Pastry at mga cake
+811|Magkakatay
+812|Gumagawa ng keso
+813|Restawran
+814|Cafe
+815|Fast food at takeaway
+816|Catering
+817|Kusinero
+818|Bartender at barista
+819|Weyter
+820|Mga de-lata at lutong-bahay na pagkain
+821|Serbesa, gawaan ng alak o distilerya
+822|Tindahan ng grocery
+823|Puwesto sa palengke
+824|Magmamasa ng harina
+825|Sorbetes at mga matamis
+826|Mga tindahan at paninda
+827|Damit at sapatos
+828|Elektroniks at telepono
+829|Mga computer at accessory
+830|Mga gamit sa bahay at hardin
+831|Mga materyales sa konstruksyon
+832|Mga kagamitan at hardware
+833|Mga libro at gamit sa pagsulat
+834|Mga laruan at gamit pambata
+835|Mga gamit pang-sports
+836|Kosmetiko at pabango
+837|Alahas at relo
+838|Mga bulaklak at halaman
+839|Mga gamit para sa alagang hayop
+840|Botika at mga produktong pangkalusugan
+841|Mga antigo at koleksyon
+842|Mga piyesa ng sasakyan
+843|Tindahan ng mga gamit na
+844|Mga regalo at souvenir
+845|Mga instrumentong pangmusika
+846|Online shop
+847|Mga gawang-kamay at paggawa
+848|Sastre at mananahi
+849|Sapatero
+850|Gumagawa ng muwebles
+851|Panday at manggagawa ng metal
+852|Tagahinang
+853|Magpapalayok at seramika
+854|Manggagawa ng salamin
+855|Platero at alahero
+856|Manggagawa ng katad
+857|Tagagawa ng upholstery
+858|Palimbagan
+859|Manlililok ng bato
+860|Pagniniting at tela
+861|Gumagawa ng kandila at sabon
+862|Gumagawa ng laruan
+863|Machinist at CNC operator
+864|3D printing
+865|Gumagawa ng packaging
+866|Operator ng pabrika
+867|Pagkukumpuni ng relo
+868|Pagkukumpuni ng telepono at elektroniks
+869|Teknolohiya at software
+870|Software developer
+871|Web developer
+872|Mobile app developer
+873|Game developer
+874|Data analyst
+875|Inhinyero ng AI at machine learning
+876|System administrator
+877|Espesyalista sa cybersecurity
+878|IT support at pagkukumpuni ng computer
+879|Tagakabit ng network
+880|Database administrator
+881|Software tester
+882|UX at UI designer
+883|Inhinyero ng electronics at embedded
+884|Inhinyero ng robotics
+885|Mga serbisyo ng cloud at hosting
+886|Disenyo, media at sining
+887|Graphic designer
+888|Ilustrador
+889|Litratista
+890|Videographer at video editor
+891|Animator at 3D artist
+892|Musikero
+893|Mang-aawit
+894|DJ at teknisyan ng tunog
+895|Aktor at tagapagtanghal
+896|Pintor at eskultor
+897|Manunulat at copywriter
+898|Mamamahayag
+899|Tagasalin at interpreter
+900|Voice-over artist
+901|Fashion designer
+902|Tattoo artist
+903|Editor at proofreader
+904|Marketing at benta
+905|Digital marketing
+906|Social media manager
+907|SEO specialist
+908|Advertising
+909|Public relations
+910|Ahente ng benta
+911|Market research
+912|Tagapag-promote ng event
+913|Brand consultant
+914|Call center at customer support
+915|Negosyo, pananalapi at batas
+916|Accountant
+917|Bookkeeper
+918|Tagapayo sa buwis
+919|Auditor
+920|Abogado
+921|Notaryo
+922|Konsultant sa pananalapi
+923|Ahente ng insurance
+924|Konsultant sa negosyo
+925|Recruitment at human resources
+926|Project manager
+927|Virtual assistant
+928|Sekretarya at administrasyon ng opisina
+929|Ahente ng real estate
+930|Tagapamahala ng ari-arian
+931|Customs broker
+932|Broker ng pautang at mortgage
+933|Tagapagtatag o manager ng kumpanya
+934|Edukasyon at pagsasanay
+935|Guro sa paaralan
+936|Pribadong tutor
+937|Guro ng wika
+938|Guro ng musika
+939|Guro sa kindergarten
+940|Lektor sa unibersidad
+941|Tagasanay sa bokasyonal
+942|Coach sa sports
+943|Guro ng sayaw
+944|Paghahanda sa pagsusulit
+945|Tagapagturo sa may espesyal na pangangailangan
+946|Librarian
+947|Gumagawa ng online course
+948|Kalusugan at pangangalaga
+949|Doktor
+950|Dentista
+951|Nars
+952|Parmasyutiko
+953|Physiotherapist
+954|Psychologist at therapist
+955|Optiko
+956|Dietitian
+957|Hilot at komadrona
+958|Pag-aalaga sa matatanda
+959|Babysitter at yaya
+960|Massage therapist
+961|Beterinaryo
+962|Teknisyan ng ngipin
+963|Paramedic
+964|Speech therapist
+965|Teknisyan sa medikal na laboratoryo
+966|Kagandahan at kagalingan
+967|Hairdresser
+968|Barbero
+969|Beautician
+970|Manicure at pedicure
+971|Make-up artist
+972|Spa at sauna
+973|Personal trainer
+974|Instruktor ng yoga at pilates
+975|Turismo, hospitality at mga event
+976|Hotel o guesthouse
+977|Turismo sa kanayunan
+978|Tour guide
+979|Travel agent
+980|Event planner
+981|Mga serbisyo sa kasal
+982|Tagapaglibang ng mga bata
+983|Paupahang venue
+984|Camping
+985|Gabay sa bundok at ski
+986|Receptionist
+987|Enerhiya, industriya at kapaligiran
+988|Inhinyerong elektrikal
+989|Inhinyerong mekanikal
+990|Inhinyerong kemikal
+991|Inhinyerong sibil
+992|Teknisyan sa industriya
+993|Pagmimina at quarry
+994|Langis at gas
+995|Renewable energy
+996|Tubig at imburnal
+997|Recycling at pamamahala ng basura
+998|Konsultant sa kapaligiran
+999|Teknisyan sa laboratoryo
+1000|Inspektor ng kalidad
+1001|Opisyal sa kalusugan at kaligtasan
+1002|Logistics at kalakalan
+1003|Manggagawa sa bodega
+1004|Freight forwarder
+1005|Pakyawan
+1006|Taga-empake
+1007|Dispatcher
+1008|Mga serbisyong pangkoreo
+1009|Mga serbisyo sa pagpapadala at pantalan
+1010|Mga serbisyo sa aviation
+1011|Mga serbisyo sa riles
+1012|Operator ng forklift
+1013|Serbisyong publiko at komunidad
+1014|Kawani ng gobyerno
+1015|Social worker
+1016|Guwardiya
+1017|Bumbero at rescuer
+1018|Pulis
+1019|Militar
+1020|Klero
+1021|Manggagawa sa charity at NGO
+1022|Mga serbisyo sa libing
+1023|Tagapag-organisa ng komunidad
+1024|Mga hayop at alagang hayop
+1025|Tagasanay ng aso
+1026|Tagapag-ayos ng alagang hayop
+1027|Tagabantay ng alaga at tagalakad ng aso
+1028|Tagapag-alaga ng lahi ng hayop
+1029|Paaralan ng pangangabayo at kuwadra
+1030|Tagapaghugis ng kabayo
+1031|Agham at pananaliksik
+1032|Mananaliksik
+1033|Biyologo
+1034|Kimiko
+1035|Pisiko
+1036|Matematiko at estadistiko
+1037|Heologo
+1038|Ekonomista
+1039|Historyador at arkeologo
+1040|Meteorologo
+1041|Estudyante
+1042|Retirado
+1043|Maybahay
+1044|Naghahanap ng trabaho
+1045|Pangkalahatang manggagawa
+1046|Pana-panahong manggagawa
+1047|Freelancer
+1048|Ibang trabaho
+1049|Ipakita ang pahina ng negosyo ko sa Google at iba pang search engine
+1050|Ipakita ang profile ko sa Google at iba pang search engine
+1051|Ipakita ang mga listing ko sa Google at iba pang search engine
+1052|Ikaw ang magpapasya. I-off ang alinman anumang oras; aalisin ng mga search engine ang pahina sa susunod nilang pagbisita.
+1053|Ipinapadala…
+1054|Ina-upload
+1055|Mas malaki sa 20 MB ang larawan. Pumili ng mas maliit.
+1056|Hindi naipadala. Suriin ang koneksyon mo at subukan ulit.
+1057|kung ano ang institusyong ito
+1058|Para saan ito
+1059|Sino ang namamahala
+1060|Ano ang magagawa mo rito
+1061|Ang pera
+1062|Ang tahanan ng bansa mo: ang mga pamilihan, institusyon at tao nito.
+1063|Ang mga mamamayan. Naghahalal sila ng gobernador bawat buwan; walang may-ari ng bansa.
+1064|Libutin ang limang pamilihan, buksan ang mga institusyon, kilalanin ang mga negosyo at grupo, magbasa ng pahayagan.
+1065|Ang maliit na buwis sa bawat benta ay napupunta sa kabang-yaman ng bansa. Ang mga mamamayan ang nagpapasya kung paano ito gagastusin.
+1066|Kung saan pinamamahalaan ang bansa: mga halalan, buwis at ang opisyal na gaseta.
+1067|Ang gobernador, na inihalal ng mga mamamayan sa loob ng isang buwan, isang boto bawat isa.
+1068|Bumoto, tumakbo bilang kandidato, magrekomenda ng ibang mamamayan, at basahin ang bawat desisyon sa gaseta.
+1069|Itinatakda ng gobernador ang buwis sa mga benta (serbisyo 1 hanggang 5%, paninda 0.5 hanggang 2%) at ang buwis sa pag-angkat (0 hanggang 5%). Napupunta ang pera sa kabang-yaman, hindi kailanman sa gobernador.
+1070|Ang pampublikong pera ng bansa: bawat yunit na nakolekta at bawat yunit na ginastos, lantad sa lahat.
+1071|Ang gobernador ang nagmumungkahi ng bawat bayad; inaaprubahan o tinatanggihan ito ng mga mamamayan sa pamamagitan ng boto.
+1072|Tingnan kung saan galing ang pera, bumoto sa mga mungkahing gastusin, at suriin ang bawat bayad.
+1073|Limang layunin lang ang pinapayagan: mga grant para sa baguhan, promosyon ng mga lokal na nagbebenta, pagsasanay, premyo sa paligsahan at pampublikong proyekto. Hindi maaaring suweldohan ang gobernador mula rito.
+1074|Kung saan inaayos ang hindi pagkakasundo ng mamimili at nagbebenta.
+1075|Tatlong mamamayang pinili sa palabunutan para sa bawat kaso. Hindi ang operator, hindi ang gobernador.
+1076|Kung tinawag ka, basahin ang magkabilang panig at bumoto. Kung ikaw ang may hindi pagkakasundo, ilahad ang panig mo sa order.
+1077|Nananatili sa garantiyang account ang pinagtatalunang bayad hanggang magpasya ang hurado kung sino ang tatanggap. Wala pang bayad ang mga miyembro ng hurado.
+1078|Ang hangganan ng mga bansa: kung ano ang sinisingil ng bawat isa sa mga paninda mula sa ibang bansa.
+1079|Itinatakda ng gobernador ng bawat bansa ang buwis nito sa pag-angkat, sa pagitan ng 0 at 5%.
+1080|Ihambing ang mga buwis at tingnan kung gaano karami ang ibinebenta at binibili ng bawat bansa sa iba.
+1081|Ang buwis ay binabayaran ng mamimili bukod sa presyo at napupunta sa kabang-yaman ng bansa ng mamimili. Libreng tumatawid sa hangganan ang mga serbisyo.
+1082|Ang bulletin board ng bansa: mga abiso, alok na trabaho, hinahanap at kaganapan.
+1083|Sinumang mamamayan ay puwedeng mag-post, hanggang tatlong abiso kada araw. Ang gaseta sa tabi nila ang opisyal na talaan.
+1084|Mag-post ng abiso, sagutin ang isa sa pamamagitan ng mensahe, at sundan ang pinagpasyahan ng pamahalaan.
+1085|Libre ang mag-post.
+1086|Ang mga pampublikong bilang ng buong ekonomiya, pareho para sa lahat.
+1087|Walang nag-e-edit ng mga ito: binibilang ang mga ito mula sa ledger at mga order.
+1088|Tingnan kung gaano karami ang ginagawa at kinakalakal, saan, at kung paano naihahambing ang mga bansa.
+1089|Test USDC ang bawat halagang ipinapakita sa panahon ng pilot.
+1090|Ang lungsod, bayan o nayon mo: ang mga tao, negosyo at listing nito.
+1091|Isang alkaldeng inihahalal bawat buwan, kapag tatlong mamamayan na ang nakatira rito.
+1092|Humanap ng mga lokal na negosyo at kapitbahay, tumakbo bilang alkalde, bumoto.
+1093|Wala pang sariling badyet ang lungsod; ang pampublikong pera ay hawak ng kabang-yaman ng bansa.
+1094|Ang patunay na tugma ang pera.
+1095|Ang ledger mismo: bawat bayad ay isinusulat nang dalawang beses, at dapat magtugma ang mga kabuuan.
+1096|Suriin na magkapantay ang naisyung pera at ang hawak na pera, at tingnan ang anumang inanunsyong pagbabago sa komisyon.
+1097|Ang komisyon ng platform (1.5 hanggang 5% ayon sa pamilihan) ang pambayad sa mga server, development at support; 49% ng kita ay hinahati sa mga mamamayan sa pamamagitan ng contribution bonus.
+1098|Ginagastos ng bawat bansa ang kabang-yaman nito sa pamamagitan lang ng pampublikong boto: nagmumungkahi ng bayad ang gobernador at inaaprubahan o tinatanggihan ito ng mga mamamayan.
+1099|Ang pampublikong pera ng bansa: kung saan ito galing, at ang mga gastusing binoboto ng mga mamamayan.
+1100|Naghihintay ng boto
+1101|Kita ayon sa pinagmulan
+1102|Buwis sa
+1103|Kabuuang nakolekta
+1104|Naibayad
+1105|Mga mungkahing gastusin
+1106|Pumapasa ang mungkahi kapag mas marami ang oo kaysa hindi at hindi bababa sa tatlo ang bumoto. Pagkatapos ay awtomatikong gagawin ang bayad.
+1107|para kay
+1108|Magsasara ang botohan sa
+1109|Oo
+1110|Hindi
+1111|Bawiin ang mungkahi
+1112|Wala pang mungkahi.
+1113|Magmungkahi ng bayad
+1114|Layunin
+1115|Halaga (USDC)
+1116|Tatanggap (numero ng mamamayan)
+1117|Bakit ang bayad na ito?
+1118|Hanggang 30% ng kabang-yaman lang ang puwedeng isang bayad.
+1119|Hindi maaaring maging tatanggap ang gobernador.
+1120|Mga napagpasyahang mungkahi
+1121|Wala pang nagawang bayad.
+1122|Mga pinakabagong galaw
+1123|Wala pang gumagalaw.
+1124|Mga grant para sa baguhan
+1125|Promosyon ng mga lokal na nagbebenta
+1126|Pagsasanay
+1127|Mga premyo sa paligsahan
+1128|Pampublikong proyekto
+1129|tinanggihan
+1130|lumipas
+1131|binawi
+1132|Ang gobernador lang ang puwedeng magmungkahi ng bayad.
+1133|Pumili ng layunin.
+1134|Dapat mamamayan ng bansang ito ang tatanggap.
+1135|Ipaliwanag ang bayad sa isa o dalawang pangungusap.
+1136|Maglagay ng halagang kayang saklawin ng kabang-yaman.
+1137|Hanggang tatlong mungkahi ang puwedeng bukas nang sabay.
+1138|Sarado na ang mungkahing ito.
+1139|Hindi makakaboto ang tatanggap sa bayad na ito.
+1140|Nailathala ang mungkahi. Maaaring bumoto ang mga mamamayan sa loob ng tatlong araw.
+1141|Binawi ang mungkahi.
+1142|Address ng public page ko
+1143|Address ng pahina ng negosyo ko
+1144|Mga letra, numero at gitling. Ito ang link na ibabahagi mo.
+1145|Link na ibabahagi
+1146|Magdagdag ng produkto o serbisyo
+1147|Gumamit ng 3 hanggang 30 letra, numero o gitling para sa address mo.
+1148|Kinuha na ang address na ito. Pumili ng iba.
+1149|Gumamit ng 3 hanggang 40 letra, numero o gitling para sa address ng negosyo mo.
+1150|Gitnang Amerika at Caribbean
+1151|Available ako para sa trabaho
+1152|Anong trabaho, kailan at saan
+1153|Paglalatag ng tiles at pagpipintura, tuwing weekend, sa loob ng 30 km mula sa Cluj
+1154|Hindi mo kailangan ng pahina ng negosyo. Makikita ka ng mga mamamayang naghahanap ng manggagawa sa Mga negosyo, Mga propesyonal, Available para sa trabaho.
+1155|Ipakita ang CV ko sa public page ko
+1156|Ipakita ang profile at CV ko sa Google at iba pang search engine
+1157|Aking CV
+1158|Karanasan sa trabaho, edukasyon at mga wika. Idagdag ang mga ito nang mano-mano o basahin mula sa CV file mo sa Detalye ng pasaporte.
+1159|Karanasan sa trabaho
+1160|Edukasyon
+1161|Mga wika
+1162|Magdagdag ng karanasan sa trabaho
+1163|Magdagdag ng edukasyon
+1164|Magdagdag ng wika
+1165|Antas
+1166|katutubo, matatas, B2
+1167|Titulo ng trabaho
+1168|Kurso o digri
+1169|Employer
+1170|Paaralan o unibersidad
+1171|Lungsod at bansa
+1172|Mula taon
+1173|Hanggang taon
+1174|walang laman = hanggang ngayon
+1175|Ano ang ginawa mo
+1176|Ano ang pinag-aralan mo
+1177|Idagdag sa CV ko
+1178|ngayon
+1179|Available para sa trabaho
+1180|Ikaw lang ang nakakakita ng CV mo rito. I-on ito sa Aking mga detalye para makita ng lahat.
+1181|Wala kaming nakitang mga linyang may petsa ng trabaho o edukasyon sa file na ito. Maaari mo silang idagdag nang mano-mano sa Aking CV.
+1182|Isulat man lang ang titulo.
+1183|May 60 linya na ang CV mo. Mag-alis muna ng isa.
+1184|Naidagdag sa CV mo.
+1185|Na-save ang linya ng CV.
+1186|Naalis sa CV mo.
+1187|Sa kabang-yaman
+1188|Ang bawat natapos na order ay nagbabayad ng maliit na buwis sa bansa, at ang mga mamimili mula sa ibang bansa ay nagbabayad ng buwis sa pag-angkat. Naghihintay rito ang perang iyon hanggang magpasya ang mga mamamayan kung paano ito gagastusin.
+1189|Saan ito galing
+1190|Naibayad sa pasya ng mga mamamayan
+1191|Paano ginagastos ang pera
+1192|Walang gumagastos ng kabang-yaman nang mag-isa. Ang bawat round ay dumadaan sa limang hakbang, bawat isa ay may deadline, at pampubliko ang bawat hakbang.
+1193|Ngayon, hanggang
+1194|Round
+1195|Basahin ang mga mungkahi sa ibaba at suportahan ang mga gusto mo. Kapag natapos ang mga araw ng mungkahi, uusad ang limang pinakamarami ang suporta.
+1196|Badyet ng round na ito
+1197|kalahati ng kabang-yaman
+1198|Ang gobernador at ang konseho ang nagpapasya kung magkano sa badyet ng round ang matatanggap ng bawat isa sa lima. Mapupunta ang mga halaga sa boto ng mga mamamayan kapag pumirma ang gobernador at ang karamihan ng konseho. Kung hindi sila makapagpasya sa takdang oras, itatakda ang mga halaga ayon sa proporsyon ng suportang natanggap ng bawat mungkahi.
+1199|Naitakda na
+1200|hiniling
+1201|I-save at lagdaan ang mga halaga
+1202|Lagdaan ang paghahati
+1203|Nilagdaan ni
+1204|/
+1205|Ganito iminumungkahi ng gobernador at ng konseho ang paghahati ng pera. Bumoto ng oo para bayaran ito, hindi para manatili ang pera sa kabang-yaman. Hindi bababa sa 51% ng mga botong may timbang ang magpapasya; hindi bababa sa limang mamamayan ang dapat bumoto.
+1206|Hindi nakapagpasya ang gobernador sa takdang oras, kaya itinakda ang mga halaga ayon sa proporsyon ng suporta.
+1207|Kabuuan
+1208|mga botante
+1209|Oo, bayaran ito
+1210|Hindi, panatilihin ang pera
+1211|Maaari mo itong palitan hanggang magsara ang botohan.
+1212|Mahalaga ang boses mo
+1213|Lumalaki ito kasabay ng katayuan mo, hanggang tatlong beses.
+1214|Mga mungkahi
+1215|Ang huling lima
+1216|Mapupunta ang pera sa
+1217|suporta
+1218|Bawiin
+1219|Sinuportahan
+1220|Wala pang mungkahi sa round na ito. Sinumang mamamayang may ranggong Resident ang puwedeng gumawa ng una.
+1221|Magmungkahi kung paano gagamitin ang pera
+1222|Para saan ang pera?
+1223|Ano ang babayaran ng pera, at ano ang makukuha ng mga mamamayan?
+1224|Sino ang tatanggap ng pera?
+1225|Isang negosyo ng bansang ito
+1226|Isang mamamayan
+1227|Hinihinging halaga (USDC)
+1228|Hanggang sa badyet ng round
+1229|Isang mungkahi bawat mamamayan kada round. Hindi maaaring tumanggap ng pera ang gobernador at ang konseho.
+1230|I-publish ang mungkahi
+1231|Para magmungkahi, kailangan mo ng ranggong Resident (20 puntos ng katayuan) at 14 na araw bilang mamamayan. Hanggang doon, maaari mong suportahan ang mga mungkahi.
+1232|Gobernador at konseho
+1233|Ang inihalal na gobernador ay humihirang ng hanggang apat na tagapayo. Magkasama nilang itinatakda ang mga halaga sa hakbang 3; walang sinuman sa kanila ang puwedeng tumanggap ng pera mula sa round o bumoto rito.
+1234|tingnan ang profile
+1235|Wala pang gobernador: itinatakda ang mga halaga ayon sa proporsyon ng suporta.
+1236|tagapayo
+1237|Walang hinirang na tagapayo.
+1238|Humirang ng tagapayo
+1239|Laban sa mga pekeng account
+1240|Ang bawat boses ay may timbang ayon sa katayuan ng mamamayan, mula 1 hanggang 3 beses. Ang bagong account na walang natapos na order, boto o tungkulin sa hurado ay may timbang na 0.
+1241|Nabibilang ang mga account mula sa ika-14 na araw nila.
+1242|Ang ilang account na nagrehistro mula sa iisang network ay binibilang bilang isa.
+1243|Ang sinumang tatanggap ng pera ay hindi makakasuporta o makakaboto rito, gayundin ang mga account mula sa network nila.
+1244|Hindi maaaring tumanggap ng pera ang gobernador at ang konseho mula sa mga round na pinagpapasyahan nila.
+1245|Bawat bayad ay pampublikong tala sa ledger, kasama ang pangalan ng tumanggap.
+1246|Ano ang ibig sabihin ng bawat layunin
+1247|Saan napunta ang pera
+1248|Mga nakaraang round
+1249|Mga pinakabagong galaw ng account ng kabang-yaman
+1250|Bagong hurno para sa panaderya ng nayon
+1251|Numero ng mamamayan o pampublikong address, halimbawa EA00000012
+1252|Numero ng mamamayan o pampublikong address
+1253|Mga grant para sa negosyo
+1254|Perang pang-umpisa o pampalago ng negosyo ng isang mamamayan: kagamitan, paninda, talyer, website.
+1255|Tulong para sa mga baguhan
+1256|Unang tulak para sa mga mamamayang kararating pa lang: ang una nilang kagamitan o ang una nilang listing.
+1257|Isang trabahong ginagawa para sa lahat sa isang bayan o nayon, binabayaran sa mamamayang gumagawa nito: paglilinis, pagkukumpuni, pagtatanim.
+1258|Pagsasanay at mga kurso
+1259|Isang kurso, aralin o sertipiko para sa mga mamamayang gustong matuto ng hanapbuhay.
+1260|Pag-aanunsyo na nagdadala ng mga mamimili sa mga nagbebenta ng bansa.
+1261|Mga paligsahan at premyo
+1262|Isang paligsahang may mga premyo: pinakamahusay na tindahan, pinakamahusay na litrato, pinakamahusay na review ng buwan.
+1263|Komunidad at kultura
+1264|Mga kaganapan, grupo, lokal na pahayagan at iba pang nagbubuklod sa mga mamamayan.
+1265|Sinumang mamamayan ay maaaring magmungkahi kung paano gagamitin ang pera at kung sino ang tatanggap. Sinusuportahan ng mga mamamayan ang mga mungkahing gusto nila.
+1266|Huling lima
+1267|Uusad ang limang mungkahing pinakamarami ang suporta.
+1268|Mga halaga
+1269|Itinatakda ng gobernador at ng konseho kung magkano ang matatanggap ng bawat isa sa lima.
+1270|Boto ng mga mamamayan
+1271|Bumoboto ang bawat mamamayan sa paghahati. Hindi bababa sa 51% ng mga botong may timbang ang magpapasya.
+1272|Bayad
+1273|Mula sa kabang-yaman, napupunta ang pera sa bawat taong nakapangalan, sa pampublikong ledger.
+1274|Ang gobernador lang ang humihirang ng konseho.
+1275|Ang gobernador na ang namumuno sa konseho.
+1276|Hanggang apat na tagapayo lang ang konseho.
+1277|Ang tagapayo ay dapat mamamayan ng bansang ito na may katayuan.
+1278|Hindi maaaring magrehistro ang tagapayo mula sa sariling network ng gobernador.
+1279|Ang gobernador o ang tagapayo lang ang makakagawa nito.
+1280|Sarado na ang mga mungkahi para sa round na ito. Magbubukas ang susunod na round pagkatapos ng botohan.
+1281|Para magmungkahi, kailangan mo ng ranggong Resident (20 puntos ng katayuan) at 14 na araw bilang mamamayan.
+1282|Piliin kung para saan ang pera.
+1283|Lagyan ng pamagat ang mungkahi at ipaliwanag sa ilang pangungusap kung ano ang babayaran ng pera at ano ang makukuha ng mga mamamayan.
+1284|May mungkahi ka na sa round na ito.
+1285|Walang ganoong pahina ng negosyo.
+1286|Dapat mapunta ang pera sa isang mamamayan o negosyo ng bansang ito.
+1287|Hindi maaaring tumanggap ng pera ang gobernador at ang konseho mula sa round na pinagpapasyahan nila.
+1288|Sarado na ang suporta para sa mungkahing ito.
+1289|Hindi mo maaaring suportahan ang mungkahing nagbabayad sa iyo o sa sarili mong network.
+1290|Ang may-akda lang ang makakabawi, at habang bukas lang ang mga mungkahi.
+1291|Sa hakbang 3 lang ng round itinatakda ang mga halaga.
+1292|Ang gobernador lang ang nagtatakda ng mga halaga.
+1293|Maglagay ng halaga sa kahit isang mungkahi.
+1294|Wala pang paghahating malalagdaan.
+1295|Ang mga miyembro lang ng konseho ang lumalagda sa paghahati.
+1296|Wala pang paghahating iboboto ngayon.
+1297|Itinatakda ng gobernador at ng konseho ang mga halaga; ang boto ay para sa ibang mga mamamayan.
+1298|Tatanggap ka ng pera mula sa paghahating ito, kaya hindi ka makakaboto rito.
+1299|Mga mamamayan lang ng bansang ito ang makakalahok.
+1300|Hindi nakakalahok ang account na ito.
+1301|Mahalaga ang boses mo mula sa ika-14 na araw mo bilang mamamayan.
+1302|Mahalaga ang boses mo kapag may katayuan ka na: isang natapos na order, boto o tungkulin sa hurado.
+1303|Nailathala ang mungkahi. Maaari itong suportahan ng mga mamamayan hanggang matapos ang mga araw ng mungkahi.
+1304|Binawi ang suporta.
+1305|Na-save at nilagdaan ang mga halaga. Mapupunta ang mga ito sa boto ng mga mamamayan kapag pumirma ang karamihan ng konseho.
+1306|Nilagdaan mo ang paghahati.
+1307|Naitala ang boto mo. Maaari mo itong palitan hanggang magsara ang botohan.
+1308|Nahirang ang tagapayo.
+1309|Naalis sa konseho.
+1310|Ang mga mamamayan. Sinumang mamamayan ay maaaring magmungkahi ng gamit, uusad ang limang pinakamarami ang suporta, itatakda ng gobernador at ng konseho niya ang mga halaga, at lahat ng mamamayan ay boboto sa paghahati.
+1311|Magmungkahi ng gamit (grant sa negosyo, pampublikong proyekto, pagsasanay at iba pa), suportahan ang mga mungkahi, bumoto sa paghahati, at suriin ang bawat bayad.
+1312|Pitong layunin, mula sa mga grant para sa negosyo hanggang komunidad at kultura. Hindi maaaring tumanggap ng pera ang gobernador at ang konseho, at may timbang ayon sa katayuan ang mga boto kaya walang halaga ang mga pekeng account.
+1313|Ang pampublikong pera ng bansa: kung saan ito galing, kung paano nagpapasya ang mga mamamayan na gastusin ito, at kung saan ito napunta.
+1314|Ang kailangan ng pansin mo ngayon, ang pera mo at ang bansa mo.
+1315|Kumusta
+1316|Kailangan ka
+1317|hanggang
+1318|Ang pera mo
+1319|Ang mga iniaalok mo
+1320|Mga bukas na order
+1321|Walang naghihintay sa iyo. Mag-alok ng bagay, o tingnan kung ano ang ibinebenta ng mga kapitbahay mo.
+1322|Mga orders na ihahatid
+1323|Mga paghahatid na kukumpirmahin
+1324|Mga kasong naghihintay ng hatol mo
+1325|Mga hindi pa nababasang mensahe
+1326|Bumoto sa paghahati ng kabang-yaman
+1327|Suportahan ang mungkahi sa kabang-yaman
+1328|Wala pang larawan. Mas mabenta ang mga listing na may larawan.
+1329|Hindi pa nagdagdag ng larawan ang nagbebenta.
+1330|Paano gumagana ang pagbebenta
+1331|Magpa-publish ka
+1332|Lalabas ang iniaalok mo sa pamilihang pipiliin mo, sa bansa mo at sa pahina ng negosyo mo.
+1333|Nagbabayad ang mamimili sa garantiyang account
+1334|Ligtas na hawak ang pera hanggang maihatid ang trabaho o mga paninda. Walang makakagastos nito sa pagitan.
+1335|Maghahatid ka
+1336|Markahang naihatid ang order. Para sa malalaking trabaho, hatiin ang presyo sa mga yugto; binabayaran ang bawat yugto kapag tapos na ito.
+1337|Mababayaran ka
+1338|Kapag nagkumpirma ang mamimili, o awtomatiko pagkatapos ng 7 araw na walang reklamo.
+1339|Mga bayarin, ayon sa pamilihan
+1340|Ang bansa mo ay kumukuha rin ng maliit na buwis sa bawat natapos na benta, na itinatakda ng inihalal na gobernador. Napupunta ito sa kabang-yaman.
+1341|Home page
+1342|Sandaling nasa maintenance ang Econarca. Maaari kang maglibot; naka-pause ang mga pagbabago.
+1343|Bayan
+1344|Plaza
+1345|Lumang disenyo
+1346|Ipinapadala.
+1347|Ang bayan ng
+1348|Pindutin ang gusali para pumasok.
+1349|Sa plaza ng bayan
+1350|Mga lugar sa bayan
+1351|Piliin ang bansa mo
+1352|Maghanap ng bansa
+1353|Mapa ng mundo. I-drag para gumalaw, mag-scroll o mag-pinch para mag-zoom, pindutin ang bansa.
+1354|Nilo-load ang mapa
+1355|I-zoom in
+1356|I-zoom out
+1357|Buong mundo
+1358|Lahat ng bansa bilang listahan
+1359|Ano ang bago sa trabaho mo o sa bayan mo?
+1360|Larawan
+1361|Mag-post bilang
+1362|para mag-post, mag-like at mag-comment.
+1363|mga komento
+1364|Tahimik ang plaza. Ikaw ang maging unang mag-post.
+1365|Mas lumang mga post
+1366|Sa paligid ng bayan
+1367|I-anunsyo rin ito sa plaza ng bayan
+1368|Ilang salita para sa plaza (opsyonal)
+1369|Munisipyo
+1370|Maghalal ng gobernador, tingnan ang konseho sa trabaho at ang mga buwis na itinakda nila.
+1371|Ang pera ng bansa: ang pumasok, at ang ipinasya ng mga mamamayang paggastusan nito.
+1372|Hukuman
+1373|Tatlong mamamayang pinili sa palabunutan ang nag-aayos ng hindi pagkakasundo ng mamimili at nagbebenta.
+1374|Limang puwesto: online na trabaho, trabaho sa address mo, mga tindahan, mga gamit na, lokal na pagkain.
+1375|Bulwagan ng mga negosyo
+1376|Bawat negosyo at propesyonal ng bansa, ayon sa hanapbuhay at bayan.
+1377|Plaza ng bayan
+1378|Ang ipino-post ngayon ng mga mamamayan at negosyo. Magsabi ng bagay, mag-like, mag-comment.
+1379|Ang mga order mo: maghatid, magkumpirma, mag-release ng yugto, magbukas ng hindi pagkakasundo.
+1380|Bangko
+1381|Ang wallet mo: balanse, bawat bayad, libreng test na pera sa pilot.
+1382|Mga abiso, trabaho at kaganapan, kasama ng opisyal na gaseta.
+1383|Mga clubhouse
+1384|Mga grupo sa paligid ng isang hanapbuhay, libangan o lugar.
+1385|Daungan
+1386|Kalakalan sa ibang mga bansa at ang buwis na sinisingil ng bawat isa.
+1387|Obserbatoryo
+1388|Ang mga bilang ng buong ekonomiya, binibilang mula sa ledger.
+1389|Hindi makakapag-post ang account na ito.
+1390|Bakanteng upuan
+1391|Ang gobernador ay pumipili ng hanggang apat na tagapayo mula sa mga mamamayang may mabuting katayuan. Magkasama nilang itinatakda kung magkano ang matatanggap ng bawat gamit ng badyet; pagkatapos ay bumoboto ang mga mamamayan.
+1392|Halalan ng konseho
+1393|Apat na upuan. Bawat mamamayan ay may isang boto sa konseho; ang apat na may pinakamaraming boto ang mahahalal.
+1394|Tumakbo sa konseho
+1395|Para kanino ka magsasalita sa konseho?
+1396|Maaari kang tumakbo sa isang puwesto lang sa bawat halalan. Ang pagtakbo sa konseho ay mag-aalis sa iyo sa listahan ng gobernador.
+1397|Miyembro ng konseho
+1398|Inihahalal ng mga mamamayan ang apat na miyembro ng konseho, isang boto bawat isa, kaya ang konseho ay nagsasalita para sa higit pa sa karamihan. Kasama ang gobernador, itinatakda nila kung magkano ang matatanggap ng bawat gamit ng badyet; pagkatapos ay bumoboto ang mga mamamayan.
+1399|Inihahalal ng mga mamamayan ang gobernador at ang apat na miyembro ng konseho bawat buwan. Magkasama nilang itinatakda ang mga halaga sa hakbang 3; walang sinuman sa kanila ang puwedeng tumanggap ng pera mula sa round o bumoto rito.
+1400|Bumaba sa puwesto
+1401|Wala pang nahalal na konseho. Pupunuin ng susunod na halalan ang mga upuan.
+1402|Tumatakbo ka sa konseho.
+1403|Bumaba ka na sa konseho.
+1404|Ang mga miyembro ng konseho ay inihahalal ng mga mamamayan. Ang miyembro lang ang puwedeng bumaba sa puwesto.
+1405|Ibang bansa
+1406|Nagpo-post ka sa plaza ng ibang bansa. Maaari mo itong gawin tatlong beses kada araw.
+1407|Maging magalang at manatili sa paksa. Awtomatikong pinipigilan ang mga bastos na salita, paulit-ulit na post at pagbaha ng link.
+1408|na-edit
+1409|Mga opsyon
+1410|Mga reaksyon
+1411|Ibahagi
+1412|Nakopya ang link.
+1413|Nandito ka
+1414|Nakaraang larawan
+1415|Susunod na larawan
+1416|Buong screen
+1417|buwan
+1418|Pilot: test USDC ang presyo. Walang totoong pera ang nagpapalitan dito; kung magkikita kayo nang personal, puwede rin kayong magkasundo na magbayad sa lokal na pera.
+1419|kumpanya:
+1420|mga detalye
+1421|Ibahagi sa isa sa mga grupo mo
+1422|Grupo
+1423|Ilang salita (opsyonal)
+1424|Ibahagi sa grupo
+1425|Higit pa mula sa nagbebentang ito
+1426|Kopyahin ang link
+1427|Kung saan ginagawa ang trabaho o kung saan makikita ang gamit. Naghahanap ang mga mamimili ayon sa lungsod.
+1428|Magsulat ng kasing-dami ng kailangan mo. Ang walang laman na linya ay nagsisimula ng bagong talata; ang linyang nagsisimula sa - ay nagiging item sa listahan.
+1429|Mga larawan (hanggang 12)
+1430|May mga salitang hindi tinanggap. Nasa kahon ang mas mahinahong bersyon: suriin ito at mag-post ulit.
+1431|Masyadong maraming link sa isang post. Hanggang tatlo lang.
+1432|Pakiusap huwag isulat ang lahat sa malalaking titik.
+1433|Pakiusap huwag ulit-ulitin ang parehong character o salita.
+1434|Nai-post mo na ang tekstong ito. Baguhin ito o mag-post ng bago.
+1435|Maaari kang mag-post sa plaza ng ibang bansa tatlong beses kada araw.
+1436|Ang may-akda lang ang makakabago ng post na ito.
+1437|Naisulat mo na ang komentong ito rito.
+1438|Masyadong maraming komento sa maikling panahon. Maghintay sandali at subukan ulit.
+1439|Ang may-akda lang ang makakabago ng komentong ito.
+1440|Nai-post mo na ang tekstong ito sa grupong ito.
+1441|Naibahagi na ang alok na ito sa grupong ito sa nakaraang pitong araw.
+1442|Maglagay ng wastong halaga
+1443|Ang halaga ay dapat nasa pagitan ng 0.01 at 1,000,000
+1444|Maglagay ng wastong email address
+1445|Maglagay ng pangalang ipapakita
+1446|Walang hindi pagkakasundo sa order na ito.
+1447|Sarado muna ang test USDC desk.
+1448|Nakuha na ang test USDC para sa account na ito
+1449|Hindi mabubura sa website ang admin account.
+1450|Hindi nakita ang listing
+1451|Hindi mo mabibili ang sarili mong listing
+1452|Hindi maaaring markahang naihatid ang order na ito
+1453|Hindi makukumpirma ang order na ito
+1454|Hindi mare-refund ang order na ito
+1455|Ang order lang na hindi pa naihahatid ang puwedeng kanselahin.
+1456|Sabihin kung ano ang nangyari, sa isa o dalawang pangungusap.
+1457|Hindi maaaring pagtalunan ang order na ito.
+1458|Pumili ng pamilihan
+1459|Maglagay ng pamagat
+1460|Ilagay ang lungsod, bayan o nayon kung saan ito iniaalok.
+1461|May mga salita sa pamagat o paglalarawan na hindi tinanggap. Pakisulat ulit.
+1462|Hindi na available ang alok na ito.
+1463|Ilagay ang numero ng mamamayan ng taong irerekomenda mo.
+1464|Hindi kilalang aksyon.
+1465|Piliin muna ang CV file mo.
+1466|Walang nagamit na laman sa CV na ito. Punan ang mga field nang mano-mano, o subukan ang PDF na may totoong text.
+1467|Maling password. Walang nabago.
+1468|Isulat ang dahilan ng pagbabagong ito. Walang nabago.
+1469|Mukhang hindi iyan Google verification code.
+1470|Mga bahay at apartment
+1471|Mga kotse at sasakyan
+1472|Mga apartment, bahay, lupa at opisina, ibinebenta o inuupahan, mula sa mga may-ari at ahensya.
+1473|Mga kotse, motorsiklo, van at piyesa, mula sa mga may-ari at dealer.
+1474|Software at mga app
+1475|Mga lisensya ng software
+1476|Mga apartment
+1477|Mga bahay
+1478|Lupa
+1479|Mga opisina at tindahan
+1480|Mga kuwarto
+1481|Mga bahay-bakasyunan
+1482|Mga kotse
+1483|Mga motorsiklo
+1484|Mga van at trak
+1485|Mga makinarya sa bukid
+1486|Mga piyesa at accessory
+1487|Mga bangka
+1488|Ibinebenta o inuupahan
+1489|Lawak (m²)
+1490|Palapag
+1491|Taon ng pagkakatayo
+1492|Heating
+1493|Brand
+1494|Modelo
+1495|Kilometro
+1496|Gasolina
+1497|Gearbox
+1498|Ibinebenta
+1499|Inuupahan, kada buwan
+1500|Gasolina
+1501|Diesel
+1502|Hybrid
+1503|Electric
+1504|LPG
+1505|Manual
+1506|Automatic
+1507|Like
+1508|Love
+1509|Nakakatawa
+1510|Nakakagulat
+1511|Malungkot
+1512|Magaling
+1513|Sentro ng resolusyon
+1514|Nasaan ang kaso
+1515|Kawani
+1516|Susunod na hakbang sa
+1517|Kung hindi sasagot ang nagbebenta sa petsang iyon, awtomatikong ibabalik ang pera sa mamimili.
+1518|Kung walang mag-aapela sa petsang iyon, magkakabisa ang desisyon.
+1519|Kung hindi matapos ng mga tagasuri sa petsang iyon, ang kawani ng Econarca ang magpapasya.
+1520|Magbukas ng kaso
+1521|Sumulat muna sa nagbebenta: karamihan ng problema ay doon natatapos. Magbukas ng kaso kapag hindi nakatulong ang pag-uusap. Nananatili ang pera sa garantiyang account hanggang maayos ang kaso.
+1522|Anong uri ng problema?
+1523|Ano ang napagkasunduan
+1524|Ang alok, ang presyo, ang petsa, ang kasama.
+1525|Ano ang hiniling o binago pagkatapos
+1526|Ano ang nangyaring mali
+1527|Ebidensya: mga larawan ng paninda o ng trabaho, screenshot ng mga mensahe (hanggang 8)
+1528|Buksan ang kaso
+1529|Ang alok, tulad ng dati
+1530|Problema
+1531|Talaan ng kaso
+1532|Kawani ng Econarca
+1533|Ebidensya
+1534|Wala pang laman ang talaan.
+1535|Ang sagot mo
+1536|Halagang ibabalik (para lang sa bahagyang refund)
+1537|Ipaliwanag
+1538|Ebidensya (hanggang 8 larawan)
+1539|Ipadala ang sagot ko
+1540|Ang alok ng nagbebenta
+1541|Ibalik ang bahagi ng pera
+1542|Ayusin ang problema sa takdang petsa
+1543|Humingi ng desisyon
+1544|Posible pagkatapos sumagot ang nagbebenta, o pagkatapos ng tatlong araw.
+1545|Iapela ang desisyon
+1546|Kapag may bagong katotohanan lang. Susuriin ng kawani ng Econarca ang buong kaso.
+1547|Apela
+1548|Magdagdag ng ebidensya
+1549|Idagdag sa talaan ng kaso
+1550|Magpasya batay sa ebidensya at sa napagkasunduan. Nakatago sa iyo ang mga pangalan ng mamimili at nagbebenta.
+1551|Paano pinagpapasyahan ang mga kaso, at ang mga batas na nagpoprotekta sa iyo
+1552|Mga saradong kaso
+1553|Naayos sa pagitan ng dalawang panig
+1554|Mga kwalipikadong tagasuri
+1555|Paano nilulutas ang problema
+1556|Mag-usap muna
+1557|Sumulat sa kabilang panig mula sa order. Karamihan ng problema ay doon natatapos.
+1558|Magbukas ng kaso na may ebidensya
+1559|Sabihin ang napagkasunduan, ang hiniling pagkatapos at ang nangyaring mali; magdagdag ng mga larawan. Nananatili ang pera sa garantiyang account.
+1560|May tatlong araw ang nagbebenta
+1561|Refund, bahagyang refund, pag-aayos sa takdang petsa, o ang panig niya na may ebidensya. Ang walang sagot ay awtomatikong refund.
+1562|Nagpapasya ang mga kwalipikadong tagasuri
+1563|Kung hindi pa rin kayo magkasundo, tatlong tagasuring may mahaba at malinis na rekord ang magpapasya: refund, bayaran ang nagbebenta, o hatiin. Hindi sa palabunutan.
+1564|Iapela sa kawani
+1565|Sa loob ng dalawang araw, na may bagong katotohanan. Ang mga order na mataas ang halaga ay laging napupunta sa kawani ng Econarca.
+1566|Mga kaso mo
+1567|Maging tagasuri
+1568|Ang mga tagasuri ay mga mamamayang may mahaba at malinis na rekord. Pinipili sila sa bawat kaso batay sa karanasan sa parehong pamilihan at kung gaano kakaunti ang naging kaso nila kamakailan, hindi kailanman sa palabunutan, at hindi kailanman kung nakipagkalakalan sila sa alinmang panig.
+1569|Mamamayan nang hindi bababa sa 90 araw
+1570|Hindi bababa sa 10 natapos na order
+1571|Walang natalong kaso sa nakaraang taon
+1572|Nasa listahan ka ng mga tagasuri.
+1573|Umalis sa listahan
+1574|Gabay ng tagasuri
+1575|Magpasya lang batay sa napagkasunduan at sa ebidensya sa talaan.
+1576|Ang kakulangan ng patunay ng paghahatid ay laban sa nagbebenta; ang kakulangan ng ebidensya ng depekto ay laban sa mamimili.
+1577|Pumili ng hatian kapag bahagyang tama ang dalawang panig.
+1578|Huwag kailanman kontakin ang mga sangkot. Iulat ang anumang salungatan ng interes at huwag bumoto.
+1579|Nabasa ko ang gabay at susundin ko ito.
+1580|Sumali sa mga tagasuri
+1581|Hindi ka pa makakasuri ng mga kaso: tingnan kung ano ang kulang pa.
+1582|Pinag-uugnay ng Econarca ang mga mamimili at nagbebenta. Ang kontrata sa bawat order ay sa pagitan ng mamimili at ng nagbebenta; hindi partido ang Econarca at hindi ito mananagot sa mga paninda o sa trabaho. Ang ginagawa ng Econarca ay hawakan ang pera sa garantiyang account at magpatakbo ng patas at dokumentadong proseso para magpasya kung sino ang makakakuha nito.
+1583|Ang mga hakbang at ang mga takdang petsa
+1584|Nagbubukas ng kaso ang mamimili na may ebidensya. Itinatabi sa talaan ang alok tulad ng dati nang binayaran ang order.
+1585|May 3 araw ang nagbebenta para sumagot. Kung walang sagot, awtomatikong ire-refund ang mamimili.
+1586|Kung walang kasunduan, tatlong kwalipikadong tagasuri ang magpapasya sa loob ng 3 araw: refund, bayaran ang nagbebenta, o hatiin.
+1587|Magkakabisa ang desisyon pagkatapos ng 2 araw maliban kung mag-apela ang isang panig na may bagong katotohanan; pagkatapos ay ang kawani ng Econarca ang magpapasya.
+1588|Ang mga order na 500 USDC o higit pa, at ang mga kasong walang sapat na kwalipikadong tagasuri, ay pinagpapasyahan ng kawani ng Econarca.
+1589|Sino ang puwedeng magsuri
+1590|Isang mamamayan nang hindi bababa sa 90 araw, na may hindi bababa sa 10 natapos na order at walang natalong kaso sa nakaraang taon, na nakabasa ng gabay ng tagasuri. Hindi kailanman ang sinumang nakipagkalakalan sa alinmang panig o nagrehistro mula sa parehong network. Nakikita ng mga tagasuri ang kaso nang walang pangalan ng mga sangkot.
+1591|Mga batas na umiiral
+1592|EU Consumer Rights Directive 2011/83/EU: kapag bumili ka nang malayuan mula sa isang negosyo, karaniwang may 14 na araw ka para umatras.
+1593|EU Sale of Goods Directive (EU) 2019/771: ang mga paninda mula sa negosyo ay dapat tumugma sa kontrata, na may hindi bababa sa dalawang taong legal na garantiya.
+1594|EU Digital Services Act (EU) 2022/2065: dapat tukuyin ng mga pamilihan ang mga negosyanteng nagbebenta (Art. 30) at mag-alok ng sistema ng reklamo (Art. 20) at access sa sertipikadong pag-aayos ng hindi pagkakasundo sa labas ng korte para sa mga desisyon ng platform (Art. 21).
+1595|Ang mga bentahan ng dalawang pribadong tao ay karaniwang hindi saklaw ng batas ng mamimili; ang kasunduan nila at ang ebidensya ang magpapasya.
+1596|Umiiral din ang pambansang batas ng mamimili: sa Romania, ang ahensyang ANPC at ang Civil Code; sa bawat bansa, ang sarili nitong ahensya ng mamimili at mga hukuman.
+1597|Nagsara noong 20 Hulyo 2025 ang EU online dispute resolution platform. Para sa hindi pagkakasundo ng mamimili sa isang negosyanteng nagbebenta, maaari ka pa ring gumamit ng aprubadong alternatibong katawan sa pag-aayos ng hindi pagkakasundo sa bansa mo, o ang European Consumer Centre para sa nagbebenta sa ibang bansang EU.
+1598|Hindi inaalis ng desisyon sa Econarca ang karapatan mong pumunta sa korte o sa ahensya ng mamimili.
+1599|Sa panahon ng pilot, test USDC ang lahat ng pera. Susuriin ng isang abogado ang mga tuntuning ito bago i-enable ang totoong pera.
+1600|Buksan ang talaan ng kaso
+1601|Sumulat sa nagbebenta
+1602|May mali: magbukas ng kaso
+1603|Ano ang Econarca?
+1604|Ang Econarca ay isang pamilihan at bansa ng mga mamamayan: ang mga tao sa {country} ay nag-aalok ng mga serbisyo, trabaho sa isang address, paninda, bahay at kotse, at pinapatakbo ang sarili nilang kabang-yaman, munisipyo at sentro ng resolusyon.
+1605|Paano ako makakahanap ng trabaho o customer sa {country}?
+1606|Maging mamamayan, piliin ang hanapbuhay at lungsod mo, at i-publish ang iniaalok mo. Naghahanap ang mga mamimili ayon sa pamilihan, hanapbuhay at lungsod; tinutulungan sila ng pahina ng negosyo at CV mo na piliin ka.
+1607|Paano protektado ang pera ko?
+1608|Nagbabayad ang mamimili sa garantiyang account. Umaabot ang pera sa nagbebenta kapag nagkumpirma ang mamimili, pagkatapos ng takdang oras ng pag-release, o pagkatapos ng desisyon ng sentro ng resolusyon.
+1609|Magkano ang gastos?
+1610|Libre ang mag-publish. Maliit na komisyon lang ang kinukuha sa mga natapos na benta, at ang buwis ng bansa, na itinatakda ng inihalal nitong gobernador, ay napupunta sa kabang-yaman nito. Pampubliko ang lahat ng rate sa pahina ng transparency.
+1611|Totoong pera ba ito?
+1612|Hindi pa: test USDC ang gamit ng pilot. Bubuksan ang totoong USDC kapag may sapat nang mamamayan ang Econarca para magkaroon ito ng saysay. Kung magkikita kayo nang personal, puwede rin kayong magkasundo na magbayad sa lokal na pera sa labas ng platform.
+1613|Sino ang namamahala sa {country} sa Econarca?
+1614|Ang mga mamamayan nito: bawat buwan ay naghahalal sila ng gobernador at apat na miyembro ng konseho, at bumoboto sila kung paano gagastusin ang kabang-yaman.
+1615|Mga tanong tungkol sa Econarca sa {country}
+1616|Totoong USDC: hindi pa
+1617|Ngayon, test USDC ang bawat balanse sa Econarca: wala itong halaga at hindi maaaring i-withdraw. Magagamit mo pa rin ito sa pag-publish, pagbili, pagbebenta at sa bawat serbisyo. Kung makikilala mo nang personal ang isang mamimili o nagbebenta, puwede kayong magkasundo na magbayad sa lokal na pera sa labas ng platform; hindi hinahawakan ng Econarca ang perang iyon.
+1618|Bubuksan ang totoong USDC kapag may sapat nang mamamayan ang Econarca para magkaroon ito ng saysay. Pagkatapos ay makakatanggap ka ng mga payout sa sarili mong mga wallet. Maaari mo nang itabi rito ang mga USDC address mo, ilan man ang gusto mo, at alisin ang mga ito anumang oras. Hindi kailanman hihingin ng Econarca ang mga private key o recovery word mo.
+1619|Magdagdag ng USDC address
+1620|Network
+1621|Address
+1622|Pangalan (opsyonal)
+1623|Halimbawa: wallet ng telepono ko
+1624|I-save ang address
+1625|Legal na datos
+1626|Ang mga kumpanya at rehistradong sole trader ay maaaring magpakita ng opisyal nilang datos. Agad itong sinusuri sa pampublikong rehistro: ANAF sa Romania, VIES para sa mga VAT number ng EU.
+1627|Kinumpirma ng
+1628|sa
+1629|Legal na pangalan
+1630|Numero ng kumpanya (CUI, numero ng rehistrasyon)
+1631|VAT number
+1632|I-save at suriin
+1633|Beripikadong kumpanya
+1634|Numero ng kumpanya
+1635|VAT
+1636|hindi sinuri
+1637|Nagbukas ng kaso
+1638|Nagdagdag ng ebidensya
+1639|Nagbalik ng pera
+1640|Nag-alok ng bahagyang refund
+1641|Nag-alok na ayusin ito
+1642|Sumagot at hindi sumang-ayon
+1643|Tinanggap ang alok
+1644|Tinanggihan ang alok
+1645|Humingi ng desisyon
+1646|Napili ang mga tagasuri
+1647|Ipinadala sa kawani ng Econarca
+1648|Nagpasya ang mga tagasuri
+1649|Nag-apela
+1650|Nagpasya ang kawani
+1651|Awtomatikong desisyon
+1652|Sarado ang kaso
+1653|Nabuksan ang kaso
+1654|Nag-uusap ang mamimili at nagbebenta
+1655|Nagpapasya ang mga tagasuri
+1656|Panahon para mag-apela
+1657|Sarado
+1658|Ibalik ang lahat ng pera
+1659|Hindi ako sang-ayon: narito ang panig ko
+1660|Nagpapasya ang kawani ng Econarca
+1661|Sarado na ang kasong ito.
+1662|Ang mamimili at nagbebenta lang ang makakadagdag sa talaan ng kaso.
+1663|Ang nagbebenta lang ang makakasagot sa kasong ito.
+1664|Nasa mga tagasuri na ang kaso.
+1665|Mag-alok ng bahagi ng presyo: higit sa wala at mas kaunti sa buo.
+1666|Sabihin kung ano ang aayusin mo at kailan.
+1667|Ipaliwanag ang panig mo sa isa o dalawang pangungusap.
+1668|Ang mamimili lang ang makakasagot sa alok ng nagbebenta.
+1669|Walang alok na naghihintay ng sagot.
+1670|Basahin muna ang gabay ng tagasuri at lagyan ng tsek ang kahon.
+1671|Ang mamimili at nagbebenta lang ang makakahingi ng desisyon.
+1672|May tatlong araw ang nagbebenta para sumagot bago makahingi ng desisyon.
+1673|Pumili ng isa sa mga desisyon.
+1674|Ibigay ang dahilan mo sa isa o dalawang pangungusap.
+1675|Hindi naghihintay ng mga tagasuri ang kasong ito.
+1676|Hindi ka tagasuri ng kasong ito, o bumoto ka na.
+1677|Ang mamimili at nagbebenta lang ang makakapag-apela.
+1678|Walang desisyong maiaapela.
+1679|Kailangan ng bagong katotohanan ang apela: ipaliwanag ito sa ilang pangungusap.
+1680|Walang kumpanyang may ganitong CUI sa rehistro ng ANAF.
+1681|Hindi aktibong nagbabayad ng buwis sa rehistro ng ANAF.
+1682|Hindi sumasagot ngayon ang VAT register ng bansang ito. Subukan ulit mamaya.
+1683|Hindi maabot ang rehistro. Subukan ulit mamaya.
+1684|Wala pang nakakonektang libreng pampublikong rehistro para sa bansang ito. Ipinapakita ang mga numero ayon sa inilagay mo.
+1685|I-set up muna ang pahina ng negosyo mo.
+1686|Ilagay ang numero ng kumpanya o ang VAT number.
+1687|Piliin ang network ng address.
+1688|Mukhang hindi ito address sa network na iyon. Kopyahin ulit mula sa wallet app mo.
+1689|Hanggang sampung address lang. Mag-alis muna ng isa.
+1690|Nasa listahan mo na ang address na ito.
+1691|Wala sa listahan mo ang address na ito.
+1692|Na-post sa plaza ng bayan.
+1693|Naibahagi sa grupo.
+1694|Hindi naihatid
+1695|Hindi tulad ng inilarawan
+1696|Hindi tapos ang trabaho
+1697|Mahinang kalidad
+1698|Iba pa
+1699|Hatiin sa kalahati ang pera
+1700|Ang inalok ng nagbebenta, tulad ng dati nang nagbukas ang kaso (maaaring magbago ang listing sa hinaharap).
+1701|Pitong pamilihan: online na trabaho, trabaho sa address mo, mga tindahan, mga gamit na, lokal na pagkain, mga bahay at kotse.
+1702|Tagasuri
+1703|Ang mga hindi pagkakasundo ng mamimili at nagbebenta ay inaayos muna sa pag-uusap, pagkatapos ng tatlong kwalipikadong tagasuring may mahaba at malinis na rekord. Hindi kailanman sa palabunutan.
+1704|Kung may mali, magbukas ng kaso. Maaaring i-refund ka ng nagbebenta, o magpapasya ang tatlong kwalipikadong tagasuri.
+1705|Tatlong kwalipikadong tagasuring may mahaba at malinis na rekord para sa bawat kaso. Hindi sa palabunutan, hindi ang operator, hindi ang gobernador.
+1706|Nananatili sa garantiyang account ang pinagtatalunang bayad hanggang magpasya sa kaso. Wala pang bayad ang mga tagasuri.
+1707|Ang mga kwalipikadong tagasuri ang nag-aayos ng hindi pagkakasundo ng mamimili at nagbebenta, batay sa ebidensya.
+1708|Nakalimutan ang password?
+1709|Tingnan ang iyong email.
+1710|Kung may account na gumagamit ng address na ito, nagpadala kami ng link para pumili ng bagong password. Gumagana ito sa loob ng isang oras.
+1711|Kung hindi pa ito dumarating sa loob ng ilang minuto, tingnan ang iyong spam folder.
+1712|Ilagay ang email ng iyong account. Padadalhan ka namin ng link para pumili ng bagong password.
+1713|Ipadala ang link
+1714|Pumili ng bagong password
+1715|Nag-expire na o nagamit na ang link na ito. Humingi ng bago.
+1716|Magpadala ng bagong link
+1717|Mala-log out ang iba pang device na naka-sign in sa account na ito.
+1718|I-save ang bagong password
+1719|Code ng authenticator
+1720|6-digit na code mula sa iyong authenticator app
+1721|Ang limang maling code ay magla-lock sa hakbang na ito nang 15 minuto. Nawala ang telepono? Sumulat sa support@econarca.com.
+1722|Makipag-ugnayan at mag-ulat ng bug
+1723|Salamat. Natanggap na namin ang iyong mensahe.
+1724|Numero
+1725|Binabasa namin ang bawat ulat. Kung kailangan namin ng higit pang detalye, sasagot kami sa iyong email; tingnan din ang spam folder.
+1726|May nakitang hindi gumagana, o mukhang mali? Sabihin sa amin ang ginawa mo at ang nangyari. Malaking tulong ang mga screenshot.
+1727|Tungkol saan ito?
+1728|May hindi gumagana (bug)
+1729|Isang tanong
+1730|Isang ideya
+1731|Iyong email
+1732|Pahinang pinangyarihan (opsyonal)
+1733|Ano ang nangyari?
+1734|Mga screenshot o larawan (hanggang 4)
+1735|Ang aming team lang ang makakakita nito. Itago ang mga password at pribadong detalye bago ipadala.
+1736|kumpirmado
+1737|Kumpirmahin ang iyong email: nagpadala kami ng link sa
+1738|Kung hindi pa ito dumarating, tingnan ang spam folder.
+1739|Ipadala ulit
+1740|Code ng authenticator (opsyonal)
+1741|Naka-on
+1742|Hihingi ang pag-sign in ng 6-digit na code mula sa iyong authenticator app pagkatapos ng password.
+1743|I-off ang authenticator
+1744|Kasalukuyang 6-digit na code
+1745|I-off
+1746|Pinapanatiling ligtas ng pangalawang hakbang ang iyong account kahit malaman ng iba ang iyong password. Idagdag ang key na ito sa isang authenticator app (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), tapos kumpirmahin gamit ang code.
+1747|Key
+1748|Buksan sa authenticator app sa teleponong ito
+1749|6-digit na code na ipinapakita ng app
+1750|Magtabi ng kopya ng key sa ligtas na lugar. Kung mawala ang telepono mo, sumulat sa support@econarca.com at ire-reset namin ito matapos tiyaking ikaw iyon.
+1751|I-on
+1752|Mag-ulat ng bug
+1753|Nakapagpadala na kami ng tatlong email ngayong oras. Maghintay sandali, at tingnan ang spam folder.
+1754|Kumpirmahin muna ang iyong email. Nagpadala kami ng link; kung hindi pa ito dumarating, tingnan ang spam folder o ipadala ulit mula sa iyong profile.
+1755|Masyadong maraming pagsubok. Maghintay ng isang oras at subukan ulit.
+1756|Naka-on na ang authenticator.
+1757|Naka-off na ang authenticator.
+1758|Ilarawan sa ilang salita ang nangyari.
+1759|Marami ka nang naipadalang ulat ngayong araw. Salamat; babasahin namin ang mga ito bago tumanggap ng iba pa.
+1760|Mag-sign in ulit: nag-expire ang hakbang ng code pagkatapos ng 10 minuto.
+1761|Kumpirmado na ang iyong email. Salamat.
+1762|Ipinadala naming muli ang email. Kung hindi pa ito dumarating sa loob ng ilang minuto, tingnan ang spam folder.
+1763|Na-save na ang iyong bagong password. Mag-sign in gamit ito.
+1764|Naka-on na ang authenticator. Hihingi na ng code ang pag-sign in mula ngayon.
+1765|Naka-off na ang authenticator.
+1766|Sumulat sa Econarca, o mag-ulat ng bug na may screenshot.
+1767|Nagpadala kami ng email para kumpirmahin ang iyong address. Kung hindi pa ito dumarating sa loob ng ilang minuto, tingnan ang spam folder.
+1768|Kumpirmahin ang iyong email para sa Econarca
+1769|I-reset ang iyong password sa Econarca
+1770|Sumulat sa amin, o mag-ulat ng bug na may screenshot para maayos namin ito.
+1771|Kumusta {name},
+1772|Kumpirmahin ang iyong email address para sa Econarca sa pagbukas ng link na ito:
+1773|Gumagana ang link sa loob ng 48 oras. Kung hindi ikaw ang gumawa ng account, huwag pansinin ang email na ito.
+1774|May humiling na i-reset ang password ng iyong Econarca account. Para pumili ng bagong password, buksan ang link na ito:
+1775|Gumagana ang link sa loob ng isang oras at isang beses lang magagamit. Kung hindi ikaw iyon, huwag pansinin ang email na ito; hindi magbabago ang iyong password.
+1776|{country} sa Econarca: mga serbisyo, trabaho on-site, tindahan, gamit na at lokal na pagkain mula sa mga mamamayan nito.
+1777|{country} sa Econarca: bayang itinatayo mo sa pamamagitan ng pagtatrabaho.
+1778|{country}: ang mga ipinopost ng mga mamamayan at negosyo sa Econarca.
+1779|{country}: mga serbisyo, trabaho at paninda na iniaalok sa Econarca.
+1780|{city}, {country}: mga mamamayan, negosyo at listahan sa Econarca.
+1781|{country}: ang pampublikong pera sa Econarca, saan galing, paano nagpapasya ang mga mamamayan sa paggastos at saan napunta.
+1782|Paano nilulutas ng Econarca ang mga problema ng mamimili at nagbebenta, at ang mga batas na nagpoprotekta sa dalawa.
+1784|online na pamilihan, serbisyo, freelance na trabaho, lokal na trabaho, bilihan, segunda mano, lokal na pagkain, mga tindahan, economy game, mamamayan, halalan
+1785|{country}: mga serbisyo, trabaho at paninda
+1786|Handa na ang pahina ng negosyo mo. Idagdag ang iniaalok mo: lalabas dito ang bawat listing at mahahanap ito sa Google.
+1787|Kumpanya na ngayon ang pahina ng negosyo mo. Imbitahan ang mga katrabaho mo.
+1788|Sarado na ang kumpanya. Mananatili ang pahina ng negosyo mo.
+1789|Ipakita rin sa pamilihan, hindi lang sa aking pahina ng negosyo
+1790|Alinman ang piliin, nasa pahina ng negosyo mo ito at mahahanap sa Google.
+1791|Nailathala ito sa pahina ng negosyo mo
+1792|Koponan
+1793|Wala pang iniaalok. Idagdag ang una mong produkto o serbisyo: lalabas ito dito at mahahanap sa Google.
+1794|Kasama ang iba sa ilalim ng pangalang ito? Gawing kumpanya ang pahinang ito at imbitahan sila. Bayad pa rin ang bawat tao para sa sarili niyang mga listing.
+1795|Gawing kumpanya
+1796|Ang kumpanya ay ang pahina ng negosyo mo na may koponan. Hindi mo ito kailangan para magbenta: sapat na ang pahina ng negosyo mo. Gawin itong kumpanya kapag kasama mo ang iba sa ilalim ng iisang pangalan.
+1797|Kasabay nitong nagagawa ang pahina ng negosyo nito.
+1798|Ang pahina mo para sa ibinebenta o iniaalok mo, na mahahanap sa Google. Magdagdag ng koponan para gawin itong kumpanya.
+1799|sa pahina lang ng negosyo mo
+1800|I-block
+1801|I-unblock
+1802|Mga naka-block na mamamayan
+1803|Binura ang mensahe
+1804|Na-block mo ang mamamayang ito. Hindi ka niya masusulatan.
+1805|Walang naka-block.
+1806|Na-block. Hindi ka na niya masusulatan.
+1807|Na-unblock.
+1808|Ang nagpadala lang ang makakapagbago ng mensahe.
+1809|Binura na ang mensaheng ito.
+1810|Nahalal si {name} bilang gobernador.
+1811|Nagsara ang halalan nang walang boto. Mananatili ang tungkulin gaya ng dati.
+1812|Walang kandidato sa konseho ang nakakuha ng boto. Mananatili ang konseho gaya ng dati.
+1813|Nahalal sa konseho: {names}.
+1814|Tumatakbo si {name} bilang gobernador.
+1815|Tumatakbo si {name} sa konseho.
+1816|Tinanggap ni {name} ang isang panukala at tumatakbo bilang gobernador.
+1817|Itinakda ang buwis sa pag-aangkat sa {duty}% para sa mga kalakal mula sa ibang bansa. Para sa mga bagong order lamang.
+1818|Itinakda ang buwis sa {services}% sa serbisyo at {goods}% sa kalakal. Para sa mga bagong order lamang.
+1819|Itinakda ng operator ang buwis sa {services}% sa serbisyo at {goods}% sa kalakal. Para sa mga bagong order lamang.
+1820|Nahalal si {name} bilang alkalde ng {city}.
+1821|Tumatakbo si {name} bilang alkalde ng {city}.
+1822|Isinara ang kaso {case}: ibinalik ang pera sa mamimili.
+1823|Isinara ang kaso {case}: nabayaran ang nagbebenta.
+1824|Isinara ang kaso {case}: hinati ang pera sa mamimili at nagbebenta.
+1825|Nahalal si {name} bilang gobernador (demo na pamahalaan).
+1826|Umalis si {name} sa konseho.
+1827|Bagong panukala sa budget round {round}: "{title}", {amount} USDC para kay {name}.
+1828|Budget round {round}: awtomatikong itinakda ayon sa suporta ang hatian ng {amount} USDC. Boboto ang mga mamamayan nang {days} araw.
+1829|Budget round {round}: itinakda ng gobernador at ng konseho ang hatian ng {amount} USDC. Boboto ang mga mamamayan nang {days} araw.
+1830|Nagsara ang budget round {round} nang walang pasya: walang panukalang nakakuha ng suporta. May bagong round na bukas.
+1831|Budget round {round}: {count} panukala ang tutuloy. Itatakda ng gobernador at ng konseho ang halaga sa loob ng {amount} USDC.
+1832|Nawalan ng bisa ang budget round {round}: wala pang {min} mamamayan ang bumoto. Mananatili ang pera sa kaban.
+1833|Tinanggihan ang budget round {round}: {pct}% oo. Mananatili ang pera sa kaban.
+1834|Pumasa ang budget round {round} sa {pct}% oo: {amount} USDC ang ibinayad mula sa kaban.
+1835|Buong ekonomiya
+1836|Mga presyo sa paglipas ng panahon
+1837|Index ng presyo: karaniwang presyo ng bawat merkado kumpara sa unang linggo nito ng kalakalan (= 100), huling 12 linggo.
+1838|Wala pang sapat na kalakalan para ipakita ang mga presyo sa paglipas ng panahon.
+1839|Walang ganitong pahina
+1840|Maaaring mali ang pagkakasulat ng address, o inalis ng may-ari ang pahina.
+1841|May nagkamali sa panig namin
+1842|Walang nawala at walang perang gumalaw. Bumalik at subukan muli; kung nagpapadala ka ng larawan, subukan ang mas maliit.
+1843|Masyadong malaki ang file
+1844|Hanggang 20 MB ang larawan. Pumili ng mas maliit at subukan muli.
+1845|Nag-expire na ang form
+1846|Bumalik, i-reload ang pahina at ipadala muli. Walang nabago.
+1847|Hindi ito maaaring gawin
+1848|Bumalik at subukan muli.
+1849|Bumalik
+1850|Kung patuloy itong mangyari, sumulat sa {email} at sabihin kung ano ang ginagawa mo. Code {code}.
+1851|Napalitan ang tagasuri
+1852|Binibilang ang kita bawat bansa: ang kinikita sa bansa mo ay hinahati lamang sa mga mamamayan nito, at para sa iyo ay binibilang lamang ang mga mamamayang inanyayahan mo sa sarili mong bansa.
+1853|ay nagmungkahi sa iyo para sa konseho.
+1854|Numero ng mamamayan o buong pangalan
+1855|Walang mamamayan ng bansang ito na may ganoong pangalan o numero.
+1985|Masyadong maraming kahilingan
+1986|Maghintay ng isang minuto at subukang muli.
+1856|White paper
+1857|Mga tanong at sagot
+1858|Paano gamitin ang Econarca
+1859|Komisyon ng plataporma ayon sa merkado
+1860|Huling na-update
+1861|Mga tanong ng mga tao tungkol sa Econarca: kaligtasan, bayarin, buwanang bonus, halalan, alitan, encryption at totoong USDC.
+1862|Hakbang-hakbang: maging mamamayan, magbenta, bumili nang ligtas, magbukas ng pahina ng negosyo, ayusin ang problema, bumoto, gamitin ang kaban ng bayan, mag-imbita at protektahan ang iyong account.
+1863|Ano ang Econarca, anong mga problema ang nilulutas nito, paano gumagana ang ekonomiya, hatian ng kita at pamahalaan nito, ang seguridad nito at ang plano para sa totoong USDC.
+1864|Ano ang Econarca
+1865|Ang Econarca ay isang pamilihan at bansa ng mga mamamayan sa bawat bansa sa mundo.
+1866|Nag-aalok ang mga tao ng serbisyo, trabaho sa isang address, paninda ng tindahan, gamit na segunda-mano, lokal na pagkain, bahay at sasakyan, at nagbabayad ang mga mamimili sa pamamagitan ng neutral na account na humahawak ng bayad.
+1867|Bawat bansa sa Econarca ay pinamamahalaan ng sarili nitong mga mamamayan: bawat buwan naghahalal sila ng gobernador at konseho, bumoboto kung paano gagastusin ang kanilang kaban at inaayos ang mga alitan sa tulong ng mga kwalipikadong tagasuri.
+1868|Ginawa at pinapatakbo ito ng Qubitpage. Habang pilot, bawat balanse ay test USDC: wala pang gastos o kita ng totoong pera.
+1869|Ang mga problemang hinaharap ng mga tao ngayon
+1870|Mahirap makahanap ng tapat na trabaho at tapat na kustomer. Ang mga lokal na manggagawa, magsasaka at maliliit na tindahan ay umaasa sa malalaking plataporma na naniningil ng mataas, nagtatago ng mga patakaran at maaaring magsara ng account nang walang paliwanag.
+1871|Ang mga mamimili at nagbebentang hindi magkakilala ay walang ligtas na paraan ng pagbabayad: laging may isang panig na nanganganib na unang magpadala ng pera o paninda.
+1872|Mabagal at mahal ang pagbabayad sa ibang bansa, at maraming tao ang walang bank account o card na gumagana sa ibang bansa.
+1873|Ang mga pekeng review, pekeng account at malabong alitan ay nagpaparamdam na hindi ligtas ang kalakalan online.
+1874|Bihirang makita ng mga mamamayan kung paano kinokolekta at ginagastos ang pampublikong pera, at kakaunti ang kanilang masasabi rito.
+1875|Ano ang nilulutas ng Econarca
+1876|Paghawak ng bayad sa bawat order: naghihintay ang pera ng mamimili sa isang neutral na account at umaabot lang sa nagbebenta kapag nagkumpirma ang mamimili, kapag lumipas ang oras ng paglabas, o pagkatapos ng desisyon sa alitan.
+1877|Mababa at hayag na bayarin: maliit na komisyon lamang ang kinukuha sa mga natapos na benta, at ipinapakita ang rate ng bawat merkado bago ka bumili o magbenta.
+1878|Iisang pera para sa lahat: mga presyo at bayad sa USDC, isang digital na dolyar, para makapagkalakal ang isang karpintero sa Romania at kliyente sa Brazil nang walang palitan ng pera.
+1879|Patas na alitan: una, nag-uusap ang dalawang panig; pagkatapos, nagpapasya ang mga tagasuring may mahaba at malinis na rekord; ang mga kasong malaki ang halaga at mga apela ay napupunta sa staff. Hindi kailanman sa palabunutan.
+1880|Malinaw na pampublikong pera: ang maliit na buwis sa benta ng bawat bansa ay napupunta sa sarili nitong kaban, at ang mga mamamayan ang nagpapasya kung paano ito gagastusin sa mga pampublikong round ng badyet na masusundan ng sinuman sa ledger.
+1881|Bahagi ng kita para sa mga taong bumubuo nito: 49% ng kita ng plataporma ay hinahati bawat buwan sa mga mamamayang nagdadala ng totoong kalakalan, bansa-bansa.
+1882|Paano gumagana ang ekonomiya
+1883|Bawat bayad ay isinusulat nang dalawang beses sa double-entry ledger, kaya laging tama ang kabuuan ng lahat ng account. Maaaring suriin ito ng sinuman sa pahinang Transparency.
+1884|Kapag natapos ang order, natatanggap ng nagbebenta ang presyo bawas ang komisyon ng plataporma at ang buwis ng bansa.
+1885|Ang komisyon ng plataporma ang nagbabayad sa mga server, pag-develop at suporta. Ang natitira pagkatapos ng gastos ay ang kita.
+1886|Ang mga account ay itinatala bansa-bansa. Ang 49% ng kita ng bawat bansa ay hinahati lamang sa mga mamamayan ng bansang iyon; 51% ang napupunta sa operator.
+1887|Ang iyong bahagi ay nakadepende sa mga komisyon mula sa mga mamamayang ipinakilala mo sa sarili mong bansa (sa unang 24 na buwan nila) at 70% ng mga komisyon sa sarili mong benta, na pinarami ng katapatan, na lumalaki mula 1.0 hanggang 2.0 sa loob ng 24 na buwan.
+1888|Walang kumukuha ng higit sa 5% ng pondo ng isang bansa kapag marami ang nag-aambag; ang hindi makuha ng mamamayang umabot sa limitasyon ay napupunta sa iba. Walang kita ang pagpaparehistro lamang.
+1889|Paano pinamamahalaan ng bansa ang sarili nito
+1890|Bawat buwan naghahalal ang mga mamamayan ng gobernador at konseho na may apat na miyembro. Sinuman ay maaaring tumakbo, at sinuman ay maaaring magmungkahi ng ibang mamamayan, na lalabas sa listahan pagkatapos lamang niyang tumanggap.
+1891|Isang boto bawat tao: ang mga account na nirehistro mula sa iisang network ay binibilang nang magkakasama nang isang beses.
+1892|Itinatakda ng gobernador ang mga buwis ng bansa sa loob ng tiyak na hangganan: serbisyo 1 hanggang 5%, paninda 0.5 hanggang 2%, buwis sa pag-angkat 0 hanggang 5%. Para lamang sa mga bagong order ang mga pagbabago at inilalathala sa gazette.
+1893|Ang kaban ay ginagastos sa mga round ng badyet: nagmumungkahi ang mga mamamayan ng gamit, ang limang may pinakamaraming suporta ang tutuloy, itinatakda ng gobernador at konseho ang halaga, at bumoboto ang lahat ng mamamayan sa buong hatian.
+1894|Ang mga boto sa kaban ay tinitimbang ayon sa reputasyon, mula 1.0 hanggang 3.0, kaya walang halaga ang mga pekeng account, at walang makakaboto para sa sariling pakinabang.
+1895|Kaligtasan at teknolohiya
+1896|Tumatakbo ang Econarca sa sarili nitong mga nakalaang server, gamit ang Python (FastAPI) at PostgreSQL database sa likod ng web server na Caddy.
+1897|Lahat ng koneksyon ay gumagamit ng TLS 1.3 na may hybrid na post-quantum na palitan ng susi (X25519 at ML-KEM-768), kaya nananatiling protektado ang naitalang trapiko kahit laban sa mga quantum computer sa hinaharap.
+1898|Maaabot lamang ang mga server gamit ang mga susi na Ed25519 sa SSH na unang nag-aalok ng post-quantum na palitan ng susi; hindi magagamit ang password para mag-log in sa mga ito.
+1899|Ang mga password ay iniimbak gamit ang scrypt na may mataas na cost at hindi kailanman sa nababasang anyo. Naka-lock ang pag-sign in pagkatapos ng paulit-ulit na maling subok, at maaaring buksan ang ikalawang hakbang gamit ang authenticator app; ginagamit ito ng mga administrator.
+1900|Bawat form ay protektado laban sa panloloko, muling ine-encode ang mga na-upload na larawan, at pinipigilan ng mahigpit na security header na mailagay ang site sa frame o mag-load ng dayuhang script.
+1901|Bukas sa lahat ang mga pampublikong rate ng bayarin, ang pagsusuri ng ledger at ang mga istatistika.
+1902|Totoong USDC: ang plano
+1903|Bubuksan ang totoong USDC kapag may sapat nang mamamayan ang Econarca para magkaroon ito ng saysay. Hanggang noon, test money ang lahat.
+1904|Pagkatapos, bawat mamamayan ay magkakaroon ng personal na wallet sa Econarca. Lalagyan mo ito sa pamamagitan ng pagpapadala ng USDC mula sa sarili mong wallet o isang exchange, sa isa sa mga suportadong network.
+1905|Gagastusin mo ito sa Econarca tulad ngayon: napupunta ang presyo sa paghawak at umaabot sa nagbebenta kapag natapos ang order.
+1906|Maaari kang mag-withdraw anumang oras sa mga USDC address na naka-save sa iyong wallet. Mula roon maaari mo itong itabi, ipadala sa kahit sino o ipapalit sa lokal na pera sa isang exchange o gamit ang card na tumatanggap ng USDC, kung saan pinapayagan.
+1907|Ang malalaking hawak na bayad ay itatago sa mga two-of-three account sa blockchain, susunod ang pagsusuri ng pagkakakilanlan sa batas ng bawat bansa, at hindi kailanman hihingin ng Econarca ang iyong private key o recovery words.
+1908|Ligtas ba ang Econarca?
+1909|Naghihintay ang mga bayad sa paghawak hanggang matapos ang order, sinusuri ang bawat balanse ng double-entry ledger, gumagamit ng post-quantum encryption ang mga koneksyon, at ang mga alitan ay pinagpapasyahan ng mga kwalipikadong tagasuri o staff. Habang pilot, test USDC lamang ang ginagamit, kaya walang totoong perang nanganganib.
+1910|Libre ba ang Econarca?
+1911|Libre ang pagsali, pag-post at pag-browse. Maliit na komisyon lamang ang kinukuha sa mga natapos na benta; hayag ang rate ng bawat merkado.
+1912|Ano ang USDC?
+1913|Ang USDC ay isang digital na dolyar: ang isang USDC ay dapat katumbas ng isang dolyar ng US. Ginagamit ito ng Econarca para makapagkalakal ang mga tao sa iba't ibang bansa sa iisang pera. Sa pilot, test money ang lahat ng USDC.
+1914|Paano ako kikita sa Econarca?
+1915|Magbenta ng serbisyo, trabaho, paninda o gamit na hindi mo na kailangan; magtrabaho para sa isang kumpanya sa Econarca; manalo ng grant mula sa kaban; at tumanggap ng buwanang contribution bonus kapag nagdala ka ng totoong kalakalan sa iyong bansa.
+1916|Paano gumagana ang buwanang bonus?
+1917|Bawat buwan, ang 49% ng kita ng plataporma sa iyong bansa ay hinahati sa mga mamamayan nito ayon sa ambag: ang mga komisyon sa sarili mong benta ay binibilang nang 70%, at ang mga komisyon mula sa mga mamamayang ipinakilala mo sa iyong bansa ay binibilang nang buo sa unang 24 na buwan nila. Pinalalaki ng katapatan ang iyong bahagi hanggang doble sa loob ng dalawang taon.
+1918|Bakit hinahati ang kita bansa-bansa?
+1919|Para manatili ang kinita sa isang bansa sa mga taong lumikha nito. Hindi makukuha ng bansang maraming miyembro ang bahagi ng mas maliit na bansa.
+1920|Anong bayarin ang babayaran ko?
+1921|Binabayaran ng mamimili ang nakalistang presyo. Natatanggap ito ng nagbebenta bawas ang komisyon ng plataporma ng merkado at ang buwis ng bansa. Ipinapakita ang dalawang halaga sa bawat listing bago ka bumili.
+1922|Paano protektado ang pera ko kapag bumibili ako?
+1923|Naghihintay ang bayad mo sa paghawak. Makukuha ito ng nagbebenta kapag kinumpirma mo ang pagdating, kapag lumipas ang oras ng paglabas nang walang reklamo, o pagkatapos ng desisyon sa alitan.
+1924|Ano ang mangyayari kung may problema sa isang order?
+1925|Magbukas ng kaso mula sa iyong order. May tatlong araw ang nagbebenta para sumagot; kung hindi kayo magkasundo, tatlong kwalipikadong tagasuri ang magpapasya; maaari kang umapela sa staff na may bagong ebidensya.
+1926|Sino ang namamahala sa aking bansa sa Econarca?
+1927|Ang mga mamamayan nito. Bawat buwan naghahalal sila ng gobernador at konseho na may apat na miyembro, na nagtatakda ng buwis sa loob ng tiyak na hangganan at nagpapasya ng mga halaga mula sa kaban na pagbobotohan ng lahat ng mamamayan.
+1928|Maaari ba akong magmungkahi ng iba para gobernador o konseho?
+1929|Oo. Sa Asembleya, imungkahi ang ibang mamamayan gamit ang numero ng pasaporte o buong pangalan. Lalabas siya sa listahan pagkatapos lamang niyang tumanggap.
+1930|Maaari bang manalo ang mga pekeng account sa halalan o botohan?
+1931|Hindi. Isang boto bawat tao, ang mga account mula sa iisang network ay binibilang nang magkakasama nang isang beses, at ang botohan sa kaban ay nangangailangan ng account na hindi bababa sa 14 na araw at may totoong reputasyon.
+1932|Paano ako mas ligtas na mag-sign in?
+1933|Buksan ang ikalawang hakbang sa iyong account: pagkatapos ng password, ilalagay mo ang code mula sa authenticator app.
+1934|Gumagamit ba ang Econarca ng post-quantum encryption?
+1935|Oo. Nakikipag-ayos ang website ng hybrid na palitan ng susi na X25519 at ML-KEM-768, at unang nag-aalok ng post-quantum na palitan ng susi ang SSH ng mga server.
+1936|Anong teknolohiya ang nagpapatakbo sa Econarca?
+1937|Python na may FastAPI, PostgreSQL database na may double-entry ledger at ang web server na Caddy sa mga Ubuntu Linux server.
+1938|Maaari ko bang gamitin ang Econarca sa aking wika?
+1939|Oo. Available ang Econarca sa 77 wika at nagbubukas sa wika ng iyong bansa; maaari mo itong palitan sa ibaba ng bawat pahina.
+1940|Maaari ba akong makipagkalakal sa mga tao sa ibang bansa?
+1941|Oo. Ang mga serbisyo ay mabibili kahit saan. Ang mga paninda mula sa ibang bansa ay maaaring may buwis sa pag-angkat na itinakda ng bansa ng mamimili, na ipinapakita bago ka magbayad.
+1942|Paano gagana ang totoong USDC?
+1943|Bubuksan ang totoong USDC kapag may sapat nang mamamayan ang Econarca para magkaroon ito ng saysay. lalagyan mo ang iyong Econarca wallet mula sa sarili mong USDC wallet o isang exchange, magbabayad sa pamamagitan ng paghawak tulad ngayon at magwi-withdraw sa iyong mga naka-save na address kahit kailan mo gusto.
+1944|Paano ko magagastos ang totoong USDC sa labas ng Econarca?
+1945|I-withdraw ito sa sarili mong wallet, pagkatapos ay ipadala sa kahit sino, itabi o ipapalit sa lokal na pera sa isang exchange o gamit ang card na tumatanggap ng USDC, kung saan pinapayagan ng batas.
+1946|Hihingin ba kailanman ng Econarca ang aking private key?
+1947|Hindi kailanman. Hindi kailanman hinihingi ng Econarca ang iyong private key o recovery words.
+1948|Sino ang nasa likod ng Econarca?
+1949|Ginawa at pinapatakbo ng Qubitpage ang Econarca. Makipag-ugnayan: support@econarca.com.
+70|Maging mamamayan
+1950|Pindutin ang Maging mamamayan.
+1951|Ilagay ang iyong pangalan, email at password, at piliin ang iyong bansa at ang iyong lungsod, bayan o nayon.
+1952|Kunin ang libreng test USDC sa Wallet.
+1953|Magbenta ng serbisyo o produkto
+1954|Buksan ang Magbenta.
+1955|Piliin ang merkado, sumulat ng malinaw na pamagat at paglalarawan, magdagdag ng larawan at itakda ang presyo.
+1956|I-publish. Lalabas ang iyong listing sa merkado ng iyong bansa at sa iyong pahina ng negosyo.
+1957|Bumili nang ligtas
+1958|Hanapin ang kailangan mo sa Pamilihan o sa Direktoryo ng mga negosyo.
+1959|Basahin ang bayaring ipinapakita sa listing at pindutin ang Bumili.
+1960|Naghihintay ang pera mo sa paghawak. Kumpirmahin kapag natanggap mo na ang binayaran mo.
+1961|Magbukas ng pahina ng negosyo
+1962|Buksan ang Aking pahina ng negosyo at idagdag ang iyong hanapbuhay, lungsod, serbisyo at mga larawan.
+1963|Idagdag ang numero ng rehistro ng iyong kumpanya para masuri at maipakita ito bilang beripikadong kumpanya.
+1964|Imbitahan ang iyong team para gawin itong kumpanya.
+1965|Ayusin ang problema
+1966|Buksan ang order at piliin ang Magbukas ng kaso.
+1967|Sabihin kung ano ang napagkasunduan at ano ang nagkamali, at magdagdag ng larawan.
+1968|Hintayin ang sagot ng nagbebenta; kung hindi ka sang-ayon, humingi ng desisyon.
+1969|Bumoto at tumakbo
+1970|Buksan ang Asembleya ng iyong bansa.
+1971|Bumoto ng isang gobernador at isang miyembro ng konseho; maaari mong palitan ang boto hanggang magsara ang halalan.
+1972|Tumakbo bilang kandidato, o magmungkahi ng ibang mamamayan gamit ang numero ng pasaporte o pangalan.
+1973|Makilahok sa kaban
+1974|Buksan ang Kaban.
+1975|Magmungkahi ng gamit: grant para sa negosyo, pampublikong gawain, pagsasanay o premyo, kasama ang tatanggap at halaga.
+1976|Suportahan ang mga mungkahing gusto mo at bumoto sa huling hatian.
+1977|Mag-imbita at kumita ng bonus
+1978|Buksan ang Mag-imbita at kopyahin ang iyong link.
+1979|Ibahagi ito sa mga tao sa iyong bansa na nagbebenta ng totoong bagay.
+1980|Bawat buwan natatanggap mo ang iyong bahagi mula sa 49% na pondo ng iyong bansa, na ipinapakita sa iyong Wallet.
+1981|Protektahan ang iyong account
+1982|Buksan ang mga setting ng iyong account.
+1983|Buksan ang ikalawang hakbang at i-scan ang code gamit ang authenticator app.
+1984|Mula noon, humihingi ang pag-sign in ng anim na digit na code pagkatapos ng iyong password.
+1987|Nagdaragdag ang template ng sarili mong mga field sa form ng listing, halimbawa ang specs ng mga telepono o detalye ng mga kotse. May isang column ang CSV nito para sa bawat field, kaya maaari kang magpuno ng maraming produkto sa spreadsheet at i-import ang mga ito.
+1988|Account
+1989|Magdagdag ng totoong USDC
+1990|Kabuuang naidagdag
+1991|AliExpress at Alibaba: export ng listahan ng produkto mula sa seller centre.
+1992|Lahat ng transaksyon ng totoong USDC sa Econarca
+1993|Ipakita rin ang mga bagong produkto sa pangunahing feed (sa loob ng iyong araw-araw na limit)
+1994|Amazon: Inventory, Inventory reports, ulat ng Lahat ng listing, o isang inventory file.
+1995|Halaga
+1996|Anumang kondisyon
+1997|Anumang spreadsheet na may column ng pamagat at ng presyo.
+1998|Ilapat
+1999|Bumalik
+2000|Blockchain
+2001|Mga tindahan ng CarphaCom: Products, Export sa CSV, saka i-upload dito.
+2002|Baguhin nang porsiyento, halimbawa 10 o -15
+2003|Palitan ang pangunahing kategorya
+2004|Baguhin ang presyo nang %
+2005|Suriin ang mga column
+2006|Pumili
+2007|Piliin kung ilan ang idaragdag mo. Pupunuin mo ang isang form kasunod ng isa pa sa iisang pahina: mga larawan, pamagat, paglalarawan, presyo at kung saan ipapakita. I-save, at bubukas ang kasunod na may parehong merkado, kategorya at lugar.
+2008|Mamaya na pipili
+2009|Piliin ang gagawin
+2010|Code
+2011|Kulay / sukat
+2012|Mga kulay (hinihiwalay ng kuwit)
+2013|Kondisyon
+2014|Gumawa ng ilan
+2015|Gumawa ng ilang listing
+2016|Burahin ang template na ito?
+2017|Burahin nang tuluyan ang {n} listing?
+2018|Mga detalye
+2019|I-download ang CSV nito
+2020|I-download ang halimbawang CSV
+2021|Mga naunang import
+2022|Address ng Econarca
+2023|Itinugma ng Econarca ang iyong mga column sa mga field nito. Palitan ang mga mali; ang pamagat at presyo lang ang kailangan.
+2024|I-edit isa-isa
+2025|I-edit ang template
+2026|Bawat paglipat ng totoong USDC sa pagitan ng Econarca at ng blockchain, may link para suriin ito sa pampublikong explorer.
+2027|Halimbawa para sa template
+2028|I-export sa CSV
+2029|Mga field, isa bawat linya
+2030|File
+2031|File (CSV, TSV, Excel .xlsx, JSON o XML, hanggang 5000 produkto)
+2032|Tapusin
+2033|Mula sa
+2034|Gumagana rin ang mga product feed ng Google Merchant (XML).
+2035|Nasa spreadsheet na ba ang mga ito?
+2036|Pinakamataas na presyo
+2037|Ilang listing
+2038|Ginagamit ko bilang default
+2039|Mag-import mula sa file
+2040|Mag-import ng mga listing
+2041|Mag-import ng mga listing mula sa file
+2042|Mag-import ng {n} produkto
+2043|Kapag in-import muli ang parehong file, naa-update ang presyo, stock at teksto ng mga produktong may parehong code sa halip na gumawa ng kopya.
+2044|Mga template ng listing
+2045|Mag-load pa
+2046|Pangunahing kategorya ng mga produktong ito (para sa paghahanap at pangunahing feed)
+2047|Pangunahing feed ngayon: nagamit ang {n} sa {max}. Ang mga listing na lampas sa limit ay nananatili sa iyong tindahan at sa paghahanap.
+2048|Aking mga USDC address
+2049|Aking mga paglipat sa blockchain
+2050|Mga kategorya ng aking tindahan
+2051|Pangalan
+2052|Bago
+2053|Bagong kategorya
+2054|Bagong presyo sa USDC
+2055|Bagong template
+2056|Wala pang paglipat.
+2057|Walang tumugma. Subukan ang ibang salita o ibang kategorya.
+2058|Pinakaluma
+2059|USDC lang sa network na ito. Nawawala ang ibang coin o network. Hindi na maibabalik ang mga paglipat sa blockchain.
+2060|Sa aking tindahan lang
+2061|Akin lang
+2062|Bukas
+2063|Mga pahina
+2064|Naideposito
+2065|Mga telepono
+2066|Mga larawan
+2067|Dina-download sa likod ang mga larawan mula sa file; lalabas ang mga ito sa mga listing sa loob ng ilang minuto.
+2068|PrestaShop at OpenCart: export ng catalogue sa CSV.
+2069|Silipin
+2070|Nakaraan
+2071|Nasa {c} ang mga presyo sa file. Ilang USDC ang 1 {c}?
+2072|Detalye ng produkto: code, stock, kondisyon, kulay, sukat
+2073|Laging lumalabas ang mga produkto sa iyong tindahan at sa paghahanap. Nagiging mga kategorya ng iyong tindahan ang mga kategorya mula sa file.
+2074|Ilagay sa kategorya ng tindahan
+2075|Mabilisang pag-edit
+2076|Basahin ang file
+2077|Totoong USDC
+2078|Hindi pa naka-on ang totoong USDC. Sa ngayon, test USDC ang lahat sa Econarca; mapupuno ang pahinang ito kapag nagsimula ang totoong USDC.
+2079|Mga patakaran ng resolution centre
+2080|Hilera
+2081|Mga hilera
+2082|Mga nilaktawang hilera
+2083|Mga hilerang lalaktawan
+2084|I-save at tapusin
+2085|I-save at susunod
+2086|I-save muna sa ibaba ang isa sa sarili mong USDC address.
+2087|I-save ang template
+2088|Maghanap ayon sa pangalan o code
+2089|Tingnan ang aking mga listing
+2090|Piliin
+2091|Piliin lahat sa pahinang ito
+2092|Ibenta sa totoong USDC
+2093|Magpadala ng USDC sa network na {net} sa address na ito, mula sa isa sa mga address na naka-save sa ibaba. Idaragdag ito sa iyong balanse pagkatapos ng ilang kumpirmasyon.
+2094|Itakda ang presyo
+2095|Itakda ang stock
+2096|Kategorya ng tindahan
+2097|Pangalan ng kategorya ng tindahan (walang laman = wala)
+2098|Shopify: Products, Export.
+2099|Ipakita sa pangunahing feed
+2100|Mga sukat (hinihiwalay ng kuwit)
+2101|Nilaktawan
+2102|Ubos na
+2103|Simula
+2104|Stock
+2105|Stock (walang laman = hindi binibilang)
+2106|Huminto rito
+2107|Suporta
+2108|Template (opsyonal)
+2109|Mga template at kategorya
+2110|Mga template at kategorya ng tindahan
+2111|Test USDC
+2112|Ang balanse ng address ng Econarca sa explorer ay dapat laging sumasaklaw sa totoong USDC ng lahat ng mamamayan; ipinapakita ng pagsusuri ng ledger sa pahina ng Transparency ang loob ng mga talaan.
+2113|Muling iginuguhit ang selyo tuwing may sumasaling mamamayan.
+2114|Kinansela ang import na ito.
+2115|Lagyan muna ng tsek ang kahit isang listing.
+2116|Sa aking address
+2117|Mga paglipat
+2118|I-on muna ang ikalawang hakbang (authenticator code) sa iyong account.
+2119|USDC explorer
+2120|I-update ang silip
+2121|Na-update
+2122|I-upload ang file ng produkto mula sa iba mong tindahan o isang talahanayang pinunan mo. Kinikilala ng Econarca ang mga column nang kusa; susuriin mo ang mga ito at makikita ang silip bago may mailathala.
+2123|Gamitin ang lahat ng {n} resulta
+2124|Gamitin ang isa sa aking mga template
+2125|Ano
+2126|Kailan
+2127|Kailan (UTC)
+2128|Saan maaaring manggaling ang file
+2129|Kapag may kulay o sukat, pipili ang mamimili ng isa bago magbayad. Kapag may stock, ipinapakita ng listing ang Ubos na kapag zero.
+2130|Kabuuang nawithdraw
+2131|WooCommerce: Products, Export (CSV).
+2132|Isulat ang pangalan ng isang field sa bawat linya. Magdagdag ng tutuldok at mga pagpipiliang hinihiwalay ng kuwit para sa listahan, (numero) para sa numero, at * sa dulo kung kailangan. Halimbawa: Kulay: Itim, Puti *
+2133|Iyong code (SKU)
+2134|Hinuhulaan ang iyong bansa mula sa iyong internet address para bumukas ang site sa iyong wika; maaari mong palitan ang dalawa anumang oras.
+2135|Sarili mong mga kategorya, makikita sa pahina ng iyong tindahan. Nananatili ang pangunahing mga kategorya ng Econarca para sa paghahanap at pangunahing feed.
+2136|eBay: Seller Hub, Reports, Downloads, mga aktibong listing (CSV) o isang File Exchange file.
+2137|mga field
+2138|mga listing
+2139|ginawa ni
+2140|wala sa file
+2141|hindi pa nakatakda
+2142|pahina {p} ng {n}
+2143|iminungkahi ni
+2144|totoo
+2145|totoong USDC
+2146|round
+2147|kawani
+2148|stock
+2149|test USDC
+2150|oo
+2151|{a} bagong listing, {b} na-update, {c} nilaktawan.
+2152|{a} produkto ang handa, {b} hilera ang lalaktawan.
+2153|{n} listing
+2154|{n} hilera
+2155|Marketing at social media
+2156|Legal at papeles
+2157|Musika at audio
+2158|Admin at customer support
+2159|Paglilipat at transportasyon
+2160|Pagkumpuni ng appliance at telepono
+2161|Buhok at kagandahan
+2162|Pag-aalaga at pagbabantay ng bata
+2163|Mga event at catering
+2164|Tulong sa kompyuter
+2165|Pagkumpuni ng kotse
+2166|Mga telepono at accessories
+2167|Mga kompyuter at tablet
+2168|Mga kagamitan sa bahay
+2169|Hardin at DIY
+2170|Mga kasangkapan
+2171|Sanggol at bata
+2172|Mga laruan at laro
+2173|Sapatos at bag
+2174|Mga libro, pelikula at musika
+2175|Opisina at paaralan
+2176|Mga piyesa at accessories ng kotse
+2177|Sining at koleksyon
+2178|Industriya at negosyo
+2179|Party at regalo
+2180|Bahay at hardin
+2181|Inumin
+2182|Karne at isda
+2183|Lokal na gawang-kamay
+2184|Bago, iba pa (bukas na kahon)
+2185|Refurbished
+2186|Gamit na
+2187|Para sa piyesa o sira
+2188|Ang bahagi mo
+2189|Lahat ng ibinibilang sa bahagi mo sa pondo ng mga nag-aambag, at lahat ng hindi, may mga petsa. Pumapasok ang mga bayad sa balanse mo sa Econarca.
+2190|Paano kinukuwenta ang bahagi mo
+2191|Sarili mong benta: kapag inilabas sa iyo ang pera ng mamimili, kinukuha ng Econarca ang komisyon nito. 70% ng komisyong iyon ay binibilang na puntos para sa iyo.
+2192|Mga taong inimbitahan mo: kapag nagbenta ang isang mamamayang inimbitahan mo na nakatira sa bansa mo, ang buong komisyon ay binibilang na puntos para sa iyo sa unang 24 na buwan ng mamamayang iyon.
+2193|Katapatan: ang puntos mo ay pinarami ng 1.0 sa unang buwan mo bilang mamamayan at pantay na tumataas hanggang 2.0 pagkalipas ng 24 na buwan.
+2194|Pondo ng bansa: bawat buwan, {p}% ng kitang nagawa sa bansa mo ay hinahati sa mga mamamayan nito ayon sa kanilang puntos. Kapag 20 o higit pa ang nag-aambag, walang makakakuha ng higit sa 5% ng pondo.
+2195|Kailan: ibinibilang ang isang benta sa buwang inilabas ang pera sa nagbebenta. Binabayaran ang buwang iyon {d} araw matapos itong matapos, pagkatapos itong suriin ng Econarca. Hindi kailanman ibinibilang ang mga bentang ibinalik ang pera o kinansela, at ang bentang nasa garantiyang account pa o may alitan ay ibinibilang lamang kapag inilabas na ang pera.
+2196|Halimbawa mula simula hanggang wakas
+2197|Noong Marso, nagbenta ka ng produkto sa halagang 200 USDC. Ang komisyon sa mga tindahan ay {r}%, kaya kinukuha ng Econarca ang {f} USDC: nakakuha ka ng {p} puntos (70%).
+2198|Si Ana, na inimbitahan mo, ay nagbenta ng 500 USDC noong Marso. Kinukuha ng Econarca ang {f} USDC: nakakuha ka ng {f} puntos (100%, ikatlong buwan niya ito).
+2199|Mamamayan ka na nang 12 buwan, kaya ang katapatan ay 1.5: ({a} + {b}) x 1.5 = {c} puntos.
+2200|Lahat ng mamamayan ng bansa mo ay may kabuuang {t} puntos noong Marso at ang pondo ng bansa para sa Marso ay 1,000 USDC. Ang bahagi mo: {c} / {t} = 1%, ibig sabihin 10.00 USDC.
+2201|Nagtatapos ang Marso sa 31 Marso; pagkatapos ng paghihintay na {d} araw, maaaring bayaran ang buwan simula 30 Abril. Kapag nasuri na ito ng Econarca, papasok ang 10.00 USDC sa balanse mo. Kung naibalik ang pera sa mamimili ni Ana, hindi ibibilang ang benta niya at mas kaunti ang makukuha mo.
+2202|Sinusuri ng Econarca ang bawat bayad bago ito gawin at maaari nitong pigilan ang isang bayad, halimbawa kapag may nakita itong pekeng benta sa pagitan ng magkakaugnay na account. Walang binabayaran para sa pagpaparehistro lamang.
+2203|Buwan-buwan
+2204|Buwan
+2205|Mga benta mo: komisyon
+2206|Mga inimbitahang mamamayan: komisyon
+2207|Katapatan
+2208|Puntos
+2209|Bayad
+2210|wala ngayong buwan
+2211|sinusuri
+2212|mula
+2213|Wala ka pang puntos. Nagsisimula ito sa una mong benta na inilabas ang pera o sa unang benta ng mamamayang inimbitahan mo.
+2214|Mga bentang ibinibilang para sa iyo
+2215|Benta
+2216|Komisyon
+2217|Kalagayan
+2218|Ibinibilang sa
+2219|ikaw
+2220|pagsubok
+2221|may alitan
+2222|babayaran mula
+2223|hindi ibinibilang
+2224|kapag inilabas ang pera
+2225|Wala pa.
+2226|Sumali
+2227|Ibinibilang para sa iyo hanggang
+2228|Mga natapos na benta
+2229|Komisyon mula sa kanila
+2230|nakatira sa ibang bansa: hindi ibinibilang
+2231|Mga natanggap na bayad
+2232|Binayaran noong
+2233|Mga bayad sa network at mga komisyon ng Econarca
+2234|May dalawang magkaibang gastos, at hindi sila kailanman pinaghahalo.
+2235|Ang komisyon ng Econarca
+2236|Isang porsiyento ng bawat benta na kinukuha ng Econarca kapag inilabas ang pera sa nagbebenta. Pampubliko ang mga rate sa pahina ng Transparency. Bahagi ng kita mula sa mga komisyon ay ibinabahagi sa mga mamamayang nag-aambag.
+2237|Ang bayad sa network
+2238|Nasa isang blockchain ang USDC. Bawat paglipat sa blockchain ay may maliit na bayad na binabayaran sa network (hindi sa Econarca). Sa network na ginagamit ng Econarca, kadalasan ay bahagi lamang ito ng isang sentimo; ipinapakita ng Econarca ang bayad bago ka magkumpirma.
+2239|Ano ang nangyayari
+2240|Sa blockchain?
+2241|Bayad sa network
+2242|Nagdadagdag ka ng USDC mula sa wallet mo o isang exchange papunta sa address mo sa Econarca
+2243|Ang wallet o exchange mo ang nagbabayad sa paglipat papunta sa address mo. Ang paglipat nito sa garantiyang wallet ng Econarca ay may ikalawang maliit na bayad, na ibinabawas sa halagang natanggap.
+2244|Bumibili ka ng isang bagay: napupunta ang pera sa garantiyang account
+2245|hindi
+2246|wala: nasa garantiyang wallet na ng Econarca ang USDC; ang mga talaan lang ang nagbabago
+2247|Inilalabas ang pera sa nagbebenta
+2248|wala
+2249|Ibinabalik ang pera sa mamimili
+2250|Natatanggap mo ang bahagi mo sa pondo ng mga nag-aambag
+2251|wala: pumapasok ito sa balanse mo sa Econarca
+2252|Nagpapadala ka ng USDC palabas: sa sarili mong wallet, sa ibang tao o sa isang exchange
+2253|ikaw ang nagbabayad, ipinapakita bago magkumpirma at idinadagdag sa halaga
+2254|Itinatago ng Econarca ang USDC ng bawat mamamayan sa sarili nitong garantiyang wallet, kaya ang pagbili, pagbebenta, pagbabalik ng pera at mga bayad sa loob ng Econarca ay hindi naglilipat ng barya sa blockchain at walang bayad sa network. Ginagamit lang ang blockchain kapag pumapasok o lumalabas ang USDC. Nakalista ang bawat ganitong paglipat sa pampublikong explorer.
+2255|Tumanggap ng USDC
+2256|Ang personal mong USDC address. Magpadala ng USDC dito mula sa anumang wallet o exchange, sa {net} network lamang.
+2257|Bayad sa network: sinisingil ng network ang nagpapadala para sa paglipat sa address na ito. Pagkatapos, inililipat ng Econarca ang USDC sa garantiyang wallet nito, na nagkakahalaga ngayon ng mga {f} USDC; ibinabawas ito sa halagang natanggap. Walang itinatabi ang Econarca rito.
+2258|Kumuha ng sarili mong USDC address para tumanggap ng pera mula sa anumang wallet o exchange.
+2259|Gumawa ng aking USDC address
+2260|Magpadala ng USDC
+2261|Sa address: ang sarili mong wallet, wallet ng ibang tao o isang exchange
+2262|Bayad sa network ngayon: {f} USDC, idinadagdag sa halaga at binabayaran sa network, hindi sa Econarca.
+2263|Kabuuang ibabawas sa balanse mo
+2264|bayad sa network
+2265|Walang binabayaran para sa pagpaparehistro lamang.
+2266|Ang bahagi mo: paano kinukuwenta, may halimbawa
+2267|Mga bayad sa network
+2268|Handa na ang personal mong USDC address.
+2269|Hindi pa handa ang mga personal na address. Subukan muli mamaya.
+2270|Address iyan sa loob ng Econarca. Para magbayad sa isang mamamayan, gamitin ang Econarca mismo: walang bayad sa network.
+2271|Ang address ay dapat 0x na sinusundan ng 40 titik at numero.
+2272|Inilipat sa garantiyang wallet
+2273|Nabayaran ang bayad sa network para sa paglipat
+2274|Dapat sakop ng balanse mo ang halaga at ang bayad sa network.
+2275|Walang email na pambenta.
+2276|Ang mga hindi hinihinging alok ng web services, SEO, marketing at iba pang katulad ay awtomatikong inilalagay sa blacklist at inirereport bilang spam sa email provider ng nagpadala.
+2277|Ang Econarca mismo ang gumagawa at nagpapatakbo ng mga serbisyong ito. Kung gusto mong patunayan ang husay mo sa SEO o marketing, maging mamamayan at magdala ng totoong tao na nakikipagkalakalan dito: kikita ka ng komisyon sa kanilang mga transaksyon, at iyon lang ang paraan ng pagbabayad sa mga serbisyo sa Econarca.
+2278|Ang Econarca ay isang inobasyong matutulungan mong itayo para sa mas magandang buhay, o puwede ka na lang lumampas.
+2279|Ang mga mamamayang may Econarca account lang ang makapagpapadala ng mensahe at ulat. Mag-sign in o maging mamamayan muna.
+2280|Pagsusuri laban sa spam: isulat ang sagot sa pagdaragdag
+2281|Mukhang awtomatiko ang mensahe at hindi ito naipadala.
+2282|Nag-expire ang pagsusuri. Sagutin ang bagong pagdaragdag at ipadala muli.
+2283|Masyadong mabilis naipadala ang form. Maghintay sandali at ipadala muli.
+2284|Mali ang sagot. Subukan ang bagong pagdaragdag.
+2285|Totoong tao lamang.
+2286|Bawat account ay pag-aari ng totoong tao o kumpanya na may tunay na pagkakakilanlan. Ang mga account na ginawa para mag-spam sa aming mga sistema ay binubura, pinagbabawalan habambuhay at inirereport sa mga awtoridad.
+2287|Hangga't hindi mo napapatunayan ang pagkakakilanlan mo gamit ang ID o mga papeles ng kumpanya, makakapag-post ka sa mga pampublikong pahina gaya ng feed nang isang beses lang bawat dalawang araw.
+2288|Nagpaparehistro ako gamit ang tunay kong pagkakakilanlan at tinatanggap ko ang mga patakarang ito.
+2289|Kumpirmahin na nagpaparehistro ka gamit ang tunay mong pagkakakilanlan at tinatanggap mo ang mga patakaran laban sa spam.
+2290|Ang spam na email tungkol sa web services, SEO o marketing ay inilalagay sa blacklist at awtomatikong inirereport. Gusto mong patunayan ang galing mo? Maging mamamayan, magdala ng totoong taong nakikipagkalakalan, at kumita ng komisyon.
+2291|Mga paunawa
+2292|Chain ID
+2293|Sa network na {net} lang nagpapadala ang Econarca. Tiyaking tumatanggap ng USDC sa {net} ang wallet o exchange na padadalhan mo; kung hindi, maaaring mawala ang pera.
+2294|Tumatanggap ng USDC sa {net} ang address na tatanggap.
+2295|Kumpirmahin na tumatanggap ng USDC sa network na ito ang address na tatanggap.
+2296|Magkaibang bagay ang buwis sa laro at ang totoong customs.
+2297|Bahagi ng laro ang mga buwis sa import at export ng Econarca: ang gobernador ng bawat bansa, na hinalal ng mga mamamayan, ang nagtatakda ng rate, at napupunta ang pera sa kaban ng bansang iyon, na pinaghahatian ng mga mamamayan para sa kabutihan ng lahat.
+2298|Hiwalay ang totoong customs duties, VAT at mga patakaran para sa pisikal na kalakal na ipinapadala sa pagitan ng totoong mga bansa. Itinatakda ang mga ito ng totoong mga bansa sa labas ng Econarca, at kailangang sundin ng mamimili at nagbebenta. Hindi ito sinisingil ng Econarca, at hindi ito napapalitan ng buwis sa laro.
+2299|Ang buwis sa import ay ang buwis sa laro ng bansa ng mamimili. Hiwalay ang totoong customs duties at buwis sa pagpapadala ng pisikal na kalakal at sumusunod sa patakaran ng totoong mga bansa.
+2300|Higit pa
+2301|Ito ang buwis sa laro; napupunta ito sa kaban ng bansa mo. Ang totoong customs sa pisikal na kalakal ay itinatakda ng totoong mga bansa, hindi dito.
+2302|sa laro, sa kaban; hiwalay ang totoong customs
+2303|Palitan ng pera
+2304|Magkano ang 1 USDC sa totoong pera. Ang USDC ay digital na dolyar: maaaring ipalit ang 1 USDC sa 1 US dollar. Nagbabago ang palitan araw-araw; maaaring bahagyang iba ang palitan ng bangko o exchange mo.
+2305|Pera
+2306|bansa mo
+2307|Magkano ang 1 USDC sa euro, dolyar, yen at lahat ng iba pang pera, ina-update araw-araw.
+2308|Patunayan ang pagkakakilanlan mo
+2309|Para sa totoong tao at totoong kumpanya ang Econarca. Malayang nakakapag-post ang mga beripikadong mamamayan; hanggang doon, makakapag-post ka sa mga pampublikong pahina gaya ng feed at plaza nang isang beses bawat dalawang araw.
+2310|Beripikado na ang pagkakakilanlan mo.
+2311|Naghihintay ng pagsusuri ang mga dokumento mo.
+2312|Makakatanggap ka ng email kapag nasuri na.
+2313|Hindi tinanggap ang huli mong mga dokumento.
+2314|Pinapatunayan ko ang
+2315|sarili ko, gamit ang ID
+2316|kumpanya ko, gamit ang mga papeles ng rehistro
+2317|Buong legal na pangalan, o rehistradong pangalan ng kumpanya
+2318|Dokumento
+2319|Identity card
+2320|Lisensya sa pagmamaneho
+2321|Sertipiko ng rehistro ng kumpanya
+2322|Numero ng rehistro ng kumpanya (para sa kumpanya lang)
+2323|Mga larawan ng dokumento: harap, likod, at larawan mong hawak ito (hanggang 3)
+2324|Ang review team lang ng Econarca ang nakakakita sa mga larawang ito. Binubura ang mga ito 30 araw pagkatapos ng desisyon; ang resulta lang ang itinatabi.
+2325|Ipadala para suriin
+2326|Beripikadong pagkakakilanlan
+2327|Salamat. Naghihintay ng pagsusuri ang mga dokumento mo; makakatanggap ka ng mensahe kapag nasuri na.
+2328|Hangga't hindi beripikado ang pagkakakilanlan mo, makakapag-post ka rito nang isang beses bawat dalawang araw. Patunayan ang pagkakakilanlan mo para makapag-post nang mas marami.
+2329|Beripikado na ang pagkakakilanlan mo.
+2330|Naghihintay na ng pagsusuri ang mga dokumento mo.
+2331|Isulat ang buong legal mong pangalan, o ang rehistradong pangalan ng kumpanya.
+2332|Isulat ang numero ng rehistro ng kumpanya.
+2333|Magdagdag ng larawan ng dokumento.
+2334|Naka-hinto ang pag-withdraw mula sa account mo habang sinusuri ito ng Econarca. Sumulat sa support kung kailangan mo ng tulong.
+2335|Puwedeng i-withdraw: {a} USDC. Naka-hold mula sa mga bagong benta: {h} USDC, malaya sa {d}.
+2336|Ang pera mula sa benta ay puwedeng i-withdraw {n} araw matapos mailabas sa iyo ang pera ng mamimili. Ang mga bagong nagbebenta ay naghihintay ng 14 na araw; pagkatapos ng 90 araw at 10 natapos na benta nang walang natalong alitan, 7 araw na lang. Pinoprotektahan nito ang mga mamimili at tapat na nagbebenta laban sa panloloko.
+2337|Ang bahagi ng balanse mo ay mula sa mga bagong benta at naka-hold pa. Mawi-withdraw mo ito kapag tapos na ang hold; makikita ang petsa sa wallet mo.
+2338|Bayad na, naghihintay sa nagbebenta
+2339|Inihahanda ang order
+2340|Naipadala na
+2341|Naihatid na
+2342|Natanggap na
+2343|Status sa courier
+2344|Inihahanda ko ang order
+2345|Para sa parcel, ilagay ang tracking number mula sa courier o post office. Sinusubaybayan ng Econarca ang parcel at minamarkahan ang order na naihatid kapag ginawa iyon ng courier.
+2346|Iniabot nang personal, walang courier
+2347|Markahang naipadala
+2348|Hindi mababago ang order na ito ngayon.
+2349|Ilagay ang tracking number mula sa courier o post office, o piliin ang personal na pag-abot.
+2350|Nakikita ng mamimili na inihahanda mo ang order.
+2351|Namarkahang naipadala. Masusubaybayan ng mamimili ang parcel.
+2352|Invoice
+2353|Mga invoice
+2354|Kapag nagbebenta ang isang negosyo sa Econarca, awtomatikong may invoice kapag natapos ang benta, kasama ang detalye ng magkabilang panig at ang halaga sa USDC at sa lokal na pera ng bawat panig sa sandaling iyon. Makikita ito rito ng nagbebenta at mamimili at puwede itong i-print o i-save bilang PDF.
+2355|Ang detalye mo sa invoice
+2356|Tax o VAT number (opsyonal)
+2357|Kapag iniwang blangko, gagamitin ng Econarca ang beripikado mong pagkakakilanlan, ang datos ng kumpanya sa pahina ng tindahan mo, at ang lungsod at bansa mo.
+2358|Petsa
+2359|Pagsubok
+2360|Wala pang invoice. Lalabas ang mga ito kapag natapos ang benta ng isang negosyo.
+2361|Para makapag-isyu ng invoice para sa mga benta mo, magbukas ng pahina ng tindahan.
+2362|Pahina ng tindahan
+2363|I-print o i-save bilang PDF
+2364|Test USDC: walang totoong perang ibinayad. Hindi ito dokumento sa buwis.
+2365|Tax o VAT number
+2366|Beripikadong pagkakakilanlan sa Econarca
+2367|Dami
+2368|Halaga sa lokal na pera sa oras ng benta
+2369|Ang USDC ay digital na dolyar (1 USDC = 1 US dollar). Naitala ang palitan noong {at}, pinagmulan: {src}. Maaaring hingin ng tanggapan ng buwis mo ang sarili nitong opisyal na palitan (halimbawa ang palitan ng central bank sa araw na iyon).
+2370|Awtomatikong ginawa ng Econarca mula sa detalyeng ibinigay ng nagbebenta at mamimili sa kanilang profile. Pananagutan ng nagbebenta na sundin ang mga patakaran sa invoice at buwis ng kanyang bansa, gaya ng pambansang e-invoicing.
+2371|Buwis sa import sa laro (kaban ng bansa sa Econarca, hindi totoong buwis)
+2372|Na-save. Gagamitin ng mga bagong invoice ang detalyeng ito.
+2373|Hindi puwedeng mas malaki ang halaga kaysa sa hiniling ng panukala.
+2374|Lampas sa badyet ng round ang kabuuan ng mga halaga.
+2375|Nabago ang post.
+2376|Nabago ang komento.
+2377|Nabago ang paunawa.
+2378|Ang may-akda lang ang puwedeng magbago ng paunawang ito.

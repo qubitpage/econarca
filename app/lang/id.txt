@@ -1,0 +1,2378 @@
+0|Pasar
+1|Dompet
+2|Pesanan
+3|Negara
+4|Transparansi
+5|Masuk
+6|Daftar
+7|Keluar
+8|Profil saya
+9|Jual
+10|Uji coba: hanya USDC uji. Tidak ada uang sungguhan yang terlibat.
+11|Layanan jarak jauh
+12|Pekerjaan di lokasi
+13|Toko
+14|Barang pribadi
+15|Lokal
+16|Iklan terbaru
+17|Belum ada apa-apa di sini.
+18|Email
+19|Kata sandi
+20|Nama tampilan
+21|Negara
+22|Buat akun
+23|Saldo
+24|Ambil 1.000 USDC uji
+25|Riwayat
+26|Iklan baru
+27|Pasar
+28|Judul
+29|Deskripsi
+30|Harga (USDC)
+31|Terbitkan
+32|Beli sekarang
+33|Penjual
+34|Harga
+35|Biaya platform
+36|Pajak negara
+37|Diterima penjual
+38|Pembeli
+39|Status
+40|Tandai sudah dikirim
+41|Konfirmasi diterima
+42|Kembalikan dana pembeli
+43|Kurir
+44|Nomor resi
+45|Warga
+46|Kas negara
+47|Hasil
+48|Pajak jasa
+49|Pajak barang
+50|Simpan
+51|Tentang saya
+52|Keahlian dan profesi
+53|Kualifikasi
+54|Tambah kualifikasi
+55|Penerbit
+56|Tahun
+57|Tautan bukti (https)
+58|dinyatakan sendiri
+59|diperiksa
+60|Pesanan selesai
+61|Iklan
+62|Tutup iklan
+63|dibayar
+64|terkirim
+65|selesai
+66|dikembalikan
+67|dalam sengketa
+68|Negara yang Anda bangun dengan bekerja.
+69|Tawarkan jasa, jual buatan Anda, sewa tukang. Pekerjaannya nyata, bayarannya dalam USDC, dan warga yang menjalankan negara.
+71|Bergabung
+72|Saya
+73|Negara
+74|Warga sejak
+75|Desain, kode, terjemahan, mengajar: pekerjaan yang dikirim secara daring.
+76|Tukang bangunan, tukang ledeng, tukang listrik, petugas kebersihan: pekerjaan di alamat Anda.
+77|Barang baru dari toko milik warga sendiri.
+78|Barang bekas, dijual dari warga ke warga.
+79|Makanan, hasil bumi, dan jasa di dekat Anda.
+80|Belum ada iklan di sini. Iklan Anda bisa jadi yang pertama.
+81|Belum ada transaksi. Ambil USDC uji Anda untuk mulai.
+82|Belum ada pesanan. Beli atau jual sesuatu dan akan muncul di sini.
+83|Belum ada kualifikasi yang ditambahkan.
+84|Lihat halaman publik saya
+85|Masuk untuk membeli
+86|bukti
+87|Keran dana
+88|Pesanan dibayar
+89|Dana pesanan dicairkan
+90|Pesanan dikembalikan
+91|Pemeriksaan buku besar
+92|USDC uji yang diterbitkan
+93|Tersimpan di semua akun
+94|Di dompet warga
+95|Di rekening bersama
+96|Di kas negara
+97|Biaya platform yang terkumpul
+98|Setiap unit yang diterbitkan tercatat.
+99|Buku besar tidak cocok. Operator telah diberi tahu.
+100|Dunia
+101|Pilih tempat Anda masuk
+102|negara terbuka
+103|dibuka nanti
+104|Masuk
+105|Ibu kota
+106|Bahasa
+107|Kota
+108|Negara
+109|Ganti negara
+110|Seluruh benua
+111|Ketuk negara di peta atau di daftar.
+112|Kota atau kabupaten
+113|Apa pekerjaan Anda?
+114|Profesi
+115|Lembaga
+116|Majelis
+117|Eropa
+118|Amerika Utara
+119|Amerika Selatan
+120|Afrika
+121|Asia
+122|Oseania
+123|Tampilkan semua negara
+124|Tampilkan negara saya saja
+125|Warga akan memilih gubernur di sini dan memberi suara soal pajak negara.
+126|Menyimpan pajak dari setiap pesanan yang selesai. Warga yang memutuskan penggunaannya.
+127|Setiap negara yang terbuka punya warga, kas, dan pajaknya sendiri. Negara lain dibuka seiring uji coba berkembang.
+128|Warga
+129|Petani atau pekebun
+130|Tukang bangunan
+131|Tukang listrik, tukang ledeng, atau teknisi pemasangan
+132|Perajin atau pembuat
+133|Desainer, programmer, atau profesional daring
+134|Pemilik toko
+135|Pembuat roti, juru masak, atau pemilik rumah makan
+136|Kurir atau sopir
+137|Importir atau eksportir
+138|Penjual barang bekas
+139|Akun saya
+140|Data paspor
+141|Keamanan
+142|Kata sandi saat ini
+143|Kata sandi baru
+144|Ganti kata sandi
+145|Minimal 8 karakter.
+146|Hapus
+147|Tampilkan
+148|Sembunyikan
+149|Sudah menjadi warga?
+150|Baru di sini?
+151|Negara Anda tidak bisa diganti setelah bergabung.
+152|Masuk sebagai
+153|Nomor warga
+154|Tambahkan kualifikasi
+155|Anda bergabung sebagai warga negara yang Anda pilih. Uji coba hanya memakai USDC uji.
+156|Email atau kata sandi salah.
+157|Profil disimpan.
+158|Kata sandi diganti.
+159|Kata sandi saat ini salah.
+160|Kata sandi minimal 8 karakter
+161|Terlalu banyak percobaan. Tunggu 15 menit lalu coba lagi.
+162|Selamat datang, warga. Ambil USDC uji Anda untuk mulai.
+163|Negara ini belum dibuka.
+164|Pilih negara yang sudah dibuka
+165|USDC di dompet Anda tidak cukup.
+166|Kualifikasi ditambahkan sebagai pernyataan sendiri.
+167|Kualifikasi dihapus.
+168|Email ini sudah terdaftar
+169|1.000 USDC uji ditambahkan ke dompet Anda.
+170|Dibayar ke rekening bersama. Penjual sudah diminta mengirim.
+171|Ditandai sudah dikirim.
+172|Dikonfirmasi. Dana rekening bersama dicairkan ke penjual.
+173|Dana dikembalikan ke pembeli.
+174|Sengketa diputus oleh peninjau yang berkualifikasi.
+175|Kasus terbuka
+176|Kasus yang ditangani
+177|Suara yang diberikan
+178|Kasus menunggu suara Anda
+179|Kasus
+180|Dipesan
+181|Kata pembeli
+182|Jawaban penjual
+183|Belum ada jawaban.
+184|Keputusan Anda
+185|Kembalikan uang ke pembeli
+186|Bayar penjual
+187|Alasan Anda
+188|Nama pembeli dan penjual disembunyikan dari peninjau. Suara terbanyak yang memutuskan.
+189|Berikan suara saya
+190|Tidak ada kasus yang menunggu Anda.
+191|Anda telah bertugas pada
+192|Kasus Anda sendiri
+193|Peninjau sedang memutuskan.
+194|sudah memberi suara.
+195|Peninjau belum cukup: tim Econarca yang akan memutuskan.
+196|Cara kerja pusat penyelesaian
+197|Pembeli membuka sengketa. Uang tetap di rekening bersama.
+198|Peninjau berkualifikasi dipilih berdasarkan rekam jejak, bukan diundi. Para pihak dan warga demo tidak bisa menjadi peninjau.
+199|Penjual bisa menjawab. Setiap peninjau membaca kedua pihak dan memberi suara dengan alasan tertulis.
+200|Suara terbanyak memutuskan: uang kembali ke pembeli, ke penjual, atau dibagi.
+201|Penjual tetap bisa mengembalikan dana, atau pembeli bisa mengonfirmasi.
+202|Jawab sengketa
+203|kasus menunggu suara Anda.
+204|Sengketa diputus oleh peninjau yang berkualifikasi.
+205|Suara Anda tercatat. Terima kasih atas partisipasinya.
+206|Jawaban Anda ada di berkas kasus.
+207|Kantor statistik
+208|Statistik
+209|Cap
+210|tertinggi
+211|Angka publik seluruh ekonomi, dihitung dari buku besar. Transaksi warga demo termasuk dan memakai USDC uji.
+212|Perdagangan 30 hari
+213|Kecepatan perputaran uang
+214|Sebaran kekayaan (Gini)
+215|Perdagangan per hari
+216|Pesanan selesai per hari
+217|Warga baru per hari
+218|warga
+219|warga demo
+220|Harga rata-rata per pasar
+221|Di mana uangnya
+222|Kecepatan perputaran uang: perdagangan 30 hari dibagi USDC yang beredar. Gini: 0 berarti semua memiliki sama, 1 berarti satu warga memiliki semuanya.
+223|Angka publik seluruh ekonomi.
+224|Penjualan pertama
+225|Pembelian pertama
+226|Pemilih
+227|Sepuluh pesanan
+228|Berkualifikasi
+229|Berusaha
+230|Pernah menjabat
+231|Peninjau
+232|Pemilik usaha
+233|Iklan saya
+234|Ubah halaman usaha
+235|pesanan
+236|ditutup
+237|Tutup
+238|Buka kembali
+239|Hapus
+240|Hapus iklan ini selamanya?
+241|Anda belum punya iklan.
+242|Ubah iklan
+243|Foto
+244|Sampul
+245|Tambah foto
+246|lagi bisa ditambah
+247|Untuk mengganti foto, centang Hapus pada foto lama lalu tambahkan yang baru.
+248|Batalkan pesanan ini dan ambil kembali uangnya?
+249|Batalkan pesanan
+250|Sengketa
+251|Uang tetap di rekening bersama. Penjual bisa mengembalikan dana atau pembeli bisa mengonfirmasi; sisanya diputus pusat penyelesaian.
+252|Ada masalah
+253|Apa yang salah?
+254|Buka sengketa
+255|Hapus gambar
+256|Hapus halaman usaha? Iklan Anda tetap ada.
+257|Hapus halaman usaha
+258|Hapus foto
+259|dibatalkan
+260|Pesanan dibatalkan. USDC Anda kembali ke dompet.
+261|Sengketa dibuka. Uang tetap di rekening bersama sampai selesai.
+262|Ulasan dihapus.
+263|Iklan diperbarui.
+264|Iklan dibuka kembali.
+265|Iklan ditutup. Anda bisa membukanya lagi kapan saja.
+266|Iklan dihapus.
+267|Foto dihapus.
+268|Gambar dihapus.
+269|Halaman usaha dihapus. Iklan Anda tetap ada di profil.
+270|Pesanan dibatalkan
+271|Linimasa
+272|Peringkat
+273|Pesan
+274|Kirim pesan
+275|Semua negara
+276|Sekitar
+277|Seluruh negara
+278|Semuanya
+279|Urutan
+280|Terbaru
+281|Paling disukai
+282|Harga terendah
+283|Jempol
+284|Jempol turun
+285|Ulasan
+286|Belum ada ulasan. Hanya pembeli yang menyelesaikan pesanan yang bisa menulis.
+287|Tanya penjual dulu
+288|Foto (maks. 6)
+289|Ukuran foto disesuaikan otomatis. Foto pertama jadi sampul.
+290|Buat halaman usaha Anda
+291|Kurir (terdeteksi otomatis)
+292|Ulasan Anda
+293|Tulis ulasan
+294|Bintang
+295|Bagaimana pengalamannya?
+296|Periksa apa yang kami baca dari CV Anda
+297|Tidak ada yang disimpan sebelum Anda konfirmasi. Perbaiki yang salah. Berkas CV-nya sendiri tidak disimpan.
+298|Judul singkat
+299|Simpan ke profil saya
+300|Batal
+301|Tambah
+302|Halaman usaha Anda
+303|Nama usaha
+304|Apa yang Anda tawarkan?
+305|Toko, bengkel, praktik, lapak tani: satu halaman yang mengumpulkan semua tawaran Anda. Hanya nama yang wajib; sisanya tambahkan kapan saja.
+306|Tentang usaha (opsional)
+307|Gambar atau logo (opsional)
+308|Lihat halaman publik
+309|Produk
+310|Jasa
+311|Produk dan jasa
+312|Makanan dan hasil bumi lokal
+313|Ubah
+314|Ditawarkan
+315|Usaha
+316|menunggu jawaban
+317|ingin menghubungi Anda
+318|Belum ada percakapan. Gunakan Tanya penjual di iklan, atau Kirim pesan di profil.
+319|Tentang
+320|Semua pesan
+321|Ini warga demo dan tidak bisa membalas pesan.
+322|Percakapan ini ditutup.
+323|Permintaan Anda sedang menunggu. Anda bisa menulis lagi setelah diterima.
+324|Perkenalkan diri Anda. Pesan pertama adalah permintaan kontak.
+325|Tulis pesan
+326|Kirim
+327|Peringkat dan statistik
+328|USDC yang beredar
+329|Reputasi
+330|Didapat dari pesanan selesai, ulasan baik, kualifikasi yang diperiksa, memberi suara, dan menjabat. Pengembalian dana menurunkannya.
+331|Belum ada yang punya poin.
+332|Kontribusi publik
+333|Pajak yang dibayar ke kas negara melalui penjualan yang selesai.
+334|Belum ada pajak yang dibayar.
+335|Liga negara
+336|Perdagangan per pasar
+337|Pendatang baru
+338|Penduduk
+339|Warga tepercaya
+340|Ahli
+341|Pilar bangsa
+342|Foto Anda
+343|Unggah foto
+344|Isi profil saya dari CV
+345|Berkas CV (PDF, Word .docx, atau teks)
+346|Baca CV saya
+347|Kami membacanya, menunjukkan hasilnya, dan Anda mengonfirmasi. Berkasnya tidak disimpan.
+348|Tukang keramik ahli, pengalaman 12 tahun
+349|Tautan ke halaman Anda yang lain
+350|Halaman untuk toko, bengkel, atau praktik Anda. Muncul di profil Anda dan mengumpulkan semua tawaran.
+351|Foto disimpan.
+352|Halaman usaha Anda disimpan.
+353|Terima kasih. Ulasan Anda sudah terbit.
+354|Profil diisi dari CV Anda. Periksa dan perbaiki yang salah.
+355|Paspor
+356|Buka paspor Anda
+357|Ketuk untuk membuka
+358|Demo
+359|Selamat datang, warga. Ini paspor Anda. Bukalah.
+360|Ubah data saya
+361|Gubernur
+362|Belum ada gubernur
+363|Anda sudah memberi suara.
+364|Beri suara atau mencalonkan diri.
+365|Negara Anda, pajaknya, dan kekayaannya.
+366|Kantor catatan sipil
+367|Data dan kualifikasi Anda.
+368|tercatat
+369|Beli jasa, barang, dan hasil bumi lokal.
+370|Bengkel kerja
+371|Tawarkan jasa atau produk.
+372|terdaftar
+373|Kantor pos
+374|Pesanan, pengiriman, dan nomor resi.
+375|USDC Anda, dengan setiap transaksi tercatat.
+376|Pengadilan
+377|Sengketa diputus oleh peninjau yang berkualifikasi.
+378|Bea cukai
+379|Perdagangan antarnegara. Dibuka nanti.
+380|Langkah pertama Anda
+381|Ambil USDC uji Anda
+382|Sebutkan tempat tinggal dan pekerjaan Anda
+383|Tawarkan jasa atau produk
+384|Pilih gubernur
+385|Beli atau jual sekali
+386|Seorang warga mengusulkan Anda menjadi gubernur.
+387|Jawab di Majelis
+388|Warga memilih gubernur setiap bulan. Gubernur menetapkan pajak dalam batas tetap.
+389|Pemilu pertama yang menentukan.
+390|Ubah pajak
+391|Batas: jasa 1 sampai 5%, barang 0,5 sampai 2%. Hanya berlaku untuk pesanan baru.
+392|Pemilu
+393|Ditutup pada
+394|suara masuk
+395|suara
+396|Diusulkan oleh
+397|Suara Anda
+398|Pilih
+399|Belum ada calon. Jadilah yang pertama.
+400|mengusulkan Anda menjadi gubernur.
+401|Terima
+402|Tolak
+403|Tarik pencalonan saya
+404|Mencalonkan diri
+405|Apa yang akan Anda lakukan sebagai gubernur?
+406|Usulkan warga lain
+407|Nomornya tertera di setiap paspor. Warga harus menerima sebelum muncul di daftar.
+408|Usulkan
+409|Hanya warga negara ini yang bisa memilih di sini.
+410|Berita Negara
+411|Belum ada yang diterbitkan.
+412|Anda mencalonkan diri sebagai gubernur.
+413|Usulan dikirim. Muncul di daftar setelah warga menerima.
+414|Usulan ditolak.
+415|Anda bukan calon lagi.
+416|Suara Anda tercatat. Anda bisa mengubahnya sampai pemilu ditutup.
+417|Pajak diperbarui dan diterbitkan di Berita Negara.
+418|ditangguhkan
+419|Akun ini ditangguhkan. Tulis ke support@econarca.com.
+420|Cari
+421|Kategori
+422|Semua kategori
+423|Cari iklan
+424|Desain
+425|Pemrograman
+426|Penulisan dan terjemahan
+427|Mengajar
+428|Bisnis dan akuntansi
+429|Foto dan video
+430|Bangunan dan perbaikan
+431|Pipa ledeng
+432|Kelistrikan
+433|Pengecatan
+434|Dapur dan pemasangan
+435|Taman
+436|Kebersihan
+437|Rumah
+438|Pakaian
+439|Kerajinan
+440|Makanan dan minuman
+441|Elektronik
+442|Kecantikan
+443|Sepeda dan olahraga
+444|Musik
+445|Buku
+446|Mebel
+447|Roti
+448|Buah dan sayur
+449|Susu dan telur
+450|Hidangan
+451|Madu dan selai
+452|Lainnya
+453|Undang
+454|Tautan undangan Anda
+455|Bagikan tautan ini. Orang yang bergabung lewat tautan ini menjadi warga yang Anda perkenalkan.
+456|Warga yang Anda perkenalkan
+457|Belum ada.
+458|Setiap bulan, 49% laba platform dibagikan ke warga sesuai kontribusi: komisi dari warga yang Anda perkenalkan (24 bulan pertama mereka) ditambah 70% komisi atas penjualan Anda sendiri, meningkat seiring kesetiaan. Tidak ada yang dibayar hanya karena mendaftar.
+459|bergabung
+460|Bea masuk
+461|Barang yang dibeli dari negara lain dikenai bea masuk untuk negara pembeli. Setiap pemerintah menetapkan tarifnya, 0 sampai 5%.
+462|Ekspor
+463|Impor
+464|Perdagangan antarnegara
+465|Dicairkan otomatis ke penjual pada
+466|kecuali Anda membuka sengketa.
+467|Hapus akun saya
+468|Profil, iklan, pesan, dan halaman usaha Anda dihapus. Pesanan dan ulasan tetap ada tanpa nama Anda. Ini tidak bisa dibatalkan.
+469|Selesaikan atau batalkan pesanan terbuka Anda dulu.
+470|Akun dihapus.
+471|Bea masuk %
+472|penjualan selesai
+473|Salin
+474|Pembayaran bertahap (opsional)
+475|Untuk pekerjaan yang dikerjakan bertahap. Pembeli membayar penuh ke rekening bersama dan mencairkan setiap tahap saat selesai.
+476|Tahap
+477|Bagian %
+478|Setiap tahap perlu nama dan bagian dalam persen.
+479|Tahap hanya untuk jasa dan pekerjaan di lokasi.
+480|Gunakan dua sampai empat tahap, masing-masing minimal 5%, totalnya 100%.
+481|Tahap ini tidak bisa dicairkan.
+482|Cairkan tahap secara berurutan.
+483|Dibayar bertahap
+484|Cairkan tahap ini
+485|dicairkan
+486|di rekening bersama
+487|Tahap dicairkan ke penjual.
+488|Dikembalikan ke pembeli
+489|Koran
+490|Pengumuman dan lowongan dari warga, di samping Berita Negara.
+491|Pengumuman
+492|Lowongan kerja
+493|Dicari
+494|Acara
+495|Semua
+496|Pasang pengumuman
+497|Jenis
+498|Teks
+499|Hanya warga negara ini yang bisa memasang di korannya.
+500|Beri judul pada pengumuman.
+501|Pilih jenis pengumuman.
+502|Batasnya tiga pengumuman sehari.
+503|Pengumuman Anda sudah terbit di koran.
+504|Pengumuman dihapus.
+505|Belum ada pengumuman. Jadilah yang pertama memasang.
+506|Baca koran
+507|Berita Negara
+508|Perusahaan
+509|Perusahaan adalah nama bersama dan sebuah tim. Setiap orang tetap dibayar untuk iklannya sendiri.
+510|Undangan
+511|mengundang Anda bergabung
+512|Dirikan perusahaan
+513|Nama perusahaan
+514|Tentang perusahaan
+515|Dirikan perusahaan
+516|Anggota
+517|Pendiri
+518|Anggota
+519|diundang
+520|Undang warga
+521|Ubah perusahaan
+522|Tutup perusahaan ini? Iklannya tetap milik para penjualnya.
+523|Tutup perusahaan
+524|Keluar dari perusahaan
+525|Belum ada yang ditawarkan atas nama ini.
+526|Tawarkan atas nama perusahaan
+527|Ditawarkan oleh
+528|Bekerja di
+529|Undang ke perusahaan saya
+530|undangan menunggu jawaban Anda.
+531|Bekerja bersama di bawah satu nama.
+532|Perusahaan didirikan. Undang orang-orang yang bekerja dengan Anda.
+533|Tersimpan.
+534|Undangan dikirim. Muncul di paspor mereka.
+535|Selamat datang di perusahaan.
+536|Undangan ditolak.
+537|Anda keluar dari perusahaan.
+538|Dikeluarkan dari perusahaan.
+539|Perusahaan ditutup.
+540|Beri nama perusahaan.
+541|Anda sudah tergabung dalam perusahaan. Keluar dulu.
+542|Perusahaan dengan nama ini sudah ada.
+543|Hanya pendiri yang bisa melakukannya.
+544|Tidak ada warga dengan nomor itu.
+545|Untuk saat ini satu perusahaan maksimal 50 orang.
+546|Undangan ini sudah tidak berlaku.
+547|Pendiri tidak bisa keluar. Tutup perusahaannya saja.
+548|Wali kota
+549|Belum ada wali kota
+550|Wali kota mewakili kota. Dipilih setiap bulan oleh warga yang tinggal di sini.
+551|Wali kota dipilih setelah tiga warga tinggal di sini.
+552|warga tinggal di sini
+553|Apa yang akan Anda lakukan sebagai wali kota?
+554|Isi kota Anda di data diri untuk ikut serta di sini.
+555|Belum ada yang tinggal di sini.
+556|Iklan dari kota ini
+557|Belum ada tawaran dari kota ini.
+558|Hanya warga yang tinggal di kota ini yang bisa melakukannya.
+559|Anda masuk daftar calon.
+560|Pencalonan ditarik.
+561|Suara Anda tercatat.
+562|Calon ini tidak ada di daftar.
+563|Pengumuman perubahan komisi
+564|Tarif baru berlaku untuk pesanan yang dibeli mulai
+565|Hari ini
+566|Kota, kabupaten, atau desa
+567|Ketik kota, kabupaten, atau desa Anda. Tambahkan kecamatan atau provinsi untuk mempersempit daftar.
+568|Nama tempat: GeoNames, CC BY 4.0.
+569|Grup
+570|Berkumpul di seputar profesi, minat, atau tempat. Unggah, berkomentar, dan kenali anggota lain.
+571|permintaan bergabung menunggu jawaban Anda.
+572|Cari grup
+573|Topik
+574|Semua topik
+575|Hanya negara saya
+576|Grup saya
+577|Seluruh dunia
+578|grup tertutup
+579|anggota
+580|diminta
+581|Tidak ada grup yang cocok. Buat yang pertama.
+582|Buat grup
+583|Nama grup
+584|Grup ini tentang apa?
+585|Untuk siapa?
+586|Grup tertutup: orang meminta bergabung dan hanya anggota yang membaca unggahan
+587|Buat grup
+588|Dibuat oleh
+589|Masuk untuk bergabung
+590|Minta bergabung
+591|Gabung grup
+592|Tarik permintaan
+593|Keluar dari grup
+594|Semua grup
+595|Bagikan sesuatu dengan grup
+596|Foto (opsional)
+597|Unggah
+598|Ini grup tertutup. Unggahannya hanya dibaca anggota.
+599|Tulis komentar
+600|Hapus unggahan ini?
+601|Hapus unggahan
+602|Belum ada unggahan. Jadilah yang pertama.
+603|Anggota
+604|Pemilik
+605|Ubah grup
+606|Hapus grup ini beserta unggahannya?
+607|Hapus grup
+608|grup yang Anda ikuti.
+609|Kenali orang yang seprofesi atau seminat dengan Anda.
+610|Profesi dan konstruksi
+611|Pertanian dan berkebun
+612|Makanan dan memasak
+613|Teknologi
+614|Kerajinan dan membuat
+615|Kehidupan lokal
+616|Budaya dan seni
+617|Olahraga dan alam terbuka
+618|Belajar dan bahasa
+619|Grup dibuat. Bagikan halamannya untuk mengajak orang.
+620|Anda sudah di grup.
+621|Permintaan dikirim. Pemilik grup yang memutuskan.
+622|Anda keluar dari grup.
+623|Dikeluarkan dari grup.
+624|Grup dihapus.
+625|Beri nama grup.
+626|Grup dengan nama ini sudah ada.
+627|Anda bisa mengelola maksimal lima grup.
+628|Hanya pemilik grup yang bisa melakukannya.
+629|Gabung grup dulu.
+630|Grup ini sudah tidak ada.
+631|Pemilik tidak bisa keluar. Hapus grupnya saja.
+632|Tulis sesuatu atau tambahkan foto.
+633|Batasnya dua puluh unggahan sehari.
+634|Unggahan ini sudah tidak ada.
+635|Tulis komentar dulu.
+636|Anda tidak bisa menghapus unggahan ini.
+637|Anda tidak bisa menghapus komentar ini.
+638|Beli dan jual
+639|Negara saya
+640|Seluruh ekonomi
+641|Bantuan
+642|Beli
+643|Halaman usaha saya
+644|Beranda negara
+645|Kota saya
+646|Menu
+647|Cara kerjanya
+648|Ajak saya berkeliling
+649|Semua yang ditawarkan: jasa, pekerjaan di lokasi, barang toko, barang bekas, dan makanan lokal. Saring menurut negara, kota, pasar, atau kategori.
+650|Tawarkan jasa, pekerjaan yang bisa Anda lakukan, produk, atau barang yang tak lagi dibutuhkan. Anda yang menentukan harga; pembeli membayar ke rekening bersama.
+651|Ubah, jeda, atau hapus tawaran Anda, dan ganti fotonya.
+652|Apa yang Anda beli dan jual. Tandai terkirim, konfirmasi, cairkan tahap, batalkan, kembalikan dana, atau buka sengketa di sini.
+653|Saldo Anda dan setiap pembayaran masuk dan keluar. Saat uji coba, Anda mengambil USDC uji gratis di sini.
+654|Percakapan pribadi. Kontak baru meminta dulu; Anda menerima atau menolak.
+655|Halaman publik untuk toko, bengkel, atau jasa Anda, beserta iklan Anda.
+656|Bekerja bersama di bawah satu nama. Undang orang; masing-masing tetap dibayar untuk iklannya sendiri.
+657|Pasar negara Anda, kasnya, gubernurnya, dan iklan terbaru.
+658|Pilih gubernur setiap bulan, mencalonkan diri, dan lihat pajak yang ditetapkan gubernur.
+659|Pengumuman, lowongan, dan acara dari warga, di samping Berita Negara.
+660|Orang dan iklan di kota atau desa Anda, serta wali kota terpilihnya.
+661|Sengketa antara pembeli dan penjual diselesaikan dulu dengan bicara, lalu oleh tiga peninjau berkualifikasi dengan rekam jejak panjang dan bersih. Tidak pernah diundi.
+662|Bea masuk yang dikenakan setiap negara atas barang dari luar negeri, dan perdagangan antarnegara.
+663|Warga dengan reputasi terbaik, penyumbang terbesar, dan perbandingan antarnegara.
+664|Tautan undangan Anda, dan bonus bulanan yang dibagi dengan warga yang membawa perdagangan nyata.
+665|Rumah Anda: identitas, reputasi, cap yang diraih, dan pintu ke setiap lembaga.
+666|Foto, tempat, profesi, kualifikasi, CV, tautan sosial, dan kata sandi.
+667|Bagaimana warga lain melihat Anda.
+668|Peta: benua, negara, dan kota. Masuki negara mana pun yang terbuka untuk melihat-lihat.
+669|Semua negara beserta warga, hasil, dan tarif pajaknya.
+670|Bukti bahwa setiap unit uang tercatat, dan setiap pengumuman perubahan komisi.
+671|Semua yang ada di Econarca, dan kegunaan tiap bagian.
+672|Apa itu Econarca, sepuluh menit pertama Anda, dan cara pembelian berlangsung.
+673|Tur singkat menu. Hanya setengah menit.
+674|Tulis kepada kami jika ada yang tidak jelas atau tidak berfungsi.
+675|Cara kerja Econarca
+676|Econarca adalah bangsa orang-orang yang saling memperdagangkan hal nyata: jasa, pekerjaan di lokasi, barang toko, barang bekas, dan makanan lokal.
+677|Anda warga negara Anda. Warga memilih gubernur, membayar pajak kecil atas penjualan, dan menyelesaikan sengketa di pusat penyelesaian.
+678|Selama uji coba, semua uang adalah USDC uji. Belum ada yang memakai atau menghasilkan uang sungguhan di sini.
+679|Sepuluh menit pertama Anda
+680|Dapatkan paspor Anda
+681|Daftar, pilih negara dan kota, kabupaten, atau desa Anda.
+682|Buka Dompet dan ambil uang uji gratis, agar Anda bisa mencoba membeli.
+683|Ceritakan pekerjaan Anda
+684|Tambahkan profesi, keahlian, foto, dan kualifikasi Anda, atau unggah CV.
+685|Tawarkan sesuatu
+686|Buka Jual dan pasang jasa, pekerjaan, produk, atau barang, dengan foto dan harga.
+687|Beli sesuatu
+688|Temukan di Beli lalu bayar. Uang menunggu di rekening bersama sampai Anda menerima barangnya.
+689|Ikut serta
+690|Pilih gubernur Anda, gabung grup, baca koran.
+691|Cara pembelian berlangsung
+692|Anda membayar. Uang keluar dari dompet dan menunggu di rekening bersama. Penjual belum bisa menyentuhnya.
+693|Penjual mengirim dan menandai pesanan terkirim, dengan nomor resi untuk paket.
+694|Anda mengonfirmasi dan penjual dibayar. Jika Anda tidak berbuat apa-apa selama 7 hari, pesanan cair otomatis.
+695|Jika ada masalah, buka kasus. Penjual bisa mengembalikan dana, atau tiga peninjau berkualifikasi yang memutuskan.
+696|Ke mana uangnya pergi
+697|Pembeli membayar harga yang tertera. Penjual menerimanya dikurangi komisi platform dan pajak negara; keduanya ditampilkan di setiap iklan sebelum membeli.
+698|Pajak masuk ke kas negara penjual. Tarifnya terbuka, dan gubernur hanya bisa mengubahnya dalam batas tetap.
+699|Fungsi setiap menu
+700|Ada pertanyaan? Tulis ke
+701|Selamat datang di Econarca
+702|Semua yang ditawarkan warga, di dekat Anda atau di mana saja.
+703|Tawarkan karya, produk, atau barang yang tak lagi Anda perlukan.
+704|Ikuti apa yang Anda beli dan jual. Konfirmasi, atau buka sengketa.
+705|Identitas Anda dan pintu ke lembaga negara Anda.
+706|Ini saldo Anda. Ketuk untuk membuka dompet.
+707|Setiap bagian Econarca, dengan satu baris tentang kegunaannya. Panduannya juga di sana.
+708|Lanjut
+709|Lewati
+710|Selesai
+711|Halaman apa ini?
+712|Usaha
+713|Usaha dan profesional
+714|Toko, bengkel, peternakan, dan profesional menurut negara, kota, dan profesi.
+715|Profesional
+716|Bidang
+717|Semua bidang
+718|Profesi
+719|Semua profesi
+720|Nama atau jasa
+721|tawaran
+722|Belum ada yang cocok. Ubah filternya.
+723|Tidak ada usaha yang cocok. Ubah filter atau buat milik Anda.
+724|Profesi atau industri
+725|Pilih yang paling mendekati
+726|Jasa atau produk, dipisahkan koma (opsional)
+727|Dengan profesi, halaman Anda muncul di direktori usaha di bawah profesi itu dan kota Anda.
+728|Konstruksi dan renovasi
+729|Kontraktor umum
+730|Tukang batu
+731|Tukang kayu
+732|Tukang atap
+733|Tukang keramik
+734|Tukang plester dan gipsum
+735|Tukang cat dan dekorasi
+736|Pemasang lantai
+737|Pemasang jendela dan pintu
+738|Pemasang insulasi dan fasad
+739|Beton dan fondasi
+740|Pemasang perancah
+741|Pembongkaran dan penggalian
+742|Kontraktor paving dan pertamanan
+743|Arsitek
+744|Insinyur struktur
+745|Juru ukur tanah
+746|Manajer proyek lapangan
+747|Desainer interior
+748|Instalasi dan perbaikan rumah
+749|Tukang ledeng
+750|Tukang listrik
+751|Teknisi pemanas
+752|Teknisi gas
+753|AC dan ventilasi
+754|Pemasang panel surya
+755|Tukang kunci
+756|Servis peralatan rumah tangga
+757|Tukang serba bisa
+758|Pembersih cerobong
+759|Pengendalian hama
+760|Pemasang alarm dan kamera
+761|Pengeboran sumur dan sistem air
+762|Teknisi lift
+763|Kebersihan, taman, dan rumah tangga
+764|Bersih-bersih rumah
+765|Kebersihan kantor dan komersial
+766|Pembersih jendela
+767|Cuci karpet dan sofa
+768|Cuci dan setrika
+769|Tukang kebun
+770|Ahli pohon
+771|Asisten rumah tangga
+772|Jasa pindahan
+773|Angkut sampah dan puing
+774|Pembersihan salju
+775|Kendaraan dan transportasi
+776|Montir mobil
+777|Teknisi kelistrikan mobil
+778|Ketok magic dan cat mobil
+779|Servis ban
+780|Cuci dan poles mobil
+781|Uji kendaraan
+782|Servis motor
+783|Servis sepeda
+784|Taksi dan sopir pribadi
+785|Kurir dan pengiriman
+786|Angkutan barang dan truk
+787|Sopir bus
+788|Derek dan bantuan jalan
+789|Instruktur mengemudi
+790|Sewa mobil dan van
+791|Servis mesin pertanian
+792|Servis dan reparasi perahu
+793|Pertanian, kehutanan, dan perikanan
+794|Petani tanaman pangan
+795|Petani sayur
+796|Petani buah
+797|Peternak
+798|Peternak sapi perah
+799|Unggas dan telur
+800|Peternak lebah
+801|Petani anggur
+802|Gembala
+803|Nelayan dan pembudidaya ikan
+804|Rimbawan dan penebang kayu
+805|Pembibitan tanaman
+806|Kontraktor pertanian
+807|Petani jamur
+808|Petani herbal dan bunga
+809|Ahli agronomi
+810|Kue dan pastri
+811|Tukang daging
+812|Pembuat keju
+813|Rumah makan
+814|Kafe
+815|Makanan cepat saji dan bawa pulang
+816|Katering
+817|Juru masak
+818|Bartender dan barista
+819|Pramusaji
+820|Selai dan makanan rumahan
+821|Pabrik bir, kilang anggur, atau penyulingan
+822|Toko kelontong
+823|Lapak pasar
+824|Penggilingan
+825|Es krim dan permen
+826|Toko dan barang
+827|Pakaian dan sepatu
+828|Elektronik dan ponsel
+829|Komputer dan aksesori
+830|Perlengkapan rumah dan taman
+831|Bahan bangunan
+832|Perkakas dan toko besi
+833|Buku dan alat tulis
+834|Mainan dan perlengkapan anak
+835|Perlengkapan olahraga
+836|Kosmetik dan parfum
+837|Perhiasan dan jam tangan
+838|Bunga dan tanaman
+839|Perlengkapan hewan peliharaan
+840|Apotek dan produk kesehatan
+841|Barang antik dan koleksi
+842|Suku cadang otomotif
+843|Toko barang bekas
+844|Hadiah dan suvenir
+845|Alat musik
+846|Toko daring
+847|Kerajinan dan manufaktur
+848|Penjahit
+849|Tukang sepatu
+850|Pembuat mebel
+851|Pandai besi dan pekerja logam
+852|Tukang las
+853|Pembuat tembikar dan keramik
+854|Perajin kaca
+855|Pandai emas dan perhiasan
+856|Perajin kulit
+857|Tukang jok
+858|Percetakan
+859|Pemahat batu
+860|Rajutan dan tekstil
+861|Pembuat lilin dan sabun
+862|Pembuat mainan
+863|Masinis dan operator CNC
+864|Cetak 3D
+865|Pembuat kemasan
+866|Operator pabrik
+867|Servis jam
+868|Servis ponsel dan elektronik
+869|Teknologi dan perangkat lunak
+870|Pengembang perangkat lunak
+871|Pengembang web
+872|Pengembang aplikasi seluler
+873|Pengembang gim
+874|Analis data
+875|Insinyur AI dan pembelajaran mesin
+876|Administrator sistem
+877|Spesialis keamanan siber
+878|Dukungan TI dan servis komputer
+879|Pemasang jaringan
+880|Administrator basis data
+881|Penguji perangkat lunak
+882|Desainer UX dan UI
+883|Insinyur elektronika dan sistem tertanam
+884|Insinyur robotika
+885|Layanan cloud dan hosting
+886|Desain, media, dan seni
+887|Desainer grafis
+888|Ilustrator
+889|Fotografer
+890|Videografer dan editor video
+891|Animator dan seniman 3D
+892|Musisi
+893|Penyanyi
+894|DJ dan teknisi suara
+895|Aktor dan penampil
+896|Pelukis dan pematung
+897|Penulis dan penulis iklan
+898|Jurnalis
+899|Penerjemah dan juru bahasa
+900|Pengisi suara
+901|Perancang busana
+902|Seniman tato
+903|Editor dan korektor
+904|Pemasaran dan penjualan
+905|Pemasaran digital
+906|Pengelola media sosial
+907|Spesialis SEO
+908|Periklanan
+909|Hubungan masyarakat
+910|Agen penjualan
+911|Riset pasar
+912|Promotor acara
+913|Konsultan merek
+914|Pusat panggilan dan layanan pelanggan
+915|Bisnis, keuangan, dan hukum
+916|Akuntan
+917|Pemegang buku
+918|Konsultan pajak
+919|Auditor
+920|Pengacara
+921|Notaris
+922|Konsultan keuangan
+923|Agen asuransi
+924|Konsultan bisnis
+925|Rekrutmen dan SDM
+926|Manajer proyek
+927|Asisten virtual
+928|Sekretaris dan administrasi kantor
+929|Agen properti
+930|Pengelola properti
+931|Agen bea cukai
+932|Perantara pinjaman dan KPR
+933|Pendiri atau manajer perusahaan
+934|Pendidikan dan pelatihan
+935|Guru sekolah
+936|Guru les privat
+937|Guru bahasa
+938|Guru musik
+939|Guru TK
+940|Dosen
+941|Pelatih kejuruan
+942|Pelatih olahraga
+943|Guru tari
+944|Persiapan ujian
+945|Pendidik kebutuhan khusus
+946|Pustakawan
+947|Pembuat kursus daring
+948|Kesehatan dan perawatan
+949|Dokter
+950|Dokter gigi
+951|Perawat
+952|Apoteker
+953|Fisioterapis
+954|Psikolog dan terapis
+955|Optisien
+956|Ahli gizi
+957|Bidan
+958|Perawatan lansia
+959|Pengasuh anak
+960|Terapis pijat
+961|Dokter hewan
+962|Teknisi gigi
+963|Paramedis
+964|Terapis wicara
+965|Teknisi laboratorium medis
+966|Kecantikan dan kebugaran
+967|Penata rambut
+968|Tukang cukur
+969|Ahli kecantikan
+970|Manikur dan pedikur
+971|Perias wajah
+972|Spa dan sauna
+973|Pelatih pribadi
+974|Instruktur yoga dan pilates
+975|Pariwisata, perhotelan, dan acara
+976|Hotel atau penginapan
+977|Wisata desa
+978|Pemandu wisata
+979|Agen perjalanan
+980|Perencana acara
+981|Jasa pernikahan
+982|Penghibur anak
+983|Sewa tempat acara
+984|Perkemahan
+985|Pemandu gunung dan ski
+986|Resepsionis
+987|Energi, industri, dan lingkungan
+988|Insinyur listrik
+989|Insinyur mesin
+990|Insinyur kimia
+991|Insinyur sipil
+992|Teknisi industri
+993|Pertambangan dan penggalian
+994|Minyak dan gas
+995|Energi terbarukan
+996|Air dan limbah
+997|Daur ulang dan pengelolaan sampah
+998|Konsultan lingkungan
+999|Teknisi laboratorium
+1000|Pemeriksa mutu
+1001|Petugas K3
+1002|Logistik dan perdagangan
+1003|Pekerja gudang
+1004|Ekspedisi (freight forwarder)
+1005|Pedagang grosir
+1006|Pengemas
+1007|Petugas pengiriman
+1008|Layanan pos
+1009|Layanan pelayaran dan pelabuhan
+1010|Layanan penerbangan
+1011|Layanan kereta api
+1012|Operator forklift
+1013|Layanan publik dan masyarakat
+1014|Pegawai negeri
+1015|Pekerja sosial
+1016|Satpam
+1017|Pemadam kebakaran dan penyelamat
+1018|Polisi
+1019|Militer
+1020|Rohaniwan
+1021|Pekerja lembaga amal dan LSM
+1022|Layanan pemakaman
+1023|Penggerak masyarakat
+1024|Hewan dan hewan peliharaan
+1025|Pelatih anjing
+1026|Perawat bulu hewan
+1027|Penjaga hewan dan pengajak jalan anjing
+1028|Peternak hewan
+1029|Sekolah berkuda dan istal
+1030|Tukang tapal kuda
+1031|Sains dan riset
+1032|Peneliti
+1033|Ahli biologi
+1034|Ahli kimia
+1035|Ahli fisika
+1036|Ahli matematika dan statistika
+1037|Ahli geologi
+1038|Ekonom
+1039|Sejarawan dan arkeolog
+1040|Ahli meteorologi
+1041|Pelajar/mahasiswa
+1042|Pensiunan
+1043|Ibu/bapak rumah tangga
+1044|Pencari kerja
+1045|Buruh umum
+1046|Pekerja musiman
+1047|Pekerja lepas
+1048|Pekerjaan lain
+1049|Tampilkan halaman usaha saya di Google dan mesin pencari lain
+1050|Tampilkan profil saya di Google dan mesin pencari lain
+1051|Tampilkan iklan saya di Google dan mesin pencari lain
+1052|Anda yang memutuskan. Matikan kapan saja; mesin pencari menghapus halaman pada kunjungan berikutnya.
+1053|Mengirim…
+1054|Mengunggah
+1055|Foto lebih dari 20 MB. Pilih yang lebih kecil.
+1056|Tidak terkirim. Periksa koneksi Anda dan coba lagi.
+1057|apa lembaga ini
+1058|Kegunaannya
+1059|Siapa yang menjalankan
+1060|Yang bisa Anda lakukan di sini
+1061|Uangnya
+1062|Rumah bangsa Anda: pasar, lembaga, dan rakyatnya.
+1063|Warga. Mereka memilih gubernur setiap bulan; tidak ada yang memiliki negara.
+1064|Jelajahi pasar, buka lembaga, kenali usaha dan grup, baca koran.
+1065|Pajak kecil dari setiap penjualan masuk ke kas negara. Warga yang memutuskan penggunaannya.
+1066|Tempat negara diperintah: pemilu, pajak, dan Berita Negara.
+1067|Gubernur, dipilih warga untuk satu bulan, satu orang satu suara.
+1068|Beri suara, mencalonkan diri, usulkan warga lain, dan baca setiap keputusan di Berita Negara.
+1069|Gubernur menetapkan pajak penjualan (jasa 1 sampai 5%, barang 0,5 sampai 2%) dan bea masuk (0 sampai 5%). Uangnya masuk ke kas negara, tidak pernah ke gubernur.
+1070|Uang publik negara: setiap unit yang dipungut dan dibelanjakan, secara terbuka.
+1071|Gubernur mengusulkan setiap pembayaran; warga menyetujui atau menolaknya lewat pemungutan suara.
+1072|Lihat dari mana uang berasal, beri suara atas usulan belanja, dan periksa setiap pembayaran.
+1073|Hanya lima tujuan yang diizinkan: hibah untuk pendatang baru, promosi penjual lokal, pelatihan, hadiah lomba, dan pekerjaan umum. Gubernur tidak boleh dibayar dari sini.
+1074|Tempat perselisihan antara pembeli dan penjual diselesaikan.
+1075|Tiga peninjau berkualifikasi dengan rekam jejak panjang dan bersih untuk setiap kasus. Bukan undian, bukan operator, bukan gubernur.
+1076|Jika Anda dipanggil, baca kedua pihak dan beri suara. Jika Anda bersengketa, sampaikan posisi Anda pada pesanan.
+1077|Pembayaran yang disengketakan tetap di rekening bersama sampai kasus diputus. Peninjau belum dibayar.
+1078|Perbatasan antarnegara: berapa yang dikenakan tiap negara atas barang dari luar negeri.
+1079|Gubernur setiap negara menetapkan bea masuknya, antara 0 dan 5%.
+1080|Bandingkan bea dan lihat berapa banyak tiap negara menjual ke dan membeli dari negara lain.
+1081|Bea dibayar pembeli di atas harga dan masuk ke kas negara pembeli. Jasa melintasi perbatasan tanpa bea.
+1082|Papan pengumuman negara: pengumuman, lowongan, iklan dicari, dan acara.
+1083|Setiap warga bisa memasang hingga tiga pengumuman sehari. Berita Negara di sampingnya adalah catatan resmi.
+1084|Pasang pengumuman, balas lewat pesan, dan ikuti keputusan pemerintah.
+1085|Memasang gratis.
+1086|Angka publik seluruh ekonomi, sama untuk semua orang.
+1087|Tidak ada yang menyuntingnya: dihitung dari buku besar dan pesanan.
+1088|Lihat berapa banyak yang diproduksi dan diperdagangkan, di mana, dan perbandingan antarnegara.
+1089|Setiap jumlah yang ditampilkan adalah USDC uji selama uji coba.
+1090|Kota, kabupaten, atau desa Anda: orang, usaha, dan iklannya.
+1091|Wali kota dipilih setiap bulan, setelah tiga warga tinggal di sini.
+1092|Temukan usaha dan tetangga sekitar, mencalonkan diri sebagai wali kota, beri suara.
+1093|Kota belum punya anggaran sendiri; uang publik disimpan di kas negara.
+1094|Bukti bahwa uangnya cocok.
+1095|Buku besar itu sendiri: setiap pembayaran ditulis dua kali, dan totalnya harus sama.
+1096|Periksa bahwa uang yang diterbitkan sama dengan uang yang disimpan, dan lihat pengumuman perubahan komisi.
+1097|Komisi platform (1,5 sampai 5% per pasar) membiayai server, pengembangan, dan dukungan; 49% laba dibagikan ke warga melalui bonus kontribusi.
+1098|Setiap negara membelanjakan kasnya hanya lewat pemungutan suara terbuka: gubernur mengusulkan pembayaran dan warga menyetujui atau menolaknya.
+1099|Uang publik negara: dari mana asalnya, dan belanja yang dipilih warga.
+1100|Menunggu pemungutan suara
+1101|Pendapatan per sumber
+1102|Pajak atas
+1103|Total terkumpul
+1104|Dibayarkan
+1105|Usulan belanja
+1106|Usulan lolos jika suara setuju lebih banyak dari tidak dan minimal tiga pemilih. Lalu pembayaran dilakukan otomatis.
+1107|kepada
+1108|Pemungutan suara ditutup pada
+1109|Setuju
+1110|Tidak
+1111|Tarik usulan
+1112|Belum ada usulan.
+1113|Usulkan pembayaran
+1114|Tujuan
+1115|Jumlah (USDC)
+1116|Penerima (nomor warga)
+1117|Mengapa pembayaran ini?
+1118|Satu pembayaran paling banyak 30% kas.
+1119|Gubernur tidak boleh menjadi penerima.
+1120|Usulan yang sudah diputus
+1121|Belum ada pembayaran.
+1122|Pergerakan terbaru
+1123|Belum ada pergerakan.
+1124|Hibah untuk pendatang baru
+1125|Promosi penjual lokal
+1126|Pelatihan
+1127|Hadiah lomba
+1128|Pekerjaan umum
+1129|ditolak
+1130|kedaluwarsa
+1131|ditarik
+1132|Hanya gubernur yang bisa mengusulkan pembayaran.
+1133|Pilih tujuan.
+1134|Penerima harus warga negara ini.
+1135|Jelaskan pembayaran dalam satu atau dua kalimat.
+1136|Masukkan jumlah yang bisa ditanggung kas.
+1137|Paling banyak tiga usulan bisa terbuka sekaligus.
+1138|Usulan ini sudah ditutup.
+1139|Penerima tidak bisa memberi suara atas pembayaran ini.
+1140|Usulan diterbitkan. Warga bisa memberi suara selama tiga hari.
+1141|Usulan ditarik.
+1142|Alamat halaman publik saya
+1143|Alamat halaman usaha saya
+1144|Huruf, angka, dan tanda hubung. Ini tautan yang Anda bagikan.
+1145|Tautan untuk dibagikan
+1146|Tambah produk atau jasa
+1147|Gunakan 3 sampai 30 huruf, angka, atau tanda hubung untuk alamat Anda.
+1148|Alamat ini sudah dipakai. Pilih yang lain.
+1149|Gunakan 3 sampai 40 huruf, angka, atau tanda hubung untuk alamat usaha Anda.
+1150|Amerika Tengah dan Karibia
+1151|Saya siap bekerja
+1152|Pekerjaan apa, kapan, dan di mana
+1153|Pasang keramik dan cat, akhir pekan, dalam 30 km dari Cluj
+1154|Anda tidak perlu halaman usaha. Warga yang mencari pekerja melihat Anda di Usaha, Profesional, Siap bekerja.
+1155|Tampilkan CV saya di halaman publik
+1156|Tampilkan profil dan CV saya di Google dan mesin pencari lain
+1157|CV saya
+1158|Pengalaman kerja, pendidikan, dan bahasa. Tambahkan manual atau baca dari berkas CV Anda di Data paspor.
+1159|Pengalaman kerja
+1160|Pendidikan
+1161|Bahasa
+1162|Tambah pengalaman kerja
+1163|Tambah pendidikan
+1164|Tambah bahasa
+1165|Tingkat
+1166|bahasa ibu, fasih, B2
+1167|Jabatan
+1168|Kursus atau gelar
+1169|Pemberi kerja
+1170|Sekolah atau universitas
+1171|Kota dan negara
+1172|Dari tahun
+1173|Sampai tahun
+1174|kosong = sampai sekarang
+1175|Yang Anda kerjakan
+1176|Yang Anda pelajari
+1177|Tambahkan ke CV saya
+1178|sekarang
+1179|Siap bekerja
+1180|Hanya Anda yang melihat CV Anda di sini. Aktifkan di Data saya agar semua orang bisa melihatnya.
+1181|Kami tidak menemukan baris pekerjaan atau pendidikan bertanggal di berkas ini. Anda bisa menambahkannya manual di CV saya.
+1182|Tulis setidaknya judulnya.
+1183|CV Anda sudah 60 baris. Hapus satu dulu.
+1184|Ditambahkan ke CV Anda.
+1185|Baris CV disimpan.
+1186|Dihapus dari CV Anda.
+1187|Di kas negara
+1188|Setiap pesanan selesai membayar pajak kecil ke negara, dan pembeli dari luar negeri membayar bea masuk. Uang itu menunggu di sini sampai warga memutuskan penggunaannya.
+1189|Asal uangnya
+1190|Dibayarkan atas keputusan warga
+1191|Cara uang dibelanjakan
+1192|Tidak ada yang membelanjakan kas sendirian. Setiap putaran melewati lima langkah, masing-masing dengan tenggat, dan setiap langkah terbuka.
+1193|Sekarang, hingga
+1194|Putaran
+1195|Baca usulan di bawah dan dukung yang Anda inginkan. Saat masa usulan berakhir, lima usulan dengan dukungan terbanyak maju.
+1196|Anggaran putaran ini
+1197|setengah kas
+1198|Gubernur dan dewan memutuskan berapa bagian anggaran putaran untuk masing-masing dari lima usulan. Jumlah itu dibawa ke pemungutan suara warga setelah gubernur dan mayoritas dewan menandatanganinya. Jika tidak diputuskan tepat waktu, jumlahnya ditetapkan sebanding dengan dukungan yang diterima tiap usulan.
+1199|Sudah ditetapkan
+1200|diminta
+1201|Simpan dan tandatangani jumlah
+1202|Tandatangani pembagian
+1203|Ditandatangani oleh
+1204|dari
+1205|Beginilah gubernur dan dewan mengusulkan pembagian uang. Pilih setuju untuk membayar, tidak untuk menyimpan uang di kas. Minimal 51% suara berbobot yang menentukan; minimal lima warga harus memberi suara.
+1206|Gubernur tidak memutuskan tepat waktu, jadi jumlahnya ditetapkan sebanding dengan dukungan.
+1207|Total
+1208|pemilih
+1209|Setuju, bayar
+1210|Tidak, simpan uangnya
+1211|Anda bisa mengubahnya sampai pemungutan suara ditutup.
+1212|Bobot suara Anda
+1213|Bertambah seiring reputasi Anda, hingga tiga kali lipat.
+1214|Usulan
+1215|Lima terakhir
+1216|Uang untuk
+1217|dukungan
+1218|Tarik
+1219|Didukung
+1220|Belum ada usulan di putaran ini. Warga dengan peringkat Penduduk mana pun bisa mengajukan yang pertama.
+1221|Usulkan penggunaan uang
+1222|Untuk apa uang ini?
+1223|Uang ini untuk membayar apa, dan apa yang didapat warga?
+1224|Siapa yang menerima uangnya?
+1225|Sebuah usaha dari negara ini
+1226|Seorang warga
+1227|Jumlah yang diminta (USDC)
+1228|Hingga anggaran putaran
+1229|Satu usulan per warga per putaran. Gubernur dan dewan tidak bisa menerima uang.
+1230|Terbitkan usulan
+1231|Untuk mengusulkan, Anda perlu peringkat Penduduk (20 poin reputasi) dan 14 hari sebagai warga. Sampai saat itu Anda bisa mendukung usulan.
+1232|Gubernur dan dewan
+1233|Gubernur dan anggota dewan yang dipilih warga bersama-sama menetapkan jumlah di langkah 3; tak satu pun boleh menerima uang dari putaran itu atau memberi suara atasnya.
+1234|lihat profil
+1235|Belum ada gubernur: jumlah ditetapkan sebanding dengan dukungan.
+1236|anggota dewan
+1237|Belum ada anggota dewan.
+1238|Anggota dewan
+1239|Melawan akun palsu
+1240|Setiap suara dihitung sesuai reputasi warga, 1 sampai 3 kali. Akun baru tanpa pesanan selesai, suara, atau tugas peninjau dihitung 0.
+1241|Akun dihitung mulai hari ke-14.
+1242|Beberapa akun yang terdaftar dari jaringan yang sama dihitung satu kali bersama.
+1243|Penerima uang tidak bisa mendukung atau memilihnya, begitu pula akun dari jaringannya.
+1244|Gubernur dan dewan tidak bisa menerima uang dari putaran yang mereka putuskan.
+1245|Setiap pembayaran adalah catatan terbuka di buku besar, dengan nama penerimanya.
+1246|Arti setiap tujuan
+1247|Ke mana uangnya pergi
+1248|Putaran sebelumnya
+1249|Pergerakan terbaru rekening kas
+1250|Oven baru untuk toko roti desa
+1251|Nomor warga atau alamat publik, misalnya EA00000012
+1252|Nomor warga atau alamat publik
+1253|Hibah untuk usaha
+1254|Uang untuk memulai atau mengembangkan usaha warga: peralatan, stok, bengkel, situs web.
+1255|Bantuan untuk pendatang baru
+1256|Dorongan awal bagi warga yang baru tiba: peralatan pertama atau iklan pertama mereka.
+1257|Pekerjaan untuk semua orang di kota atau desa, dibayarkan ke warga yang mengerjakannya: membersihkan, memperbaiki, menanam.
+1258|Pelatihan dan kursus
+1259|Kursus, pelajaran, atau sertifikat bagi warga yang ingin belajar suatu profesi.
+1260|Iklan yang mendatangkan pembeli ke penjual negara.
+1261|Lomba dan hadiah
+1262|Lomba berhadiah: toko terbaik, foto terbaik, ulasan terbaik bulan ini.
+1263|Masyarakat dan budaya
+1264|Acara, grup, koran lokal, dan hal lain yang menyatukan warga.
+1265|Setiap warga mengusulkan cara memakai uang dan penerimanya. Warga mendukung usulan yang mereka sukai.
+1266|Lima terakhir
+1267|Lima usulan dengan dukungan terbanyak maju.
+1268|Jumlah
+1269|Gubernur dan dewan menetapkan berapa yang diterima masing-masing dari lima usulan.
+1270|Pemungutan suara warga
+1271|Setiap warga memberi suara atas pembagian. Minimal 51% suara berbobot yang menentukan.
+1272|Pembayaran
+1273|Uang dari kas dikirim ke setiap orang yang disebut, di buku besar publik.
+1274|Dewan dipilih oleh warga.
+1275|Gubernur sudah memimpin dewan.
+1276|Dewan paling banyak empat anggota.
+1277|Anggota dewan harus warga negara ini yang punya reputasi.
+1278|Anggota dewan tidak boleh terdaftar dari jaringan gubernur sendiri.
+1279|Hanya gubernur atau anggota itu sendiri yang bisa melakukannya.
+1280|Usulan untuk putaran ini sudah ditutup. Putaran berikutnya dibuka setelah pemungutan suara.
+1281|Untuk mengusulkan, Anda perlu peringkat Penduduk (20 poin reputasi) dan 14 hari sebagai warga.
+1282|Pilih untuk apa uang ini.
+1283|Beri judul usulan dan jelaskan dalam beberapa kalimat apa yang dibayar dengan uang itu dan apa yang didapat warga.
+1284|Anda sudah punya usulan di putaran ini.
+1285|Halaman usaha itu tidak ada.
+1286|Uang harus diberikan ke warga atau usaha di negara ini.
+1287|Gubernur dan dewan tidak bisa menerima uang dari putaran yang mereka putuskan.
+1288|Dukungan untuk usulan ini sudah ditutup.
+1289|Anda tidak bisa mendukung usulan yang membayar Anda atau jaringan Anda sendiri.
+1290|Hanya pengusul yang bisa menarik, dan hanya selama masa usulan.
+1291|Jumlah hanya ditetapkan di langkah 3 sebuah putaran.
+1292|Hanya gubernur yang menetapkan jumlah.
+1293|Berikan jumlah pada setidaknya satu usulan.
+1294|Belum ada pembagian untuk ditandatangani.
+1295|Hanya anggota dewan yang menandatangani pembagian.
+1296|Saat ini tidak ada pembagian untuk dipilih.
+1297|Gubernur dan dewan menetapkan jumlah; suaranya milik warga lain.
+1298|Anda akan menerima uang dari pembagian ini, jadi Anda tidak memberi suara.
+1299|Hanya warga negara ini yang ikut serta.
+1300|Akun ini tidak ikut serta.
+1301|Suara Anda dihitung mulai hari ke-14 sebagai warga.
+1302|Suara Anda dihitung setelah Anda punya reputasi: satu pesanan selesai, satu suara, atau satu tugas peninjau.
+1303|Usulan diterbitkan. Warga bisa mendukungnya sampai masa usulan berakhir.
+1304|Dukungan ditarik.
+1305|Jumlah disimpan dan ditandatangani. Dibawa ke pemungutan suara warga setelah mayoritas dewan menandatangani.
+1306|Anda menandatangani pembagian.
+1307|Suara Anda tercatat. Anda bisa mengubahnya sampai pemungutan suara ditutup.
+1308|Anggota dewan ditambahkan.
+1309|Dikeluarkan dari dewan.
+1310|Warga. Siapa pun mengusulkan penggunaan, lima yang paling didukung maju, gubernur dan dewan terpilih menetapkan jumlah, dan semua warga memberi suara atas pembagian.
+1311|Usulkan penggunaan (hibah usaha, pekerjaan umum, pelatihan, dan lainnya), dukung usulan, beri suara atas pembagian, dan periksa setiap pembayaran.
+1312|Tujuh tujuan, dari hibah usaha hingga masyarakat dan budaya. Gubernur dan dewan tidak bisa menerima uang, dan suara diberi bobot menurut reputasi sehingga akun palsu tidak berarti apa-apa.
+1313|Uang publik negara: dari mana asalnya, bagaimana warga memutuskan penggunaannya, dan ke mana perginya.
+1314|Yang perlu Anda urus hari ini, uang Anda, dan negara Anda.
+1315|Halo
+1316|Perlu Anda urus
+1317|hingga
+1318|Uang Anda
+1319|Tawaran Anda
+1320|Pesanan terbuka
+1321|Tidak ada yang menunggu Anda. Tawarkan sesuatu, atau lihat apa yang dijual tetangga Anda.
+1322|Pesanan untuk dikirim
+1323|Pengiriman untuk dikonfirmasi
+1324|Kasus menunggu putusan Anda
+1325|Pesan belum dibaca
+1326|Beri suara atas pembagian kas
+1327|Dukung usulan kas
+1328|Belum ada foto. Iklan berfoto lebih laku.
+1329|Penjual belum menambahkan foto.
+1330|Cara menjual
+1331|Anda menerbitkan
+1332|Tawaran Anda muncul di pasar yang Anda pilih, di negara Anda, dan di halaman usaha Anda.
+1333|Pembeli membayar ke rekening bersama
+1334|Uang disimpan aman sampai pekerjaan atau barang diserahkan. Tidak ada yang bisa memakainya di antara waktu itu.
+1335|Anda mengirim
+1336|Tandai pesanan terkirim. Untuk pekerjaan besar, bagi harga menjadi beberapa tahap; tiap tahap dibayar saat selesai.
+1337|Anda dibayar
+1338|Saat pembeli mengonfirmasi, atau otomatis setelah 7 hari tanpa keluhan.
+1339|Biaya per pasar
+1340|Negara Anda juga memungut pajak kecil atas setiap penjualan selesai, yang ditetapkan gubernur terpilih. Pajak itu masuk ke kas.
+1341|Beranda
+1342|Econarca sedang dalam pemeliharaan sebentar. Anda bisa melihat-lihat; perubahan ditunda.
+1343|Kota
+1344|Alun-alun
+1345|Desain lama
+1346|Mengirim.
+1347|Kota
+1348|Ketuk bangunan untuk masuk.
+1349|Di alun-alun kota
+1350|Tempat di kota
+1351|Pilih negara Anda
+1352|Cari negara
+1353|Peta dunia. Seret untuk menggeser, gulir atau cubit untuk memperbesar, ketuk sebuah negara.
+1354|Memuat peta
+1355|Perbesar
+1356|Perkecil
+1357|Seluruh dunia
+1358|Semua negara dalam daftar
+1359|Apa yang baru di pekerjaan atau kota Anda?
+1360|Foto
+1361|Unggah sebagai
+1362|untuk mengunggah, menyukai, dan berkomentar.
+1363|komentar
+1364|Alun-alun sepi. Jadilah yang pertama mengunggah.
+1365|Unggahan lama
+1366|Di sekitar kota
+1367|Umumkan juga di alun-alun kota
+1368|Beberapa kata untuk alun-alun (opsional)
+1369|Balai kota
+1370|Pilih gubernur, lihat kerja dewan dan pajak yang mereka tetapkan.
+1371|Uang negara: apa yang masuk, dan untuk apa warga memutuskan membelanjakannya.
+1372|Gedung pengadilan
+1373|Peninjau berkualifikasi menyelesaikan sengketa antara pembeli dan penjual berdasarkan bukti.
+1374|Lima lapak: kerja daring, kerja di alamat Anda, toko, barang bekas, makanan lokal.
+1375|Balai serikat
+1376|Setiap usaha dan profesional di negara ini, menurut profesi dan kota.
+1377|Alun-alun kota
+1378|Apa yang diunggah warga dan usaha hari ini. Katakan sesuatu, sukai, berkomentar.
+1379|Pesanan Anda: kirim, konfirmasi, cairkan tahap, buka sengketa.
+1380|Bank
+1381|Dompet Anda: saldo, setiap pembayaran, uang uji gratis selama uji coba.
+1382|Pengumuman, lowongan, dan acara, di samping Berita Negara.
+1383|Rumah klub
+1384|Grup seputar profesi, hobi, atau tempat.
+1385|Pelabuhan
+1386|Perdagangan dengan negara lain dan bea yang dikenakan tiap negara.
+1387|Observatorium
+1388|Angka seluruh ekonomi, dihitung dari buku besar.
+1389|Akun ini tidak bisa mengunggah.
+1390|Kursi kosong
+1391|Warga memilih empat anggota dewan. Bersama gubernur, mereka menetapkan berapa yang didapat setiap penggunaan anggaran; lalu warga memberi suara.
+1392|Pemilihan dewan
+1393|Empat kursi. Setiap warga punya satu suara dewan; empat orang dengan suara terbanyak terpilih.
+1394|Mencalonkan diri untuk dewan
+1395|Untuk siapa Anda akan bersuara di dewan?
+1396|Anda bisa mencalonkan diri untuk satu jabatan di setiap pemilu. Mencalonkan diri untuk dewan mengeluarkan Anda dari daftar gubernur.
+1397|Anggota dewan
+1398|Warga memilih empat anggota dewan, satu orang satu suara, agar dewan mewakili lebih dari sekadar mayoritas. Bersama gubernur, mereka menetapkan berapa yang didapat setiap penggunaan anggaran; lalu warga memberi suara.
+1399|Warga memilih gubernur dan empat anggota dewan setiap bulan. Bersama-sama mereka menetapkan jumlah di langkah 3; tak satu pun boleh menerima uang dari putaran itu atau memberi suara atasnya.
+1400|Mundur
+1401|Dewan belum terpilih. Pemilu berikutnya akan mengisi kursinya.
+1402|Anda mencalonkan diri untuk dewan.
+1403|Anda mundur dari dewan.
+1404|Anggota dewan dipilih oleh warga. Hanya anggota itu sendiri yang bisa mundur.
+1405|Negara lain
+1406|Anda mengunggah di alun-alun negara lain. Anda bisa melakukannya tiga kali sehari.
+1407|Bersikaplah ramah dan tetap pada topik. Kata kasar, unggahan berulang, dan banjir tautan dihentikan otomatis.
+1408|diedit
+1409|Opsi
+1410|Reaksi
+1411|Bagikan
+1412|Tautan disalin.
+1413|Anda di sini
+1414|Foto sebelumnya
+1415|Foto berikutnya
+1416|Layar penuh
+1417|bulan
+1418|Uji coba: harga dalam USDC uji. Tidak ada uang sungguhan yang berpindah tangan di sini; jika bertemu langsung, Anda juga bisa sepakat membayar dengan mata uang lokal.
+1419|untuk
+1420|rincian
+1421|Bagikan di salah satu grup Anda
+1422|Grup
+1423|Beberapa kata (opsional)
+1424|Bagikan di grup
+1425|Lainnya dari penjual ini
+1426|Salin tautan
+1427|Tempat pekerjaan dilakukan atau barang bisa dilihat. Pembeli mencari menurut kota.
+1428|Tulis sebanyak yang Anda perlukan. Baris kosong memulai paragraf baru; baris yang diawali - menjadi butir daftar.
+1429|Foto (maks. 12)
+1430|Beberapa kata tidak diterima. Versi yang lebih santun ada di kotak: periksa lalu unggah lagi.
+1431|Terlalu banyak tautan dalam satu unggahan. Sisakan paling banyak tiga.
+1432|Mohon jangan menulis semuanya dengan huruf kapital.
+1433|Mohon jangan mengulang karakter atau kata yang sama berkali-kali.
+1434|Anda sudah mengunggah teks ini. Ubah atau unggah sesuatu yang baru.
+1435|Anda bisa mengunggah di alun-alun negara lain tiga kali sehari.
+1436|Hanya penulis yang bisa mengubah unggahan ini.
+1437|Anda sudah menulis komentar ini di sini.
+1438|Terlalu banyak komentar dalam waktu singkat. Tunggu sebentar lalu coba lagi.
+1439|Hanya penulis yang bisa mengubah komentar ini.
+1440|Anda sudah mengunggah teks ini di grup ini.
+1441|Tawaran ini sudah dibagikan di grup ini dalam tujuh hari terakhir.
+1442|Masukkan jumlah yang valid
+1443|Jumlah harus antara 0,01 dan 1.000.000
+1444|Masukkan alamat email yang valid
+1445|Masukkan nama tampilan
+1446|Pesanan ini tidak dalam sengketa.
+1447|Loket USDC uji sedang tutup.
+1448|USDC uji sudah diambil untuk akun ini
+1449|Akun admin tidak bisa dihapus dari situs web.
+1450|Iklan tidak ditemukan
+1451|Anda tidak bisa membeli iklan Anda sendiri
+1452|Pesanan ini tidak bisa ditandai terkirim
+1453|Pesanan ini tidak bisa dikonfirmasi
+1454|Pesanan ini tidak bisa dikembalikan dananya
+1455|Hanya pesanan yang belum dikirim yang bisa dibatalkan.
+1456|Sebutkan apa yang salah, dalam satu atau dua kalimat.
+1457|Pesanan ini tidak bisa disengketakan.
+1458|Pilih pasar
+1459|Masukkan judul
+1460|Masukkan kota, kabupaten, atau desa tempat ini ditawarkan.
+1461|Beberapa kata di judul atau deskripsi tidak diterima. Mohon tulis ulang.
+1462|Tawaran ini sudah tidak tersedia.
+1463|Masukkan nomor warga orang yang Anda usulkan.
+1464|Tindakan tidak dikenal.
+1465|Pilih berkas CV Anda dulu.
+1466|Tidak ada yang bisa dipakai di CV ini. Isi kolom secara manual, atau coba PDF dengan teks asli.
+1467|Kata sandi salah. Tidak ada yang diubah.
+1468|Tulis alasan perubahan ini. Tidak ada yang diubah.
+1469|Itu tidak terlihat seperti kode verifikasi Google.
+1470|Rumah dan apartemen
+1471|Mobil dan kendaraan
+1472|Apartemen, rumah, tanah, dan kantor, dijual atau disewakan, dari pemilik dan agen.
+1473|Mobil, motor, van, dan suku cadang, dari pemilik dan dealer.
+1474|Perangkat lunak dan aplikasi
+1475|Lisensi perangkat lunak
+1476|Apartemen
+1477|Rumah
+1478|Tanah
+1479|Kantor dan ruko
+1480|Kamar
+1481|Rumah liburan
+1482|Mobil
+1483|Motor
+1484|Van dan truk
+1485|Mesin pertanian
+1486|Suku cadang dan aksesori
+1487|Perahu
+1488|Dijual atau disewakan
+1489|Luas (m²)
+1490|Lantai
+1491|Tahun dibangun
+1492|Pemanas
+1493|Merek
+1494|Model
+1495|Kilometer
+1496|Bahan bakar
+1497|Transmisi
+1498|Dijual
+1499|Disewakan, per bulan
+1500|Bensin
+1501|Diesel
+1502|Hibrida
+1503|Listrik
+1504|LPG
+1505|Manual
+1506|Otomatis
+1507|Suka
+1508|Cinta
+1509|Lucu
+1510|Mengejutkan
+1511|Sedih
+1512|Hebat
+1513|Pusat penyelesaian
+1514|Posisi kasus
+1515|Tim
+1516|Langkah berikutnya pada
+1517|Jika penjual tidak menjawab sampai saat itu, uang otomatis kembali ke pembeli.
+1518|Jika tidak ada yang banding sampai saat itu, keputusan berlaku.
+1519|Jika peninjau belum selesai sampai saat itu, tim Econarca yang memutuskan.
+1520|Buka kasus
+1521|Tulis ke penjual dulu: kebanyakan masalah selesai di sana. Buka kasus jika bicara tidak membantu. Uang tetap di rekening bersama sampai kasus selesai.
+1522|Masalah apa?
+1523|Yang disepakati
+1524|Penawaran, harga, tanggal, apa saja yang termasuk.
+1525|Yang diminta atau diubah kemudian
+1526|Apa yang salah
+1527|Bukti: foto barang atau pekerjaan, tangkapan layar pesan (maks. 8)
+1528|Buka kasus
+1529|Penawaran, sebagaimana adanya
+1530|Masalah
+1531|Berkas kasus
+1532|Tim Econarca
+1533|Bukti
+1534|Belum ada apa-apa di berkas.
+1535|Jawaban Anda
+1536|Jumlah yang dikembalikan (hanya untuk pengembalian sebagian)
+1537|Jelaskan
+1538|Bukti (maks. 8 foto)
+1539|Kirim jawaban saya
+1540|Tawaran penjual
+1541|Kembalikan sebagian uang
+1542|Perbaiki masalah sebelum tanggal tertentu
+1543|Minta keputusan
+1544|Bisa setelah penjual menjawab, atau setelah tiga hari.
+1545|Banding atas keputusan
+1546|Hanya dengan fakta baru. Tim Econarca akan meninjau seluruh kasus.
+1547|Banding
+1548|Tambah bukti
+1549|Tambahkan ke berkas kasus
+1550|Putuskan berdasarkan bukti dan apa yang disepakati. Nama pembeli dan penjual disembunyikan dari Anda.
+1551|Cara kasus diputus, dan hukum yang melindungi Anda
+1552|Kasus selesai
+1553|Diselesaikan kedua pihak
+1554|Peninjau berkualifikasi
+1555|Cara masalah diselesaikan
+1556|Bicara dulu
+1557|Tulis ke pihak lain dari pesanan. Kebanyakan masalah berakhir di sana.
+1558|Buka kasus dengan bukti
+1559|Sebutkan apa yang disepakati, apa yang diminta kemudian, dan apa yang salah; tambahkan foto. Uang tetap di rekening bersama.
+1560|Penjual punya tiga hari
+1561|Pengembalian dana, pengembalian sebagian, perbaikan sebelum tanggal tertentu, atau pendapatnya dengan bukti. Tanpa jawaban berarti dana kembali otomatis.
+1562|Peninjau berkualifikasi memutuskan
+1563|Jika masih tidak sepakat, tiga peninjau dengan rekam jejak panjang dan bersih memutuskan: pengembalian dana, bayar penjual, atau dibagi. Bukan diundi.
+1564|Banding ke tim
+1565|Dalam dua hari, dengan fakta baru. Pesanan bernilai tinggi selalu ditangani tim Econarca.
+1566|Kasus Anda
+1567|Jadi peninjau
+1568|Peninjau adalah warga dengan rekam jejak panjang dan bersih. Mereka dipilih untuk setiap kasus berdasarkan pengalaman di pasar yang sama dan sedikitnya kasus yang baru mereka tangani, tidak pernah diundi, dan tidak pernah jika pernah bertransaksi dengan salah satu pihak.
+1569|Warga minimal 90 hari
+1570|Minimal 10 pesanan selesai
+1571|Tidak ada kasus yang kalah dalam setahun terakhir
+1572|Anda ada di daftar peninjau.
+1573|Keluar dari daftar
+1574|Panduan peninjau
+1575|Putuskan hanya berdasarkan apa yang disepakati dan bukti di berkas.
+1576|Tidak adanya bukti pengiriman memberatkan penjual; tidak adanya bukti cacat memberatkan pembeli.
+1577|Pilih pembagian jika kedua pihak sama-sama sebagian benar.
+1578|Jangan pernah menghubungi para pihak. Laporkan setiap konflik kepentingan dan jangan memberi suara.
+1579|Saya sudah membaca panduan dan akan mengikutinya.
+1580|Gabung sebagai peninjau
+1581|Anda belum bisa meninjau kasus: lihat apa yang masih kurang.
+1582|Econarca mempertemukan pembeli dan penjual. Kontrak setiap pesanan ada antara pembeli dan penjual; Econarca bukan pihak di dalamnya dan tidak bertanggung jawab atas barang atau pekerjaan. Yang dilakukan Econarca adalah menahan uang di rekening bersama dan menjalankan proses yang adil dan terdokumentasi untuk menentukan siapa yang menerimanya.
+1583|Langkah dan tenggatnya
+1584|Pembeli membuka kasus dengan bukti. Penawaran saat pesanan dibayar disimpan di berkas.
+1585|Penjual punya 3 hari untuk menjawab. Tanpa jawaban, dana pembeli dikembalikan otomatis.
+1586|Jika tidak ada kesepakatan, tiga peninjau berkualifikasi memutuskan dalam 3 hari: pengembalian dana, bayar penjual, atau dibagi.
+1587|Keputusan berlaku setelah 2 hari kecuali salah satu pihak banding dengan fakta baru; lalu tim Econarca yang memutuskan.
+1588|Pesanan senilai 500 USDC atau lebih, dan kasus tanpa cukup peninjau berkualifikasi, diputus oleh tim Econarca.
+1589|Siapa yang bisa meninjau
+1590|Warga minimal 90 hari, dengan minimal 10 pesanan selesai dan tidak ada kasus yang kalah dalam setahun terakhir, yang sudah membaca panduan peninjau. Tidak pernah orang yang pernah bertransaksi dengan salah satu pihak atau mendaftar dari jaringan yang sama. Peninjau melihat kasus tanpa nama para pihak.
+1591|Hukum yang berlaku
+1592|Direktif Hak Konsumen UE 2011/83/EU: saat membeli jarak jauh dari pelaku usaha, Anda biasanya punya 14 hari untuk membatalkan.
+1593|Direktif Penjualan Barang UE (EU) 2019/771: barang yang dibeli dari pelaku usaha harus sesuai kontrak, dengan jaminan hukum minimal dua tahun.
+1594|Undang-Undang Layanan Digital UE (EU) 2022/2065: marketplace harus mengidentifikasi penjual usaha (Pasal 30), menyediakan sistem pengaduan (Pasal 20), dan akses ke penyelesaian sengketa di luar pengadilan yang tersertifikasi untuk keputusan platform (Pasal 21).
+1595|Jual beli antara dua perorangan biasanya tidak tercakup hukum perlindungan konsumen; kesepakatan di antara mereka dan bukti yang menentukan.
+1596|Hukum konsumen nasional juga berlaku: di Rumania, otoritas konsumen ANPC dan Kitab Undang-Undang Hukum Perdata; di setiap negara, lembaga konsumen dan pengadilannya sendiri.
+1597|Platform penyelesaian sengketa daring UE ditutup pada 20 Juli 2025. Untuk sengketa konsumen dengan penjual usaha, Anda tetap bisa memakai lembaga penyelesaian sengketa alternatif yang diakui di negara Anda, atau Pusat Konsumen Eropa untuk penjual di negara UE lain.
+1598|Keputusan di Econarca tidak menghapus hak Anda untuk ke pengadilan atau ke otoritas konsumen.
+1599|Selama uji coba semua uang adalah USDC uji. Aturan ini akan ditinjau pengacara sebelum uang sungguhan diaktifkan.
+1600|Buka berkas kasus
+1601|Tulis ke penjual
+1602|Ada masalah: buka kasus
+1603|Apa itu Econarca?
+1604|Econarca adalah pasar dan bangsa warga: orang-orang di {country} menawarkan jasa, pekerjaan di lokasi, barang, rumah, dan mobil, serta menjalankan kas, balai kota, dan pusat penyelesaian mereka sendiri.
+1605|Bagaimana cara mencari pekerjaan atau pelanggan di {country}?
+1606|Jadilah warga, pilih profesi dan kota Anda, lalu terbitkan tawaran Anda. Pembeli mencari menurut pasar, profesi, dan kota; halaman usaha dan CV Anda membantu mereka memilih Anda.
+1607|Bagaimana uang saya dilindungi?
+1608|Pembeli membayar ke rekening bersama. Uang sampai ke penjual saat pembeli mengonfirmasi, setelah masa pencairan, atau setelah keputusan pusat penyelesaian.
+1609|Berapa biayanya?
+1610|Menerbitkan gratis. Komisi kecil hanya diambil dari penjualan yang selesai, dan pajak negara, yang ditetapkan gubernur terpilih, masuk ke kas negara. Semua tarif terbuka di halaman transparansi.
+1611|Apakah ini uang sungguhan?
+1612|Belum: uji coba berjalan dengan USDC uji. USDC asli akan diaktifkan setelah Econarca memiliki cukup warga sehingga hal itu masuk akal. Jika bertemu langsung, Anda juga bisa sepakat membayar dengan mata uang lokal di luar platform.
+1613|Siapa yang menjalankan {country} di Econarca?
+1614|Warganya: setiap bulan mereka memilih gubernur dan empat anggota dewan, serta memberi suara tentang penggunaan kas.
+1615|Pertanyaan tentang Econarca di {country}
+1616|USDC sungguhan: belum
+1617|Saat ini setiap saldo di Econarca adalah USDC uji: tidak bernilai dan tidak bisa ditarik. Anda tetap bisa menerbitkan, membeli, menjual, dan memakai setiap layanan dengannya. Jika bertemu pembeli atau penjual secara langsung, Anda bisa sepakat membayar dengan mata uang lokal di luar platform; Econarca tidak menangani uang itu.
+1618|USDC asli akan diaktifkan setelah Econarca memiliki cukup warga sehingga hal itu masuk akal. Saat itu Anda bisa menerima pembayaran ke dompet Anda sendiri. Anda sudah bisa menyimpan alamat USDC di sini sekarang, beberapa sekaligus jika mau, dan menghapusnya kapan saja. Econarca tidak pernah meminta kunci pribadi atau kata pemulihan Anda.
+1619|Tambah alamat USDC
+1620|Jaringan
+1621|Alamat
+1622|Nama (opsional)
+1623|Misalnya: dompet di ponsel saya
+1624|Simpan alamat
+1625|Data hukum
+1626|Perusahaan dan pengusaha perorangan terdaftar bisa menampilkan data resminya. Data langsung diperiksa di register publik: ANAF di Rumania, VIES untuk nomor PPN UE.
+1627|Dikonfirmasi oleh
+1628|pada
+1629|Nama resmi
+1630|Nomor perusahaan (CUI, nomor registrasi)
+1631|Nomor PPN
+1632|Simpan dan periksa
+1633|Perusahaan terverifikasi
+1634|No. perusahaan
+1635|PPN
+1636|belum diperiksa
+1637|Membuka kasus
+1638|Menambah bukti
+1639|Mengembalikan uang
+1640|Menawarkan pengembalian sebagian
+1641|Menawarkan perbaikan
+1642|Menjawab dan tidak setuju
+1643|Menerima tawaran
+1644|Menolak tawaran
+1645|Meminta keputusan
+1646|Peninjau dipilih
+1647|Dikirim ke tim Econarca
+1648|Peninjau memutuskan
+1649|Mengajukan banding
+1650|Tim memutuskan
+1651|Keputusan otomatis
+1652|Kasus ditutup
+1653|Kasus dibuka
+1654|Pembeli dan penjual berbicara
+1655|Peninjau memutuskan
+1656|Masa banding
+1657|Ditutup
+1658|Kembalikan semua uang
+1659|Saya tidak setuju: ini pendapat saya
+1660|Tim Econarca memutuskan
+1661|Kasus ini sudah ditutup.
+1662|Hanya pembeli dan penjual yang bisa menambah berkas kasus.
+1663|Hanya penjual yang bisa menjawab kasus ini.
+1664|Kasus sudah berada di tangan peninjau.
+1665|Tawarkan sebagian harga: lebih dari nol dan kurang dari seluruhnya.
+1666|Sebutkan apa yang akan Anda perbaiki dan kapan.
+1667|Jelaskan pendapat Anda dalam satu atau dua kalimat.
+1668|Hanya pembeli yang bisa menjawab tawaran penjual.
+1669|Tidak ada tawaran yang menunggu jawaban.
+1670|Baca panduan peninjau dulu dan centang kotaknya.
+1671|Hanya pembeli dan penjual yang bisa meminta keputusan.
+1672|Penjual punya tiga hari untuk menjawab sebelum keputusan bisa diminta.
+1673|Pilih salah satu keputusan.
+1674|Berikan alasan Anda dalam satu atau dua kalimat.
+1675|Kasus ini tidak sedang menunggu peninjau.
+1676|Anda bukan peninjau kasus ini, atau Anda sudah memberi suara.
+1677|Hanya pembeli dan penjual yang bisa mengajukan banding.
+1678|Tidak ada keputusan untuk dibanding.
+1679|Banding memerlukan fakta baru: jelaskan dalam beberapa kalimat.
+1680|Tidak ada perusahaan dengan CUI ini di register ANAF.
+1681|Wajib pajak tidak aktif di register ANAF.
+1682|Register PPN negara ini sedang tidak merespons. Coba lagi nanti.
+1683|Register tidak bisa dihubungi. Coba lagi nanti.
+1684|Belum ada register publik gratis yang terhubung untuk negara ini. Nomor ditampilkan sesuai yang Anda masukkan.
+1685|Buat halaman usaha Anda dulu.
+1686|Masukkan nomor perusahaan atau nomor PPN.
+1687|Pilih jaringan alamat.
+1688|Ini tidak terlihat seperti alamat di jaringan itu. Salin lagi dari aplikasi dompet Anda.
+1689|Paling banyak sepuluh alamat. Hapus satu dulu.
+1690|Alamat ini sudah ada di daftar Anda.
+1691|Alamat ini tidak ada di daftar Anda.
+1692|Diunggah di alun-alun kota.
+1693|Dibagikan di grup.
+1694|Tidak sampai
+1695|Tidak sesuai deskripsi
+1696|Pekerjaan belum selesai
+1697|Kualitas buruk
+1698|Lainnya
+1699|Bagi uang sama rata
+1700|Apa yang ditawarkan penjual saat kasus dibuka (iklannya bisa berubah kemudian).
+1701|Tujuh pasar: kerja daring, kerja di alamat Anda, toko, barang bekas, makanan lokal, rumah, dan mobil.
+1702|Peninjau
+1703|Sengketa antara pembeli dan penjual diselesaikan dulu dengan bicara, lalu oleh tiga peninjau berkualifikasi dengan rekam jejak panjang dan bersih. Tidak pernah diundi.
+1704|Jika ada masalah, buka kasus. Penjual bisa mengembalikan dana, atau tiga peninjau berkualifikasi yang memutuskan.
+1705|Tiga peninjau berkualifikasi dengan rekam jejak panjang dan bersih untuk setiap kasus. Bukan undian, bukan operator, bukan gubernur.
+1706|Pembayaran yang disengketakan tetap di rekening bersama sampai kasus diputus. Peninjau belum dibayar.
+1707|Peninjau berkualifikasi menyelesaikan sengketa antara pembeli dan penjual berdasarkan bukti.
+1708|Lupa kata sandi?
+1709|Periksa email Anda.
+1710|Jika ada akun yang memakai alamat ini, kami sudah mengirim tautan untuk memilih kata sandi baru. Tautan berlaku satu jam.
+1711|Jika belum sampai dalam beberapa menit, periksa folder spam Anda.
+1712|Masukkan email akun Anda. Kami akan mengirim tautan untuk memilih kata sandi baru.
+1713|Kirim tautan
+1714|Pilih kata sandi baru
+1715|Tautan ini sudah kedaluwarsa atau sudah dipakai. Minta tautan baru.
+1716|Kirim tautan baru
+1717|Perangkat lain yang masuk ke akun ini akan dikeluarkan.
+1718|Simpan kata sandi baru
+1719|Kode autentikator
+1720|Kode 6 digit dari aplikasi autentikator Anda
+1721|Lima kode yang salah akan mengunci langkah ini selama 15 menit. Ponsel hilang? Tulis ke support@econarca.com.
+1722|Kontak dan laporan bug
+1723|Terima kasih. Pesan Anda sudah kami terima.
+1724|Nomor
+1725|Kami membaca setiap laporan. Jika butuh detail lain, kami akan membalas ke email Anda; periksa juga folder spam.
+1726|Menemukan sesuatu yang tidak berfungsi atau tampak salah? Ceritakan apa yang Anda lakukan dan apa yang terjadi. Tangkapan layar sangat membantu.
+1727|Tentang apa?
+1728|Ada yang tidak berfungsi (bug)
+1729|Pertanyaan
+1730|Ide
+1731|Email Anda
+1732|Halaman tempat kejadian (opsional)
+1733|Apa yang terjadi?
+1734|Tangkapan layar atau foto (maksimal 4)
+1735|Hanya tim kami yang bisa melihatnya. Tutupi kata sandi dan data pribadi sebelum mengirim.
+1736|terkonfirmasi
+1737|Konfirmasikan email Anda: kami mengirim tautan ke
+1738|Jika belum sampai, periksa folder spam.
+1739|Kirim ulang
+1740|Kode autentikator (opsional)
+1741|Aktif
+1742|Setelah kata sandi, proses masuk meminta kode 6 digit dari aplikasi autentikator Anda.
+1743|Matikan autentikator
+1744|Kode 6 digit saat ini
+1745|Matikan
+1746|Langkah kedua menjaga akun Anda tetap aman meskipun ada yang tahu kata sandi Anda. Tambahkan kunci ini ke aplikasi autentikator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), lalu konfirmasi dengan kode.
+1747|Kunci
+1748|Buka di aplikasi autentikator di ponsel ini
+1749|Kode 6 digit yang ditampilkan aplikasi
+1750|Simpan salinan kunci di tempat aman. Jika ponsel hilang, tulis ke support@econarca.com dan kami akan meresetnya setelah memastikan itu Anda.
+1751|Aktifkan
+1752|Laporkan bug
+1753|Kami sudah mengirim tiga email dalam jam ini. Tunggu sebentar, dan periksa folder spam.
+1754|Konfirmasikan email Anda dulu. Kami sudah mengirim tautan; jika belum sampai, periksa folder spam atau kirim ulang dari profil Anda.
+1755|Terlalu banyak percobaan. Tunggu satu jam lalu coba lagi.
+1756|Autentikator sudah aktif.
+1757|Autentikator sudah nonaktif.
+1758|Jelaskan apa yang terjadi dalam beberapa kata.
+1759|Anda sudah mengirim banyak laporan hari ini. Terima kasih; kami akan membacanya sebelum laporan lain masuk.
+1760|Masuk lagi: langkah kode sudah kedaluwarsa setelah 10 menit.
+1761|Email Anda sudah terkonfirmasi. Terima kasih.
+1762|Kami sudah mengirim ulang emailnya. Jika belum sampai dalam beberapa menit, periksa folder spam.
+1763|Kata sandi baru Anda sudah disimpan. Masuk dengan kata sandi itu.
+1764|Autentikator aktif. Mulai sekarang, proses masuk akan meminta kode.
+1765|Autentikator nonaktif.
+1766|Tulis ke Econarca, atau laporkan bug dengan tangkapan layar.
+1767|Kami mengirim email untuk mengonfirmasi alamat Anda. Jika belum sampai dalam beberapa menit, periksa folder spam.
+1768|Konfirmasikan email Anda untuk Econarca
+1769|Atur ulang kata sandi Econarca Anda
+1770|Tulis kepada kami, atau laporkan bug dengan tangkapan layar agar kami bisa memperbaikinya.
+1771|Halo {name},
+1772|Konfirmasikan alamat email Anda untuk Econarca dengan membuka tautan ini:
+1773|Tautan berlaku selama 48 jam. Jika Anda tidak membuat akun, abaikan email ini.
+1774|Seseorang meminta pengaturan ulang kata sandi akun Econarca Anda. Untuk memilih kata sandi baru, buka tautan ini:
+1775|Tautan berlaku satu jam dan hanya bisa dipakai sekali. Jika itu bukan Anda, abaikan email ini; kata sandi Anda tidak berubah.
+1776|{country} di Econarca: jasa, pekerjaan di lokasi, toko, barang bekas, dan makanan lokal yang ditawarkan warganya.
+1777|{country} di Econarca: kota yang Anda bangun dengan bekerja.
+1778|Econarca, {country}: apa yang diposting warga dan bisnis.
+1779|{country} di Econarca: jasa, pekerjaan, dan barang yang ditawarkan.
+1780|{city}, {country}: warga, bisnis, dan listing di Econarca.
+1781|Uang publik, {country} di Econarca: dari mana asalnya, bagaimana warga memutuskan penggunaannya, dan ke mana perginya.
+1782|Cara Econarca menyelesaikan masalah antara pembeli dan penjual, serta hukum yang melindungi keduanya.
+1784|pasar online, jasa, kerja freelance, lowongan kerja lokal, jual beli, barang bekas, makanan lokal, toko, game ekonomi, warga, pemilu
+1785|Jasa, pekerjaan, dan barang: {country}
+1786|Halaman usaha Anda sudah siap. Tambahkan apa yang Anda tawarkan: setiap iklan muncul di sini dan bisa ditemukan di Google.
+1787|Halaman usaha Anda kini menjadi perusahaan. Undang orang-orang yang bekerja sama dengan Anda.
+1788|Perusahaan ditutup. Halaman usaha Anda tetap ada.
+1789|Tampilkan juga di pasar, tidak hanya di halaman usaha saya
+1790|Bagaimanapun, iklan ini ada di halaman usaha Anda dan bisa ditemukan di Google.
+1791|Sudah dipublikasikan di halaman usaha Anda
+1792|Tim
+1793|Belum ada yang ditawarkan. Tambahkan produk atau layanan pertama Anda: akan muncul di sini dan bisa ditemukan di Google.
+1794|Bekerja sama dengan orang lain di bawah nama ini? Jadikan halaman ini perusahaan dan undang mereka. Setiap orang tetap dibayar untuk iklannya sendiri.
+1795|Jadikan perusahaan
+1796|Perusahaan adalah halaman usaha Anda dengan sebuah tim. Anda tidak memerlukannya untuk berjualan: halaman usaha Anda sudah cukup. Jadikan perusahaan saat Anda bekerja sama dengan orang lain di bawah satu nama.
+1797|Halaman usahanya dibuat bersamanya.
+1798|Halaman Anda untuk apa yang Anda jual atau tawarkan, bisa ditemukan di Google. Tambahkan tim untuk menjadikannya perusahaan.
+1799|hanya di halaman usaha Anda
+1800|Blokir
+1801|Buka blokir
+1802|Warga yang diblokir
+1803|Pesan dihapus
+1804|Anda memblokir warga ini. Mereka tidak dapat menulis kepada Anda.
+1805|Tidak ada yang diblokir.
+1806|Diblokir. Mereka tidak dapat menulis kepada Anda lagi.
+1807|Blokir dibuka.
+1808|Hanya pengirim yang dapat mengubah pesan.
+1809|Pesan ini telah dihapus.
+1810|{name} terpilih sebagai gubernur.
+1811|Pemilihan ditutup tanpa suara. Jabatan tetap seperti semula.
+1812|Tidak ada calon dewan yang mendapat suara. Dewan tetap seperti semula.
+1813|Terpilih menjadi anggota dewan: {names}.
+1814|{name} mencalonkan diri sebagai gubernur.
+1815|{name} mencalonkan diri untuk dewan.
+1816|{name} menerima usulan dan mencalonkan diri sebagai gubernur.
+1817|Bea masuk ditetapkan {duty}% untuk barang yang dibeli dari negara lain. Hanya pesanan baru.
+1818|Pajak ditetapkan {services}% untuk jasa dan {goods}% untuk barang. Hanya pesanan baru.
+1819|Pajak ditetapkan oleh operator {services}% untuk jasa dan {goods}% untuk barang. Hanya pesanan baru.
+1820|{name} terpilih sebagai wali kota {city}.
+1821|{name} mencalonkan diri sebagai wali kota {city}.
+1822|Kasus {case} ditutup: uang dikembalikan kepada pembeli.
+1823|Kasus {case} ditutup: penjual dibayar.
+1824|Kasus {case} ditutup: uang dibagi antara pembeli dan penjual.
+1825|{name} terpilih sebagai gubernur (pemerintahan demo).
+1826|{name} keluar dari dewan.
+1827|Usulan baru di putaran anggaran {round}: "{title}", {amount} USDC untuk {name}.
+1828|Putaran anggaran {round}: pembagian {amount} USDC ditetapkan otomatis menurut dukungan. Warga memilih selama {days} hari.
+1829|Putaran anggaran {round}: pembagian {amount} USDC ditetapkan oleh gubernur dan dewan. Warga memilih selama {days} hari.
+1830|Putaran anggaran {round} ditutup tanpa keputusan: tidak ada usulan yang didukung. Putaran baru dibuka.
+1831|Putaran anggaran {round}: {count} usulan berlanjut. Gubernur dan dewan menetapkan jumlahnya dalam batas {amount} USDC.
+1832|Putaran anggaran {round} gugur: kurang dari {min} warga memilih. Uang tetap di kas negara.
+1833|Putaran anggaran {round} ditolak: {pct}% setuju. Uang tetap di kas negara.
+1834|Putaran anggaran {round} disetujui dengan {pct}% setuju: {amount} USDC dibayarkan dari kas negara.
+1835|Seluruh ekonomi
+1836|Harga dari waktu ke waktu
+1837|Indeks harga: harga rata-rata tiap pasar dibandingkan minggu perdagangan pertamanya (= 100), 12 minggu terakhir.
+1838|Belum cukup perdagangan untuk menggambar harga dari waktu ke waktu.
+1839|Halaman ini tidak ada
+1840|Alamatnya mungkin salah ketik, atau halaman telah dihapus pemiliknya.
+1841|Ada yang salah di pihak kami
+1842|Tidak ada yang hilang dan tidak ada uang yang berpindah. Kembali dan coba sekali lagi; jika Anda mengirim foto, coba yang lebih kecil.
+1843|Berkas terlalu besar
+1844|Foto bisa sampai 20 MB. Pilih yang lebih kecil dan coba lagi.
+1845|Formulir kedaluwarsa
+1846|Kembali, muat ulang halaman, lalu kirim lagi. Tidak ada yang berubah.
+1847|Ini tidak dapat dilakukan
+1848|Kembali dan coba lagi.
+1849|Kembali
+1850|Jika terus terjadi, tulis ke {email} dan ceritakan apa yang sedang Anda lakukan. Kode {code}.
+1851|Peninjau diganti
+1852|Keuntungan dihitung per negara: yang diperoleh di negara Anda hanya dibagi di antara warganya, dan bagi Anda hanya warga yang Anda undang di negara Anda sendiri yang dihitung.
+1853|mengusulkan Anda untuk dewan.
+1854|Nomor warga atau nama lengkap
+1855|Tidak ada warga negara ini dengan nama atau nomor itu.
+1856|Buku putih
+1857|Tanya jawab
+1858|Cara menggunakan Econarca
+1859|Komisi platform per pasar
+1860|Terakhir diperbarui
+1861|Pertanyaan orang tentang Econarca: keamanan, biaya, bonus bulanan, pemilihan, sengketa, enkripsi, dan USDC sungguhan.
+1862|Langkah demi langkah: menjadi warga, menjual, membeli dengan aman, membuka halaman usaha, menyelesaikan masalah, memilih, ikut mengelola kas negara, mengundang, dan melindungi akun Anda.
+1863|Apa itu Econarca, masalah apa yang diselesaikannya, bagaimana ekonomi, bagi hasil, dan pemerintahannya bekerja, keamanannya, serta rencana untuk USDC sungguhan.
+1864|Apa itu Econarca
+1865|Econarca adalah pasar sekaligus bangsa warga di setiap negara di dunia.
+1866|Orang menawarkan jasa, pekerjaan di lokasi, barang toko, barang bekas, makanan lokal, rumah, dan kendaraan, dan pembeli membayar melalui rekening penampung.
+1867|Setiap negara di Econarca dijalankan oleh warganya sendiri: setiap bulan mereka memilih gubernur dan dewan, memutuskan penggunaan kas negara lewat pemungutan suara, dan menyelesaikan sengketa melalui peninjau yang memenuhi syarat.
+1868|Econarca dibangun dan dioperasikan oleh Qubitpage. Selama uji coba, semua saldo adalah USDC uji: belum ada yang memakan biaya atau menghasilkan uang sungguhan.
+1869|Masalah yang dihadapi orang hari ini
+1870|Mencari pekerjaan yang jujur dan pelanggan yang jujur itu sulit. Perajin lokal, petani, dan toko kecil bergantung pada platform besar yang memungut biaya tinggi, menyembunyikan aturan, dan bisa menutup akun tanpa penjelasan.
+1871|Pembeli dan penjual yang tidak saling kenal tidak punya cara aman untuk membayar: salah satu pihak selalu menanggung risiko mengirim uang atau barang lebih dulu.
+1872|Pembayaran antarnegara lambat dan mahal, dan banyak orang tidak punya rekening bank atau kartu yang bisa dipakai di luar negeri.
+1873|Ulasan palsu, akun palsu, dan sengketa yang tidak jelas membuat perdagangan daring terasa tidak aman.
+1874|Warga jarang melihat bagaimana uang publik dipungut dan dibelanjakan, dan hampir tidak punya suara di dalamnya.
+1875|Apa yang diselesaikan Econarca
+1876|Rekening penampung untuk setiap pesanan: uang pembeli menunggu di rekening netral dan baru sampai ke penjual ketika pembeli mengonfirmasi, ketika batas waktu pencairan lewat, atau setelah keputusan sengketa.
+1877|Biaya rendah dan terbuka: komisi kecil hanya diambil dari penjualan yang selesai, dan tarif setiap pasar ditampilkan sebelum Anda membeli atau menjual.
+1878|Satu mata uang untuk semua: harga dan pembayaran dalam USDC, dolar digital, sehingga tukang bangunan di Rumania dan pelanggan di Brasil bisa berdagang tanpa penukaran uang.
+1879|Sengketa yang adil: pertama kedua pihak berbicara; lalu peninjau dengan rekam jejak panjang dan bersih memutuskan; perkara bernilai tinggi dan banding diteruskan ke staf. Tidak pernah diundi.
+1880|Uang publik yang transparan: pajak penjualan kecil di setiap negara masuk ke kas negaranya sendiri, dan warga memutuskan penggunaannya dalam putaran anggaran terbuka yang bisa diikuti siapa pun di buku besar.
+1881|Bagian keuntungan bagi orang yang membangunnya: 49% keuntungan platform dibagikan setiap bulan kepada warga yang membawa perdagangan nyata, negara demi negara.
+1882|Cara kerja ekonomi
+1883|Setiap pembayaran dicatat dua kali dalam buku besar berpasangan, sehingga total semua rekening selalu seimbang. Siapa pun dapat memeriksanya di halaman Transparansi.
+1884|Ketika pesanan selesai, penjual menerima harga dikurangi komisi platform dan pajak negara.
+1885|Komisi platform membiayai server, pengembangan, dan dukungan. Sisanya setelah biaya adalah keuntungan.
+1886|Pembukuan dilakukan per negara. 49% keuntungan setiap negara hanya dibagikan kepada warga negara tersebut; operator mengambil 51%.
+1887|Bagian Anda bergantung pada komisi dari warga yang Anda undang di negara Anda sendiri (selama 24 bulan pertama mereka) ditambah 70% komisi dari penjualan Anda sendiri, dikalikan dengan kesetiaan, yang naik dari 1,0 menjadi 2,0 dalam 24 bulan.
+1888|Tidak ada yang mendapat lebih dari 5% dana suatu negara jika kontributornya banyak; bagian yang tidak bisa diambil warga yang sudah mencapai batas diberikan kepada yang lain. Mendaftar saja tidak menghasilkan apa pun.
+1889|Cara sebuah negara memerintah dirinya sendiri
+1890|Setiap bulan warga memilih seorang gubernur dan dewan berisi empat orang. Siapa pun boleh mencalonkan diri dan siapa pun boleh mengusulkan warga lain, yang baru muncul di daftar setelah menerima.
+1891|Suara dihitung satu per orang: akun yang didaftarkan dari jaringan yang sama dihitung bersama satu kali.
+1892|Gubernur menetapkan pajak negara dalam batas tetap: jasa 1 sampai 5%, barang 0,5 sampai 2%, bea impor 0 sampai 5%. Perubahan hanya berlaku untuk pesanan baru dan diumumkan di lembaran negara.
+1893|Kas negara dibelanjakan dalam putaran anggaran: warga mengusulkan penggunaan, lima usulan dengan dukungan terbanyak maju, gubernur dan dewan menetapkan jumlahnya, lalu semua warga memilih pembagian secara keseluruhan.
+1894|Suara kas negara dibobot menurut reputasi, dari 1,0 hingga 3,0, sehingga akun palsu tidak berguna, dan tidak ada yang bisa memilih demi keuntungannya sendiri.
+1895|Keamanan dan teknologi
+1896|Econarca berjalan di server khusus miliknya sendiri, dengan Python (FastAPI) dan basis data PostgreSQL di belakang server web Caddy.
+1897|Semua koneksi memakai TLS 1.3 dengan pertukaran kunci hibrida pascakuantum (X25519 dengan ML-KEM-768), sehingga lalu lintas yang direkam tetap terlindungi bahkan dari komputer kuantum masa depan.
+1898|Server hanya dapat diakses dengan kunci Ed25519 melalui SSH yang lebih dulu menawarkan pertukaran kunci pascakuantum; kata sandi tidak bisa dipakai untuk masuk ke sana.
+1899|Kata sandi disimpan dengan scrypt berbiaya tinggi dan tidak pernah dalam bentuk yang bisa dibaca. Login dikunci setelah percobaan salah berulang, dan langkah kedua dengan aplikasi autentikator dapat diaktifkan; para administrator memakainya.
+1900|Setiap formulir dilindungi dari pemalsuan, foto yang diunggah dikodekan ulang, dan header keamanan yang ketat mencegah situs disematkan di halaman lain atau memuat skrip asing.
+1901|Tarif komisi, pemeriksaan buku besar, dan statistik terbuka untuk semua orang.
+1902|USDC sungguhan: rencananya
+1903|USDC asli akan diaktifkan setelah Econarca memiliki cukup warga sehingga hal itu masuk akal. Sampai saat itu semuanya uang uji.
+1904|Setelah itu setiap warga akan memiliki dompet pribadi di Econarca. Anda mengisinya dengan mengirim USDC dari dompet Anda sendiri atau dari bursa, melalui salah satu jaringan yang didukung.
+1905|Anda membelanjakannya di Econarca seperti sekarang: harga masuk ke rekening penampung dan sampai ke penjual ketika pesanan selesai.
+1906|Anda dapat menarik kapan saja ke alamat USDC yang tersimpan di dompet Anda. Dari sana Anda bisa menyimpannya, mengirimkannya kepada siapa pun, atau menukarnya ke mata uang lokal di bursa atau dengan kartu yang menerima USDC, di tempat yang diizinkan.
+1907|Dana penampungan yang besar akan disimpan di rekening on-chain dengan dua dari tiga tanda tangan, pemeriksaan identitas akan mengikuti hukum setiap negara, dan Econarca tidak akan pernah meminta kunci pribadi atau kata pemulihan Anda.
+1908|Apakah Econarca aman?
+1909|Pembayaran menunggu di rekening penampung sampai pesanan selesai, setiap saldo diperiksa dengan buku besar berpasangan, koneksi memakai enkripsi pascakuantum, dan sengketa diputuskan oleh peninjau yang memenuhi syarat atau staf. Selama uji coba hanya USDC uji yang dipakai, jadi tidak ada uang sungguhan yang berisiko.
+1910|Apakah Econarca gratis?
+1911|Mendaftar, memasang iklan, dan menjelajah itu gratis. Komisi kecil hanya diambil dari penjualan yang selesai; tarif setiap pasar terbuka untuk umum.
+1912|Apa itu USDC?
+1913|USDC adalah dolar digital: satu USDC dimaksudkan bernilai satu dolar AS. Econarca memakainya agar orang di berbagai negara bisa berdagang dengan satu mata uang. Selama uji coba semua USDC adalah uang uji.
+1914|Bagaimana cara saya menghasilkan uang di Econarca?
+1915|Jual jasa, tenaga, barang, atau barang yang tidak lagi Anda perlukan; bekerja untuk perusahaan di Econarca; dapatkan hibah dari kas negara; dan terima bonus kontribusi bulanan ketika Anda membawa perdagangan nyata ke negara Anda.
+1916|Bagaimana bonus bulanan bekerja?
+1917|Setiap bulan 49% keuntungan platform di negara Anda dibagikan kepada warganya menurut kontribusi: komisi dari penjualan Anda sendiri dihitung 70%, dan komisi dari warga yang Anda undang di negara Anda dihitung penuh selama 24 bulan pertama mereka. Kesetiaan menaikkan bagian Anda hingga dua kali lipat dalam dua tahun.
+1918|Mengapa keuntungan dibagi per negara?
+1919|Agar apa yang diperoleh di suatu negara tetap bagi orang-orang yang menciptakannya. Negara dengan banyak anggota tidak bisa mengambil bagian negara yang lebih kecil.
+1920|Biaya apa yang akan saya bayar?
+1921|Pembeli membayar harga yang tercantum. Penjual menerimanya setelah dikurangi komisi platform untuk pasar tersebut dan pajak negara. Kedua jumlah ditampilkan di setiap iklan sebelum Anda membeli.
+1922|Bagaimana uang saya dilindungi saat membeli?
+1923|Pembayaran Anda menunggu di rekening penampung. Penjual menerimanya ketika Anda mengonfirmasi penerimaan, ketika batas waktu pencairan lewat tanpa keluhan, atau setelah keputusan sengketa.
+1924|Apa yang terjadi jika ada masalah dengan pesanan?
+1925|Buka perkara dari pesanan Anda. Penjual punya tiga hari untuk menjawab; jika tidak ada kesepakatan, tiga peninjau yang memenuhi syarat memutuskan; Anda dapat mengajukan banding ke staf dengan fakta baru.
+1926|Siapa yang menjalankan negara saya di Econarca?
+1927|Warganya. Setiap bulan mereka memilih seorang gubernur dan dewan berisi empat orang, yang menetapkan pajak dalam batas tetap dan menentukan jumlah dari kas negara, yang kemudian dipilih oleh semua warga.
+1928|Bisakah saya mengusulkan orang lain sebagai gubernur atau anggota dewan?
+1929|Bisa. Di Majelis, usulkan warga lain dengan nomor paspor atau nama lengkapnya. Ia baru muncul di daftar setelah menerima.
+1930|Bisakah akun palsu memenangkan pemilihan atau pemungutan suara?
+1931|Tidak. Suara dihitung satu per orang, akun dari jaringan yang sama dihitung bersama satu kali, dan pemungutan suara kas negara memerlukan akun berusia minimal 14 hari dengan reputasi nyata.
+1932|Bagaimana cara masuk dengan lebih aman?
+1933|Aktifkan langkah kedua di akun Anda: setelah kata sandi, Anda memasukkan kode dari aplikasi autentikator.
+1934|Apakah Econarca memakai enkripsi pascakuantum?
+1935|Ya. Situs ini melakukan pertukaran kunci hibrida X25519 dengan ML-KEM-768, dan SSH server lebih dulu menawarkan pertukaran kunci pascakuantum.
+1936|Teknologi apa yang menjalankan Econarca?
+1937|Python dengan FastAPI, basis data PostgreSQL dengan buku besar berpasangan, dan server web Caddy di server Ubuntu Linux.
+1938|Bisakah saya memakai Econarca dalam bahasa saya?
+1939|Bisa. Econarca tersedia dalam 77 bahasa dan terbuka dalam bahasa negara Anda; Anda dapat mengubahnya di bagian bawah setiap halaman.
+1940|Bisakah saya berdagang dengan orang di negara lain?
+1941|Bisa. Jasa dapat dibeli dari mana saja. Barang dari negara lain dapat dikenai bea impor yang ditetapkan negara pembeli, yang ditampilkan sebelum Anda membayar.
+1942|Bagaimana USDC sungguhan akan bekerja?
+1943|USDC asli akan diaktifkan setelah Econarca memiliki cukup warga sehingga hal itu masuk akal. Anda akan mengisi dompet Econarca dari dompet USDC Anda sendiri atau dari bursa, membayar melalui rekening penampung seperti sekarang, dan menarik ke alamat tersimpan kapan pun Anda mau.
+1944|Bagaimana cara membelanjakan USDC sungguhan di luar Econarca?
+1945|Tarik ke dompet Anda sendiri, lalu kirim kepada siapa pun, simpan, atau tukarkan ke mata uang lokal di bursa atau dengan kartu yang menerima USDC, di tempat yang diizinkan hukum.
+1946|Apakah Econarca pernah meminta kunci pribadi saya?
+1947|Tidak pernah. Econarca tidak pernah meminta kunci pribadi atau kata pemulihan Anda.
+1948|Siapa di balik Econarca?
+1949|Econarca dibangun dan dioperasikan oleh Qubitpage. Kontak: support@econarca.com.
+70|Menjadi warga
+1950|Tekan Menjadi warga.
+1951|Masukkan nama, email, dan kata sandi, lalu pilih negara serta kota, kecamatan, atau desa Anda.
+1952|Klaim USDC uji gratis Anda di Dompet.
+1953|Menjual jasa atau produk
+1954|Buka Jual.
+1955|Pilih pasar, tulis judul dan deskripsi yang jelas, tambahkan foto, dan tetapkan harga.
+1956|Terbitkan. Iklan Anda muncul di pasar negara Anda dan di halaman usaha Anda.
+1957|Membeli dengan aman
+1958|Temukan yang Anda butuhkan di Pasar atau di direktori Usaha.
+1959|Baca biaya yang ditampilkan di iklan lalu tekan Beli.
+1960|Uang Anda menunggu di rekening penampung. Konfirmasi ketika Anda menerima apa yang Anda bayar.
+1961|Membuka halaman usaha
+1962|Buka Halaman usaha saya dan tambahkan bidang usaha, kota, layanan, dan foto Anda.
+1963|Tambahkan nomor perusahaan Anda untuk diperiksa dan ditampilkan sebagai perusahaan terverifikasi.
+1964|Undang tim Anda untuk menjadikannya perusahaan.
+1965|Menyelesaikan masalah
+1966|Buka pesanan dan pilih Buka perkara.
+1967|Jelaskan apa yang disepakati dan apa yang salah, lalu tambahkan foto.
+1968|Tunggu jawaban penjual; jika Anda tidak setuju, minta keputusan.
+1969|Memilih dan mencalonkan diri
+1970|Buka Majelis negara Anda.
+1971|Pilih satu gubernur dan satu anggota dewan; Anda dapat mengubah suara sampai pemilihan ditutup.
+1972|Calonkan diri atau usulkan warga lain dengan nomor paspor atau nama.
+1973|Ikut serta dalam kas negara
+1974|Buka Kas negara.
+1975|Usulkan penggunaan: hibah untuk usaha, pekerjaan umum, pelatihan, atau hadiah, beserta penerima dan jumlahnya.
+1976|Dukung usulan yang Anda sukai dan pilih pembagian akhir.
+1977|Undang orang dan dapatkan bonus
+1978|Buka Undang dan salin tautan Anda.
+1979|Bagikan kepada orang di negara Anda yang menjual barang nyata.
+1980|Setiap bulan Anda menerima bagian Anda dari dana 49% negara Anda, yang ditampilkan di Dompet.
+1981|Lindungi akun Anda
+1982|Buka pengaturan akun Anda.
+1983|Aktifkan langkah kedua dan pindai kode dengan aplikasi autentikator.
+1984|Sejak itu, login akan meminta kode enam digit setelah kata sandi Anda.
+1985|Terlalu banyak permintaan
+1986|Tunggu satu menit lalu coba lagi.
+1987|Templat menambahkan kolom milik Anda ke formulir iklan, misalnya spesifikasi ponsel atau detail mobil. CSV-nya punya satu kolom untuk tiap isian, jadi Anda bisa mengisi banyak produk di spreadsheet lalu mengimpornya.
+1988|Akun
+1989|Tambah USDC asli
+1990|Total ditambahkan
+1991|AliExpress dan Alibaba: ekspor daftar produk dari pusat penjual.
+1992|Semua transaksi USDC asli di Econarca
+1993|Tampilkan produk baru juga di feed utama (dalam batas harian Anda)
+1994|Amazon: Inventaris, Laporan inventaris, laporan Semua listing, atau file inventaris.
+1995|Jumlah
+1996|Kondisi apa pun
+1997|Spreadsheet apa pun dengan kolom judul dan kolom harga.
+1998|Terapkan
+1999|Kembali
+2000|Blockchain
+2001|Toko CarphaCom: Produk, Ekspor ke CSV, lalu unggah di sini.
+2002|Ubah dengan persen, misalnya 10 atau -15
+2003|Ubah kategori utama
+2004|Ubah harga dengan %
+2005|Periksa kolom
+2006|Pilih
+2007|Pilih berapa yang ingin ditambahkan. Anda mengisi formulir satu per satu di halaman yang sama: foto, judul, deskripsi, harga, dan tempat tampil. Simpan, lalu yang berikutnya terbuka dengan pasar, kategori, dan lokasi yang sama.
+2008|Pilih nanti
+2009|Pilih tindakan
+2010|Kode
+2011|Warna / ukuran
+2012|Warna (dipisah koma)
+2013|Kondisi
+2014|Buat beberapa
+2015|Buat beberapa iklan
+2016|Hapus templat ini?
+2017|Hapus {n} iklan secara permanen?
+2018|Detail
+2019|Unduh CSV-nya
+2020|Unduh contoh CSV
+2021|Impor sebelumnya
+2022|Alamat Econarca
+2023|Econarca mencocokkan kolom Anda dengan isiannya. Ubah yang salah; hanya judul dan harga yang wajib.
+2024|Edit satu per satu
+2025|Edit templat
+2026|Setiap transfer USDC asli antara Econarca dan blockchain, dengan tautan untuk memeriksanya di penjelajah publik.
+2027|Contoh untuk templat
+2028|Ekspor ke CSV
+2029|Isian, satu per baris
+2030|File
+2031|File (CSV, TSV, Excel .xlsx, JSON, atau XML, hingga 5000 produk)
+2032|Selesai
+2033|Dari
+2034|Feed produk Google Merchant (XML) juga bisa.
+2035|Sudah ada di spreadsheet?
+2036|Harga tertinggi
+2037|Berapa iklan
+2038|Saya pakai secara bawaan
+2039|Impor dari file
+2040|Impor iklan
+2041|Impor iklan dari file
+2042|Impor {n} produk
+2043|Mengimpor file yang sama lagi memperbarui harga, stok, dan teks produk dengan kode yang sama tanpa membuat salinan.
+2044|Templat iklan
+2045|Muat lebih banyak
+2046|Kategori utama produk ini (untuk pencarian dan feed utama)
+2047|Feed utama hari ini: {n} dari {max} terpakai. Iklan di atas batas tetap ada di toko Anda dan di pencarian.
+2048|Alamat USDC saya
+2049|Transfer blockchain saya
+2050|Kategori toko saya
+2051|Nama
+2052|Baru
+2053|Kategori baru
+2054|Harga baru dalam USDC
+2055|Templat baru
+2056|Belum ada transfer.
+2057|Tidak ada yang cocok. Coba kata lain atau kategori lain.
+2058|Terlama
+2059|Hanya USDC di jaringan ini. Koin atau jaringan lain akan hilang. Transfer blockchain tidak bisa dibatalkan.
+2060|Hanya di toko saya
+2061|Hanya milik saya
+2062|Aktif
+2063|Halaman
+2064|Disetor
+2065|Ponsel
+2066|Gambar
+2067|Gambar dari file diunduh di latar belakang; akan muncul di iklan dalam beberapa menit.
+2068|PrestaShop dan OpenCart: ekspor katalog ke CSV.
+2069|Pratinjau
+2070|Sebelumnya
+2071|Harga di file dalam {c}. Berapa USDC untuk 1 {c}?
+2072|Detail produk: kode, stok, kondisi, warna, ukuran
+2073|Produk selalu tampil di toko Anda dan di pencarian. Kategori dari file menjadi kategori toko Anda.
+2074|Masukkan ke kategori toko
+2075|Edit cepat
+2076|Baca file
+2077|USDC asli
+2078|USDC asli belum diaktifkan. Untuk saat ini semua di Econarca adalah USDC uji; halaman ini terisi saat USDC asli dimulai.
+2079|Aturan pusat penyelesaian
+2080|Baris
+2081|Baris
+2082|Baris yang dilewati
+2083|Baris yang akan dilewati
+2084|Simpan dan selesai
+2085|Simpan dan berikutnya
+2086|Simpan dulu salah satu alamat USDC Anda di bawah.
+2087|Simpan templat
+2088|Cari berdasarkan nama atau kode
+2089|Lihat iklan saya
+2090|Pilih
+2091|Pilih semua di halaman ini
+2092|Jual dengan USDC asli
+2093|Kirim USDC di jaringan {net} ke alamat ini, dari salah satu alamat yang disimpan di bawah. Saldo bertambah setelah beberapa konfirmasi.
+2094|Tetapkan harga
+2095|Tetapkan stok
+2096|Kategori toko
+2097|Nama kategori toko (kosong = tidak ada)
+2098|Shopify: Products, Export.
+2099|Tampilkan di feed utama
+2100|Ukuran (dipisah koma)
+2101|Dilewati
+2102|Habis
+2103|Mulai
+2104|Stok
+2105|Stok (kosong = tidak dihitung)
+2106|Berhenti di sini
+2107|Bantuan
+2108|Templat (opsional)
+2109|Templat dan kategori
+2110|Templat dan kategori toko
+2111|USDC uji
+2112|Saldo alamat Econarca di penjelajah harus selalu menutup USDC asli semua warga; pemeriksaan buku besar di halaman Transparansi menunjukkan bagian dalam pembukuan.
+2113|Segel digambar ulang setiap kali seorang warga bergabung.
+2114|Impor ini dibatalkan.
+2115|Centang dulu setidaknya satu iklan.
+2116|Ke alamat saya
+2117|Transfer
+2118|Aktifkan dulu langkah kedua (kode autentikator) di akun Anda.
+2119|Penjelajah USDC
+2120|Perbarui pratinjau
+2121|Diperbarui
+2122|Unggah file produk dari toko Anda yang lain atau tabel yang Anda isi. Econarca mengenali kolom sendiri; Anda memeriksanya dan melihat pratinjau sebelum apa pun diterbitkan.
+2123|Gunakan semua {n} hasil
+2124|Gunakan salah satu templat saya
+2125|Apa
+2126|Kapan
+2127|Kapan (UTC)
+2128|Dari mana file bisa berasal
+2129|Dengan warna atau ukuran, pembeli memilih satu sebelum membayar. Dengan stok, iklan menampilkan Habis saat nol.
+2130|Total ditarik
+2131|WooCommerce: Produk, Ekspor (CSV).
+2132|Tulis satu nama isian di tiap baris. Tambahkan titik dua dan pilihan dipisah koma untuk daftar, (angka) untuk angka, dan * di akhir jika wajib. Contoh: Warna: Hitam, Putih *
+2133|Kode Anda (SKU)
+2134|Negara Anda ditebak dari alamat internet agar situs terbuka dalam bahasa Anda; keduanya bisa diubah kapan saja.
+2135|Kategori Anda sendiri, tampil di halaman toko. Kategori utama Econarca tetap sama untuk pencarian dan feed utama.
+2136|eBay: Seller Hub, Laporan, Unduhan, listing aktif (CSV), atau file File Exchange.
+2137|isian
+2138|iklan
+2139|dibuat oleh
+2140|tidak ada di file
+2141|belum diatur
+2142|halaman {p} dari {n}
+2143|diusulkan oleh
+2144|asli
+2145|USDC asli
+2146|putaran
+2147|staf
+2148|stok
+2149|USDC uji
+2150|ya
+2151|{a} iklan baru, {b} diperbarui, {c} dilewati.
+2152|{a} produk siap, {b} baris akan dilewati.
+2153|{n} iklan
+2154|{n} baris
+2155|Pemasaran dan media sosial
+2156|Hukum dan dokumen
+2157|Musik dan audio
+2158|Administrasi dan layanan pelanggan
+2159|Pindahan dan angkutan
+2160|Servis peralatan dan ponsel
+2161|Rambut dan kecantikan
+2162|Perawatan dan pengasuhan anak
+2163|Acara dan katering
+2164|Bantuan komputer
+2165|Servis mobil
+2166|Ponsel dan aksesori
+2167|Komputer dan tablet
+2168|Peralatan rumah tangga
+2169|Taman dan DIY
+2170|Perkakas
+2171|Bayi dan anak
+2172|Mainan dan permainan
+2173|Sepatu dan tas
+2174|Buku, film, dan musik
+2175|Kantor dan sekolah
+2176|Suku cadang dan aksesori mobil
+2177|Seni dan koleksi
+2178|Industri dan bisnis
+2179|Pesta dan hadiah
+2180|Rumah dan taman
+2181|Minuman
+2182|Daging dan ikan
+2183|Kerajinan lokal
+2184|Baru, lainnya (kotak terbuka)
+2185|Rekondisi
+2186|Bekas
+2187|Untuk suku cadang atau rusak
+2188|Bagianmu
+2189|Semua yang dihitung untuk bagianmu dari dana kontributor, dan semua yang tidak, beserta tanggalnya. Pembayaran masuk ke saldo Econarca-mu.
+2190|Cara bagianmu dihitung
+2191|Penjualanmu sendiri: saat uang pembeli dilepas kepadamu, Econarca mengambil komisinya. 70% dari komisi itu dihitung sebagai poin untukmu.
+2192|Orang yang kamu undang: saat warga yang kamu undang dan tinggal di negaramu melakukan penjualan, seluruh komisi dihitung sebagai poin untukmu selama 24 bulan pertama warga itu.
+2193|Kesetiaan: poinmu dikalikan 1,0 pada bulan pertamamu sebagai warga dan naik merata hingga 2,0 setelah 24 bulan.
+2194|Dana negara: setiap bulan, {p}% dari laba yang dibuat di negaramu dibagi kepada warganya sesuai poin mereka. Jika ada 20 kontributor atau lebih, tidak ada yang mendapat lebih dari 5% dana.
+2195|Kapan: penjualan dihitung pada bulan saat uang dilepas kepada penjual. Bulan itu dibayar {d} hari setelah berakhir, setelah diperiksa Econarca. Penjualan yang dikembalikan atau dibatalkan tidak pernah dihitung, dan penjualan yang masih dalam penampungan atau sengketa baru dihitung saat uangnya dilepas.
+2196|Contoh dari awal sampai akhir
+2197|Pada bulan Maret kamu menjual produk seharga 200 USDC. Komisi toko adalah {r}%, jadi Econarca mengambil {f} USDC: kamu mendapat {p} poin (70%).
+2198|Ana, yang kamu undang, menjual seharga 500 USDC pada bulan Maret. Econarca mengambil {f} USDC: kamu mendapat {f} poin (100%, ini bulan ke-3-nya).
+2199|Kamu sudah menjadi warga selama 12 bulan, jadi kesetiaan 1,5: ({a} + {b}) x 1,5 = {c} poin.
+2200|Semua warga negaramu bersama-sama punya {t} poin pada bulan Maret dan dana negara untuk Maret adalah 1.000 USDC. Bagianmu: {c} / {t} = 1%, yaitu 10,00 USDC.
+2201|Maret berakhir pada 31 Maret; setelah masa tunggu {d} hari, bulan itu bisa dibayar mulai 30 April. Setelah Econarca memeriksanya, 10,00 USDC masuk ke saldomu. Seandainya pembeli Ana mendapat pengembalian uang, penjualannya tidak dihitung dan kamu mendapat lebih sedikit.
+2202|Econarca memeriksa setiap pembayaran sebelum dilakukan dan bisa menahan pembayaran, misalnya bila melihat penjualan palsu antar akun yang terhubung. Tidak ada yang dibayar hanya untuk pendaftaran.
+2203|Bulan demi bulan
+2204|Bulan
+2205|Penjualanmu: komisi
+2206|Warga yang diundang: komisi
+2207|Kesetiaan
+2208|Poin
+2209|Pembayaran
+2210|tidak ada bulan ini
+2211|sedang diperiksa
+2212|mulai
+2213|Belum ada poin. Poin dimulai dengan penjualanmu yang pertama dilepas atau penjualan pertama warga yang kamu undang.
+2214|Penjualan yang dihitung untukmu
+2215|Penjualan
+2216|Komisi
+2217|Keadaan
+2218|Dihitung pada
+2219|kamu
+2220|uji coba
+2221|dalam sengketa
+2222|dibayar mulai
+2223|tidak dihitung
+2224|saat uang dilepas
+2225|Belum ada.
+2226|Bergabung
+2227|Dihitung untukmu sampai
+2228|Penjualan selesai
+2229|Komisi dari mereka
+2230|tinggal di negara lain: tidak dihitung
+2231|Pembayaran diterima
+2232|Dibayar pada
+2233|Biaya jaringan dan komisi Econarca
+2234|Ada dua biaya berbeda, dan keduanya tidak pernah dicampur.
+2235|Komisi Econarca
+2236|Persentase dari setiap penjualan yang diambil Econarca saat uang dilepas kepada penjual. Tarifnya terbuka di halaman Transparansi. Sebagian laba dari komisi dibagi dengan warga yang berkontribusi.
+2237|Biaya jaringan
+2238|USDC ada di blockchain. Setiap transfer di blockchain memakan biaya kecil yang dibayar ke jaringan (bukan ke Econarca). Di jaringan yang dipakai Econarca biasanya hanya pecahan sen; Econarca menampilkan biayanya sebelum kamu mengonfirmasi.
+2239|Apa yang terjadi
+2240|Di blockchain?
+2241|Biaya jaringan
+2242|Kamu menambahkan USDC dari dompet atau bursa ke alamat Econarca-mu
+2243|Dompet atau bursamu membayar transfer ke alamatmu. Memindahkannya ke dompet penampungan Econarca memakan biaya kecil kedua, yang dipotong dari jumlah yang diterima.
+2244|Kamu membeli sesuatu: uang masuk penampungan
+2245|tidak
+2246|tidak ada: USDC sudah ada di dompet penampungan Econarca; hanya catatan yang berubah
+2247|Uang dilepas kepada penjual
+2248|tidak ada
+2249|Pembeli mendapat pengembalian uang
+2250|Kamu menerima bagianmu dari dana kontributor
+2251|tidak ada: masuk ke saldo Econarca-mu
+2252|Kamu mengirim USDC keluar: ke dompetmu sendiri, orang lain, atau bursa
+2253|kamu yang membayar, ditampilkan sebelum konfirmasi dan ditambahkan ke jumlah
+2254|Econarca menyimpan USDC setiap warga di dompet penampungannya sendiri, jadi pembelian, penjualan, pengembalian uang, dan pembayaran di dalam Econarca tidak memindahkan koin di blockchain dan tidak memakan biaya jaringan. Blockchain hanya dipakai saat USDC masuk atau keluar. Setiap transfer seperti itu tercantum di penjelajah publik.
+2255|Terima USDC
+2256|Alamat USDC pribadimu. Kirim USDC ke alamat ini dari dompet atau bursa mana pun, hanya di jaringan {net}.
+2257|Biaya jaringan: jaringan menagih pengirim untuk transfer ke alamat ini. Lalu Econarca memindahkan USDC ke dompet penampungannya, yang saat ini memakan sekitar {f} USDC; itu dipotong dari jumlah yang diterima. Econarca tidak mengambil apa pun darinya.
+2258|Dapatkan alamat USDC-mu sendiri untuk menerima uang dari dompet atau bursa mana pun.
+2259|Buat alamat USDC-ku
+2260|Kirim USDC
+2261|Ke alamat: dompetmu sendiri, dompet orang lain, atau bursa
+2262|Biaya jaringan saat ini: {f} USDC, ditambahkan ke jumlah dan dibayar ke jaringan, bukan ke Econarca.
+2263|Total yang dipotong dari saldomu
+2264|biaya jaringan
+2265|Tidak ada yang dibayar hanya untuk pendaftaran.
+2266|Bagianmu: cara menghitungnya, dengan contoh
+2267|Biaya jaringan
+2268|Alamat USDC pribadimu sudah siap.
+2269|Alamat pribadi belum siap. Coba lagi nanti.
+2270|Itu alamat di dalam Econarca. Untuk membayar warga, gunakan Econarca sendiri: tidak ada biaya jaringan.
+2271|Alamat harus berupa 0x diikuti 40 huruf dan angka.
+2272|Dipindahkan ke dompet penampungan
+2273|Biaya jaringan dibayar untuk pemindahan
+2274|Saldomu harus menutupi jumlah dan biaya jaringan.
+2275|Tidak menerima email penjualan.
+2276|Tawaran tanpa diminta untuk layanan web, SEO, pemasaran, dan sejenisnya otomatis masuk daftar hitam dan dilaporkan sebagai spam ke penyedia email pengirim.
+2277|Econarca membangun dan menjalankan layanan ini sendiri. Jika Anda ingin membuktikan keahlian SEO atau pemasaran, jadilah warga dan bawa orang sungguhan yang bertransaksi di sini: Anda mendapat komisi dari transaksi mereka, dan hanya dengan cara itulah layanan dibayar di Econarca.
+2278|Econarca adalah inovasi yang bisa Anda bantu bangun untuk hidup yang lebih baik, atau Anda bisa lewat saja.
+2279|Hanya warga yang punya akun Econarca yang dapat mengirim pesan dan laporan. Masuk atau jadilah warga terlebih dahulu.
+2280|Pemeriksaan spam: tulis hasil penjumlahan
+2281|Pesan terlihat otomatis dan tidak dikirim.
+2282|Pemeriksaan kedaluwarsa. Selesaikan penjumlahan baru dan kirim lagi.
+2283|Formulir dikirim terlalu cepat. Tunggu sebentar lalu kirim lagi.
+2284|Hasilnya salah. Coba penjumlahan yang baru.
+2285|Hanya orang sungguhan.
+2286|Setiap akun milik orang atau perusahaan sungguhan dengan identitas asli. Akun yang dibuat untuk mengirim spam ke sistem kami dihapus, diblokir seumur hidup, dan dilaporkan ke pihak berwenang.
+2287|Sampai Anda memverifikasi identitas dengan kartu identitas atau dokumen perusahaan, Anda hanya dapat memposting di halaman umum seperti feed sekali setiap dua hari.
+2288|Saya mendaftar dengan identitas asli saya dan menerima aturan ini.
+2289|Konfirmasi bahwa Anda mendaftar dengan identitas asli dan menerima aturan anti-spam.
+2290|Email spam tentang layanan web, SEO, atau pemasaran masuk daftar hitam dan dilaporkan otomatis. Ingin membuktikan keahlian? Jadilah warga, bawa orang sungguhan yang bertransaksi, dan dapatkan komisi.
+2291|Pengumuman
+2292|ID jaringan
+2293|Econarca hanya mengirim di jaringan {net}. Pastikan dompet atau bursa tujuan menerima USDC di {net}; jika tidak, uang bisa hilang.
+2294|Alamat penerima menerima USDC di {net}.
+2295|Konfirmasi bahwa alamat penerima menerima USDC di jaringan ini.
+2296|Bea dalam game dan bea cukai nyata adalah dua hal yang berbeda.
+2297|Bea impor dan ekspor Econarca adalah bagian dari game: gubernur setiap negara, yang dipilih oleh warganya, menetapkan tarif, dan uangnya masuk ke kas negara itu, yang dibagi di antara warga demi kebaikan bersama.
+2298|Bea cukai nyata, PPN, dan aturan untuk barang fisik yang dikirim antarnegara nyata adalah hal terpisah. Negara-negara nyata menetapkannya di luar Econarca, dan pembeli serta penjual wajib mematuhinya. Econarca tidak memungutnya, dan bea dalam game tidak menggantikannya.
+2299|Bea impor adalah bea dalam game dari negara pembeli. Bea cukai dan pajak nyata untuk pengiriman barang fisik terpisah dan mengikuti aturan negara-negara nyata.
+2300|Selengkapnya
+2301|Ini bea dalam game; masuk ke kas negara Anda. Bea cukai nyata untuk barang fisik ditetapkan oleh negara-negara nyata, bukan di sini.
+2302|dalam game, ke kas; bea cukai nyata terpisah
+2303|Kurs
+2304|Nilai 1 USDC dalam mata uang nyata. USDC adalah dolar digital: 1 USDC dapat ditukar dengan 1 dolar AS. Kurs berubah setiap hari; bank atau bursa Anda mungkin memberi kurs yang sedikit berbeda.
+2305|Mata uang
+2306|negara Anda
+2307|Nilai 1 USDC dalam euro, dolar, yen, dan semua mata uang lainnya, diperbarui setiap hari.
+2308|Verifikasi identitas Anda
+2309|Econarca untuk orang sungguhan dan perusahaan sungguhan. Warga terverifikasi bebas memposting; sampai saat itu Anda dapat memposting di halaman umum seperti feed dan alun-alun sekali setiap dua hari.
+2310|Identitas Anda telah terverifikasi.
+2311|Dokumen Anda sedang menunggu pemeriksaan.
+2312|Anda akan menerima email setelah diperiksa.
+2313|Dokumen terakhir Anda tidak diterima.
+2314|Saya memverifikasi
+2315|diri saya, dengan kartu identitas
+2316|perusahaan saya, dengan dokumen pendaftarannya
+2317|Nama lengkap sesuai hukum, atau nama terdaftar perusahaan
+2318|Dokumen
+2319|Kartu identitas
+2320|Surat izin mengemudi
+2321|Sertifikat pendaftaran perusahaan
+2322|Nomor pendaftaran perusahaan (hanya perusahaan)
+2323|Foto dokumen: depan, belakang, dan foto Anda memegang dokumen (maksimal 3)
+2324|Hanya tim pemeriksa Econarca yang melihat foto ini. Foto dihapus 30 hari setelah keputusan; hanya hasilnya yang disimpan.
+2325|Kirim untuk diperiksa
+2326|Identitas terverifikasi
+2327|Terima kasih. Dokumen Anda sedang menunggu pemeriksaan; Anda akan menerima pesan setelah diperiksa.
+2328|Sampai identitas Anda terverifikasi, Anda dapat memposting di sini sekali setiap dua hari. Verifikasi identitas untuk memposting lebih banyak.
+2329|Identitas Anda sudah terverifikasi.
+2330|Dokumen Anda sudah menunggu pemeriksaan.
+2331|Tulis nama lengkap Anda sesuai hukum, atau nama terdaftar perusahaan.
+2332|Tulis nomor pendaftaran perusahaan.
+2333|Tambahkan foto dokumen.
+2334|Penarikan dari akun Anda dihentikan sementara selama Econarca memeriksanya. Tulis ke dukungan jika Anda butuh bantuan.
+2335|Bisa ditarik: {a} USDC. Ditahan dari penjualan terbaru: {h} USDC, bebas pada {d}.
+2336|Uang dari penjualan bisa ditarik {n} hari setelah uang pembeli dilepaskan kepada Anda. Penjual baru menunggu 14 hari; setelah 90 hari dan 10 penjualan selesai tanpa kalah sengketa, masa tunggunya 7 hari. Ini melindungi pembeli dan penjual jujur dari penipuan.
+2337|Sebagian saldo Anda berasal dari penjualan terbaru dan masih ditahan. Anda bisa menariknya saat masa tahan berakhir; tanggalnya ada di dompet Anda.
+2338|Sudah dibayar, menunggu penjual
+2339|Pesanan sedang disiapkan
+2340|Dikirim
+2341|Terkirim
+2342|Diterima
+2343|Status di kurir
+2344|Saya sedang menyiapkan pesanan
+2345|Untuk paket, masukkan nomor resi dari kurir atau kantor pos. Econarca melacak paket dan menandai pesanan terkirim saat kurir melakukannya.
+2346|Diserahkan langsung, tanpa kurir
+2347|Tandai dikirim
+2348|Pesanan ini tidak bisa diubah sekarang.
+2349|Masukkan nomor resi dari kurir atau kantor pos, atau pilih serah langsung.
+2350|Pembeli melihat bahwa Anda sedang menyiapkan pesanan.
+2351|Ditandai dikirim. Pembeli bisa melacak paket.
+2352|Faktur
+2353|Faktur
+2354|Saat sebuah usaha menjual di Econarca, faktur dibuat otomatis ketika penjualan selesai, berisi data kedua pihak dan jumlah dalam USDC serta dalam mata uang lokal masing-masing pihak pada saat itu. Penjual dan pembeli menemukannya di sini dan bisa mencetak atau menyimpannya sebagai PDF.
+2355|Data faktur Anda
+2356|NPWP atau nomor PPN (opsional)
+2357|Jika dikosongkan, Econarca memakai identitas terverifikasi Anda, data perusahaan dari halaman toko Anda, serta kota dan negara Anda.
+2358|Tanggal
+2359|Uji coba
+2360|Belum ada faktur. Faktur muncul saat penjualan sebuah usaha selesai.
+2361|Untuk membuat faktur atas penjualan Anda, buka halaman toko.
+2362|Halaman toko
+2363|Cetak atau simpan sebagai PDF
+2364|USDC uji coba: tidak ada uang sungguhan yang dibayar. Ini bukan dokumen pajak.
+2365|NPWP atau nomor PPN
+2366|Identitas terverifikasi di Econarca
+2367|Jml
+2368|Nilai dalam mata uang lokal saat penjualan
+2369|USDC adalah dolar digital (1 USDC = 1 dolar AS). Kurs dicatat pada {at}, sumber: {src}. Otoritas pajak Anda mungkin meminta kurs resminya sendiri (misalnya kurs bank sentral pada hari itu).
+2370|Dibuat otomatis oleh Econarca dari data yang diberikan penjual dan pembeli di profil mereka. Penjual bertanggung jawab mematuhi aturan faktur dan pajak di negaranya, seperti sistem faktur elektronik nasional.
+2371|Bea impor dalam game (kas negara di Econarca, bukan pajak sungguhan)
+2372|Tersimpan. Faktur baru memakai data ini.
+2373|Jumlah tidak boleh lebih besar dari yang diminta proposal.
+2374|Total jumlah melebihi anggaran putaran ini.
+2375|Postingan diubah.
+2376|Komentar diubah.
+2377|Pengumuman diubah.
+2378|Hanya penulis yang dapat mengubah pengumuman ini.

@@ -1,0 +1,2378 @@
+0|Kasuwanni
+1|Jaka
+2|Oda
+3|Ƙasashe
+4|Gaskiya a fili
+5|Shiga
+6|Yi rajista
+7|Fita
+8|Bayanina
+9|Sayar
+10|Gwaji: USDC na gwaji kawai. Babu kuɗi na gaske.
+11|Ayyuka daga nesa
+12|Aiki a wurinka
+13|Shaguna
+14|Kayan mutum
+15|Kusa da kai
+16|Sababbin sanarwa
+17|Babu komai tukuna.
+18|Imel
+19|Kalmar sirri
+20|Sunan da za a nuna
+21|Ƙasa
+22|Buɗe asusu
+23|Ragowar kuɗi
+24|Karɓi USDC na gwaji 1,000
+25|Tarihi
+26|Sabuwar sanarwa
+27|Kasuwa
+28|Take
+29|Bayani
+30|Farashi (USDC)
+31|Wallafa
+32|Saya yanzu
+33|Mai sayarwa
+34|Farashi
+35|Kuɗin dandali
+36|Harajin ƙasa
+37|Abin da mai sayarwa ke samu
+38|Mai saye
+39|Matsayi
+40|Alamar an kai
+41|Tabbatar an karɓa
+42|Mayar wa mai saye kuɗi
+43|Mai jigilar kaya
+44|Lambar bin diddigi
+45|'Yan ƙasa
+46|Baitulmali
+47|Fitarwa
+48|Haraji kan ayyuka
+49|Haraji kan kayayyaki
+50|Ajiye
+51|Game da ni
+52|Ƙwarewa da sana'o'i
+53|Takardun cancanta
+54|Ƙara takardar cancanta
+55|Mai bayarwa
+56|Shekara
+57|Hanyar shaida (https)
+58|an bayyana
+59|an duba
+60|Odojin da aka kammala
+61|Sanarwoyi
+62|Rufe sanarwa
+63|an biya
+64|an kai
+65|an kammala
+66|an mayar da kuɗi
+67|ana rikici
+68|Ƙasar da kake ginawa da aiki.
+69|Ba da aiki, sayar da abin da ka ƙera, ko ka ɗauki mai gini. Aikin na gaske ne, biyan kuɗi da USDC ne, kuma 'yan ƙasa ke tafiyar da ƙasar.
+71|Shiga
+72|Ni
+73|Ƙasa
+74|Ɗan ƙasa tun
+75|Zane, rubuta shirin kwamfuta, fassara, koyarwa: aikin da ake kaiwa ta intanet.
+76|Magina, masu aikin famfo, masu aikin lantarki, masu share-share: aikin da ake yi a wurinka.
+77|Sababbin kaya daga shagunan 'yan ƙasa.
+78|Kayan hannu na biyu, ɗan ƙasa ga ɗan ƙasa.
+79|Abinci, amfanin gona da ayyuka kusa da kai.
+80|Babu sanarwa a nan tukuna. Taka na iya zama ta farko.
+81|Babu motsin kuɗi tukuna. Karɓi USDC na gwaji don farawa.
+82|Babu oda tukuna. Saya ko sayar da wani abu zai bayyana a nan.
+83|Ba a ƙara takardar cancanta ba tukuna.
+84|Duba shafina na jama'a
+85|Shiga don saye
+86|shaida
+87|Famfon gwaji
+88|An biya oda
+89|An saki oda
+90|An mayar da kuɗin oda
+91|Binciken littafin lissafi
+92|An bayar da USDC na gwaji
+93|Jimlar da ke cikin dukkan asusu
+94|A jakar 'yan ƙasa
+95|A asusun tabbatarwa
+96|A baitulmalin ƙasashe
+97|Kuɗin dandali da aka tara
+98|Kowace raka'ar da aka bayar tana da lissafi.
+99|Littafin lissafi bai daidaita ba. An sanar da mai gudanarwa.
+100|Duniya
+101|Zaɓi inda za ka shiga
+102|ƙasashe a buɗe
+103|za a buɗe nan gaba
+104|Shiga
+105|Babban birni
+106|Harshe
+107|Birane
+108|Ƙasashe
+109|Canza ƙasa
+110|Duka nahiyar
+111|Taɓa ƙasa a taswira ko a jeri.
+112|Birni ko gari
+113|Me kake yi?
+114|Sana'a
+115|Cibiyoyi
+116|Taro
+117|Turai
+118|Arewacin Amurka
+119|Kudancin Amurka
+120|Afirka
+121|Asiya
+122|Oceania
+123|Nuna kowace ƙasa
+124|Nuna ƙasata kawai
+125|'Yan ƙasa za su zaɓi gwamna a nan, su kuma yi zaɓe kan harajin ƙasar.
+126|Yana ɗauke da harajin kowane oda da aka kammala. 'Yan ƙasa ke yanke yadda za a kashe shi.
+127|Kowace ƙasa da ke buɗe tana da 'yan ƙasarta, baitulmalinta da harajinta. Ƙarin ƙasashe za su buɗe yayin da gwajin ke girma.
+128|Ɗan ƙasa
+129|Manomi ko mai noma
+130|Mai gini
+131|Mai aikin lantarki, mai aikin famfo ko mai shigarwa
+132|Mai sana'ar hannu ko mai ƙera kaya
+133|Mai zane, mai shirin kwamfuta ko ƙwararren intanet
+134|Mai shago
+135|Mai gasa burodi, mai dafa abinci ko mai gidan abinci
+136|Mai kai kaya ko direba
+137|Mai shigo da kaya ko fitar da kaya
+138|Mai sayar da kayan hannu na biyu
+139|Asusuna
+140|Bayanan fasfo
+141|Tsaro
+142|Kalmar sirri ta yanzu
+143|Sabuwar kalmar sirri
+144|Canza kalmar sirri
+145|Aƙalla haruffa 8.
+146|Cire
+147|Nuna
+148|Ɓoye
+149|Kai ɗan ƙasa ne tuni?
+150|Sabo ne a nan?
+151|Ba za a iya canza ƙasarka ba bayan ka shiga.
+152|An shiga a matsayin
+153|Lambar ɗan ƙasa
+154|Ƙara takardar cancanta
+155|Za ka shiga a matsayin ɗan ƙasar da ka zaɓa. Gwajin yana amfani da USDC na gwaji kawai.
+156|Imel ko kalmar sirri ba daidai ba ne.
+157|An ajiye bayanin.
+158|An canza kalmar sirri.
+159|Kalmar sirri ta yanzu ba daidai ba ce.
+160|Kalmar sirri dole ta kai haruffa 8 aƙalla
+161|Ƙoƙari da yawa. Jira minti 15 sannan ka sake gwadawa.
+162|Barka da zuwa, ɗan ƙasa. Karɓi USDC na gwaji don farawa.
+163|Wannan ƙasar ba ta buɗe tukuna ba.
+164|Zaɓi ƙasar da ke buɗe
+165|USDC ɗin da ke jakarka bai isa ba.
+166|An ƙara takardar cancanta a matsayin wadda aka bayyana.
+167|An cire takardar cancanta.
+168|An riga an yi rajista da wannan imel ɗin
+169|An saka USDC na gwaji 1,000 a jakarka.
+170|An biya a asusun tabbatarwa. An sanar da mai sayarwa ya kai kayan.
+171|An yi alamar an kai.
+172|An tabbatar. An saki kuɗin da ke asusun tabbatarwa ga mai sayarwa.
+173|An mayar wa mai saye kuɗinsa.
+174|Masu bita uku daga cikin 'yan ƙasa, da aka zaɓa ta caca, ne ke yanke hukunci kan rikice-rikice.
+175|Shari'o'in da ke buɗe
+176|Shari'o'in da masu bita suka saurara
+177|Ƙuri'un masu bita da aka kaɗa
+178|Shari'o'in da ke jiran ƙuri'arka
+179|Shari'a
+180|An yi oda
+181|Mai saye ya ce
+182|Mai sayarwa ya amsa
+183|Babu amsa tukuna.
+184|Hukuncinka
+185|Mayar wa mai saye kuɗi
+186|Biya mai sayarwa
+187|Dalilinka
+188|An ɓoye sunayen mai saye da mai sayarwa daga masu bita. Ƙuri'u biyu ke yanke shari'a.
+189|Kaɗa ƙuri'ata
+190|Babu shari'ar da ke jiranka.
+191|Ka yi aiki a
+192|Shari'o'inka
+193|Masu bita uku daga cikin 'yan ƙasa suna yanke hukunci.
+194|sun kaɗa ƙuri'a.
+195|'Yan ƙasa ba su isa su kafa ƙungiyar masu bita ba tukuna: mai gudanarwa zai yanke hukunci.
+196|Yadda kotun ke aiki
+197|Mai saye ya buɗe rikici. Kuɗin yana nan a asusun tabbatarwa.
+198|Ana zaɓar 'yan ƙasa uku daga ƙasashen biyu ta caca. Ɓangarorin da 'yan ƙasa na gwaji ba za su zama masu bita ba.
+199|Mai sayarwa na iya amsawa. Kowane mai bita yana karanta ɓangarorin biyu ya kaɗa ƙuri'a tare da rubutaccen dalili.
+200|Ƙuri'u biyu ke yanke hukunci: a mayar da kuɗin ga mai saye, ko a ba mai sayarwa.
+201|Mai sayarwa na iya mayar da kuɗi har yanzu, ko mai saye ya tabbatar.
+202|Amsa rikicin
+203|shari'a na jiran ƙuri'arka.
+204|Rikice-rikicen da masu bita daga 'yan ƙasa ke yankewa.
+205|An rubuta ƙuri'arka. Na gode da hidimarka.
+206|Amsarka tana cikin takardun shari'ar.
+207|Ofishin ƙididdiga
+208|Ƙididdiga
+209|Tambari
+210|mafi girma
+211|Alƙaluman jama'a na duka tattalin arzikin, daga littafin lissafi. Cinikin 'yan ƙasa na gwaji yana ciki kuma yana amfani da USDC na gwaji.
+212|Ciniki cikin kwana 30
+213|Saurin zagayen kuɗi
+214|Rarraba arziki (Gini)
+215|Ciniki a kowace rana
+216|Odojin da aka kammala a kowace rana
+217|Sababbin 'yan ƙasa a kowace rana
+218|'yan ƙasa
+219|'yan ƙasa na gwaji
+220|Matsakaicin farashi a kowace kasuwa
+221|Inda kuɗin yake
+222|Saurin zagayen kuɗi: ciniki cikin kwana 30 a raba da USDC da ke zagayawa. Gini: 0 yana nufin kowa yana riƙe da daidai gwargwado, 1 yana nufin ɗan ƙasa ɗaya ne ke riƙe da komai.
+223|Alƙaluman jama'a na duka tattalin arzikin.
+224|Sayarwa ta farko
+225|Sayayya ta farko
+226|Mai zaɓe
+227|Oda goma
+228|Mai cancanta
+229|Mai kasuwanci
+230|Ya riƙe ofis
+231|Mai bita
+232|Mai kasuwanci
+233|Sanarwoyina
+234|Gyara shafin kasuwanci
+235|oda
+236|a rufe
+237|Rufe
+238|Sake buɗewa
+239|Share
+240|Za a share wannan sanarwar har abada?
+241|Ba ka da sanarwa tukuna.
+242|Gyara sanarwa
+243|Hotuna
+244|Hoton farko
+245|Ƙara hotuna
+246|an yarda a ƙara
+247|Don maye gurbin hoto, yi alamar Cire a tsohon, sannan ka ƙara sabo.
+248|A soke wannan oda a dawo da kuɗin?
+249|Soke oda
+250|Rikici
+251|Kuɗin yana nan a asusun tabbatarwa. Mai sayarwa na iya mayar da kuɗi, ko mai saye ya tabbatar; kotun 'yan ƙasa za ta yanke sauran.
+252|Akwai matsala
+253|Me ya faru?
+254|Buɗe rikici
+255|Cire hoto
+256|A share shafin kasuwanci? Sanarwoyinka suna nan.
+257|Share shafin kasuwanci
+258|Cire hoto
+259|an soke
+260|An soke oda. USDC ɗinka ya koma jakarka.
+261|An buɗe rikici. Kuɗin yana nan a asusun tabbatarwa har sai an sasanta.
+262|An cire sharhi.
+263|An sabunta sanarwa.
+264|An sake buɗe sanarwa.
+265|An rufe sanarwa. Za ka iya sake buɗe ta a kowane lokaci.
+266|An share sanarwa.
+267|An cire hoto.
+268|An cire hoto.
+269|An share shafin kasuwanci. Sanarwoyinka suna nan a bayaninka.
+270|An soke oda
+271|Labarai
+272|Matsayi
+273|Saƙonni
+274|Saƙo
+275|Dukkan ƙasashe
+276|Yankin kusa
+277|Duka ƙasar
+278|Komai
+279|Oda
+280|Mafi sabo
+281|Mafi yawan so
+282|Mafi ƙarancin farashi
+283|Babban yatsa sama
+284|Babban yatsa ƙasa
+285|Sharhuna
+286|Babu sharhi tukuna. Masu saye da suka kammala oda ne kawai za su iya rubuta sharhi.
+287|Tambayi mai sayarwa tukuna
+288|Hotuna (har 6)
+289|Ana daidaita girman hotuna kai tsaye. Na farko shi ne hoton murfi.
+290|Kafa shafin kasuwancinka
+291|Mai jigilar kaya (ana samu kai tsaye)
+292|Sharhinka
+293|Rubuta sharhi
+294|Taurari
+295|Yaya abin yake?
+296|Duba abin da muka karanta daga CV ɗinka
+297|Ba a ajiye komai sai ka tabbatar. Gyara duk abin da bai dace ba. Ba a ajiye fayil ɗin CV ɗin kansa.
+298|Jigo
+299|Ajiye a bayanina
+300|Soke
+301|Ƙara
+302|Shafin kasuwancinka
+303|Sunan kasuwanci
+304|Me kake bayarwa?
+305|Shago, bita, asibiti, ko rumfar gona: shafi ɗaya da ke tattara abin da kake bayarwa. Suna kawai ake buƙata; ƙara sauran idan ka ga dama.
+306|Game da kasuwancin (ba dole ba)
+307|Hoto ko tambari (ba dole ba)
+308|Duba shafin jama'a
+309|Kayayyaki
+310|Ayyuka
+311|Kayayyaki da ayyuka
+312|Abinci da amfanin gona na yankin
+313|Gyara
+314|Ana bayarwa
+315|Kasuwanci
+316|yana jiran amsa
+317|yana son tuntuɓarka
+318|Babu tattaunawa tukuna. Yi amfani da Tambayi mai sayarwa a kan sanarwa, ko Saƙo a kan bayani.
+319|Game da
+320|Dukkan saƙonni
+321|Wannan ɗan ƙasa ne na gwaji, ba zai iya amsa saƙonni ba.
+322|An rufe wannan tattaunawa.
+323|Buƙatarka tana jira. Za ka iya sake rubutawa bayan an karɓa.
+324|Gabatar da kanka. Saƙon farko buƙatar tuntuɓa ce.
+325|Rubuta saƙo
+326|Aika
+327|Matsayi da ƙididdiga
+328|USDC da ke zagayawa
+329|Matsayi
+330|Ana samu ta odojin da aka kammala, sharhi masu kyau, takardun cancanta da aka duba, zaɓe da riƙe ofis. Mayar da kuɗi yana rage shi.
+331|Babu wanda yake da maki tukuna.
+332|Gudummawar jama'a
+333|Harajin da aka biya baitulmalin ƙasa ta tallace-tallacen da aka kammala.
+334|Ba a biya haraji ba tukuna.
+335|Gasar ƙasashe
+336|Ciniki a kowace kasuwa
+337|Sabon shiga
+338|Mazaunin gari
+339|Amintaccen ɗan ƙasa
+340|Gwani
+341|Ginshiƙin ƙasa
+342|Hotonka
+343|Ɗora hoto
+344|Cike bayanina daga CV ɗina
+345|Fayil ɗin CV (PDF, Word .docx ko rubutu)
+346|Karanta CV ɗina
+347|Mu karanta, mu nuna maka abin da muka samo, ka kuma tabbatar. Ba a ajiye fayil ɗin.
+348|Gwanin shimfiɗa tayil, shekaru 12 na gogewa
+349|Hanyoyin zuwa sauran shafukanka
+350|Shafi na shagonka, bitarka ko asibitinka. Yana bayyana a bayaninka kuma yana tattara abin da kake bayarwa.
+351|An ajiye hoto.
+352|An ajiye shafin kasuwancinka.
+353|Na gode. Sharhinka a bayyane yake ga jama'a.
+354|An cike bayanin daga CV ɗinka. Duba shi ka gyara duk abin da bai dace ba.
+355|Fasfo
+356|Buɗe fasfonka
+357|Taɓa don buɗewa
+358|Gwaji
+359|Barka da zuwa, ɗan ƙasa. Wannan shi ne fasfonka. Buɗe shi.
+360|Gyara bayanaina
+361|Gwamna
+362|Babu gwamna tukuna
+363|Ka yi zaɓe.
+364|Yi zaɓe ko ka tsaya takara.
+365|Ƙasarka, harajinta da abin da take riƙe da shi.
+366|Rajista
+367|Bayananka da takardun cancantarka.
+368|a rajista
+369|Saya ayyuka, kayayyaki da amfanin gona na yankin.
+370|Bita
+371|Ba da aiki ko samfur.
+372|a jere
+373|Gidan waya
+374|Oda, isarwa da lambobin bin diddigi.
+375|USDC ɗinka, tare da jerin kowane motsi.
+376|Kotu
+377|Rikice-rikicen da masu bita daga 'yan ƙasa ke yankewa. Za a buɗe nan gaba.
+378|Kwastam
+379|Ciniki tsakanin ƙasashe. Za a buɗe nan gaba.
+380|Matakanka na farko
+381|Karɓi USDC na gwaji
+382|Faɗi inda kake zaune da abin da kake yi
+383|Ba da aiki ko samfur
+384|Zaɓi gwamna
+385|Saya ko sayar sau ɗaya
+386|Wani ɗan ƙasa ya tsayar da kai takarar gwamna.
+387|Amsa a Taro
+388|'Yan ƙasa na zaɓen gwamna kowane wata. Gwamna ke tsara haraji cikin iyakokin da aka kayyade.
+389|Zaɓen farko ne zai yanke.
+390|Canza haraji
+391|Iyakoki: ayyuka 1 zuwa 5%, kayayyaki 0.5 zuwa 2%. Yana shafar sababbin oda kawai.
+392|Zaɓe
+393|Yana rufewa a
+394|ƙuri'un da aka kaɗa
+395|ƙuri'u
+396|Wanda ya tsayar da shi
+397|Ƙuri'arka
+398|Zaɓi
+399|Babu ɗan takara tukuna. Ka zama na farko.
+400|ya tsayar da kai takarar gwamna.
+401|Karɓa
+402|Ƙi
+403|Janye takarata
+404|Tsaya takara
+405|Me za ka yi a matsayin gwamna?
+406|Tsayar da wani ɗan ƙasa
+407|Lambar tana kan kowane fasfo. Dole ɗan ƙasar ya karɓa kafin ya bayyana a jerin.
+408|Tsayar
+409|'Yan ƙasar nan kawai ne za su iya yin zaɓe a nan.
+410|Gazet
+411|Ba a wallafa komai tukuna.
+412|Kana takarar gwamna.
+413|An aika da shawarar. Za ta bayyana a jerin idan ɗan ƙasar ya karɓa.
+414|An ƙi shawarar.
+415|Ba ka ɗan takara ba ne yanzu.
+416|An rubuta ƙuri'arka. Za ka iya canza ta har zaɓen ya rufe.
+417|An sabunta haraji, an wallafa a gazet.
+418|an dakatar
+419|An dakatar da wannan asusu. Rubuta wa support@econarca.com.
+420|Nema
+421|Rukuni
+422|Dukkan rukunoni
+423|Nemo sanarwoyi
+424|Zane
+425|Shirin kwamfuta
+426|Rubutu da fassara
+427|Koyarwa
+428|Kasuwanci da lissafi
+429|Hoto da bidiyo
+430|Gini da gyare-gyare
+431|Aikin famfo
+432|Aikin lantarki
+433|Fenti
+434|Kicin da shigarwa
+435|Lambu
+436|Share-share
+437|Gida
+438|Tufafi
+439|Sana'o'in hannu
+440|Abinci da abin sha
+441|Na'urorin lantarki
+442|Kwalliya
+443|Kekuna da wasanni
+444|Kiɗa
+445|Littattafai
+446|Kayan ɗaki
+447|Gidan burodi
+448|'Ya'yan itace da kayan lambu
+449|Kayan kiwo da ƙwai
+450|Abinci
+451|Zuma da abincin ajiya
+452|Sauran
+453|Gayyata
+454|Hanyar gayyatarka
+455|Raba wannan hanyar. Mutanen da suka shiga ta ciki su ne 'yan ƙasar da ka gabatar.
+456|'Yan ƙasar da ka gabatar
+457|Babu tukuna.
+458|Kowane wata, ana raba kashi 49% na ribar dandalin tsakanin 'yan ƙasa bisa gudummawarsu: kwamisho daga 'yan ƙasar da ka gabatar (watanni 24 na farko) tare da kashi 70% na kwamisho kan tallace-tallacenka, ana ƙara shi bisa aminci. Ba a biyan komai don rajista kaɗai.
+459|ya shiga
+460|Harajin shigo da kaya
+461|Kayan da aka saya daga wata ƙasa suna biyan harajin shigo da kaya ga ƙasar mai saye. Kowace gwamnati na tsara nata kaso, daga 0 zuwa 5%.
+462|Fitar da kaya
+463|Shigo da kaya
+464|Ciniki tsakanin ƙasashe
+465|Ana sakin kuɗin ga mai sayarwa kai tsaye a
+466|sai dai idan ka buɗe rikici.
+467|Share asusuna
+468|Za a cire bayaninka, sanarwoyinka, saƙonninka da shafin kasuwancinka. Oda da sharhuna za su rage ba tare da sunanka ba. Ba za a iya dawo da shi ba.
+469|Ka kammala ko ka soke odojinka da ke buɗe tukuna.
+470|An share asusu.
+471|Harajin shigo da kaya %
+472|tallace-tallacen da aka kammala
+473|Kwafa
+474|Biyan kuɗi a matakai (ba dole ba)
+475|Don aikin da ake yi a matakai. Mai saye yana biyan duka a asusun tabbatarwa, yana sakin kowane mataki idan an gama shi.
+476|Mataki
+477|Kaso %
+478|Kowane mataki yana buƙatar suna da kaso cikin ɗari.
+479|Matakai na ayyuka da aikin wurin kawai ne.
+480|Yi amfani da matakai biyu zuwa huɗu, kowanne bai gaza 5% ba, jimillarsu ta zama 100%.
+481|Ba za a iya saki wannan mataki ba.
+482|Saki matakan bi da bi.
+483|An biya a matakai
+484|Saki wannan mataki
+485|an saki
+486|a asusun tabbatarwa
+487|An saki mataki ga mai sayarwa.
+488|An mayar wa mai saye
+489|Jarida
+490|Sanarwa da tayin aiki daga 'yan ƙasa, kusa da gazet na hukuma.
+491|Sanarwa
+492|Tayin aiki
+493|Ana nema
+494|Taron biki
+495|Duka
+496|Wallafa sanarwa
+497|Iri
+498|Rubutu
+499|'Yan ƙasar nan kawai ne za su iya wallafa a jaridarta.
+500|Ka ba sanarwar suna.
+501|Zaɓi nau'in sanarwa.
+502|Sanarwa uku a rana ita ce iyaka.
+503|Sanarwarka tana cikin jarida.
+504|An cire sanarwa.
+505|Babu sanarwa tukuna. Ka zama na farko da zai wallafa.
+506|Karanta jarida
+507|Gazet na hukuma
+508|Kamfani
+509|Kamfani suna ne na jama'a da ƙungiya. Ana biyan kowane mutum bisa sanarwoyinsa.
+510|Gayyata
+511|yana gayyatarka ka shiga
+512|Kafa kamfani
+513|Sunan kamfani
+514|Game da kamfanin
+515|Kafa kamfanin
+516|Mutane
+517|Wanda ya kafa
+518|Memba
+519|an gayyata
+520|Gayyaci ɗan ƙasa
+521|Gyara kamfanin
+522|A rufe wannan kamfani? Sanarwoyinsa suna nan a hannun masu sayarwa.
+523|Rufe kamfanin
+524|Bar kamfanin
+525|Babu abin da ake bayarwa da wannan suna tukuna.
+526|Ba da wannan da sunan kamfani
+527|Wanda ya bayar
+528|Yana aiki a
+529|Gayyata zuwa kamfanina
+530|gayyata na jiran amsarka.
+531|Yi aiki tare da wasu da suna ɗaya.
+532|An kafa kamfani. Gayyaci mutanen da kake aiki da su.
+533|An ajiye.
+534|An aika gayyata. Za ta bayyana a fasfonsu.
+535|Barka da zuwa kamfanin.
+536|An ƙi gayyata.
+537|Ka bar kamfanin.
+538|An cire daga kamfanin.
+539|An rufe kamfani.
+540|Ka ba kamfanin suna.
+541|Kai memba ne na kamfani tuni. Ka fara barinsa.
+542|Akwai kamfani mai wannan suna tuni.
+543|Wanda ya kafa kawai ne zai iya yin hakan.
+544|Babu ɗan ƙasa mai wannan lamba.
+545|Kamfani na iya samun mutane har 50 a yanzu.
+546|Wannan gayyata ba ta buɗe ba yanzu.
+547|Wanda ya kafa ba zai iya barin ba. Rufe kamfanin maimakon haka.
+548|Shugaban birni
+549|Babu shugaban birni tukuna
+550|Shugaban birni yana magana a madadin birnin. 'Yan ƙasar da ke zaune a nan ke zaɓensa kowane wata.
+551|Ana zaɓen shugaban birni idan 'yan ƙasa uku suna zaune a nan.
+552|'yan ƙasa suna zaune a nan
+553|Me za ka yi a matsayin shugaban birni?
+554|Saka birninka a bayananka don shiga a nan.
+555|Babu wanda yake zaune a nan tukuna.
+556|Sanarwoyi daga wannan birni
+557|Babu abin da ake bayarwa daga wannan birni tukuna.
+558|'Yan ƙasar da ke zaune a wannan birni kawai ne za su iya yin hakan.
+559|Kana cikin jerin ƴan takara.
+560|An janye takara.
+561|An rubuta ƙuri'arka.
+562|Wannan ɗan takara ba ya cikin jerin.
+563|Sanarwar canjin kwamisho
+564|Sababbin kaso suna aiki a kan odojin da aka saya daga
+565|Yau
+566|Birni, gari ko ƙauye
+567|Rubuta birninka, garinka ko ƙauyenka. Ƙara ƙaramar hukuma ko jiha don taƙaita jerin.
+568|Sunayen wurare: GeoNames, CC BY 4.0.
+569|Ƙungiyoyi
+570|Taru bisa sana'a, sha'awa ko wuri. Wallafa, yi sharhi ka haɗu da sauran mambobi.
+571|buƙatun shiga na jiran amsarka.
+572|Nemo ƙungiyoyi
+573|Maudu'i
+574|Dukkan maudu'ai
+575|Ƙasata kawai
+576|Ƙungiyoyina
+577|Duniya baki ɗaya
+578|ƙungiya ta ɓoye
+579|mambobi
+580|an nema
+581|Babu ƙungiyar da ta dace. Kafa ta farko.
+582|Kafa ƙungiya
+583|Sunan ƙungiya
+584|Mene ne ƙungiyar take game da shi?
+585|Ga wa ake yinta?
+586|Ƙungiya ta ɓoye: mutane na neman shiga, mambobi kaɗai ke karanta wallafe-wallafe
+587|Kafa ƙungiyar
+588|Wanda ya kafa
+589|Shiga don haɗuwa
+590|Nemi shiga
+591|Shiga ƙungiya
+592|Janye buƙata
+593|Bar ƙungiya
+594|Dukkan ƙungiyoyi
+595|Raba wani abu da ƙungiya
+596|Hoto (ba dole ba)
+597|Wallafa
+598|Wannan ƙungiya ce ta ɓoye. Mambobi kaɗai ke karanta wallafe-wallafenta.
+599|Rubuta sharhi
+600|A cire wannan wallafa?
+601|Cire wallafa
+602|Ba a wallafa komai tukuna. Ka zama na farko.
+603|Mambobi
+604|Mai ƙungiya
+605|Gyara ƙungiya
+606|A share wannan ƙungiya da wallafe-wallafenta?
+607|Share ƙungiya
+608|ƙungiyoyin da kake ciki.
+609|Haɗu da mutanen da suke da sana'a ko sha'awa irin taka.
+610|Sana'o'i da gini
+611|Noma da lambu
+612|Abinci da girki
+613|Fasaha
+614|Sana'o'in hannu da ƙera kaya
+615|Rayuwar yankin
+616|Al'adu da fasaha
+617|Wasanni da waje
+618|Koyo da harsuna
+619|An ƙirƙiri ƙungiya. Raba shafinta don kawo mutane.
+620|Kana cikin ƙungiyar.
+621|An aika buƙata. Mai ƙungiyar ne zai yanke.
+622|Ka bar ƙungiyar.
+623|An cire daga ƙungiyar.
+624|An share ƙungiya.
+625|Ka ba ƙungiyar suna.
+626|Akwai ƙungiya mai wannan suna tuni.
+627|Za ka iya gudanar da ƙungiyoyi har biyar.
+628|Mai ƙungiyar kawai ne zai iya yin hakan.
+629|Ka fara shiga ƙungiyar.
+630|Wannan ƙungiya ba ta wanzu yanzu.
+631|Mai ƙungiya ba zai iya barin ba. Share ƙungiyar maimakon haka.
+632|Rubuta wani abu ko ƙara hoto.
+633|Wallafe-wallafe ashirin a rana ita ce iyaka.
+634|Wannan wallafa ba ta wanzu yanzu.
+635|Ka fara rubuta sharhi.
+636|Ba za ka iya cire wannan wallafa ba.
+637|Ba za ka iya cire wannan sharhi ba.
+638|Saye da sayarwa
+639|Ƙasata
+640|Duka tattalin arziki
+641|Taimako
+642|Saya
+643|Shafin kasuwancina
+644|Gidan ƙasa
+645|Birnina
+646|Menu
+647|Yadda yake aiki
+648|Zagaya da ni
+649|Duk abin da ake bayarwa: ayyuka, aikin wuri, kayan shago, kayan hannu na biyu da abincin yankin. Tace da ƙasa, birni, kasuwa ko rukuni.
+650|Ba da aiki, sana'ar da kake iyawa, samfur ko abin da ba ka bukata. Kai ke sa farashi; masu saye na biyan kuɗi a asusun tabbatarwa.
+651|Gyara, dakatar ko share abin da kake bayarwa, ka maye gurbin hotunansa.
+652|Abin da ka saya da abin da ka sayar. Yi alamar an kai, tabbatar, saki mataki, soke, mayar da kuɗi ko buɗe rikici a nan.
+653|Ragowar kuɗinka da kowane biyan kuɗi na shiga da fita. A gwajin, kana karɓar USDC na gwaji kyauta a nan.
+654|Tattaunawa ta sirri. Sabon mai tuntuɓa yana neman izini tukuna; kai ke karɓa ko ƙi.
+655|Shafi na jama'a don shagonka, bitarka ko aikinka, tare da sanarwoyinka.
+656|Yi aiki tare da wasu da suna ɗaya. Gayyaci mutane; ana biyan kowa bisa sanarwoyinsa.
+657|Kasuwannin ƙasarka biyar, baitulmalinta, gwamnanta da sababbin sanarwa.
+658|Zaɓi gwamna kowane wata, tsaya takara, ka ga harajin da gwamna ya tsara.
+659|Sanarwa, tayin aiki da tarurruka da 'yan ƙasa suka wallafa, kusa da gazet na hukuma.
+660|Mutane da sanarwoyin birninka ko ƙauyenka, da shugaban birninsa da aka zaɓa.
+661|Masu bita uku da aka zaɓa ta caca ke yanke rikici tsakanin mai saye da mai sayarwa. Za a iya kiranka ka yi hidima.
+662|Harajin shigo da kaya da kowace ƙasa ke karɓa kan kayan da aka saya daga waje, da ciniki tsakanin ƙasashe.
+663|'Yan ƙasa masu mafi kyawun matsayi, manyan masu gudummawa, da yadda ƙasashe suke kwatantuwa.
+664|Hanyar gayyatarka, da kyautar wata-wata da ake rabawa 'yan ƙasar da ke kawo ciniki na gaske.
+665|Gidanka: shaida, matsayi, tambarin da ka samu da ƙofofin kowace cibiya.
+666|Hoto, wuri, sana'a, takardun cancanta, CV, hanyoyin sada zumunta da kalmar sirri.
+667|Yadda sauran 'yan ƙasa ke ganinka.
+668|Taswira: nahiyoyi, ƙasashe da birane. Shiga kowace ƙasa da ke buɗe don zagayawa.
+669|Dukkan ƙasashe tare da 'yan ƙasarsu, fitarwarsu da kason harajinsu.
+670|Hujja cewa kowace raka'ar kuɗi tana da lissafi, da duk wani canjin kwamisho da aka sanar.
+671|Duk abin da ke Econarca, da abin da kowane ɓangare yake yi.
+672|Menene Econarca, mintuna goma na farko, da yadda sayayya ke tafiya.
+673|Ɗan yawon menu. Yana ɗaukar rabin minti.
+674|Rubuta mana idan wani abu bai bayyana ba ko bai yi aiki ba.
+675|Yadda Econarca ke aiki
+676|Econarca ƙasa ce ta mutane da ke cinikin kayayyaki na gaske da juna: ayyuka, aikin wuri, kayan shago, kayan hannu na biyu da abincin yankin.
+677|Kai ɗan ƙasar ƙasarka ne. 'Yan ƙasa na zaɓen gwamna, suna biyan ƙaramin haraji kan abin da suka sayar, kuma suna sasanta rikice-rikice ta kotunsu.
+678|A lokacin gwajin, duk kuɗi USDC ne na gwaji. Babu abin da ke ci ko samar da kuɗi na gaske tukuna.
+679|Mintuna goma na farko
+680|Samu fasfonka
+681|Yi rajista, zaɓi ƙasarka da birninka, garinka ko ƙauyenka.
+682|Buɗe Jaka ka ɗauki kuɗin gwaji kyauta, don ka gwada saye.
+683|Faɗi abin da kake yi
+684|Ƙara sana'arka, ƙwarewa, hoto da takardun cancanta, ko ɗora CV ɗinka.
+685|Ba da wani abu
+686|Buɗe Sayar ka jera aiki, sana'a, samfur ko kaya, tare da hotuna da farashi.
+687|Saya wani abu
+688|Nemo shi a Saya ka biya. Kuɗin yana jira a asusun tabbatarwa har sai ka karɓi abin da ka biya.
+689|Shiga a dama da kai
+690|Zaɓi gwamnanka, shiga ƙungiya, karanta jarida.
+691|Yadda sayayya ke tafiya
+692|Ka biya. Kuɗin ya bar jakarka ya jira a asusun tabbatarwa. Mai sayarwa ba zai taɓa shi ba tukuna.
+693|Mai sayarwa ya kai kayan ya yi alamar an kai, tare da lambar bin diddigi don fakiti.
+694|Ka tabbatar sannan a biya mai sayarwa. Idan ba ka yi komai ba cikin kwana 7, ana sakin odar kai tsaye.
+695|Idan akwai matsala, buɗe rikici. Mai sayarwa na iya mayar maka da kuɗi, ko masu bita uku daga 'yan ƙasa su yanke.
+696|Inda kuɗin yake zuwa
+697|Mai saye yana biyan farashin da aka jera. Mai sayarwa yana karɓarsa bayan an cire kwamisho na dandali da harajin ƙasar; ana nuna duka biyun a kowace sanarwa kafin ka saya.
+698|Harajin yana zuwa baitulmalin ƙasar mai sayarwa. Kason a bayyane yake, kuma gwamna na iya canza shi cikin iyakokin da aka kayyade kawai.
+699|Abin da kowane menu yake yi
+700|Kana da tambaya? Rubuta zuwa
+701|Barka da zuwa Econarca
+702|Duk abin da 'yan ƙasa ke bayarwa, kusa da kai ko a ko'ina.
+703|Ba da aikinka, kayanka ko abubuwan da ba ka bukata.
+704|Bi diddigin abin da ka saya da ka sayar. Tabbatar, ko buɗe rikici.
+705|Shaidarka da ƙofofin cibiyoyin ƙasarka.
+706|Wannan shi ne ragowar kuɗinka. Taɓa shi don buɗe jaka.
+707|Kowane ɓangare na Econarca, tare da layi kan abin da yake yi. Jagorar tana nan ma.
+708|Na gaba
+709|Tsallake
+710|An gama
+711|Mene ne wannan shafi?
+712|Kasuwanci
+713|Kasuwanci da ƙwararru
+714|Shaguna, bita, gonaki da ƙwararru ta ƙasa, birni da sana'a.
+715|Ƙwararru
+716|Fage
+717|Dukkan fage
+718|Sana'a
+719|Dukkan sana'o'i
+720|Suna ko aiki
+721|yana bayarwa
+722|Babu wanda ya dace tukuna. Canza matattara.
+723|Babu kasuwancin da ya dace. Canza matattara ko ƙirƙiri naka.
+724|Sana'a ko masana'anta
+725|Zaɓi mafi kusa
+726|Ayyuka ko kayayyaki, a raba da waƙafi (ba dole ba)
+727|Da sana'a, shafinka yana bayyana a jerin kasuwanci ƙarƙashin wannan sana'a da birninka.
+728|Gini da gyaran gidaje
+729|Magini na gaba ɗaya
+730|Mai gina bulo da dutse
+731|Kafinta
+732|Mai rufin soro
+733|Mai shimfiɗa tayil
+734|Mai yin filasta da bangon allo
+735|Mai fenti da kwalliyar gida
+736|Mai shimfiɗa bene
+737|Mai saka taga da ƙofa
+738|Mai saka rufin zafi da fuskar gini
+739|Siminti da harsashi
+740|Mai kafa katakon hawa
+741|Rushewa da haƙa ƙasa
+742|Ɗan kwangilar shimfiɗa titi da lambu
+743|Mai zanen gini
+744|Injiniyan tsarin gini
+745|Mai auna ƙasa
+746|Manajan wurin gini
+747|Mai zanen cikin gida
+748|Shigarwa da gyaran gida
+749|Mai aikin famfo
+750|Mai aikin lantarki
+751|Injiniyan dumama
+752|Mai aikin gas
+753|Na'urar sanyaya iska da iska
+754|Mai saka allon hasken rana
+755|Makeri
+756|Mai gyaran kayan gida
+757|Mai gyare-gyaren gida
+758|Mai share bututun hayaki
+759|Mai kashe ƙwari
+760|Mai saka ƙararrawa da kyamara
+761|Hakar rijiya da tsarin ruwa
+762|Ma'aikacin lif
+763|Share-share, lambu da aikin gida
+764|Share gida
+765|Share ofis da wuraren kasuwanci
+766|Wanke taga
+767|Wanke kafet da kujeru
+768|Wanki da guga
+769|Mai lambu
+770|Mai yanke bishiya
+771|Mai kula da gida
+772|Ƙaura da kaya
+773|Kwashe shara da ɓuraɓuren gini
+774|Share dusar ƙanƙara
+775|Ababen hawa da sufuri
+776|Makanikin mota
+777|Mai aikin lantarkin mota
+778|Gyaran jikin mota da fentinta
+779|Aikin tayoyi
+780|Wankin mota da gyaran kyan ta
+781|Binciken abin hawa
+782|Gyaran babur
+783|Gyaran keke
+784|Tasi da direban kai
+785|Mai kai kaya da isarwa
+786|Jigilar kaya da manyan motoci
+787|Direban bas
+788|Jan mota da taimakon hanya
+789|Malamin tuƙi
+790|Hayar mota da bas ɗin kaya
+791|Gyaran injinan noma
+792|Gyaran jirgin ruwa da ayyukansa
+793|Noma, gandun daji da kamun kifi
+794|Manomin amfanin gona
+795|Mai noman kayan lambu
+796|Mai noman 'ya'yan itace
+797|Mai kiwon dabbobi
+798|Mai kiwon shanu don madara
+799|Kaji da ƙwai
+800|Mai kiwon ƙudan zuma
+801|Mai noman inabi
+802|Makiyayi
+803|Mai kamun kifi da kiwon kifi
+804|Mai kula da daji da sare itace
+805|Gandun shuke-shuke
+806|Ɗan kwangilar gona
+807|Mai noman naman kaza
+808|Mai noman ganye da furanni
+809|Masanin aikin gona
+810|Kek da kayan zaƙi na gasa
+811|Mahauci
+812|Mai yin cuku
+813|Gidan abinci
+814|Gidan shayi
+815|Abinci mai sauri da na ɗauka
+816|Shirya abinci a biki
+817|Mai dafa abinci
+818|Mai haɗa abin sha da mai yin kofi
+819|Mai kawo abinci
+820|Abincin ajiya da na gida
+821|Masana'antar giya ko ta abin sha
+822|Shagon kayan abinci
+823|Rumfar kasuwa
+824|Mai niƙa
+825|Ice cream da alawa
+826|Shaguna da kayayyaki
+827|Tufafi da takalma
+828|Na'urorin lantarki da waya
+829|Kwamfutoci da kayan haɗi
+830|Kayan gida da lambu
+831|Kayan gini
+832|Kayan aiki da ƙarafa
+833|Littattafai da kayan rubutu
+834|Kayan wasa da na yara
+835|Kayan wasanni
+836|Man shafawa da turare
+837|Kayan ado da agogo
+838|Furanni da shuke-shuke
+839|Kayan dabbobin gida
+840|Kantin magani da kayan lafiya
+841|Kayan tarihi da na tara
+842|Kayan gyaran mota
+843|Shagon kayan hannu na biyu
+844|Kyaututtuka da abubuwan tunawa
+845|Kayan kiɗa
+846|Shagon intanet
+847|Sana'o'in hannu da ƙera kaya
+848|Tela
+849|Mai gyaran takalma
+850|Mai ƙera kayan ɗaki
+851|Maƙeri da mai aikin ƙarfe
+852|Mai walda
+853|Maginin tukwane da yumɓu
+854|Mai aikin gilashi
+855|Maƙerin zinariya da kayan ado
+856|Mai aikin fata
+857|Mai rufe kujeru
+858|Gidan bugu
+859|Mai sassaƙa dutse
+860|Saƙa da yadi
+861|Mai yin kyandir da sabulu
+862|Mai ƙera kayan wasa
+863|Mai aikin inji da CNC
+864|Buga na 3D
+865|Mai ƙera marufi
+866|Ma'aikacin masana'anta
+867|Gyaran agogo
+868|Gyaran waya da na'urorin lantarki
+869|Fasaha da manhaja
+870|Mai haɓaka manhaja
+871|Mai haɓaka gidan yanar gizo
+872|Mai haɓaka manhajar waya
+873|Mai haɓaka wasanni
+874|Mai nazarin bayanai
+875|Injiniyan AI da koyon inji
+876|Mai gudanar da tsarin kwamfuta
+877|Ƙwararren tsaron yanar gizo
+878|Taimakon IT da gyaran kwamfuta
+879|Mai shigar da hanyar sadarwa
+880|Mai gudanar da ma'ajiyar bayanai
+881|Mai gwajin manhaja
+882|Mai zanen UX da UI
+883|Injiniyan na'urorin lantarki
+884|Injiniyan mutum-mutumi
+885|Ayyukan gajimare da hosting
+886|Zane, kafofin watsa labarai da fasaha
+887|Mai zanen hoto
+888|Mai zane-zane
+889|Mai ɗaukar hoto
+890|Mai ɗaukar bidiyo da gyara shi
+891|Mai raya hoto da mai zanen 3D
+892|Mawaƙi
+893|Mai waƙa
+894|DJ da masanin sauti
+895|Ɗan wasan kwaikwayo
+896|Mai zane da mai sassaƙa
+897|Marubuci da mai rubutun talla
+898|Ɗan jarida
+899|Mai fassara da mai tafinta
+900|Mai ba da murya
+901|Mai zanen tufafi
+902|Mai zana jiki
+903|Edita da mai tace rubutu
+904|Talla da tallace-tallace
+905|Tallar dijital
+906|Manajan kafofin sada zumunta
+907|Ƙwararren SEO
+908|Tallace-tallace
+909|Hulɗar jama'a
+910|Wakilin sayarwa
+911|Binciken kasuwa
+912|Mai tallata taron biki
+913|Mai ba da shawara kan alama
+914|Cibiyar kira da taimakon abokan ciniki
+915|Kasuwanci, kuɗi da doka
+916|Akawu
+917|Mai rubuta littafin lissafi
+918|Mai ba da shawara kan haraji
+919|Mai binciken lissafi
+920|Lauya
+921|Notari
+922|Mai ba da shawara kan kuɗi
+923|Wakilin inshora
+924|Mai ba da shawara kan kasuwanci
+925|Ɗaukar ma'aikata da albarkatun ɗan adam
+926|Manajan aiki
+927|Mataimaki na intanet
+928|Sakatare da gudanar da ofis
+929|Dillalin gidaje
+930|Mai kula da kadara
+931|Wakilin kwastam
+932|Dillalin bashi da jinginar gida
+933|Wanda ya kafa ko manajan kamfani
+934|Ilimi da horo
+935|Malamin makaranta
+936|Malamin kai gida
+937|Malamin harshe
+938|Malamin kiɗa
+939|Malamin gandun yara
+940|Malamin jami'a
+941|Mai horar da sana'a
+942|Kocin wasanni
+943|Malamin rawa
+944|Shirin jarrabawa
+945|Malamin masu buƙata ta musamman
+946|Ma'aikacin ɗakin karatu
+947|Mai ƙirƙirar kwas na intanet
+948|Lafiya da kulawa
+949|Likita
+950|Likitan haƙori
+951|Ma'aikaciyar jinya
+952|Likitan magani
+953|Mai motsa jiki na magani
+954|Masanin tunani da mai jinya
+955|Mai gwajin ido
+956|Masanin abinci mai gina jiki
+957|Ungozoma
+958|Kula da tsofaffi
+959|Mai kula da yara
+960|Mai tausa
+961|Likitan dabbobi
+962|Masanin kayan haƙori
+963|Ma'aikacin agajin gaggawa
+964|Masanin maganganu
+965|Ma'aikacin dakin gwaje-gwajen likita
+966|Kwalliya da walwala
+967|Mai gyaran gashi
+968|Wanzamin gashi
+969|Mai kwalliya
+970|Gyaran farce
+971|Mai kwalliyar fuska
+972|Spa da sauna
+973|Mai koyar da motsa jiki
+974|Malamin yoga da pilates
+975|Yawon buɗe ido, baƙunta da tarurruka
+976|Otal ko gidan baƙi
+977|Yawon buɗe ido a ƙauye
+978|Jagoran yawon buɗe ido
+979|Wakilin tafiye-tafiye
+980|Mai shirya taron biki
+981|Ayyukan aure
+982|Mai nishaɗantar da yara
+983|Hayar wurin taro
+984|Sansani
+985|Jagoran tsauni da kankara
+986|Ma'aikacin liyafa
+987|Makamashi, masana'antu da muhalli
+988|Injiniyan lantarki
+989|Injiniyan inji
+990|Injiniyan sinadarai
+991|Injiniyan gine-gine
+992|Ma'aikacin fasaha na masana'antu
+993|Haƙar ma'adinai da dutse
+994|Mai da iskar gas
+995|Makamashi mai sabuntawa
+996|Ruwa da najasa
+997|Sake sarrafa abu da kula da shara
+998|Mai ba da shawara kan muhalli
+999|Ma'aikacin dakin gwaje-gwaje
+1000|Mai duba inganci
+1001|Jami'in lafiya da tsaro
+1002|Sufuri da ciniki
+1003|Ma'aikacin ma'ajiyar kaya
+1004|Dillalin jigilar kaya
+1005|Dillalin jumla
+1006|Mai tattara kaya
+1007|Mai rarraba kaya
+1008|Ayyukan gidan waya
+1009|Ayyukan jirgin ruwa da tashar jirgi
+1010|Ayyukan jirgin sama
+1011|Ayyukan jirgin ƙasa
+1012|Direban forklift
+1013|Aikin gwamnati da na al'umma
+1014|Ma'aikacin gwamnati
+1015|Ma'aikacin jin daɗin jama'a
+1016|Mai gadi
+1017|Ma'aikacin kashe gobara da ceto
+1018|Ɗan sanda
+1019|Soja
+1020|Malamin addini
+1021|Ma'aikacin agaji da ƙungiya mai zaman kanta
+1022|Ayyukan jana'iza
+1023|Mai shirya al'umma
+1024|Dabbobi da dabbobin gida
+1025|Mai horar da kare
+1026|Mai gyaran dabbobin gida
+1027|Mai kula da dabbobin gida da mai yawon kare
+1028|Mai kiwon dabbobi don haihuwa
+1029|Makarantar hawan doki da bargon doki
+1030|Mai sa takalmin doki
+1031|Kimiyya da bincike
+1032|Mai bincike
+1033|Masanin halittu
+1034|Masanin sinadarai
+1035|Masanin kimiyyar lissafi
+1036|Masanin lissafi da ƙididdiga
+1037|Masanin ƙasa
+1038|Masanin tattalin arziki
+1039|Masanin tarihi da kayan tarihi
+1040|Masanin yanayi
+1041|Ɗalibi
+1042|Mai ritaya
+1043|Uwargidan gida
+1044|Mai neman aiki
+1045|Ma'aikacin hannu na gaba ɗaya
+1046|Ma'aikacin lokaci-lokaci
+1047|Mai aikin kansa
+1048|Wata sana'a
+1049|Nuna shafin kasuwancina a Google da sauran injunan bincike
+1050|Nuna bayanina a Google da sauran injunan bincike
+1051|Nuna sanarwoyina a Google da sauran injunan bincike
+1052|Kai ke yanke. Kashe kowanne a kowane lokaci; injunan bincike na cire shafin a ziyararsu ta gaba.
+1053|Ana aikawa…
+1054|Ana ɗorawa
+1055|Hoton ya fi 20 MB girma. Zaɓi ƙarami.
+1056|Ba a aika ba. Duba haɗinka ka sake gwadawa.
+1057|abin da wannan cibiya take
+1058|Abin da take yi
+1059|Wanda ke gudanar da ita
+1060|Abin da za ka iya yi a nan
+1061|Kuɗin
+1062|Gidan ƙasarka: kasuwanninta, cibiyoyinta da mutanenta.
+1063|'Yan ƙasa. Suna zaɓen gwamna kowane wata; babu wanda ya mallaki ƙasa.
+1064|Bincika kasuwanni biyar, buɗe cibiyoyi, haɗu da kasuwanci da ƙungiyoyi, karanta jarida.
+1065|Ɗan ƙaramin haraji kan kowace sayarwa yana zuwa baitulmalin ƙasar. 'Yan ƙasa ke yanke yadda za a kashe shi.
+1066|Inda ake mulkin ƙasa: zaɓe, haraji da gazet na hukuma.
+1067|Gwamna, wanda 'yan ƙasa suka zaɓa na wata ɗaya, ƙuri'a ɗaya ga kowa.
+1068|Yi zaɓe, tsaya takara, tsayar da wani ɗan ƙasa, ka karanta kowane yanke shawara a gazet.
+1069|Gwamna ke sa harajin tallace-tallace (ayyuka 1 zuwa 5%, kayayyaki 0.5 zuwa 2%) da harajin shigo da kaya (0 zuwa 5%). Kuɗin yana zuwa baitulmali, ba ga gwamna ba.
+1070|Kuɗin jama'a na ƙasar: kowace raka'a da aka tara da kowace da aka kashe, a bayyane.
+1071|Gwamna ke ba da shawarar kowane biyan kuɗi; 'yan ƙasa na amincewa ko ƙin yarda ta ƙuri'a.
+1072|Ga inda kuɗin ya fito, ka kaɗa ƙuri'a kan shawarwarin kashe kuɗi, ka duba kowane biyan kuɗi.
+1073|Dalilai biyar kawai aka yarda: tallafi ga sababbin shiga, tallata masu sayarwa na yankin, horo, kyaututtukan gasa da ayyukan jama'a. Ba za a iya biyan gwamna daga ciki ba.
+1074|Inda ake sasanta saɓani tsakanin mai saye da mai sayarwa.
+1075|'Yan ƙasa uku da aka zaɓa ta caca don kowace shari'a. Ba mai gudanarwa ba, ba gwamna ba.
+1076|Idan an kira ka, karanta ɓangarorin biyu ka kaɗa ƙuri'a. Idan kana cikin rikici, bayyana al'amarinka a kan odar.
+1077|Kuɗin da ake rikici a kai yana nan a asusun tabbatarwa har masu bita su yanke wanda zai karɓa. Ba a biyan masu bita tukuna.
+1078|Iyakar tsakanin ƙasashe: abin da kowacce ke karɓa kan kayan da aka saya daga waje.
+1079|Gwamnan kowace ƙasa ke sa harajin shigo da kayanta, tsakanin 0 da 5%.
+1080|Kwatanta haraji ka ga nawa kowace ƙasa ke sayarwa da saya daga sauran.
+1081|Mai saye ke biyan harajin ban da farashin, yana zuwa baitulmalin ƙasar mai saye. Ayyuka na ƙetara iyaka kyauta.
+1082|Allon sanarwa na ƙasar: sanarwa, tayin aiki, buƙatu da tarurruka.
+1083|Kowane ɗan ƙasa na iya wallafawa, har sanarwa uku a rana. Gazet da ke kusa da su ne rikodin hukuma.
+1084|Wallafa sanarwa, amsa ɗaya ta saƙo, ka bi abin da gwamnati ta yanke.
+1085|Wallafawa kyauta ce.
+1086|Alƙaluman jama'a na duka tattalin arzikin, iri ɗaya ga kowa.
+1087|Babu wanda ke gyara su: ana ƙirga su daga littafin lissafi da oda.
+1088|Ga nawa ake samarwa da ciniki, a ina, da yadda ƙasashe suke kwatantuwa.
+1089|Kowane adadi da aka nuna USDC ne na gwaji a lokacin gwajin.
+1090|Birninka, garinka ko ƙauyenka: mutanensa, kasuwancinsa da sanarwoyinsa.
+1091|Shugaban birni da ake zaɓa kowane wata, da zarar 'yan ƙasa uku suna zaune a nan.
+1092|Nemo kasuwancin yankin da maƙwabta, tsaya takarar shugaban birni, yi zaɓe.
+1093|Birni ba shi da kasafin kuɗi nasa tukuna; baitulmalin ƙasar ke riƙe da kuɗin jama'a.
+1094|Hujjar cewa kuɗin ya daidaita.
+1095|Littafin lissafin kansa: ana rubuta kowane biyan kuɗi sau biyu, jimloli kuma dole su daidaita.
+1096|Tabbatar cewa kuɗin da aka bayar daidai yake da wanda ake riƙe da shi, ka ga duk canjin kwamisho da aka sanar.
+1097|Kwamishon dandali (1.5 zuwa 5% bisa kasuwa) yana biyan sabobin, haɓakawa da taimako; ana raba kashi 49% na riba da 'yan ƙasa ta kyautar gudummawa.
+1098|Kowace ƙasa na kashe baitulmalinta ne ta ƙuri'ar jama'a kawai: gwamna ya ba da shawarar biyan kuɗi, 'yan ƙasa su amince ko su ƙi.
+1099|Kuɗin jama'a na ƙasar: inda ya fito, da kashe kuɗin da 'yan ƙasa ke kaɗa ƙuri'a a kai.
+1100|Yana jiran ƙuri'a
+1101|Kudin shiga bisa tushe
+1102|Haraji kan
+1103|Jimillar da aka tara
+1104|An biya
+1105|Shawarwarin kashe kuɗi
+1106|Shawara tana wucewa idan «e» ta fi «a'a» kuma masu zaɓe sun kai uku aƙalla. Sannan a yi biyan kuɗin kai tsaye.
+1107|zuwa
+1108|Ƙuri'a tana rufewa a
+1109|E
+1110|A'a
+1111|Janye shawarar
+1112|Babu shawara tukuna.
+1113|Ba da shawarar biyan kuɗi
+1114|Dalili
+1115|Adadi (USDC)
+1116|Mai karɓa (lambar ɗan ƙasa)
+1117|Me ya sa wannan biyan kuɗi?
+1118|Biyan kuɗi ɗaya ba zai wuce kashi 30% na baitulmali ba.
+1119|Gwamna ba zai iya zama mai karɓa ba.
+1120|Shawarwarin da aka yanke
+1121|Ba a yi biyan kuɗi ba tukuna.
+1122|Sababbin motsin kuɗi
+1123|Babu abin da ya motsa tukuna.
+1124|Tallafi ga sababbin shiga
+1125|Tallata masu sayarwa na yankin
+1126|Horo
+1127|Kyaututtukan gasa
+1128|Ayyukan jama'a
+1129|an ƙi
+1130|ya ƙare
+1131|an janye
+1132|Gwamna kawai ne zai iya ba da shawarar biyan kuɗi.
+1133|Zaɓi dalili.
+1134|Mai karɓa dole ya zama ɗan ƙasar wannan ƙasa.
+1135|Bayyana biyan kuɗin a jumla ɗaya ko biyu.
+1136|Shigar da adadin da baitulmali zai iya biya.
+1137|Za a iya buɗe shawarwari har uku a lokaci ɗaya.
+1138|An rufe wannan shawara.
+1139|Mai karɓa ba zai iya kaɗa ƙuri'a kan wannan biyan kuɗi ba.
+1140|An wallafa shawara. 'Yan ƙasa za su iya kaɗa ƙuri'a har kwana uku.
+1141|An janye shawara.
+1142|Adireshin shafina na jama'a
+1143|Adireshin shafin kasuwancina
+1144|Haruffa, lambobi da dashi. Wannan ita ce hanyar da za ka raba.
+1145|Hanyar rabawa
+1146|Ƙara samfur ko aiki
+1147|Yi amfani da haruffa, lambobi ko dashi 3 zuwa 30 don adireshinka.
+1148|An riga an ɗauki wannan adireshi. Zaɓi wani.
+1149|Yi amfani da haruffa, lambobi ko dashi 3 zuwa 40 don adireshin kasuwancinka.
+1150|Amurka ta Tsakiya da Caribbean
+1151|Ina neman aiki
+1152|Wane aiki, yaushe da ina
+1153|Shimfiɗa tayil da fenti, ƙarshen mako, cikin kilomita 30 daga Cluj
+1154|Ba ka bukatar shafin kasuwanci. 'Yan ƙasa da ke neman ma'aikata suna ganinka a Kasuwanci, Ƙwararru, Mai neman aiki.
+1155|Nuna CV ɗina a shafina na jama'a
+1156|Nuna bayanina da CV ɗina a Google da sauran injunan bincike
+1157|CV ɗina
+1158|Gogewar aiki, ilimi da harsuna. Ƙara su da hannu ko karanta su daga fayil ɗin CV ɗinka a Bayanan fasfo.
+1159|Gogewar aiki
+1160|Ilimi
+1161|Harsuna
+1162|Ƙara gogewar aiki
+1163|Ƙara ilimi
+1164|Ƙara harshe
+1165|Mataki
+1166|na asali, mai iyawa sosai, B2
+1167|Mukamin aiki
+1168|Kwas ko digiri
+1169|Mai aiki
+1170|Makaranta ko jami'a
+1171|Birni da ƙasa
+1172|Daga shekara
+1173|Zuwa shekara
+1174|a bar fanko = har yanzu
+1175|Abin da ka yi
+1176|Abin da ka karanta
+1177|Ƙara a CV ɗina
+1178|yanzu
+1179|Ina neman aiki
+1180|Kai kaɗai ke ganin CV ɗinka a nan. Kunna shi a Bayanaina don nuna wa kowa.
+1181|Ba mu sami layukan aiki ko ilimi masu kwanan wata a wannan fayil ba. Za ka iya ƙara su da hannu a CV ɗina.
+1182|Rubuta aƙalla take.
+1183|CV ɗinka yana da layuka 60 tuni. Cire ɗaya tukuna.
+1184|An ƙara a CV ɗinka.
+1185|An ajiye layin CV.
+1186|An cire daga CV ɗinka.
+1187|A baitulmali
+1188|Kowane oda da aka kammala yana biyan ɗan ƙaramin haraji ga ƙasa, masu saye daga waje kuma suna biyan harajin shigo da kaya. Wannan kuɗin yana jira a nan har 'yan ƙasa su yanke yadda za a kashe shi.
+1189|Inda yake fitowa
+1190|An biya bisa shawarar 'yan ƙasa
+1191|Yadda ake kashe kuɗin
+1192|Babu wanda ke kashe baitulmali shi kaɗai. Kowane zagaye yana wucewa matakai biyar, kowanne da ranar ƙarshe, kuma kowane mataki a bayyane yake.
+1193|Yanzu, har
+1194|Zagaye
+1195|Karanta shawarwarin da ke ƙasa ka goyi bayan waɗanda kake so. Idan kwanakin shawarwari sun ƙare, biyar mafi yawan goyon baya za su ci gaba.
+1196|Kasafin wannan zagaye
+1197|rabin baitulmali
+1198|Gwamna da majalisa ke yanke nawa kowanne cikin biyar ɗin zai karɓa daga kasafin zagayen. Ana kai adadin ga ƙuri'ar 'yan ƙasa idan gwamna da mafi yawan majalisa sun sa hannu. Idan ba su yanke cikin lokaci ba, ana tsara adadin bisa goyon bayan da kowace shawara ta samu.
+1199|An saita har yanzu
+1200|an nema
+1201|Ajiye ka sa hannu kan adadin
+1202|Sa hannu kan rabon
+1203|Wanda ya sa hannu
+1204|/
+1205|Wannan shi ne yadda gwamna da majalisa ke ba da shawarar raba kuɗin. Zaɓi e don a biya, a'a don a bar kuɗin a baitulmali. Aƙalla 51% na ƙuri'un da aka auna ke yanke; dole 'yan ƙasa biyar aƙalla su kaɗa ƙuri'a.
+1206|Gwamna bai yanke cikin lokaci ba, don haka aka tsara adadin bisa goyon baya.
+1207|Jimilla
+1208|masu zaɓe
+1209|E, a biya
+1210|A'a, a bar kuɗin
+1211|Za ka iya canza shi har ƙuri'a ta rufe.
+1212|Muryarka tana ƙidayuwa
+1213|Tana ƙaruwa da matsayinka, har sau uku.
+1214|Shawarwari
+1215|Biyar na ƙarshe
+1216|Ana ba da kuɗin ga
+1217|goyon baya
+1218|Janye
+1219|An goyi baya
+1220|Babu shawara tukuna a wannan zagaye. Duk ɗan ƙasa mai matsayin Mazaunin gari zai iya yin ta farko.
+1221|Ba da shawarar amfani da kuɗin
+1222|Kuɗin na me ne?
+1223|Me kuɗin zai biya, kuma me 'yan ƙasa za su samu?
+1224|Wa zai karɓi kuɗin?
+1225|Kasuwancin wannan ƙasa
+1226|Ɗan ƙasa
+1227|Adadin da aka nema (USDC)
+1228|Har kasafin zagayen
+1229|Shawara ɗaya ga kowane ɗan ƙasa a kowane zagaye. Gwamna da majalisa ba za su iya karɓar kuɗi ba.
+1230|Wallafa shawarar
+1231|Don ba da shawara, kana buƙatar matsayin Mazaunin gari (maki 20 na matsayi) da kwana 14 a matsayin ɗan ƙasa. Kafin nan za ka iya goyon bayan shawarwari.
+1232|Gwamna da majalisa
+1233|Gwamnan da aka zaɓa na naɗa mashawarta har huɗu. Tare suke sa adadin a mataki na 3; babu ɗayansu da zai iya karɓar kuɗi daga zagaye ko kaɗa ƙuri'a a kai.
+1234|duba bayani
+1235|Babu gwamna tukuna: ana tsara adadin bisa goyon baya.
+1236|mashawarci
+1237|Ba a naɗa mashawarta ba.
+1238|Naɗa mashawarci
+1239|Kan asusun ƙarya
+1240|Kowace murya tana ƙidayuwa da matsayin ɗan ƙasa, sau 1 zuwa 3. Sabon asusu da ba shi da oda da aka kammala, ƙuri'a ko aikin mai bita yana ƙidayuwa 0.
+1241|Asusu na ƙidayuwa daga rana ta 14.
+1242|Asusu da yawa da aka yi rajista daga hanyar sadarwa ɗaya suna ƙidayuwa sau ɗaya tare.
+1243|Wanda zai karɓi kuɗi ba zai iya goyon baya ko kaɗa ƙuri'a a kai ba, haka ma asusun hanyar sadarwarsa.
+1244|Gwamna da majalisa ba za su iya karɓar kuɗi daga zagayen da suke yankewa ba.
+1245|Kowane biyan kuɗi shigarwa ce ta jama'a a littafin lissafi, tare da sunan wanda ya karɓa.
+1246|Abin da kowane dalili yake nufi
+1247|Inda kuɗin ya tafi
+1248|Zagayen da suka wuce
+1249|Sababbin motsin asusun baitulmali
+1250|Sabuwar tanda ga gidan burodin ƙauye
+1251|Lambar ɗan ƙasa ko adireshin jama'a, misali EA00000012
+1252|Lambar ɗan ƙasa ko adireshin jama'a
+1253|Tallafi ga kasuwanci
+1254|Kuɗi don fara ko faɗaɗa kasuwancin ɗan ƙasa: kayan aiki, kaya, bita, gidan yanar gizo.
+1255|Taimako ga sababbin shiga
+1256|Turawa ta farko ga 'yan ƙasa da suka iso yanzu: kayan aikinsu na farko ko sanarwarsu ta farko.
+1257|Aikin da ake yi wa kowa a gari ko ƙauye, ana biyan ɗan ƙasar da ya yi shi: share-share, gyare-gyare, shuka.
+1258|Horo da kwasa-kwasai
+1259|Kwas, darasi ko takardar shaida ga 'yan ƙasa da ke son koyon sana'a.
+1260|Talla da ke kawo masu saye ga masu sayarwa na ƙasar.
+1261|Gasa da kyaututtuka
+1262|Gasa mai kyaututtuka: mafi kyawun shago, mafi kyawun hoto, mafi kyawun sharhi na wata.
+1263|Al'umma da al'adu
+1264|Tarurruka, ƙungiyoyi, jaridu na yankin da sauran abubuwan da ke haɗa 'yan ƙasa.
+1265|Kowane ɗan ƙasa na ba da shawarar yadda za a yi amfani da kuɗin da wanda zai karɓa. 'Yan ƙasa na goyon bayan shawarwarin da suke so.
+1266|Biyar na ƙarshe
+1267|Shawarwari biyar mafi yawan goyon baya suna ci gaba.
+1268|Adadi
+1269|Gwamna da majalisa ke sa nawa kowanne cikin biyar ɗin zai karɓa.
+1270|Ƙuri'ar 'yan ƙasa
+1271|Kowane ɗan ƙasa yana kaɗa ƙuri'a kan rabon. Aƙalla 51% na ƙuri'un da aka auna ke yanke.
+1272|Biyan kuɗi
+1273|Kuɗin yana tafiya daga baitulmali zuwa kowane mutum da aka ambata, a littafin lissafin jama'a.
+1274|Gwamna kaɗai ke naɗa majalisa.
+1275|Gwamna yana jagorantar majalisa tuni.
+1276|Majalisa na da mashawarta huɗu a mafi yawa.
+1277|Mashawarci dole ya zama ɗan ƙasar wannan ƙasa mai matsayi.
+1278|Ba za a iya naɗa mashawarci da aka yi rajista daga hanyar sadarwar gwamna ba.
+1279|Gwamna ko mashawarci kawai ne zai iya yin wannan.
+1280|An rufe shawarwari a wannan zagaye. Zagaye na gaba yana buɗewa bayan ƙuri'a.
+1281|Don ba da shawara, kana buƙatar matsayin Mazaunin gari (maki 20 na matsayi) da kwana 14 a matsayin ɗan ƙasa.
+1282|Zaɓi abin da kuɗin yake yi.
+1283|Ba shawarar take, ka bayyana a jumloli kaɗan abin da kuɗin zai biya da abin da 'yan ƙasa za su samu.
+1284|Kana da shawara a wannan zagaye tuni.
+1285|Wannan shafin kasuwanci ba ya wanzu.
+1286|Dole a ba ɗan ƙasa ko kasuwancin wannan ƙasa kuɗin.
+1287|Gwamna da majalisa ba za su iya karɓar kuɗi daga zagayen da suke yankewa ba.
+1288|An rufe goyon baya ga wannan shawara.
+1289|Ba za ka iya goyon bayan shawarar da ke biyanka ko hanyar sadarwarka ba.
+1290|Marubucin ne kaɗai zai iya janyewa, kuma yayin da shawarwari ke buɗe kawai.
+1291|Ana sa adadi ne a mataki na 3 na zagaye kawai.
+1292|Gwamna kaɗai ke sa adadi.
+1293|Ba wa shawara ɗaya aƙalla adadi.
+1294|Babu rabo da za a sa wa hannu tukuna.
+1295|Membobin majalisa kaɗai ke sa wa rabon hannu.
+1296|Babu rabon da za a kaɗa ƙuri'a a kai yanzu.
+1297|Gwamna da majalisa ke sa adadi; ƙuri'ar ta sauran 'yan ƙasa ce.
+1298|Za ka karɓi kuɗi daga wannan rabo, don haka ba ka kaɗa ƙuri'a a kai.
+1299|'Yan ƙasar nan kawai ke shiga.
+1300|Wannan asusu ba ya shiga.
+1301|Muryarka tana ƙidayuwa daga rana ta 14 a matsayin ɗan ƙasa.
+1302|Muryarka tana ƙidayuwa da zarar kana da matsayi: oda da aka kammala, ƙuri'a ko aikin mai bita.
+1303|An wallafa shawara. 'Yan ƙasa za su iya goyon bayanta har kwanakin shawarwari su ƙare.
+1304|An janye goyon baya.
+1305|An ajiye adadi an sa hannu. Suna zuwa ƙuri'ar 'yan ƙasa idan mafi yawan majalisa sun sa hannu.
+1306|Ka sa hannu kan rabon.
+1307|An rubuta ƙuri'arka. Za ka iya canza ta har ƙuri'a ta rufe.
+1308|An naɗa mashawarci.
+1309|An cire daga majalisa.
+1310|'Yan ƙasa. Kowa na ba da shawarar amfani, biyar mafi yawan goyon baya suna ci gaba, gwamna da majalisarsa su sa adadi, kuma duka 'yan ƙasa su kaɗa ƙuri'a kan rabon.
+1311|Ba da shawarar amfani (tallafi ga kasuwanci, ayyukan jama'a, horo da sauransu), goyi bayan shawarwari, kaɗa ƙuri'a kan rabo, ka duba kowane biyan kuɗi.
+1312|Dalilai bakwai, daga tallafi ga kasuwanci zuwa al'umma da al'adu. Gwamna da majalisa ba za su iya karɓar kuɗi ba, ana auna ƙuri'u da matsayi don asusun ƙarya ba su da amfani.
+1313|Kuɗin jama'a na ƙasar: inda yake fitowa, yadda 'yan ƙasa ke yanke kashe shi, da inda ya tafi.
+1314|Abin da ke bukatarka yau, kuɗinka da ƙasarka.
+1315|Sannu
+1316|Yana bukatarka
+1317|har
+1318|Kuɗinka
+1319|Tayinka
+1320|Oda da ke buɗe
+1321|Babu abin da ke jiranka. Ba da wani abu, ko ka ga abin da maƙwabtanka ke sayarwa.
+1322|Oda da za a kai
+1323|Isarwar da za a tabbatar
+1324|Shari'o'in da ke jiran hukuncinka
+1325|Saƙonnin da ba a karanta ba
+1326|Kaɗa ƙuri'a kan rabon baitulmali
+1327|Goyi bayan shawarar baitulmali
+1328|Babu hotuna tukuna. Sanarwoyi masu hotuna suna sayuwa fiye.
+1329|Mai sayarwa bai ƙara hotuna ba.
+1330|Yadda sayarwa ke aiki
+1331|Ka wallafa
+1332|Tayinka yana bayyana a kasuwar da ka zaɓa, a ƙasarka da shafin kasuwancinka.
+1333|Mai saye yana biya a asusun tabbatarwa
+1334|Ana riƙe kuɗin lafiya har a kai aikin ko kayan. Babu wanda zai iya kashe shi a tsakani.
+1335|Ka kai
+1336|Yi alamar an kai oda. Don manyan ayyuka, raba farashin zuwa matakai; ana biyan kowane mataki idan an gama shi.
+1337|Ana biyanka
+1338|Idan mai saye ya tabbatar, ko kai tsaye bayan kwana 7 ba tare da korafi ba.
+1339|Kuɗi, bisa kasuwa
+1340|Ƙasarka kuma tana karɓar ɗan ƙaramin haraji kan kowace sayarwa da aka kammala, gwamna da aka zaɓa ke sa shi. Yana zuwa baitulmali.
+1341|Shafin gida
+1342|Econarca tana gyara na ɗan lokaci. Za ka iya zagayawa; an dakatar da canje-canje.
+1343|Gari
+1344|Dandali
+1345|Tsohon salo
+1346|Ana aikawa.
+1347|Garin
+1348|Taɓa gini don shiga.
+1349|A dandalin gari
+1350|Wurare a gari
+1351|Zaɓi ƙasarka
+1352|Nemo ƙasa
+1353|Taswirar duniya. Ja don motsawa, gungura ko tsunkule don zuƙowa, taɓa ƙasa.
+1354|Ana loda taswira
+1355|Zuƙowa ciki
+1356|Zuƙowa waje
+1357|Duka duniya
+1358|Dukkan ƙasashe a jere
+1359|Mene ne sabo a aikinka ko garinka?
+1360|Hoto
+1361|Wallafa a matsayin
+1362|don wallafa, so da yin sharhi.
+1363|sharhuna
+1364|Dandali ya yi shiru. Ka zama na farko da zai wallafa.
+1365|Tsofaffin wallafe-wallafe
+1366|A cikin gari
+1367|Sanar da shi a dandalin gari ma
+1368|Ƴan kalmomi don dandali (ba dole ba)
+1369|Zauren gari
+1370|Zaɓi gwamna, ga majalisa tana aiki da harajin da suka sa.
+1371|Kuɗin ƙasa: abin da ya shigo, da abin da 'yan ƙasa suka yanke a kashe shi.
+1372|Kotu
+1373|'Yan ƙasa uku da aka zaɓa ta caca ke sasanta rikici tsakanin mai saye da mai sayarwa.
+1374|Rumfuna biyar: aikin intanet, aiki a wurinka, shaguna, kayan hannu na biyu, abincin yankin.
+1375|Zauren sana'o'i
+1376|Kowane kasuwanci da ƙwararre na ƙasar, bisa sana'a da gari.
+1377|Dandalin gari
+1378|Abin da 'yan ƙasa da kasuwanci ke wallafawa yau. Faɗi wani abu, so, yi sharhi.
+1379|Odojinka: kai, tabbatar, saki mataki, buɗe rikici.
+1380|Banki
+1381|Jakarka: ragowar kuɗi, kowane biyan kuɗi, kuɗin gwaji kyauta a lokacin gwaji.
+1382|Sanarwa, ayyuka da tarurruka, kusa da gazet na hukuma.
+1383|Gidajen ƙungiyoyi
+1384|Ƙungiyoyi bisa sana'a, sha'awa ko wuri.
+1385|Tashar jirgi
+1386|Ciniki da sauran ƙasashe da harajin da kowacce ke karɓa.
+1387|Cibiyar lura
+1388|Alƙaluman duka tattalin arzikin, daga littafin lissafi.
+1389|Wannan asusu ba zai iya wallafawa ba.
+1390|Kujera mara kowa
+1391|Gwamna na naɗa mashawarta har huɗu daga 'yan ƙasa masu kyakkyawan matsayi. Tare suke sa nawa kowane amfanin kasafi zai samu; sannan 'yan ƙasa su kaɗa ƙuri'a.
+1392|Zaɓen majalisa
+1393|Kujeru huɗu. Kowane ɗan ƙasa na da ƙuri'ar majalisa ɗaya; huɗun da suka fi ƙuri'a ne ake zaɓa.
+1394|Tsaya takarar majalisa
+1395|Wa za ka yi wa magana a majalisa?
+1396|Za ka iya tsayawa takarar ofis ɗaya a kowane zaɓe. Tsayawa takarar majalisa na cire ka daga jerin gwamna.
+1397|Memba na majalisa
+1398|'Yan ƙasa na zaɓen membobin majalisa huɗu, ƙuri'a ɗaya kowanne, don majalisa ta wakilci fiye da mafi rinjaye. Tare da gwamna suke sa nawa kowane amfanin kasafi zai samu; sannan 'yan ƙasa su kaɗa ƙuri'a.
+1399|'Yan ƙasa na zaɓen gwamna da membobin majalisa huɗu kowane wata. Tare suke sa adadi a mataki na 3; babu ɗayansu da zai iya karɓar kuɗi daga zagaye ko kaɗa ƙuri'a a kai.
+1400|Sauka
+1401|Ba a zaɓi majalisa ba tukuna. Zaɓe na gaba zai cike kujerun.
+1402|Kana takarar majalisa.
+1403|Ka sauka daga majalisa.
+1404|'Yan ƙasa ke zaɓen membobin majalisa. Memban ne kaɗai zai iya sauka.
+1405|Wata ƙasa
+1406|Kana wallafawa a dandalin wata ƙasa. Za ka iya yin hakan sau uku a rana.
+1407|Yi alheri ka tsaya kan maudu'i. Ana dakatar da kalmomin rashin kunya, wallafe-wallafen da aka maimaita da ambaliyar hanyoyi kai tsaye.
+1408|an gyara
+1409|Zaɓuɓɓuka
+1410|Martani
+1411|Raba
+1412|An kwafi hanyar.
+1413|Kana nan
+1414|Hoton baya
+1415|Hoto na gaba
+1416|Cikakken allo
+1417|wata
+1418|Gwaji: farashi a USDC na gwaji ne. Babu kuɗi na gaske da ke canja hannu a nan; idan kun haɗu da kanku kuna iya yarda ku biya da kuɗin gida.
+1419|kamfani:
+1420|bayani
+1421|Raba a ɗaya daga ƙungiyoyinka
+1422|Ƙungiya
+1423|Ƴan kalmomi (ba dole ba)
+1424|Raba a ƙungiya
+1425|Ƙari daga wannan mai sayarwa
+1426|Kwafi hanya
+1427|Inda ake aikin ko inda za a ga kayan. Masu saye na nema bisa birni.
+1428|Rubuta gwargwadon bukata. Layi fanko yana fara sabon sakin layi; layi da ya fara da - yana zama abin jeri.
+1429|Hotuna (har 12)
+1430|Ba a karɓi wasu kalmomi ba. Akwai sigar da ta fi nutsuwa a akwatin: duba ta ka sake wallafawa.
+1431|Hanyoyi da yawa a wallafa ɗaya. Ka bar uku a mafi yawa.
+1432|Don Allah kada ka rubuta komai da manyan haruffa.
+1433|Don Allah kada ka maimaita harafi ko kalma ɗaya sau da yawa.
+1434|Ka wallafa wannan rubutu tuni. Canza shi ko ka wallafa sabo.
+1435|Za ka iya wallafawa a dandalin wata ƙasa sau uku a rana.
+1436|Marubucin ne kaɗai zai iya canza wannan wallafa.
+1437|Ka rubuta wannan sharhi a nan tuni.
+1438|Sharhuna da yawa cikin ɗan lokaci. Jira kaɗan ka sake gwadawa.
+1439|Marubucin ne kaɗai zai iya canza wannan sharhi.
+1440|Ka wallafa wannan rubutu a wannan ƙungiya tuni.
+1441|An raba wannan tayi a wannan ƙungiya cikin kwanaki bakwai da suka wuce.
+1442|Shigar da adadi mai inganci
+1443|Adadi dole ya kasance tsakanin 0.01 da 1,000,000
+1444|Shigar da adireshin imel mai inganci
+1445|Shigar da sunan da za a nuna
+1446|Wannan oda ba ta cikin rikici.
+1447|Ofishin USDC na gwaji a rufe yake yanzu.
+1448|An karɓi USDC na gwaji don wannan asusu tuni
+1449|Ba za a iya share asusun mai gudanarwa daga gidan yanar gizo ba.
+1450|Ba a sami sanarwar ba
+1451|Ba za ka iya sayen sanarwarka ba
+1452|Ba za a iya yin alamar an kai wannan oda ba
+1453|Ba za a iya tabbatar da wannan oda ba
+1454|Ba za a iya mayar da kuɗin wannan oda ba
+1455|Odar da ba a kai ba tukuna kawai za a iya sokewa.
+1456|Faɗi abin da ya faru, a jumla ɗaya ko biyu.
+1457|Ba za a iya buɗe rikici kan wannan oda ba.
+1458|Zaɓi kasuwa
+1459|Shigar da take
+1460|Shigar da birni, gari ko ƙauyen da ake ba da wannan.
+1461|Ba a karɓi wasu kalmomi a take ko bayani ba. Don Allah sake rubuta su.
+1462|Wannan tayi ba ta nan yanzu.
+1463|Shigar da lambar ɗan ƙasar da kake tsayarwa.
+1464|Aiki da ba a sani ba.
+1465|Zaɓi fayil ɗin CV ɗinka tukuna.
+1466|Ba a sami abin amfani a wannan CV ba. Cike filayen da hannu, ko ka gwada PDF mai rubutu na gaske.
+1467|Kalmar sirri ba daidai ba ce. Ba a canza komai ba.
+1468|Rubuta dalilin wannan canji. Ba a canza komai ba.
+1469|Wannan ba ya kama da lambar tabbatarwa ta Google.
+1470|Gidaje da gidajen haya
+1471|Motoci da ababen hawa
+1472|Gidajen haya, gidaje, filaye da ofisoshi, na sayarwa ko haya, daga masu su da hukumomi.
+1473|Motoci, babura, bas ɗin kaya da kayan gyara, daga masu su da dillalai.
+1474|Manhajoji da aikace-aikace
+1475|Lasisin manhaja
+1476|Gidajen haya
+1477|Gidaje
+1478|Filaye
+1479|Ofisoshi da shaguna
+1480|Ɗakuna
+1481|Gidajen hutu
+1482|Motoci
+1483|Babura
+1484|Bas ɗin kaya da manyan motoci
+1485|Injinan noma
+1486|Kayan gyara da kayan haɗi
+1487|Jiragen ruwa
+1488|Na sayarwa ko haya
+1489|Fadi (m²)
+1490|Bene
+1491|Shekarar ginawa
+1492|Dumama
+1493|Kamfanin ƙera
+1494|Samfuri
+1495|Kilomita
+1496|Mai
+1497|Akwatin gear
+1498|Na sayarwa
+1499|Na haya, a wata
+1500|Fetur
+1501|Dizal
+1502|Hybrid
+1503|Lantarki
+1504|LPG
+1505|Na hannu
+1506|Na kai tsaye
+1507|So
+1508|Ƙauna
+1509|Ban dariya
+1510|Abin mamaki
+1511|Baƙin ciki
+1512|Madalla
+1513|Cibiyar sasantawa
+1514|Inda shari'ar take
+1515|Ma'aikata
+1516|Mataki na gaba a
+1517|Idan mai sayarwa bai amsa a lokacin ba, ana mayar wa mai saye da kuɗi kai tsaye.
+1518|Idan babu wanda ya ɗaukaka ƙara a lokacin, hukuncin yana aiki.
+1519|Idan masu bita ba su gama a lokacin ba, ma'aikatan Econarca za su yanke.
+1520|Buɗe shari'a
+1521|Fara rubuta wa mai sayarwa: yawancin matsaloli suna ƙarewa a nan. Buɗe shari'a idan magana ba ta taimaka ba. Kuɗin yana nan a asusun tabbatarwa har sai an sasanta shari'ar.
+1522|Wace irin matsala ce?
+1523|Abin da aka yarda da shi
+1524|Tayin, farashin, kwanan wata, abin da aka haɗa.
+1525|Abin da aka nema ko aka canza daga baya
+1526|Abin da ya faru
+1527|Shaida: hotunan kayan ko aikin, hotunan saƙonni (har 8)
+1528|Buɗe shari'ar
+1529|Tayin, kamar yadda yake
+1530|Matsala
+1531|Takardun shari'a
+1532|Ma'aikatan Econarca
+1533|Shaida
+1534|Babu komai a takardun tukuna.
+1535|Amsarka
+1536|Adadin da za a mayar (don mayar da wani ɓangare kawai)
+1537|Bayyana
+1538|Shaida (har hotuna 8)
+1539|Aika amsata
+1540|Tayin mai sayarwa
+1541|Mayar da ɓangaren kuɗin
+1542|Gyara matsalar kafin wata rana
+1543|Nemi hukunci
+1544|Zai yiwu bayan mai sayarwa ya amsa, ko bayan kwana uku.
+1545|Ɗaukaka ƙara kan hukuncin
+1546|Sai da sababbin gaskiya. Ma'aikatan Econarca za su sake duba duka shari'ar.
+1547|Ɗaukaka ƙara
+1548|Ƙara shaida
+1549|Ƙara a takardun shari'a
+1550|Yanke bisa shaida da abin da aka yarda da shi. An ɓoye maka sunayen mai saye da mai sayarwa.
+1551|Yadda ake yanke shari'o'i, da dokokin da ke kare ka
+1552|Shari'o'in da aka rufe
+1553|An sasanta tsakanin ɓangarorin biyu
+1554|Masu bita masu cancanta
+1555|Yadda ake warware matsala
+1556|Fara da magana
+1557|Rubuta wa ɗayan ɓangaren daga odar. Yawancin matsaloli suna ƙarewa a nan.
+1558|Buɗe shari'a da shaida
+1559|Faɗi abin da aka yarda da shi, abin da aka nema daga baya da abin da ya faru; ƙara hotuna. Kuɗin yana nan a asusun tabbatarwa.
+1560|Mai sayarwa na da kwana uku
+1561|Mayar da kuɗi, mayar da ɓangare, gyara kafin wata rana, ko ɓangarensa da shaida. Rashin amsa na nufin mayar da kuɗi kai tsaye.
+1562|Masu bita masu cancanta ke yanke
+1563|Idan har yanzu kuna saɓani, masu bita uku masu dogon tarihi mai tsabta ke yanke: mayar da kuɗi, biyan mai sayarwa, ko rabawa. Ba ta caca ba.
+1564|Ɗaukaka ƙara ga ma'aikata
+1565|Cikin kwana biyu, da sababbin gaskiya. Odojin da suka fi daraja koyaushe suna zuwa ga ma'aikatan Econarca.
+1566|Shari'o'inka
+1567|Zama mai bita
+1568|Masu bita 'yan ƙasa ne masu dogon tarihi mai tsabta. Ana zaɓarsu ga kowace shari'a bisa gogewa a kasuwa ɗaya da kuma yawan ƙarancin shari'o'in da suka yi kwanan nan, ba ta caca ba, kuma ba idan sun yi ciniki da ɗayan ɓangarorin ba.
+1569|Ɗan ƙasa na aƙalla kwana 90
+1570|Odojin da aka kammala 10 aƙalla
+1571|Ba a sha kaye a shari'a ba cikin shekarar da ta gabata
+1572|Kana cikin jerin masu bita.
+1573|Bar jerin
+1574|Jagorar mai bita
+1575|Yanke bisa abin da aka yarda da shi da shaidar da ke cikin takardun kawai.
+1576|Rashin shaidar isarwa na cutar da mai sayarwa; rashin shaidar lahani na cutar da mai saye.
+1577|Zaɓi rabawa idan ɓangarorin biyu duka suna da gaskiya a wani ɓangare.
+1578|Kada ka tuntuɓi ɓangarorin. Bayar da rahoton duk wani cin karo da muradi kada ka kaɗa ƙuri'a.
+1579|Na karanta jagorar kuma zan bi ta.
+1580|Shiga masu bita
+1581|Ba za ka iya bita shari'o'i ba tukuna: ga abin da har yanzu ya rage.
+1582|Econarca na haɗa masu saye da masu sayarwa. Kwangilar kowace oda tsakanin mai saye da mai sayarwa ce; Econarca ba ɓangare a cikinta ba ne kuma ba ta da alhakin kayan ko aikin. Abin da Econarca ke yi shi ne riƙe kuɗin a asusun tabbatarwa da gudanar da tsari mai adalci, mai rubutu don yanke wanda zai samu.
+1583|Matakai da lokutansu
+1584|Mai saye ya buɗe shari'a da shaida. Ana ajiye tayin yadda yake lokacin da aka biya odar a takardun.
+1585|Mai sayarwa na da kwana 3 don amsawa. Idan bai amsa ba, ana mayar wa mai saye da kuɗi kai tsaye.
+1586|Idan babu yarjejeniya, masu bita uku masu cancanta ke yanke cikin kwana 3: mayar da kuɗi, biyan mai sayarwa, ko rabawa.
+1587|Hukuncin yana aiki bayan kwana 2 sai dai idan wani ɓangare ya ɗaukaka ƙara da sababbin gaskiya; sannan ma'aikatan Econarca su yanke.
+1588|Odojin 500 USDC ko fiye, da shari'o'in da ba su da isassun masu bita masu cancanta, ma'aikatan Econarca ke yankewa.
+1589|Wa zai iya bita
+1590|Ɗan ƙasa na aƙalla kwana 90, mai odojin da aka kammala 10 aƙalla kuma ba a sha kaye a shari'a ba cikin shekarar da ta gabata, wanda ya karanta jagorar mai bita. Ba wanda ya yi ciniki da ɗayan ɓangarorin ba ko ya yi rajista daga hanyar sadarwa ɗaya. Masu bita suna ganin shari'ar ba tare da sunayen ɓangarorin ba.
+1591|Dokokin da suka shafi
+1592|Dokar Haƙƙin Masu Saye ta EU 2011/83/EU: idan ka saya daga nesa daga kasuwanci, yawanci kana da kwana 14 don janyewa.
+1593|Dokar Sayar da Kaya ta EU (EU) 2019/771: kayan da aka saya daga kasuwanci dole su dace da kwangila, tare da garantin doka na shekaru biyu aƙalla.
+1594|Dokar Ayyukan Dijital ta EU (EU) 2022/2065: kasuwanni dole su gano masu sayarwa na kasuwanci (Sashe na 30) su kuma ba da tsarin korafi (Sashe na 20) da samun sasanta rikici a waje da kotu da aka tabbatar don hukuncin dandali (Sashe na 21).
+1595|Sayarwa tsakanin mutane biyu na kashin kansu yawanci dokar masu saye ba ta shafe ta ba; yarjejeniyar tsakaninsu da shaida ke yanke.
+1596|Dokar masu saye ta ƙasa ma tana aiki: a Romania, hukumar masu saye ANPC da Dokar Farar Hula; a kowace ƙasa, hukumar masu saye da kotunanta.
+1597|An rufe dandalin sasanta rikici na intanet na EU a ranar 20 ga Yuli 2025. Don rikicin mai saye da mai sayarwa na kasuwanci har yanzu za ka iya amfani da wata hukumar sasanta rikici da aka amince da ita a ƙasarka, ko Cibiyar Masu Saye ta Turai don mai sayarwa a wata ƙasar EU.
+1598|Hukunci a Econarca ba ya hana ka ikon zuwa kotu ko hukumar masu saye.
+1599|A lokacin gwajin duk kuɗi USDC ne na gwaji. Lauya zai duba waɗannan dokoki kafin a kunna kuɗi na gaske.
+1600|Buɗe takardun shari'a
+1601|Rubuta wa mai sayarwa
+1602|Akwai matsala: buɗe shari'a
+1603|Menene Econarca?
+1604|Econarca kasuwa ce da ƙasar 'yan ƙasa: mutane a {country} suna ba da ayyuka, aiki a wuri, kayayyaki, gidaje da motoci, kuma suna gudanar da baitulmalinsu, zauren gari da cibiyar sasantawa.
+1605|Yaya zan sami aiki ko abokan ciniki a {country}?
+1606|Zama ɗan ƙasa, zaɓi sana'arka da birninka, ka wallafa abin da kake bayarwa. Masu saye na nema bisa kasuwa, sana'a da birni; shafin kasuwancinka da CV ɗinka na taimaka musu su zaɓe ka.
+1607|Yaya ake kare kuɗina?
+1608|Mai saye na biya a asusun tabbatarwa. Kuɗin yana isa mai sayarwa idan mai saye ya tabbatar, bayan lokacin saki, ko bayan hukuncin cibiyar sasantawa.
+1609|Nawa ne kuɗinsa?
+1610|Wallafawa kyauta ce. Ana ɗaukar ɗan ƙaramin kwamisho daga sayarwar da aka kammala kawai, kuma harajin ƙasar, da gwamnanta da aka zaɓa ke sawa, yana zuwa baitulmalinta. Duk kaso a bayyane yake a shafin gaskiya a fili.
+1611|Kuɗi na gaske ne?
+1612|Ba tukuna ba: gwajin yana gudana da USDC na gwaji. Za a kunna USDC na gaske idan Econarca ta sami isassun 'yan ƙasa da zai zama da ma'ana. Idan kun haɗu da kanku, kuna iya yarda ku biya da kuɗin gida a wajen dandali.
+1613|Wa ke gudanar da {country} a Econarca?
+1614|'Yan ƙasarta: kowane wata suna zaɓen gwamna da membobin majalisa huɗu, kuma suna kaɗa ƙuri'a kan yadda ake kashe baitulmali.
+1615|Tambayoyi game da Econarca a {country}
+1616|USDC na gaske: ba tukuna
+1617|A yau kowane ragowar kuɗi a Econarca USDC ne na gwaji: ba shi da daraja kuma ba za a iya cire shi ba. Har yanzu za ka iya wallafawa, saya, sayarwa da amfani da kowane sabis da shi. Idan ka haɗu da mai saye ko mai sayarwa da kanka, kuna iya yarda ku biya da kuɗin gida a wajen dandali; Econarca ba ta kula da wannan kuɗi.
+1618|Za a kunna USDC na gaske idan Econarca ta sami isassun 'yan ƙasa da zai zama da ma'ana. Sannan za ka iya karɓar biyan kuɗi zuwa jakunkunanka. Za ka iya ajiye adireshin USDC ɗinka a nan yanzu, fiye da ɗaya idan kana so, ka cire su a kowane lokaci. Econarca ba ta taɓa neman makullan sirrinka ko kalmomin dawo da jaka ba.
+1619|Ƙara adireshin USDC
+1620|Hanyar sadarwa
+1621|Adireshi
+1622|Suna (ba dole ba)
+1623|Misali: jakar wayata
+1624|Ajiye adireshin
+1625|Bayanan doka
+1626|Kamfanoni da masu sana'a masu rajista na iya nuna bayanansu na hukuma. Ana duba su nan take a rajistar jama'a: ANAF a Romania, VIES don lambobin VAT na EU.
+1627|An tabbatar da shi ta
+1628|a
+1629|Sunan doka
+1630|Lambar kamfani (CUI, lambar rajista)
+1631|Lambar VAT
+1632|Ajiye ka duba
+1633|Kamfani da aka tabbatar
+1634|Lambar kamfani
+1635|VAT
+1636|ba a duba ba
+1637|Ya buɗe shari'a
+1638|Ya ƙara shaida
+1639|Ya mayar da kuɗin
+1640|Ya ba da mayar da ɓangaren kuɗi
+1641|Ya ba da gyara
+1642|Ya amsa kuma ya ƙi yarda
+1643|Ya karɓi tayin
+1644|Ya ƙi tayin
+1645|Ya nemi hukunci
+1646|An zaɓi masu bita
+1647|An aika wa ma'aikatan Econarca
+1648|Masu bita sun yanke
+1649|Ya ɗaukaka ƙara
+1650|Ma'aikata sun yanke
+1651|Hukunci kai tsaye
+1652|An rufe shari'a
+1653|An buɗe shari'a
+1654|Mai saye da mai sayarwa na magana
+1655|Masu bita na yankewa
+1656|Lokacin ɗaukaka ƙara
+1657|A rufe
+1658|Mayar da duka kuɗin
+1659|Ban yarda ba: ga ɓangarena
+1660|Ma'aikatan Econarca ke yankewa
+1661|An rufe wannan shari'a tuni.
+1662|Mai saye da mai sayarwa kawai ne za su iya ƙarawa a takardun shari'a.
+1663|Mai sayarwa kawai ne zai iya amsa wannan shari'a.
+1664|Shari'ar tana wurin masu bita tuni.
+1665|Ba da ɓangaren farashi: fiye da komai kuma ƙasa da duka.
+1666|Faɗi abin da za ka gyara da kafin yaushe.
+1667|Bayyana ɓangarenka a jumla ɗaya ko biyu.
+1668|Mai saye kawai ne zai iya amsa tayin mai sayarwa.
+1669|Babu tayin da ke jiran amsa.
+1670|Karanta jagorar mai bita ka yi alamar akwatin tukuna.
+1671|Mai saye da mai sayarwa kawai ne za su iya neman hukunci.
+1672|Mai sayarwa na da kwana uku don amsawa kafin a nemi hukunci.
+1673|Zaɓi ɗaya daga cikin hukunce-hukuncen.
+1674|Ba da dalilinka a jumla ɗaya ko biyu.
+1675|Wannan shari'a ba ta jiran masu bita.
+1676|Kai ba mai bita ba ne na wannan shari'a, ko ka riga ka kaɗa ƙuri'a.
+1677|Mai saye da mai sayarwa kawai ne za su iya ɗaukaka ƙara.
+1678|Babu hukuncin da za a ɗaukaka ƙara a kai.
+1679|Ɗaukaka ƙara na bukatar sababbin gaskiya: bayyana su a jumloli kaɗan.
+1680|Babu kamfani mai wannan CUI a rajistar ANAF.
+1681|Mai biyan haraji marar aiki a rajistar ANAF.
+1682|Rajistar VAT ta wannan ƙasa ba ta amsawa yanzu. Sake gwadawa daga baya.
+1683|Ba a iya kaiwa ga rajistar ba. Sake gwadawa daga baya.
+1684|Ba a haɗa rajistar jama'a ta kyauta ga wannan ƙasa ba tukuna. Ana nuna lambobin yadda ka shigar da su.
+1685|Kafa shafin kasuwancinka tukuna.
+1686|Shigar da lambar kamfani ko lambar VAT.
+1687|Zaɓi hanyar sadarwar adireshin.
+1688|Wannan bai yi kama da adireshi a wannan hanyar sadarwa ba. Sake kwafo shi daga manhajar jakarka.
+1689|Adireshi goma a mafi yawa. Cire ɗaya tukuna.
+1690|Wannan adireshi yana cikin jerinka tuni.
+1691|Wannan adireshi ba ya cikin jerinka.
+1692|An wallafa a dandalin gari.
+1693|An raba a ƙungiya.
+1694|Ba a kai ba
+1695|Ba kamar yadda aka kwatanta ba
+1696|Ba a gama aikin ba
+1697|Ƙarancin inganci
+1698|Wani abu daban
+1699|Raba kuɗin gida biyu
+1700|Abin da mai sayarwa ya bayar, kamar yadda yake lokacin da aka buɗe shari'a (sanarwar na iya canzawa daga baya).
+1701|Kasuwanni bakwai: aikin intanet, aiki a wurinka, shaguna, kayan hannu na biyu, abincin yankin, gidaje da motoci.
+1702|Mai bita
+1703|Ana sasanta rikici tsakanin mai saye da mai sayarwa da magana tukuna, sannan masu bita uku masu cancanta masu dogon tarihi mai tsabta. Ba ta caca ba.
+1704|Idan akwai matsala, buɗe shari'a. Mai sayarwa na iya mayar maka da kuɗi, ko masu bita uku masu cancanta su yanke.
+1705|Masu bita uku masu cancanta masu dogon tarihi mai tsabta ga kowace shari'a. Ba ta caca ba, ba mai gudanarwa ba, ba gwamna ba.
+1706|Kuɗin da ake rikici a kai yana nan a asusun tabbatarwa har sai an yanke shari'ar. Ba a biyan masu bita tukuna.
+1707|Masu bita masu cancanta na sasanta rikici tsakanin mai saye da mai sayarwa, bisa shaida.
+1708|Ka manta kalmar sirri?
+1709|Duba imel ɗinka.
+1710|Idan akwai asusu da ke amfani da wannan adireshin, mun aika hanyar haɗi don zaɓar sabuwar kalmar sirri. Tana aiki na awa ɗaya.
+1711|Idan bai iso ba cikin ƴan mintuna, duba babban fayil ɗin spam.
+1712|Shigar da imel ɗin asusunka. Za mu aiko maka da hanyar haɗi don zaɓar sabuwar kalmar sirri.
+1713|Aika hanyar haɗin
+1714|Zaɓi sabuwar kalmar sirri
+1715|Wannan hanyar haɗi ta ƙare ko an riga an yi amfani da ita. Nemi sabuwa.
+1716|Aika sabuwar hanyar haɗi
+1717|Za a fitar da sauran na'urorin da suka shiga wannan asusu.
+1718|Ajiye sabuwar kalmar sirri
+1719|Lambar authenticator
+1720|Lambar lamba 6 daga manhajar authenticator ɗinka
+1721|Lambobi biyar marasa daidai suna kulle wannan mataki na minti 15. Ka rasa wayarka? Rubuta zuwa support@econarca.com.
+1722|Tuntuɓa da rahoton kurakurai
+1723|Na gode. Mun karɓi saƙonka.
+1724|Lamba
+1725|Muna karanta kowane rahoto. Idan muna buƙatar ƙarin bayani, za mu amsa imel ɗinka; duba babban fayil ɗin spam ma.
+1726|Ka sami abin da ba ya aiki, ko kuma ya yi kama da kuskure? Gaya mana abin da ka yi da abin da ya faru. Hotunan allo suna taimaka sosai.
+1727|Menene game da shi?
+1728|Wani abu ba ya aiki (kuskure)
+1729|Tambaya
+1730|Shawara
+1731|Imel ɗinka
+1732|Shafin da abin ya faru (ba dole ba)
+1733|Me ya faru?
+1734|Hotunan allo ko hotuna (har 4)
+1735|Ƙungiyarmu kaɗai ke iya ganinsu. Ɓoye kalmomin sirri da bayanan sirri kafin ka aika.
+1736|an tabbatar
+1737|Tabbatar da imel ɗinka: mun aika hanyar haɗi zuwa
+1738|Idan bai iso ba, duba babban fayil ɗin spam.
+1739|Sake aikawa
+1740|Lambar authenticator (ba dole ba)
+1741|A kunne
+1742|Shiga zai nemi lambar lamba 6 daga manhajar authenticator ɗinka bayan kalmar sirri.
+1743|Kashe authenticator
+1744|Lambar lamba 6 ta yanzu
+1745|Kashe
+1746|Mataki na biyu yana kare asusunka ko da wani ya san kalmar sirrinka. Ƙara wannan maɓalli a manhajar authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), sannan ka tabbatar da lamba.
+1747|Maɓalli
+1748|Buɗe a manhajar authenticator a wannan waya
+1749|Lambar lamba 6 da manhajar ke nunawa
+1750|Ajiye kwafin maɓallin a wuri mai aminci. Idan ka rasa wayarka, rubuta zuwa support@econarca.com za mu sake saita shi bayan mun tabbatar kai ne.
+1751|Kunna
+1752|Bayar da rahoton kuskure
+1753|Mun riga mun aika imel uku a wannan awa. Ka ɗan jira, ka kuma duba babban fayil ɗin spam.
+1754|Fara tabbatar da imel ɗinka. Mun aiko maka hanyar haɗi; idan bai iso ba, duba babban fayil ɗin spam ko ka sake aikawa daga bayanin martabarka.
+1755|Ƙoƙari da yawa. Jira awa ɗaya ka sake gwadawa.
+1756|An riga an kunna authenticator.
+1757|An riga an kashe authenticator.
+1758|Bayyana abin da ya faru da kalmomi kaɗan.
+1759|Ka aika rahotanni da yawa a yau. Na gode; za mu karanta su kafin wasu su zo.
+1760|Sake shiga: matakin lambar ya ƙare bayan minti 10.
+1761|An tabbatar da imel ɗinka. Na gode.
+1762|Mun sake aika imel ɗin. Idan bai iso ba cikin ƴan mintuna, duba babban fayil ɗin spam.
+1763|An ajiye sabuwar kalmar sirrinka. Shiga da ita.
+1764|An kunna authenticator. Daga yanzu shiga zai nemi lamba.
+1765|An kashe authenticator.
+1766|Rubuta wa Econarca, ko ka bayar da rahoton kuskure da hotunan allo.
+1767|Mun aiko maka imel don tabbatar da adireshinka. Idan bai iso ba cikin ƴan mintuna, duba babban fayil ɗin spam.
+1768|Tabbatar da imel ɗinka na Econarca
+1769|Sake saita kalmar sirrinka ta Econarca
+1770|Rubuta mana, ko ka bayar da rahoton kuskure da hotunan allo don mu gyara.
+1771|Sannu {name},
+1772|Tabbatar da adireshin imel ɗinka na Econarca ta buɗe wannan hanyar haɗi:
+1773|Hanyar haɗin tana aiki na awa 48. Idan ba ka buɗe asusu ba, ka share wannan imel.
+1774|Wani ya nemi sake saita kalmar sirrin asusunka na Econarca. Don zaɓar sabuwar kalmar sirri, buɗe wannan hanyar haɗi:
+1775|Hanyar haɗin tana aiki na awa ɗaya kuma ana amfani da ita sau ɗaya kawai. Idan ba kai ba ne, ka share wannan imel; kalmar sirrinka ba za ta canza ba.
+1776|{country} a Econarca: ayyuka, aikin wuri, shaguna, kayan hannu na biyu da abincin yankin da 'yan ƙasa ke bayarwa.
+1777|{country} a Econarca: gari da kake ginawa ta hanyar aiki.
+1778|{country}: abin da 'yan ƙasa da kasuwanci ke wallafawa a Econarca.
+1779|{country}: ayyuka, aiki da kayayyaki da ake bayarwa a Econarca.
+1780|{city}, {country}: 'yan ƙasa, kasuwanci da jerin tallace-tallace a Econarca.
+1781|{country}: kuɗin gwamnati a Econarca, daga ina yake zuwa, yadda 'yan ƙasa ke yanke shawarar kashe shi da inda ya tafi.
+1782|Yadda Econarca ke warware matsaloli tsakanin masu saye da masu sayarwa, da dokokin da ke kare su duka.
+1784|kasuwar intanet, ayyuka, aikin kai, aikin gida, saye da sayarwa, kayan hannu na biyu, abincin gida, shaguna, wasan tattalin arziki, 'yan ƙasa, zaɓe
+1785|{country}: ayyuka, aiki da kayayyaki
+1786|Shafin kasuwancinka ya shirya. Ƙara abin da kake bayarwa: kowace sanarwa za ta bayyana a nan kuma ana iya samunta a Google.
+1787|Shafin kasuwancinka yanzu kamfani ne. Gayyaci mutanen da kake aiki tare da su.
+1788|An rufe kamfanin. Shafin kasuwancinka yana nan.
+1789|Nuna shi a kasuwa ma, ba kawai a shafin kasuwancina ba
+1790|Ko ta yaya, yana kan shafin kasuwancinka kuma ana iya samunsa a Google.
+1791|An wallafa shi a shafin kasuwancinka
+1792|Ƙungiya
+1793|Babu abin da ake bayarwa tukuna. Ƙara samfurinka ko hidimarka ta farko: za ta bayyana a nan kuma ana iya samunta a Google.
+1794|Kuna aiki da wasu a ƙarƙashin wannan suna? Mayar da wannan shafi kamfani ka gayyace su. Kowane mutum yana samun kuɗin sanarwoyinsa shi kaɗai.
+1795|Mayar da shi kamfani
+1796|Kamfani shi ne shafin kasuwancinka tare da ƙungiya. Ba ka buƙatarsa don sayarwa: shafin kasuwancinka ya isa. Mayar da shi kamfani idan kuna aiki da wasu a ƙarƙashin suna ɗaya.
+1797|Ana ƙirƙirar shafin kasuwancinsa tare da shi.
+1798|Shafinka na abin da kake sayarwa ko bayarwa, ana iya samunsa a Google. Ƙara ƙungiya don mayar da shi kamfani.
+1799|a shafin kasuwancinka kawai
+1800|Toshe
+1801|Cire toshewa
+1802|'Yan ƙasa da aka toshe
+1803|An goge saƙo
+1804|Ka toshe wannan ɗan ƙasa. Ba zai iya rubuta maka ba.
+1805|Babu wanda aka toshe.
+1806|An toshe. Ba zai iya rubuta maka ba kuma.
+1807|An cire toshewa.
+1808|Mai aikawa ne kawai zai iya canza saƙo.
+1809|An goge wannan saƙon.
+1810|An zaɓi {name} a matsayin gwamna.
+1811|Zaɓen ya ƙare babu ƙuri'a. Muƙamin ya kasance yadda yake.
+1812|Babu ɗan takarar majalisa da ya samu ƙuri'a. Majalisar ta kasance yadda take.
+1813|Waɗanda aka zaɓa a majalisa: {names}.
+1814|{name} na takarar gwamna.
+1815|{name} na takarar majalisa.
+1816|{name} ya amince da shawara kuma yana takarar gwamna.
+1817|An saka harajin shigo da kaya a {duty}% kan kayan da aka saya daga wasu ƙasashe. Sababbin oda kawai.
+1818|An saka haraji a {services}% kan ayyuka da {goods}% kan kaya. Sababbin oda kawai.
+1819|Mai gudanarwa ya saka haraji a {services}% kan ayyuka da {goods}% kan kaya. Sababbin oda kawai.
+1820|An zaɓi {name} a matsayin magajin garin {city}.
+1821|{name} na takarar magajin garin {city}.
+1822|An rufe shari'a {case}: an mayar wa mai saye kuɗinsa.
+1823|An rufe shari'a {case}: an biya mai sayarwa.
+1824|An rufe shari'a {case}: an raba kuɗin tsakanin mai saye da mai sayarwa.
+1825|An zaɓi {name} a matsayin gwamna (gwamnatin misali).
+1826|{name} ya bar majalisa.
+1827|Sabuwar shawara a zagayen kasafin kuɗi {round}: "{title}", USDC {amount} ga {name}.
+1828|Zagayen kasafin kuɗi {round}: an tsara rabon USDC {amount} kai tsaye bisa goyon baya. 'Yan ƙasa suna kaɗa ƙuri'a na kwanaki {days}.
+1829|Zagayen kasafin kuɗi {round}: gwamna da majalisa ne suka tsara rabon USDC {amount}. 'Yan ƙasa suna kaɗa ƙuri'a na kwanaki {days}.
+1830|Zagayen kasafin kuɗi {round} ya ƙare ba tare da hukunci ba: babu shawarar da ta samu goyon baya. An buɗe sabon zagaye.
+1831|Zagayen kasafin kuɗi {round}: shawarwari {count} suna ci gaba. Gwamna da majalisa suna tsara adadin a cikin USDC {amount}.
+1832|Zagayen kasafin kuɗi {round} ya lalace: 'yan ƙasa ƙasa da {min} ne suka kaɗa ƙuri'a. Kuɗin ya zauna a baitulmali.
+1833|An ƙi zagayen kasafin kuɗi {round}: {pct}% i. Kuɗin ya zauna a baitulmali.
+1834|Zagayen kasafin kuɗi {round} ya wuce da {pct}% i: an biya USDC {amount} daga baitulmali.
+1835|Dukkan tattalin arziki
+1836|Farashi a tsawon lokaci
+1837|Ma'aunin farashi: matsakaicin farashin kowace kasuwa idan aka kwatanta da makon farko na cinikinta (= 100), makonni 12 na ƙarshe.
+1838|Babu isasshen ciniki tukuna don nuna farashi a tsawon lokaci.
+1839|Wannan shafin babu shi
+1840|Wataƙila an rubuta adireshin ba daidai ba, ko mai shi ya cire shafin.
+1841|Wani abu ya lalace a ɓangarenmu
+1842|Babu abin da ya ɓace kuma babu kuɗin da ya motsa. Koma baya ka sake gwadawa; idan kana aika hoto, gwada ƙarami.
+1843|Fayil ɗin ya yi girma da yawa
+1844|Hotuna za su iya kai 20 MB. Zaɓi ƙarami ka sake gwadawa.
+1845|Fom ɗin ya ƙare
+1846|Koma baya, sake loda shafin ka sake aikawa. Babu abin da ya canza.
+1847|Ba za a iya yin wannan ba
+1848|Koma baya ka sake gwadawa.
+1849|Koma baya
+1850|Idan ya ci gaba, rubuta zuwa {email} ka faɗi abin da kake yi. Lamba {code}.
+1851|An maye mai bita
+1852|Ana ƙidaya riba ƙasa-ƙasa: abin da aka samu a ƙasarka ana raba shi ne tsakanin 'yan ƙasarta kaɗai, kuma a gare ka 'yan ƙasar da ka gayyata a ƙasarka kaɗai ake ƙidayawa.
+1853|ya ba da shawarar ka ga majalisa.
+1854|Lambar ɗan ƙasa ko cikakken suna
+1855|Babu ɗan ƙasar nan da ke da wannan suna ko lamba.
+1985|Buƙatu sun yi yawa
+1986|Jira minti ɗaya ka sake gwadawa.
+1856|Farar takarda
+1857|Tambayoyi da amsoshi
+1858|Yadda ake amfani da Econarca
+1859|Kwamishan dandali a kowace kasuwa
+1860|Sabuntawa ta ƙarshe
+1861|Tambayoyin da mutane ke yi game da Econarca: tsaro, kuɗaɗe, kyautar wata-wata, zaɓe, rikice-rikice, ɓoye bayanai da USDC na gaske.
+1862|Mataki-mataki: zama ɗan ƙasa, sayar, saya cikin aminci, buɗe shafin kasuwanci, warware matsala, jefa ƙuri'a, yi amfani da baitulmali, gayyaci mutane kuma ka kare asusunka.
+1863|Mene ne Econarca, waɗanne matsaloli take warwarewa, yadda tattalin arzikinta, rabon riba da shugabancinta ke aiki, tsaronta da shirin USDC na gaske.
+1864|Mene ne Econarca
+1865|Econarca kasuwa ce kuma al'ummar 'yan ƙasa a kowace ƙasa ta duniya.
+1866|Mutane suna ba da ayyuka, aiki a adireshi, kayan shago, kayan da aka yi amfani da su, abincin gida, gidaje da ababen hawa, masu saye kuma suna biya ta hanyar asusun lamuni na tsaka-tsaki.
+1867|'Yan ƙasar kowace ƙasa a Econarca ne ke tafiyar da ita: kowane wata suna zaɓar gwamna da majalisa, suna jefa ƙuri'a kan yadda za a kashe baitulmali, kuma suna warware rikice-rikice ta hanyar ƙwararru masu cancanta.
+1868|Qubitpage ce ta gina ta kuma take tafiyar da ita. A lokacin gwaji kowane ma'auni USDC na gwaji ne: a yanzu babu abin da ke kashe kuɗi na gaske ko kawo kuɗi na gaske.
+1869|Matsalolin da mutane ke fuskanta a yau
+1870|Yana da wuya a sami aiki na gaskiya da abokan ciniki na gaskiya. Masu sana'a, manoma da ƙananan shaguna na gida sun dogara ga manyan dandamali masu karɓar kuɗi mai yawa, masu ɓoye dokokinsu kuma suna iya rufe asusu ba tare da bayani ba.
+1871|Masu saye da masu sayarwa da ba su san juna ba ba su da hanyar biya mai aminci: ɗaya ɓangare kullum yana ɗaukar haɗari ta hanyar aika kuɗi ko kaya tukuna.
+1872|Biyan kuɗi tsakanin ƙasashe yana da jinkiri da tsada, kuma mutane da yawa ba su da asusun banki ko kati da ke aiki a ƙasashen waje.
+1873|Bita na ƙarya, asusun ƙarya da rikice-rikicen da ba a fahimta ba suna sa kasuwanci ta yanar gizo ya zama mara aminci.
+1874|'Yan ƙasa ba safai suke ganin yadda ake tara kuɗin jama'a da kashe su ba, kuma ba su da tasiri sosai a kai.
+1875|Abin da Econarca ke warwarewa
+1876|Lamuni ga kowane oda: kuɗin mai saye suna jira a asusun tsaka-tsaki kuma suna isa ga mai sayarwa ne kawai idan mai saye ya tabbatar, idan lokacin sakewa ya wuce ko bayan hukuncin rikici.
+1877|Kuɗaɗe ƙanana kuma a bayyane: ana karɓar ƙaramin kwamishan ne kawai daga sayayyar da aka kammala, kuma ana nuna farashin kowace kasuwa kafin ka saya ko sayar.
+1878|Kuɗi ɗaya ga kowa: farashi da biyan kuɗi suna cikin USDC, dalar dijital, don haka magini a Romaniya da abokin ciniki a Brazil za su iya kasuwanci ba tare da canjin kuɗi ba.
+1879|Rikice-rikice masu adalci: da farko ɓangarorin biyu suna magana; sannan ƙwararru masu dogon tarihi mai tsabta suna yanke hukunci; shari'o'i masu daraja da ɗaukaka ƙara suna zuwa ga ma'aikata. Ba ta hanyar caca ba har abada.
+1880|Kuɗin jama'a a bayyane: ƙaramin harajin sayarwa na kowace ƙasa yana shiga baitulmalinta, kuma 'yan ƙasa suna yanke shawarar yadda za a kashe shi a zagayen kasafin kuɗi a bayyane waɗanda kowa zai iya bi a littafin.
+1881|Rabon riba ga waɗanda suka gina ta: kashi 49% na ribar dandalin ana raba shi kowane wata da 'yan ƙasa masu kawo kasuwanci na gaske, ƙasa-ƙasa.
+1882|Yadda tattalin arziki ke aiki
+1883|Ana rubuta kowane biyan kuɗi sau biyu a littafin rubutu biyu, don haka jimlar duk asusun kullum tana daidaita. Kowa zai iya duba wannan a shafin Bayyanawa.
+1884|Idan oda ta kammala, mai sayarwa yana karɓar farashin ba tare da kwamishan dandali da harajin ƙasa ba.
+1885|Kwamishan dandali yana biyan sabobi, ci gaba da tallafi. Abin da ya rage bayan kashe kuɗi shi ne riba.
+1886|Ana riƙe asusu ƙasa-ƙasa. Kashi 49% na ribar kowace ƙasa ana raba shi ne kawai tsakanin 'yan ƙasar wannan ƙasa; mai gudanarwa yana riƙe kashi 51%.
+1887|Rabonka ya dogara ne da kwamishan 'yan ƙasan da ka kawo a ƙasarka (watanninsu 24 na farko) da kashi 70% na kwamishan sayayyarka, an ninka shi da aminci da ke ƙaruwa daga 1.0 zuwa 2.0 a cikin watanni 24.
+1888|Idan masu ba da gudummawa suna da yawa babu wanda ke samun fiye da kashi 5% na asusun ƙasar; abin da ɗan ƙasa da ya kai iyaka ba zai iya ɗauka ba yana zuwa ga wasu. Rajista kaɗai ba ta ba da komai.
+1889|Yadda ƙasa ke tafiyar da kanta
+1890|Kowane wata 'yan ƙasa suna zaɓar gwamna da majalisa ta mutum huɗu. Kowa zai iya tsayawa takara, kuma kowa zai iya zaɓar wani ɗan ƙasa, wanda yake bayyana a jerin ne kawai bayan ya karɓa.
+1891|Ana ƙirga ƙuri'u mutum ɗaya ƙuri'a ɗaya: asusun da aka yi rajista daga hanyar sadarwa ɗaya ana ƙirga su tare sau ɗaya.
+1892|Gwamna yana saita harajin ƙasa a cikin iyakoki: ayyuka daga 1 zuwa 5%, kaya daga 0.5 zuwa 2%, harajin shigo da kaya daga 0 zuwa 5%. Canje-canje suna shafar sabbin oda ne kawai kuma ana buga su a jarida.
+1893|Ana kashe baitulmali a zagayen kasafin kuɗi: 'yan ƙasa suna gabatar da manufofi, biyar da suka fi samun goyon baya suna ci gaba, gwamna da majalisa suna saita adadi, kuma duk 'yan ƙasa suna jefa ƙuri'a kan dukan rabon.
+1894|Ana auna ƙuri'un baitulmali da suna, daga 1.0 zuwa 3.0, don haka asusun ƙarya ba su da daraja kuma babu wanda zai iya jefa ƙuri'a don amfanin kansa.
+1895|Tsaro da fasaha
+1896|Econarca tana aiki a kan sabobinta na musamman tare da Python (FastAPI) da rumbun bayanai PostgreSQL a bayan sabar yanar gizo Caddy.
+1897|Duk haɗin kai suna amfani da TLS 1.3 tare da musayar maɓalli gauraye na bayan-kwantum (X25519 tare da ML-KEM-768), don haka zirga-zirgar da aka naɗa tana kasancewa a kare har ma daga kwamfutocin kwantum na gaba.
+1898|Ana iya shiga sabobi ne kawai da maɓallan Ed25519 ta hanyar SSH, wanda da farko yake ba da musayar maɓalli na bayan-kwantum; ba za a iya shiga da kalmar sirri ba.
+1899|Ana adana kalmomin sirri da scrypt mai tsada, ba cikin sigar da za a iya karantawa ba har abada. Ana kulle shiga bayan ƙoƙari mara daidai akai-akai, kuma ana iya kunna mataki na biyu da manhajar tantancewa; masu gudanarwa suna amfani da shi.
+1900|An kare kowane fom daga jabu, ana sake ɓoye hotunan da aka ɗora, kuma tsauraran kanun tsaro ba sa barin a saka shafin a cikin firam ko a ɗora rubutun wasu.
+1901|Farashin kuɗaɗe a bayyane, binciken littafi da ƙididdiga suna buɗe ga kowa.
+1902|USDC na gaske: shirin
+1903|Za a kunna USDC na gaske idan Econarca ta sami isassun 'yan ƙasa don ya zama mai ma'ana. Har zuwa lokacin duk kuɗin gwaji ne.
+1904|A lokacin kowane ɗan ƙasa zai sami walat na kansa a Econarca. Za ka cika shi ta hanyar aika USDC daga walat ɗinka ko musaya a ɗaya daga cikin hanyoyin sadarwa da ake tallafawa.
+1905|Za ka kashe shi a Econarca kamar yau: farashin yana shiga lamuni kuma yana isa ga mai sayarwa idan oda ta kammala.
+1906|Za ka iya fitarwa a kowane lokaci zuwa adiresoshin USDC da aka adana a walat ɗinka. Daga nan za ka iya ajiye shi, aika wa kowa, ko canza shi zuwa kuɗin gida a musaya ko da katin da ke karɓar USDC inda aka yarda.
+1907|Za a riƙe manyan adadin lamuni a cikin asusun biyu-cikin-uku a blockchain, binciken shaida zai bi dokar kowace ƙasa, kuma Econarca ba za ta taɓa tambayar maɓallanka na sirri ko kalmomin dawo da kai ba.
+1908|Shin Econarca tana da aminci?
+1909|Biyan kuɗi suna jira a lamuni har sai oda ta kammala, ana duba kowane ma'auni da littafin rubutu biyu, haɗin kai suna amfani da ɓoye bayanai na bayan-kwantum, kuma ƙwararru masu cancanta ko ma'aikata ne ke warware rikice-rikice. A lokacin gwaji ana amfani da USDC na gwaji kawai, don haka kuɗi na gaske ba sa cikin haɗari.
+1910|Shin Econarca kyauta ce?
+1911|Shiga, sanya talla da bincike kyauta ne. Ana karɓar ƙaramin kwamishan ne kawai daga sayayyar da aka kammala; farashin kowace kasuwa a bayyane yake.
+1912|Mene ne USDC?
+1913|USDC dalar dijital ce: USDC ɗaya ya kamata ya yi daidai da dalar Amurka ɗaya. Econarca tana amfani da shi don mutane a ƙasashe daban-daban su yi kasuwanci da kuɗi ɗaya. A cikin gwaji duk USDC kuɗin gwaji ne.
+1914|Ta yaya zan sami kuɗi a Econarca?
+1915|Sayar da ayyuka, aiki, kaya ko abubuwan da ba ka buƙata kuma; yi aiki ga kamfani a Econarca; ci tallafin baitulmali; kuma ka sami kyautar gudummawa ta wata-wata idan ka kawo kasuwanci na gaske zuwa ƙasarka.
+1916|Ta yaya kyautar wata-wata take aiki?
+1917|Kowane wata kashi 49% na ribar dandalin a ƙasarka ana raba shi tsakanin 'yan ƙasarta bisa gudummawa: kwamishan sayayyarka ana ƙirga shi a kashi 70%, kuma kwamishan 'yan ƙasan da ka kawo a ƙasarka ana ƙirga shi gaba ɗaya a cikin watanninsu 24 na farko. Aminci yana ƙara rabonka har zuwa ninki biyu a cikin shekaru biyu.
+1918|Me ya sa ake raba riba ƙasa-ƙasa?
+1919|Domin abin da aka samu a ƙasa ya kasance ga mutanen da suka ƙirƙira shi. Ƙasa mai membobi da yawa ba za ta iya ɗaukar rabon ƙaramar ƙasa ba.
+1920|Waɗanne kuɗaɗe zan biya?
+1921|Mai saye yana biyan farashin da aka nuna. Mai sayarwa yana karɓar shi ba tare da kwamishan dandalin kasuwa da harajin ƙasa ba. Ana nuna adadin biyu a kowane talla kafin ka saya.
+1922|Ta yaya ake kare kuɗina idan na saya?
+1923|Biyan kuɗinka yana jira a lamuni. Mai sayarwa yana karɓar shi idan ka tabbatar da isarwa, idan lokacin sakewa ya wuce ba tare da ƙara ba, ko bayan hukuncin rikici.
+1924|Me zai faru idan wani abu ya lalace da oda?
+1925|Buɗe shari'a daga odarka. Mai sayarwa yana da kwanaki uku don amsa; idan ba ka yarda ba, ƙwararru uku masu cancanta ne ke yanke hukunci; da sababbin hujjoji za ka iya ɗaukaka ƙara zuwa ga ma'aikata.
+1926|Wa ke tafiyar da ƙasata a Econarca?
+1927|'Yan ƙasarta. Kowane wata suna zaɓar gwamna da majalisa ta mutum huɗu, waɗanda ke saita haraji a cikin iyakoki kuma suke yanke adadin baitulmali da duk 'yan ƙasa za su jefa ƙuri'a a kai.
+1928|Zan iya zaɓar wani mutum a matsayin gwamna ko majalisa?
+1929|Ee. A Taro, zaɓi wani ɗan ƙasa da lambar fasfonsa ko cikakken sunansa. Yana bayyana a jerin ne kawai bayan ya karɓa.
+1930|Shin asusun ƙarya za su iya cin zaɓe ko ƙuri'a?
+1931|A'a. Ana ƙirga ƙuri'u mutum ɗaya ƙuri'a ɗaya, asusun daga hanyar sadarwa ɗaya ana ƙirga su tare sau ɗaya, kuma ƙuri'un baitulmali suna buƙatar asusu mai akalla kwanaki 14 da suna na gaske.
+1932|Ta yaya zan shiga cikin aminci fiye?
+1933|Kunna mataki na biyu a asusunka: bayan kalmar sirri za ka shigar da lamba daga manhajar tantancewa.
+1934|Shin Econarca tana amfani da ɓoye bayanai na bayan-kwantum?
+1935|Ee. Shafin yana yarjejeniya kan musayar maɓalli gauraye X25519 tare da ML-KEM-768, kuma SSH na sabobi da farko yana ba da musayar maɓalli na bayan-kwantum.
+1936|Wace fasaha ke tafiyar da Econarca?
+1937|Python tare da FastAPI, rumbun bayanai PostgreSQL tare da littafin rubutu biyu, da sabar yanar gizo Caddy a kan sabobin Ubuntu Linux.
+1938|Zan iya amfani da Econarca da harshena?
+1939|Ee. Econarca tana samuwa a harsuna 77 kuma tana buɗewa da harshen ƙasarka; za ka iya canza shi a ƙasan kowane shafi.
+1940|Zan iya kasuwanci da mutane a wasu ƙasashe?
+1941|Ee. Ana iya sayan ayyuka daga ko'ina. Kayan da suka fito daga wata ƙasa na iya samun harajin shigo da kaya da ƙasar mai saye ta saita, wanda ake nunawa kafin biya.
+1942|Ta yaya USDC na gaske zai yi aiki?
+1943|Za a kunna USDC na gaske idan Econarca ta sami isassun 'yan ƙasa don ya zama mai ma'ana. A lokacin za ka cika walat ɗinka na Econarca daga walat ɗinka na USDC ko musaya, ka biya ta lamuni kamar yau, kuma ka fitar zuwa adiresoshin da aka adana a duk lokacin da kake so.
+1944|Ta yaya zan kashe USDC na gaske a wajen Econarca?
+1945|Fitar da shi zuwa walat ɗinka, sannan ka aika wa kowa, ka ajiye shi, ko ka canza shi zuwa kuɗin gida a musaya ko da katin da ke karɓar USDC inda doka ta yarda.
+1946|Shin Econarca za ta taɓa tambayar maɓallaina na sirri?
+1947|Ba za ta taɓa ba. Econarca ba ta taɓa tambayar maɓallanka na sirri ko kalmomin dawo da kai ba.
+1948|Wa ke bayan Econarca?
+1949|Qubitpage ce ta gina Econarca kuma take tafiyar da ita. Tuntuɓa: support@econarca.com.
+70|Zama ɗan ƙasa
+1950|Danna Zama ɗan ƙasa.
+1951|Shigar da sunanka, imel da kalmar sirri, zaɓi ƙasarka da birninka, garinka ko ƙauyenka.
+1952|Karɓi USDC na gwaji kyauta a Walat.
+1953|Sayar da sabis ko samfur
+1954|Buɗe Sayar.
+1955|Zaɓi kasuwa, rubuta take da bayani bayyananne, ƙara hotuna kuma saita farashi.
+1956|Sanya. Tallanka yana bayyana a kasuwar ƙasarka da kuma a shafin kasuwancinka.
+1957|Saya cikin aminci
+1958|Nemo abin da kake buƙata a Kasuwa ko a Jerin kasuwanci.
+1959|Karanta kuɗaɗen da aka nuna a tallan kuma danna Saya.
+1960|Kuɗinka suna jira a lamuni. Tabbatar idan ka karɓi abin da ka biya.
+1961|Buɗe shafin kasuwanci
+1962|Buɗe Shafin kasuwancina kuma ka ƙara sana'arka, birninka, ayyukanka da hotuna.
+1963|Ƙara lambar rajistar kamfani don a tantance shi kuma a nuna shi a matsayin kamfani da aka tabbatar.
+1964|Gayyaci ƙungiyarka don mayar da shi kamfani.
+1965|Warware matsala
+1966|Buɗe odar kuma zaɓi Buɗe shari'a.
+1967|Rubuta abin da aka amince da shi da abin da ya lalace, kuma ka ƙara hotuna.
+1968|Jira amsar mai sayarwa; idan ba ka yarda ba, nemi hukunci.
+1969|Jefa ƙuri'a kuma ka tsaya takara
+1970|Buɗe Taron ƙasarka.
+1971|Jefa ƙuri'a ga gwamna ɗaya da memban majalisa ɗaya; za ka iya canza ƙuri'arka har sai zaɓe ya rufe.
+1972|Tsaya takara da kanka ko ka zaɓi wani ɗan ƙasa da lambar fasfonsa ko sunansa.
+1973|Shiga baitulmali
+1974|Buɗe Baitulmali.
+1975|Gabatar da manufa: tallafin kasuwanci, ayyukan jama'a, horo ko kyaututtuka, tare da mai karɓa da adadi.
+1976|Goyi bayan shawarwarin da kake so kuma ka jefa ƙuri'a kan rabon ƙarshe.
+1977|Gayyaci mutane kuma ka sami kyauta
+1978|Buɗe Gayyata kuma ka kwafi hanyar haɗinka.
+1979|Raba ta da mutane a ƙasarka masu sayar da abubuwa na gaske.
+1980|Kowane wata kana karɓar rabonka daga asusun 49% na ƙasarka, wanda ake nunawa a Walat ɗinka.
+1981|Kare asusunka
+1982|Buɗe saitunan asusu.
+1983|Kunna mataki na biyu kuma ka duba lambar da manhajar tantancewa.
+1984|Daga nan shiga yana buƙatar lamba mai lambobi shida bayan kalmar sirri.
+1987|Samfuri yana ƙara filayen ka a fom ɗin talla, misali bayanan wayoyi ko bayanan motoci. CSV ɗinsa yana da shafi ga kowane fili, don haka za ka iya cike kayayyaki da yawa a cikin takardar lissafi ka shigo da su.
+1988|Asusu
+1989|Saka USDC na gaske
+1990|Jimillar da aka saka
+1991|AliExpress da Alibaba: fitar da jerin kayayyaki daga cibiyar mai sayarwa.
+1992|Duk motsin USDC na gaske a Econarca
+1993|Nuna sababbin kayayyaki a babban ciyarwa ma (cikin iyakar yau da kullum)
+1994|Amazon: Kaya, Rahotannin kaya, rahoton Duk tallace-tallace ko fayil ɗin kaya.
+1995|Adadi
+1996|Kowane yanayi
+1997|Kowace takardar lissafi mai shafin take da na farashi.
+1998|Aiwatar
+1999|Baya
+2000|Blockchain
+2001|Shagunan CarphaCom: Kayayyaki, Fitar zuwa CSV, sannan ka loda shi a nan.
+2002|Canza da kashi, misali 10 ko -15
+2003|Canza babban rukuni
+2004|Canza farashi da %
+2005|Duba shafukan
+2006|Zaɓi
+2007|Zaɓi adadin da kake son ƙarawa. Za ka cike fom ɗaya bayan ɗaya a shafi guda: hotuna, take, bayani, farashi da inda yake bayyana. Ajiye, na gaba zai buɗe da kasuwa, rukuni da wuri iri ɗaya.
+2008|Zan zaɓa daga baya
+2009|Zaɓi abin da za a yi
+2010|Lamba
+2011|Launi / girma
+2012|Launuka (raba da waƙafi)
+2013|Yanayi
+2014|Ƙirƙiri da yawa
+2015|Ƙirƙiri tallace-tallace da yawa
+2016|A goge wannan samfuri?
+2017|A goge tallace-tallace {n} har abada?
+2018|Bayanai
+2019|Sauke CSV ɗinsa
+2020|Sauke CSV na misali
+2021|Shigowar da ta gabata
+2022|Adireshin Econarca
+2023|Econarca ya daidaita shafukanka da filayensa. Canza waɗanda ba daidai ba; take da farashi ne kawai dole.
+2024|Gyara ɗaya bayan ɗaya
+2025|Gyara samfuri
+2026|Kowane canja wurin USDC na gaske tsakanin Econarca da blockchain, tare da mahaɗi don duba shi a mai binciken jama'a.
+2027|Misalin samfuri
+2028|Fitar zuwa CSV
+2029|Filaye, ɗaya a kowane layi
+2030|Fayil
+2031|Fayil (CSV, TSV, Excel .xlsx, JSON ko XML, har zuwa kayayyaki 5000)
+2032|Gama
+2033|Daga
+2034|Ciyarwar kayayyaki na Google Merchant (XML) ma suna aiki.
+2035|Kana da su a takardar lissafi tuni?
+2036|Mafi girman farashi
+2037|Tallace-tallace nawa
+2038|Ina amfani da shi a koyaushe
+2039|Shigo da daga fayil
+2040|Shigo da tallace-tallace
+2041|Shigo da tallace-tallace daga fayil
+2042|Shigo da kayayyaki {n}
+2043|Sake shigo da fayil ɗin guda yana sabunta farashi, kaya da rubutun kayayyakin da ke da lamba iri ɗaya maimakon ƙirƙirar kwafi.
+2044|Samfuran talla
+2045|Loda ƙari
+2046|Babban rukunin waɗannan kayayyakin (don bincike da babban ciyarwa)
+2047|Babban ciyarwa yau: an yi amfani da {n} daga {max}. Tallace-tallacen da suka wuce iyaka suna zama a shagonka da cikin bincike.
+2048|Adireshin USDC na
+2049|Canja wuraren blockchain na
+2050|Rukunonin shagona
+2051|Suna
+2052|Sabo
+2053|Sabon rukuni
+2054|Sabon farashi a USDC
+2055|Sabon samfuri
+2056|Babu canja wuri tukuna.
+2057|Babu abin da ya dace. Gwada wasu kalmomi ko wani rukuni.
+2058|Mafi tsufa
+2059|USDC kaɗai a wannan cibiyar sadarwa. Sauran kuɗaɗe ko cibiyoyi za su ɓace. Canja wuraren blockchain ba sa juyawa.
+2060|A shagona kaɗai
+2061|Nawa kaɗai
+2062|A buɗe
+2063|Shafuka
+2064|An saka
+2065|Wayoyi
+2066|Hotuna
+2067|Ana sauke hotunan fayil a bango; za su bayyana a tallace-tallace cikin 'yan mintoci.
+2068|PrestaShop da OpenCart: fitar da kundin kayayyaki zuwa CSV.
+2069|Samfoti
+2070|Na baya
+2071|Farashin da ke cikin fayil a {c} suke. 1 {c} USDC nawa ne?
+2072|Bayanan kaya: lamba, kaya, yanayi, launuka, girma
+2073|Kayayyaki suna bayyana koyaushe a shagonka da cikin bincike. Rukunonin fayil suna zama rukunonin shagonka.
+2074|Saka a rukunin shago
+2075|Gyara mai sauri
+2076|Karanta fayil ɗin
+2077|USDC na gaske
+2078|Ba a kunna USDC na gaske ba tukuna. Yanzu duk abin da ke Econarca USDC na gwaji ne; wannan shafi zai cika idan USDC na gaske ya fara.
+2079|Dokokin cibiyar warware rikici
+2080|Layi
+2081|Layuka
+2082|Layukan da aka tsallake
+2083|Layukan da za a tsallake
+2084|Ajiye ka gama
+2085|Ajiye sannan na gaba
+2086|Da farko ka ajiye ɗaya daga cikin adireshin USDC naka a ƙasa.
+2087|Ajiye samfuri
+2088|Bincika da suna ko lamba
+2089|Duba tallace-tallacena
+2090|Zaɓi
+2091|Zaɓi duka a wannan shafi
+2092|Sayar da USDC na gaske
+2093|Aika USDC a kan cibiyar {net} zuwa wannan adireshi, daga ɗaya daga cikin adireshin da aka ajiye a ƙasa. Za a ƙara shi a ma'aunin ka bayan 'yan tabbatarwa.
+2094|Saita farashi
+2095|Saita kaya
+2096|Rukunin shago
+2097|Sunan rukunin shago (babu komai = babu)
+2098|Shopify: Products, Export.
+2099|Nuna a babban ciyarwa
+2100|Girma (raba da waƙafi)
+2101|An tsallake
+2102|Ya ƙare
+2103|Farko
+2104|Kaya
+2105|Kaya (babu komai = ba a ƙirga)
+2106|Tsaya a nan
+2107|Taimako
+2108|Samfuri (na zaɓi)
+2109|Samfura da rukunoni
+2110|Samfura da rukunonin shago
+2111|USDC na gwaji
+2112|Ma'aunin adireshin Econarca a mai bincike dole ne koyaushe ya rufe USDC na gaske na duk 'yan ƙasa; duba littafi a shafin Bayyanawa yana nuna cikin asusun.
+2113|Ana sake zana hatimin duk lokacin da ɗan ƙasa ya shiga.
+2114|An soke wannan shigowa.
+2115|Da farko ka yi alama a kalla talla ɗaya.
+2116|Zuwa adireshina
+2117|Canja wurare
+2118|Da farko ka kunna mataki na biyu (lambar tabbatarwa) a asusunka.
+2119|Mai binciken USDC
+2120|Sabunta samfoti
+2121|An sabunta
+2122|Loda fayil ɗin kayayyaki daga wani shagonka ko teburin da ka cike. Econarca yana gane shafukan da kansa; kai ka duba su ka ga samfoti kafin a buga komai.
+2123|Yi amfani da duk sakamakon {n}
+2124|Yi amfani da ɗaya daga cikin samfura na
+2125|Me
+2126|Yaushe
+2127|Yaushe (UTC)
+2128|Inda fayil ɗin zai iya fitowa
+2129|Idan akwai launuka ko girma, mai saye yana zaɓar ɗaya kafin biya. Idan akwai kaya, talla yana nuna Ya ƙare idan ya kai sifili.
+2130|Jimillar da aka fitar
+2131|WooCommerce: Kayayyaki, Fitar (CSV).
+2132|Rubuta sunan fili ɗaya a kowane layi. Don jeri ƙara ruwa biyu da zaɓuɓɓuka da aka raba da waƙafi, don lambobi (lamba), sannan * a ƙarshe idan dole ne. Misali: Launi: Baƙi, Fari *
+2133|Lambarka (SKU)
+2134|Ana hasashen ƙasarka daga adireshin intanet ɗinka don shafin ya buɗe da harshenka; za ka iya canza duka biyun kowane lokaci.
+2135|Rukunonin ka na kanka, ana ganin su a shafin shagonka. Manyan rukunonin Econarca suna nan yadda suke don bincike da babban ciyarwa.
+2136|eBay: Seller Hub, Rahotanni, Saukewa, tallace-tallace masu aiki (CSV) ko fayil ɗin File Exchange.
+2137|filaye
+2138|tallace-tallace
+2139|wanda ya ƙirƙira
+2140|babu a fayil
+2141|ba a saita ba tukuna
+2142|shafi {p} daga {n}
+2143|wanda ya gabatar
+2144|na gaske
+2145|USDC na gaske
+2146|zagaye
+2147|ma'aikata
+2148|kaya
+2149|USDC na gwaji
+2150|eh
+2151|Sababbin tallace-tallace {a}, an sabunta {b}, an tsallake {c}.
+2152|Kayayyaki {a} sun shirya, za a tsallake layuka {b}.
+2153|Tallace-tallace {n}
+2154|Layuka {n}
+2155|Talla da kafofin sada zumunta
+2156|Shari'a da takardu
+2157|Kiɗa da sauti
+2158|Gudanarwa da tallafin abokan ciniki
+2159|Ƙaura da sufuri
+2160|Gyaran na'urori da wayoyi
+2161|Gashi da kwalliya
+2162|Kulawa da renon yara
+2163|Bukukuwa da girki
+2164|Taimakon kwamfuta
+2165|Gyaran mota
+2166|Wayoyi da kayan haɗi
+2167|Kwamfutoci da kwamfutar hannu
+2168|Kayan lantarki na gida
+2169|Lambu da yi da kanka
+2170|Kayan aiki
+2171|Jarirai da yara
+2172|Kayan wasa da wasanni
+2173|Takalma da jakunkuna
+2174|Littattafai, fina-finai da kiɗa
+2175|Ofis da makaranta
+2176|Kayan gyaran mota
+2177|Fasaha da kayan tarawa
+2178|Masana'antu da kasuwanci
+2179|Bukukuwa da kyaututtuka
+2180|Gida da lambu
+2181|Abubuwan sha
+2182|Nama da kifi
+2183|Sana'ar hannu ta gida
+2184|Sabo, wani (akwati da aka buɗe)
+2185|An gyara
+2186|An yi amfani da shi
+2187|Don kayan gyara ko ya lalace
+2188|Rabonka
+2189|Duk abin da ake ƙirgawa a rabonka daga asusun masu gudummawa, da duk abin da ba a ƙirgawa, tare da kwanaki. Biyan kuɗi suna shiga ma'aunin Econarca naka.
+2190|Yadda ake lissafa rabonka
+2191|Sayarwarka ta kanka: idan aka saki kuɗin mai saye zuwa gare ka, Econarca tana riƙe kwamitinta. Kashi 70 na wannan kwamitin ana ƙirga shi a matsayin maki gare ka.
+2192|Mutanen da ka gayyata: idan ɗan ƙasa da ka gayyata, wanda ke zaune a ƙasarka, ya sayar da wani abu, ana ƙirga duk kwamitin a matsayin maki gare ka a watanni 24 na farko na wannan ɗan ƙasa.
+2193|Aminci: ana ninka makinka da 1.0 a watanka na farko a matsayin ɗan ƙasa, kuma yana ƙaruwa daidai har zuwa 2.0 bayan watanni 24.
+2194|Asusun ƙasa: kowane wata, kashi {p} na ribar da aka samu a ƙasarka ana raba shi ga 'yan ƙasarta gwargwadon makinsu. Idan masu gudummawa sun kai 20 ko fiye, babu wanda zai karɓi fiye da kashi 5 na asusun.
+2195|Yaushe: ana ƙirga sayarwa a watan da aka saki kuɗin ga mai sayarwa. Ana biyan wannan watan kwanaki {d} bayan ya ƙare, bayan Econarca ta duba shi. Sayarwar da aka mayar da kuɗi ko aka soke ba a taɓa ƙirga ta ba, kuma sayarwar da ke cikin ajiya ko rikici ana ƙirga ta ne kawai idan aka saki kuɗin.
+2196|Misali daga farko zuwa ƙarshe
+2197|A watan Maris ka sayar da kaya a USDC 200. Kwamitin shago kashi {r} ne, don haka Econarca tana riƙe USDC {f}: ka sami maki {p} (70%).
+2198|Ana, wadda ka gayyata, ta sayar da USDC 500 a watan Maris. Econarca tana riƙe USDC {f}: ka sami maki {f} (100%, wannan shi ne watanta na 3).
+2199|Ka zama ɗan ƙasa tsawon watanni 12, don haka aminci 1.5 ne: ({a} + {b}) x 1.5 = maki {c}.
+2200|Duk 'yan ƙasarka tare suna da maki {t} a watan Maris, kuma asusun ƙasa na Maris USDC 1,000 ne. Kasonka: {c} / {t} = 1%, wato USDC 10.00.
+2201|Maris yana ƙarewa a ranar 31 ga Maris; bayan jira na kwanaki {d}, ana iya biyan watan daga 30 ga Afrilu. Bayan Econarca ta duba shi, USDC 10.00 suna shiga ma'auninka. Da an mayar wa mai sayen Ana kuɗinsa, ba za a ƙirga sayarwarta ba kuma za ka sami ƙasa.
+2202|Econarca tana duba kowane biyan kuɗi kafin ta yi shi kuma za ta iya dakatar da biyan, misali idan ta ga sayarwar ƙarya tsakanin asusun da ke da alaƙa. Ba a biyan komai don yin rajista kawai.
+2203|Wata zuwa wata
+2204|Wata
+2205|Sayarwarka: kwamiti
+2206|'Yan ƙasa da aka gayyata: kwamiti
+2207|Aminci
+2208|Maki
+2209|Biyan kuɗi
+2210|babu komai a wannan watan
+2211|ana dubawa
+2212|daga
+2213|Babu maki tukuna. Suna farawa da sayarwarka ta farko da aka saki kuɗinta ko sayarwar farko ta ɗan ƙasa da ka gayyata.
+2214|Sayarwar da ake ƙirgawa gare ka
+2215|Sayarwa
+2216|Kwamiti
+2217|Yanayi
+2218|Ana ƙirgawa a
+2219|kai
+2220|gwaji
+2221|cikin rikici
+2222|ana biya daga
+2223|ba a ƙirgawa
+2224|idan aka saki kuɗin
+2225|Babu komai tukuna.
+2226|Ya shiga
+2227|Ana ƙirgawa gare ka har zuwa
+2228|Sayarwar da aka kammala
+2229|Kwamiti daga gare su
+2230|yana zaune a wata ƙasa: ba a ƙirgawa
+2231|Biyan kuɗin da aka karɓa
+2232|An biya a
+2233|Kuɗin hanyar sadarwa da kwamitocin Econarca
+2234|Akwai kuɗaɗe guda biyu daban-daban, kuma ba a taɓa haɗa su ba.
+2235|Kwamitin Econarca
+2236|Wani kashi na kowace sayarwa wanda Econarca take riƙewa idan aka saki kuɗin ga mai sayarwa. Farashin kashi a bayyane yake a shafin Bayyanawa. Ana raba wani ɓangare na ribar kwamitoci da 'yan ƙasa masu ba da gudummawa.
+2237|Kuɗin hanyar sadarwa
+2238|USDC yana kan blockchain. Kowace canja wuri a kan blockchain tana da ƙaramin kuɗi da ake biya ga hanyar sadarwa (ba Econarca ba). A hanyar sadarwar da Econarca ke amfani da ita, yawanci ɗan ɓangare ne na sisi; Econarca tana nuna kuɗin kafin ka tabbatar.
+2239|Abin da ke faruwa
+2240|A kan blockchain?
+2241|Kuɗin hanyar sadarwa
+2242|Ka saka USDC daga walat ɗinka ko wata kasuwar musaya zuwa adireshinka na Econarca
+2243|Walat ɗinka ko kasuwar musayarka tana biyan canja wuri zuwa adireshinka. Matsar da shi zuwa walat ɗin ajiya na Econarca yana da ƙaramin kuɗi na biyu, wanda ake cirewa daga adadin da aka karɓa.
+2244|Ka sayi wani abu: kuɗin suna shiga ajiya
+2245|a'a
+2246|babu: USDC tuni yana cikin walat ɗin ajiya na Econarca; rajista kawai ke canzawa
+2247|Ana sakin kuɗin ga mai sayarwa
+2248|babu
+2249|Ana mayar wa mai saye kuɗinsa
+2250|Ka karɓi rabonka daga asusun masu gudummawa
+2251|babu: yana shiga ma'aunin Econarca naka
+2252|Ka aika USDC waje: zuwa walat ɗinka, ga wani mutum ko zuwa kasuwar musaya
+2253|kai ne kake biya, ana nuna shi kafin ka tabbatar kuma ana ƙara shi a adadin
+2254|Econarca tana riƙe USDC na kowane ɗan ƙasa a walat ɗin ajiyarta, don haka sayayya, sayarwa, mayar da kuɗi da biyan kuɗi a cikin Econarca ba sa motsa wani tsabar kuɗi a kan blockchain kuma ba su da kuɗin hanyar sadarwa. Ana amfani da blockchain ne kawai idan USDC ya shigo ko ya fita. Ana jera kowace irin wannan canja wuri a mai bincike na jama'a.
+2255|Karɓi USDC
+2256|Adireshinka na USDC na sirri. Aika USDC zuwa gare shi daga kowane walat ko kasuwar musaya, a hanyar sadarwar {net} kawai.
+2257|Kuɗin hanyar sadarwa: hanyar sadarwar tana karɓar kuɗi daga mai aikawa don canja wuri zuwa wannan adireshi. Sannan Econarca tana matsar da USDC zuwa walat ɗin ajiyarta, wanda yanzu yake kashe kusan USDC {f}; ana cire shi daga adadin da aka karɓa. Econarca ba ta riƙe komai daga ciki.
+2258|Samu adireshinka na USDC don karɓar kuɗi daga kowane walat ko kasuwar musaya.
+2259|Ƙirƙiri adireshina na USDC
+2260|Aika USDC
+2261|Zuwa adireshi: walat ɗinka, walat ɗin wani mutum ko kasuwar musaya
+2262|Kuɗin hanyar sadarwa yanzu: USDC {f}, ana ƙara shi a adadin kuma ana biyan shi ga hanyar sadarwa, ba Econarca ba.
+2263|Jimillar da za a cire daga ma'auninka
+2264|kuɗin hanyar sadarwa
+2265|Ba a biyan komai don yin rajista kawai.
+2266|Rabonka: yadda ake lissafa shi, tare da misali
+2267|Kuɗin hanyar sadarwa
+2268|Adireshinka na USDC na sirri ya shirya.
+2269|Adireshin sirri ba su shirya ba tukuna. Sake gwadawa daga baya.
+2270|Wannan adireshi ne a cikin Econarca. Don biyan ɗan ƙasa, yi amfani da Econarca kanta: babu kuɗin hanyar sadarwa.
+2271|Adireshin dole ne ya zama 0x sannan haruffa da lambobi 40.
+2272|An matsar zuwa walat ɗin ajiya
+2273|An biya kuɗin hanyar sadarwa don matsarwa
+2274|Ma'auninka dole ne ya isa adadin da kuɗin hanyar sadarwa.
+2275|Ba ma karɓar imel na sayarwa.
+2276|Tayin da ba a nema ba game da ayyukan yanar gizo, SEO, tallace-tallace da makamantansu ana saka su a jerin baƙi kai tsaye kuma a kai rahotonsu a matsayin spam ga mai ba da sabis na imel na mai aikawa.
+2277|Econarca tana gina kuma tana gudanar da waɗannan ayyuka da kanta. Idan kana son tabbatar da ƙwarewarka a SEO ko tallace-tallace, zama ɗan ƙasa ka kawo mutane na gaske da ke kasuwanci a nan: kana samun kwamiti daga cinikinsu, kuma wannan ita ce kaɗai hanyar da ake biyan ayyuka a Econarca.
+2278|Econarca wata sabuwar ƙirƙira ce da za ka iya taimakawa wajen gina ta don rayuwa mafi kyau, ko kuma kawai ka wuce.
+2279|'Yan ƙasa masu asusun Econarca ne kaɗai za su iya aika saƙonni da rahotanni. Fara shiga ko zama ɗan ƙasa.
+2280|Binciken spam: rubuta sakamakon tarawa
+2281|Saƙon ya yi kama da na atomatik kuma ba a aika shi ba.
+2282|Binciken ya ƙare. Warware sabon tarawa ka sake aikawa.
+2283|An aika fom ɗin da sauri sosai. Jira ɗan lokaci ka sake aikawa.
+2284|Sakamakon ba daidai ba ne. Gwada sabon tarawa.
+2285|Mutane na gaske kawai.
+2286|Kowane asusu na wani mutum ko kamfani na gaske ne mai ainihin shaida. Ana goge asusun da aka buɗe don cika tsarinmu da spam, a hana su har abada kuma a kai rahotonsu ga hukumomi.
+2287|Har sai ka tabbatar da shaidarka da takardar shaida ko takardun kamfani, za ka iya wallafawa a shafukan gama-gari kamar labarai sau ɗaya kawai a kowane kwana biyu.
+2288|Ina yin rajista da ainihin shaidata kuma na amince da waɗannan dokoki.
+2289|Tabbatar kana yin rajista da ainihin shaidarka kuma ka amince da dokokin hana spam.
+2290|Imel na spam game da ayyukan yanar gizo, SEO ko tallace-tallace ana saka su a jerin baƙi kuma a kai rahotonsu kai tsaye. Kana son tabbatar da ƙwarewarka? Zama ɗan ƙasa, kawo mutane na gaske da ke kasuwanci, ka sami kwamiti.
+2291|Sanarwa
+2292|ID na sarkar
+2293|Econarca tana aikawa ne a hanyar sadarwa ta {net} kawai. Ka tabbatar walat ko musayar da kake aikawa tana karɓar USDC a {net}; in ba haka ba kuɗin na iya ɓacewa.
+2294|Adireshin mai karɓa yana karɓar USDC a {net}.
+2295|Tabbatar adireshin mai karɓa yana karɓar USDC a wannan hanyar sadarwa.
+2296|Harajin wasa da kwastam na gaske abubuwa biyu ne daban-daban.
+2297|Harajin shigo da fitar da kaya na Econarca wani ɓangare ne na wasan: gwamnan kowace ƙasa, wanda 'yan ƙasa suka zaɓa, yana ƙayyade ƙimar, kuma kuɗin suna shiga baitulmalin wannan ƙasa, wanda ake rabawa tsakanin 'yan ƙasa don amfanin kowa.
+2298|Harajin kwastam na gaske, VAT da dokoki don kayan zahiri da ake aikawa tsakanin ƙasashe na gaske daban suke. Ƙasashe na gaske ne ke ƙayyade su a wajen Econarca, kuma mai saye da mai sayarwa dole su bi su. Econarca ba ta karɓar su, kuma harajin wasa ba ya maye gurbinsu.
+2299|Harajin shigo da kaya shi ne harajin wasa na ƙasar mai saye. Harajin kwastam da haraji na gaske na aika kayan zahiri daban suke kuma suna bin dokokin ƙasashe na gaske.
+2300|Ƙari
+2301|Wannan harajin wasa ne; yana shiga baitulmalin ƙasarka. Ƙasashe na gaske ne ke ƙayyade kwastam na gaske kan kayan zahiri, ba a nan ba.
+2302|a wasa, zuwa baitulmali; kwastam na gaske daban yake
+2303|Farashin musayar kuɗi
+2304|Darajar USDC 1 a kuɗaɗe na gaske. USDC dala ce ta dijital: ana iya musayar USDC 1 da dalar Amurka 1. Farashin yana canzawa kowace rana; bankinka ko musayarka na iya ba da farashi kaɗan daban.
+2305|Kuɗi
+2306|ƙasarka
+2307|Darajar USDC 1 a yuro, dala, yen da duk sauran kuɗaɗe, ana sabuntawa kowace rana.
+2308|Tabbatar da shaidarka
+2309|Econarca na mutane na gaske ne da kamfanoni na gaske. 'Yan ƙasa da aka tabbatar suna wallafawa da 'yanci; har zuwa lokacin za ka iya wallafawa a shafukan gama-gari kamar labarai da dandali sau ɗaya a kowane kwana biyu.
+2310|An tabbatar da shaidarka.
+2311|Takardunka suna jiran dubawa.
+2312|Za ka sami imel idan an duba su.
+2313|Ba a karɓi takardunka na ƙarshe ba.
+2314|Ina tabbatarwa
+2315|kaina, da takardar shaida
+2316|kamfanina, da takardun rajistarsa
+2317|Cikakken sunan shari'a, ko sunan kamfanin da aka yi rajista
+2318|Takarda
+2319|Katin shaida
+2320|Lasisin tuƙi
+2321|Takardar shaidar rajistar kamfani
+2322|Lambar rajistar kamfani (kamfanoni kawai)
+2323|Hotunan takardar: gaba, baya da hotonka kana riƙe da ita (har zuwa 3)
+2324|Ƙungiyar dubawa ta Econarca ce kaɗai ke ganin waɗannan hotuna. Ana goge su kwanaki 30 bayan yanke shawara; sakamakon kaɗai ake ajiyewa.
+2325|Aika don dubawa
+2326|Shaida da aka tabbatar
+2327|Na gode. Takardunka suna jiran dubawa; za ka sami saƙo idan an duba su.
+2328|Har sai an tabbatar da shaidarka, za ka iya wallafawa a nan sau ɗaya a kowane kwana biyu. Tabbatar da shaidarka don wallafawa da yawa.
+2329|An riga an tabbatar da shaidarka.
+2330|Takardunka sun riga suna jiran dubawa.
+2331|Rubuta cikakken sunanka na shari'a, ko sunan kamfanin da aka yi rajista.
+2332|Rubuta lambar rajistar kamfani.
+2333|Ƙara hoton takardar.
+2334|An dakatar da cire kuɗi daga asusunka yayin da Econarca ke duba shi. Rubuta wa tallafi idan kana buƙatar taimako.
+2335|Ana iya cirewa: {a} USDC. An riƙe daga sayarwa na kwanan nan: {h} USDC, za a sake shi ranar {d}.
+2336|Ana iya cire kuɗin sayarwa kwanaki {n} bayan an saki kuɗin mai saye zuwa gare ka. Sababbin masu sayarwa suna jira kwanaki 14; bayan kwanaki 90 da sayarwa 10 da aka kammala ba tare da faɗuwa a rikici ba, jiran kwanaki 7 ne. Wannan yana kare masu saye da masu sayarwa masu gaskiya daga zamba.
+2337|Wani ɓangare na ma'aunin kuɗinka ya fito ne daga sayarwa na kwanan nan kuma har yanzu an riƙe shi. Za ka iya cire shi idan riƙewar ta ƙare; ranar tana cikin walat ɗinka.
+2338|An biya, ana jiran mai sayarwa
+2339|Ana shirya oda
+2340|An aika
+2341|An kai
+2342|An karɓa
+2343|Matsayi a wurin mai jigila
+2344|Ina shirya oda
+2345|Don fakiti, shigar da lambar bin diddigi daga mai jigila ko gidan waya. Econarca tana bin fakitin kuma tana yi wa oda alamar an kai idan mai jigila ya yi haka.
+2346|An miƙa da hannu, babu mai jigila
+2347|Yi alamar an aika
+2348|Ba za a iya canza wannan oda yanzu ba.
+2349|Shigar da lambar bin diddigi daga mai jigila ko gidan waya, ko zaɓi miƙawa da hannu.
+2350|Mai saye yana ganin kana shirya oda.
+2351|An yi alamar an aika. Mai saye zai iya bin fakitin.
+2352|Rasit
+2353|Rasitai
+2354|Idan wani kasuwanci ya sayar a Econarca, ana fitar da rasit kai tsaye idan sayarwar ta kammala, tare da bayanan ɓangarorin biyu da adadin a USDC da kuma a kuɗin gida na kowane ɓangare a wannan lokacin. Mai sayarwa da mai saye suna samunsa a nan kuma za su iya buga shi ko ajiye shi a matsayin PDF.
+2355|Bayanan rasit ɗinka
+2356|Lambar haraji ko VAT (na zaɓi)
+2357|Idan ka bar shi babu komai, Econarca tana amfani da shaidarka da aka tabbatar, bayanan kamfani daga shafin shagonka da birninka da ƙasarka.
+2358|Kwanan wata
+2359|Gwaji
+2360|Babu rasit tukuna. Suna bayyana idan sayarwar wani kasuwanci ta kammala.
+2361|Don fitar da rasitai don sayarwarka, buɗe shafin shago.
+2362|Shafin shago
+2363|Buga ko ajiye a matsayin PDF
+2364|USDC na gwaji: ba a biya kuɗi na gaske ba. Wannan ba takardar haraji ba ce.
+2365|Lambar haraji ko VAT
+2366|An tabbatar da shaida a Econarca
+2367|Yawa
+2368|Darajar a kuɗin gida a lokacin sayarwa
+2369|USDC dala ce ta dijital (1 USDC = dalar Amurka 1). An rubuta farashin a {at}, tushe: {src}. Hukumar harajinka na iya buƙatar farashinta na hukuma (misali farashin babban banki na wannan rana).
+2370|Econarca ce ta fitar da shi kai tsaye daga bayanan da mai sayarwa da mai saye suka bayar a bayanansu. Mai sayarwa ne ke da alhakin bin dokokin rasit da haraji na ƙasarsa, kamar tsarin rasit na lantarki na ƙasa.
+2371|Harajin shigo da kaya na wasa (baitulmalin ƙasa a Econarca, ba haraji na gaske ba)
+2372|An ajiye. Sababbin rasitai za su yi amfani da waɗannan bayanan.
+2373|Adadin kuɗi ba zai iya wuce abin da shawarar ta nema ba.
+2374|Jimillar adadin ya wuce kasafin wannan zagaye.
+2375|An canza rubutun.
+2376|An canza sharhin.
+2377|An canza sanarwar.
+2378|Marubucin ne kaɗai zai iya canza wannan sanarwa.

@@ -1,0 +1,32 @@
+{% extends layout %}{% block title %}{{ t(TRADE[tr][0]) if tr else (t(FIELD[fld][0]) if fld else t("Businesses and professionals")) }}{% if city %}, {{ city }}{% endif %}{% if n %}, {{ n.name }}{% endif %} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Businesses and professionals") }}</h1>
+<p class="soft intro" style="max-width:62ch">{{ t("Shops, workshops, farms and professionals by country, city and trade.") }}</p>
+{% set base = "c=" ~ (n.code if n else "all") ~ "&city=" ~ (city|urlencode) ~ "&s=" ~ fld ~ "&tr=" ~ tr ~ "&q=" ~ (q|urlencode) %}
+<nav class="btabs" aria-label="{{ t('Businesses and professionals') }}"><a href="/businesses?{{ base }}"{% if not people %} aria-current="page"{% endif %}>{{ t("Businesses") }}</a><a href="/businesses?{{ base }}&who=people"{% if people %} aria-current="page"{% endif %}>{{ t("Professionals") }}</a></nav>
+{% if people %}<p class="bfree"><a class="tag" href="/businesses?{{ base }}&who=people{% if not free %}&free=1{% endif %}"{% if free %} aria-current="true"{% endif %}>{{ t("Available for work") }}</a></p>{% endif %}
+<form class="bfilter" method="get" action="/businesses">{% if people %}<input type="hidden" name="who" value="people">{% if free %}<input type="hidden" name="free" value="1">{% endif %}{% endif %}
+<label><span>{{ t("Country") }}</span><select name="c" onchange="this.form.city.value='';this.form.submit()"><option value="all"{% if not n %} selected{% endif %}>{{ t("All countries") }}</option>
+{% for k in loc_countries(countries, lang) %}<option value="{{ k.code }}"{% if n and n.code == k.code %} selected{% endif %}>{{ k.name }}</option>{% endfor %}</select></label>
+<label><span>{{ t("City, town or village") }}</span><select name="city" onchange="this.form.submit()"{% if not cities %} disabled{% endif %}><option value="">{{ t("Whole country") }}</option>
+{% for k in cities %}<option value="{{ k }}"{% if city|lower == k|lower %} selected{% endif %}>{{ k }}</option>{% endfor %}</select></label>
+<label><span>{{ t("Field") }}</span><select name="s" onchange="this.form.tr.value='';this.form.submit()"><option value="">{{ t("All fields") }}</option>
+{% for skey, sname, pic, items in SECTORS %}<option value="{{ skey }}"{% if fld == skey %} selected{% endif %}>{{ t(sname) }}</option>{% endfor %}</select></label>
+<label><span>{{ t("Trade") }}</span><select name="tr" onchange="this.form.submit()"{% if not fld %} disabled{% endif %}><option value="">{{ t("All trades") }}</option>
+{% if fld %}{% for k in FIELD[fld][2] %}<option value="{{ k }}"{% if tr == k %} selected{% endif %}>{{ t(TRADE[k][0]) }}</option>{% endfor %}{% endif %}</select></label>
+<label class="bq"><span>{{ t("Search") }}</span><input name="q" value="{{ q }}" maxlength="60" placeholder="{{ t('Name or service') }}"></label>
+<button class="alt">{{ t("Search") }}</button></form>
+<div class="glist">
+{% if people %}{% for p in rows %}<a class="plate grow" href="{{ '/' ~ p.handle if p.handle else '/profile/' ~ p.id }}">
+  {% if p.photo %}<img class="g-seal avatar" src="{{ photo(p.photo) }}" alt="" width="52" height="52">{% else %}<span class="g-seal" data-seal="citizen-{{ p.id }}" data-layers="5" data-w="1.6"></span>{% endif %}
+  <span class="g-main"><b>{{ p.display_name }}</b><small>{{ t(PROFESSIONS.get(p.profession, PROFESSIONS["citizen"])[0]) }}{% if p.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}</small>
+  <small>{% if p.city %}{{ p.city|place }}, {% endif %}{{ p.nation_name }}</small>{% if p.headline %}<small class="g-about">{{ p.headline }}</small>{% endif %}{% if p.open_to_work %}<small class="g-free">{{ t("Available for work") }}{% if p.work_note %}: {{ p.work_note }}{% endif %}</small>{% endif %}</span>
+</a>{% else %}<p class="empty">{{ t("Nobody matches yet. Change the filters.") }}</p>{% endfor %}
+{% else %}{% for b in rows %}<a class="plate grow" href="/shop/{{ b.id }}">
+  {% if b.photo %}<img class="g-seal avatar" src="{{ photo(b.photo) }}" alt="" width="52" height="52">{% else %}<span class="g-seal" data-seal="shop-{{ b.id }}" data-layers="5" data-w="1.6"></span>{% endif %}
+  <span class="g-main"><b>{{ b.name }}</b><small>{{ t(TRADE[b.trade][0]) if b.trade in TRADE else t(SHOP_KINDS[b.kind]) }}{% if b.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}</small>
+  <small>{% if b.city %}{{ b.city|place }}, {% endif %}{{ b.nation_name }}</small>{% if b.services or b.about %}<small class="g-about">{{ (b.services or b.about)|truncate(120) }}</small>{% endif %}</span>
+  <span class="g-count"><b>{{ b.offers }}</b><small>{{ t("offers") }}</small></span>
+</a>{% else %}<p class="empty">{{ t("No business matches. Change the filters or create yours.") }}</p>{% endfor %}{% endif %}
+</div>
+{% if user %}<p style="margin-top:20px"><a class="btn" href="/shop">{{ t("Set up your business page") }}</a></p>{% else %}<p style="margin-top:20px"><a class="btn" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+{% endblock %}

@@ -1,0 +1,3 @@
+{% if about %}<details class="about"{% if layout != "base2.html" %} open{% endif %} data-about="{{ about.key }}"><summary>{{ t(about.name) }}: {{ t("what this institution is") }}</summary>
+<dl><div><dt>{{ t("What it is for") }}</dt><dd>{{ t(about.lines[0]) }}</dd></div><div><dt>{{ t("Who runs it") }}</dt><dd>{{ t(about.lines[1]) }}</dd></div>
+<div><dt>{{ t("What you can do here") }}</dt><dd>{{ t(about.lines[2]) }}</dd></div><div><dt>{{ t("The money") }}</dt><dd>{{ t(about.lines[3]) }}</dd></div></dl></details>{% endif %}

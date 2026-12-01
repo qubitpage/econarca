@@ -1,0 +1,22 @@
+{% extends layout %}{% block title %}{{ t("Templates and shop categories") }} - Econarca{% endblock %}{% block body %}
+<header class="chead"><div><h1>{{ t("Templates and shop categories") }}</h1></div><a class="btn switch" href="/my/listings">{{ t("My listings") }}</a></header>
+<section class="plate" style="max-width:820px"><h2>{{ t("Listing templates") }}</h2>
+<p class="soft">{{ t("A template adds your own fields to the listing form, for example the specifications of phones or the details of cars. Its CSV has a column for each field, so you can fill in many products in a spreadsheet and import them.") }}</p>
+{% for r in rows %}<p><b>{{ r.name }}</b> <small class="soft">{{ t(MARKETS[r.market]) }} &middot; {{ r.fields|length }} {{ t("fields") }}</small>
+ <a href="/my/templates?e={{ r.id }}">{{ t("Edit") }}</a> &middot; <a href="/listings/import/example.csv?t={{ r.id }}">{{ t("Download its CSV") }}</a>
+ <form class="inline" method="post" action="/my/templates/{{ r.id }}/delete" data-confirm="{{ t('Delete this template?') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small danger">{{ t("Delete") }}</button></form></p>{% endfor %}
+<form method="post" action="/my/templates/save"><input type="hidden" name="csrf" value="{{ csrf }}">{% if cur %}<input type="hidden" name="id" value="{{ cur.id }}">{% endif %}
+<h3>{% if cur %}{{ t("Edit template") }}{% else %}{{ t("New template") }}{% endif %}</h3>
+<label for="tp-n">{{ t("Name") }}</label><input id="tp-n" name="name" required maxlength="60" value="{{ cur.name if cur else '' }}" placeholder="{{ t('Phones') }}">
+<label for="tp-m">{{ t("Market") }}</label><select id="tp-m" name="market">{% for k, v in MARKETS.items() %}<option value="{{ k }}"{% if (cur.market if cur else 'shop') == k %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select>
+<label for="tp-f">{{ t("Fields, one per line") }}</label><textarea id="tp-f" name="fields" rows="9" required>{{ cur_text }}</textarea>
+<small>{{ t("Write a field name on each line. Add a colon and choices separated by commas for a list, (number) for numbers, and * at the end if it must be filled in. Example: Colour: Black, White *") }}</small><br>
+<button>{{ t("Save template") }}</button>{% if cur %} <a href="/my/templates">{{ t("Cancel") }}</a>{% endif %}</form></section>
+<section class="plate" style="max-width:820px"><h2>{{ t("My shop categories") }}</h2>
+<p class="soft">{{ t("Your own categories, shown on your shop page. The main categories of Econarca stay as they are for search and the main feed.") }}</p>
+{% for c in cats %}<form class="inline-row" method="post" action="/my/shopcats/rename"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ c.id }}">
+<input name="name" value="{{ c.name }}" maxlength="60" aria-label="{{ t('Name') }}"><input name="pos" value="{{ c.pos }}" inputmode="numeric" style="max-width:70px" aria-label="{{ t('Order') }}"><small>{{ c.n }} {{ t("listings") }}</small>
+<button class="small">{{ t("Save") }}</button><button class="small alt danger" formaction="/my/shopcats/delete">{{ t("Delete") }}</button></form>{% endfor %}
+<form class="inline-row" method="post" action="/my/shopcats/add"><input type="hidden" name="csrf" value="{{ csrf }}"><input name="name" maxlength="60" placeholder="{{ t('New category') }}" required><button class="small">{{ t("Add") }}</button></form>
+</section>
+{% endblock %}

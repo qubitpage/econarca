@@ -1,0 +1,23 @@
+{% extends layout %}{% block title %}{% if n %}{{ t("Services, work and goods in {country}").replace("{country}", n.name) }}{% else %}{{ t("Buy") }}{% endif %} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Buy") }}{% if n %}: {{ n.name }}{% endif %}</h1>
+<form class="filters" method="get" action="/feed">
+  <label class="fq"><span>{{ t("Search") }}</span><input name="q" type="search" value="{{ q }}" placeholder="{{ t('Search listings') }}" enterkeyhint="search"></label>
+  <label><span>{{ t("Country") }}</span><select name="c" onchange="this.form.city.value='';this.form.submit()">
+    <option value="all"{% if not n %} selected{% endif %}>{{ t("All countries") }}</option>
+    {% for k in loc_countries(countries, lang) %}<option value="{{ k.code }}"{% if n and n.code == k.code %} selected{% endif %}>{{ k.name }} ({{ k.n }})</option>{% endfor %}</select></label>
+  <label><span>{{ t("Local area") }}</span><select name="city" onchange="this.form.submit()"{% if not cities %} disabled{% endif %}>
+    <option value="">{{ t("Whole country") }}</option>{% for k in cities %}<option value="{{ k.city }}"{% if city == k.city %} selected{% endif %}>{{ k.city|place }} ({{ k.n }})</option>{% endfor %}</select></label>
+  <label><span>{{ t("Market") }}</span><select name="m" onchange="if(this.form.cat)this.form.cat.value='';this.form.submit()"><option value="">{{ t("Everything") }}</option>
+    {% for key, name in MARKETS.items() %}<option value="{{ key }}"{% if m == key %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}</select></label>
+  {% if m %}<label><span>{{ t("Category") }}</span><select name="cat" onchange="this.form.submit()"><option value="">{{ t("All categories") }}</option>
+    {% for key, name in CATEGORIES[m].items() %}<option value="{{ key }}"{% if cat == key %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}</select></label>{% endif %}
+  <label><span>{{ t("Field") }}</span><select name="s" onchange="this.form.submit()"><option value="">{{ t("All fields") }}</option>
+{% for skey, sname, pic, items in SECTORS %}<option value="{{ skey }}"{% if fld == skey %} selected{% endif %}>{{ t(sname) }}</option>{% endfor %}</select></label>
+<label><span>{{ t("Order") }}</span><select name="sort" onchange="this.form.submit()">
+    <option value="new"{% if sort == "new" %} selected{% endif %}>{{ t("Newest") }}</option><option value="liked"{% if sort == "liked" %} selected{% endif %}>{{ t("Most liked") }}</option>
+    <option value="price"{% if sort == "price" %} selected{% endif %}>{{ t("Lowest price") }}</option></select></label>
+  <noscript><button>{{ t("Show") }}</button></noscript>
+</form>
+{% with likes = user is not none %}{% include "_cards.html" %}{% endwith %}
+{% if more %}<p class="more-wrap"><a class="more" data-more href="{{ more }}">{{ t("Load more") }}</a></p>{% endif %}
+{% endblock %}

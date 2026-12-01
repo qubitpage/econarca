@@ -1,0 +1,2378 @@
+0|Markkinat
+1|Lompakko
+2|Tilaukset
+3|Kansakunnat
+4|Läpinäkyvyys
+5|Kirjaudu sisään
+6|Rekisteröidy
+7|Kirjaudu ulos
+8|Oma profiili
+9|Myy
+10|Pilotti: vain testi-USDC:tä. Oikeaa rahaa ei käytetä.
+11|Etäpalvelut
+12|Työ paikan päällä
+13|Kaupat
+14|Omat tavarat
+15|Paikallinen
+16|Uusimmat ilmoitukset
+17|Täällä ei ole vielä mitään.
+18|Sähköposti
+19|Salasana
+20|Näyttönimi
+21|Kansakunta
+22|Luo tili
+23|Saldo
+24|Lunasta 1 000 testi-USDC:tä
+25|Historia
+26|Uusi ilmoitus
+27|Markkina
+28|Otsikko
+29|Kuvaus
+30|Hinta (USDC)
+31|Julkaise
+32|Osta nyt
+33|Myyjä
+34|Hinta
+35|Alustan maksu
+36|Kansakunnan vero
+37|Myyjä saa
+38|Ostaja
+39|Tila
+40|Merkitse toimitetuksi
+41|Vahvista vastaanotetuksi
+42|Hyvitä ostajalle
+43|Kuljetusyhtiö
+44|Seurantanumero
+45|Kansalaiset
+46|Valtionkassa
+47|Tuotanto
+48|Palveluiden vero
+49|Tavaroiden vero
+50|Tallenna
+51|Tietoa minusta
+52|Taidot ja ammatit
+53|Pätevyydet
+54|Lisää pätevyys
+55|Myöntäjä
+56|Vuosi
+57|Linkki todisteeseen (https)
+58|ilmoitettu
+59|tarkistettu
+60|Valmiit tilaukset
+61|Ilmoitukset
+62|Sulje ilmoitus
+63|maksettu
+64|toimitettu
+65|valmis
+66|hyvitetty
+67|riidassa
+68|Maa, jonka rakennat työlläsi.
+69|Tarjoa palvelua, myy mitä teet, palkkaa rakentaja. Työ on todellista, palkka maksetaan USDC:nä ja kansalaiset johtavat kansakuntaa.
+71|Liity
+72|Minä
+73|Maa
+74|Kansalainen alkaen
+75|Suunnittelu, koodaus, kääntäminen, opetus: verkossa toimitettava työ.
+76|Rakentajat, putkimiehet, sähköasentajat, siivoojat: työ osoitteessasi.
+77|Uusia tavaroita kansalaisten omista kaupoista.
+78|Käytettyjä tavaroita, kansalaiselta kansalaiselle.
+79|Ruokaa, tuotteita ja palveluita lähelläsi.
+80|Täällä ei ole vielä ilmoituksia. Sinun ilmoituksesi voi olla ensimmäinen.
+81|Ei vielä tapahtumia. Aloita lunastamalla testi-USDC:si.
+82|Ei vielä tilauksia. Osta tai myy jotain, niin se näkyy täällä.
+83|Pätevyyksiä ei ole vielä lisätty.
+84|Näytä julkinen sivuni
+85|Kirjaudu sisään ostaaksesi
+86|todiste
+87|Jakelupiste
+88|Tilaus maksettu
+89|Tilaus vapautettu
+90|Tilaus hyvitetty
+91|Pääkirjan tarkistus
+92|Liikkeeseen lasketut testi-USDC:t
+93|Kaikilla tileillä
+94|Kansalaisten lompakoissa
+95|Sulkutilillä
+96|Kansakuntien valtionkassoissa
+97|Kerätyt alustan maksut
+98|Jokainen liikkeeseen laskettu yksikkö on kirjattu.
+99|Pääkirjassa on ristiriita. Ylläpitäjälle on ilmoitettu.
+100|Maailma
+101|Valitse, mihin tulet
+102|maata avoinna
+103|avataan myöhemmin
+104|Astu sisään
+105|Pääkaupunki
+106|Kieli
+107|Kaupungit
+108|Maat
+109|Vaihda maata
+110|Koko maanosa
+111|Napauta maata kartalla tai luettelossa.
+112|Kaupunki tai paikkakunta
+113|Mitä teet?
+114|Ammatti
+115|Instituutiot
+116|Kansankokous
+117|Eurooppa
+118|Pohjois-Amerikka
+119|Etelä-Amerikka
+120|Afrikka
+121|Aasia
+122|Oseania
+123|Näytä kaikki maat
+124|Näytä vain oma maani
+125|Täällä kansalaiset valitsevat kuvernöörin ja äänestävät maan veroista.
+126|Kerää veron jokaisesta valmiista tilauksesta. Kansalaiset päättävät, miten se käytetään.
+127|Jokaisella avoimella maalla on omat kansalaisensa, valtionkassansa ja veronsa. Lisää maita avataan pilotin kasvaessa.
+128|Kansalainen
+129|Maanviljelijä tai kasvattaja
+130|Rakentaja
+131|Sähköasentaja, putkimies tai asentaja
+132|Käsityöläinen tai valmistaja
+133|Suunnittelija, ohjelmoija tai verkossa toimiva ammattilainen
+134|Kauppias
+135|Leipuri, kokki tai ravintoloitsija
+136|Lähetti tai kuljettaja
+137|Maahantuoja tai viejä
+138|Käytettyjen tavaroiden myyjä
+139|Oma tili
+140|Passin tiedot
+141|Turvallisuus
+142|Nykyinen salasana
+143|Uusi salasana
+144|Vaihda salasana
+145|Vähintään 8 merkkiä.
+146|Poista
+147|Näytä
+148|Piilota
+149|Oletko jo kansalainen?
+150|Uusi täällä?
+151|Maata ei voi vaihtaa liittymisen jälkeen.
+152|Kirjautuneena
+153|Kansalaisnumero
+154|Lisää pätevyys
+155|Liityt valitsemasi maan kansalaiseksi. Pilotissa käytetään vain testi-USDC:tä.
+156|Väärä sähköposti tai salasana.
+157|Profiili tallennettu.
+158|Salasana vaihdettu.
+159|Nykyinen salasana on väärä.
+160|Salasanassa on oltava vähintään 8 merkkiä
+161|Liian monta yritystä. Odota 15 minuuttia ja yritä uudelleen.
+162|Tervetuloa, kansalainen. Aloita lunastamalla testi-USDC:si.
+163|Tämä maa ei ole vielä avoinna.
+164|Valitse avoinna oleva maa
+165|Lompakossasi ei ole tarpeeksi USDC:tä.
+166|Pätevyys lisätty ilmoitettuna.
+167|Pätevyys poistettu.
+168|Tämä sähköposti on jo rekisteröity
+169|1 000 testi-USDC:tä lisätty lompakkoosi.
+170|Maksettu sulkutilille. Myyjää on pyydetty toimittamaan.
+171|Merkitty toimitetuksi.
+172|Vahvistettu. Sulkutilin varat vapautettu myyjälle.
+173|Hyvitetty ostajalle.
+174|Riidat ratkaisee kolmen arvalla valitun kansalaisen valamiehistö.
+175|Avoimet asiat
+176|Valamiehistöjen käsittelemät asiat
+177|Annetut valamiesten äänet
+178|Ääntäsi odottavat asiat
+179|Asia
+180|Tilattu
+181|Ostaja sanoo
+182|Myyjä vastaa
+183|Ei vielä vastausta.
+184|Päätöksesi
+185|Palauta rahat ostajalle
+186|Maksa myyjälle
+187|Perustelusi
+188|Ostajan ja myyjän nimet on piilotettu valamiehistöltä. Kaksi ääntä ratkaisee asian.
+189|Anna ääneni
+190|Mikään asia ei odota sinua.
+191|Olet toiminut tehtävässä
+192|Omat asiasi
+193|Kolmen kansalaisen valamiehistö ratkaisee.
+194|ovat äänestäneet.
+195|Kansalaisia ei ole vielä tarpeeksi valamiehistöön: ylläpitäjä päättää.
+196|Miten tuomioistuin toimii
+197|Ostaja avaa riidan. Rahat pysyvät sulkutilillä.
+198|Kolme kansalaista kahdesta maasta valitaan arvalla. Osapuolet ja demokansalaiset eivät voi olla valamiehiä.
+199|Myyjä voi vastata. Jokainen valamies lukee molemmat puolet ja äänestää kirjallisin perusteluin.
+200|Kaksi ääntä ratkaisee: rahat palaavat ostajalle tai menevät myyjälle.
+201|Myyjä voi yhä hyvittää, tai ostaja voi vahvistaa.
+202|Vastaa riitaan
+203|asiaa odottaa ääntäsi.
+204|Kansalaisvalamiehistöjen ratkaisemat riidat.
+205|Äänesi on kirjattu. Kiitos palveluksestasi.
+206|Vastauksesi on asiakirjoissa.
+207|Tilastovirasto
+208|Tilastot
+209|Leimat
+210|korkein
+211|Koko talouden julkiset luvut pääkirjasta laskettuina. Demokansalaisten kaupat ovat mukana ja käyttävät testi-USDC:tä.
+212|Kauppa 30 päivässä
+213|Rahan kiertonopeus
+214|Varallisuuden jakauma (Gini)
+215|Kauppa päivässä
+216|Valmiit tilaukset päivässä
+217|Uudet kansalaiset päivässä
+218|kansalaista
+219|demokansalaista
+220|Keskihinta markkinoittain
+221|Missä rahat ovat
+222|Rahan kiertonopeus: 30 päivän kauppa jaettuna liikkeessä olevilla USDC:illä. Gini: 0 tarkoittaa, että kaikilla on yhtä paljon, 1 että yhdellä kansalaisella on kaikki.
+223|Koko talouden julkiset luvut.
+224|Ensimmäinen myynti
+225|Ensimmäinen osto
+226|Äänestäjä
+227|Kymmenen tilausta
+228|Pätevä
+229|Liiketoiminnassa
+230|Ollut virassa
+231|Valamies
+232|Yrityksen omistaja
+233|Omat ilmoitukseni
+234|Muokkaa yrityssivua
+235|tilausta
+236|suljettu
+237|Sulje
+238|Avaa uudelleen
+239|Poista
+240|Poistetaanko tämä ilmoitus pysyvästi?
+241|Sinulla ei ole vielä ilmoituksia.
+242|Muokkaa ilmoitusta
+243|Kuvat
+244|Kansikuva
+245|Lisää kuvia
+246|lisää sallittu
+247|Vaihtaaksesi kuvan rastita vanhan kohdalla Poista ja lisää uusi.
+248|Perutaanko tämä tilaus ja palautetaanko rahat?
+249|Peru tilaus
+250|Riita
+251|Rahat pysyvät sulkutilillä. Myyjä voi hyvittää tai ostaja vahvistaa; kansalaisten tuomioistuin ratkaisee loput.
+252|Jokin on vialla
+253|Mikä meni vikaan?
+254|Avaa riita
+255|Poista kuva
+256|Poistetaanko yrityssivu? Ilmoituksesi säilyvät.
+257|Poista yrityssivu
+258|Poista kuva
+259|peruttu
+260|Tilaus peruttu. USDC:si ovat takaisin lompakossasi.
+261|Riita avattu. Rahat pysyvät sulkutilillä, kunnes se on ratkaistu.
+262|Arvio poistettu.
+263|Ilmoitus päivitetty.
+264|Ilmoitus avattu uudelleen.
+265|Ilmoitus suljettu. Voit avata sen uudelleen milloin tahansa.
+266|Ilmoitus poistettu.
+267|Kuva poistettu.
+268|Kuva poistettu.
+269|Yrityssivu poistettu. Ilmoituksesi säilyvät profiilissasi.
+270|Tilaus peruttu
+271|Syöte
+272|Sijoitukset
+273|Viestit
+274|Viesti
+275|Kaikki maat
+276|Lähialue
+277|Koko maa
+278|Kaikki
+279|Järjestys
+280|Uusimmat
+281|Tykätyimmät
+282|Halvin hinta
+283|Peukku ylös
+284|Peukku alas
+285|Arviot
+286|Ei vielä arvioita. Vain tilauksen loppuun vieneet ostajat voivat kirjoittaa arvion.
+287|Kysy ensin myyjältä
+288|Kuvat (enintään 6)
+289|Kuvien koko muutetaan automaattisesti. Ensimmäinen on kansikuva.
+290|Perusta yrityssivusi
+291|Kuljetusyhtiö (tunnistetaan automaattisesti)
+292|Arviosi
+293|Kirjoita arvio
+294|Tähdet
+295|Millainen kokemus oli?
+296|Tarkista, mitä luimme ansioluettelostasi
+297|Mitään ei tallenneta ennen kuin vahvistat. Korjaa kaikki virheet. Itse ansioluettelotiedostoa ei säilytetä.
+298|Otsikko
+299|Tallenna profiiliini
+300|Peruuta
+301|Lisää
+302|Yrityssivusi
+303|Yrityksen nimi
+304|Mitä tarjoat?
+305|Kauppa, verstas, vastaanotto, tilan myyntikoju: yksi sivu, joka kokoaa kaiken tarjoamasi. Vain nimi tarvitaan; lisää loput kun haluat.
+306|Tietoa yrityksestä (valinnainen)
+307|Kuva tai logo (valinnainen)
+308|Näytä julkinen sivu
+309|Tuotteet
+310|Palvelut
+311|Tuotteet ja palvelut
+312|Ruoka ja paikalliset tuotteet
+313|Muokkaa
+314|Tarjolla
+315|Yritys
+316|odottaa vastausta
+317|haluaa ottaa sinuun yhteyttä
+318|Ei vielä keskusteluja. Käytä ilmoituksessa Kysy myyjältä tai profiilissa Viesti.
+319|Tietoa
+320|Kaikki viestit
+321|Tämä on demokansalainen, joka ei voi vastata viesteihin.
+322|Tämä keskustelu on suljettu.
+323|Pyyntösi odottaa. Voit kirjoittaa uudelleen, kun se on hyväksytty.
+324|Esittele itsesi. Ensimmäinen viesti on yhteydenottopyyntö.
+325|Kirjoita viesti
+326|Lähetä
+327|Sijoitukset ja tilastot
+328|Liikkeessä olevat USDC:t
+329|Maine
+330|Kertyy valmiista tilauksista, hyvistä arvioista, tarkistetuista pätevyyksistä, äänestämisestä ja virassa toimimisesta. Hyvitykset laskevat sitä.
+331|Kenelläkään ei ole vielä pisteitä.
+332|Julkinen panos
+333|Valtionkassaan maksettu vero valmiista myynneistä.
+334|Veroja ei ole vielä maksettu.
+335|Maiden liiga
+336|Kauppa markkinoittain
+337|Tulokas
+338|Asukas
+339|Luotettu kansalainen
+340|Mestari
+341|Kansakunnan tukipilari
+342|Kuvasi
+343|Lataa kuva
+344|Täytä profiilini ansioluettelostani
+345|Ansioluettelotiedosto (PDF, Word .docx tai teksti)
+346|Lue ansioluetteloni
+347|Luemme sen, näytämme mitä löysimme ja sinä vahvistat. Tiedostoa ei säilytetä.
+348|Laatoittajamestari, 12 vuoden kokemus
+349|Linkit muihin sivuihisi
+350|Sivu kaupallesi, verstaallesi tai vastaanotollesi. Se näkyy profiilissasi ja kokoaa kaiken tarjoamasi.
+351|Kuva tallennettu.
+352|Yrityssivusi on tallennettu.
+353|Kiitos. Arviosi on julkinen.
+354|Profiili täytetty ansioluettelostasi. Tarkista se ja korjaa kaikki virheet.
+355|Passi
+356|Avaa passisi
+357|Avaa napauttamalla
+358|Demo
+359|Tervetuloa, kansalainen. Tämä on passisi. Avaa se.
+360|Muokkaa tietojani
+361|Kuvernööri
+362|Ei vielä kuvernööriä
+363|Olet äänestänyt.
+364|Äänestä tai asetu ehdokkaaksi.
+365|Maasi, sen verot ja mitä sillä on kassassa.
+366|Rekisteri
+367|Tietosi ja pätevyytesi.
+368|kirjattu
+369|Osta palveluita, tavaroita ja paikallisia tuotteita.
+370|Verstas
+371|Tarjoa palvelua tai tuotetta.
+372|julkaistu
+373|Postitoimisto
+374|Tilaukset, toimitukset ja seurantanumerot.
+375|USDC:si ja jokainen tapahtuma.
+376|Tuomioistuin
+377|Kansalaisvalamiehistöjen ratkaisemat riidat. Avataan myöhemmin.
+378|Tulli
+379|Maiden välinen kauppa. Avataan myöhemmin.
+380|Ensimmäiset askeleesi
+381|Lunasta testi-USDC:si
+382|Kerro, missä asut ja mitä teet
+383|Tarjoa palvelua tai tuotetta
+384|Äänestä kuvernööriä
+385|Osta tai myy kerran
+386|Kansalainen on ehdottanut sinua kuvernööriksi.
+387|Vastaa kansankokouksessa
+388|Kansalaiset valitsevat kuvernöörin joka kuukausi. Kuvernööri asettaa verot kiinteissä rajoissa.
+389|Ensimmäiset vaalit ratkaisevat.
+390|Muuta veroja
+391|Rajat: palvelut 1–5 %, tavarat 0,5–2 %. Koskee vain uusia tilauksia.
+392|Vaalit
+393|Sulkeutuu
+394|annettua ääntä
+395|ääntä
+396|Ehdottanut
+397|Äänesi
+398|Äänestä
+399|Ei vielä ehdokkaita. Ole ensimmäinen.
+400|on ehdottanut sinua kuvernööriksi.
+401|Hyväksy
+402|Hylkää
+403|Peru ehdokkuuteni
+404|Asetu ehdokkaaksi
+405|Mitä teet kuvernöörinä?
+406|Ehdota toista kansalaista
+407|Numero on jokaisessa passissa. Kansalaisen on hyväksyttävä ennen kuin hän näkyy listalla.
+408|Ehdota
+409|Vain tämän maan kansalaiset voivat äänestää täällä.
+410|Virallinen lehti
+411|Mitään ei ole vielä julkaistu.
+412|Olet ehdolla kuvernööriksi.
+413|Ehdotus lähetetty. Se näkyy listalla, kun kansalainen hyväksyy.
+414|Ehdotus hylätty.
+415|Et ole enää ehdokas.
+416|Äänesi on kirjattu. Voit muuttaa sitä vaalien sulkeutumiseen asti.
+417|Verot päivitetty ja julkaistu virallisessa lehdessä.
+418|jäädytetty
+419|Tämä tili on jäädytetty. Kirjoita osoitteeseen support@econarca.com.
+420|Haku
+421|Luokka
+422|Kaikki luokat
+423|Hae ilmoituksia
+424|Suunnittelu
+425|Ohjelmointi
+426|Kirjoittaminen ja kääntäminen
+427|Opetus
+428|Liiketoiminta ja kirjanpito
+429|Valokuva ja video
+430|Rakentaminen ja korjaukset
+431|Putkityöt
+432|Sähkötyöt
+433|Maalaus
+434|Keittiöt ja asennus
+435|Puutarha
+436|Siivous
+437|Koti
+438|Vaatteet
+439|Käsityöt
+440|Ruoka ja juoma
+441|Elektroniikka
+442|Kauneus
+443|Pyörät ja urheilu
+444|Musiikki
+445|Kirjat
+446|Huonekalut
+447|Leipomo
+448|Hedelmät ja vihannekset
+449|Maitotuotteet ja munat
+450|Ateriat
+451|Hunaja ja hillot
+452|Muut
+453|Kutsu
+454|Kutsulinkkisi
+455|Jaa tämä linkki. Sen kautta liittyvät ovat esittelemiäsi kansalaisia.
+456|Esittelemäsi kansalaiset
+457|Ei vielä ketään.
+458|Joka kuukausi 49 % alustan voitosta jaetaan kansalaisille panoksen mukaan: palkkiot esittelemiltäsi kansalaisilta (heidän ensimmäiset 24 kuukauttaan) sekä 70 % omien myyntiesi palkkioista, uskollisuudella korotettuna. Pelkistä rekisteröitymisistä ei makseta mitään.
+459|liittyi
+460|Tuontitulli
+461|Toisesta maasta ostetuista tavaroista maksetaan tuontitulli ostajan maalle. Kukin hallitus asettaa oman tasonsa 0–5 %.
+462|Vienti
+463|Tuonti
+464|Maiden välinen kauppa
+465|Vapautuu myyjälle automaattisesti
+466|ellet avaa riitaa.
+467|Poista tilini
+468|Profiilisi, ilmoituksesi, viestisi ja yrityssivusi poistetaan. Tilaukset ja arviot säilyvät ilman nimeäsi. Tätä ei voi perua.
+469|Vie avoimet tilauksesi ensin loppuun tai peru ne.
+470|Tili poistettu.
+471|Tuontitulli %
+472|valmista myyntiä
+473|Kopioi
+474|Maksu vaiheittain (valinnainen)
+475|Vaiheittain tehtävään työhön. Ostaja maksaa kaiken sulkutilille ja vapauttaa kunkin vaiheen, kun se on valmis.
+476|Vaihe
+477|Osuus %
+478|Jokainen vaihe tarvitsee nimen ja prosenttiosuuden.
+479|Vaiheet ovat vain palveluille ja paikan päällä tehtävälle työlle.
+480|Käytä kahdesta neljään vaihetta, kukin vähintään 5 %, yhteensä 100 %.
+481|Tätä vaihetta ei voi vapauttaa.
+482|Vapauta vaiheet järjestyksessä.
+483|Maksetaan vaiheittain
+484|Vapauta tämä vaihe
+485|vapautettu
+486|sulkutilillä
+487|Vaihe vapautettu myyjälle.
+488|Palautettu ostajalle
+489|Sanomalehti
+490|Kansalaisten ilmoitukset ja työtarjoukset virallisen lehden rinnalla.
+491|Ilmoitus
+492|Työtarjous
+493|Halutaan
+494|Tapahtuma
+495|Kaikki
+496|Jätä ilmoitus
+497|Laji
+498|Teksti
+499|Vain tämän maan kansalaiset voivat julkaista sen sanomalehdessä.
+500|Anna ilmoitukselle otsikko.
+501|Valitse ilmoituksen laji.
+502|Raja on kolme ilmoitusta päivässä.
+503|Ilmoituksesi on sanomalehdessä.
+504|Ilmoitus poistettu.
+505|Ei vielä ilmoituksia. Jätä ensimmäinen.
+506|Lue sanomalehteä
+507|Virallinen lehti
+508|Yhtiö
+509|Yhtiö on julkinen nimi ja tiimi. Jokainen saa yhä maksun omista ilmoituksistaan.
+510|Kutsut
+511|kutsuu sinut liittymään yhtiöön
+512|Perusta yhtiö
+513|Yhtiön nimi
+514|Tietoa yhtiöstä
+515|Perusta yhtiö
+516|Henkilöt
+517|Perustaja
+518|Jäsen
+519|kutsuttu
+520|Kutsu kansalainen
+521|Muokkaa yhtiötä
+522|Lakkautetaanko tämä yhtiö? Sen ilmoitukset jäävät myyjille.
+523|Lakkauta yhtiö
+524|Eroa yhtiöstä
+525|Tällä nimellä ei ole vielä tarjolla mitään.
+526|Tarjoa tätä yhtiön nimellä
+527|Tarjoaja
+528|Työskentelee yhtiössä
+529|Kutsu yhtiööni
+530|kutsua odottaa vastaustasi.
+531|Työskentele muiden kanssa yhden nimen alla.
+532|Yhtiö perustettu. Kutsu ihmiset, joiden kanssa työskentelet.
+533|Tallennettu.
+534|Kutsu lähetetty. Se näkyy heidän passissaan.
+535|Tervetuloa yhtiöön.
+536|Kutsu hylätty.
+537|Erosit yhtiöstä.
+538|Poistettu yhtiöstä.
+539|Yhtiö lakkautettu.
+540|Anna yhtiölle nimi.
+541|Kuulut jo yhtiöön. Eroa siitä ensin.
+542|Tämänniminen yhtiö on jo olemassa.
+543|Vain perustaja voi tehdä sen.
+544|Kenelläkään kansalaisella ei ole tätä numeroa.
+545|Yhtiössä voi toistaiseksi olla enintään 50 henkilöä.
+546|Tämä kutsu ei ole enää voimassa.
+547|Perustaja ei voi erota. Lakkauta yhtiö sen sijaan.
+548|Pormestari
+549|Ei vielä pormestaria
+550|Pormestari puhuu kaupungin puolesta. Täällä asuvat kansalaiset valitsevat hänet joka kuukausi.
+551|Pormestari valitaan, kun täällä asuu kolme kansalaista.
+552|kansalaista asuu täällä
+553|Mitä teet pormestarina?
+554|Merkitse kaupunkisi tietoihisi osallistuaksesi täällä.
+555|Täällä ei vielä asu ketään.
+556|Ilmoitukset tästä kaupungista
+557|Tästä kaupungista ei ole vielä tarjolla mitään.
+558|Vain tässä kaupungissa asuvat kansalaiset voivat tehdä sen.
+559|Olet ehdokaslistalla.
+560|Ehdokkuus peruttu.
+561|Äänesi on kirjattu.
+562|Tämä ehdokas ei ole listalla.
+563|Ilmoitettu palkkiomuutos
+564|Uudet hinnat koskevat tilauksia alkaen
+565|Tänään
+566|Kaupunki, taajama tai kylä
+567|Kirjoita kaupunkisi, taajamasi tai kyläsi. Lisää kunta tai maakunta rajataksesi listaa.
+568|Paikannimet: GeoNames, CC BY 4.0.
+569|Ryhmät
+570|Kokoonnu ammatin, kiinnostuksen kohteen tai paikan ympärille. Julkaise, kommentoi ja tapaa muita jäseniä.
+571|liittymispyyntöä odottaa vastaustasi.
+572|Hae ryhmiä
+573|Aihe
+574|Kaikki aiheet
+575|Vain oma maani
+576|Omat ryhmäni
+577|Koko maailma
+578|suljettu ryhmä
+579|jäsentä
+580|pyydetty
+581|Ei sopivia ryhmiä. Perusta ensimmäinen.
+582|Perusta ryhmä
+583|Ryhmän nimi
+584|Mistä ryhmässä on kyse?
+585|Kenelle se on tarkoitettu?
+586|Suljettu ryhmä: liittymistä pyydetään ja vain jäsenet lukevat julkaisut
+587|Perusta ryhmä
+588|Perustaja
+589|Kirjaudu sisään liittyäksesi
+590|Pyydä liittymistä
+591|Liity ryhmään
+592|Peru pyyntö
+593|Eroa ryhmästä
+594|Kaikki ryhmät
+595|Jaa jotain ryhmän kanssa
+596|Kuva (valinnainen)
+597|Julkaise
+598|Tämä on suljettu ryhmä. Sen julkaisuja lukevat vain jäsenet.
+599|Kirjoita kommentti
+600|Poistetaanko tämä julkaisu?
+601|Poista julkaisu
+602|Mitään ei ole vielä julkaistu. Ole ensimmäinen.
+603|Jäsenet
+604|Omistaja
+605|Muokkaa ryhmää
+606|Poistetaanko tämä ryhmä ja sen julkaisut?
+607|Poista ryhmä
+608|ryhmää, joihin kuulut.
+609|Tapaa ihmisiä, joilla on sama ammatti tai kiinnostus.
+610|Ammatit ja rakentaminen
+611|Maatalous ja puutarhanhoito
+612|Ruoka ja ruoanlaitto
+613|Teknologia
+614|Käsityöt ja tekeminen
+615|Paikallinen elämä
+616|Kulttuuri ja taide
+617|Urheilu ja ulkoilu
+618|Oppiminen ja kielet
+619|Ryhmä luotu. Jaa sen sivu saadaksesi ihmisiä mukaan.
+620|Olet ryhmässä.
+621|Pyyntö lähetetty. Ryhmän omistaja päättää.
+622|Erosit ryhmästä.
+623|Poistettu ryhmästä.
+624|Ryhmä poistettu.
+625|Anna ryhmälle nimi.
+626|Tämänniminen ryhmä on jo olemassa.
+627|Voit ylläpitää enintään viittä ryhmää.
+628|Vain ryhmän omistaja voi tehdä sen.
+629|Liity ensin ryhmään.
+630|Tätä ryhmää ei ole enää olemassa.
+631|Omistaja ei voi erota. Poista ryhmä sen sijaan.
+632|Kirjoita jotain tai lisää kuva.
+633|Raja on kaksikymmentä julkaisua päivässä.
+634|Tätä julkaisua ei ole enää olemassa.
+635|Kirjoita ensin kommentti.
+636|Et voi poistaa tätä julkaisua.
+637|Et voi poistaa tätä kommenttia.
+638|Osta ja myy
+639|Oma maani
+640|Koko talous
+641|Ohje
+642|Osta
+643|Oma yrityssivuni
+644|Maan etusivu
+645|Oma kaupunkini
+646|Valikko
+647|Miten se toimii
+648|Näytä paikat
+649|Kaikki tarjolla oleva: palvelut, työ paikan päällä, kauppojen tavarat, käytetyt tavarat ja paikallinen ruoka. Suodata maan, kaupungin, markkinan tai luokan mukaan.
+650|Tarjoa palvelua, työtä jonka osaat, tuotetta tai jotain, mitä et enää tarvitse. Sinä asetat hinnan; ostajat maksavat sulkutilille.
+651|Muokkaa, keskeytä tai poista tarjoamasi ja vaihda sen kuvat.
+652|Mitä ostit ja mitä myit. Merkitse toimitetuksi, vahvista, vapauta vaihe, peru, hyvitä tai avaa riita täällä.
+653|Saldosi ja jokainen tuleva ja lähtevä maksu. Pilotissa lunastat täältä ilmaista testi-USDC:tä.
+654|Yksityiset keskustelut. Uusi yhteyshenkilö kysyy ensin; sinä hyväksyt tai hylkäät.
+655|Julkinen sivu kaupallesi, verstaallesi tai palvelullesi ilmoituksinesi.
+656|Työskentele muiden kanssa yhden nimen alla. Kutsu ihmisiä; jokainen saa yhä maksun omista ilmoituksistaan.
+657|Maasi viisi markkinaa, sen valtionkassa, kuvernööri ja uusimmat ilmoitukset.
+658|Valitse kuvernööri joka kuukausi, asetu ehdokkaaksi ja katso kuvernöörin asettamat verot.
+659|Kansalaisten ilmoitukset, työtarjoukset ja tapahtumat virallisen lehden rinnalla.
+660|Kaupunkisi tai kyläsi ihmiset ja ilmoitukset sekä sen valittu pormestari.
+661|Ostajan ja myyjän väliset riidat ratkaisee kolme arvalla valittua kansalaista. Sinut voidaan kutsua tehtävään.
+662|Tuontitulli, jonka kukin maa perii ulkomailta ostetuista tavaroista, ja maiden välinen kauppa.
+663|Parhaan maineen kansalaiset, suurimmat osallistujat ja maiden vertailu.
+664|Kutsulinkkisi ja kuukausibonus, joka jaetaan todellista kauppaa tuoville kansalaisille.
+665|Kotisi: henkilöllisyys, maine, ansaitsemasi leimat ja ovet jokaiseen instituutioon.
+666|Kuva, paikka, ammatti, pätevyydet, ansioluettelo, somelinkit ja salasana.
+667|Miten muut kansalaiset näkevät sinut.
+668|Kartta: maanosat, maat ja kaupungit. Astu mihin tahansa avoimeen maahan ja katsele ympärillesi.
+669|Kaikki maat kansalaisineen, tuotantoineen ja veroprosentteineen.
+670|Todiste siitä, että jokainen rahayksikkö on kirjattu, ja jokainen ilmoitettu palkkiomuutos.
+671|Kaikki Econarcassa ja mihin mikin osa on tarkoitettu.
+672|Mikä Econarca on, ensimmäiset kymmenen minuuttiasi ja miten ostos toimii.
+673|Lyhyt kierros valikossa. Se vie puoli minuuttia.
+674|Kirjoita meille, kun jokin on epäselvää tai ei toimi.
+675|Miten Econarca toimii
+676|Econarca on kansakunta ihmisiä, jotka käyvät keskenään kauppaa todellisilla asioilla: palveluilla, paikan päällä tehtävällä työllä, kauppojen tavaroilla, käytetyillä tavaroilla ja paikallisella ruoalla.
+677|Olet maasi kansalainen. Kansalaiset valitsevat kuvernöörin, maksavat pientä veroa myynneistään ja ratkaisevat riidat omassa tuomioistuimessaan.
+678|Pilotin aikana kaikki raha on testi-USDC:tä. Mikään täällä ei vielä maksa eikä tuota oikeaa rahaa.
+679|Ensimmäiset kymmenen minuuttiasi
+680|Hanki passi
+681|Rekisteröidy, valitse maasi ja kaupunkisi, taajamasi tai kyläsi.
+682|Avaa Lompakko ja ota ilmainen testiraha, jotta voit kokeilla ostamista.
+683|Kerro, mitä teet
+684|Lisää ammattisi, taitosi, kuva ja pätevyytesi tai lataa ansioluettelosi.
+685|Tarjoa jotain
+686|Avaa Myy ja julkaise palvelu, työ, tuote tai tavara kuvineen ja hintoineen.
+687|Osta jotain
+688|Löydä se kohdasta Osta ja maksa. Rahat odottavat sulkutilillä, kunnes saat sen, mistä maksoit.
+689|Osallistu
+690|Äänestä kuvernööriä, liity ryhmään, lue sanomalehteä.
+691|Miten ostos toimii
+692|Maksat. Rahat lähtevät lompakostasi ja odottavat sulkutilillä. Myyjä ei voi vielä koskea niihin.
+693|Myyjä toimittaa ja merkitsee tilauksen toimitetuksi, paketeissa seurantanumeron kanssa.
+694|Vahvistat, ja myyjä saa maksun. Jos et tee mitään 7 päivään, tilaus vapautuu itsestään.
+695|Jos jokin on vialla, avaa riita. Myyjä voi hyvittää sinulle, tai kolmen kansalaisen valamiehistö ratkaisee.
+696|Minne rahat menevät
+697|Ostaja maksaa ilmoitetun hinnan. Myyjä saa sen alustan palkkiolla ja maan verolla vähennettynä; molemmat näkyvät jokaisessa ilmoituksessa ennen ostoa.
+698|Vero menee myyjän maan valtionkassaan. Prosentit ovat julkisia, ja kuvernööri voi muuttaa niitä vain kiinteissä rajoissa.
+699|Mitä mikin valikko tekee
+700|Kysyttävää? Kirjoita osoitteeseen
+701|Tervetuloa Econarcaan
+702|Kaikki, mitä kansalaiset tarjoavat, lähelläsi tai missä tahansa.
+703|Tarjoa työtäsi, tuotteitasi tai tavaroita, joita et enää tarvitse.
+704|Seuraa ostamaasi ja myymääsi. Vahvista tai avaa riita.
+705|Henkilöllisyytesi ja ovet maasi instituutioihin.
+706|Tämä on saldosi. Avaa lompakko napauttamalla.
+707|Jokainen Econarcan osa ja rivi siitä, mihin se on tarkoitettu. Myös opas on täällä.
+708|Seuraava
+709|Ohita
+710|Valmis
+711|Mikä tämä sivu on?
+712|Yritykset
+713|Yritykset ja ammattilaiset
+714|Kaupat, verstaat, tilat ja ammattilaiset maan, kaupungin ja ammatin mukaan.
+715|Ammattilaiset
+716|Ala
+717|Kaikki alat
+718|Ammatti
+719|Kaikki ammatit
+720|Nimi tai palvelu
+721|tarjoaa
+722|Kukaan ei vielä vastaa hakua. Muuta suodattimia.
+723|Mikään yritys ei vastaa hakua. Muuta suodattimia tai perusta omasi.
+724|Ammatti tai toimiala
+725|Valitse lähin
+726|Palvelut tai tuotteet pilkuin eroteltuina (valinnainen)
+727|Kun valitset ammatin, sivusi näkyy yrityshakemistossa sen ammatin ja kaupunkisi alla.
+728|Rakentaminen ja remontointi
+729|Rakennusurakoitsija
+730|Muurari
+731|Kirvesmies ja puuseppä
+732|Kattoasentaja
+733|Laatoittaja
+734|Rappari ja kipsilevyasentaja
+735|Maalari
+736|Lattia-asentaja
+737|Ikkuna- ja oviasentaja
+738|Eristys- ja julkisivuasentaja
+739|Betoni ja perustukset
+740|Telineasentaja
+741|Purku ja kaivuu
+742|Kiveys ja maisemointi
+743|Arkkitehti
+744|Rakennesuunnittelija
+745|Maanmittari
+746|Työmaapäällikkö
+747|Sisustussuunnittelija
+748|Asennukset ja kodin korjaukset
+749|Putkimies
+750|Sähköasentaja
+751|Lämpöasentaja
+752|Kaasuasentaja
+753|Ilmastointi ja ilmanvaihto
+754|Aurinkopaneeliasentaja
+755|Lukkoseppä
+756|Kodinkoneiden korjaus
+757|Talonmies ja yleiskorjaaja
+758|Nuohooja
+759|Tuholaistorjunta
+760|Hälytin- ja kamera-asentaja
+761|Kaivonporaus ja vesijärjestelmät
+762|Hissiasentaja
+763|Siivous, puutarha ja kotitalous
+764|Kotisiivous
+765|Toimisto- ja liiketilasiivous
+766|Ikkunanpesu
+767|Mattojen ja verhoilun puhdistus
+768|Pyykki ja silitys
+769|Puutarhuri
+770|Arboristi
+771|Taloudenhoitaja
+772|Muutot
+773|Jätteiden ja rakennusjätteen poisvienti
+774|Lumenluonti
+775|Ajoneuvot ja kuljetus
+776|Automekaanikko
+777|Autosähköasentaja
+778|Korikorjaamo ja automaalaamo
+779|Rengashuolto
+780|Autopesu ja viimeistely
+781|Katsastus
+782|Moottoripyöräkorjaamo
+783|Polkupyöräkorjaamo
+784|Taksi ja yksityiskuljettaja
+785|Lähetti ja kotiinkuljetus
+786|Rahti- ja kuorma-autokuljetus
+787|Linja-autonkuljettaja
+788|Hinaus ja tiepalvelu
+789|Ajo-opettaja
+790|Auto- ja pakettiautovuokraus
+791|Maatalouskoneiden korjaus
+792|Veneiden korjaus ja huolto
+793|Maatalous, metsätalous ja kalastus
+794|Viljanviljelijä
+795|Vihannesviljelijä
+796|Hedelmänviljelijä
+797|Karjankasvattaja
+798|Maidontuottaja
+799|Siipikarja ja munat
+800|Mehiläistarhaaja
+801|Viininviljelijä
+802|Paimen
+803|Kalastaja ja kalankasvattaja
+804|Metsuri
+805|Taimitarha
+806|Maatalousurakoitsija
+807|Sienenviljelijä
+808|Yrtti- ja kukkaviljelijä
+809|Agronomi
+810|Konditoria ja kakut
+811|Lihakauppias
+812|Juustontekijä
+813|Ravintola
+814|Kahvila
+815|Pikaruoka ja noutoruoka
+816|Pitopalvelu
+817|Kokki
+818|Baarimikko ja barista
+819|Tarjoilija
+820|Säilykkeet ja kotiruoka
+821|Panimo, viinitila tai tislaamo
+822|Ruokakauppa
+823|Torikoju
+824|Mylläri
+825|Jäätelö ja makeiset
+826|Kaupat ja tavarat
+827|Vaatteet ja kengät
+828|Elektroniikka ja puhelimet
+829|Tietokoneet ja tarvikkeet
+830|Koti- ja puutarhatavarat
+831|Rakennustarvikkeet
+832|Työkalut ja rautakauppa
+833|Kirjat ja paperitavarat
+834|Lelut ja lastentarvikkeet
+835|Urheiluvälineet
+836|Kosmetiikka ja hajusteet
+837|Korut ja kellot
+838|Kukat ja kasvit
+839|Lemmikkitarvikkeet
+840|Apteekki ja terveystuotteet
+841|Antiikki ja keräilyesineet
+842|Auton varaosat
+843|Kirpputori
+844|Lahjat ja matkamuistot
+845|Soittimet
+846|Verkkokauppa
+847|Käsityö ja valmistus
+848|Räätäli ja ompelija
+849|Suutari
+850|Huonekalupuuseppä
+851|Seppä ja metallityöntekijä
+852|Hitsaaja
+853|Keraamikko
+854|Lasinpuhaltaja
+855|Kultaseppä
+856|Nahkatyöntekijä
+857|Verhoilija
+858|Painotalo
+859|Kivenhakkaaja
+860|Neulonta ja tekstiilit
+861|Kynttilöiden ja saippuoiden valmistaja
+862|Lelujen valmistaja
+863|Koneistaja ja CNC-operaattori
+864|3D-tulostus
+865|Pakkausten valmistaja
+866|Tehdastyöntekijä
+867|Kelloseppä
+868|Puhelinten ja elektroniikan korjaus
+869|Teknologia ja ohjelmistot
+870|Ohjelmistokehittäjä
+871|Verkkokehittäjä
+872|Mobiilisovelluskehittäjä
+873|Pelikehittäjä
+874|Data-analyytikko
+875|Tekoäly- ja koneoppimisinsinööri
+876|Järjestelmänvalvoja
+877|Kyberturvallisuusasiantuntija
+878|IT-tuki ja tietokoneiden korjaus
+879|Verkkoasentaja
+880|Tietokannan ylläpitäjä
+881|Ohjelmistotestaaja
+882|UX- ja UI-suunnittelija
+883|Elektroniikka- ja sulautettujen järjestelmien insinööri
+884|Robotiikkainsinööri
+885|Pilvi- ja hostingpalvelut
+886|Muotoilu, media ja taide
+887|Graafinen suunnittelija
+888|Kuvittaja
+889|Valokuvaaja
+890|Videokuvaaja ja videoeditoija
+891|Animaattori ja 3D-taiteilija
+892|Muusikko
+893|Laulaja
+894|DJ ja ääniteknikko
+895|Näyttelijä ja esiintyjä
+896|Taidemaalari ja kuvanveistäjä
+897|Kirjoittaja ja mainostekstittäjä
+898|Toimittaja
+899|Kääntäjä ja tulkki
+900|Ääninäyttelijä
+901|Muotisuunnittelija
+902|Tatuoija
+903|Kustannustoimittaja ja oikolukija
+904|Markkinointi ja myynti
+905|Digitaalinen markkinointi
+906|Sosiaalisen median vastaava
+907|Hakukoneoptimoinnin asiantuntija
+908|Mainonta
+909|Viestintä ja PR
+910|Myyntiedustaja
+911|Markkinatutkimus
+912|Tapahtumajärjestäjä
+913|Brändikonsultti
+914|Puhelinpalvelu ja asiakastuki
+915|Liiketoiminta, talous ja juridiikka
+916|Kirjanpitäjä
+917|Kirjanpitoavustaja
+918|Veroneuvoja
+919|Tilintarkastaja
+920|Asianajaja
+921|Notaari
+922|Talousneuvoja
+923|Vakuutusasiamies
+924|Liikkeenjohdon konsultti
+925|Rekrytointi ja henkilöstöhallinto
+926|Projektipäällikkö
+927|Virtuaaliassistentti
+928|Sihteeri ja toimistohallinto
+929|Kiinteistönvälittäjä
+930|Isännöitsijä
+931|Tulliasiamies
+932|Laina- ja asuntolainanvälittäjä
+933|Yrityksen perustaja tai johtaja
+934|Koulutus ja opetus
+935|Opettaja
+936|Yksityisopettaja
+937|Kieltenopettaja
+938|Musiikinopettaja
+939|Lastentarhanopettaja
+940|Yliopisto-opettaja
+941|Ammatillinen kouluttaja
+942|Urheiluvalmentaja
+943|Tanssinopettaja
+944|Kokeisiin valmentaminen
+945|Erityisopettaja
+946|Kirjastonhoitaja
+947|Verkkokurssien tekijä
+948|Terveys ja hoiva
+949|Lääkäri
+950|Hammaslääkäri
+951|Sairaanhoitaja
+952|Farmaseutti
+953|Fysioterapeutti
+954|Psykologi ja terapeutti
+955|Optikko
+956|Ravitsemusterapeutti
+957|Kätilö
+958|Vanhustenhoito
+959|Lastenvahti ja lastenhoitaja
+960|Hieroja
+961|Eläinlääkäri
+962|Hammasteknikko
+963|Ensihoitaja
+964|Puheterapeutti
+965|Bioanalyytikko
+966|Kauneus ja hyvinvointi
+967|Kampaaja
+968|Parturi
+969|Kosmetologi
+970|Manikyyri ja pedikyyri
+971|Maskeeraaja
+972|Kylpylä ja sauna
+973|Personal trainer
+974|Jooga- ja pilatesohjaaja
+975|Matkailu, majoitus ja tapahtumat
+976|Hotelli tai majatalo
+977|Maaseutumatkailu
+978|Matkaopas
+979|Matkatoimisto
+980|Tapahtumasuunnittelija
+981|Hääpalvelut
+982|Lasten viihdyttäjä
+983|Tilavuokraus
+984|Leirintäalue
+985|Vuori- ja hiihto-opas
+986|Vastaanottovirkailija
+987|Energia, teollisuus ja ympäristö
+988|Sähköinsinööri
+989|Koneinsinööri
+990|Kemian insinööri
+991|Rakennusinsinööri
+992|Teollisuusteknikko
+993|Kaivostoiminta ja louhinta
+994|Öljy ja kaasu
+995|Uusiutuva energia
+996|Vesi ja viemäröinti
+997|Kierrätys ja jätehuolto
+998|Ympäristökonsultti
+999|Laborantti
+1000|Laaduntarkastaja
+1001|Työsuojeluvaltuutettu
+1002|Logistiikka ja kauppa
+1003|Varastotyöntekijä
+1004|Huolitsija
+1005|Tukkukauppias
+1006|Pakkaaja
+1007|Ajojärjestelijä
+1008|Postipalvelut
+1009|Merenkulku- ja satamapalvelut
+1010|Ilmailupalvelut
+1011|Rautatiepalvelut
+1012|Trukinkuljettaja
+1013|Julkinen palvelu ja yhteisö
+1014|Virkamies
+1015|Sosiaalityöntekijä
+1016|Vartija
+1017|Palomies ja pelastaja
+1018|Poliisi
+1019|Puolustusvoimat
+1020|Pappi
+1021|Hyväntekeväisyys- ja järjestötyöntekijä
+1022|Hautauspalvelut
+1023|Yhteisön järjestäjä
+1024|Eläimet ja lemmikit
+1025|Koirankouluttaja
+1026|Lemmikkien trimmaaja
+1027|Lemmikkien hoitaja ja koiranulkoiluttaja
+1028|Eläinkasvattaja
+1029|Ratsastuskoulu ja talli
+1030|Kengittäjä
+1031|Tiede ja tutkimus
+1032|Tutkija
+1033|Biologi
+1034|Kemisti
+1035|Fyysikko
+1036|Matemaatikko ja tilastotieteilijä
+1037|Geologi
+1038|Ekonomisti
+1039|Historioitsija ja arkeologi
+1040|Meteorologi
+1041|Opiskelija
+1042|Eläkeläinen
+1043|Kotiäiti tai -isä
+1044|Työnhakija
+1045|Sekatyöntekijä
+1046|Kausityöntekijä
+1047|Freelancer
+1048|Muu ammatti
+1049|Näytä yrityssivuni Googlessa ja muissa hakukoneissa
+1050|Näytä profiilini Googlessa ja muissa hakukoneissa
+1051|Näytä ilmoitukseni Googlessa ja muissa hakukoneissa
+1052|Sinä päätät. Voit kytkeä minkä tahansa pois milloin vain; hakukoneet poistavat sivun seuraavalla käynnillään.
+1053|Lähetetään…
+1054|Ladataan
+1055|Kuva on yli 20 Mt. Valitse pienempi.
+1056|Lähetys epäonnistui. Tarkista yhteys ja yritä uudelleen.
+1057|mikä tämä instituutio on
+1058|Mihin se on tarkoitettu
+1059|Kuka sitä johtaa
+1060|Mitä voit tehdä täällä
+1061|Rahat
+1062|Kansakuntasi koti: sen markkinat, instituutiot ja ihmiset.
+1063|Kansalaiset. He valitsevat kuvernöörin joka kuukausi; kukaan ei omista maata.
+1064|Selaa viittä markkinaa, avaa instituutiot, tapaa yrityksiä ja ryhmiä, lue sanomalehteä.
+1065|Pieni vero jokaisesta myynnistä menee maan valtionkassaan. Kansalaiset päättävät, miten se käytetään.
+1066|Missä maata hallitaan: vaalit, verot ja virallinen lehti.
+1067|Kuvernööri, jonka kansalaiset valitsevat kuukaudeksi, kullakin yksi ääni.
+1068|Äänestä, asetu ehdokkaaksi, ehdota toista kansalaista ja lue jokainen päätös virallisesta lehdestä.
+1069|Kuvernööri asettaa myynnin veron (palvelut 1–5 %, tavarat 0,5–2 %) ja tuontitullin (0–5 %). Rahat menevät valtionkassaan, eivät koskaan kuvernöörille.
+1070|Maan julkiset rahat: jokainen kerätty ja jokainen käytetty yksikkö avoimesti.
+1071|Kuvernööri ehdottaa jokaista maksua; kansalaiset hyväksyvät tai hylkäävät sen äänestämällä.
+1072|Katso, mistä rahat tulivat, äänestä menoehdotuksista ja tarkista jokainen maksu.
+1073|Vain viisi käyttötarkoitusta on sallittu: avustukset tulokkaille, paikallisten myyjien markkinointi, koulutus, kilpailujen palkinnot ja yleiset työt. Kuvernöörille ei voi maksaa siitä.
+1074|Missä ostajan ja myyjän välinen erimielisyys ratkaistaan.
+1075|Kolme arvalla valittua kansalaista jokaiseen asiaan. Ei ylläpitäjä, ei kuvernööri.
+1076|Jos sinut kutsutaan, lue molemmat puolet ja äänestä. Jos olet riidassa, esitä asiasi tilauksessa.
+1077|Riidanalainen maksu pysyy sulkutilillä, kunnes valamiehistö päättää, kuka sen saa. Valamiehille ei vielä makseta.
+1078|Maiden välinen raja: mitä kukin maa perii ulkomailta ostetuista tavaroista.
+1079|Kunkin maan kuvernööri asettaa sen tuontitullin 0–5 %.
+1080|Vertaile tulleja ja katso, kuinka paljon kukin maa myy muille ja ostaa muilta.
+1081|Tullin maksaa ostaja hinnan päälle, ja se menee ostajan maan valtionkassaan. Palvelut ylittävät rajat vapaasti.
+1082|Maan ilmoitustaulu: ilmoitukset, työtarjoukset, halutaan-ilmoitukset ja tapahtumat.
+1083|Kuka tahansa kansalainen voi julkaista, enintään kolme ilmoitusta päivässä. Vieressä oleva virallinen lehti on virallinen asiakirja.
+1084|Jätä ilmoitus, vastaa ilmoitukseen viestillä ja seuraa, mitä hallitus päätti.
+1085|Julkaiseminen on ilmaista.
+1086|Koko talouden julkiset luvut, samat kaikille.
+1087|Kukaan ei muokkaa niitä: ne lasketaan pääkirjasta ja tilauksista.
+1088|Katso, kuinka paljon tuotetaan ja vaihdetaan, missä ja miten maat vertautuvat.
+1089|Jokainen näytetty summa on pilotin aikana testi-USDC:tä.
+1090|Kaupunkisi, taajamasi tai kyläsi: sen ihmiset, yritykset ja ilmoitukset.
+1091|Pormestari valitaan joka kuukausi, kun täällä asuu kolme kansalaista.
+1092|Löydä paikallisia yrityksiä ja naapureita, asetu pormestariehdokkaaksi, äänestä.
+1093|Kaupungilla ei vielä ole omaa budjettia; julkisia rahoja hoitaa maan valtionkassa.
+1094|Todiste siitä, että rahat täsmäävät.
+1095|Itse pääkirja: jokainen maksu kirjataan kahdesti, ja summien on täsmättävä.
+1096|Tarkista, että liikkeeseen lasketut rahat vastaavat hallussa olevia rahoja, ja katso jokainen ilmoitettu palkkiomuutos.
+1097|Alustan palkkio (1,5–5 % markkinasta riippuen) kattaa palvelimet, kehityksen ja tuen; 49 % voitosta jaetaan kansalaisille panosbonuksen kautta.
+1098|Jokainen maa käyttää valtionkassaansa vain julkisella äänestyksellä: kuvernööri ehdottaa maksua, ja kansalaiset hyväksyvät tai hylkäävät sen.
+1099|Maan julkiset rahat: mistä ne tulivat ja menot, joista kansalaiset äänestävät.
+1100|Odottaa äänestystä
+1101|Tulot lähteittäin
+1102|Vero:
+1103|Kerätty yhteensä
+1104|Maksettu
+1105|Menoehdotukset
+1106|Ehdotus hyväksytään, jos kyllä-ääniä on enemmän kuin ei-ääniä ja äänestäjiä on vähintään kolme. Silloin maksu tehdään automaattisesti.
+1107|saaja:
+1108|Äänestys sulkeutuu
+1109|Kyllä
+1110|Ei
+1111|Peru ehdotus
+1112|Ei vielä ehdotuksia.
+1113|Ehdota maksua
+1114|Käyttötarkoitus
+1115|Summa (USDC)
+1116|Saaja (kansalaisnumero)
+1117|Miksi tämä maksu?
+1118|Yksi maksu voi olla enintään 30 % valtionkassasta.
+1119|Kuvernööri ei voi olla saaja.
+1120|Ratkaistut ehdotukset
+1121|Maksuja ei ole vielä tehty.
+1122|Viimeisimmät tapahtumat
+1123|Mikään ei ole vielä liikkunut.
+1124|Avustukset tulokkaille
+1125|Paikallisten myyjien markkinointi
+1126|Koulutus
+1127|Kilpailujen palkinnot
+1128|Yleiset työt
+1129|hylätty
+1130|rauennut
+1131|peruttu
+1132|Vain kuvernööri voi ehdottaa maksua.
+1133|Valitse käyttötarkoitus.
+1134|Saajan on oltava tämän maan kansalainen.
+1135|Selitä maksu parilla lauseella.
+1136|Anna summa, jonka valtionkassa pystyy kattamaan.
+1137|Avoinna voi olla enintään kolme ehdotusta kerrallaan.
+1138|Tämä ehdotus on suljettu.
+1139|Saaja ei voi äänestää tästä maksusta.
+1140|Ehdotus julkaistu. Kansalaiset voivat äänestää kolmen päivän ajan.
+1141|Ehdotus peruttu.
+1142|Julkisen sivuni osoite
+1143|Yrityssivuni osoite
+1144|Kirjaimia, numeroita ja yhdysmerkkejä. Tämä on linkki, jonka jaat.
+1145|Jaettava linkki
+1146|Lisää tuote tai palvelu
+1147|Käytä osoitteessa 3–30 kirjainta, numeroa tai yhdysmerkkiä.
+1148|Tämä osoite on jo käytössä. Valitse toinen.
+1149|Käytä yrityksesi osoitteessa 3–40 kirjainta, numeroa tai yhdysmerkkiä.
+1150|Keski-Amerikka ja Karibia
+1151|Olen käytettävissä töihin
+1152|Mitä työtä, milloin ja missä
+1153|Laatoitus ja maalaus, viikonloppuisin, enintään 30 km Tampereelta
+1154|Et tarvitse yrityssivua. Työntekijöitä etsivät kansalaiset näkevät sinut kohdassa Yritykset, Ammattilaiset, Käytettävissä töihin.
+1155|Näytä ansioluetteloni julkisella sivullani
+1156|Näytä profiilini ja ansioluetteloni Googlessa ja muissa hakukoneissa
+1157|Ansioluetteloni
+1158|Työkokemus, koulutus ja kielet. Lisää ne käsin tai lue ne ansioluettelotiedostostasi kohdassa Passin tiedot.
+1159|Työkokemus
+1160|Koulutus
+1161|Kielet
+1162|Lisää työkokemus
+1163|Lisää koulutus
+1164|Lisää kieli
+1165|Taso
+1166|äidinkieli, sujuva, B2
+1167|Tehtävänimike
+1168|Kurssi tai tutkinto
+1169|Työnantaja
+1170|Koulu tai yliopisto
+1171|Kaupunki ja maa
+1172|Vuodesta
+1173|Vuoteen
+1174|tyhjä = tähän asti
+1175|Mitä teit
+1176|Mitä opiskelit
+1177|Lisää ansioluetteloon
+1178|nyt
+1179|Käytettävissä töihin
+1180|Vain sinä näet ansioluettelosi täällä. Kytke se päälle kohdassa Omat tiedot näyttääksesi sen kaikille.
+1181|Emme löytäneet tästä tiedostosta päivättyjä työ- tai koulutusrivejä. Voit lisätä ne käsin kohdassa Ansioluetteloni.
+1182|Kirjoita ainakin otsikko.
+1183|Ansioluettelossasi on jo 60 riviä. Poista ensin yksi.
+1184|Lisätty ansioluetteloosi.
+1185|Ansioluettelon rivi tallennettu.
+1186|Poistettu ansioluettelostasi.
+1187|Valtionkassassa
+1188|Jokainen valmis tilaus maksaa maalle pienen veron, ja ulkomaiset ostajat maksavat tuontitullia. Rahat odottavat täällä, kunnes kansalaiset päättävät, miten ne käytetään.
+1189|Mistä ne tulevat
+1190|Maksettu kansalaisten päätöksellä
+1191|Miten rahat käytetään
+1192|Kukaan ei käytä valtionkassaa yksin. Jokainen kierros kulkee viiden vaiheen läpi, kullakin määräaika, ja jokainen vaihe on julkinen.
+1193|Nyt, asti
+1194|Kierros
+1195|Lue alla olevat ehdotukset ja tue haluamiasi. Kun ehdotuspäivät päättyvät, viisi eniten tukea saanutta etenevät.
+1196|Tämän kierroksen budjetti
+1197|puolet valtionkassasta
+1198|Kuvernööri ja neuvosto päättävät, kuinka paljon kierroksen budjetista kukin viidestä saa. Summat menevät kansalaisten äänestettäviksi, kun kuvernööri ja neuvoston enemmistö ovat allekirjoittaneet. Jos he eivät päätä ajoissa, summat asetetaan kunkin ehdotuksen saaman tuen suhteessa.
+1199|Asetettu tähän mennessä
+1200|haettu
+1201|Tallenna ja allekirjoita summat
+1202|Allekirjoita jako
+1203|Allekirjoittanut
+1204|/
+1205|Näin kuvernööri ja neuvosto ehdottavat rahojen jakamista. Äänestä kyllä maksaaksesi, ei pitääksesi rahat valtionkassassa. Vähintään 51 % painotetuista äänistä ratkaisee; vähintään viiden kansalaisen on äänestettävä.
+1206|Kuvernööri ei päättänyt ajoissa, joten summat asetettiin tuen suhteessa.
+1207|Yhteensä
+1208|äänestäjää
+1209|Kyllä, maksa
+1210|Ei, pidä rahat
+1211|Voit muuttaa sitä äänestyksen sulkeutumiseen asti.
+1212|Äänelläsi on painoa
+1213|Se kasvaa maineesi mukana, enintään kolminkertaiseksi.
+1214|Ehdotukset
+1215|Viisi finalistia
+1216|Rahat menevät
+1217|tuki
+1218|Peru
+1219|Tuettu
+1220|Tällä kierroksella ei vielä ole ehdotuksia. Kuka tahansa Asukas-arvon kansalainen voi tehdä ensimmäisen.
+1221|Ehdota, miten rahat käytetään
+1222|Mihin rahat ovat?
+1223|Mitä rahoilla maksetaan ja mitä kansalaiset saavat?
+1224|Kuka saa rahat?
+1225|Tämän maan yritys
+1226|Kansalainen
+1227|Haettu summa (USDC)
+1228|Enintään kierroksen budjetti
+1229|Yksi ehdotus kansalaista ja kierrosta kohden. Kuvernööri ja neuvosto eivät voi saada rahaa.
+1230|Julkaise ehdotus
+1231|Ehdottaaksesi tarvitset Asukas-arvon (20 mainepistettä) ja 14 päivää kansalaisena. Siihen asti voit tukea ehdotuksia.
+1232|Kuvernööri ja neuvosto
+1233|Valittu kuvernööri nimittää enintään neljä neuvonantajaa. Yhdessä he asettavat summat vaiheessa 3; kukaan heistä ei saa ottaa vastaan rahaa kierrokselta eikä äänestää siitä.
+1234|katso profiili
+1235|Ei vielä kuvernööriä: summat asetetaan tuen suhteessa.
+1236|neuvonantaja
+1237|Neuvonantajia ei ole nimitetty.
+1238|Nimitä neuvonantaja
+1239|Valetilejä vastaan
+1240|Jokainen ääni lasketaan kansalaisen maineen mukaan, 1–3-kertaisena. Uusi tili, jolla ei ole valmista tilausta, ääntä eikä valamiestehtävää, lasketaan nollana.
+1241|Tilit lasketaan 14. päivästään alkaen.
+1242|Useat samasta verkosta rekisteröidyt tilit lasketaan yhdessä kerran.
+1243|Rahojen mahdollinen saaja ei voi tukea niitä eikä äänestää niiden puolesta, eivätkä hänen verkkonsa tilit.
+1244|Kuvernööri ja neuvosto eivät voi saada rahaa kierroksilta, joista he päättävät.
+1245|Jokainen maksu on julkinen merkintä pääkirjassa saajan nimen kera.
+1246|Mitä kukin käyttötarkoitus tarkoittaa
+1247|Minne rahat menivät
+1248|Aiemmat kierrokset
+1249|Valtionkassan tilin viimeisimmät tapahtumat
+1250|Uusi uuni kylän leipomoon
+1251|Kansalaisnumero tai julkinen osoite, esimerkiksi EA00000012
+1252|Kansalaisnumero tai julkinen osoite
+1253|Avustukset yrityksille
+1254|Rahaa kansalaisen yrityksen perustamiseen tai kasvattamiseen: työkalut, varasto, verstas, verkkosivusto.
+1255|Apu tulokkaille
+1256|Ensimmäinen sysäys juuri saapuneille kansalaisille: heidän ensimmäiset työkalunsa tai ensimmäinen ilmoituksensa.
+1257|Kaikkien hyväksi tehty työ kaupungissa tai kylässä, maksetaan sen tekevälle kansalaiselle: siivous, korjaukset, istutukset.
+1258|Koulutus ja kurssit
+1259|Kurssi, oppitunti tai todistus kansalaisille, jotka haluavat oppia ammatin.
+1260|Mainontaa, joka tuo ostajia maan myyjille.
+1261|Kilpailut ja palkinnot
+1262|Kilpailu palkintoineen: paras kauppa, paras kuva, kuukauden paras arvio.
+1263|Yhteisö ja kulttuuri
+1264|Tapahtumat, ryhmät, paikallislehdet ja muu, mikä tuo kansalaisia yhteen.
+1265|Kuka tahansa kansalainen ehdottaa, miten rahat käytetään ja kuka ne saa. Kansalaiset tukevat ehdotuksia, joista pitävät.
+1266|Viisi finalistia
+1267|Viisi eniten tukea saanutta ehdotusta etenevät.
+1268|Summat
+1269|Kuvernööri ja neuvosto asettavat, kuinka paljon kukin viidestä saa.
+1270|Kansalaisten äänestys
+1271|Jokainen kansalainen äänestää jaosta. Vähintään 51 % painotetuista äänistä ratkaisee.
+1272|Maksu
+1273|Rahat siirtyvät valtionkassasta jokaiselle nimetylle henkilölle julkisessa pääkirjassa.
+1274|Vain kuvernööri nimittää neuvoston.
+1275|Kuvernööri johtaa jo neuvostoa.
+1276|Neuvostossa on enintään neljä neuvonantajaa.
+1277|Neuvonantajan on oltava tämän maan kansalainen, jolla on mainetta.
+1278|Neuvonantaja ei voi olla rekisteröity kuvernöörin omasta verkosta.
+1279|Vain kuvernööri tai neuvonantaja voi tehdä tämän.
+1280|Ehdotukset on suljettu tältä kierrokselta. Seuraava kierros avautuu äänestyksen jälkeen.
+1281|Ehdottaaksesi tarvitset Asukas-arvon (20 mainepistettä) ja 14 päivää kansalaisena.
+1282|Valitse, mihin rahat ovat.
+1283|Anna ehdotukselle otsikko ja kerro muutamalla lauseella, mitä rahoilla maksetaan ja mitä kansalaiset saavat.
+1284|Sinulla on jo ehdotus tällä kierroksella.
+1285|Tätä yrityssivua ei ole olemassa.
+1286|Rahojen on mentävä tämän maan kansalaiselle tai yritykselle.
+1287|Kuvernööri ja neuvosto eivät voi saada rahaa kierrokselta, josta he päättävät.
+1288|Tuki on suljettu tältä ehdotukselta.
+1289|Et voi tukea ehdotusta, joka maksaa sinulle tai omalle verkollesi.
+1290|Vain laatija voi perua, ja vain kun ehdotukset ovat avoinna.
+1291|Summat asetetaan vain kierroksen vaiheessa 3.
+1292|Vain kuvernööri asettaa summat.
+1293|Anna summa vähintään yhdelle ehdotukselle.
+1294|Allekirjoitettavaa jakoa ei vielä ole.
+1295|Vain neuvoston jäsenet allekirjoittavat jaon.
+1296|Äänestettävää jakoa ei nyt ole.
+1297|Kuvernööri ja neuvosto asettavat summat; äänestys kuuluu muille kansalaisille.
+1298|Saisit rahaa tästä jaosta, joten et äänestä siitä.
+1299|Vain tämän maan kansalaiset osallistuvat.
+1300|Tämä tili ei osallistu.
+1301|Äänesi lasketaan 14. kansalaispäivästäsi alkaen.
+1302|Äänesi lasketaan, kun sinulla on mainetta: valmis tilaus, ääni tai valamiestehtävä.
+1303|Ehdotus julkaistu. Kansalaiset voivat tukea sitä ehdotuspäivien loppuun asti.
+1304|Tuki peruttu.
+1305|Summat tallennettu ja allekirjoitettu. Ne menevät kansalaisten äänestettäviksi, kun neuvoston enemmistö on allekirjoittanut.
+1306|Allekirjoitit jaon.
+1307|Äänesi on kirjattu. Voit muuttaa sitä äänestyksen sulkeutumiseen asti.
+1308|Neuvonantaja nimitetty.
+1309|Poistettu neuvostosta.
+1310|Kansalaiset. Kuka tahansa ehdottaa käyttöä, viisi eniten tuettua etenevät, kuvernööri ja hänen neuvostonsa asettavat summat, ja kaikki kansalaiset äänestävät jaosta.
+1311|Ehdota käyttöä (avustus yritykselle, yleiset työt, koulutus ja muuta), tue ehdotuksia, äänestä jaosta ja tarkista jokainen maksu.
+1312|Seitsemän käyttötarkoitusta yritysavustuksista yhteisöön ja kulttuuriin. Kuvernööri ja neuvosto eivät voi saada rahaa, ja äänet painotetaan maineella, joten valetilit eivät merkitse mitään.
+1313|Maan julkiset rahat: mistä ne tulevat, miten kansalaiset päättävät käyttää ne ja minne ne menivät.
+1314|Mikä tarvitsee sinua tänään, rahasi ja maasi.
+1315|Hei
+1316|Tarvitsee sinua
+1317|asti
+1318|Rahasi
+1319|Tarjouksesi
+1320|Avoimet tilaukset
+1321|Mikään ei odota sinua. Tarjoa jotain tai katso, mitä naapurisi myyvät.
+1322|Toimitettavat tilaukset
+1323|Vahvistettavat toimitukset
+1324|Tuomiotasi odottavat asiat
+1325|Lukemattomat viestit
+1326|Äänestä valtionkassan jaosta
+1327|Tue valtionkassan ehdotusta
+1328|Ei vielä kuvia. Kuvalliset ilmoitukset myyvät paremmin.
+1329|Myyjä ei ole lisännyt kuvia.
+1330|Miten myyminen toimii
+1331|Julkaiset
+1332|Tarjouksesi näkyy valitsemallasi markkinalla, maassasi ja yrityssivullasi.
+1333|Ostaja maksaa sulkutilille
+1334|Rahat ovat turvassa, kunnes työ tai tavarat on toimitettu. Kukaan ei voi käyttää niitä sillä välin.
+1335|Toimitat
+1336|Merkitse tilaus toimitetuksi. Suurissa töissä jaa hinta vaiheisiin; kukin vaihe maksetaan, kun se on valmis.
+1337|Saat maksun
+1338|Kun ostaja vahvistaa, tai automaattisesti 7 päivän kuluttua, jos valituksia ei tule.
+1339|Maksut markkinoittain
+1340|Maasi perii myös pienen veron jokaisesta valmiista myynnistä; sen asettaa valittu kuvernööri. Se menee valtionkassaan.
+1341|Etusivu
+1342|Econarcaa huolletaan hetken. Voit katsella ympärillesi; muutokset ovat tauolla.
+1343|Kaupunki
+1344|Tori
+1345|Vanha ulkoasu
+1346|Lähetetään.
+1347|Kaupunki:
+1348|Napauta rakennusta mennäksesi sisään.
+1349|Kaupungin torilla
+1350|Paikat kaupungissa
+1351|Valitse maasi
+1352|Etsi maa
+1353|Maailmankartta. Vedä siirtääksesi, vieritä tai nipistä zoomataksesi, napauta maata.
+1354|Ladataan karttaa
+1355|Lähennä
+1356|Loitonna
+1357|Koko maailma
+1358|Kaikki maat luettelona
+1359|Mitä uutta työssäsi tai kaupungissasi?
+1360|Kuva
+1361|Julkaise nimellä
+1362|julkaistaksesi, tykätäksesi ja kommentoidaksesi.
+1363|kommenttia
+1364|Torilla on hiljaista. Julkaise ensimmäisenä.
+1365|Vanhemmat julkaisut
+1366|Kaupungilla
+1367|Ilmoita siitä myös kaupungin torilla
+1368|Muutama sana torille (valinnainen)
+1369|Raatihuone
+1370|Valitse kuvernööri, katso neuvoston työtä ja sen asettamia veroja.
+1371|Maan rahat: mitä tuli sisään ja mihin kansalaiset päättivät käyttää ne.
+1372|Oikeustalo
+1373|Kolme arvalla valittua kansalaista ratkaisee ostajan ja myyjän väliset riidat.
+1374|Viisi kojua: työ verkossa, työ osoitteessasi, kaupat, käytetyt tavarat, paikallinen ruoka.
+1375|Kiltatalo
+1376|Jokainen maan yritys ja ammattilainen ammatin ja kaupungin mukaan.
+1377|Kaupungin tori
+1378|Mitä kansalaiset ja yritykset julkaisevat tänään. Sano jotain, tykkää, kommentoi.
+1379|Tilauksesi: toimita, vahvista, vapauta vaihe, avaa riita.
+1380|Pankki
+1381|Lompakkosi: saldo, jokainen maksu, ilmaista testirahaa pilotissa.
+1382|Ilmoitukset, työt ja tapahtumat virallisen lehden rinnalla.
+1383|Kerhotalot
+1384|Ryhmät ammatin, harrastuksen tai paikan ympärillä.
+1385|Satama
+1386|Kauppa muiden maiden kanssa ja kunkin perimä tulli.
+1387|Observatorio
+1388|Koko talouden luvut pääkirjasta laskettuina.
+1389|Tämä tili ei voi julkaista.
+1390|Vapaa paikka
+1391|Kuvernööri nimittää enintään neljä neuvonantajaa hyvämaineisista kansalaisista. Yhdessä he päättävät, kuinka paljon kukin budjetin käyttö saa; sitten kansalaiset äänestävät.
+1392|Neuvoston vaalit
+1393|Neljä paikkaa. Jokaisella kansalaisella on yksi neuvostoääni; neljä eniten ääniä saanutta valitaan.
+1394|Asetu ehdolle neuvostoon
+1395|Kenen puolesta puhut neuvostossa?
+1396|Voit asettua ehdolle yhteen virkaan kussakin vaaleissa. Ehdokkuus neuvostoon poistaa sinut kuvernööriehdokkaiden listalta.
+1397|Neuvoston jäsen
+1398|Kansalaiset valitsevat neuvoston neljä jäsentä, kukin yhdellä äänellä, jotta neuvosto puhuu useamman kuin enemmistön puolesta. Kuvernöörin kanssa he päättävät, kuinka paljon kukin budjetin käyttö saa; sitten kansalaiset äänestävät.
+1399|Kansalaiset valitsevat kuvernöörin ja neuvoston neljä jäsentä joka kuukausi. Yhdessä he asettavat summat vaiheessa 3; kukaan heistä ei saa ottaa vastaan rahaa kierrokselta eikä äänestää siitä.
+1400|Eroa
+1401|Neuvostoa ei ole vielä valittu. Seuraavat vaalit täyttävät paikat.
+1402|Olet ehdolla neuvostoon.
+1403|Erosit neuvostosta.
+1404|Kansalaiset valitsevat neuvoston jäsenet. Vain jäsen itse voi erota.
+1405|Toinen maa
+1406|Julkaiset toisen maan torilla. Voit tehdä sen kolme kertaa päivässä.
+1407|Ole ystävällinen ja pysy aiheessa. Rumat sanat, toistuvat julkaisut ja linkkitulvat pysäytetään automaattisesti.
+1408|muokattu
+1409|Valinnat
+1410|Reaktiot
+1411|Jaa
+1412|Linkki kopioitu.
+1413|Olet tässä
+1414|Edellinen kuva
+1415|Seuraava kuva
+1416|Koko näyttö
+1417|kuukausi
+1418|Pilotti: hinnat ovat testi-USDC:tä. Oikeaa rahaa ei vaihda omistajaa täällä; jos tapaatte kasvokkain, voitte myös sopia maksusta paikallisessa valuutassa.
+1419|yritys:
+1420|tiedot
+1421|Jaa johonkin ryhmistäsi
+1422|Ryhmä
+1423|Muutama sana (valinnainen)
+1424|Jaa ryhmässä
+1425|Lisää tältä myyjältä
+1426|Kopioi linkki
+1427|Missä työ tehdään tai missä tavaran voi nähdä. Ostajat hakevat kaupungin mukaan.
+1428|Kirjoita niin paljon kuin tarvitset. Tyhjä rivi aloittaa uuden kappaleen; viivalla - alkavasta rivistä tulee luettelon kohta.
+1429|Kuvat (enintään 12)
+1430|Joitakin sanoja ei hyväksytty. Rauhallisempi versio on kentässä: tarkista se ja julkaise uudelleen.
+1431|Liian monta linkkiä yhdessä julkaisussa. Pidä enintään kolme.
+1432|Älä kirjoita kaikkea isoilla kirjaimilla.
+1433|Älä toista samaa merkkiä tai sanaa monta kertaa.
+1434|Olet jo julkaissut tämän tekstin. Muuta sitä tai julkaise jotain uutta.
+1435|Voit julkaista toisen maan torilla kolme kertaa päivässä.
+1436|Vain laatija voi muuttaa tätä julkaisua.
+1437|Olet jo kirjoittanut tämän kommentin tähän.
+1438|Liian monta kommenttia lyhyessä ajassa. Odota hetki ja yritä uudelleen.
+1439|Vain laatija voi muuttaa tätä kommenttia.
+1440|Olet jo julkaissut tämän tekstin tässä ryhmässä.
+1441|Tämä tarjous on jaettu tässä ryhmässä viimeisen seitsemän päivän aikana.
+1442|Anna kelvollinen summa
+1443|Summan on oltava välillä 0,01–1 000 000
+1444|Anna kelvollinen sähköpostiosoite
+1445|Anna näyttönimi
+1446|Tämä tilaus ei ole riidassa.
+1447|Testi-USDC:n jakelupiste on toistaiseksi suljettu.
+1448|Testi-USDC on jo lunastettu tälle tilille
+1449|Ylläpitäjän tiliä ei voi poistaa sivustolta.
+1450|Ilmoitusta ei löytynyt
+1451|Et voi ostaa omaa ilmoitustasi
+1452|Tätä tilausta ei voi merkitä toimitetuksi
+1453|Tätä tilausta ei voi vahvistaa
+1454|Tätä tilausta ei voi hyvittää
+1455|Vain tilauksen, jota ei ole vielä toimitettu, voi perua.
+1456|Kerro parilla lauseella, mikä meni vikaan.
+1457|Tästä tilauksesta ei voi avata riitaa.
+1458|Valitse markkina
+1459|Anna otsikko
+1460|Anna kaupunki, taajama tai kylä, jossa tätä tarjotaan.
+1461|Joitakin otsikon tai kuvauksen sanoja ei hyväksytty. Kirjoita ne uudelleen.
+1462|Tämä tarjous ei ole enää saatavilla.
+1463|Anna ehdottamasi henkilön kansalaisnumero.
+1464|Tuntematon toiminto.
+1465|Valitse ensin ansioluettelotiedostosi.
+1466|Tästä ansioluettelosta ei löytynyt mitään käyttökelpoista. Täytä kentät käsin tai kokeile PDF:ää, jossa on oikeaa tekstiä.
+1467|Väärä salasana. Mitään ei muutettu.
+1468|Kirjoita muutoksen syy. Mitään ei muutettu.
+1469|Tämä ei näytä Googlen vahvistuskoodilta.
+1470|Talot ja asunnot
+1471|Autot ja ajoneuvot
+1472|Asunnot, talot, tontit ja toimistot myytävänä tai vuokrattavana omistajilta ja välittäjiltä.
+1473|Autot, moottoripyörät, pakettiautot ja osat omistajilta ja kauppiailta.
+1474|Ohjelmistot ja sovellukset
+1475|Ohjelmistolisenssit
+1476|Asunnot
+1477|Talot
+1478|Tontit
+1479|Toimistot ja liiketilat
+1480|Huoneet
+1481|Lomamökit
+1482|Autot
+1483|Moottoripyörät
+1484|Pakettiautot ja kuorma-autot
+1485|Maatalouskoneet
+1486|Osat ja tarvikkeet
+1487|Veneet
+1488|Myytävänä tai vuokrattavana
+1489|Pinta-ala (m²)
+1490|Kerros
+1491|Rakennusvuosi
+1492|Lämmitys
+1493|Merkki
+1494|Malli
+1495|Kilometrit
+1496|Polttoaine
+1497|Vaihteisto
+1498|Myytävänä
+1499|Vuokrattavana, kuukaudessa
+1500|Bensiini
+1501|Diesel
+1502|Hybridi
+1503|Sähkö
+1504|Nestekaasu
+1505|Manuaali
+1506|Automaatti
+1507|Tykkää
+1508|Ihanaa
+1509|Hauska
+1510|Yllättävä
+1511|Surullinen
+1512|Hyvin tehty
+1513|Riidanratkaisukeskus
+1514|Missä asia on
+1515|Henkilökunta
+1516|Seuraava vaihe
+1517|Jos myyjä ei vastaa siihen mennessä, rahat palautetaan ostajalle automaattisesti.
+1518|Jos kukaan ei valita siihen mennessä, päätös tulee voimaan.
+1519|Jos arvioijat eivät ole valmiita siihen mennessä, Econarcan henkilökunta päättää.
+1520|Avaa asia
+1521|Kirjoita ensin myyjälle: useimmat ongelmat ratkeavat siinä. Avaa asia, kun keskustelu ei auttanut. Rahat pysyvät sulkutilillä, kunnes asia on ratkaistu.
+1522|Millainen ongelma?
+1523|Mitä sovittiin
+1524|Tarjous, hinta, päivämäärä, mitä siihen sisältyi.
+1525|Mitä pyydettiin tai muutettiin myöhemmin
+1526|Mikä meni vikaan
+1527|Todisteet: kuvia tavaroista tai työstä, kuvakaappauksia viesteistä (enintään 8)
+1528|Avaa asia
+1529|Tarjous sellaisena kuin se oli
+1530|Ongelma
+1531|Asiakirjat
+1532|Econarcan henkilökunta
+1533|Todisteet
+1534|Asiakirjoissa ei ole vielä mitään.
+1535|Vastauksesi
+1536|Palautettava summa (vain osittaisessa hyvityksessä)
+1537|Perustele
+1538|Todisteet (enintään 8 kuvaa)
+1539|Lähetä vastaukseni
+1540|Myyjän tarjous
+1541|Palauta osa rahoista
+1542|Korjaa ongelma määräpäivään mennessä
+1543|Pyydä päätöstä
+1544|Mahdollista myyjän vastattua tai kolmen päivän kuluttua.
+1545|Valita päätöksestä
+1546|Vain uusien tosiseikkojen perusteella. Econarcan henkilökunta käy koko asian läpi.
+1547|Valita
+1548|Lisää todisteita
+1549|Lisää asiakirjoihin
+1550|Päätä todisteiden ja sovitun perusteella. Ostajan ja myyjän nimet on piilotettu sinulta.
+1551|Miten asiat ratkaistaan ja lait, jotka suojaavat sinua
+1552|Suljetut asiat
+1553|Sovittu osapuolten kesken
+1554|Pätevät arvioijat
+1555|Miten ongelma ratkaistaan
+1556|Keskustele ensin
+1557|Kirjoita toiselle osapuolelle tilauksesta. Useimmat ongelmat ratkeavat siinä.
+1558|Avaa asia todisteineen
+1559|Kerro, mitä sovittiin, mitä pyydettiin myöhemmin ja mikä meni vikaan; lisää kuvia. Rahat pysyvät sulkutilillä.
+1560|Myyjällä on kolme päivää
+1561|Hyvitys, osittainen hyvitys, korjaus määräpäivään mennessä tai oma näkemys todisteineen. Vastaamatta jättäminen tarkoittaa automaattista hyvitystä.
+1562|Pätevät arvioijat päättävät
+1563|Jos olette yhä eri mieltä, kolme pitkän ja puhtaan historian omaavaa arvioijaa päättää: hyvitys, maksu myyjälle tai jako. Ei arvalla.
+1564|Valitus henkilökunnalle
+1565|Kahden päivän kuluessa, uusin tosiseikoin. Arvokkaat tilaukset menevät aina Econarcan henkilökunnalle.
+1566|Omat asiasi
+1567|Ryhdy arvioijaksi
+1568|Arvioijat ovat kansalaisia, joilla on pitkä ja puhdas historia. Heidät valitaan kuhunkin asiaan saman markkinan kokemuksen ja viime aikojen asiamäärän perusteella, ei koskaan arvalla eikä koskaan, jos he ovat käyneet kauppaa jommankumman osapuolen kanssa.
+1569|Kansalaisena vähintään 90 päivää
+1570|Vähintään 10 valmista tilausta
+1571|Ei hävittyä asiaa viimeisen vuoden aikana
+1572|Olet arvioijien listalla.
+1573|Poistu listalta
+1574|Arvioijan opas
+1575|Päätä vain sovitun ja asiakirjoissa olevien todisteiden perusteella.
+1576|Puuttuva toimitustodiste on myyjän vahingoksi; puuttuva todiste viasta on ostajan vahingoksi.
+1577|Valitse jako, kun molemmat osapuolet ovat osittain oikeassa.
+1578|Älä koskaan ota yhteyttä osapuoliin. Ilmoita kaikista eturistiriidoista äläkä äänestä.
+1579|Olen lukenut oppaan ja noudatan sitä.
+1580|Liity arvioijiin
+1581|Et voi vielä arvioida asioita: katso, mitä vielä puuttuu.
+1582|Econarca yhdistää ostajat ja myyjät. Kunkin tilauksen sopimus on ostajan ja myyjän välinen; Econarca ei ole sen osapuoli eikä vastaa tavaroista tai työstä. Econarca pitää rahat sulkutilillä ja ylläpitää reilua, dokumentoitua menettelyä sen ratkaisemiseksi, kuka ne saa.
+1583|Vaiheet ja niiden määräajat
+1584|Ostaja avaa asian todisteineen. Tarjous sellaisena kuin se oli tilausta maksettaessa säilytetään asiakirjoissa.
+1585|Myyjällä on 3 päivää aikaa vastata. Ilman vastausta ostajalle hyvitetään automaattisesti.
+1586|Jos sopuun ei päästä, kolme pätevää arvioijaa päättää 3 päivän kuluessa: hyvitys, maksu myyjälle tai jako.
+1587|Päätös tulee voimaan 2 päivän kuluttua, ellei toinen osapuoli valita uusin tosiseikoin; silloin Econarcan henkilökunta päättää.
+1588|Vähintään 500 USDC:n tilauksista ja asioista, joihin ei löydy tarpeeksi päteviä arvioijia, päättää Econarcan henkilökunta.
+1589|Kuka voi arvioida
+1590|Kansalainen vähintään 90 päivän ajan, vähintään 10 valmista tilausta eikä hävittyä asiaa viimeisen vuoden aikana, ja joka on lukenut arvioijan oppaan. Ei koskaan kukaan, joka on käynyt kauppaa jommankumman osapuolen kanssa tai rekisteröitynyt samasta verkosta. Arvioijat näkevät asian ilman osapuolten nimiä.
+1591|Sovellettavat lait
+1592|EU:n kuluttajan oikeuksia koskeva direktiivi 2011/83/EU: kun ostat etämyynnissä yritykseltä, sinulla on yleensä 14 päivän peruutusoikeus.
+1593|EU:n tavaroiden kauppaa koskeva direktiivi (EU) 2019/771: yritykseltä ostettujen tavaroiden on oltava sopimuksen mukaisia, ja niillä on vähintään kahden vuoden lakisääteinen vastuu.
+1594|EU:n digipalvelusäädös (EU) 2022/2065: markkinapaikkojen on tunnistettava elinkeinonharjoittajamyyjät (30 art.) ja tarjottava valitusjärjestelmä (20 art.) sekä pääsy sertifioituun tuomioistuinten ulkopuoliseen riidanratkaisuun alustan päätöksistä (21 art.).
+1595|Kahden yksityishenkilön välinen kauppa ei yleensä kuulu kuluttajansuojalainsäädännön piiriin; heidän välinen sopimuksensa ja todisteet ratkaisevat.
+1596|Myös kansallinen kuluttajansuojalainsäädäntö on voimassa: Romaniassa kuluttajaviranomainen ANPC ja siviililaki; kussakin maassa sen oma kuluttajaviranomainen ja tuomioistuimet.
+1597|EU:n verkkovälitteisen riidanratkaisun foorumi suljettiin 20. heinäkuuta 2025. Kuluttajariidassa elinkeinonharjoittajamyyjän kanssa voit yhä käyttää maasi hyväksyttyä vaihtoehtoista riidanratkaisuelintä tai Euroopan kuluttajakeskusta, jos myyjä on toisessa EU-maassa.
+1598|Econarcan päätös ei vie oikeuttasi kääntyä tuomioistuimen tai kuluttajaviranomaisen puoleen.
+1599|Pilotin aikana kaikki raha on testi-USDC:tä. Asianajaja tarkistaa nämä säännöt ennen kuin oikea raha otetaan käyttöön.
+1600|Avaa asiakirjat
+1601|Kirjoita myyjälle
+1602|Jokin on vialla: avaa asia
+1603|Mikä Econarca on?
+1604|Econarca on markkinapaikka ja kansalaisten kansakunta: ihmiset maassa {country} tarjoavat palveluita, työtä osoitteessa, tavaroita, asuntoja ja autoja sekä hoitavat omaa valtionkassaansa, raatihuonettaan ja riidanratkaisukeskustaan.
+1605|Miten löydän työtä tai asiakkaita maassa {country}?
+1606|Ryhdy kansalaiseksi, valitse ammattisi ja kaupunkisi ja julkaise tarjoamasi. Ostajat hakevat markkinan, ammatin ja kaupungin mukaan; yrityssivusi ja ansioluettelosi auttavat heitä valitsemaan sinut.
+1607|Miten rahani on suojattu?
+1608|Ostaja maksaa sulkutilille. Rahat siirtyvät myyjälle, kun ostaja vahvistaa, vapautusajan jälkeen tai riidanratkaisukeskuksen päätöksen jälkeen.
+1609|Mitä se maksaa?
+1610|Julkaiseminen on ilmaista. Pieni palkkio peritään vain valmiista myynneistä, ja maan vero, jonka valittu kuvernööri asettaa, menee sen valtionkassaan. Kaikki prosentit ovat julkisia läpinäkyvyyssivulla.
+1611|Onko se oikeaa rahaa?
+1612|Ei vielä: pilotti toimii testi-USDC:llä. Oikeat USDC:t otetaan käyttöön, kun Econarcassa on tarpeeksi kansalaisia, jotta se on järkevää. Jos tapaatte kasvokkain, voitte myös sopia maksusta paikallisessa valuutassa alustan ulkopuolella.
+1613|Kuka johtaa maata {country} Econarcassa?
+1614|Sen kansalaiset: joka kuukausi he valitsevat kuvernöörin ja neljä neuvoston jäsentä ja äänestävät siitä, miten valtionkassa käytetään.
+1615|Kysymyksiä Econarcasta maassa {country}
+1616|Oikea USDC: ei vielä
+1617|Nykyään jokainen Econarcan saldo on testi-USDC:tä: sillä ei ole arvoa eikä sitä voi nostaa. Voit silti julkaista, ostaa, myydä ja käyttää kaikkia palveluita sillä. Jos tapaat ostajan tai myyjän kasvokkain, voitte sopia maksusta paikallisessa valuutassa alustan ulkopuolella; Econarca ei käsittele sitä rahaa.
+1618|Oikeat USDC:t otetaan käyttöön, kun Econarcassa on tarpeeksi kansalaisia, jotta se on järkevää. Silloin voit vastaanottaa maksuja omiin lompakoihisi. Voit jo nyt tallentaa USDC-osoitteesi tänne, halutessasi useita, ja poistaa ne milloin tahansa. Econarca ei koskaan pyydä yksityisiä avaimiasi tai palautussanojasi.
+1619|Lisää USDC-osoite
+1620|Verkko
+1621|Osoite
+1622|Nimi (valinnainen)
+1623|Esimerkiksi: puhelimeni lompakko
+1624|Tallenna osoite
+1625|Oikeudelliset tiedot
+1626|Yritykset ja rekisteröidyt toiminimet voivat näyttää viralliset tietonsa. Ne tarkistetaan heti julkisesta rekisteristä: Romaniassa ANAF, EU:n ALV-numeroissa VIES.
+1627|Vahvistanut
+1628|päivänä
+1629|Virallinen nimi
+1630|Y-tunnus (CUI, rekisterinumero)
+1631|ALV-numero
+1632|Tallenna ja tarkista
+1633|Vahvistettu yritys
+1634|Y-tunnus
+1635|ALV
+1636|ei tarkistettu
+1637|Avasi asian
+1638|Lisäsi todisteita
+1639|Palautti rahat
+1640|Tarjosi osittaista hyvitystä
+1641|Tarjoutui korjaamaan
+1642|Vastasi ja oli eri mieltä
+1643|Hyväksyi tarjouksen
+1644|Hylkäsi tarjouksen
+1645|Pyysi päätöstä
+1646|Arvioijat valittu
+1647|Lähetetty Econarcan henkilökunnalle
+1648|Arvioijat päättivät
+1649|Valitti
+1650|Henkilökunta päätti
+1651|Automaattinen päätös
+1652|Asia suljettu
+1653|Asia avattu
+1654|Ostaja ja myyjä keskustelevat
+1655|Arvioijat päättävät
+1656|Valitusaika
+1657|Suljettu
+1658|Palauta kaikki rahat
+1659|Olen eri mieltä: tässä on näkemykseni
+1660|Econarcan henkilökunta päättää
+1661|Tämä asia on jo suljettu.
+1662|Vain ostaja ja myyjä voivat lisätä asiakirjoihin.
+1663|Vain myyjä voi vastata tähän asiaan.
+1664|Asia on jo arvioijilla.
+1665|Tarjoa osa hinnasta: enemmän kuin ei mitään ja vähemmän kuin koko hinta.
+1666|Kerro, mitä korjaat ja mihin mennessä.
+1667|Selitä näkemyksesi parilla lauseella.
+1668|Vain ostaja voi vastata myyjän tarjoukseen.
+1669|Vastausta odottavaa tarjousta ei ole.
+1670|Lue ensin arvioijan opas ja rastita ruutu.
+1671|Vain ostaja ja myyjä voivat pyytää päätöstä.
+1672|Myyjällä on kolme päivää aikaa vastata ennen kuin päätöstä voi pyytää.
+1673|Valitse yksi päätöksistä.
+1674|Kerro perustelusi parilla lauseella.
+1675|Tämä asia ei odota arvioijia.
+1676|Et ole tämän asian arvioija, tai olet jo äänestänyt.
+1677|Vain ostaja ja myyjä voivat valittaa.
+1678|Valitettavaa päätöstä ei ole.
+1679|Valitus vaatii uusia tosiseikkoja: selitä ne muutamalla lauseella.
+1680|ANAF-rekisterissä ei ole yritystä tällä CUI-tunnuksella.
+1681|Toimimaton verovelvollinen ANAF-rekisterissä.
+1682|Tämän maan ALV-rekisteri ei vastaa nyt. Yritä myöhemmin uudelleen.
+1683|Rekisteriin ei saatu yhteyttä. Yritä myöhemmin uudelleen.
+1684|Tälle maalle ei ole vielä liitetty ilmaista julkista rekisteriä. Numerot näytetään sellaisina kuin syötit ne.
+1685|Perusta ensin yrityssivusi.
+1686|Anna Y-tunnus tai ALV-numero.
+1687|Valitse osoitteen verkko.
+1688|Tämä ei näytä kyseisen verkon osoitteelta. Kopioi se uudelleen lompakkosovelluksestasi.
+1689|Enintään kymmenen osoitetta. Poista ensin yksi.
+1690|Tämä osoite on jo listallasi.
+1691|Tämä osoite ei ole listallasi.
+1692|Julkaistu kaupungin torilla.
+1693|Jaettu ryhmässä.
+1694|Ei toimitettu
+1695|Ei kuvauksen mukainen
+1696|Työ kesken
+1697|Huono laatu
+1698|Jotain muuta
+1699|Jaa rahat puoliksi
+1700|Mitä myyjä tarjosi sellaisena kuin se oli asian avautuessa (ilmoitus voi muuttua myöhemmin).
+1701|Seitsemän markkinaa: työ verkossa, työ osoitteessasi, kaupat, käytetyt tavarat, paikallinen ruoka, asunnot ja autot.
+1702|Arvioija
+1703|Ostajan ja myyjän väliset riidat ratkaistaan ensin keskustelemalla, sitten kolmen pätevän, pitkän ja puhtaan historian omaavan arvioijan toimesta. Ei koskaan arvalla.
+1704|Jos jokin on vialla, avaa asia. Myyjä voi hyvittää sinulle, tai kolme pätevää arvioijaa päättää.
+1705|Kolme pätevää, pitkän ja puhtaan historian omaavaa arvioijaa jokaiseen asiaan. Ei arvalla, ei ylläpitäjä, ei kuvernööri.
+1706|Riidanalainen maksu pysyy sulkutilillä, kunnes asia on ratkaistu. Arvioijille ei vielä makseta.
+1707|Pätevät arvioijat ratkaisevat ostajan ja myyjän väliset riidat todisteiden perusteella.
+1708|Unohditko salasanasi?
+1709|Tarkista sähköpostisi.
+1710|Jos tällä osoitteella on tili, lähetimme linkin uuden salasanan valitsemiseen. Se toimii tunnin.
+1711|Jos viesti ei ole tullut muutamassa minuutissa, tarkista roskapostikansio.
+1712|Kirjoita tilisi sähköpostiosoite. Lähetämme sinulle linkin uuden salasanan valitsemiseen.
+1713|Lähetä linkki
+1714|Valitse uusi salasana
+1715|Tämä linkki on vanhentunut tai se on jo käytetty. Pyydä uusi.
+1716|Lähetä uusi linkki
+1717|Muut laitteet, joilla tähän tiliin on kirjauduttu, kirjataan ulos.
+1718|Tallenna uusi salasana
+1719|Todennuskoodi
+1720|6-numeroinen koodi todennussovelluksestasi
+1721|Viisi väärää koodia lukitsee tämän vaiheen 15 minuutiksi. Menikö puhelin hukkaan? Kirjoita osoitteeseen support@econarca.com.
+1722|Yhteystiedot ja virheilmoitukset
+1723|Kiitos. Viestisi on vastaanotettu.
+1724|Numero
+1725|Luemme jokaisen ilmoituksen. Jos tarvitsemme lisätietoja, vastaamme sähköpostiisi; tarkista myös roskapostikansio.
+1726|Löysitkö jotain, mikä ei toimi tai näyttää väärältä? Kerro, mitä teit ja mitä tapahtui. Kuvakaappaukset auttavat paljon.
+1727|Mistä on kyse?
+1728|Jokin ei toimi (virhe)
+1729|Kysymys
+1730|Idea
+1731|Sähköpostisi
+1732|Sivu, jolla se tapahtui (valinnainen)
+1733|Mitä tapahtui?
+1734|Kuvakaappauksia tai valokuvia (enintään 4)
+1735|Vain tiimimme näkee ne. Piilota salasanat ja yksityiset tiedot ennen lähettämistä.
+1736|vahvistettu
+1737|Vahvista sähköpostisi: lähetimme linkin osoitteeseen
+1738|Jos viesti ei ole tullut perille, tarkista roskapostikansio.
+1739|Lähetä uudelleen
+1740|Todennuskoodi (valinnainen)
+1741|Päällä
+1742|Kirjautuminen kysyy salasanan jälkeen 6-numeroisen koodin todennussovelluksestasi.
+1743|Poista todennussovellus käytöstä
+1744|Nykyinen 6-numeroinen koodi
+1745|Poista käytöstä
+1746|Toinen vaihe suojaa tiliäsi, vaikka joku saisi selville salasanasi. Lisää tämä avain todennussovellukseen (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) ja vahvista koodilla.
+1747|Avain
+1748|Avaa todennussovelluksessa tässä puhelimessa
+1749|Sovelluksen näyttämä 6-numeroinen koodi
+1750|Säilytä avaimen kopio turvallisessa paikassa. Jos puhelimesi katoaa, kirjoita osoitteeseen support@econarca.com, niin nollaamme sen, kun olemme varmistaneet, että se olet sinä.
+1751|Ota käyttöön
+1752|Ilmoita virheestä
+1753|Olemme jo lähettäneet kolme sähköpostia tämän tunnin aikana. Odota hetki ja tarkista roskapostikansio.
+1754|Vahvista ensin sähköpostisi. Lähetimme sinulle linkin; jos se ei ole tullut perille, tarkista roskapostikansio tai lähetä se uudelleen profiilistasi.
+1755|Liian monta yritystä. Odota tunti ja yritä uudelleen.
+1756|Todennussovellus on jo päällä.
+1757|Todennussovellus on jo pois päältä.
+1758|Kuvaile muutamalla sanalla, mitä tapahtui.
+1759|Olet lähettänyt tänään monta ilmoitusta. Kiitos; luemme ne ennen kuin uusia tulee.
+1760|Kirjaudu uudelleen: koodivaihe vanheni 10 minuutissa.
+1761|Sähköpostisi on vahvistettu. Kiitos.
+1762|Lähetimme sähköpostin uudelleen. Jos se ei ole tullut muutamassa minuutissa, tarkista roskapostikansio.
+1763|Uusi salasanasi on tallennettu. Kirjaudu sillä sisään.
+1764|Todennussovellus on päällä. Kirjautuminen kysyy tästä lähtien koodia.
+1765|Todennussovellus on pois päältä.
+1766|Kirjoita Econarcan tiimille tai ilmoita virheestä kuvakaappausten kanssa.
+1767|Lähetimme sinulle sähköpostin osoitteesi vahvistamiseksi. Jos se ei ole tullut muutamassa minuutissa, tarkista roskapostikansio.
+1768|Vahvista sähköpostisi Econarcaa varten
+1769|Nollaa Econarca-salasanasi
+1770|Kirjoita meille tai ilmoita virheestä kuvakaappausten kanssa, jotta voimme korjata sen.
+1771|Hei {name},
+1772|Vahvista sähköpostiosoitteesi Econarcaa varten avaamalla tämä linkki:
+1773|Linkki toimii 48 tuntia. Jos et luonut tiliä, ohita tämä viesti.
+1774|Joku pyysi Econarca-tilisi salasanan nollausta. Valitse uusi salasana avaamalla tämä linkki:
+1775|Linkki toimii tunnin ja sen voi käyttää vain kerran. Jos et pyytänyt tätä, ohita tämä viesti; salasanasi pysyy samana.
+1776|{country} Econarcassa: kansalaisten tarjoamat palvelut, paikan päällä tehtävä työ, kaupat, käytetyt tavarat ja paikallinen ruoka.
+1777|{country} Econarcassa: kaupunki, jonka rakennat työllä.
+1778|Econarca, {country}: mitä kansalaiset ja yritykset julkaisevat.
+1779|{country} Econarcassa: tarjolla olevat palvelut, työ ja tavarat.
+1780|{city}, {country}: kansalaiset, yritykset ja ilmoitukset Econarcassa.
+1781|Julkinen raha, {country} Econarcassa: mistä se tulee, miten kansalaiset päättävät sen käytöstä ja minne se meni.
+1782|Miten Econarca ratkaisee ostajien ja myyjien riidat ja mitkä lait suojaavat molempia osapuolia.
+1784|verkkotori, palvelut, freelance-työ, paikalliset työt, osta ja myy, käytetyt tavarat, paikallinen ruoka, kaupat, taloussimulaatio, kansalaiset, vaalit
+1785|Palvelut, työ ja tavarat: {country}
+1786|Yrityssivusi on valmis. Lisää se, mitä tarjoat: jokainen ilmoitus näkyy täällä ja löytyy Googlesta.
+1787|Yrityssivusi on nyt yhtiö. Kutsu ihmiset, joiden kanssa työskentelet.
+1788|Yhtiö suljettu. Yrityssivusi säilyy.
+1789|Näytä myös markkinalla, ei vain omalla yrityssivullani
+1790|Kummassakin tapauksessa se on yrityssivullasi ja löytyy Googlesta.
+1791|Se on julkaistu yrityssivullasi
+1792|Tiimi
+1793|Mitään ei ole vielä tarjolla. Lisää ensimmäinen tuotteesi tai palvelusi: se näkyy täällä ja löytyy Googlesta.
+1794|Teetkö yhteistyötä muiden kanssa tällä nimellä? Tee tästä sivusta yhtiö ja kutsu heidät. Jokainen saa edelleen maksun omista ilmoituksistaan.
+1795|Tee siitä yhtiö
+1796|Yhtiö on yrityssivusi tiimin kanssa. Et tarvitse sitä myydäksesi: yrityssivusi riittää. Tee siitä yhtiö, kun työskentelet muiden kanssa saman nimen alla.
+1797|Sen yrityssivu luodaan sen mukana.
+1798|Sivusi sille, mitä myyt tai tarjoat, löydettävissä Googlesta. Lisää tiimi, niin siitä tulee yhtiö.
+1799|vain yrityssivullasi
+1800|Estä
+1801|Poista esto
+1802|Estetyt kansalaiset
+1803|Viesti poistettu
+1804|Olet estänyt tämän kansalaisen. Hän ei voi kirjoittaa sinulle.
+1805|Ketään ei ole estetty.
+1806|Estetty. Hän ei voi enää kirjoittaa sinulle.
+1807|Esto poistettu.
+1808|Vain lähettäjä voi muuttaa viestiä.
+1809|Tämä viesti on poistettu.
+1810|{name} valittiin kuvernööriksi.
+1811|Vaali päättyi ilman ääniä. Virka pysyy ennallaan.
+1812|Yksikään neuvoston ehdokas ei saanut ääniä. Neuvosto pysyy ennallaan.
+1813|Neuvostoon valitut: {names}.
+1814|{name} on ehdolla kuvernööriksi.
+1815|{name} on ehdolla neuvostoon.
+1816|{name} hyväksyi ehdotuksen ja on ehdolla kuvernööriksi.
+1817|Tuontitulli asetettiin {duty} %:iin muista maista ostetuille tavaroille. Vain uudet tilaukset.
+1818|Verot asetettiin {services} %:iin palveluille ja {goods} %:iin tavaroille. Vain uudet tilaukset.
+1819|Ylläpitäjä asetti verot {services} %:iin palveluille ja {goods} %:iin tavaroille. Vain uudet tilaukset.
+1820|{name} valittiin kaupungin {city} pormestariksi.
+1821|{name} on ehdolla kaupungin {city} pormestariksi.
+1822|Tapaus {case} suljettu: rahat palautettiin ostajalle.
+1823|Tapaus {case} suljettu: myyjälle maksettiin.
+1824|Tapaus {case} suljettu: rahat jaettiin ostajan ja myyjän kesken.
+1825|{name} valittiin kuvernööriksi (esittelyhallitus).
+1826|{name} jätti neuvoston.
+1827|Uusi ehdotus budjettikierroksella {round}: ”{title}”, {amount} USDC henkilölle {name}.
+1828|Budjettikierros {round}: {amount} USDC:n jako määräytyi automaattisesti tuen mukaan. Kansalaiset äänestävät {days} päivää.
+1829|Budjettikierros {round}: {amount} USDC:n jaosta päättivät kuvernööri ja neuvosto. Kansalaiset äänestävät {days} päivää.
+1830|Budjettikierros {round} päättyi ilman päätöstä: millään ehdotuksella ei ollut tukea. Uusi kierros on auki.
+1831|Budjettikierros {round}: {count} ehdotusta etenee. Kuvernööri ja neuvosto määräävät summat {amount} USDC:n rajoissa.
+1832|Budjettikierros {round} raukesi: äänestäjiä oli alle {min}. Rahat jäävät valtionkassaan.
+1833|Budjettikierros {round} hylättiin: {pct} % kyllä. Rahat jäävät valtionkassaan.
+1834|Budjettikierros {round} hyväksyttiin {pct} %:n kannatuksella: valtionkassasta maksettiin {amount} USDC.
+1835|Koko talous
+1836|Hinnat ajan myötä
+1837|Hintaindeksi: kunkin markkinan keskihinta verrattuna sen ensimmäiseen kauppaviikkoon (= 100), viimeiset 12 viikkoa.
+1838|Kauppaa ei ole vielä tarpeeksi hintojen kehityksen näyttämiseen.
+1839|Tätä sivua ei ole
+1840|Osoite on ehkä kirjoitettu väärin, tai omistaja on poistanut sivun.
+1841|Meillä meni jotain pieleen
+1842|Mitään ei kadonnut eikä rahaa siirtynyt. Palaa ja yritä uudelleen; jos lähetit kuvaa, kokeile pienempää.
+1843|Tiedosto on liian suuri
+1844|Kuvat voivat olla enintään 20 Mt. Valitse pienempi ja yritä uudelleen.
+1845|Lomake vanheni
+1846|Palaa, lataa sivu uudelleen ja lähetä uudestaan. Mitään ei muutettu.
+1847|Tätä ei voi tehdä
+1848|Palaa ja yritä uudelleen.
+1849|Takaisin
+1850|Jos tämä toistuu, kirjoita osoitteeseen {email} ja kerro, mitä olit tekemässä. Koodi {code}.
+1851|Arvioija vaihdettu
+1852|Voitto lasketaan maittain: maassasi ansaittu jaetaan vain sen kansalaisten kesken, ja sinulle lasketaan vain omassa maassasi kutsumasi kansalaiset.
+1853|on ehdottanut sinua neuvostoon.
+1854|Kansalaisnumero tai koko nimi
+1855|Kenelläkään tämän maan kansalaisella ei ole tätä nimeä tai numeroa.
+1985|Liian monta pyyntöä
+1986|Odota hetki ja yritä uudelleen.
+1856|Valkoinen kirja
+1857|Kysymyksiä ja vastauksia
+1858|Näin käytät Econarcaa
+1859|Alustan palkkio markkinoittain
+1860|Päivitetty viimeksi
+1861|Kysymyksiä, joita Econarcasta kysytään: turvallisuus, maksut, kuukausibonus, vaalit, riidat, salaus ja oikeat USDC:t.
+1862|Vaihe vaiheelta: ryhdy kansalaiseksi, myy, osta turvallisesti, avaa yrityssivu, ratkaise ongelma, äänestä, käytä valtionkassaa, kutsu ja suojaa tilisi.
+1863|Mikä Econarca on, mitä ongelmia se ratkaisee, miten sen talous, voitonjako ja hallinto toimivat, sen turvallisuus ja suunnitelma oikeista USDC:istä.
+1864|Mikä Econarca on
+1865|Econarca on kauppapaikka ja kansalaisten kansakunta jokaisessa maailman maassa.
+1866|Ihmiset tarjoavat palveluja, työtä paikan päällä, kaupan tuotteita, käytettyjä tavaroita, paikallista ruokaa, asuntoja ja ajoneuvoja, ja ostajat maksavat sulkutilin kautta.
+1867|Jokaista Econarcan maata johtavat sen omat kansalaiset: he valitsevat joka kuukausi kuvernöörin ja neuvoston, äänestävät valtionkassan käytöstä ja ratkaisevat riidat pätevien arvioijien avulla.
+1868|Sen on rakentanut ja sitä ylläpitää Qubitpage. Pilotin aikana jokainen saldo on testi-USDC:tä: mikään ei vielä maksa eikä tuota oikeaa rahaa.
+1869|Ongelmat, joita ihmiset kohtaavat tänään
+1870|Rehellisen työn ja rehellisten asiakkaiden löytäminen on vaikeaa. Paikalliset käsityöläiset, viljelijät ja pienet kaupat ovat riippuvaisia suurista alustoista, jotka perivät korkeita maksuja, piilottavat säännöt ja voivat sulkea tilin ilman selitystä.
+1871|Toisilleen tuntemattomilla ostajilla ja myyjillä ei ole turvallista tapaa maksaa: toinen osapuoli ottaa aina riskin lähettäessään rahat tai tavarat ensin.
+1872|Maksaminen yli rajojen on hidasta ja kallista, eikä monilla ole pankkitiliä tai korttia, joka toimisi ulkomailla.
+1873|Valearvostelut, valetilit ja epäselvät riidat saavat verkkokaupan tuntumaan turvattomalta.
+1874|Kansalaiset näkevät harvoin, miten julkiset varat kerätään ja käytetään, eikä heillä ole niistä juuri sananvaltaa.
+1875|Mitä Econarca ratkaisee
+1876|Sulkutili jokaiselle tilaukselle: ostajan rahat odottavat puolueettomalla tilillä ja menevät myyjälle vasta, kun ostaja vahvistaa, kun vapautusaika umpeutuu tai riidan ratkaisun jälkeen.
+1877|Matalat, julkiset maksut: pieni palkkio otetaan vain toteutuneista myynneistä, ja jokaisen markkinan prosentti näytetään ennen kuin ostat tai myyt.
+1878|Yksi valuutta kaikille: hinnat ja maksut USDC:nä, digitaalisena dollarina, joten rakentaja Romaniassa ja asiakas Brasiliassa voivat käydä kauppaa ilman valuutanvaihtoa.
+1879|Reilut riidat: ensin osapuolet keskustelevat; sitten päättävät arvioijat, joilla on pitkä ja puhdas historia; arvokkaat tapaukset ja valitukset menevät henkilökunnalle. Ei koskaan arvalla.
+1880|Läpinäkyvät julkiset varat: jokaisen maan pieni myyntivero menee sen omaan valtionkassaan, ja kansalaiset päättävät sen käytöstä avoimilla budjettikierroksilla, joita kuka tahansa voi seurata kirjanpidosta.
+1881|Osa voitosta sen rakentajille: 49 % alustan voitosta jaetaan joka kuukausi kansalaisille, jotka tuovat todellista kauppaa, maa kerrallaan.
+1882|Miten talous toimii
+1883|Jokainen maksu kirjataan kahdesti kahdenkertaiseen kirjanpitoon, joten kaikkien tilien summa täsmää aina. Kuka tahansa voi tarkistaa sen Läpinäkyvyys-sivulta.
+1884|Kun tilaus valmistuu, myyjä saa hinnan vähennettynä alustan palkkiolla ja maan verolla.
+1885|Alustan palkkiolla maksetaan palvelimet, kehitys ja tuki. Kulujen jälkeen jäävä osa on voittoa.
+1886|Kirjanpito pidetään maittain. 49 % kunkin maan voitosta jaetaan vain kyseisen maan kansalaisille; ylläpitäjä pitää 51 %.
+1887|Osuutesi riippuu palkkioista, jotka tulevat omaan maahasi esittelemiltäsi kansalaisilta (heidän ensimmäiset 24 kuukauttaan), sekä 70 %:sta omien myyntiesi palkkioista kerrottuna uskollisuudella, joka kasvaa 1,0:sta 2,0:aan 24 kuukaudessa.
+1888|Kukaan ei saa yli 5 % maan potista, kun osallistujia on paljon; se, mitä katon saavuttanut kansalainen ei voi saada, menee muille. Pelkät rekisteröinnit eivät tuota mitään.
+1889|Miten maa hallitsee itseään
+1890|Joka kuukausi kansalaiset valitsevat kuvernöörin ja nelihenkisen neuvoston. Kuka tahansa voi asettua ehdolle, ja kuka tahansa voi ehdottaa toista kansalaista, joka ilmestyy listalle vasta hyväksyttyään ehdotuksen.
+1891|Äänet lasketaan yksi henkeä kohden: samasta verkosta rekisteröidyt tilit lasketaan yhdessä kerran.
+1892|Kuvernööri asettaa maan verot kiinteissä rajoissa: palvelut 1–5 %, tavarat 0,5–2 %, tuontitulli 0–5 %. Muutokset koskevat vain uusia tilauksia ja julkaistaan virallisessa lehdessä.
+1893|Valtionkassaa käytetään budjettikierroksilla: kansalaiset ehdottavat käyttökohteita, viisi eniten tukea saanutta etenee, kuvernööri ja neuvosto asettavat summat, ja kaikki kansalaiset äänestävät koko jaosta.
+1894|Valtionkassan äänet painotetaan maineen mukaan 1,0:sta 3,0:aan, joten valetilit ovat arvottomia, eikä kukaan voi äänestää omaksi hyödykseen.
+1895|Turvallisuus ja teknologia
+1896|Econarca toimii omilla dedikoiduilla palvelimillaan, Pythonilla (FastAPI) ja PostgreSQL-tietokannalla Caddy-verkkopalvelimen takana.
+1897|Kaikki yhteydet käyttävät TLS 1.3:a hybridillä kvantinkestävällä avaintenvaihdolla (X25519 ja ML-KEM-768), joten tallennettu liikenne pysyy suojattuna myös tulevia kvanttitietokoneita vastaan.
+1898|Palvelimille pääsee vain Ed25519-avaimilla SSH:n kautta, joka tarjoaa ensin kvantinkestävää avaintenvaihtoa; salasanoilla ei voi kirjautua niille.
+1899|Salasanat tallennetaan scryptillä korkealla kustannuksella eikä koskaan luettavassa muodossa. Kirjautuminen lukittuu toistuvien virheellisten yritysten jälkeen, ja toisen vaiheen voi ottaa käyttöön todennussovelluksella; ylläpitäjät käyttävät sitä.
+1900|Jokainen lomake on suojattu väärennöksiltä, ladatut kuvat koodataan uudelleen, ja tiukat turvaotsakkeet estävät sivuston kehystämisen ja vieraiden skriptien lataamisen.
+1901|Julkiset maksuprosentit, kirjanpidon tarkistus ja tilastot ovat kaikkien nähtävillä.
+1902|Oikeat USDC:t: suunnitelma
+1903|Oikeat USDC:t otetaan käyttöön, kun Econarcassa on tarpeeksi kansalaisia, jotta se on järkevää. Siihen asti kaikki on testirahaa.
+1904|Sitten jokaisella kansalaisella on henkilökohtainen lompakko Econarcassa. Täytät sen lähettämällä USDC:tä omasta lompakostasi tai pörssistä jossakin tuetussa verkossa.
+1905|Käytät sitä Econarcassa kuten nyt: hinta menee sulkutilille ja myyjälle, kun tilaus on valmis.
+1906|Voit milloin tahansa nostaa varat lompakkoosi tallentamiisi USDC-osoitteisiin. Sieltä voit pitää ne, lähettää ne kenelle tahansa tai vaihtaa ne paikalliseen rahaan pörssissä tai USDC:tä hyväksyvällä kortilla, missä se on sallittua.
+1907|Suuret sulkutilit pidetään lohkoketjun kaksi kolmesta -tileillä, henkilöllisyyden tarkistukset noudattavat kunkin maan lakia, eikä Econarca koskaan pyydä yksityisiä avaimiasi tai palautussanojasi.
+1908|Onko Econarca turvallinen?
+1909|Maksut odottavat sulkutilillä, kunnes tilaus on valmis, jokainen saldo tarkistetaan kahdenkertaisella kirjanpidolla, yhteydet käyttävät kvantinkestävää salausta, ja riidat ratkaisevat pätevät arvioijat tai henkilökunta. Pilotin aikana käytetään vain testi-USDC:tä, joten oikeaa rahaa ei ole vaarassa.
+1910|Onko Econarca ilmainen?
+1911|Liittyminen, julkaiseminen ja selaaminen ovat ilmaisia. Pieni palkkio otetaan vain toteutuneista myynneistä; jokaisen markkinan prosentti on julkinen.
+1912|Mitä on USDC?
+1913|USDC on digitaalinen dollari: yhden USDC:n on tarkoitus olla yhden Yhdysvaltain dollarin arvoinen. Econarca käyttää sitä, jotta eri maiden ihmiset voivat käydä kauppaa yhdellä valuutalla. Pilotissa kaikki USDC on testirahaa.
+1914|Miten ansaitsen rahaa Econarcassa?
+1915|Myy palveluja, työtä, tuotteita tai tavaroita, joita et enää tarvitse; työskentele yritykselle Econarcassa; voita avustuksia valtionkassasta; ja saa kuukausittainen osallistumisbonus, kun tuot todellista kauppaa maahasi.
+1916|Miten kuukausibonus toimii?
+1917|Joka kuukausi 49 % alustan voitosta maassasi jaetaan sen kansalaisille osallistumisen mukaan: omien myyntiesi palkkiot lasketaan 70 %:n painolla, ja maahasi esittelemiesi kansalaisten palkkiot lasketaan täysinä heidän ensimmäiset 24 kuukauttaan. Uskollisuus nostaa osuuttasi enintään kaksinkertaiseksi kahdessa vuodessa.
+1918|Miksi voitto jaetaan maittain?
+1919|Jotta maassa ansaittu jää sen luoneille ihmisille. Maa, jossa on paljon jäseniä, ei voi viedä pienemmän maan osuutta.
+1920|Mitä maksuja maksan?
+1921|Ostaja maksaa ilmoitetun hinnan. Myyjä saa sen vähennettynä markkinan alustapalkkiolla ja maan verolla. Molemmat summat näytetään jokaisessa ilmoituksessa ennen ostoa.
+1922|Miten rahani on suojattu, kun ostan?
+1923|Maksusi odottaa sulkutilillä. Myyjä saa sen, kun vahvistat toimituksen, kun vapautusaika umpeutuu ilman valitusta tai riidan ratkaisun jälkeen.
+1924|Mitä tapahtuu, jos tilauksessa menee jotain vikaan?
+1925|Avaa tapaus tilauksestasi. Myyjällä on kolme päivää aikaa vastata; jos ette ole samaa mieltä, kolme pätevää arvioijaa päättää; voit valittaa henkilökunnalle uusin tiedoin.
+1926|Kuka johtaa maatani Econarcassa?
+1927|Sen kansalaiset. Joka kuukausi he valitsevat kuvernöörin ja nelihenkisen neuvoston, jotka asettavat verot kiinteissä rajoissa ja päättävät valtionkassan summista, joista kaikki kansalaiset sitten äänestävät.
+1928|Voinko ehdottaa jotakuta muuta kuvernööriksi tai neuvostoon?
+1929|Kyllä. Ehdota Kansankokouksessa toista kansalaista passin numerolla tai koko nimellä. Hän ilmestyy listalle vasta hyväksyttyään.
+1930|Voivatko valetilit voittaa vaaleja tai äänestyksiä?
+1931|Eivät. Äänet lasketaan yksi henkeä kohden, samasta verkosta tulevat tilit lasketaan yhdessä kerran, ja valtionkassan äänestyksiin tarvitaan vähintään 14 päivää vanha tili, jolla on todellinen maine.
+1932|Miten kirjaudun turvallisemmin?
+1933|Ota tililläsi käyttöön toinen vaihe: salasanan jälkeen syötät koodin todennussovelluksesta.
+1934|Käyttääkö Econarca kvantinkestävää salausta?
+1935|Kyllä. Sivusto neuvottelee hybridin avaintenvaihdon X25519 ja ML-KEM-768, ja palvelimien SSH tarjoaa ensin kvantinkestävää avaintenvaihtoa.
+1936|Mikä teknologia pyörittää Econarcaa?
+1937|Python ja FastAPI, PostgreSQL-tietokanta kahdenkertaisella kirjanpidolla ja Caddy-verkkopalvelin Ubuntu Linux -palvelimilla.
+1938|Voinko käyttää Econarcaa omalla kielelläni?
+1939|Kyllä. Econarca on saatavilla 77 kielellä ja avautuu maasi kielellä; voit vaihtaa sen jokaisen sivun alareunasta.
+1940|Voinko käydä kauppaa muiden maiden ihmisten kanssa?
+1941|Kyllä. Palveluja voi ostaa mistä tahansa. Toisesta maasta tuleviin tavaroihin voi kohdistua ostajan maan asettama tuontitulli, joka näytetään ennen maksua.
+1942|Miten oikeat USDC:t tulevat toimimaan?
+1944|Miten voin käyttää oikeita USDC:itä Econarcan ulkopuolella?
+1945|Nosta ne omaan lompakkoosi ja lähetä ne sitten kenelle tahansa, pidä ne tai vaihda ne paikalliseen rahaan pörssissä tai USDC:tä hyväksyvällä kortilla, missä laki sen sallii.
+1946|Pyytääkö Econarca koskaan yksityisiä avaimiani?
+1947|Ei koskaan. Econarca ei koskaan pyydä yksityisiä avaimiasi tai palautussanojasi.
+1948|Kuka on Econarcan takana?
+1949|Econarcan on rakentanut ja sitä ylläpitää Qubitpage. Yhteys: support@econarca.com.
+70|Ryhdy kansalaiseksi
+1950|Paina Ryhdy kansalaiseksi.
+1951|Anna nimesi, sähköpostisi ja salasana, ja valitse maasi sekä kaupunkisi tai kyläsi.
+1952|Lunasta ilmaiset testi-USDC:si Lompakosta.
+1953|Myy palvelu tai tuote
+1954|Avaa Myy.
+1955|Valitse markkina, kirjoita selkeä otsikko ja kuvaus, lisää kuvia ja aseta hinta.
+1956|Julkaise. Ilmoituksesi näkyy maasi markkinoilla ja yrityssivullasi.
+1957|Osta turvallisesti
+1958|Löydä tarvitsemasi Markkinoilta tai Yrityshakemistosta.
+1959|Lue ilmoituksessa näkyvät maksut ja paina Osta.
+1960|Rahasi odottavat sulkutilillä. Vahvista, kun olet saanut sen, mistä maksoit.
+1961|Avaa yrityssivu
+1962|Avaa Oma yrityssivu ja lisää ammattisi, kaupunkisi, palvelusi ja kuvia.
+1963|Lisää Y-tunnuksesi, jotta yritys tarkistetaan ja näytetään vahvistettuna.
+1964|Kutsu tiimisi, jotta siitä tulee yritys.
+1965|Ratkaise ongelma
+1966|Avaa tilaus ja valitse Avaa tapaus.
+1967|Kerro, mitä sovittiin ja mikä meni vikaan, ja lisää kuvia.
+1968|Odota myyjän vastausta; jos ette ole samaa mieltä, pyydä ratkaisua.
+1969|Äänestä ja asetu ehdolle
+1970|Avaa maasi Kansankokous.
+1971|Äänestä yhtä kuvernööriä ja yhtä neuvoston jäsentä; voit muuttaa ääntäsi vaalien sulkeutumiseen asti.
+1972|Asetu ehdolle tai ehdota toista kansalaista passin numerolla tai nimellä.
+1973|Osallistu valtionkassaan
+1974|Avaa Valtionkassa.
+1975|Ehdota käyttökohdetta: avustus yritykselle, julkiset työt, koulutus tai palkinnot, vastaanottajan ja summan kanssa.
+1976|Tue ehdotuksia, joista pidät, ja äänestä lopullisesta jaosta.
+1977|Kutsu ihmisiä ja ansaitse bonus
+1978|Avaa Kutsu ja kopioi linkkisi.
+1979|Jaa se maasi ihmisille, jotka myyvät oikeita asioita.
+1980|Joka kuukausi saat osuutesi maasi 49 %:n potista, ja se näkyy Lompakossasi.
+1981|Suojaa tilisi
+1982|Avaa tilisi asetukset.
+1983|Ota toinen vaihe käyttöön ja skannaa koodi todennussovelluksella.
+1984|Siitä lähtien kirjautuminen pyytää kuusinumeroista koodia salasanan jälkeen.
+1943|Oikeat USDC:t otetaan käyttöön, kun Econarcassa on tarpeeksi kansalaisia, jotta se on järkevää. Silloin täytät Econarca-lompakkosi omasta USDC-lompakostasi tai pörssistä, maksat sulkutilin kautta kuten nyt ja nostat tallennettuihin osoitteisiisi milloin haluat.
+1987|Malli lisää ilmoituslomakkeeseen omia kenttiäsi, esimerkiksi puhelinten tekniset tiedot tai autojen tiedot. Sen CSV:ssä on sarake jokaiselle kentälle, joten voit täyttää monta tuotetta taulukkoon ja tuoda ne.
+1988|Tili
+1989|Talleta oikeaa USDC:tä
+1990|Talletettu yhteensä
+1991|AliExpress ja Alibaba: tuotelistan vienti myyjäkeskuksesta.
+1992|Kaikki oikean USDC:n tapahtumat Econarcassa
+1993|Näytä uudet tuotteet myös pääsyötteessä (päivärajan puitteissa)
+1994|Amazon: Varasto, Varastoraportit, Kaikki ilmoitukset -raportti tai varastotiedosto.
+1995|Summa
+1996|Mikä tahansa kunto
+1997|Mikä tahansa taulukko, jossa on otsikko- ja hintasarake.
+1998|Käytä
+1999|Takaisin
+2000|Lohkoketju
+2001|CarphaCom-kaupat: Tuotteet, Vie CSV-muotoon ja lataa se sitten tänne.
+2002|Muuta prosentilla, esimerkiksi 10 tai -15
+2003|Vaihda pääluokka
+2004|Muuta hintaa %
+2005|Tarkista sarakkeet
+2006|Valitse
+2007|Valitse, montako haluat lisätä. Täytät lomakkeen toisensa jälkeen samalla sivulla: kuvat, otsikko, kuvaus, hinta ja missä se näkyy. Tallenna, niin seuraava avautuu valmiiksi samalla markkinalla, luokalla ja paikkakunnalla.
+2008|Valitsen myöhemmin
+2009|Valitse toiminto
+2010|Koodi
+2011|Väri / koko
+2012|Värit (pilkuilla eroteltuina)
+2013|Kunto
+2014|Luo useita
+2015|Luo useita ilmoituksia
+2016|Poistetaanko tämä malli?
+2017|Poistetaanko {n} ilmoitusta pysyvästi?
+2018|Tiedot
+2019|Lataa sen CSV
+2020|Lataa esimerkki-CSV
+2021|Aiemmat tuonnit
+2022|Econarcan osoite
+2023|Econarca yhdisti sarakkeesi kenttiinsä. Korjaa väärät; vain otsikko ja hinta ovat pakollisia.
+2024|Muokkaa yksi kerrallaan
+2025|Muokkaa mallia
+2026|Jokainen oikean USDC:n siirto Econarcan ja lohkoketjun välillä, ja linkki sen tarkistamiseen julkisessa selaimessa.
+2027|Esimerkki mallille
+2028|Vie CSV-muotoon
+2029|Kentät, yksi riviä kohden
+2030|Tiedosto
+2031|Tiedosto (CSV, TSV, Excel .xlsx, JSON tai XML, enintään 5000 tuotetta)
+2032|Valmis
+2033|Lähettäjä
+2034|Myös Google Merchantin tuotesyötteet (XML) toimivat.
+2035|Ovatko ne jo taulukossa?
+2036|Kallein ensin
+2037|Montako ilmoitusta
+2038|Käytän oletuksena
+2039|Tuo tiedostosta
+2040|Tuo ilmoituksia
+2041|Tuo ilmoituksia tiedostosta
+2042|Tuo {n} tuotetta
+2043|Saman tiedoston tuominen uudelleen päivittää saman koodin tuotteiden hinnan, varaston ja tekstin kopioiden sijaan.
+2044|Ilmoitusmallit
+2045|Lataa lisää
+2046|Näiden tuotteiden pääluokka (hakua ja pääsyötettä varten)
+2047|Pääsyöte tänään: {n}/{max} käytetty. Rajan ylittävät ilmoitukset pysyvät kaupassasi ja haussa.
+2048|USDC-osoitteeni
+2049|Lohkoketjusiirtoni
+2050|Kauppani luokat
+2051|Nimi
+2052|Uusi
+2053|Uusi luokka
+2054|Uusi hinta USDC:nä
+2055|Uusi malli
+2056|Ei vielä siirtoja.
+2057|Ei osumia. Kokeile muita sanoja tai toista luokkaa.
+2058|Vanhimmat
+2059|Vain USDC tässä verkossa. Muut kolikot tai verkot menetetään. Lohkoketjusiirtoja ei voi perua.
+2060|Vain kaupassani
+2061|Vain omani
+2062|Aktiiviset
+2063|Sivut
+2064|Talletettu
+2065|Puhelimet
+2066|Kuvat
+2067|Tiedoston kuvat ladataan taustalla; ne näkyvät ilmoituksissa muutamassa minuutissa.
+2068|PrestaShop ja OpenCart: luettelon vienti CSV-muotoon.
+2069|Esikatselu
+2070|Edellinen
+2071|Tiedoston hinnat ovat valuutassa {c}. Montako USDC:tä on 1 {c}?
+2072|Tuotetiedot: koodi, varasto, kunto, värit, koot
+2073|Tuotteet näkyvät aina kaupassasi ja haussa. Tiedoston luokista tulee kauppasi luokat.
+2074|Siirrä kaupan luokkaan
+2075|Pikamuokkaus
+2076|Lue tiedosto
+2077|Oikea USDC
+2078|Oikeaa USDC:tä ei ole vielä otettu käyttöön. Toistaiseksi kaikki Econarcassa on testi-USDC:tä; tämä sivu täyttyy, kun oikea USDC alkaa.
+2079|Ratkaisukeskuksen säännöt
+2080|Rivi
+2081|Rivit
+2082|Ohitetut rivit
+2083|Ohitettavat rivit
+2084|Tallenna ja lopeta
+2085|Tallenna ja seuraava
+2086|Tallenna ensin alle yksi omista USDC-osoitteistasi.
+2087|Tallenna malli
+2088|Hae nimellä tai koodilla
+2089|Näytä ilmoitukseni
+2090|Valitse
+2091|Valitse kaikki tältä sivulta
+2092|Myy oikealla USDC:llä
+2093|Lähetä USDC:tä {net}-verkossa tähän osoitteeseen jostakin alle tallennetusta osoitteesta. Se lisätään saldoosi muutaman vahvistuksen jälkeen.
+2094|Aseta hinta
+2095|Aseta varasto
+2096|Kaupan luokka
+2097|Kaupan luokan nimi (tyhjä = ei mitään)
+2098|Shopify: Products, Export.
+2099|Näytä pääsyötteessä
+2100|Koot (pilkuilla eroteltuina)
+2101|Ohitettu
+2102|Loppuunmyyty
+2103|Alku
+2104|Varasto
+2105|Varasto (tyhjä = ei lasketa)
+2106|Lopeta tähän
+2107|Tuki
+2108|Malli (valinnainen)
+2109|Mallit ja luokat
+2110|Mallit ja kaupan luokat
+2111|Testi-USDC
+2112|Econarcan osoitteen saldon selaimessa on aina katettava kaikkien kansalaisten oikea USDC; Läpinäkyvyys-sivun kirjanpidon tarkistus näyttää kirjojen sisäpuolen.
+2113|Sinetti piirretään uudelleen aina, kun kansalainen liittyy.
+2114|Tämä tuonti peruttiin.
+2115|Valitse ensin vähintään yksi ilmoitus.
+2116|Omaan osoitteeseeni
+2117|Siirrot
+2118|Ota ensin tililläsi käyttöön toinen vaihe (todennuskoodi).
+2119|USDC-selain
+2120|Päivitä esikatselu
+2121|Päivitetty
+2122|Lataa tuotetiedosto toisesta kaupastasi tai itse täyttämäsi taulukko. Econarca tunnistaa sarakkeet itse; sinä tarkistat ne ja näet esikatselun ennen kuin mitään julkaistaan.
+2123|Käytä kaikkia {n} tulosta
+2124|Käytä yhtä malleistani
+2125|Mitä
+2126|Milloin
+2127|Milloin (UTC)
+2128|Mistä tiedosto voi olla peräisin
+2129|Värien tai kokojen kanssa ostaja valitsee yhden ennen maksamista. Varaston kanssa ilmoitus näyttää Loppuunmyyty nollassa.
+2130|Nostettu yhteensä
+2131|WooCommerce: Tuotteet, Vie (CSV).
+2132|Kirjoita jokaiselle riville kentän nimi. Lisää luetteloa varten kaksoispiste ja pilkuilla erotetut vaihtoehdot, numeroille (numero) ja loppuun *, jos kenttä on pakollinen. Esimerkki: Väri: Musta, Valkoinen *
+2133|Oma koodisi (SKU)
+2134|Maasi arvataan internetosoitteesi perusteella, jotta sivusto avautuu kielelläsi; voit vaihtaa molemmat milloin tahansa.
+2135|Omat luokkasi, jotka näkyvät kauppasivullasi. Econarcan pääluokat pysyvät samoina hakua ja pääsyötettä varten.
+2136|eBay: Seller Hub, Raportit, Lataukset, aktiiviset ilmoitukset (CSV) tai File Exchange -tiedosto.
+2137|kenttää
+2138|ilmoitusta
+2139|luonut
+2140|ei tiedostossa
+2141|ei vielä asetettu
+2142|sivu {p}/{n}
+2143|ehdottaja
+2144|oikea
+2145|oikea USDC
+2146|kierros
+2147|henkilökunta
+2148|varasto
+2149|testi-USDC
+2150|kyllä
+2151|{a} uutta ilmoitusta, {b} päivitetty, {c} ohitettu.
+2152|{a} tuotetta valmiina, {b} riviä ohitetaan.
+2153|{n} ilmoitusta
+2154|{n} riviä
+2155|Markkinointi ja sosiaalinen media
+2156|Lakiasiat ja paperityöt
+2157|Musiikki ja ääni
+2158|Hallinto ja asiakaspalvelu
+2159|Muutot ja kuljetus
+2160|Laitteiden ja puhelinten korjaus
+2161|Hiukset ja kauneus
+2162|Hoiva ja lastenhoito
+2163|Tapahtumat ja pitopalvelu
+2164|Tietokoneapu
+2165|Autokorjaamo
+2166|Puhelimet ja tarvikkeet
+2167|Tietokoneet ja tabletit
+2168|Kodinkoneet
+2169|Puutarha ja tee-se-itse
+2170|Työkalut
+2171|Vauvat ja lapset
+2172|Lelut ja pelit
+2173|Kengät ja laukut
+2174|Kirjat, elokuvat ja musiikki
+2175|Toimisto ja koulu
+2176|Auton osat ja tarvikkeet
+2177|Taide ja keräilyesineet
+2178|Teollisuus ja yritykset
+2179|Juhlat ja lahjat
+2180|Koti ja puutarha
+2181|Juomat
+2182|Liha ja kala
+2183|Paikallinen käsityö
+2184|Uusi, muu (avattu pakkaus)
+2185|Kunnostettu
+2186|Käytetty
+2187|Osiksi tai rikki
+2188|Osuutesi
+2189|Kaikki, mikä lasketaan osuuteesi osallistujien rahastosta, ja kaikki, mikä ei lasketa, päivämäärineen. Maksut tulevat Econarca-saldollesi.
+2190|Miten osuutesi lasketaan
+2191|Omat myyntisi: kun ostajan rahat vapautetaan sinulle, Econarca pitää palkkionsa. 70 % tästä palkkiosta lasketaan sinulle pisteiksi.
+2192|Kutsumasi ihmiset: kun kutsumasi kansalainen, joka asuu maassasi, myy jotain, koko palkkio lasketaan sinulle pisteiksi kyseisen kansalaisen ensimmäisten 24 kuukauden ajan.
+2193|Uskollisuus: pisteesi kerrotaan luvulla 1,0 ensimmäisenä kansalaiskuukautenasi, ja kerroin nousee tasaisesti 2,0:aan 24 kuukaudessa.
+2194|Maan rahasto: joka kuukausi {p} % maassasi syntyneestä voitosta jaetaan sen kansalaisten kesken pisteiden suhteessa. Kun osallistujia on vähintään 20, kukaan ei saa yli 5 % rahastosta.
+2195|Milloin: myynti lasketaan siihen kuukauteen, jona rahat vapautettiin myyjälle. Kuukausi maksetaan {d} päivää sen päättymisen jälkeen, kun Econarca on tarkistanut sen. Palautetut tai perutut myynnit eivät koskaan laske, ja vielä talletuksessa tai riidassa oleva myynti lasketaan vasta, kun rahat vapautetaan.
+2196|Esimerkki alusta loppuun
+2197|Maaliskuussa myyt tuotteen 200 USDC:llä. Kauppojen palkkio on {r} %, joten Econarca pitää {f} USDC: saat {p} pistettä (70 %).
+2198|Ana, jonka kutsuit, myy maaliskuussa 500 USDC:llä. Econarca pitää {f} USDC: saat {f} pistettä (100 %, se on hänen 3. kuukautensa).
+2199|Olet ollut kansalainen 12 kuukautta, joten uskollisuus on 1,5: ({a} + {b}) x 1,5 = {c} pistettä.
+2200|Maasi kaikilla kansalaisilla on yhteensä {t} pistettä maaliskuussa, ja maan rahasto maaliskuulle on 1 000 USDC. Osuutesi: {c} / {t} = 1 %, eli 10,00 USDC.
+2201|Maaliskuu päättyy 31. maaliskuuta; {d} päivän odotuksen jälkeen kuukausi voidaan maksaa 30. huhtikuuta alkaen. Kun Econarca on tarkistanut sen, saldollesi tulee 10,00 USDC. Jos Anan ostaja olisi saanut rahansa takaisin, hänen myyntinsä ei laskisi ja saisit vähemmän.
+2202|Econarca tarkistaa jokaisen maksun ennen sen tekemistä ja voi pidättää maksun, esimerkiksi jos se havaitsee valemyyntejä toisiinsa liittyvien tilien välillä. Pelkistä rekisteröitymisistä ei makseta mitään.
+2203|Kuukausi kerrallaan
+2204|Kuukausi
+2205|Myyntisi: palkkio
+2206|Kutsutut kansalaiset: palkkio
+2207|Uskollisuus
+2208|Pisteet
+2209|Maksu
+2210|ei mitään tässä kuussa
+2211|tarkistettavana
+2212|alkaen
+2213|Ei vielä pisteitä. Ne alkavat ensimmäisestä vapautetusta myynnistäsi tai kutsumasi kansalaisen ensimmäisestä myynnistä.
+2214|Sinulle laskettavat myynnit
+2215|Myynti
+2216|Palkkio
+2217|Tila
+2218|Lasketaan kuukauteen
+2219|sinä
+2220|testi
+2221|riidassa
+2222|maksetaan alkaen
+2223|ei laske
+2224|kun rahat vapautetaan
+2225|Ei vielä mitään.
+2226|Liittyi
+2227|Lasketaan sinulle asti
+2228|Valmiit myynnit
+2229|Palkkio heiltä
+2230|asuu toisessa maassa: ei laske
+2231|Saadut maksut
+2232|Maksettu
+2233|Verkkomaksut ja Econarcan palkkiot
+2234|On kaksi eri kulua, eikä niitä koskaan sekoiteta.
+2235|Econarcan palkkio
+2236|Prosenttiosuus jokaisesta myynnistä, jonka Econarca pitää, kun rahat vapautetaan myyjälle. Hinnat ovat julkisia Läpinäkyvyys-sivulla. Osa palkkioiden voitosta jaetaan osallistuville kansalaisille.
+2237|Verkkomaksu
+2238|USDC on lohkoketjussa. Jokainen siirto lohkoketjussa maksaa pienen maksun, joka maksetaan verkolle (ei Econarcalle). Econarcan käyttämässä verkossa se on yleensä sentin murto-osa; Econarca näyttää maksun ennen kuin vahvistat.
+2239|Mitä tapahtuu
+2240|Lohkoketjussa?
+2241|Verkkomaksu
+2242|Lisäät USDC:tä lompakostasi tai pörssistä Econarca-osoitteeseesi
+2243|Lompakkosi tai pörssi maksaa siirron osoitteeseesi. Siirto Econarcan talletuslompakkoon maksaa toisen pienen maksun, joka vähennetään saamastasi summasta.
+2244|Ostat jotain: rahat menevät talletukseen
+2245|ei
+2246|ei mitään: USDC on jo Econarcan talletuslompakossa; vain kirjanpito muuttuu
+2247|Rahat vapautetaan myyjälle
+2248|ei mitään
+2249|Ostaja saa rahansa takaisin
+2250|Saat osuutesi osallistujien rahastosta
+2251|ei mitään: se tulee Econarca-saldollesi
+2252|Lähetät USDC:tä ulos: omaan lompakkoosi, toiselle henkilölle tai pörssiin
+2253|sinä maksat, näytetään ennen vahvistusta ja lisätään summaan
+2254|Econarca säilyttää jokaisen kansalaisen USDC:t omassa talletuslompakossaan, joten ostot, myynnit, palautukset ja maksut Econarcan sisällä eivät liikuta kolikoita lohkoketjussa eivätkä maksa verkkomaksua. Lohkoketjua käytetään vain, kun USDC tulee sisään tai lähtee ulos. Jokainen tällainen siirto näkyy julkisessa selaimessa.
+2255|Vastaanota USDC
+2256|Henkilökohtainen USDC-osoitteesi. Lähetä siihen USDC:tä mistä tahansa lompakosta tai pörssistä, vain verkossa {net}.
+2257|Verkkomaksu: verkko veloittaa lähettäjältä siirron tähän osoitteeseen. Sen jälkeen Econarca siirtää USDC:t talletuslompakkoonsa, mikä maksaa nyt noin {f} USDC; se vähennetään saamastasi summasta. Econarca ei pidä siitä mitään.
+2258|Hanki oma USDC-osoite vastaanottaaksesi rahaa mistä tahansa lompakosta tai pörssistä.
+2259|Luo USDC-osoitteeni
+2260|Lähetä USDC
+2261|Osoitteeseen: omaan lompakkoosi, toisen henkilön lompakkoon tai pörssiin
+2262|Verkkomaksu nyt: {f} USDC, lisätään summaan ja maksetaan verkolle, ei Econarcalle.
+2263|Yhteensä veloitetaan saldostasi
+2264|verkkomaksu
+2265|Pelkistä rekisteröitymisistä ei makseta mitään.
+2266|Osuutesi: miten se lasketaan, esimerkin kanssa
+2267|Verkkomaksut
+2268|Henkilökohtainen USDC-osoitteesi on valmis.
+2269|Henkilökohtaiset osoitteet eivät ole vielä valmiita. Yritä myöhemmin.
+2270|Se on osoite Econarcan sisällä. Maksaaksesi kansalaiselle käytä itse Econarcaa: se ei maksa verkkomaksua.
+2271|Osoitteen on oltava 0x ja sen perässä 40 kirjainta ja numeroa.
+2272|Siirretty talletuslompakkoon
+2273|Siirrosta maksettu verkkomaksu
+2274|Saldosi täytyy kattaa summa ja verkkomaksu.
+2275|Ei myyntisähköposteja.
+2276|Pyytämättömät tarjoukset verkkopalveluista, hakukoneoptimoinnista, markkinoinnista ja vastaavista joutuvat automaattisesti mustalle listalle, ja ne ilmoitetaan roskapostina lähettäjän sähköpostipalveluun.
+2277|Econarca rakentaa ja ylläpitää nämä palvelut itse. Jos haluat todistaa osaamisesi hakukoneoptimoinnissa tai markkinoinnissa, ryhdy kansalaiseksi ja tuo tänne oikeita ihmisiä, jotka käyvät kauppaa: saat palkkion heidän kaupoistaan, ja vain siten palveluista maksetaan Econarcassa.
+2278|Econarca on innovaatio, jota voit auttaa rakentamaan paremman elämän puolesta, tai voit yksinkertaisesti jatkaa matkaa.
+2279|Vain kansalaiset, joilla on Econarca-tili, voivat lähettää viestejä ja ilmoituksia. Kirjaudu ensin sisään tai ryhdy kansalaiseksi.
+2280|Roskapostitarkistus: kirjoita yhteenlaskun tulos
+2281|Viesti näyttää automaattiselta, eikä sitä lähetetty.
+2282|Tarkistus vanheni. Ratkaise uusi yhteenlasku ja lähetä uudelleen.
+2283|Lomake lähetettiin liian nopeasti. Odota hetki ja lähetä uudelleen.
+2284|Tulos on väärin. Kokeile uutta yhteenlaskua.
+2285|Vain oikeita ihmisiä.
+2286|Jokainen tili kuuluu oikealle henkilölle tai yritykselle, jolla on oikea henkilöllisyys. Järjestelmiemme roskapostitukseen luodut tilit poistetaan, suljetaan pysyvästi ja ilmoitetaan viranomaisille.
+2287|Kunnes vahvistat henkilöllisyytesi henkilöllisyystodistuksella tai yrityksen asiakirjoilla, voit julkaista yhteisillä sivuilla, kuten syötteessä, vain kerran kahdessa päivässä.
+2288|Rekisteröidyn oikealla henkilöllisyydelläni ja hyväksyn nämä säännöt.
+2289|Vahvista, että rekisteröidyt oikealla henkilöllisyydelläsi ja hyväksyt roskapostin vastaiset säännöt.
+2290|Roskaposti verkkopalveluista, hakukoneoptimoinnista tai markkinoinnista päätyy mustalle listalle ja ilmoitetaan automaattisesti. Haluatko todistaa osaamisesi? Ryhdy kansalaiseksi, tuo kauppaa käyviä oikeita ihmisiä ja ansaitse palkkioita.
+2291|Tiedotteet
+2292|Ketjun tunnus
+2293|Econarca lähettää vain {net}-verkossa. Varmista, että lompakko tai pörssi, johon lähetät, vastaanottaa USDC:tä {net}-verkossa; muuten rahat voivat kadota.
+2294|Vastaanottava osoite vastaanottaa USDC:tä {net}-verkossa.
+2295|Vahvista, että vastaanottava osoite vastaanottaa USDC:tä tässä verkossa.
+2296|Pelin tulli ja oikea tulli ovat kaksi eri asiaa.
+2297|Econarcan tuonti- ja vientitullit ovat osa peliä: jokaisen maan kansalaisten valitsema kuvernööri päättää tasosta, ja rahat menevät maan valtionkassaan, joka jaetaan kansalaisten kesken kaikkien hyväksi.
+2298|Oikeat tullit, arvonlisävero ja säännöt oikeiden maiden välillä lähetettäville fyysisille tavaroille ovat erillinen asia. Oikeat maat päättävät niistä Econarcan ulkopuolella, ja ostajan ja myyjän on noudatettava niitä. Econarca ei peri niitä, eikä pelin tulli korvaa niitä.
+2299|Tuontitulli on ostajan maan pelitulli. Oikeat tullit ja verot fyysisten tavaroiden lähettämisestä ovat erikseen ja noudattavat oikeiden maiden sääntöjä.
+2300|Lisää
+2301|Tämä on pelin tulli; se menee maasi valtionkassaan. Fyysisten tavaroiden oikeasta tullista päättävät oikeat maat, ei täällä.
+2302|pelissä, valtionkassaan; oikea tulli on erikseen
+2303|Valuuttakurssit
+2304|Paljonko 1 USDC on oikeina valuuttoina. USDC on digitaalinen dollari: 1 USDC:n voi vaihtaa 1 Yhdysvaltain dollariin. Kurssit muuttuvat päivittäin; pankkisi tai pörssisi voi antaa hieman eri kurssin.
+2305|Valuutta
+2306|maasi
+2307|Paljonko 1 USDC on euroina, dollareina, jeneinä ja kaikkina muina valuuttoina, päivitetään päivittäin.
+2308|Vahvista henkilöllisyytesi
+2309|Econarca on oikeille ihmisille ja oikeille yrityksille. Vahvistetut kansalaiset julkaisevat vapaasti; siihen asti voit julkaista yhteisillä sivuilla, kuten syötteessä ja torilla, kerran kahdessa päivässä.
+2310|Henkilöllisyytesi on vahvistettu.
+2311|Asiakirjasi odottavat tarkistusta.
+2312|Saat sähköpostin, kun ne on tarkistettu.
+2313|Viimeisimpiä asiakirjojasi ei hyväksytty.
+2314|Vahvistan
+2315|itseni, henkilöllisyystodistuksella
+2316|yritykseni, sen rekisteriasiakirjoilla
+2317|Koko virallinen nimi, tai yrityksen rekisteröity nimi
+2318|Asiakirja
+2319|Henkilökortti
+2320|Ajokortti
+2321|Kaupparekisteriote
+2322|Yrityksen Y-tunnus (vain yritykset)
+2323|Kuvat asiakirjasta: etupuoli, takapuoli ja kuva, jossa pidät sitä kädessäsi (enintään 3)
+2324|Vain Econarcan tarkistustiimi näkee nämä kuvat. Ne poistetaan 30 päivää päätöksen jälkeen; vain tulos säilytetään.
+2325|Lähetä tarkistettavaksi
+2326|Vahvistettu henkilöllisyys
+2327|Kiitos. Asiakirjasi odottavat tarkistusta; saat viestin, kun ne on tarkistettu.
+2328|Kunnes henkilöllisyytesi on vahvistettu, voit julkaista täällä kerran kahdessa päivässä. Vahvista henkilöllisyytesi julkaistaksesi enemmän.
+2329|Henkilöllisyytesi on jo vahvistettu.
+2330|Asiakirjasi odottavat jo tarkistusta.
+2331|Kirjoita koko virallinen nimesi, tai yrityksen rekisteröity nimi.
+2332|Kirjoita yrityksen Y-tunnus.
+2333|Lisää kuva asiakirjasta.
+2334|Nostot tililtäsi on keskeytetty, kun Econarca tarkistaa sitä. Kirjoita tukeen, jos tarvitset apua.
+2335|Nostettavissa: {a} USDC. Pidätetty uusista myynneistä: {h} USDC, vapautuu {d}.
+2336|Myynnin rahat voi nostaa {n} päivää sen jälkeen, kun ostajan rahat on vapautettu sinulle. Uudet myyjät odottavat 14 päivää; 90 päivän ja 10 valmiin myynnin jälkeen ilman hävittyä riitaa odotus on 7 päivää. Tämä suojaa ostajia ja rehellisiä myyjiä petoksilta.
+2337|Osa saldostasi tulee uusista myynneistä ja on vielä pidätettynä. Voit nostaa sen, kun pidätys päättyy; päivämäärä näkyy lompakossasi.
+2338|Maksettu, odottaa myyjää
+2339|Tilausta valmistellaan
+2340|Lähetetty
+2341|Toimitettu
+2342|Vastaanotettu
+2343|Tila kuljetusyhtiössä
+2344|Valmistelen tilausta
+2345|Kirjoita paketeille kuljetusyhtiön tai postin seurantanumero. Econarca seuraa pakettia ja merkitsee tilauksen toimitetuksi, kun kuljetusyhtiö tekee niin.
+2346|Luovutettu henkilökohtaisesti, ilman kuljetusyhtiötä
+2347|Merkitse lähetetyksi
+2348|Tätä tilausta ei voi nyt muuttaa.
+2349|Kirjoita kuljetusyhtiön tai postin seurantanumero tai valitse henkilökohtainen luovutus.
+2350|Ostaja näkee, että valmistelet tilausta.
+2351|Merkitty lähetetyksi. Ostaja voi seurata pakettia.
+2352|Lasku
+2353|Laskut
+2354|Kun yritys myy Econarcassa, myynnin valmistuttua laaditaan automaattisesti lasku, jossa on molempien osapuolten tiedot ja summa USDC:nä sekä kummankin osapuolen paikallisessa valuutassa sillä hetkellä. Myyjä ja ostaja löytävät sen täältä ja voivat tulostaa sen tai tallentaa PDF:nä.
+2355|Laskutustietosi
+2356|Y-tunnus tai ALV-numero (valinnainen)
+2357|Jos jätät tyhjäksi, Econarca käyttää vahvistettua henkilöllisyyttäsi, kauppasivusi yritystietoja sekä kaupunkiasi ja maatasi.
+2358|Päivämäärä
+2359|Testi
+2360|Ei vielä laskuja. Ne näkyvät, kun yrityksen myynti valmistuu.
+2361|Avaa kauppasivu, jos haluat laatia laskuja myynneistäsi.
+2362|Kauppasivu
+2363|Tulosta tai tallenna PDF:nä
+2364|Testi-USDC: oikeaa rahaa ei maksettu. Tämä ei ole verotuksellinen asiakirja.
+2365|Y-tunnus tai ALV-numero
+2366|Henkilöllisyys vahvistettu Econarcassa
+2367|Määrä
+2368|Arvo paikallisessa valuutassa myyntihetkellä
+2369|USDC on digitaalinen dollari (1 USDC = 1 Yhdysvaltain dollari). Kurssit tallennettu {at}, lähde: {src}. Veroviranomainen voi vaatia oman virallisen kurssinsa (esimerkiksi keskuspankin kurssin kyseiseltä päivältä).
+2370|Econarca laati tämän automaattisesti tiedoista, jotka myyjä ja ostaja antoivat profiileissaan. Myyjä vastaa maansa laskutus- ja verosääntöjen noudattamisesta, kuten kansallisista verkkolaskujärjestelmistä.
+2371|Pelin tuontitulli (maan valtionkassa Econarcassa, ei oikea vero)
+2372|Tallennettu. Uudet laskut käyttävät näitä tietoja.
+2373|Summa ei voi olla suurempi kuin ehdotuksessa pyydettiin.
+2374|Summat yhteensä ylittävät kierroksen budjetin.
+2375|Julkaisu muutettu.
+2376|Kommentti muutettu.
+2377|Ilmoitus muutettu.
+2378|Vain kirjoittaja voi muuttaa tätä ilmoitusta.

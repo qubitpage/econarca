@@ -1,0 +1,2378 @@
+0|Izimakethe
+1|Iwalethi
+2|Ama-oda
+3|Amazwe
+4|Ukucaca
+5|Ngena
+6|Bhalisa
+7|Phuma
+8|Iphrofayela yami
+9|Thengisa
+10|Okokuzama: i-USDC yokuzama kuphela.
+11|Amasevisi okude
+12|Umsebenzi endaweni
+13|Izitolo
+14|Izinto zomuntu siqu
+15|Endaweni
+16|Izikhangiso zamuva
+17|Akukho lutho lapha okwamanje.
+18|I-imeyili
+19|Iphasiwedi
+20|Igama elibukwayo
+21|Izwe
+22|Dala i-akhawunti
+23|Ibhalansi
+24|Thola i-USDC yokuzama engu-1,000
+25|Umlando
+26|Isikhangiso esisha
+27|Imakethe
+28|Isihloko
+29|Incazelo
+30|Intengo (USDC)
+31|Shicilela
+32|Thenga manje
+33|Umthengisi
+34|Intengo
+35|Imali yeqonga
+36|Intela yezwe
+37|Umthengisi uthola
+38|Umthengi
+39|Isimo
+40|Maka njengokuthunyelwe
+41|Qinisekisa ukwamukela
+42|Buyisela imali kumthengi
+43|Umthwali
+44|Inombolo yokulandelela
+45|Izakhamuzi
+46|Isikhwama sezwe
+47|Okukhiphayo
+48|Intela yamasevisi
+49|Intela yezimpahla
+50|Gcina
+51|Mayelana nami
+52|Amakhono nemisebenzi
+53|Iziqu
+54|Engeza iziqu
+55|Umnikezi
+56|Unyaka
+57|Isixhumanisi sobufakazi (https)
+58|kushiwo
+59|kuhloliwe
+60|Ama-oda aphelele
+61|Izikhangiso
+62|Vala isikhangiso
+63|kukhokhiwe
+64|kuthunyelwe
+65|kuphelele
+66|kubuyiselwe imali
+67|kuphikiswana
+68|Izwe elakhiwa ngokusebenza.
+69|Nikeza isevisi, thengisa okwenzayo, qasha umakhi. Umsebenzi uyiqiniso, inkokhelo yi-USDC, futhi izakhamuzi ziqhuba izwe.
+71|Joyina
+72|Mina
+73|Izwe
+74|Isakhamuzi kusukela
+75|Ukuklama, ikhodi, ukuhumusha, ukufundisa: umsebenzi ethulwa online.
+76|Abakhi, osomaphayiphi, ongoti bogesi, abahlanzi: umsebenzi owenziwa ekhelini lakho.
+77|Impahla entsha evela ezitolo zezakhamuzi ngokwazo.
+78|Izinto ezisetshenzisiwe, ezithengiswa isakhamuzi kusakhamuzi.
+79|Ukudla, izitshalo namasevisi eduze nawe.
+80|Azikho izikhangiso lapha okwamanje. Esakho singaba sokuqala.
+81|Azikho izinguquko zemali okwamanje. Thola i-USDC yakho yokuzama ukuze uqale.
+82|Awekho ama-oda okwamanje. Thenga noma thengisa okuthile futhi kuzovela lapha.
+83|Azikho iziqu ezengeziwe okwamanje.
+84|Buka ikhasi lami lomphakathi
+85|Ngena ukuze uthenge
+86|ubufakazi
+87|Umthombo wamahhala
+88|I-oda likhokhiwe
+89|I-oda likhishiwe
+90|I-oda libuyisiwe imali
+91|Ukuhlola incwadi yemali
+92|I-USDC yokuzama ekhishiwe
+93|Ibanjwe kuzo zonke ama-akhawunti
+94|Ezikhwameni zezakhamuzi
+95|Ku-akhawunti yesiqinisekiso
+96|Ezikhwameni zezwe
+97|Imali yeqonga eqoqiwe
+98|Yonke iyunithi ekhishiwe iyabalwa.
+99|Incwadi yemali ayifani. Opharetha usexwayisiwe.
+100|Umhlaba
+101|Khetha lapho ungena khona
+102|amazwe avuliwe
+103|avuleka kamuva
+104|Ngena
+105|Inhloko-dolobha
+106|Ulimi
+107|Amadolobha
+108|Amazwe
+109|Shintsha izwe
+110|Yonke ikhontinenti
+111|Thinta izwe emephini noma ohlwini.
+112|Idolobha noma idolobhana
+113|Wenzani?
+114|Umsebenzi
+115|Izikhungo
+116|Ibandla
+117|Yurophu
+118|Ameriki Enyakatho
+119|Ameriki Eningizimu
+120|Afrika
+121|Asia
+122|Ose-Shiya
+123|Bonisa wonke amazwe
+124|Bonisa izwe lami kuphela
+125|Izakhamuzi zizakhetha umbusi lapha futhi zivote ngentela yezwe.
+126|Iqukethe intela yawo wonke ama-oda aphelile. Izakhamuzi zinquma ukuthi isetshenziswa kanjani.
+127|Lonke izwe elivuliwe linezakhamuzi zalo, isikhwama sezwe nentela. Amanye amazwe ayavuleka njengoba uhlelo lokuzama lukhula.
+128|Isakhamuzi
+129|Umlimi noma umkhiqizi
+130|Umakhi
+131|Ongoti bogesi, usomaphayiphi noma umfaki
+132|Umbazi noma umenzi
+133|Umklami, usokhodayo noma uchwepheshe we-online
+134|Umnikazi wesitolo
+135|Umbhaki, umpheki noma umnikazi wendawo yokudlela
+136|Umthwali noma umshayeli
+137|Umngenisi noma umthumeli wempahla ngaphandle
+138|Umthengisi wezinto ezisetshenzisiwe
+139|I-akhawunti yami
+140|Imininingwane yephasiphothi
+141|Ukuphepha
+142|Iphasiwedi yamanje
+143|Iphasiwedi entsha
+144|Shintsha iphasiwedi
+145|Okungenani izinhlamvu eziyisi-8.
+146|Susa
+147|Bonisa
+148|Fihla
+149|Usuyisakhamuzi kakade?
+150|Umusha lapha?
+151|Izwe lakho alikwazi ukushintshwa ngemva kokujoyina.
+152|Ungene njengo
+153|Inombolo yesakhamuzi
+154|Engeza iziqu
+155|Ujoyina njengesakhamuzi sezwe olikhethayo. Uhlelo lokuzama lusebenzisa i-USDC yokuzama kuphela.
+156|I-imeyili noma iphasiwedi akulungile.
+157|Iphrofayela igcinwe.
+158|Iphasiwedi ishintshiwe.
+159|Iphasiwedi yamanje ayilungile.
+160|Iphasiwedi kumele ibe okungenani izinhlamvu eziyisi-8
+161|Imizamo eminingi kakhulu. Linda imizuzu engu-15 uzame futhi.
+162|Siyakwamukela, sakhamuzi. Thola i-USDC yakho yokuzama ukuze uqale.
+163|Leli zwe alikavuleki.
+164|Khetha izwe elivuliwe
+165|Awunayo i-USDC eyanele ewaletheni yakho.
+166|Iziqu zengeziwe njengezishiwo.
+167|Iziqu zisusiwe.
+168|Le i-imeyili isibhalisiwe kakade
+169|I-USDC yokuzama engu-1,000 ingezwe ewaletheni yakho.
+170|Imali ifakwe ku-akhawunti yesiqinisekiso. Umthengisi utshelwe ukuthi athumele.
+171|Kumakwe njengokuthunyelwe.
+172|Kuqinisekisiwe. Imali ikhishelwe umthengisi.
+173|Imali ibuyiselwe kumthengi.
+174|Impikiswano ihlolwa abahloli abathathu bezakhamuzi abakhethwe ngenkatho.
+175|Amacala avuliwe
+176|Amacala ahlolwe abahloli
+177|Amavoti abahloli abewaphonsile
+178|Amacala alindele ivoti lakho
+179|Icala
+180|Kuhlelwe
+181|Umthengi uthi
+182|Umthengisi uyaphendula
+183|Akukho mpendulo okwamanje.
+184|Isinqumo sakho
+185|Buyisela imali kumthengi
+186|Khokhela umthengisi
+187|Isizathu sakho
+188|Amagama omthengi nomthengisi afihliwe kubahloli. Amavoti amabili anquma icala.
+189|Phonsa ivoti lami
+190|Alikho icala elikulindele.
+191|Usebenze ku
+192|Amacala akho
+193|Abahloli abathathu bezakhamuzi bayanquma.
+194|sebevotile.
+195|Azikabi khona izakhamuzi ezanele zabahloli: opharetha uzonquma.
+196|Inkantolo isebenza kanjani
+197|Umthengi uvula impikiswano. Imali ihlala ku-akhawunti yesiqinisekiso.
+198|Izakhamuzi ezintathu ezivela emazweni womabili zikhethwa ngenkatho. Izinhlangothi nezakhamuzi zokubonisa azikwazi ukuba abahloli.
+199|Umthengisi angaphendula. Umhloli ngamunye ufunda zombili izinhlangothi futhi avote ngesizathu esibhaliwe.
+200|Amavoti amabili anquma: imali ibuyela kumthengi, noma iye kumthengisi.
+201|Umthengisi usengabuyisela imali, noma umthengi angaqinisekisa.
+202|Phendula impikiswano
+203|icala(amacala) alindele ivoti lakho.
+204|Izimpikiswano ezihlolwa abahloli bezakhamuzi.
+205|Ivoti lakho liqoshiwe. Siyabonga ngokukhonza.
+206|Impendulo yakho isefayelini lecala.
+207|Ihhovisi lezibalo
+208|Izibalo
+209|Izitembu
+210|okuphezulu kakhulu
+211|Izibalo zomphakathi zomnotho wonke, ezibalwe encwadini yemali. Ukuhwebelana kwezakhamuzi zokubonisa kufakiwe futhi kusebenzisa i-USDC yokuzama.
+212|Ukuhweba ezinsukwini ezingu-30
+213|Isivinini semali
+214|Ukusabalala kwengcebo (Gini)
+215|Ukuhweba ngosuku
+216|Ama-oda aphelile ngosuku
+217|Izakhamuzi ezintsha ngosuku
+218|izakhamuzi
+219|izakhamuzi zokubonisa
+220|Intengo ephakathi ngemakethe
+221|Lapho imali ikhona
+222|Isivinini semali: ukuhweba ezinsukwini ezingu-30 kuhlukaniswe ne-USDC esakazwayo. Gini: 0 kusho ukuthi wonke umuntu uphethe okufanayo, 1 kusho ukuthi isakhamuzi esisodwa siphethe konke.
+223|Izibalo zomphakathi zomnotho wonke.
+224|Ukuthengisa kokuqala
+225|Ukuthenga kokuqala
+226|Ovotayo
+227|Ama-oda ayishumi
+228|Onequliniso
+229|Ebhizinisini
+230|Obambe isikhundla
+231|Umhloli
+232|Umnikazi webhizinisi
+233|Izikhangiso zami
+234|Hlela ikhasi lebhizinisi
+235|ama-oda
+236|kuvaliwe
+237|Vala
+238|Vula futhi
+239|Susa
+240|Susa lesi sikhangiso ingunaphakade?
+241|Awunazo izikhangiso okwamanje.
+242|Hlela isikhangiso
+243|Izithombe
+244|Isithombe esingaphambili
+245|Engeza izithombe
+246|ezengeziwe ziyavunyelwa
+247|Ukushintsha isithombe, khetha Susa esithombeni esidala bese wengeza esisha.
+248|Khansela leli oda ubuyise imali?
+249|Khansela i-oda
+250|Impikiswano
+251|Imali ihlala ku-akhawunti yesiqinisekiso. Umthengisi angabuyisela imali, noma umthengi angaqinisekisa; inkantolo yezakhamuzi izonquma okunye.
+252|Kukhona okungalungile
+253|Kwahamba kanjani kabi?
+254|Vula impikiswano
+255|Susa isithombe
+256|Susa ikhasi lebhizinisi? Izikhangiso zakho zihlala.
+257|Susa ikhasi lebhizinisi
+258|Susa isithombe
+259|kukhanseliwe
+260|I-oda likhanseliwe. I-USDC yakho ibuyele ewaletheni yakho.
+261|Impikiswano ivuliwe. Imali ihlala ku-akhawunti yesiqinisekiso kuze kuxazululwe.
+262|Ukubuyekeza kususiwe.
+263|Isikhangiso sibuyekeziwe.
+264|Isikhangiso sivulwe futhi.
+265|Isikhangiso sivaliwe. Ungasivula futhi noma nini.
+266|Isikhangiso sisusiwe.
+267|Isithombe sisusiwe.
+268|Isithombe sisusiwe.
+269|Ikhasi lebhizinisi lisusiwe. Izikhangiso zakho zihlala ephrofayeleni yakho.
+270|I-oda likhanseliwe
+271|Ukudla kwezindaba
+272|Amazinga
+273|Imilayezo
+274|Umlayezo
+275|Wonke amazwe
+276|Indawo yangakini
+277|Izwe lonke
+278|Konke
+279|I-oda
+280|Okusha kakhulu
+281|Okuthandwe kakhulu
+282|Intengo ephansi kakhulu
+283|Ithumbu phezulu
+284|Ithumbu phansi
+285|Ukubuyekeza
+286|Akukho ukubuyekeza okwamanje. Abathengi kuphela abaqedile i-oda abangabhala.
+287|Buza umthengisi kuqala
+288|Izithombe (kufika kweziyisi-6)
+289|Izithombe zishintshwa usayizi ngokuzenzakalelayo. Esokuqala siyisithombe esingaphambili.
+290|Misa ikhasi lakho lebhizinisi
+291|Umthwali (uthola ngokuzenzakalelayo)
+292|Ukubuyekeza kwakho
+293|Bhala ukubuyekeza
+294|Izinkanyezi
+295|Kwakunjani?
+296|Hlola esikufunde ku-CV yakho
+297|Akukho okugcinwayo kuze kuqinisekiswe. Lungisa noma yini engalungile. Ifayela le-CV ngokwalo aligcinwa.
+298|Isihloko esiphezulu
+299|Gcina kuphrofayela yami
+300|Khansela
+301|Engeza
+302|Ikhasi lakho lebhizinisi
+303|Igama lebhizinisi
+304|Unikezani?
+305|Isitolo, indawo yokusebenzela, ihhovisi, isitendi sefemu: ikhasi elilodwa eliqoqa okunikezayo. Igama kuphela elidingekayo; engeza okunye uma uthanda.
+306|Mayelana nebhizinisi (ngokuzithandela)
+307|Isithombe noma uphawu (ngokuzithandela)
+308|Buka ikhasi lomphakathi
+309|Imikhiqizo
+310|Amasevisi
+311|Imikhiqizo namasevisi
+312|Ukudla nezitshalo zasekhaya
+313|Hlela
+314|Okunikezwayo
+315|Ibhizinisi
+316|kulindele impendulo
+317|ufuna ukuxhumana nawe
+318|Azikho izingxoxo okwamanje. Sebenzisa Buza umthengisi esikhangisweni, noma Umlayezo ephrofayeleni.
+319|Mayelana
+320|Yonke imilayezo
+321|Lesi sakhamuzi sokubonisa futhi asikwazi ukuphendula imilayezo.
+322|Lolu ngxoxo luvaliwe.
+323|Isicelo sakho silindile. Ungabhala futhi uma samukelwe.
+324|Zethule. Umlayezo wokuqala uyisicelo sokuxhumana.
+325|Bhala umlayezo
+326|Thumela
+327|Amazinga nezibalo
+328|I-USDC esakazwayo
+329|Isikhundla
+330|Kuzuzwa ngama-oda aphelile, ukubuyekeza okuhle, iziqu ezihloliwe, ukuvota nokubamba isikhundla. Ukubuyisela imali kuyakwehlisa.
+331|Akekho onamaphuzu okwamanje.
+332|Umnikelo womphakathi
+333|Intela ekhokhelwe esikhwameni sezwe ngokuthengisa okuphelele.
+334|Azikho izintela ezikhokhiwe okwamanje.
+335|Izikhundla zamazwe
+336|Ukuhweba ngemakethe
+337|Oweza
+338|Umhlali
+339|Isakhamuzi esethenjwayo
+340|Ingcweti
+341|Insika yezwe
+342|Isithombe sakho
+343|Layisha isithombe
+344|Gcwalisa iphrofayela yami nge-CV yami
+345|Ifayela le-CV (PDF, Word .docx noma umbhalo)
+346|Funda i-CV yami
+347|Siyayifunda, sikubonise esikutholile bese uqinisekisa. Ifayela aligcinwa.
+348|Ingcweti yokufaka amathayili, iminyaka eyi-12 yokuhlangenwe nakho
+349|Izixhumanisi zamanye amakhasi akho
+350|Ikhasi lesitolo sakho, indawo yokusebenzela noma ihhovisi. Livela ephrofayeleni yakho futhi liqoqa okunikezayo.
+351|Isithombe sigcinwe.
+352|Ikhasi lakho lebhizinisi ligcinwe.
+353|Siyabonga. Ukubuyekeza kwakho kusemphakathini.
+354|Iphrofayela igcwaliswe nge-CV yakho. Yihlole futhi ulungise noma yini engalungile.
+355|Iphasiphothi
+356|Vula iphasiphothi yakho
+357|Thinta ukuze uvule
+358|Ukubonisa
+359|Siyakwamukela, sakhamuzi. Le yiphasiphothi yakho. Yivule.
+360|Hlela imininingwane yami
+361|Umbusi
+362|Akunambusi okwamanje
+363|Uvotile.
+364|Vota noma ume njengomkhethwa.
+365|Izwe lakho, intela yalo nokuphethwe yilo.
+366|Irejista
+367|Imininingwane yakho neziqu.
+368|kusefayelini
+369|Thenga amasevisi, impahla nezitshalo zasekhaya.
+370|Indawo yokusebenzela
+371|Nikeza isevisi noma umkhiqizo.
+372|kuhlelwe
+373|Iposi
+374|Ama-oda, ukulethwa nezinombolo zokulandelela.
+375|I-USDC yakho, nakho konke ukunyakaza kuhlelwe.
+376|Inkantolo
+377|Izimpikiswano ezihlolwa abahloli bezakhamuzi. Kuvulwa kamuva.
+378|Imithethonqubo yokungenisa
+379|Ukuhwebelana phakathi kwamazwe. Kuvulwa kamuva.
+380|Izinyathelo zakho zokuqala
+381|Thola i-USDC yakho yokuzama
+382|Sho lapho uhlala khona nokuthi wenzani
+383|Nikeza isevisi noma umkhiqizo
+384|Vota umbusi
+385|Thenga noma thengisa kanye
+386|Isakhamuzi sikuphakamisele ukuba ngumbusi.
+387|Phendula eBandleni
+388|Izakhamuzi zikhetha umbusi njalo ngenyanga. Umbusi umisa intela ngaphakathi kwemikhawulo emisiwe.
+389|Ukhetho lokuqala luyanquma.
+390|Shintsha intela
+391|Imikhawulo: amasevisi 1 kuya ku-5%, impahla 0.5 kuya ku-2%. Isebenza kuma-oda amasha kuphela.
+392|Ukhetho
+393|Luvalwa ngo
+394|amavoti aphonswe
+395|amavoti
+396|Kuphakanyiswe ngu
+397|Ivoti lakho
+398|Vota
+399|Abakho abakhethwa okwamanje. Yiba owokuqala.
+400|likuphakamisele ukuba ngumbusi.
+401|Yamukela
+402|Yenqaba
+403|Hoxisa ukuzibandakanya kwami
+404|Ima njengomkhethwa
+405|Uzokwenzani njengombusi?
+406|Phakamisa esinye isakhamuzi
+407|Inombolo isephasiphothini ngayinye. Isakhamuzi kumele samukele ngaphambi kokuvela ohlwini.
+408|Phakamisa
+409|Izakhamuzi zalelizwe kuphela ezingavota lapha.
+410|Igezethi
+411|Akukho okushicilelwe okwamanje.
+412|Umi njengomkhethwa wombusi.
+413|Isiphakamiso sithunyelwe. Sizovela ohlwini uma isakhamuzi samukela.
+414|Isiphakamiso senqatshiwe.
+415|Awusaphili ungumkhethwa.
+416|Ivoti lakho liqoshiwe. Ungalishintsha kuze kuvalwe ukhetho.
+417|Intela ibuyekeziwe futhi yashicilelwa egezethini.
+418|kumisiwe
+419|Le akhawunti imisiwe. Bhalela support@econarca.com.
+420|Sesha
+421|Isigaba
+422|Zonke izigaba
+423|Sesha izikhangiso
+424|Ukuklama
+425|Ukukhoda
+426|Ukubhala nokuhumusha
+427|Ukufundisa
+428|Ibhizinisi nokubala
+429|Izithombe namavidiyo
+430|Ukwakha nokulungisa
+431|Ipayipi
+432|Kagesi
+433|Ukudweba
+434|Amakhishi nokufaka
+435|Insimu
+436|Ukuhlanza
+437|Ikhaya
+438|Izingubo
+439|Ubuciko bezandla
+440|Ukudla nokuphuza
+441|Izinto zikagesi
+442|Ubuhle
+443|Amabhayisikili nemidlalo
+444|Umculo
+445|Izincwadi
+446|Ifenisha
+447|Isinkwa
+448|Izithelo nemifino
+449|Ubisi namaqanda
+450|Ukudla okuphekiwe
+451|Uju nokugcinwayo
+452|Okunye
+453|Mema
+454|Isixhumanisi sakho sesimemo
+455|Yabelana ngalesi sixhumanisi. Abajoyina ngaso yizakhamuzi ozethulile.
+456|Izakhamuzi ozethulile
+457|Akekho okwamanje.
+458|Njalo ngenyanga, u-49% wenzuzo yeqonga yabelwa izakhamuzi ngokwenkokhelo yazo: amakhomishani ezakhamuzi ozethulile (izinyanga zazo zokuqala ezingu-24) kanye no-70% wamakhomishani ekuthengiseni kwakho, kukhuliswe ukwethembeka. Akukho okukhokhelwa ngokubhalisa kuphela.
+459|ujoyine
+460|Intela yokungenisa
+461|Impahla ethengwe kwelinye izwe ikhokha intela yokungenisa ezweni lomthengi. Uhulumeni ngamunye umisa izinga lakhe, kusuka ku-0 kuya ku-5%.
+462|Okuthunyelwa ngaphandle
+463|Okungeniswayo
+464|Ukuhwebelana phakathi kwamazwe
+465|Ikhishelwa umthengisi ngokuzenzakalelayo ngo
+466|ngaphandle kokuba uvule impikiswano.
+467|Susa i-akhawunti yami
+468|Iphrofayela yakho, izikhangiso, imilayezo nekhasi lebhizinisi kuyasuswa. Ama-oda nokubuyekeza kuhlala ngaphandle kwegama lakho. Lokhu akunakuhlehliswa.
+469|Qala uqedele noma ukhansele ama-oda akho avuliwe.
+470|I-akhawunti isusiwe.
+471|Intela yokungenisa %
+472|ukuthengisa okuphelele
+473|Kopisha
+474|Inkokhelo ngezigaba (ngokuzithandela)
+475|Ngomsebenzi owenziwa ngezigaba. Umthengi ukhokhela konke ku-akhawunti yesiqinisekiso bese ekhulula isigaba ngasinye uma siphelile.
+476|Isigaba
+477|Isabelo %
+478|Isigaba ngasinye sidinga igama nesabelo ngamaphesenti.
+479|Izigaba zamasevisi nomsebenzi endaweni kuphela.
+480|Sebenzisa izigaba ezimbili kuya kwezine, ngasinye okungenani engu-5%, ezidlulela ku-100%.
+481|Lesi sigaba asikwazi ukukhishwa.
+482|Khulula izigaba ngokulandelana.
+483|Kukhokhwe ngezigaba
+484|Khulula lesi sigaba
+485|kukhishiwe
+486|ku-akhawunti yesiqinisekiso
+487|Isigaba sikhishelwe umthengisi.
+488|Kubuyiselwe kumthengi
+489|Iphephandaba
+490|Izaziso nemisebenzi evela ezakhamuzini, eduze kwegezethi esemthethweni.
+491|Isaziso
+492|Umsebenzi onikezwayo
+493|Kufunwa
+494|Umcimbi
+495|Konke
+496|Shicilela isaziso
+497|Uhlobo
+498|Umbhalo
+499|Izakhamuzi zalelizwe kuphela ezingashicilela kuphephandaba lalo.
+500|Nika isaziso isihloko.
+501|Khetha uhlobo lwesaziso.
+502|Izaziso ezintathu ngosuku yimikhawulo.
+503|Isaziso sakho sisephephandabeni.
+504|Isaziso sisusiwe.
+505|Azikho izaziso okwamanje. Yiba owokuqala ukushicilela.
+506|Funda iphephandaba
+507|Igezethi esemthethweni
+508|Inkampani
+509|Inkampani igama lomphakathi neqembu. Umuntu ngamunye usakhokhelwa ngezikhangiso zakhe.
+510|Izimemo
+511|ukumema ukuthi ujoyine
+512|Misa inkampani
+513|Igama lenkampani
+514|Mayelana nenkampani
+515|Misa inkampani
+516|Abantu
+517|Umsunguli
+518|Ilungu
+519|kumenyiwe
+520|Mema isakhamuzi
+521|Hlela inkampani
+522|Vala le nkampani? Izikhangiso zayo zihlala nabathengisi bazo.
+523|Vala inkampani
+524|Shiya inkampani
+525|Akukho okunikezwayo ngaleli gama okwamanje.
+526|Nikeza lokhu ngaphansi kwegama lenkampani
+527|Kunikezwa ngu
+528|Usebenza e
+529|Mema enkampanini yami
+530|isimemo(izimemo) silindele impendulo yakho.
+531|Sebenza nabanye ngaphansi kwegama elilodwa.
+532|Inkampani imisiwe. Mema abantu osebenza nabo.
+533|Kugcinwe.
+534|Isimemo sithunyelwe. Sivela ephasiphothini yabo.
+535|Siyakwamukela enkampanini.
+536|Isimemo senqatshiwe.
+537|Ushiye inkampani.
+538|Osusiwe enkampanini.
+539|Inkampani ivaliwe.
+540|Nika inkampani igama.
+541|Usewumunye wenkampani. Qala uyishiye.
+542|Inkampani enegama elifana nalo isikhona.
+543|Umsunguli kuphela ongakwenza lokho.
+544|Akukho sakhamuzi esinaleyo nombolo.
+545|Inkampani ingaba nabantu abafika ku-50 okwamanje.
+546|Lesi simemo asisavuliwe.
+547|Umsunguli akakwazi ukuhamba. Vala inkampani esikhundleni.
+548|Imeya
+549|Akunameya okwamanje
+550|Imeya ikhulumela idolobha. Ikhethwa njalo ngenyanga yizakhamuzi ezihlala lapha.
+551|Imeya ikhethwa uma izakhamuzi ezintathu zihlala lapha.
+552|izakhamuzi ziyahlala lapha
+553|Uzokwenzani njengemeya?
+554|Setha idolobha lakho emininingwaneni yakho ukuze ubambe iqhaza lapha.
+555|Akekho ohlala lapha okwamanje.
+556|Izikhangiso zalelidolobha
+557|Akukho okunikezwayo kulelidolobha okwamanje.
+558|Izakhamuzi ezihlala kulelidolobha kuphela ezingakwenza lokho.
+559|Usohlwini lwabakhethwa.
+560|Ukuzibandakanya kuhoxisiwe.
+561|Ivoti lakho liqoshiwe.
+562|Lo mkhethwa akasohlwini.
+563|Ukushintsha kwekhomishani okumenyezelwe
+564|Amazinga amasha asebenza kuma-oda athengwe e
+565|Namuhla
+566|Idolobha, idolobhana noma isigodi
+567|Thayipha idolobha, idolobhana noma isigodi sakho. Engeza umphakathi noma isifunda ukuze unciphise uhlu.
+568|Amagama ezindawo: GeoNames, CC BY 4.0.
+569|Amaqembu
+570|Hlangana ngomsebenzi, isithakazelo noma indawo. Shicilela, phawula futhi uhlangane namanye amalungu.
+571|isicelo(izicelo) sokujoyina silindele impendulo yakho.
+572|Sesha amaqembu
+573|Isihloko
+574|Zonke izihloko
+575|Izwe lami kuphela
+576|Amaqembu ami
+577|Umhlaba wonke
+578|iqembu elivaliwe
+579|amalungu
+580|kucelwe
+581|Awekho amaqembu avumelanayo. Qala eyokuqala.
+582|Qala iqembu
+583|Igama leqembu
+584|Iqembu lisho ini?
+585|Lilabani?
+586|Iqembu elivaliwe: abantu bacela ukujoyina futhi amalungu kuphela afunda okushicilelwe
+587|Qala iqembu
+588|Liqalwe ngu
+589|Ngena ukuze ujoyine
+590|Cela ukujoyina
+591|Joyina iqembu
+592|Hoxisa isicelo
+593|Shiya iqembu
+594|Wonke amaqembu
+595|Yabelana ngokuthile neqembu
+596|Isithombe (ngokuzithandela)
+597|Shicilela
+598|Leli iqembu elivaliwe. Okushicilelwe kufundwa amalungu kuphela.
+599|Bhala umbono
+600|Susa lokhu okushicilelwe?
+601|Susa okushicilelwe
+602|Akukho okushicilelwe okwamanje. Yiba owokuqala.
+603|Amalungu
+604|Umnikazi
+605|Hlela iqembu
+606|Susa leli qembu nokushicilelwe kulo?
+607|Susa iqembu
+608|iqembu(amaqembu) olilungu lawo.
+609|Hlangana nabantu abahlanganyela umsebenzi noma isithakazelo sakho.
+610|Imisebenzi yezandla nokwakha
+611|Ukulima nokulungisa insimu
+612|Ukudla nokupheka
+613|Ubuchwepheshe
+614|Ubuciko nokwenza
+615|Impilo yasekhaya
+616|Amasiko nobuciko
+617|Imidlalo nangaphandle
+618|Ukufunda nezilimi
+619|Iqembu lenziwe. Yabelana ngekhasi lalo ukuze ulethe abantu.
+620|Usuliqemebeni.
+621|Isicelo sithunyelwe. Umnikazi weqembu uyanquma.
+622|Ushiye iqembu.
+623|Osusiwe eqenjini.
+624|Iqembu lisusiwe.
+625|Nika iqembu igama.
+626|Iqembu elinegama elifana nalo selikhona.
+627|Ungaphatha amaqembu afika kwayisihlanu.
+628|Umnikazi weqembu kuphela ongakwenza lokho.
+629|Qala ujoyine iqembu.
+630|Leli qembu alisekho.
+631|Umnikazi akakwazi ukuhamba. Susa iqembu esikhundleni.
+632|Bhala okuthile noma wengeze isithombe.
+633|Okushicilelwe okuyi-20 ngosuku yimikhawulo.
+634|Lokhu okushicilelwe akusekho.
+635|Qala ubhale umbono.
+636|Awukwazi ukususa lokhu okushicilelwe.
+637|Awukwazi ukususa lo mbono.
+638|Thenga uthengise
+639|Izwe lami
+640|Umnotho wonke
+641|Usizo
+642|Thenga
+643|Ikhasi lami lebhizinisi
+644|Ikhaya lezwe
+645|Idolobha lami
+646|Imenyu
+647|Kusebenza kanjani
+648|Ngihambise
+649|Konke okunikezwayo: amasevisi, umsebenzi endaweni, impahla yezitolo, izinto ezisetshenzisiwe nokudla kwasekhaya. Hlunga ngezwe, idolobha, imakethe noma isigaba.
+650|Nikeza isevisi, umsebenzi ongawenza, umkhiqizo noma into ongasayidingi. Wena umisa intengo; abathengi bakhokha ku-akhawunti yesiqinisekiso.
+651|Hlela, misa noma susa okunikezayo, bese ushintsha izithombe zakho.
+652|Okuthengile nokuthengisile. Maka njengokuthunyelwe, qinisekisa, khulula isigaba, khansela, buyisela imali noma uvule impikiswano lapha.
+653|Ibhalansi yakho nazo zonke izinkokhelo ezingenayo nezikhulayo. Ohlelweni lokuzama uthola i-USDC yokuzama yamahhala lapha.
+654|Izingxoxo eziyimfihlo. Oxhumana naye omusha ubuza kuqala; wena wamukela noma wenqabe.
+655|Ikhasi lomphakathi lesitolo sakho, indawo yokusebenzela noma isevisi, lizinikeze izikhangiso zakho.
+656|Sebenza nabanye ngaphansi kwegama elilodwa. Mema abantu; ngamunye usakhokhelwa ngezikhangiso zakhe.
+657|Izimakethe zakho eziyisihlanu zezwe, isikhwama salo sezwe, umbusi walo nezikhangiso zamuva.
+658|Khetha umbusi njalo ngenyanga, ime njengomkhethwa, ubone intela umbusi ayimisayo.
+659|Izaziso, imisebenzi nemicimbi eshicilelwa yizakhamuzi, eduze kwegezethi esemthethweni.
+660|Abantu nezikhangiso zedolobha lakho noma isigodi, nemeya yaso ekhethiwe.
+661|Izimpikiswano phakathi komthengi nomthengisi zihlolwa izakhamuzi ezintathu ezikhethwe ngenkatho. Ungabizelwa ukukhonza.
+662|Intela yokungenisa izwe ngalinye elayikhokhisa ezimpahleni ezithengwe phesheya, nokuhwebelana phakathi kwamazwe.
+663|Izakhamuzi ezinesikhundla esihle kakhulu, abanikele kakhulu, nokuthi amazwe aqhathaniswa kanjani.
+664|Isixhumanisi sakho sesimemo, nesibonelelo sanyanga zonke sabelwa izakhamuzi ezilethela ukuhweba kweqiniso.
+665|Ikhaya lakho: ubuwena, isikhundla, izitembu ozizuzile nezimpambukiso zazo zonke izikhungo.
+666|Isithombe, indawo, umsebenzi, iziqu, i-CV, izixhumanisi zomphakathi nephasiwedi.
+667|Indlela ezinye izakhamuzi ezikubona ngayo.
+668|Imephu: amakhontinenti, amazwe namadolobha. Ngena kunoma yiliphi izwe elivuliwe ukuze ubheke.
+669|Wonke amazwe nezakhamuzi zawo, okukhiphayo namazinga entela.
+670|Ubufakazi bokuthi yonke iyunithi yemali iyabalwa, nanoma yikuphi ukushintsha kwekhomishani okumenyezelwe.
+671|Konke ku-Econarca, nokuthi ingxenye ngayinye yenzelwe ini.
+672|Okuyi-Econarca, imizuzu yakho eyishumi yokuqala, nokuthi ukuthenga kusebenza kanjani.
+673|Uhambo olufushane lwemenyu. Lithatha isigamu somzuzu.
+674|Sibhalele uma kukhona okungacacile noma okungasebenzi.
+675|Indlela i-Econarca esebenza ngayo
+676|I-Econarca yizwe labantu abahwebelana ngezinto zangempela: amasevisi, umsebenzi endaweni, impahla yezitolo, izinto ezisetshenzisiwe nokudla kwasekhaya.
+677|Uyisakhamuzi sezwe lakho. Izakhamuzi zikhetha umbusi, zikhokha intela encane kulokho ezikuthengisayo, futhi zixazulula izimpikiswano ngenkantolo yazo.
+678|Ngesikhathi sohlelo lokuzama yonke imali yi-USDC yokuzama. Akukho lapha okubiza noma okuzuzisa imali yangempela okwamanje.
+679|Imizuzu yakho eyishumi yokuqala
+680|Thola iphasiphothi yakho
+681|Bhalisa, khetha izwe lakho nedolobha, idolobhana noma isigodi sakho.
+682|Vula iWalethi uthathe imali yokuzama yamahhala, ukuze ukwazi ukuzama ukuthenga.
+683|Sho okwenzayo
+684|Engeza umsebenzi wakho, amakhono, isithombe neziqu zakho, noma layisha i-CV yakho.
+685|Nikeza okuthile
+686|Vula Thengisa bese uhlela isevisi, umsebenzi, umkhiqizo noma into, ngezithombe nentengo.
+687|Thenga okuthile
+688|Kuthole ku-Thenga bese ukhokha. Imali ihlala ku-akhawunti yesiqinisekiso kuze kube uthola lokho okukhokhele.
+689|Bamba iqhaza
+690|Vota umbusi wakho, joyina iqembu, funda iphephandaba.
+691|Ukuthenga kusebenza kanjani
+692|Uyakhokha. Imali isuka ewaletheni yakho futhi ilinda ku-akhawunti yesiqinisekiso. Umthengisi akakwazi ukuyithinta okwamanje.
+693|Umthengisi uyathumela futhi amake i-oda njengelithunyelwe, ngenombolo yokulandelela yamaphasela.
+694|Uyaqinisekisa bese umthengisi ekhokhelwa. Uma ungenzi lutho izinsuku eziyi-7, i-oda likhishwa ngokuzenzakalela.
+695|Uma kukhona okungalungile, vula impikiswano. Umthengisi angakubuyisela imali, noma abahloli abathathu bezakhamuzi banqume.
+696|Imali iya kuphi
+697|Umthengi ukhokha intengo ebhaliwe. Umthengisi uyithola kususwe ikhomishani yeqonga nentela yezwe; kokubili kuboniswa esikhangisweni ngasinye ngaphambi kokuthenga.
+698|Intela iya esikhwameni sezwe sezwe lomthengisi. Amazinga asemphakathini, futhi umbusi angawashintsha ngaphakathi kwemikhawulo emisiwe kuphela.
+699|Yini imenyu ngayinye
+700|Imibuzo? Sibhalele ku
+701|Siyakwamukela ku-Econarca
+702|Konke okunikezwa yizakhamuzi, eduze nawe noma noma kuphi.
+703|Nikeza umsebenzi wakho, imikhiqizo yakho noma izinto ongasazidingi.
+704|Landelela okuthengile nokuthengisile. Qinisekisa, noma uvule impikiswano.
+705|Ubuwena nezicabha zezikhungo zezwe lakho.
+706|Leli yibhalansi yakho. Lithinte ukuze uvule iwalethi.
+707|Yonke ingxenye ye-Econarca, enomugqa ngokuthi yenzelwe ini. Nesiqondiso siphinde sibe lapho.
+708|Okulandelayo
+709|Dlula
+710|Kuphelile
+711|Leli khasi yini?
+712|Amabhizinisi
+713|Amabhizinisi nochwepheshe
+714|Izitolo, izindawo zokusebenzela, amafemu nochwepheshe ngezwe, idolobha nomsebenzi.
+715|Ochwepheshe
+716|Umkhakha
+717|Yonke imikhakha
+718|Umsebenzi
+719|Yonke imisebenzi
+720|Igama noma isevisi
+721|uyanikeza
+722|Akekho ofanayo okwamanje. Shintsha izihlungi.
+723|Akukho bhizinisi elifanayo. Shintsha izihlungi noma wenze elakho.
+724|Umsebenzi noma imboni
+725|Khetha oseduze kakhulu
+726|Amasevisi noma imikhiqizo, ehlukaniswe ngamakhomba (ngokuzithandela)
+727|Ngomsebenzi ikhasi lakho livela ohlwini lwamabhizinisi ngaphansi kwalowo msebenzi nedolobha lakho.
+728|Ukwakha nokulungisa kabusha
+729|Umakhi jikelele
+730|Umakhi wezitini nowamatshe
+731|Umbazi wokhuni
+732|Umenzi wophahla
+733|Umfaki wamathayili
+734|Umgcobi wodonga nomfaki wama-drywall
+735|Umdwebi nomhlobisi
+736|Umfaki wamakhaphethi nezindlu zokuhamba
+737|Umfaki wamafasitela nezicabha
+738|Umfaki wokuvikela ukushisa nobuso bendlu
+739|Ukhonkolo nezisekelo
+740|Umfaki wezixhaso zokwakha
+741|Ukudiliza nokumba
+742|Unkontilaka wokuhlala izitini nokuhlobisa insimu
+743|Umdwebi wezakhiwo
+744|Unjiniyela wezakhiwo
+745|Umlinganisi womhlaba
+746|Umphathi wesayithi
+747|Umklami wangaphakathi
+748|Ukufakwa nokulungiswa kwasekhaya
+749|Usomaphayiphi
+750|Ongoti kagesi
+751|Unjiniyela wokushisa
+752|Umfaki kagesi wegesi
+753|Ukupholisa nomoya
+754|Umfaki wamaphaneli elanga
+755|Umenzi wezitshixo
+756|Umlungisi wezinto zasekhaya
+757|Umsebenzi wezandla wonke
+758|Umgcoki wamashimula
+759|Ukulawula izinambuzane
+760|Umfaki wama-alamu nekhamera
+761|Ukumba imithombo nezinhlelo zamanzi
+762|Unjiniyela wemishini yokuphakamisa
+763|Ukuhlanza, insimu nasekhaya
+764|Ukuhlanza indlu
+765|Ukuhlanza ihhovisi nezindawo zebhizinisi
+766|Ukuhlanza amafasitela
+767|Ukuhlanza amakhaphethi nefenisha
+768|Ukuwasha nokupasa
+769|Umlimi wensimu
+770|Umhlinzi wezihlahla
+771|Umgcini wendlu
+772|Ukuthutha
+773|Ukususa udoti nobhuqu
+774|Ukususa iqhwa
+775|Izimoto nokuthutha
+776|Umakhenikhi wezimoto
+777|Ongoti kagesi wezimoto
+778|Ukulungisa nokudweba izimoto
+779|Isevisi yamathayi
+780|Ukuwasha nokunakekela izimoto
+781|Ukuhlolwa kwezimoto
+782|Ukulungisa izithuthuthu
+783|Ukulungisa amabhayisikili
+784|Itekisi nomshayeli ozimele
+785|Ukuthwala nokulethwa
+786|Ukuthutha ngamaloli
+787|Umshayeli webhasi
+788|Ukudonsa nosizo emgwaqweni
+789|Umfundisi wokushayela
+790|Ukuqasha izimoto namabhanisi
+791|Ukulungisa imishini yasefemini
+792|Ukulungisa nokusebenza ngezikebhe
+793|Ukulima, amahlathi nokudoba
+794|Umlimi wezitshalo
+795|Umlimi wemifino
+796|Umlimi wezithelo
+797|Umlimi wezinkomo
+798|Umlimi wobisi
+799|Izinkukhu namaqanda
+800|Umkhi wezinyosi
+801|Umlimi wamagilebhisi
+802|Umalusi wezimvu
+803|Umdobi nomlimi wezinhlanzi
+804|Umagebhe wamahlathi
+805|Isitshalo sezithombo
+806|Unkontilaka wamafemu
+807|Umlimi wamakhowe
+808|Umlimi wemishanguzo nezimbali
+809|Uchwepheshe wezolimo
+810|Amakhekhe nama-pastry
+811|Ubhusha
+812|Umenzi weshizi
+813|Indawo yokudlela
+814|Ikhefi
+815|Ukudla okusheshayo nokuphuma nakho
+816|Ukulungiselela ukudla
+817|Umpheki
+818|Umphakeli wotshwala nekhofi
+819|Umgcini wetafula
+820|Ukudla okugcinwayo nokwenziwe ekhaya
+821|Indawo yokwenza utshwala
+822|Isitolo sokudla
+823|Isitendi emakethe
+824|Umgayi
+825|I-ayisikhilimu namaswidi
+826|Izitolo nempahla
+827|Izingubo nezicathulo
+828|Izinto zikagesi nezingcingo
+829|Amakhompyutha nezisetshenziswa
+830|Impahla yasekhaya nensimu
+831|Izinto zokwakha
+832|Amathuluzi nempahla yensimbi
+833|Izincwadi nezinto zokubhala
+834|Amathoyizi nempahla yezingane
+835|Impahla yemidlalo
+836|Izimonyo nephefumula
+837|Ubucwebe nezibuko
+838|Izimbali nezitshalo
+839|Impahla yezilwane ezifuywayo
+840|Ikhemisi nemikhiqizo yezempilo
+841|Izinto zasendulo neziqoqwayo
+842|Izingxenye zezimoto
+843|Isitolo sezinto ezisetshenzisiwe
+844|Izipho nezikhumbuzo
+845|Izinsimbi zomculo
+846|Isitolo se-online
+847|Ubuciko nokukhiqiza
+848|Umthungi
+849|Umenzi wezicathulo
+850|Umenzi wefenisha
+851|Umkhandi nomsebenzi wensimbi
+852|Umshisi wensimbi
+853|Umbumbi nobumba
+854|Umsebenzi wengilazi
+855|Umkhandi wegolide nobucwebe
+856|Umsebenzi wesikhumba
+857|Umfaki wokumboza ifenisha
+858|Indlu yokunyathelisa
+859|Umbazi wetshe
+860|Ukuluka nezindwangu
+861|Umenzi wamakhandlela nensipho
+862|Umenzi wamathoyizi
+863|Umsebenzi wemishini ne-CNC
+864|Ukuphrinta kwe-3D
+865|Umenzi wokupakisha
+866|Umsebenzi wefektri
+867|Ukulungisa amawashi namakilogo
+868|Ukulungisa izingcingo nezinto zikagesi
+869|Ubuchwepheshe nesoftware
+870|Umthuthukisi wesoftware
+871|Umthuthukisi wewebhusayithi
+872|Umthuthukisi we-app yefoni
+873|Umthuthukisi wemidlalo
+874|Umhlaziyi wedatha
+875|Unjiniyela we-AI nokufunda kwemishini
+876|Umphathi wesistimu
+877|Uchwepheshe wokuphepha kwe-inthanethi
+878|Usizo lwe-IT nokulungisa amakhompyutha
+879|Umfaki wenethiwekhi
+880|Umphathi wedathabheyisi
+881|Umhloli wesoftware
+882|Umklami we-UX ne-UI
+883|Unjiniyela wezinto zikagesi nezifakiwe
+884|Unjiniyela wamarobhothi
+885|Amasevisi ekhlawudi nokubamba
+886|Ukuklama, imithombo yezindaba nobuciko
+887|Umklami wezithombe
+888|Umdwebi wemifanekiso
+889|Umthwebuli wezithombe
+890|Umthwebuli wevidiyo nomhleli wevidiyo
+891|Umsunguli wokunyakazisa nobuciko be-3D
+892|Umculi
+893|Umculi wengoma
+894|I-DJ nochwepheshe womsindo
+895|Umlingisi nomdlali
+896|Umdwebi nomkhandi wezithombe
+897|Umbhali nomlobi wezikhangiso
+898|Intatheli
+899|Umhumushi nomhumushi wezwi
+900|Umculi wezwi
+901|Umklami wezimfashini
+902|Umdwebi wamathatoo
+903|Umhleli nomhlolisisi wemibhalo
+904|Ukumaketha nokuthengisa
+905|Ukumaketha kwedijithali
+906|Umphathi wezokuxhumana
+907|Uchwepheshe we-SEO
+908|Ukukhangisa
+909|Ubudlelwano nomphakathi
+910|Ejenti yokuthengisa
+911|Ucwaningo lwemakethe
+912|Umkhangisi wemicimbi
+913|Umeluleki wophawu
+914|Isikhungo sokufonela nosizo lwamakhasimende
+915|Ibhizinisi, ezezimali nomthetho
+916|Umlobi wezimali
+917|Umgcini wamabhuku
+918|Umeluleki wentela
+919|Umhloli wamabhuku
+920|Ummeli
+921|Unothisi
+922|Umeluleki wezezimali
+923|Ejenti yomshuwalense
+924|Umeluleki webhizinisi
+925|Ukuqasha nezabasebenzi
+926|Umphathi wephrojekthi
+927|Umsizi wamavelu
+928|Unobhala nokulawula ihhovisi
+929|Ejenti yempahla
+930|Umphathi wempahla
+931|Umxhumanisi wokungenisa
+932|Umxhumanisi wezimalimboleko nama-mortgage
+933|Umsunguli noma umphathi wenkampani
+934|Imfundo nokuqeqeshwa
+935|Uthisha wesikole
+936|Uthisha wangasese
+937|Uthisha wezilimi
+938|Uthisha womculo
+939|Uthisha wesikole sabancane
+940|Unkulumbuso wasenyuvesi
+941|Umqeqeshi wemisebenzi
+942|Umqeqeshi wemidlalo
+943|Uthisha wokudansa
+944|Ukulungiselela izivivinyo
+945|Umfundisi wezidingo ezikhethekile
+946|Umgcini wezincwadi
+947|Umenzi wezifundo ze-online
+948|Impilo nokunakekela
+949|Udokotela
+950|Udokotela wamazinyo
+951|Umhlengikazi
+952|Usokhemisi
+953|Usosayensi wokuphulukisa umzimba
+954|Usosayikholoji nomelaphi
+955|Umhloli wamehlo
+956|Uchwepheshe wokudla okunempilo
+957|Umbelethisi
+958|Ukunakekela abadala
+959|Umgcini wezingane nomnakekeli
+960|Umhlikihli
+961|Udokotela wezilwane
+962|Umenzi wamazinyo
+963|Umsizi wezempilo oshesha
+964|Umelaphi wokukhuluma
+965|Umsebenzi welabhorethri yezokwelapha
+966|Ubuhle nenhlalakahle
+967|Umlungisi wezinwele
+968|Umkhandi wezinwele zamadoda
+969|Uchwepheshe wobuhle
+970|Ukunakekela izinzipho
+971|Umdwebi wobuso
+972|I-spa ne-sauna
+973|Umqeqeshi siqu
+974|Umfundisi we-yoga ne-pilates
+975|Ezokuvakasha, izindawo zokuhlala nemicimbi
+976|Ihotela noma indlu yezivakashi
+977|Ukuvakasha emaphandleni
+978|Umholi wezivakashi
+979|Ejenti yohambo
+980|Umhleli wemicimbi
+981|Amasevisi omshado
+982|Umdlalisi wezingane
+983|Ukuqashisa izindawo
+984|Ikhempi
+985|Umholi wezintaba nokushelela eqhweni
+986|Umamukeli
+987|Amandla, ezimboni nemvelo
+988|Unjiniyela kagesi
+989|Unjiniyela wemishini
+990|Unjiniyela wamakhemikhali
+991|Unjiniyela wezakhiwo
+992|Ochwepheshe bezimboni
+993|Ezimayini nokumba amatshe
+994|Uwoyela negesi
+995|Amandla avuselelekayo
+996|Amanzi nokuhlanzwa kwenhlabathi
+997|Ukusebenzisa kabusha nokuphatha udoti
+998|Umeluleki wemvelo
+999|Uchwepheshe welabhorethri
+1000|Umhloli wekhwalithi
+1001|Umhloli wezempilo nokuphepha
+1002|Ezokuthutha nokuhweba
+1003|Umsebenzi wesitoreji
+1004|Umthumeli wempahla
+1005|Umthengisi ngobuningi
+1006|Umpakisha
+1007|Umthumeli
+1008|Amasevisi eposi
+1009|Amasevisi okuthumela nechweba
+1010|Amasevisi ezindiza
+1011|Amasevisi esitimela
+1012|Umshayeli wefokhulifti
+1013|Inkonzo yomphakathi nomphakathi
+1014|Isisebenzi sikahulumeni
+1015|Isisebenzi sezenhlalakahle
+1016|Isondlo sokuvikela
+1017|Umcimi-mlilo nosizo lokutakulwa
+1018|Iphoyisa
+1019|Umbutho wamasosha
+1020|Abefundisi
+1021|Isisebenzi sesisa nezinhlangano
+1022|Amasevisi omngcwabo
+1023|Umhleli womphakathi
+1024|Izilwane nezifuywayo
+1025|Umqeqeshi wezinja
+1026|Umhlanzi wezilwane ezifuywayo
+1027|Umgcini wezilwane nomhambisi wezinja
+1028|Umkhiqizi wezilwane
+1029|Isikole sokugibela amahhashi nezesibaya
+1030|Umfaki wamahhashi
+1031|Isayensi nocwaningo
+1032|Umcwaningi
+1033|Usosayensi wezinto eziphilayo
+1034|Usosayensi wamakhemikhali
+1035|Usosayensi wefiziksi
+1036|Usosayensi wezibalo nezibalo
+1037|Usosayensi wejiyoloji
+1038|Usomnotho
+1039|Umlando nesayensi yamathambo
+1040|Umhlaziyi wesimo sezulu
+1041|Umfundi
+1042|Osethathe umhlalaphansi
+1043|Umkhaya
+1044|Odinga umsebenzi
+1045|Isisebenzi sejikelele
+1046|Isisebenzi sesizini
+1047|Umsebenzi ozimele
+1048|Omunye umsebenzi
+1049|Bonisa ikhasi lami lebhizinisi ku-Google nakwamanye amainjini okusesha
+1050|Bonisa iphrofayela yami ku-Google nakwamanye amainjini okusesha
+1051|Bonisa izikhangiso zami ku-Google nakwamanye amainjini okusesha
+1052|Wena unquma. Vala noma yikuphi noma nini; amainjini okusesha asusa ikhasi ekuvakasheni kwawo okulandelayo.
+1053|Iyathumela…
+1054|Iyalayisha
+1055|Isithombe sikhulu kuno-20 MB. Khetha esincane.
+1056|Asithunyelwanga. Hlola uxhumano lwakho uzame futhi.
+1057|ukuthi lesi sikhungo yini
+1058|Yenzelwe ini
+1059|Ubaphethe
+1060|Ongakwenza lapha
+1061|Imali
+1062|Ikhaya lezwe lakho: izimakethe zalo, izikhungo nabantu.
+1063|Izakhamuzi. Zikhetha umbusi njalo ngenyanga; akekho onayo izwe.
+1064|Phequlula izimakethe eziyisihlanu, vula izikhungo, hlangana namabhizinisi namaqembu, funda iphephandaba.
+1065|Intela encane kokuthengiswayo kokuthile iya esikhwameni sezwe. Izakhamuzi zinquma ukuthi isetshenziswa kanjani.
+1066|Lapho izwe lilawulwa khona: ukhetho, intela negezethi esemthethweni.
+1067|Umbusi, ikhethwa inyanga eyodwa yizakhamuzi, ivoti elilodwa ngamunye.
+1068|Vota, ime njengomkhethwa, phakamisa esinye isakhamuzi, bese ufunda isinqumo ngasinye egezethini.
+1069|Umbusi umisa intela yokuthengisa (amasevisi 1 kuya ku-5%, impahla 0.5 kuya ku-2%) nentela yokungenisa (0 kuya ku-5%). Imali iya esikhwameni sezwe, ayiyi kumbusi.
+1070|Imali yomphakathi yezwe: yonke iyunithi eqoqiwe neyonke esetshenzisiwe, obala.
+1071|Umbusi uphakamisa inkokhelo ngayinye; izakhamuzi ziyamukela noma ziyenqabe ngevoti.
+1072|Bona ukuthi imali ivelaphi, vota ezinhlongozweni zokusebenzisa, futhi uhlole inkokhelo ngayinye.
+1073|Izinjongo ezinhlanu kuphela ezivunyelwe: izibonelelo zabasanda kufika, ukuthuthukisa abathengisi bendawo, ukuqeqeshwa, imiklomelo yemincintiswano nemisebenzi yomphakathi. Umbusi akakwazi ukukhokhwa kuyo.
+1074|Lapho ukwahlukana phakathi komthengi nomthengisi kuxazululwa khona.
+1075|Izakhamuzi ezintathu ezikhethwe ngenkatho icala ngalinye. Hhayi opharetha, hhayi umbusi.
+1076|Uma ubizwa, funda zombili izinhlangothi uvote. Uma usempikiswanweni, chaza icala lakho ku-oda.
+1077|Inkokhelo ephikiswayo ihlala ku-akhawunti yesiqinisekiso kuze kunqume abahloli ukuthi ubani oyithola. Abahloli abakakhokhelwa okwamanje.
+1078|Umngcele phakathi kwamazwe: lokho ngalinye elikukhokhisa ezimpahleni ezithengwe phesheya.
+1079|Umbusi wezwe ngalinye umisa intela yalo yokungenisa, phakathi kuka-0 no-5%.
+1080|Qhathanisa izintela ubone ukuthi izwe ngalinye lithengisa futhi lithenge malini kwamanye.
+1081|Intela ikhokhwa umthengi ngaphezu kwentengo futhi iya esikhwameni sezwe lomthengi. Amasevisi awela imingcele mahhala.
+1082|Ibhodi lezaziso lezwe: izaziso, imisebenzi, izikhangiso zokufuna nemicimbi.
+1083|Noma yisiphi isakhamuzi singashicilela, kufika kuzaziso ezintathu ngosuku. Igezethi eseduze kwazo iyirekhodi elisemthethweni.
+1084|Shicilela isaziso, siphendule ngomlayezo, futhi ulandele lokho uhulumeni akunqumile.
+1085|Ukushicilela kuyamahhala.
+1086|Izibalo zomphakathi zomnotho wonke, ezifanayo kuwo wonke umuntu.
+1087|Akekho ozihlela: zibalwa encwadini yemali nasema-oda.
+1088|Bona ukuthi kukhiqizwa futhi kuthengiswa malini, kuphi, nokuthi amazwe aqhathaniswa kanjani.
+1089|Yonke inani elibonisiwe yi-USDC yokuzama ngesikhathi sohlelo lokuzama.
+1090|Idolobha lakho, idolobhana noma isigodi: abantu baso, amabhizinisi nezikhangiso.
+1091|Imeya ekhethwa njalo ngenyanga, uma izakhamuzi ezintathu zihlala lapha.
+1092|Thola amabhizinisi endawo nabomakhelwane, ime njengemeya, vota.
+1093|Idolobha alinabhajethi yalo okwamanje; imali yomphakathi igcinwa yisikhwama sezwe.
+1094|Ubufakazi bokuthi imali iyalingana.
+1095|Incwadi yemali ngokwayo: inkokhelo ngayinye ibhalwa kabili, futhi izibalo kumele zifane.
+1096|Hlola ukuthi imali ekhishiwe ilingana nemali ebanjiwe, futhi ubone noma yikuphi ukushintsha kwekhomishani okumenyezelwe.
+1097|Ikhomishani yeqonga (1.5 kuya ku-5% ngemakethe) ikhokhela amaseva, intuthuko nosizo; u-49% wenzuzo wabelwa izakhamuzi ngesibonelelo senkokhelo.
+1098|Izwe ngalinye lisebenzisa isikhwama salo ngevoti lomphakathi kuphela: umbusi uphakamisa inkokhelo futhi izakhamuzi ziyamukela noma ziyenqabe.
+1099|Imali yomphakathi yezwe: ivelaphi, nokusetshenziswa izakhamuzi ezivotela kona.
+1100|Kulindele ivoti
+1101|Imali engenayo ngomthombo
+1102|Intela ku
+1103|Isamba esiqoqiwe
+1104|Okukhokhiwe
+1105|Izinhlongozo zokusebenzisa
+1106|Isiphakamiso siyaphasa uma kunamavoti 'yebo' amaningi kuno-'cha' futhi okungenani abavoti abathathu. Bese inkokhelo yenziwa ngokuzenzakalelayo.
+1107|kuya ku
+1108|Ukuvota kuvalwa ngo
+1109|Yebo
+1110|Cha
+1111|Hoxisa isiphakamiso
+1112|Azikho izinhlongozo okwamanje.
+1113|Phakamisa inkokhelo
+1114|Inhloso
+1115|Inani (USDC)
+1116|Ozokwamukela (inombolo yesakhamuzi)
+1117|Kungani lenkokhelo?
+1118|Inkokhelo eyodwa ingaba ngu-30% wesikhwama sezwe ngobukhulu.
+1119|Umbusi akakwazi ukuba ozokwamukela.
+1120|Izinhlongozo ezinqunyiwe
+1121|Akukho nkokhelo eyenziwe okwamanje.
+1122|Ukunyakaza kwamuva
+1123|Akukho okunyakazile okwamanje.
+1124|Izibonelelo zabasanda kufika
+1125|Ukuthuthukisa abathengisi bendawo
+1126|Ukuqeqeshwa
+1127|Imiklomelo yemincintiswano
+1128|Imisebenzi yomphakathi
+1129|kwenqatshiwe
+1130|kuphelelwe isikhathi
+1131|kuhoxisiwe
+1132|Umbusi kuphela ongaphakamisa inkokhelo.
+1133|Khetha inhloso.
+1134|Ozokwamukela kumele abe yisakhamuzi salelizwe.
+1135|Chaza inkokhelo ngomusho owodwa noma emibili.
+1136|Faka inani isikhwama sezwe esingalimboza.
+1137|Izinhlongozo ezifika kwezintathu zingavuleka ngesikhathi esisodwa.
+1138|Lesi siphakamiso sivaliwe.
+1139|Ozokwamukela akakwazi ukuvotela le nkokhelo.
+1140|Isiphakamiso sishicilelwe. Izakhamuzi zingavota izinsuku ezintathu.
+1141|Isiphakamiso sihoxisiwe.
+1142|Ikheli lekhasi lami lomphakathi
+1143|Ikheli lekhasi lami lebhizinisi
+1144|Izinhlamvu, izinombolo namahayfeni. Lesi yisixhumanisi ozabelana ngaso.
+1145|Isixhumanisi sokwabelana
+1146|Engeza umkhiqizo noma isevisi
+1147|Sebenzisa izinhlamvu, izinombolo noma amahayfeni angu-3 kuya ku-30 ekhelini lakho.
+1148|Leli kheli selithathiwe. Khetha elinye.
+1149|Sebenzisa izinhlamvu, izinombolo noma amahayfeni angu-3 kuya ku-40 ekhelini lebhizinisi lakho.
+1150|Melika Emaphakathi neKharibhiyani
+1151|Ngikhona ukusebenza
+1152|Umsebenzi muni, nini nakuphi
+1153|Ukufaka amathayili nokudweba, ngezimpelasonto, ngaphakathi kwama-km angu-30 eCluj
+1154|Awudingi ikhasi lebhizinisi. Izakhamuzi ezifuna abasebenzi zikubona ngaphansi kwe-Amabhizinisi, Ochwepheshe, Ngikhona ukusebenza.
+1155|Bonisa i-CV yami ekhasini lami lomphakathi
+1156|Bonisa iphrofayela yami ne-CV yami ku-Google nakwamanye amainjini okusesha
+1157|I-CV yami
+1158|Ukuhlangenwe nakho emsebenzini, imfundo nezilimi. Zengeze ngesandla noma uzifunde kufayela lakho le-CV kuMininingwane yephasiphothi.
+1159|Ukuhlangenwe nakho emsebenzini
+1160|Imfundo
+1161|Izilimi
+1162|Engeza ukuhlangenwe nakho emsebenzini
+1163|Engeza imfundo
+1164|Engeza ulimi
+1165|Izinga
+1166|isiZulu, ngikhuluma kahle, B2
+1167|Isihloko somsebenzi
+1168|Isifundo noma iziqu
+1169|Umqashi
+1170|Isikole noma inyuvesi
+1171|Idolobha nezwe
+1172|Kusuka onyakeni
+1173|Kuze kube onyakeni
+1174|ayikho = kuze kube manje
+1175|Okwenzile
+1176|Okufundile
+1177|Engeza ku-CV yami
+1178|manje
+1179|Ngikhona ukusebenza
+1180|Wena wedwa obona i-CV yakho lapha. Yivule kuMininingwane yami ukuze ibonwe wonke umuntu.
+1181|Asikwazanga ukuthola imigqa yomsebenzi noma yemfundo enezinsuku kuleli fayela. Ungayengeza ngesandla ngaphansi kwe-CV yami.
+1182|Bhala okungenani isihloko.
+1183|I-CV yakho isinemigqa engu-60. Susa owodwa kuqala.
+1184|Kungeziwe ku-CV yakho.
+1185|Umugqa we-CV ugcinwe.
+1186|Kususiwe ku-CV yakho.
+1187|Esikhwameni sezwe
+1188|Zonke ama-oda aphelile akhokha intela encane ezweni, futhi abathengi abavela phesheya bakhokha intela yokungenisa. Leyo mali ilinda lapha kuze kunqume izakhamuzi ukuthi isetshenziswa kanjani.
+1189|Ivelaphi
+1190|Ikhokhwe ngesinqumo sezakhamuzi
+1191|Imali isetshenziswa kanjani
+1192|Akekho osebenzisa isikhwama sezwe yedwa. Isiyingi ngasinye sihamba ngezinyathelo ezinhlanu, ngasinye sinosuku lokugcina, futhi sonke zisobala.
+1193|Manje, kuze kube
+1194|Isiyingi
+1195|Funda izinhlongozo ezingezansi bese usekela ozifunayo. Uma izinsuku zezinhlongozo ziphela, ezinhlanu ezinokusekelwa okuningi ziyaqhubeka.
+1196|Ibhajethi yalesi siyingi
+1197|ingxenye yesikhwama sezwe
+1198|Umbusi nomkhandlu banquma ukuthi ngasinye sezinhlanu sithola malini ebhajethini yesiyingi. Amanani aya evotweni lezakhamuzi lapho umbusi nesibalo esikhulu somkhandlu sebesayine. Uma bengenqumi ngesikhathi, amanani amiswa ngokulingana nokusekelwa isiphakamiso ngasinye esikuthole.
+1199|Esekusethiwe kuze kube manje
+1200|kucelwe
+1201|Gcina bese usayina amanani
+1202|Sayina ukwabiwa
+1203|Kusayinwe ngu
+1204|/
+1205|Yilokhu umbusi nomkhandlu abaphakamisa ukwabelana ngemali ngakho. Vota 'yebo' ukuyikhokha, 'cha' ukugcina imali esikhwameni sezwe. Okungenani u-51% wamavoti anesisindo anquma; okungenani izakhamuzi eziyisihlanu kumele zivote.
+1206|Umbusi akazange anqume ngesikhathi, ngakho amanani amiswa ngokulingana nokusekelwa.
+1207|Isamba
+1208|abavoti
+1209|Yebo, yikhokhe
+1210|Cha, gcina imali
+1211|Ungakushintsha kuze kuvalwe ivoti.
+1212|Izwi lakho liyabalwa
+1213|Likhula ngesikhundla sakho, kuze kufike kokuthathu.
+1214|Izinhlongozo
+1215|Ezinhlanu zokugcina
+1216|Imali iya ku
+1217|ukusekela
+1218|Hoxisa
+1219|Kusekelwe
+1220|Azikho izinhlongozo kulesi siyingi okwamanje. Noma yisiphi isakhamuzi esinesikhundla soMhlali singenza esokuqala.
+1221|Phakamisa ukuthi imali isetshenziswe kanjani
+1222|Imali yenzelwe ini?
+1223|Imali izokhokhela ini, futhi izakhamuzi zithola ini?
+1224|Ubani ozothola imali?
+1225|Ibhizinisi lalelizwe
+1226|Isakhamuzi
+1227|Inani elicelwayo (USDC)
+1228|Kuze kube yibhajethi yesiyingi
+1229|Isiphakamiso esisodwa ngesakhamuzi ngesiyingi. Umbusi nomkhandlu abakwazi ukwamukela imali.
+1230|Shicilela isiphakamiso
+1231|Ukuphakamisa, udinga isikhundla soMhlali (amaphuzu angu-20 esikhundla) nezinsuku eziyi-14 uyisakhamuzi. Kuze kube yilapho, ungasekela izinhlongozo.
+1232|Umbusi nomkhandlu
+1233|Umbusi ekhethiwe uqoka abeluleki abafika kwabane. Ndawonye banquma amanani esinyathelweni sesi-3; akekho kubo ongathola imali esiyingini noma avote ngayo.
+1234|buka iphrofayela
+1235|Akunambusi okwamanje: amanani amiswa ngokulingana nokusekelwa.
+1236|umeluleki
+1237|Abekho abeluleki abaqokiwe.
+1238|Qoka umeluleki
+1239|Ngokumelene ne-akhawunti zamanga
+1240|Izwi ngalinye liyabalwa ngesikhundla sesakhamuzi, kusuka kokukodwa kuya kokuthathu. I-akhawunti entsha engenawo ama-oda aphelile, ivoti noma umsebenzi wabahloli ibalwa ngo-0.
+1241|Ama-akhawunti abalwa kusukela ngosuku lwawo lwe-14.
+1242|Ama-akhawunti amaningi abhalisiwe kunethiwekhi efanayo abalwa kanye ndawonye.
+1243|Noma ubani ozothola imali akakwazi ukuyisekela noma ukuyivotela, nama-akhawunti asenethiwekhini yakhe.
+1244|Umbusi nomkhandlu abakwazi ukwamukela imali ezinhlelweni abanquma ngazo.
+1245|Inkokhelo ngayinye iyinkomba yomphakathi encwadini yemali, negama lalowo ayitholile.
+1246|Ukuthi inhloso ngayinye isho ini
+1247|Lapho imali iye khona
+1248|Izingiyana ezedlule
+1249|Ukunyakaza kwamuva kwe-akhawunti yesikhwama sezwe
+1250|Ihhavini elisha lesinkwa sedolobhana
+1251|Inombolo yesakhamuzi noma ikheli lomphakathi, isibonelo EA00000012
+1252|Inombolo yesakhamuzi noma ikheli lomphakathi
+1253|Izibonelelo zamabhizinisi
+1254|Imali yokuqala noma yokukhulisa ibhizinisi lesakhamuzi: amathuluzi, isitoko, indawo yokusebenzela, iwebhusayithi.
+1255|Usizo lwabasanda kufika
+1256|Isikhuthazo sokuqala sezakhamuzi ezisanda kufika: amathuluzi azo okuqala noma isikhangiso sazo sokuqala.
+1257|Umsebenzi owenzelwa wonke umuntu edolobheni noma esigodini, okhokhelwa isakhamuzi esiwenzayo: ukuhlanza, ukulungisa, ukutshala.
+1258|Ukuqeqeshwa nezifundo
+1259|Isifundo, isifundo noma isitifiketi sezakhamuzi ezifuna ukufunda umsebenzi.
+1260|Ukukhangisa okuletha abathengi kubathengisi bezwe.
+1261|Imincintiswano nemiklomelo
+1262|Umncintiswano onemiklomelo: isitolo esihle kakhulu, isithombe esihle kakhulu, ukubuyekeza okuhle kakhulu kwenyanga.
+1263|Umphakathi namasiko
+1264|Imicimbi, amaqembu, amaphephandaba endawo nezinye izinto ezihlanganisa izakhamuzi.
+1265|Noma yisiphi isakhamuzi siphakamisa ukuthi imali isetshenziswe kanjani nokuthi ubani ayithole. Izakhamuzi zisekela izinhlongozo ezizithandayo.
+1266|Ezinhlanu zokugcina
+1267|Izinhlongozo ezinhlanu ezinokusekelwa okuningi ziyaqhubeka.
+1268|Amanani
+1269|Umbusi nomkhandlu banquma ukuthi ngasinye sezinhlanu sithola malini.
+1270|Ivoti lezakhamuzi
+1271|Isakhamuzi ngasinye sivotela ukwabiwa. Okungenani u-51% wamavoti anesisindo anquma.
+1272|Inkokhelo
+1273|Imali isuka esikhwameni sezwe iye kumuntu ngamunye ogqitshiwe, encwadini yemali yomphakathi.
+1274|Umbusi kuphela oqoka umkhandlu.
+1275|Umbusi usehola umkhandlu.
+1276|Umkhandlu unabeluleki abane ngobuningi.
+1277|Umeluleki kumele abe yisakhamuzi salelizwe esinesikhundla.
+1278|Umeluleki akakwazi ukubhaliswa kunethiwekhi yombusi uqobo.
+1279|Umbusi noma umeluleki kuphela abangakwenza lokhu.
+1280|Izinhlongozo zivaliwe kulesi siyingi. Isiyingi esilandelayo sivulwa ngemva kokuvota.
+1281|Ukuphakamisa, udinga isikhundla soMhlali (amaphuzu angu-20 esikhundla) nezinsuku eziyi-14 uyisakhamuzi.
+1282|Khetha ukuthi imali yenzelwe ini.
+1283|Nika isiphakamiso isihloko bese uchaza ngemisho embalwa ukuthi imali ikhokhela ini nokuthi izakhamuzi zithola ini.
+1284|Usunesiphakamiso kulesi siyingi.
+1285|Leli khasi lebhizinisi alikho.
+1286|Imali kumele iye esakhamuzini noma ebhizinisini lalelizwe.
+1287|Umbusi nomkhandlu abakwazi ukwamukela imali esiyingini abanquma ngaso.
+1288|Ukusekela kuvaliwe kulesi siphakamiso.
+1289|Awukwazi ukusekela isiphakamiso esikukhokhela wena noma inethiwekhi yakho.
+1290|Umlobi kuphela ongahoxisa, futhi kuphela ngesikhathi izinhlongozo zivuliwe.
+1291|Amanani amiswa kuphela esinyathelweni sesi-3 sesiyingi.
+1292|Umbusi kuphela omisa amanani.
+1293|Nika okungenani isiphakamiso esisodwa inani.
+1294|Akukho kwabiwa okufanele ukusayinwa okwamanje.
+1295|Amalungu omkhandlu kuphela asayina ukwabiwa.
+1296|Akukho kwabiwa okufanele ukuvotelwa manje.
+1297|Umbusi nomkhandlu bamisa amanani; ivoti liphethwe ezinye izakhamuzi.
+1298|Ungathola imali kulokhu kwabiwa, ngakho awuvoti ngakho.
+1299|Izakhamuzi zalelizwe kuphela ezibamba iqhaza.
+1300|Le akhawunti ayibambi iqhaza.
+1301|Izwi lakho liyabalwa kusukela osukwini lwakho lwe-14 uyisakhamuzi.
+1302|Izwi lakho liyabalwa uma usunesikhundla: i-oda eliphelile, ivoti noma umsebenzi wabahloli.
+1303|Isiphakamiso sishicilelwe. Izakhamuzi zingasisekela kuze kuphele izinsuku zezinhlongozo.
+1304|Ukusekela kuhoxisiwe.
+1305|Amanani agciniwe futhi asayiniwe. Aya evotweni lezakhamuzi uma isibalo esikhulu somkhandlu sesisayinile.
+1306|Usayine ukwabiwa.
+1307|Ivoti lakho liqoshiwe. Ungalishintsha kuze kuvalwe ivoti.
+1308|Umeluleki uqokiwe.
+1309|Kususiwe emkhandlwini.
+1310|Izakhamuzi. Noma ubani uphakamisa ukusetshenziswa, ezinhlanu ezisekelwe kakhulu ziyaqhubeka, umbusi nomkhandlu bamisa amanani, futhi zonke izakhamuzi zivotela ukwabiwa.
+1311|Phakamisa ukusetshenziswa (isibonelelo sebhizinisi, imisebenzi yomphakathi, ukuqeqeshwa nokunye), sekela izinhlongozo, vota ekwabiweni, futhi uhlole inkokhelo ngayinye.
+1312|Izinhloso eziyisikhombisa, kusuka ezibonelelweni zamabhizinisi kuya komphakathi namasiko. Umbusi nomkhandlu abakwazi ukwamukela imali, futhi amavoti anesisindo ngesikhundla ngakho ama-akhawunti amanga abalwa njengalutho.
+1313|Imali yomphakathi yezwe: ivelaphi, izakhamuzi zinquma kanjani ukuyisebenzisa, nokuthi iye kuphi.
+1314|Okudinga wena namuhla, imali yakho nezwe lakho.
+1315|Sawubona
+1316|Kudinga wena
+1317|kuze kube
+1318|Imali yakho
+1319|Okunikezayo
+1320|Ama-oda avuliwe
+1321|Akukho okukulindele. Nikeza okuthile, noma ubone abomakhelwane bakho abakuthengisayo.
+1322|Ama-oda okuthunyelwa
+1323|Ukulethwa okufanele ukuqinisekiswa
+1324|Amacala alindele isinqumo sakho
+1325|Imilayezo engafundiwe
+1326|Vota ekwabiweni kwesikhwama sezwe
+1327|Sekela isiphakamiso sesikhwama sezwe
+1328|Azikho izithombe okwamanje. Izikhangiso ezinezithombe ziyathengiseka kangcono.
+1329|Umthengisi akazange engeze izithombe.
+1330|Ukuthengisa kusebenza kanjani
+1331|Uyashicilela
+1332|Okunikezayo kuvela emakethe oyikhethayo, ezweni lakho nasekhasini lakho lebhizinisi.
+1333|Umthengi ukhokha ku-akhawunti yesiqinisekiso
+1334|Imali igcinwa iphephile kuze kuthunyelwe umsebenzi noma impahla. Akekho ongayisebenzisa phakathi.
+1335|Uyathumela
+1336|Maka i-oda njengelithunyelwe. Ngemisebenzi emikhulu, hlukanisa intengo ngezigaba; isigaba ngasinye sikhokhwa uma siphelile.
+1337|Uyakhokhelwa
+1338|Uma umthengi eqinisekisa, noma ngokuzenzakalelayo ngemva kwezinsuku eziyi-7 ngaphandle kwesikhalazo.
+1339|Izindleko, ngemakethe
+1340|Izwe lakho liphinde lithathe intela encane kuzo zonke izinto ezithengiswe ngokuphelele, emiswe ngumbusi ekhethiwe. Iya esikhwameni sezwe.
+1341|Ikhasi lokuqala
+1342|I-Econarca iyalungiswa isikhashana. Ungabheka; izinguquko ziyamiswa.
+1343|Idolobha
+1344|Inkundla
+1345|Idizayini endala
+1346|Iyathumela.
+1347|Idolobha lase
+1348|Thinta isakhiwo ukuze ungene.
+1349|Enkundleni yedolobha
+1350|Izindawo edolobheni
+1351|Khetha izwe lakho
+1352|Thola izwe
+1353|Imephu yomhlaba. Hudula ukuze unyakaze, skrola noma cindezela ukuze usondeze, thinta izwe.
+1354|Iyalayisha imephu
+1355|Sondeza
+1356|Hlehlisa
+1357|Umhlaba wonke
+1358|Wonke amazwe njengohlu
+1359|Kuyini okusha emsebenzini wakho noma edolobheni lakho?
+1360|Isithombe
+1361|Shicilela njengo
+1362|ukuze ushicilele, uthande futhi uphawule.
+1363|izimpawu
+1364|Inkundla ithule. Yiba owokuqala ukushicilela.
+1365|Okushicilelwe kwangaphambili
+1366|Edolobheni
+1367|Futhi memezela lokhu enkundleni yedolobha
+1368|Amagama ambalwa enkundla (ngokuzithandela)
+1369|Ihholo ledolobha
+1370|Khetha umbusi, ubone umkhandlu usebenza nentela eyimisayo.
+1371|Imali yezwe: okungenile, nokuthi izakhamuzi zinqume ukuyisebenzisela ini.
+1372|Indlu yenkantolo
+1373|Izakhamuzi ezintathu ezikhethwe ngenkatho zixazulula izimpikiswano phakathi komthengi nomthengisi.
+1374|Izitendi eziyisihlanu: umsebenzi we-online, umsebenzi ekhelini lakho, izitolo, ezisetshenzisiwe, ukudla kwasekhaya.
+1375|Ihholo lemisebenzi
+1376|Wonke amabhizinisi nochwepheshe bezwe, ngomsebenzi nedolobha.
+1377|Inkundla yedolobha
+1378|Okushicilelwa yizakhamuzi namabhizinisi namuhla. Sho okuthile, thanda, phawula.
+1379|Ama-oda akho: thumela, qinisekisa, khulula isigaba, vula impikiswano.
+1380|Ibhange
+1381|Iwalethi yakho: ibhalansi, inkokhelo ngayinye, imali yokuzama yamahhala ohlelweni lokuzama.
+1382|Izaziso, imisebenzi nemicimbi, eduze kwegezethi esemthethweni.
+1383|Izindlu zamaqembu
+1384|Amaqembu ahlanganisa umsebenzi, ihobhi noma indawo.
+1385|Itheku
+1386|Ukuhwebelana namanye amazwe nentela ngalinye elikhokhisayo.
+1387|Indawo yokubuka
+1388|Izibalo zomnotho wonke, ezibalwe encwadini yemali.
+1389|Le akhawunti ayikwazi ukushicilela.
+1390|Isihlalo esingenalutho
+1391|Umbusi uqoka abeluleki abafika kwabane ezakhamuzini ezinesikhundla esihle. Ndawonye banquma ukuthi ukusetshenziswa kwebhajethi ngakunye kuthola malini; izakhamuzi ziyavota.
+1392|Ukhetho lomkhandlu
+1393|Izihlalo ezine. Isakhamuzi ngasinye sinevoti elilodwa lomkhandlu; abane abanamavoti amaningi bayakhethwa.
+1394|Ima emkhandlwini
+1395|Uzokhulumela bani emkhandlwini?
+1396|Ungama esikhundleni esisodwa ekhetho ngalinye. Ukuma emkhandlwini kukukhipha ohlwini lombusi.
+1397|Ilungu lomkhandlu
+1398|Izakhamuzi zikhetha amalungu omkhandlu amane, ivoti elilodwa ngalinye, ngakho umkhandlu ukhulumela abaningi kunesibalo esikhulu kuphela. Nombusi bamisa ukuthi ukusetshenziswa kwebhajethi ngakunye kuthola malini; izakhamuzi ziyavota.
+1399|Izakhamuzi zikhetha umbusi namalungu omkhandlu amane njalo ngenyanga. Ndawonye bamisa amanani esinyathelweni sesi-3; akekho kubo ongathola imali esiyingini noma avote ngayo.
+1400|Yehla
+1401|Awukho umkhandlu okhethiwe okwamanje. Ukhetho olulandelayo luzogcwalisa izihlalo.
+1402|Umi emkhandlwini.
+1403|Wehlile emkhandlwini.
+1404|Amalungu omkhandlu akhethwa yizakhamuzi. Ilungu kuphela elingehla.
+1405|Elinye izwe
+1406|Ushicilela enkundleni yelinye izwe. Ungakwenza lokhu kathathu ngosuku.
+1407|Yiba nomusa futhi uhambisane nesihloko. Amagama arudayo, okushicilelwe okuphindiwe nezixhumanisi eziningi kumiswa ngokuzenzakalelayo.
+1408|kuhlelwe
+1409|Okukhethwayo
+1410|Izimpendulo
+1411|Yabelana
+1412|Isixhumanisi sikopishiwe.
+1413|Usalapha
+1414|Isithombe esedlule
+1415|Isithombe esilandelayo
+1416|Isikrini esigcwele
+1417|inyanga
+1418|Uhlelo lokuzama: izintengo zi-USDC yokuzama. Akukho mali yangempela eshintshanayo lapha; uma nihlangana ngokwenu ningavuma futhi ukukhokha ngemali yasekhaya.
+1419|inkampani:
+1420|imininingwane
+1421|Yabelana kwelinye lamaqembu akho
+1422|Iqembu
+1423|Amagama ambalwa (ngokuzithandela)
+1424|Yabelana eqenjini
+1425|Okunye okuvela kulo mthengisi
+1426|Kopisha isixhumanisi
+1427|Lapho umsebenzi wenziwa khona noma lapho into ingabonwa khona. Abathengi bafuna ngedolobha.
+1428|Bhala okungako okudingayo. Umugqa ongenalutho uqala isigaba esisha; umugqa oqala nge- - uba yinto yohlu.
+1429|Izithombe (kufika kweziyi-12)
+1430|Amanye amagama awamukelekanga. Inguqulo ethule isebhokisini: yihlole bese ushicilela futhi.
+1431|Izixhumanisi eziningi kakhulu esikhundleni esisodwa. Gcina okungenani ezintathu.
+1432|Sicela ungabhali konke ngezinhlamvu ezinkulu.
+1433|Sicela ungaphindaphindi uhlamvu noma igama elilodwa kaningi.
+1434|Usukushicilele kakade lo mbhalo. Wushintshe noma ushicilele okusha.
+1435|Ungashicilela enkundleni yelinye izwe kathathu ngosuku.
+1436|Umlobi kuphela ongashintsha lokhu okushicilelwe.
+1437|Usukubhale kakade lo mbono lapha.
+1438|Izimpawu eziningi kakhulu esikhathini esifushane. Linda kancane uzame futhi.
+1439|Umlobi kuphela ongashintsha lo mbono.
+1440|Usukushicilele kakade lo mbhalo kulelikhasi leqembu.
+1441|Lokhu kunikezwa kwabelwana ngakho kuleli qembu ezinsukwini eziyisikhombisa ezedlule.
+1442|Faka inani elivumelekile
+1443|Inani kumele libe phakathi kuka-0.01 no-1,000,000
+1444|Faka ikheli le-imeyili elivumelekile
+1445|Faka igama elibukwayo
+1446|Leli oda alikho empikiswanweni.
+1447|Idesiki le-USDC yokuzama livaliwe okwamanje.
+1448|I-USDC yokuzama isitholakele kakade kule akhawunti
+1449|I-akhawunti yomphathi ayikwazi ukususwa kuwebhusayithi.
+1450|Isikhangiso asitholakali
+1451|Awukwazi ukuthenga isikhangiso sakho
+1452|Leli oda alikwazi ukumakwa njengelithunyelwe
+1453|Leli oda alikwazi ukuqinisekiswa
+1454|Leli oda alikwazi ukubuyiselwa imali
+1455|Kuphela i-oda elingakathunyelwa elingakhanselwa.
+1456|Sho ukuthi kwahamba kanjani kabi, ngomusho owodwa noma emibili.
+1457|Leli oda alikwazi ukuphikiswa.
+1458|Khetha imakethe
+1459|Faka isihloko
+1460|Faka idolobha, idolobhana noma isigodi lapho lokhu kunikezwa khona.
+1461|Amanye amagama esihlokweni noma encazelweni awamukelekanga. Sicela uwabhale kabusha.
+1462|Lokhu kunikezwa akusatholakali.
+1463|Faka inombolo yesakhamuzi somuntu ophakamisayo.
+1464|Isenzo esingaziwa.
+1465|Khetha ifayela lakho le-CV kuqala.
+1466|Akukho okusebenzisekayo okutholwe kule CV. Gcwalisa izinkambu ngesandla, noma uzame i-PDF enombhalo wangempela.
+1467|Iphasiwedi engalungile. Akukho okushintshiwe.
+1468|Bhala isizathu salolu shintsho. Akukho okushintshiwe.
+1469|Lokho akubukeki njengekhodi yokuqinisekisa ye-Google.
+1470|Izindlu namafulethi
+1471|Izimoto nezinye izinto zokuthutha
+1472|Amafulethi, izindlu, umhlaba namahhovisi, ukuthengisa noma ukuqasha, kubanikazi nasemahhovisini.
+1473|Izimoto, izithuthuthu, amabhanisi nezingxenye, kubanikazi nabathengisi.
+1474|Isoftware nama-app
+1475|Amalayisense esoftware
+1476|Amafulethi
+1477|Izindlu
+1478|Umhlaba
+1479|Amahhovisi nezitolo
+1480|Amakamelo
+1481|Izindlu zeholide
+1482|Izimoto
+1483|Izithuthuthu
+1484|Amabhanisi namaloli
+1485|Imishini yasefemini
+1486|Izingxenye nezisetshenziswa
+1487|Izikebhe
+1488|Ukuthengisa noma ukuqasha
+1489|Indawo (m²)
+1490|Iflogo
+1491|Unyaka owakhiwa
+1492|Ukushisa
+1493|Uhlobo
+1494|Imodeli
+1495|Amakhilomitha
+1496|Uphethiloli
+1497|Igiya
+1498|Ithengiswa
+1499|Iqashiswa, ngenyanga
+1500|Uphethiloli
+1501|Idizili
+1502|I-hybrid
+1503|Kagesi
+1504|I-LPG
+1505|Ngesandla
+1506|Ngokuzenzakalelayo
+1507|Thanda
+1508|Ngithanda kakhulu
+1509|Kuyahlekisa
+1510|Kumangalisa
+1511|Kudabukisa
+1512|Kwenziwe kahle
+1513|Isikhungo sokuxazulula
+1514|Lapho icala likhona
+1515|Abasebenzi
+1516|Isinyathelo esilandelayo ku
+1517|Uma umthengisi engaphenduli ngaleso sikhathi, imali ibuyela kumthengi ngokuzenzakalelayo.
+1518|Uma kungekho ozibhekise ngaleso sikhathi, isinqumo siyasebenza.
+1519|Uma abahloli bengaqedi ngaleso sikhathi, abasebenzi be-Econarca bayanquma.
+1520|Vula icala
+1521|Qala ubhalele umthengisi: izinkinga eziningi ziphelela lapho. Vula icala uma ukukhuluma kungasizanga. Imali ihlala ku-akhawunti yesiqinisekiso kuze kuxazululwe icala.
+1522|Uhlobo luni lwenkinga?
+1523|Okuvunyelwene ngakho
+1524|Okunikezwayo, intengo, usuku, okufakiwe.
+1525|Okucelwe noma okushintshwe kamuva
+1526|Okungalungile
+1527|Ubufakazi: izithombe zempahla noma zomsebenzi, izithombe zesikrini zemilayezo (kufika ku-8)
+1528|Vula icala
+1529|Okunikezwayo, njengoba bekunjalo
+1530|Inkinga
+1531|Ifayela lecala
+1532|Abasebenzi be-Econarca
+1533|Ubufakazi
+1534|Akukho okusefayelini okwamanje.
+1535|Impendulo yakho
+1536|Inani lokubuyisa (kuphela ngokubuyisela imali ingxenye)
+1537|Chaza
+1538|Ubufakazi (kufika ezithombeni ezi-8)
+1539|Thumela impendulo yami
+1540|Isiphakamiso somthengisi
+1541|Buyisa ingxenye yemali
+1542|Lungisa inkinga ngosuku
+1543|Cela isinqumo
+1544|Kungenzeka ngemva kokuba umthengisi ephendule, noma ngemva kwezinsuku ezintathu.
+1545|Cela ukuthi isinqumo sibuyekezwe
+1546|Kuphela ngezimpawu ezintsha. Abasebenzi be-Econarca bazobuyekeza lonke icala.
+1547|Cela ukubuyekezwa
+1548|Engeza ubufakazi
+1549|Engeza kufayela lecala
+1550|Nquma ngobufakazi nangokuvunyelwene. Amagama omthengi nomthengisi afihliwe kuwe.
+1551|Amacala anqunywa kanjani, nemithetho ekuvikelayo
+1552|Amacala avaliwe
+1553|Kuxazululwe phakathi kwezinhlangothi ezimbili
+1554|Abahloli abafanelekile
+1555|Inkinga ixazululwa kanjani
+1556|Khuluma kuqala
+1557|Bhalela omunye uhlangothi ku-oda. Izinkinga eziningi ziphelela lapho.
+1558|Vula icala nobufakazi
+1559|Sho okuvunyelwene ngakho, okucelwe kamuva nokungalungile; engeza izithombe. Imali ihlala ku-akhawunti yesiqinisekiso.
+1560|Umthengisi unezinsuku ezintathu
+1561|Ukubuyisa imali, ukubuyisa ingxenye, ukulungisa ngosuku, noma uhlangothi lwakhe nobufakazi. Ukungaphenduli kusho ukubuyiselwa imali ngokuzenzakalelayo.
+1562|Abahloli abafanelekile banquma
+1563|Uma ningavumelani, abahloli abathathu abanerekhodi elide, elihlanzekile banquma: ukubuyisa imali, ukukhokhela umthengisi, noma ukwahlukanisa. Hhayi ngenkatho.
+1564|Ukuzibhekisa kubasebenzi
+1565|Ezinsukwini ezimbili, ngezimpawu ezintsha. Ama-oda anenani eliphezulu ahlala eya kubasebenzi be-Econarca.
+1566|Amacala akho
+1567|Yiba ngumhloli
+1568|Abahloli yizakhamuzi ezinerekhodi elide, elihlanzekile. Bakhethwa icala ngalinye ngokuhlangenwe nakho emakethe efanayo nangokuthi bebe namacala ambalwa kangakanani muva nje, hhayi ngenkatho, futhi hhayi uma behwebelene nanoma yiluphi uhlangothi.
+1569|Isakhamuzi okungenani izinsuku eziyi-90
+1570|Okungenani ama-oda aphelile ayi-10
+1571|Alikho icala elilahlekile onyakeni odlule
+1572|Usohlwini lwabahloli.
+1573|Shiya uhlu
+1574|Isiqondiso sabahloli
+1575|Nquma kuphela ngokuvunyelwene nangobufakazi esefayelini.
+1576|Ubufakazi bokulethwa obulahlekile bubalwa ngokumelene nomthengisi; ubufakazi bokulahlekelwa obulahlekile bubalwa ngokumelene nomthengi.
+1577|Khetha ukwahlukanisa uma zombili izinhlangothi zilungile ngokwengxenye.
+1578|Ungaxhumani nezinhlangothi. Bika noma yikuphi ukuphikisana kwezithakazelo futhi ungavoti.
+1579|Ngifundile isiqondiso futhi ngizosilandela.
+1580|Joyina abahloli
+1581|Awukwazi ukuhlola amacala okwamanje: bona okusalahlekile.
+1582|I-Econarca ixhumanisa abathengi nabathengisi. Inkontileka ye-oda ngalinye iphakathi komthengi nomthengisi; i-Econarca ayiyona ingxenye yayo futhi ayinasibopho ngempahla noma umsebenzi. Okwenziwa i-Econarca ukugcina imali ku-akhawunti yesiqinisekiso nokuqhuba inqubo efanele, ebhaliwe yokunquma ukuthi ubani oyithola.
+1583|Izinyathelo nezinsuku zazo zokugcina
+1584|Umthengi uvula icala nobufakazi. Okunikezwayo njengoba kwakunjalo uma i-oda likhokhiwe kugcinwa efayelini.
+1585|Umthengisi unezinsuku ezi-3 zokuphendula. Ngaphandle kwempendulo umthengi ubuyiselwa imali ngokuzenzakalelayo.
+1586|Uma kungekho sivumelwano, abahloli abathathu abafanelekile banquma ezinsukwini ezi-3: ukubuyisa imali, ukukhokhela umthengisi, noma ukwahlukanisa.
+1587|Isinqumo siyasebenza ngemva kwezinsuku ezi-2 ngaphandle kokuba uhlangothi olulodwa lizibhekise ngezimpawu ezintsha; bese abasebenzi be-Econarca banquma.
+1588|Ama-oda angu-500 USDC noma ngaphezulu, namacala angenabahloli abafanelekile abanele, anqunywa abasebenzi be-Econarca.
+1589|Ubani ongahlola
+1590|Isakhamuzi okungenani izinsuku eziyi-90, esinama-oda aphelile okungenani ayi-10 futhi singenalo icala elilahlekile onyakeni odlule, esifunde isiqondiso sabahloli. Hhayi umuntu ohwebelene nanoma yiluphi uhlangothi noma obhalisiwe kunethiwekhi efanayo. Abahloli babona icala bengenawo amagama ezinhlangothi.
+1591|Imithetho esebenzayo
+1592|I-EU Consumer Rights Directive 2011/83/EU: uma uthenga ukude kubhizinisi, imvamisa unezinsuku eziyi-14 zokuhoxa.
+1593|I-EU Sale of Goods Directive (EU) 2019/771: impahla ethengwe kubhizinisi kumele ihambisane nenkontileka, ngesiqinisekiso somthetho esingenani eminyaka emibili.
+1594|I-EU Digital Services Act (EU) 2022/2065: izimakethe kumele zichaze abathengisi bebhizinisi (i-Art. 30) futhi zinikeze uhlelo lwezikhalazo (i-Art. 20) nokufinyelela ekuxazululweni kwezimpikiswano okuqinisekisiwe ngaphandle kwenkantolo ezinqumweni zeqonga (i-Art. 21).
+1595|Ukuthengisa phakathi kwabantu ababili abazimele imvamisa akuvikelwa umthetho wabathengi; isivumelwano phakathi kwabo nobufakazi kuyanquma.
+1596|Umthetho wabathengi wezwe nawo uyasebenza: eRomania, igunya labathengi i-ANPC neCivil Code; kuwo wonke amazwe, umzimba wawo wabathengi nezinkantolo zawo.
+1597|Iplathifomu ye-EU yokuxazulula izimpikiswano ku-inthanethi yavalwa mhla zingama-20 kuJulayi 2025. Ngempikiswano yomthengi nomthengisi webhizinisi usengasebenzisa umzimba ovunyiwe wokuxazulula izimpikiswano ngenye indlela ezweni lakho, noma i-European Consumer Centre kumthengisi osezweni elilinye le-EU.
+1598|Isinqumo ku-Econarca asikususa ilungelo lakho lokuya enkantolo noma egunyeni labathengi.
+1599|Ngesikhathi sohlelo lokuzama yonke imali yi-USDC yokuzama. Le mithetho izobuyekezwa ummeli ngaphambi kokuba kuvulwe imali yangempela.
+1600|Vula ifayela lecala
+1601|Bhalela umthengisi
+1602|Kukhona okungalungile: vula icala
+1603|I-Econarca yini?
+1604|I-Econarca yimakethe nezwe lezakhamuzi: abantu abasezweni i-{country} banikeza amasevisi, umsebenzi ekhelini, impahla, amakhaya nezimoto, futhi baphatha isikhwama sabo sezwe, ihholo ledolobha nesikhungo sokuxazulula.
+1605|Ngithola kanjani umsebenzi noma amakhasimende e-{country}?
+1606|Yiba yisakhamuzi, khetha umsebenzi wakho nedolobha, bese ushicilela okunikezayo. Abathengi bafuna ngemakethe, umsebenzi nedolobha; ikhasi lakho lebhizinisi ne-CV kubasiza ukuba bakukhethe.
+1607|Imali yami ivikelwe kanjani?
+1608|Umthengi ukhokha ku-akhawunti yesiqinisekiso. Imali ifinyelela kumthengisi uma umthengi eqinisekisa, ngemva kwesikhathi sokukhipha, noma ngemva kwesinqumo sesikhungo sokuxazulula.
+1609|Kubiza malini?
+1610|Ukushicilela kuyamahhala. Ikhomishani encane ithathwa kuphela ekuthengisweni okuphelele, futhi intela yezwe, emiswe ngumbusi walo ekhethiwe, iya esikhwameni salo sezwe. Wonke amazinga asemphakathini ekhasini lokucaca.
+1611|Ingabe yimali yangempela?
+1612|Cha okwamanje: uhlelo lokuzama lusebenza nge-USDC yokuzama. I-USDC yangempela izovulwa lapho i-Econarca isinezakhamizi ezanele ukuze kube nomqondo. Uma nihlangana ngokwenu, ningavuma futhi ukukhokha ngemali yasekhaya ngaphandle kweqonga.
+1613|Ubani oqhuba i-{country} ku-Econarca?
+1614|Izakhamuzi zayo: njalo ngenyanga zikhetha umbusi namalungu omkhandlu amane, futhi zivota ngokuthi isikhwama sezwe sisetshenziswa kanjani.
+1615|Imibuzo nge-Econarca e-{country}
+1616|I-USDC yangempela: akukabi khona
+1617|Namuhla yonke ibhalansi ku-Econarca yi-USDC yokuzama: ayinawo amanani futhi ayikwazi ukukhishwa. Usangashicilela, uthenge, uthengise futhi usebenzise wonke amasevisi ngayo. Uma uhlangana nomthengi noma umthengisi ngokwakho, ungavuma ukukhokha ngemali yasekhaya ngaphandle kweqonga; i-Econarca ayiphathi leyo mali.
+1618|I-USDC yangempela izovulwa lapho i-Econarca isinezakhamizi ezanele ukuze kube nomqondo. Bese ungathola inkokhelo ezikhwameni zakho. Ungagcina amakheli akho e-USDC lapha manje, amaningi uma uthanda, futhi uwasuse noma nini. I-Econarca ayikaze ibuze okhiye bakho abayimfihlo noma amagama okubuyisela.
+1619|Engeza ikheli le-USDC
+1620|Inethiwekhi
+1621|Ikheli
+1622|Igama (ngokuzithandela)
+1623|Isibonelo: iwalethi yefoni yami
+1624|Gcina ikheli
+1625|Imininingwane yomthetho
+1626|Izinkampani nabathengisi abazimele ababhalisiwe bangabonisa imininingwane yabo esemthethweni. Ihlolwa ngokushesha ngokuqhathaniswa nerejista yomphakathi: i-ANAF eRomania, i-VIES ezinombolweni ze-VAT ze-EU.
+1627|Kuqinisekiswe ngu
+1628|ku
+1629|Igama elisemthethweni
+1630|Inombolo yenkampani (CUI, inombolo yokubhalisa)
+1631|Inombolo ye-VAT
+1632|Gcina futhi uhlole
+1633|Inkampani ehloliwe
+1634|Inombolo yenkampani
+1635|VAT
+1636|akuhlolwanga
+1637|Uvule icala
+1638|Wengeze ubufakazi
+1639|Ubuyisile imali
+1640|Unikeze ukubuyisa ingxenye
+1641|Unikeze ukulungisa
+1642|Uphendule futhi akavumelani
+1643|Wamukele isiphakamiso
+1644|Wenqabe isiphakamiso
+1645|Ucele isinqumo
+1646|Abahloli bakhethiwe
+1647|Kuthunyelwe kubasebenzi be-Econarca
+1648|Abahloli banqumile
+1649|Kuzibhekisiwe
+1650|Abasebenzi banqumile
+1651|Isinqumo esizenzakalelayo
+1652|Icala livaliwe
+1653|Icala livuliwe
+1654|Umthengi nomthengisi bayakhuluma
+1655|Abahloli banquma
+1656|Isikhathi sokuzibhekisa
+1657|Kuvaliwe
+1658|Buyisa yonke imali
+1659|Angivumelani: nanku uhlangothi lwami
+1660|Abasebenzi be-Econarca banquma
+1661|Leli cala selivaliwe.
+1662|Umthengi nomthengisi kuphela abangangeza kufayela lecala.
+1663|Umthengisi kuphela ongaphendula leli cala.
+1664|Icala seliphethwe abahloli.
+1665|Nikeza ingxenye yentengo: ngaphezu kwalutho futhi ngaphansi kwayo yonke.
+1666|Sho ukuthi uzolungisa kuphi nangaphi.
+1667|Chaza uhlangothi lwakho ngomusho owodwa noma emibili.
+1668|Umthengi kuphela ongaphendula isiphakamiso somthengisi.
+1669|Asikho isiphakamiso esilindele impendulo.
+1670|Funda isiqondiso sabahloli bese ubhala uphawu ebhokisini kuqala.
+1671|Umthengi nomthengisi kuphela abangacela isinqumo.
+1672|Umthengisi unezinsuku ezintathu zokuphendula ngaphambi kokuba kucelwe isinqumo.
+1673|Khetha esinye sezinqumo.
+1674|Nika isizathu sakho ngomusho owodwa noma emibili.
+1675|Leli cala alilindele abahloli.
+1676|Awuyena umhloli walelicala, noma usuvotile.
+1677|Umthengi nomthengisi kuphela abangazibhekisa.
+1678|Asikho isinqumo sokuzibhekisa kuso.
+1679|Ukuzibhekisa kudinga izimpawu ezintsha: zichaze ngemisho embalwa.
+1680|Alikho ibhizinisi elinale CUI kurejista ye-ANAF.
+1681|Umkhokhi wentela ongasebenzi kurejista ye-ANAF.
+1682|Irejista ye-VAT yalelizwe ayiphenduli okwamanje. Zama futhi kamuva.
+1683|Irejista ayizange ifinyeleleke. Zama futhi kamuva.
+1684|Akukho rejista yomphakathi yamahhala exhunyiwe kulelizwe okwamanje. Izinombolo zibonisiwe njengoba uzifake.
+1685|Misa ikhasi lakho lebhizinisi kuqala.
+1686|Faka inombolo yenkampani noma inombolo ye-VAT.
+1687|Khetha inethiwekhi yekheli.
+1688|Lokhu akubukeki njengekheli kuleyo nethiwekhi. Likopishe futhi kuhlelo lwakho lwewalethi.
+1689|Amakheli ayishumi ngobuningi. Susa elilodwa kuqala.
+1690|Leli kheli selisohlwini lwakho.
+1691|Leli kheli aliphezu kohlu lwakho.
+1692|Kushicilelwe enkundleni yedolobha.
+1693|Kwabelwe eqenjini.
+1694|Akulethiwe
+1695|Akunjengoba kuchaziwe
+1696|Umsebenzi awuphelele
+1697|Ikhwalithi ephansi
+1698|Okunye
+1699|Hlukanisa imali ngesigamu
+1700|Lokho umthengisi akunikeze, njengoba kwakunjalo lapho icala livulwa (isikhangiso singashintsha kamuva).
+1701|Izimakethe eziyisikhombisa: umsebenzi we-online, umsebenzi ekhelini lakho, izitolo, ezisetshenzisiwe, ukudla kwasekhaya, amakhaya nezimoto.
+1702|Umhloli
+1703|Izimpikiswano phakathi komthengi nomthengisi ziqala ngokuxazululwa ngokukhuluma, bese abahloli abathathu abafanelekile abanerekhodi elide, elihlanzekile. Hhayi ngenkatho.
+1704|Uma kukhona okungalungile, vula icala. Umthengisi angakubuyisela imali, noma abahloli abathathu abafanelekile banqume.
+1705|Abahloli abathathu abafanelekile abanerekhodi elide, elihlanzekile icala ngalinye. Hhayi ngenkatho, hhayi opharetha, hhayi umbusi.
+1706|Inkokhelo ephikiswayo ihlala ku-akhawunti yesiqinisekiso kuze kunqunywe icala. Abahloli abakakhokhelwa okwamanje.
+1707|Abahloli abafanelekile baxazulula izimpikiswano phakathi komthengi nomthengisi, ngobufakazi.
+1708|Ukhohliwe iphasiwedi yakho?
+1709|Hlola i-imeyili yakho.
+1710|Uma kukhona i-akhawunti esebenzisa leli kheli, sithumele isixhumanisi sokukhetha iphasiwedi entsha. Sisebenza ihora elilodwa.
+1711|Uma singafiki ezimizuzwini ezimbalwa, hlola ifolda ye-spam.
+1712|Faka i-imeyili ye-akhawunti yakho. Sizokuthumelela isixhumanisi sokukhetha iphasiwedi entsha.
+1713|Thumela isixhumanisi
+1714|Khetha iphasiwedi entsha
+1715|Lesi sixhumanisi siphelelwe isikhathi noma sesisetshenzisiwe. Cela esisha.
+1716|Thumela isixhumanisi esisha
+1717|Amanye amadivayisi angene kule akhawunti ayakhishwa.
+1718|Londoloza iphasiwedi entsha
+1719|Ikhodi ye-authenticator
+1720|Ikhodi yezinombolo ezi-6 evela ku-app yakho ye-authenticator
+1721|Amakhodi amahlanu angalungile avala lesi sinyathelo imizuzu eyi-15. Walahlekelwa yifoni? Bhalela support@econarca.com.
+1722|Xhumana nathi nombiko wamaphutha
+1723|Ngiyabonga. Umlayezo wakho samukelwe.
+1724|Inombolo
+1725|Siyawafunda wonke amabika. Uma sidinga imininingwane eyengeziwe, siphendula ku-imeyili yakho; hlola nefolda ye-spam.
+1726|Uthole okuthile okungasebenzi, noma okubukeka kungalungile? Sitshele ukuthi wenzeni nokuthi kwenzekeni. Izithombe-skrini ziyasiza kakhulu.
+1727|Kumayelana nani?
+1728|Okuthile akusebenzi (iphutha)
+1729|Umbuzo
+1730|Umbono
+1731|I-imeyili yakho
+1732|Ikhasi lapho kwenzeke khona (akuphoqelekile)
+1733|Kwenzekeni?
+1734|Izithombe-skrini noma izithombe (kufika kweziyi-4)
+1735|Ithimba lethu kuphela elingazibona. Fihla amaphasiwedi nolwazi oluyimfihlo ngaphambi kokuthumela.
+1736|kuqinisekisiwe
+1737|Qinisekisa i-imeyili yakho: sithumele isixhumanisi kule kheli
+1738|Uma singafiki, hlola ifolda ye-spam.
+1739|Thumela futhi
+1740|Ikhodi ye-authenticator (akuphoqelekile)
+1741|Ivuliwe
+1742|Ukungena kucela ikhodi yezinombolo ezi-6 evela ku-app yakho ye-authenticator ngemva kwephasiwedi.
+1743|Vala i-authenticator
+1744|Ikhodi yamanje yezinombolo ezi-6
+1745|Vala
+1746|Isinyathelo sesibili sivikela i-akhawunti yakho nanoma umuntu eyazi iphasiwedi yakho. Engeza lesi sihluthulelo ku-app ye-authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), bese uqinisekisa ngekhodi.
+1747|Isihluthulelo
+1748|Vula ku-app ye-authenticator kule foni
+1749|Ikhodi yezinombolo ezi-6 eboniswa i-app
+1750|Gcina ikhophi yesihluthulelo endaweni ephephile. Uma ulahlekelwa yifoni, bhalela support@econarca.com bese siyisetha kabusha ngemva kokuqinisekisa ukuthi nguwe.
+1751|Vula
+1752|Bika iphutha
+1753|Sesithumele ama-imeyili amathathu kuleli hora. Linda kancane, bese uhlola ifolda ye-spam.
+1754|Qala uqinisekise i-imeyili yakho. Sikuthumelele isixhumanisi; uma singafiki, hlola ifolda ye-spam noma usithumele futhi kuphrofayela yakho.
+1755|Imizamo eminingi kakhulu. Linda ihora bese uzama futhi.
+1756|I-authenticator isivele ivuliwe.
+1757|I-authenticator isivele ivaliwe.
+1758|Chaza okwenzekile ngamagama ambalwa.
+1759|Uthumele amabika amaningi namuhla. Siyabonga; sizowafunda ngaphambi kokuthi amanye efike.
+1760|Ngena futhi: isinyathelo sekhodi siphelelwe isikhathi ngemva kwemizuzu eyi-10.
+1761|I-imeyili yakho iqinisekisiwe. Siyabonga.
+1762|Sithumele i-imeyili futhi. Uma singafiki ezimizuzwini ezimbalwa, hlola ifolda ye-spam.
+1763|Iphasiwedi yakho entsha igciniwe. Ngena ngayo.
+1764|I-authenticator ivuliwe. Kusukela manje ukungena kuzocela ikhodi.
+1765|I-authenticator ivaliwe.
+1766|Bhalela i-Econarca, noma ubike iphutha ngezithombe-skrini.
+1767|Sikuthumelele i-imeyili yokuqinisekisa ikheli lakho. Uma singafiki ezimizuzwini ezimbalwa, hlola ifolda ye-spam.
+1768|Qinisekisa i-imeyili yakho ye-Econarca
+1769|Setha kabusha iphasiwedi yakho ye-Econarca
+1770|Sibhalele, noma ubike iphutha ngezithombe-skrini ukuze sililungise.
+1771|Sawubona {name},
+1772|Qinisekisa ikheli lakho le-imeyili le-Econarca ngokuvula lesi sixhumanisi:
+1773|Isixhumanisi sisebenza amahora angu-48. Uma ungadalanga i-akhawunti, shaya indiva le-imeyili.
+1774|Umuntu ucele ukusetha kabusha iphasiwedi ye-akhawunti yakho ye-Econarca. Ukuze ukhethe iphasiwedi entsha, vula lesi sixhumanisi:
+1775|Isixhumanisi sisebenza ihora elilodwa futhi singasetshenziswa kanye kuphela. Uma kungebona wena, shaya indiva le-imeyili; iphasiwedi yakho ayiguquki.
+1776|{country} ku-Econarca: amasevisi, umsebenzi endaweni, izitolo, izinto ezisetshenzisiwe nokudla kwasekhaya okunikezwa izakhamuzi.
+1777|{country} ku-Econarca: idolobha olakha ngokusebenza.
+1778|{country}: lokho izakhamuzi namabhizinisi akuthumela ku-Econarca.
+1779|{country}: amasevisi, umsebenzi nempahla enikezwa ku-Econarca.
+1780|{city}, {country}: izakhamuzi, amabhizinisi nezikhangiso ku-Econarca.
+1781|{country}: imali yomphakathi ku-Econarca, ivela kuphi, izakhamuzi zinquma kanjani ukuyisebenzisa nokuthi iye kuphi.
+1782|Indlela i-Econarca ixazulula ngayo izinkinga phakathi kwabathengi nabathengisi, nemithetho evikela bobabili.
+1784|imakethe ku-inthanethi, amasevisi, umsebenzi wokuzimela, imisebenzi yasekhaya, thenga uthengise, impahla esetshenzisiwe, ukudla kwasekhaya, izitolo, umdlalo wezomnotho, izakhamuzi, ukhetho
+1785|{country}: amasevisi, umsebenzi nempahla
+1786|Ikhasi lakho lebhizinisi selilungile. Engeza lokho okunikezayo: isikhangiso ngasinye sivela lapha futhi singatholakala ku-Google.
+1787|Ikhasi lakho lebhizinisi manje liyinkampani. Mema abantu osebenza nabo.
+1788|Inkampani ivaliwe. Ikhasi lakho lebhizinisi liyahlala.
+1789|Libonise nasemakethe, hhayi ekhasini lami lebhizinisi kuphela
+1790|Noma kunjani, likuleli khasi lakho lebhizinisi futhi lingatholakala ku-Google.
+1791|Kushicilelwe ekhasini lakho lebhizinisi
+1792|Iqembu
+1793|Akukho okunikezwayo okwamanje. Engeza umkhiqizo noma insiza yakho yokuqala: kuvela lapha futhi kungatholakala ku-Google.
+1794|Usebenza nabanye ngaphansi kwaleli gama? Yenza leli khasi libe inkampani bese ubamema. Umuntu ngamunye usadonswa ngokwakhe ezikhangisweni zakhe.
+1795|Yenze ibe inkampani
+1796|Inkampani yikhasi lakho lebhizinisi elinelweqembu. Awuyidingi ukuze uthengise: ikhasi lakho lebhizinisi liyanele. Yenze ibe inkampani uma usebenza nabanye ngaphansi kwegama elilodwa.
+1797|Ikhasi lebhizinisi layo lenziwa kanyekanye nayo.
+1798|Ikhasi lakho lalokho okuthengisayo noma okunikezayo, elitholakala ku-Google. Engeza iqembu ukuze libe inkampani.
+1799|ekhasini lakho lebhizinisi kuphela
+1800|Vimba
+1801|Susa ukuvimba
+1802|Izakhamuzi ezivinjiwe
+1803|Umlayezo usuliwe
+1804|Uvimbe lesi sakhamuzi. Asikwazi ukukubhalela.
+1805|Akekho ovinjiwe.
+1806|Kuvinjiwe. Asikwazi ukukubhalela futhi.
+1807|Ukuvimba kususiwe.
+1808|Ngumthumeli kuphela ongashintsha umlayezo.
+1809|Lo mlayezo usuliwe.
+1810|U-{name} ukhethwe njengombusi.
+1811|Ukhetho luvaliwe kungekho mavoti. Isikhundla sihlala sinjalo.
+1812|Akekho umuntu ozongenela umkhandlu othole amavoti. Umkhandlu uhlala unjalo.
+1813|Abakhethwe emkhandlwini: {names}.
+1814|U-{name} ungenele ukuba ngumbusi.
+1815|U-{name} ungenele umkhandlu.
+1816|U-{name} wamukele isiphakamiso futhi ungenele ukuba ngumbusi.
+1817|Intela yokungenisa ibekwe ku-{duty}% ezintweni ezithengwe kwamanye amazwe. Ama-oda amasha kuphela.
+1818|Izintela zibekwe ku-{services}% ezinsizakalweni naku-{goods}% ezimpahleni. Ama-oda amasha kuphela.
+1819|Umphathi ubeke izintela ku-{services}% ezinsizakalweni naku-{goods}% ezimpahleni. Ama-oda amasha kuphela.
+1820|U-{name} ukhethwe njengemeya ye-{city}.
+1821|U-{name} ungenele ukuba yimeya ye-{city}.
+1822|Icala {case} livaliwe: imali ibuyiselwe kumthengi.
+1823|Icala {case} livaliwe: umthengisi ukhokhelwe.
+1824|Icala {case} livaliwe: imali ihlukaniswe phakathi komthengi nomthengisi.
+1825|U-{name} ukhethwe njengombusi (uhulumeni wesibonelo).
+1826|U-{name} ushiye umkhandlu.
+1827|Isiphakamiso esisha emzuliswaneni wesabelomali {round}: "{title}", ama-USDC angu-{amount} aya ku-{name}.
+1828|Umzuliswano wesabelomali {round}: ukwabiwa kwama-USDC angu-{amount} kubekwe ngokuzenzakalelayo ngokwesekwa. Izakhamuzi zivota izinsuku ezingu-{days}.
+1829|Umzuliswano wesabelomali {round}: ukwabiwa kwama-USDC angu-{amount} kubekwe ngumbusi nomkhandlu. Izakhamuzi zivota izinsuku ezingu-{days}.
+1830|Umzuliswano wesabelomali {round} uvaliwe kungekho sinqumo: asikho isiphakamiso esisekelwe. Kuvulwe umzuliswano omusha.
+1831|Umzuliswano wesabelomali {round}: iziphakamiso ezingu-{count} ziyaqhubeka. Umbusi nomkhandlu babeka amanani ngaphakathi kwama-USDC angu-{amount}.
+1832|Umzuliswano wesabelomali {round} uphelelwe yisikhathi: kuvote izakhamuzi ezingaphansi kuka-{min}. Imali ihlala emgcinimafa.
+1833|Umzuliswano wesabelomali {round} wenqatshiwe: {pct}% yebo. Imali ihlala emgcinimafa.
+1834|Umzuliswano wesabelomali {round} uphasisiwe nge-{pct}% yebo: ama-USDC angu-{amount} akhokhwe emgcinimafa.
+1835|Umnotho wonke
+1836|Amanani ngokuhamba kwesikhathi
+1837|Inkomba yamanani: inani elimaphakathi lemakethe ngayinye uma liqhathaniswa neviki layo lokuqala lokuhweba (= 100), amaviki angu-12 edlule.
+1838|Akukabikho ukuhweba okwanele ukukhombisa amanani ngokuhamba kwesikhathi.
+1839|Leli khasi alikho
+1840|Ikheli kungenzeka lithayiphwe kabi, noma umnikazi ulisusile ikhasi.
+1841|Kukhona okungahambanga kahle ngasohlangothini lwethu
+1842|Akukho okulahlekile futhi ayikho imali enyakazile. Buyela emuva uzame futhi; uma ubuthumela isithombe, zama esincane.
+1843|Ifayela likhulu kakhulu
+1844|Izithombe zingafinyelela ku-20 MB. Khetha esincane bese uzama futhi.
+1845|Ifomu liphelelwe yisikhathi
+1846|Buyela emuva, layisha kabusha ikhasi bese ulithumela futhi. Akukho okushintshile.
+1847|Lokhu akunakwenziwa
+1848|Buyela emuva uzame futhi.
+1849|Emuva
+1850|Uma kuqhubeka, bhalela ku-{email} usho ukuthi ubwenzani. Ikhodi {code}.
+1851|Umbuyekezi ushintshiwe
+1852|Inzuzo ibalwa izwe ngezwe: okutholakala ezweni lakho kwabelwa izakhamuzi zalo kuphela, futhi kuwe kubalwa kuphela izakhamuzi ozimeme ezweni lakho.
+1853|ukuphakamise emkhandlwini.
+1854|Inombolo yesakhamuzi noma igama eliphelele
+1855|Asikho isakhamuzi salelizwe esinalelo gama noma inombolo.
+1985|Izicelo eziningi kakhulu
+1986|Linda umzuzu bese uzama futhi.
+1856|Iphepha elimhlophe
+1857|Imibuzo nezimpendulo
+1858|Indlela yokusebenzisa i-Econarca
+1859|Ikhomishini yenkundla ngemakethe
+1860|Kubuyekezwe okokugcina
+1861|Imibuzo abantu abayibuzayo nge-Econarca: ukuphepha, izimali, ibhonasi yanyanga zonke, ukhetho, izingxabano, ukubethela kanye ne-USDC yangempela.
+1862|Isinyathelo ngesinyathelo: yiba yisakhamuzi, thengisa, thenga ngokuphepha, vula ikhasi lebhizinisi, xazulula inkinga, vota, sebenzisa umcebo kahulumeni, mema abantu futhi uvikele i-akhawunti yakho.
+1863|Iyini i-Econarca, ixazulula ziphi izinkinga, umnotho wayo, ukwabiwa kwenzuzo nokubusa kwayo kusebenza kanjani, ukuphepha kwayo kanye nohlelo lwe-USDC yangempela.
+1864|Iyini i-Econarca
+1865|I-Econarca iyimakethe nesizwe sezakhamuzi kuwo wonke amazwe omhlaba.
+1866|Abantu banikeza izinsizakalo, umsebenzi owenziwa ekhelini, izimpahla zesitolo, izinto ezisetshenzisiwe, ukudla kwasendaweni, izindlu nezimoto, abathengi bese bekhokha nge-akhawunti yesiqinisekiso engachemi.
+1867|Izwe ngalinye ku-Econarca liphethwe yizakhamuzi zalo: njalo ngenyanga zikhetha umbusi nomkhandlu, zivotela ukuthi umcebo uzosetshenziswa kanjani, futhi zixazulula izingxabano ngochwepheshe abafanelekayo.
+1868|Yakhiwe futhi iphethwe yi-Qubitpage. Ngesikhathi sokuhlola yonke imali esele yi-USDC yokuhlola: okwamanje akukho okubiza imali yangempela noma okuletha imali yangempela.
+1869|Izinkinga abantu ababhekana nazo namuhla
+1870|Kunzima ukuthola umsebenzi oqotho namakhasimende aqotho. Izingcweti zasendaweni, abalimi nezitolo ezincane bancike ezinkundleni ezinkulu ezithatha izimali eziphezulu, ezifihla imithetho yazo futhi ezingavala i-akhawunti ngaphandle kwencazelo.
+1871|Abathengi nabathengisi abangazani abanayo indlela ephephile yokukhokha: uhlangothi olulodwa luhlala lubeka engozini ngokuthumela imali noma impahla kuqala.
+1872|Ukukhokha phakathi kwamazwe kuhamba kancane futhi kuyabiza, futhi abantu abaningi abanayo i-akhawunti yasebhange noma ikhadi elisebenza phesheya.
+1873|Izibuyekezo ezingamanga, ama-akhawunti angamanga nezingxabano ezingacacile zenza ukuhweba ku-inthanethi kungaphephile.
+1874|Izakhamuzi azivamile ukubona ukuthi imali yomphakathi iqoqwa futhi isetshenziswa kanjani, futhi azinamthelela omkhulu kuyo.
+1875|Lokho i-Econarca ekuxazululayo
+1876|Isiqinisekiso se-oda ngalinye: imali yomthengi ilinda ku-akhawunti engachemi futhi ifinyelela kumthengisi kuphela uma umthengi eqinisekisa, uma isikhathi sokukhulula sesidlulile noma ngemva kwesinqumo sengxabano.
+1877|Izimali eziphansi nezisobala: ikhomishini encane ithathwa kuphela ekuthengisweni okuqediwe, futhi izinga lemakethe ngayinye liboniswa ngaphambi kokuthenga noma ukuthengisa.
+1878|Uhlobo olulodwa lwemali lwabo bonke: amanani nokukhokha kusebenzisa i-USDC, idola ledijithali, ngakho umakhi eRomania nekhasimende eBrazil bangahweba ngaphandle kokushintsha imali.
+1879|Izingxabano ezinobulungiswa: kuqala izinhlangothi zombili ziyakhuluma; bese ochwepheshe abanomlando omude nohlanzekile benquma; amacala anenani eliphezulu nezikhalazo ziya kubasebenzi. Akukaze kube ngenkatho.
+1880|Imali yomphakathi esobala: intela encane yokuthengisa yezwe ngalinye iya emcebweni walo, izakhamuzi bese zinquma ukuthi izosetshenziswa kanjani emizuliswaneni yesabelomali esobala noma ubani angayilandela encwadini.
+1881|Isabelo senzuzo kulabo abayakhayo: u-49% wenzuzo yenkundla wabiwa njalo ngenyanga nezakhamuzi eziletha ukuhweba kwangempela, ngokwezwe.
+1882|Umnotho usebenza kanjani
+1883|Inkokhelo ngayinye ibhalwa kabili encwadini yokubhala kabili, ngakho isamba sawo wonke ama-akhawunti sihlala silingana. Noma ubani angakuhlola lokhu ekhasini Lokusobala.
+1884|Uma i-oda seliqediwe, umthengisi uthola intengo ngaphandle kwekhomishini yenkundla nentela yezwe.
+1885|Ikhomishini yenkundla ikhokhela amaseva, ukuthuthukisa nokwesekwa. Okusalayo ngemva kwezindleko kuyinzuzo.
+1886|Ama-akhawunti agcinwa ngokwezwe. U-49% wenzuzo yezwe ngalinye wabiwa kuphela phakathi kwezakhamuzi zalelo zwe; umsebenzisi ugcina u-51%.
+1887|Isabelo sakho sincike kumakhomishini ezakhamuzi ozilethe ezweni lakho (izinyanga zazo zokuqala ezingama-24) kanye no-70% wamakhomishini okuthengisa kwakho, kuphindaphindwe ngokwethembeka okukhula kusuka ku-1.0 kuya ku-2.0 ezinyangeni ezingama-24.
+1888|Uma abanikeli beningi akekho othola ngaphezu kuka-5% wesikhwama sezwe; lokho isakhamuzi esifike emkhawulweni esingakwazi ukukuthatha kuya kwabanye. Ukubhalisa kuphela akunikezi lutho.
+1889|Izwe lizibusa kanjani
+1890|Njalo ngenyanga izakhamuzi zikhetha umbusi nomkhandlu wabantu abane. Noma ubani angangenela ukhetho, futhi noma ubani angaphakamisa esinye isakhamuzi, esivela ohlwini kuphela ngemva kokuvuma.
+1891|Amavoti abalwa ngomuntu oyedwa ivoti elilodwa: ama-akhawunti abhaliswe kusuka kunethiwekhi eyodwa abalwa ndawonye kanye.
+1892|Umbusi ubeka izintela zezwe ngaphakathi kwemikhawulo emisiwe: izinsizakalo kusuka ku-1 kuya ku-5%, izimpahla kusuka ku-0.5 kuya ku-2%, intela yokungenisa kusuka ku-0 kuya ku-5%. Izinguquko zithinta ama-oda amasha kuphela futhi zishicilelwa ephephandabeni.
+1893|Umcebo usetshenziswa emizuliswaneni yesabelomali: izakhamuzi ziphakamisa izinhloso, ezinhlanu ezisekelwa kakhulu ziyaqhubeka, umbusi nomkhandlu babeka amanani, futhi zonke izakhamuzi zivotela ukwabiwa konke.
+1894|Amavoti omcebo akalwa ngedumela, kusuka ku-1.0 kuya ku-3.0, ngakho ama-akhawunti angamanga awanalo inani futhi akekho ongavotela inzuzo yakhe.
+1895|Ukuphepha nobuchwepheshe
+1896|I-Econarca isebenza kumaseva ayo azinikele nge-Python (FastAPI) kanye nesizindalwazi se-PostgreSQL ngemuva kweseva yewebhu i-Caddy.
+1897|Konke ukuxhumana kusebenzisa i-TLS 1.3 ngokushintshana kokhiye okuxubile kwangemva kwe-quantum (X25519 ne-ML-KEM-768), ngakho ithrafikhi eqoshiwe ihlala ivikelekile ngisho nakumakhompyutha e-quantum esikhathi esizayo.
+1898|Amaseva angafinyelelwa kuphela ngokhiye be-Ed25519 nge-SSH, enikeza kuqala ukushintshana kokhiye kwangemva kwe-quantum; akunakwenzeka ukungena ngephasiwedi.
+1899|Amaphasiwedi agcinwa nge-scrypt enezindleko eziphezulu futhi akukaze kube ngendlela efundekayo. Ukungena kuyakhiywa ngemva kwemizamo eyiphutha ephindaphindiwe, futhi isinyathelo sesibili singavulwa ngohlelo lokuqinisekisa; abaphathi bayalusebenzisa.
+1900|Ifomu ngalinye livikelwe ekukhwabanisweni, izithombe ezilayishiwe zibhalwa kabusha, futhi izihloko zokuphepha eziqinile azivumeli ukuthi isayithi lifakwe kuhlaka noma kulayishwe imibhalo yangaphandle.
+1901|Amazinga ezimali asobala, ukuhlolwa kwencwadi nezibalo kuvulekele bonke.
+1902|I-USDC yangempela: uhlelo
+1903|I-USDC yangempela izovulwa uma i-Econarca isinezakhamuzi ezanele ukuze kube nengqondo. Kuze kube yileso sikhathi konke kuyimali yokuhlola.
+1904|Ngaleso sikhathi isakhamuzi ngasinye sizoba nesikhwama sesisekelo ku-Econarca. Uzosigcwalisa ngokuthumela i-USDC esikhwameni sakho noma ekushintshaneni kwenye yamanethiwekhi asekelwayo.
+1905|Uzoyisebenzisa ku-Econarca njengamuhla: intengo iya esiqinisekisweni futhi ifinyelela kumthengisi uma i-oda seliqediwe.
+1906|Ungakhipha noma nini kumakheli e-USDC agcinwe esikhwameni sakho. Ukusuka lapho ungayigcina, uyithumele kunoma ubani, noma uyishintshe ibe yimali yasendaweni ekushintshaneni noma ngekhadi elamukela i-USDC lapho kuvunyelwe khona.
+1907|Amanani amakhulu esiqinisekiso azogcinwa kuma-akhawunti amabili-kwamathathu ku-blockchain, ukuhlolwa kobunikazi kuzolandela umthetho wezwe ngalinye, futhi i-Econarca ayisoze yacela okhiye bakho abayimfihlo noma amagama akho okubuyisela.
+1908|Ingabe i-Econarca iphephile?
+1909|Izinkokhelo zilinda esiqinisekisweni kuze kuqedwe i-oda, imali esele ngayinye ihlolwa ngencwadi yokubhala kabili, ukuxhumana kusebenzisa ukubethela kwangemva kwe-quantum, futhi izingxabano zixazululwa ngochwepheshe abafanelekayo noma abasebenzi. Ngesikhathi sokuhlola kusetshenziswa i-USDC yokuhlola kuphela, ngakho imali yangempela ayisengozini.
+1910|Ingabe i-Econarca imahhala?
+1911|Ukujoyina, ukuthumela izikhangiso nokuphequlula kumahhala. Ikhomishini encane ithathwa kuphela ekuthengisweni okuqediwe; izinga lemakethe ngayinye lisobala.
+1912|Iyini i-USDC?
+1913|I-USDC idola ledijithali: i-USDC eyodwa kufanele ilingane nedola elilodwa laseMelika. I-Econarca iyisebenzisa ukuze abantu emazweni ahlukene bahwebe ngohlobo olulodwa lwemali. Ekuhloleni yonke i-USDC iyimali yokuhlola.
+1914|Ngingayenza kanjani imali ku-Econarca?
+1915|Thengisa izinsizakalo, umsebenzi, izimpahla noma izinto ongasazidingi; sebenzela inkampani ku-Econarca; wina izibonelelo zomcebo; futhi uthole ibhonasi yomnikelo yanyanga zonke uma uletha ukuhweba kwangempela ezweni lakho.
+1916|Ibhonasi yanyanga zonke isebenza kanjani?
+1917|Njalo ngenyanga u-49% wenzuzo yenkundla ezweni lakho wabiwa phakathi kwezakhamuzi zalo ngokomnikelo: amakhomishini okuthengisa kwakho abalwa ngo-70%, futhi amakhomishini ezakhamuzi ozilethe ezweni lakho abalwa ngokugcwele ezinyangeni zazo zokuqala ezingama-24. Ukwethembeka kukhulisa isabelo sakho kuze kuphindeke kabili eminyakeni emibili.
+1918|Kungani inzuzo yabiwa ngokwezwe?
+1919|Ukuze lokho okutholwe ezweni kuhlale kubantu abakudalile. Izwe elinamalungu amaningi alikwazi ukuthatha isabelo sezwe elincane.
+1920|Yiziphi izimali engizozikhokha?
+1921|Umthengi ukhokha intengo eboniswe. Umthengisi uyithola ngaphandle kwekhomishini yenkundla yemakethe nentela yezwe. Womabili amanani aboniswa esikhangisweni ngasinye ngaphambi kokuthenga.
+1922|Imali yami ivikelwa kanjani uma ngithenga?
+1923|Inkokhelo yakho ilinda esiqinisekisweni. Umthengisi uyithola uma uqinisekisa ukulethwa, uma isikhathi sokukhulula sidlula ngaphandle kwesikhalazo, noma ngemva kwesinqumo sengxabano.
+1924|Kwenzekani uma kukhona okungahambi kahle nge-oda?
+1925|Vula icala kusuka ku-oda lakho. Umthengisi unezinsuku ezintathu zokuphendula; uma ungavumi, ochwepheshe abathathu abafanelekayo bayanquma; ngamaqiniso amasha ungadlulisela isikhalazo kubasebenzi.
+1926|Ubani ophethe izwe lami ku-Econarca?
+1927|Izakhamuzi zalo. Njalo ngenyanga zikhetha umbusi nomkhandlu wabantu abane, ababeka izintela ngaphakathi kwemikhawulo emisiwe futhi banqume amanani omcebo azovotelwa yizo zonke izakhamuzi.
+1928|Ngingaphakamisa omunye umuntu ukuba abe ngumbusi noma emkhandlwini?
+1929|Yebo. EMhlanganweni, phakamisa esinye isakhamuzi ngenombolo yaso yepasipoti noma ngegama laso eliphelele. Sivela ohlwini kuphela ngemva kokuvuma.
+1930|Ingabe ama-akhawunti angamanga angawina ukhetho noma ukuvota?
+1931|Cha. Amavoti abalwa ngomuntu oyedwa ivoti elilodwa, ama-akhawunti asuka kunethiwekhi eyodwa abalwa ndawonye kanye, futhi ukuvota komcebo kudinga i-akhawunti okungenani enezinsuku ezingu-14 enedumela langempela.
+1932|Ngingangena kanjani ngokuphepha okwengeziwe?
+1933|Vula isinyathelo sesibili ku-akhawunti yakho: ngemva kwephasiwedi ufaka ikhodi evela ohlelweni lokuqinisekisa.
+1934|Ingabe i-Econarca isebenzisa ukubethela kwangemva kwe-quantum?
+1935|Yebo. Isayithi lixoxisana ngokushintshana kokhiye okuxubile kwe-X25519 ne-ML-KEM-768, futhi i-SSH yamaseva inikeza kuqala ukushintshana kokhiye kwangemva kwe-quantum.
+1936|Yibuphi ubuchwepheshe obusebenzisa i-Econarca?
+1937|I-Python ne-FastAPI, isizindalwazi se-PostgreSQL esinencwadi yokubhala kabili, kanye neseva yewebhu i-Caddy kumaseva e-Ubuntu Linux.
+1938|Ngingayisebenzisa i-Econarca ngolimi lwami?
+1939|Yebo. I-Econarca itholakala ngezilimi ezingama-77 futhi ivuleka ngolimi lwezwe lakho; ungaluguqula ngezansi kwekhasi ngalinye.
+1940|Ngingahweba nabantu basemazweni amanye?
+1941|Yebo. Izinsizakalo zingathengwa noma kuphi. Izimpahla ezivela kwelinye izwe zingaba nentela yokungenisa ebekwe yizwe lomthengi, eboniswa ngaphambi kokukhokha.
+1942|I-USDC yangempela izosebenza kanjani?
+1943|I-USDC yangempela izovulwa uma i-Econarca isinezakhamuzi ezanele ukuze kube nengqondo. Ngaleso sikhathi uzogcwalisa isikhwama sakho se-Econarca usuka esikhwameni sakho se-USDC noma ekushintshaneni, ukhokhe ngesiqinisekiso njengamuhla, futhi ukhiphe kumakheli agciniwe noma nini lapho uthanda.
+1944|Ngingayisebenzisa kanjani i-USDC yangempela ngaphandle kwe-Econarca?
+1945|Yikhiphe uyise esikhwameni sakho, bese uyithumela kunoma ubani, uyigcine, noma uyishintshe ibe yimali yasendaweni ekushintshaneni noma ngekhadi elamukela i-USDC lapho umthetho ukuvumela khona.
+1946|Ingabe i-Econarca iyoke icele okhiye bami abayimfihlo?
+1947|Neze. I-Econarca ayikaze icele okhiye bakho abayimfihlo noma amagama akho okubuyisela.
+1948|Ubani osemuva kwe-Econarca?
+1949|I-Econarca yakhiwe futhi iphethwe yi-Qubitpage. Xhumana: support@econarca.com.
+70|Yiba yisakhamuzi
+1950|Chofoza ku-Yiba yisakhamuzi.
+1951|Faka igama lakho, i-imeyili nephasiwedi, ukhethe izwe lakho nedolobha lakho, idolobhana noma isigodi sakho.
+1952|Thola i-USDC yokuhlola yamahhala ku-Sikhwama.
+1953|Thengisa insizakalo noma umkhiqizo
+1954|Vula u-Thengisa.
+1955|Khetha imakethe, bhala isihloko nencazelo ecacile, engeza izithombe bese ubeka intengo.
+1956|Thumela. Isikhangiso sakho sivela emakethe yezwe lakho nasekhasini lakho lebhizinisi.
+1957|Thenga ngokuphepha
+1958|Thola okudingayo eMakethe noma ohlwini lwamaBhizinisi.
+1959|Funda izimali eziboniswe esikhangisweni bese uchofoza ku-Thenga.
+1960|Imali yakho ilinda esiqinisekisweni. Qinisekisa uma uthola lokho okukhokhele.
+1961|Vula ikhasi lebhizinisi
+1962|Vula Ikhasi lami lebhizinisi bese wengeza umsebenzi wakho wezandla, idolobha, izinsizakalo nezithombe.
+1963|Engeza inombolo yokubhaliswa kwenkampani ukuze ihlolwe futhi iboniswe njengenkampani eqinisekisiwe.
+1964|Mema ithimba lakho ukuze uyenze inkampani.
+1965|Xazulula inkinga
+1966|Vula i-oda bese ukhetha u-Vula icala.
+1967|Bhala lokho okwavunyelwana ngakho nalokho okungahambanga kahle, bese wengeza izithombe.
+1968|Linda impendulo yomthengisi; uma ungavumi, cela isinqumo.
+1969|Vota futhi ungenele ukhetho
+1970|Vula uMhlangano wezwe lakho.
+1971|Votela umbusi oyedwa nelungu lomkhandlu elilodwa; ungashintsha ivoti lakho kuze kuvalwe ukhetho.
+1972|Ngenela ukhetho wena noma uphakamise esinye isakhamuzi ngenombolo yaso yepasipoti noma ngegama laso.
+1973|Hlanganyela emcebweni
+1974|Vula uMcebo.
+1975|Phakamisa inhloso: isibonelelo sebhizinisi, imisebenzi yomphakathi, ukuqeqeshwa noma imiklomelo, nomamukeli nenani.
+1976|Sekela iziphakamiso ozithandayo bese uvotela ukwabiwa kokugcina.
+1977|Mema abantu futhi uthole ibhonasi
+1978|Vula u-Mema bese ukopisha isixhumanisi sakho.
+1979|Sabelana ngaso nabantu ezweni lakho abathengisa izinto zangempela.
+1980|Njalo ngenyanga uthola isabelo sakho esikhwameni sezwe lakho esingu-49%, esiboniswa eSikhwameni sakho.
+1981|Vikela i-akhawunti yakho
+1982|Vula izilungiselelo ze-akhawunti.
+1983|Vula isinyathelo sesibili bese uskena ikhodi ngohlelo lokuqinisekisa.
+1984|Kusukela lapho ukungena kudinga ikhodi yezinombolo eziyisithupha ngemva kwephasiwedi.
+1987|Isifanekiso sengeza izinkambu zakho efomini lesikhangiso, isibonelo imininingwane yamafoni noma imininingwane yezimoto. I-CSV yaso inekholomu yenkambu ngayinye, ngakho ungagcwalisa imikhiqizo eminingi kuspredishithi bese uyingenisa.
+1988|I-akhawunti
+1989|Faka i-USDC yangempela
+1990|Okufakiwe sekukonke
+1991|I-AliExpress ne-Alibaba: ukuthunyelwa kohlu lwemikhiqizo kusuka esikhungweni somthengisi.
+1992|Yonke imisebenzi ye-USDC yangempela ku-Econarca
+1993|Bonisa imikhiqizo emisha nakwi-feed eyinhloko (ngaphakathi komkhawulo wansuku zonke)
+1994|I-Amazon: Isitoko, Imibiko yesitoko, umbiko Wazo zonke izikhangiso noma ifayela lesitoko.
+1995|Inani
+1996|Noma yisiphi isimo
+1997|Noma iyiphi ispredishithi enekholomu yesihloko neyentengo.
+1998|Sebenzisa
+1999|Emuva
+2000|I-blockchain
+2001|Izitolo ze-CarphaCom: Imikhiqizo, Thumela ku-CSV, bese uyilayisha lapha.
+2002|Shintsha ngephesenti, isibonelo 10 noma -15
+2003|Shintsha isigaba esiyinhloko
+2004|Shintsha intengo nge-%
+2005|Hlola amakholomu
+2006|Khetha
+2007|Khetha ukuthi mangaki ofuna ukuwengeza. Ugcwalisa ifomu elilodwa ngemuva kwelinye ekhasini elifanayo: izithombe, isihloko, incazelo, intengo nalapho kuboniswa khona. Londoloza, olandelayo uzovuleka nemakethe, isigaba nendawo efanayo.
+2008|Ngizokhetha kamuva
+2009|Khetha okufanele kwenziwe
+2010|Ikhodi
+2011|Umbala / usayizi
+2012|Imibala (ihlukaniswe ngokhefana)
+2013|Isimo
+2014|Dala ezimbalwa
+2015|Dala izikhangiso ezimbalwa
+2016|Susa lesi sifanekiso?
+2017|Susa unomphela izikhangiso ezingu-{n}?
+2018|Imininingwane
+2019|Landa i-CSV yaso
+2020|Landa i-CSV yesibonelo
+2021|Okungenisiwe ngaphambilini
+2022|Ikheli le-Econarca
+2023|I-Econarca ifanise amakholomu akho nezinkambu zayo. Shintsha ezingalungile; isihloko nentengo kuphela okudingekayo.
+2024|Hlela ngamunye ngamunye
+2025|Hlela isifanekiso
+2026|Konke ukudluliswa kwe-USDC yangempela phakathi kwe-Econarca ne-blockchain, nesixhumanisi sokukuhlola kumhloli womphakathi.
+2027|Isibonelo sesifanekiso
+2028|Thumela ku-CSV
+2029|Izinkambu, eyodwa emgqeni ngamunye
+2030|Ifayela
+2031|Ifayela (CSV, TSV, Excel .xlsx, JSON noma XML, kuze kufike emikhiqizweni engu-5000)
+2032|Qeda
+2033|Kusuka ku
+2034|Ama-feed emikhiqizo e-Google Merchant (XML) nawo ayasebenza.
+2035|Usuvele unazo kuspredishithi?
+2036|Intengo ephezulu kakhulu
+2037|Izikhangiso ezingaki
+2038|Ngisebenzisa ngokuzenzakalelayo
+2039|Ngenisa kusuka efayeleni
+2040|Ngenisa izikhangiso
+2041|Ngenisa izikhangiso kusuka efayeleni
+2042|Ngenisa imikhiqizo engu-{n}
+2043|Ukungenisa ifayela elifanayo futhi kubuyekeza intengo, isitoko nombhalo wemikhiqizo enekhodi efanayo esikhundleni sokwenza amakhophi.
+2044|Izifanekiso zezikhangiso
+2045|Layisha okwengeziwe
+2046|Isigaba esiyinhloko sale mikhiqizo (sokusesha nesi-feed esiyinhloko)
+2047|I-feed eyinhloko namuhla: kusetshenziswe {n} kwangu-{max}. Izikhangiso ezedlula umkhawulo zihlala esitolo sakho nasekuseshweni.
+2048|Amakheli ami e-USDC
+2049|Ukudluliswa kwami kwe-blockchain
+2050|Izigaba zesitolo sami
+2051|Igama
+2052|Okusha
+2053|Isigaba esisha
+2054|Intengo entsha nge-USDC
+2055|Isifanekiso esisha
+2056|Akukabi khona ukudluliswa.
+2057|Akukho okufanayo. Zama amanye amagama noma esinye isigaba.
+2058|Okudala kakhulu
+2059|Kuphela i-USDC kule nethiwekhi. Ezinye izinhlamvu zemali noma amanethiwekhi ziyalahleka. Ukudluliswa kwe-blockchain akunakuhlehliswa.
+2060|Esitolo sami kuphela
+2061|Okwami kuphela
+2062|Kuvuliwe
+2063|Amakhasi
+2064|Kufakiwe
+2065|Amafoni
+2066|Izithombe
+2067|Izithombe zefayela zilandwa ngemuva; zizovela ezikhangisweni emizuzwini embalwa.
+2068|I-PrestaShop ne-OpenCart: ukuthunyelwa kwekhathalogi ku-CSV.
+2069|Ukubuka kuqala
+2070|Okwedlule
+2071|Izintengo efayeleni zingu-{c}. 1 {c} iyi-USDC engakanani?
+2072|Imininingwane yomkhiqizo: ikhodi, isitoko, isimo, imibala, osayizi
+2073|Imikhiqizo ihlala ibonakala esitolo sakho nasekuseshweni. Izigaba zefayela ziba izigaba zesitolo sakho.
+2074|Faka esigabeni sesitolo
+2075|Ukuhlela okusheshayo
+2076|Funda ifayela
+2077|I-USDC yangempela
+2078|I-USDC yangempela ayikavulwa. Okwamanje konke ku-Econarca kuyi-USDC yokuhlola; leli khasi lizogcwala uma i-USDC yangempela iqala.
+2079|Imithetho yesikhungo sokuxazulula
+2080|Umugqa
+2081|Imigqa
+2082|Imigqa eyeqiwe
+2083|Imigqa ezokweqiwa
+2084|Londoloza uqede
+2085|Londoloza bese okulandelayo
+2086|Qala ngokulondoloza ngezansi elinye lamakheli akho e-USDC.
+2087|Londoloza isifanekiso
+2088|Sesha ngegama noma ikhodi
+2089|Bona izikhangiso zami
+2090|Khetha
+2091|Khetha konke kuleli khasi
+2092|Thengisa nge-USDC yangempela
+2093|Thumela i-USDC kunethiwekhi ye-{net} kuleli kheli, kusuka kwelinye lamakheli alondolozwe ngezansi. Izongezwa kubhalansi yakho ngemuva kokuqinisekiswa okumbalwa.
+2094|Setha intengo
+2095|Setha isitoko
+2096|Isigaba sesitolo
+2097|Igama lesigaba sesitolo (akunalutho = akukho)
+2098|Shopify: Products, Export.
+2099|Bonisa ku-feed eyinhloko
+2100|Osayizi (bahlukaniswe ngokhefana)
+2101|Kweqiwe
+2102|Kuphelile
+2103|Ukuqala
+2104|Isitoko
+2105|Isitoko (akunalutho = asibalwa)
+2106|Yima lapha
+2107|Usizo
+2108|Isifanekiso (akuphoqelekile)
+2109|Izifanekiso nezigaba
+2110|Izifanekiso nezigaba zesitolo
+2111|I-USDC yokuhlola
+2112|Ibhalansi yekheli le-Econarca kumhloli kumele ihlale imboza i-USDC yangempela yazo zonke izakhamuzi; ukuhlolwa kwencwadi ekhasini Lokusobala kubonisa ingaphakathi lama-akhawunti.
+2113|Uphawu ludwetshwa kabusha njalo uma kujoyina isakhamuzi.
+2114|Lokhu kungenisa kukhanseliwe.
+2115|Qala ngokumaka okungenani isikhangiso esisodwa.
+2116|Ekhelini lami
+2117|Ukudluliswa
+2118|Qala ngokuvula isinyathelo sesibili (ikhodi yokuqinisekisa) ku-akhawunti yakho.
+2119|Umhloli we-USDC
+2120|Buyekeza ukubuka kuqala
+2121|Kubuyekeziwe
+2122|Layisha ifayela lemikhiqizo lesinye isitolo sakho noma ithebula olugcwalisile. I-Econarca iyawabona amakholomu ngokwayo; wena uyawahlola futhi ubone ukubuka kuqala ngaphambi kokuthi kushicilelwe noma yini.
+2123|Sebenzisa yonke imiphumela engu-{n}
+2124|Sebenzisa esinye sezifanekiso zami
+2125|Ini
+2126|Nini
+2127|Nini (UTC)
+2128|Lapho ifayela lingavela khona
+2129|Uma kunemibala noma osayizi, umthengi ukhetha owodwa ngaphambi kokukhokha. Uma kunesitoko, isikhangiso sibonisa ukuthi Kuphelile uma kungu-zero.
+2130|Okukhishiwe sekukonke
+2131|I-WooCommerce: Imikhiqizo, Thumela (CSV).
+2132|Bhala igama lenkambu eyodwa emgqeni ngamunye. Ohlwini engeza ikholoni nokukhetha okuhlukaniswe ngokhefana, ezinombolweni (inombolo), bese * ekugcineni uma kudingeka. Isibonelo: Umbala: Mnyama, Mhlophe *
+2133|Ikhodi yakho (SKU)
+2134|Izwe lakho liqagelwa ekhelini lakho le-inthanethi ukuze isayithi livuleke ngolimi lwakho; ungashintsha kokubili noma nini.
+2135|Izigaba zakho siqu, ezibonakala ekhasini lesitolo sakho. Izigaba eziyinhloko ze-Econarca zihlala zinjalo zokusesha nesi-feed esiyinhloko.
+2136|I-eBay: Seller Hub, Imibiko, Okulandiwe, izikhangiso ezisebenzayo (CSV) noma ifayela le-File Exchange.
+2137|izinkambu
+2138|izikhangiso
+2139|kwenziwe ngu
+2140|akukho efayeleni
+2141|akukasethwa
+2142|ikhasi {p} kwangu-{n}
+2143|kuphakanyiswe ngu
+2144|yangempela
+2145|i-USDC yangempela
+2146|umzuliswano
+2147|abasebenzi
+2148|isitoko
+2149|i-USDC yokuhlola
+2150|yebo
+2151|Izikhangiso ezintsha ezingu-{a}, ezibuyekeziwe ezingu-{b}, ezeqiwe ezingu-{c}.
+2152|Imikhiqizo engu-{a} isilungile, imigqa engu-{b} izokweqiwa.
+2153|Izikhangiso ezingu-{n}
+2154|Imigqa engu-{n}
+2155|Ukumaketha nezinkundla zokuxhumana
+2156|Ezomthetho namaphepha
+2157|Umculo nomsindo
+2158|Ukuphatha nokwesekwa kwamakhasimende
+2159|Ukuthutha nezokuhamba
+2160|Ukulungiswa kwezinto zikagesi namafoni
+2161|Izinwele nobuhle
+2162|Ukunakekela nokugada izingane
+2163|Imicimbi nokudla
+2164|Usizo lwekhompyutha
+2165|Ukulungiswa kwezimoto
+2166|Amafoni nezesekeli
+2167|Amakhompyutha namathebulethi
+2168|Izinto zasekhaya zikagesi
+2169|Ingadi nokuzenzela
+2170|Amathuluzi
+2171|Izingane ezincane nezingane
+2172|Amathoyizi nemidlalo
+2173|Izicathulo nezikhwama
+2174|Izincwadi, amafilimu nomculo
+2175|Ihhovisi nesikole
+2176|Izingxenye nezesekeli zezimoto
+2177|Ubuciko nezinto eziqoqwayo
+2178|Imboni nebhizinisi
+2179|Amaphathi nezipho
+2180|Ikhaya nengadi
+2181|Iziphuzo
+2182|Inyama nenhlanzi
+2183|Imisebenzi yezandla yasendaweni
+2184|Okusha, okunye (ibhokisi elivuliwe)
+2185|Kulungisiwe kabusha
+2186|Kusetshenzisiwe
+2187|Okwezingxenye noma kuphukile
+2188|Isabelo sakho
+2189|Konke okubalwa esabelweni sakho sesikhwama sabanikeli, nakho konke okungabalwa, nezinsuku. Izinkokhelo zingena kubhalansi yakho ye-Econarca.
+2190|Indlela isabelo sakho esibalwa ngayo
+2191|Ukuthengisa kwakho: lapho imali yomthengi ikhululelwa wena, i-Econarca igcina ikhomishini yayo. Ama-70% aleyo khomishini abalwa njengamaphuzu akho.
+2192|Abantu obamemile: lapho isakhamuzi osimemile, esihlala ezweni lakho, sithengisa okuthile, yonke ikhomishini ibalwa njengamaphuzu akho ezinyangeni zokuqala ezingama-24 zaleso sakhamuzi.
+2193|Ukwethembeka: amaphuzu akho aphindwa ngo-1.0 enyangeni yakho yokuqala njengesakhamuzi bese enyuka ngokulinganayo aye ku-2.0 ngemuva kwezinyanga ezingama-24.
+2194|Isikhwama sezwe: inyanga ngayinye, ama-{p}% enzuzo eyenziwe ezweni lakho ahlukaniswa phakathi kwezakhamuzi zalo ngokwamaphuzu azo. Uma kunabanikeli abangama-20 noma ngaphezulu, akekho othola ngaphezu kwama-5% esikhwama.
+2195|Nini: ukuthengisa kubalwa enyangeni lapho imali ikhululelwe umthengisi. Leyo nyanga ikhokhwa ezinsukwini ezingu-{d} ngemuva kokuphela kwayo, ngemuva kokuba i-Econarca isihlolile. Ukuthengisa okubuyiselwe imali noma okukhanseliwe akubalwa neze, futhi ukuthengisa okusesesitokisini noma ekuphikisaneni kubalwa kuphela lapho imali ikhululwa.
+2196|Isibonelo kusukela ekuqaleni kuze kube sekugcineni
+2197|NgoMashi uthengisa umkhiqizo ngama-USDC angu-200. Ikhomishini yezitolo ingu-{r}%, ngakho i-Econarca igcina ama-USDC angu-{f}: uthola amaphuzu angu-{p} (70%).
+2198|U-Ana, omemile, uthengisa ngama-USDC angu-500 ngoMashi. I-Econarca igcina ama-USDC angu-{f}: uthola amaphuzu angu-{f} (100%, inyanga yakhe yesi-3).
+2199|Usube yisakhamuzi izinyanga ezingu-12, ngakho ukwethembeka kungu-1.5: ({a} + {b}) x 1.5 = amaphuzu angu-{c}.
+2200|Zonke izakhamuzi zezwe lakho zindawonye zinamaphuzu angu-{t} ngoMashi, kanti isikhwama sezwe sikaMashi singama-USDC angu-1,000. Ingxenye yakho: {c} / {t} = 1%, okungukuthi ama-USDC angu-10.00.
+2201|UMashi uphela ngomhla zingu-31 kuMashi; ngemuva kokulinda izinsuku ezingu-{d}, inyanga ingakhokhwa kusukela ngomhla zingu-30 kuMbasa. Uma i-Econarca isiyihlolile, ama-USDC angu-10.00 angena kubhalansi yakho. Ukube umthengi ka-Ana ubuyiselwe imali, ukuthengisa kwakhe bekungeke kubalwe futhi ubuzothola okuncane.
+2202|I-Econarca ihlola zonke izinkokhelo ngaphambi kokuzenza futhi ingabamba inkokhelo, isibonelo lapho ibona ukuthengisa okungamanga phakathi kwama-akhawunti axhumene. Akukho okukhokhelwayo ngokubhalisa kuphela.
+2203|Inyanga nenyanga
+2204|Inyanga
+2205|Ukuthengisa kwakho: ikhomishini
+2206|Izakhamuzi ezimenyiwe: ikhomishini
+2207|Ukwethembeka
+2208|Amaphuzu
+2209|Inkokhelo
+2210|akukho kule nyanga
+2211|kuyahlolwa
+2212|kusukela
+2213|Awukabi namaphuzu. Aqala ngokuthengisa kwakho kokuqala okukhululiwe noma ngokuthengisa kokuqala kwesakhamuzi osimemile.
+2214|Ukuthengisa okubalwa kuwe
+2215|Ukuthengisa
+2216|Ikhomishini
+2217|Isimo
+2218|Kubalwa ku
+2219|wena
+2220|ukuhlola
+2221|ekuphikisaneni
+2222|kukhokhwa kusukela
+2223|akubalwa
+2224|lapho imali ikhululwa
+2225|Akukabi khona lutho.
+2226|Ujoyine
+2227|Kubalwa kuwe kuze kube
+2228|Ukuthengisa okuqediwe
+2229|Ikhomishini evela kubo
+2230|uhlala kwelinye izwe: akubalwa
+2231|Izinkokhelo ezitholiwe
+2232|Kukhokhwe ngo
+2233|Izimali zenethiwekhi namakhomishini e-Econarca
+2234|Kunezindleko ezimbili ezihlukene, futhi azixutshwa neze.
+2235|Ikhomishini ye-Econarca
+2236|Iphesenti lokuthengisa ngakunye eligcinwa yi-Econarca lapho imali ikhululelwa umthengisi. Amanani asobala ekhasini Lokusobala. Ingxenye yenzuzo evela kumakhomishini yabelwana nezakhamuzi ezinikelayo.
+2237|Imali yenethiwekhi
+2238|I-USDC itholakala ku-blockchain. Ukudluliswa ngakunye ku-blockchain kubiza imali encane ekhokhelwa inethiwekhi (hhayi i-Econarca). Kunethiwekhi esetshenziswa yi-Econarca ngokuvamile iyingxenyana yesenti; i-Econarca ikhombisa imali ngaphambi kokuthi uqinisekise.
+2239|Kwenzekani
+2240|Ku-blockchain?
+2241|Imali yenethiwekhi
+2242|Wengeza i-USDC esikhwameni sakho noma ekushintshaneni uyise ekhelini lakho le-Econarca
+2243|Isikhwama sakho noma ukushintshana kwakho kukhokhela ukudluliswa kuya ekhelini lakho. Ukuyisa esikhwameni sesitokisi se-Econarca kubiza imali encane yesibili, esuswa enanini elitholiwe.
+2244|Uthenga okuthile: imali iya esitokisini
+2245|cha
+2246|ayikho: i-USDC isivele isesikhwameni sesitokisi se-Econarca; amarekhodi kuphela ayashintsha
+2247|Imali ikhululelwa umthengisi
+2248|ayikho
+2249|Umthengi ubuyiselwa imali
+2250|Uthola isabelo sakho esikhwameni sabanikeli
+2251|ayikho: ingena kubhalansi yakho ye-Econarca
+2252|Uthumela i-USDC ngaphandle: esikhwameni sakho, komunye umuntu noma ekushintshaneni
+2253|ukhokha wena, iboniswa ngaphambi kokuqinisekisa futhi yengezwa enanini
+2254|I-Econarca igcina i-USDC yesakhamuzi ngasinye esikhwameni sayo sesitokisi, ngakho ukuthenga, ukuthengisa, ukubuyiselwa kwemali nezinkokhelo ngaphakathi kwe-Econarca akuhambisi lutho ku-blockchain futhi akunamali yenethiwekhi. I-blockchain isetshenziswa kuphela lapho i-USDC ingena noma iphuma. Konke ukudluliswa okunjalo kubhalwe kumhloli womphakathi.
+2255|Thola i-USDC
+2256|Ikheli lakho le-USDC elingelakho. Thumela i-USDC kulo usuka kunoma isiphi isikhwama noma ukushintshana, kunethiwekhi ye-{net} kuphela.
+2257|Imali yenethiwekhi: inethiwekhi ikhokhisa othumelayo ngokudlulisela kuleli kheli. Bese i-Econarca iyisa i-USDC esikhwameni sayo sesitokisi, okubiza manje cishe ama-USDC angu-{f}; lokho kususwa enanini elitholiwe. I-Econarca ayigcini lutho kulokho.
+2258|Thola ikheli lakho le-USDC ukuze uthole imali kunoma isiphi isikhwama noma ukushintshana.
+2259|Dala ikheli lami le-USDC
+2260|Thumela i-USDC
+2261|Ekhelini: isikhwama sakho, isikhwama somunye umuntu noma ukushintshana
+2262|Imali yenethiwekhi manje: ama-USDC angu-{f}, yengezwa enanini futhi ikhokhelwa inethiwekhi, hhayi i-Econarca.
+2263|Isamba esisuswa kubhalansi yakho
+2264|imali yenethiwekhi
+2265|Akukho okukhokhelwayo ngokubhalisa kuphela.
+2266|Isabelo sakho: indlela esibalwa ngayo, nesibonelo
+2267|Izimali zenethiwekhi
+2268|Ikheli lakho le-USDC elingelakho selilungile.
+2269|Amakheli angawakho awakalungi. Zama futhi kamuva.
+2270|Leli yikheli elingaphakathi kwe-Econarca. Ukuze ukhokhele isakhamuzi, sebenzisa i-Econarca uqobo: ayikho imali yenethiwekhi.
+2271|Ikheli kumele libe ngu-0x bese kulandela izinhlamvu nezinombolo ezingama-40.
+2272|Kuyiswe esikhwameni sesitokisi
+2273|Kukhokhwe imali yenethiwekhi yokuyisa
+2274|Ibhalansi yakho kumele ikhavele inani nemali yenethiwekhi.
+2275|Asamukeli ama-imeyili okuthengisa.
+2276|Izinhlinzeko ezingacelwanga mayelana nezinsizakalo zewebhu, i-SEO, ukumaketha nokunye okufana nakho zifakwa ngokuzenzakalelayo ohlwini olumnyama futhi zibikwe njenge-spam kumhlinzeki we-imeyili womthumeli.
+2277|I-Econarca yakha futhi iphathe lezi zinsizakalo ngokwayo. Uma ufuna ukufakazela amakhono akho e-SEO noma okumaketha, yiba yisakhamuzi bese uletha abantu bangempela abahweba lapha: uthola ikhomishini ekuthengiselaneni kwabo, futhi lena ukuphela kwendlela izinsizakalo ezikhokhelwa ngayo ku-Econarca.
+2278|I-Econarca iwukusungula ongasiza ukukwakha ukuze kube nempilo engcono, noma ungamane uqhubeke nendlela yakho.
+2279|Izakhamuzi ezinama-akhawunti e-Econarca kuphela ezingathumela imilayezo nemibiko. Qala ngokungena noma ube yisakhamuzi.
+2280|Ukuhlolwa kwe-spam: bhala impendulo yokuhlanganisa
+2281|Umlayezo ubukeka uzenzakalela futhi awuzange uthunyelwe.
+2282|Ukuhlolwa kuphelelwe yisikhathi. Xazulula ukuhlanganisa okusha bese uthumela futhi.
+2283|Ifomu lithunyelwe ngokushesha okukhulu. Linda kancane bese uthumela futhi.
+2284|Impendulo ayilungile. Zama ukuhlanganisa okusha.
+2285|Abantu bangempela kuphela.
+2286|I-akhawunti ngayinye ingeyomuntu noma inkampani yangempela enobunikazi bangempela. Ama-akhawunti avulelwe ukugcwalisa izinhlelo zethu nge-spam ayasulwa, avinjelwe unomphela futhi abikwe kuziphathimandla.
+2287|Uze uqinisekise ubunikazi bakho ngomazisi noma ngamaphepha enkampani, ungathumela emakhasini ajwayelekile njengokondla kanye kuphela ezinsukwini ezimbili.
+2288|Ngibhalisa ngobunikazi bami bangempela futhi ngiyamukela le mithetho.
+2289|Qinisekisa ukuthi ubhalisa ngobunikazi bakho bangempela futhi wamukela imithetho yokulwa ne-spam.
+2290|Ama-imeyili e-spam mayelana nezinsizakalo zewebhu, i-SEO noma ukumaketha afakwa ohlwini olumnyama futhi abikwe ngokuzenzakalelayo. Ufuna ukufakazela amakhono akho? Yiba yisakhamuzi, letha abantu bangempela abahwebayo, bese uthola amakhomishini.
+2291|Izaziso
+2292|I-ID yochungechunge
+2293|I-Econarca ithumela kuphela kunethiwekhi ye-{net}. Hlola ukuthi isikhwama noma indawo yokushintshana othumela kuyo yamukela i-USDC ku-{net}; uma kungenjalo imali ingalahleka.
+2294|Ikheli elamukelayo lamukela i-USDC ku-{net}.
+2295|Qinisekisa ukuthi ikheli elamukelayo lamukela i-USDC kule nethiwekhi.
+2296|Intela yasemdlalweni namakhasimu angempela kuyizinto ezimbili ezihlukene.
+2297|Izintela zokungenisa nokuthumela impahla ze-Econarca ziyingxenye yomdlalo: umbusi wezwe ngalinye, okhethwe yizakhamuzi, unquma izinga, bese imali ingena emgcinimafa waleli zwe, ohlukaniselwa izakhamuzi ukuze kuzuze wonke umuntu.
+2298|Izintela zangempela zamakhasimu, i-VAT nemithetho yempahla ebonakalayo ethunyelwa phakathi kwamazwe angempela kuhlukile. Amazwe angempela akunquma ngaphandle kwe-Econarca, futhi umthengi nomthengisi kufanele bakulandele. I-Econarca ayikuqoqi, futhi intela yasemdlalweni ayikuthathi indawo.
+2299|Intela yokungenisa iyintela yasemdlalweni yezwe lomthengi. Izintela zangempela zamakhasimu nezintela zokuthumela impahla ebonakalayo zihlukile futhi zilandela imithetho yamazwe angempela.
+2300|Okuningi
+2301|Lena intela yasemdlalweni; ingena emgcinimafa wezwe lakho. Amakhasimu angempela empahla ebonakalayo anqunywa ngamazwe angempela, hhayi lapha.
+2302|emdlalweni, emgcinimafa; amakhasimu angempela ahlukile
+2303|Amanani okushintshana
+2304|Inani le-USDC engu-1 ngezimali zangempela. I-USDC iyidola ledijithali: i-USDC engu-1 ingashintshwa ngedola laseMelika elingu-1. Amanani ayashintsha nsuku zonke; ibhange lakho noma indawo yokushintshana ingakunika inani elihluke kancane.
+2305|Imali
+2306|izwe lakho
+2307|Inani le-USDC engu-1 nge-euro, amadola, i-yen nazo zonke ezinye izimali, libuyekezwa nsuku zonke.
+2308|Qinisekisa ubunikazi bakho
+2309|I-Econarca ingeyabantu bangempela nezinkampani zangempela. Izakhamuzi eziqinisekisiwe zithumela ngokukhululeka; kuze kube yilapho ungathumela emakhasini ajwayelekile njengokondla nesigcawu kanye ezinsukwini ezimbili.
+2310|Ubunikazi bakho buqinisekisiwe.
+2311|Amadokhumenti akho alinde ukubuyekezwa.
+2312|Uzothola i-imeyili uma esehloliwe.
+2313|Amadokhumenti akho okugcina awazange amukelwe.
+2314|Ngiqinisekisa
+2315|mina, ngomazisi
+2316|inkampani yami, ngamaphepha ayo okubhalisa
+2317|Igama eliphelele elisemthethweni, noma igama elibhalisiwe lenkampani
+2318|Idokhumenti
+2319|Umazisi
+2320|Ilayisensi yokushayela
+2321|Isitifiketi sokubhaliswa kwenkampani
+2322|Inombolo yokubhaliswa kwenkampani (izinkampani kuphela)
+2323|Izithombe zedokhumenti: ngaphambili, ngemuva nesithombe sakho uyiphethe (kuze kube ngu-3)
+2324|Ithimba lokubuyekeza le-Econarca kuphela elibona lezi zithombe. Zisuswa ezinsukwini ezingu-30 ngemuva kwesinqumo; kugcinwa umphumela kuphela.
+2325|Thumela ukuze kubuyekezwe
+2326|Ubunikazi obuqinisekisiwe
+2327|Ngiyabonga. Amadokhumenti akho alinde ukubuyekezwa; uzothola umlayezo uma esehloliwe.
+2328|Uze uqinisekiswe ubunikazi bakho, ungathumela lapha kanye ezinsukwini ezimbili. Qinisekisa ubunikazi bakho ukuze uthumele kakhulu.
+2329|Ubunikazi bakho sebuqinisekisiwe.
+2330|Amadokhumenti akho asevele elinde ukubuyekezwa.
+2331|Bhala igama lakho eliphelele elisemthethweni, noma igama elibhalisiwe lenkampani.
+2332|Bhala inombolo yokubhaliswa kwenkampani.
+2333|Engeza isithombe sedokhumenti.
+2334|Ukukhishwa kwemali ku-akhawunti yakho kumisiwe ngesikhathi i-Econarca iyihlola. Bhalela usizo uma udinga usizo.
+2335|Engakhishwa: {a} USDC. Egciniwe ekuthengiseni kwakamuva: {h} USDC, ikhululeka ngo-{d}.
+2336|Imali yokuthengisa ingakhishwa ezinsukwini ezingu-{n} ngemuva kokuba imali yomthengi ikhululelwe kuwe. Abathengisi abasha balinda izinsuku ezingu-14; ngemuva kwezinsuku ezingu-90 nokuthengisa okungu-10 okuqediwe ngaphandle kokuhlulwa empikiswaneni, ukulinda kuyizinsuku ezingu-7. Lokhu kuvikela abathengi nabathengisi abathembekile ekukhwabanisweni.
+2337|Ingxenye yemali yakho isuka ekuthengiseni kwakamuva futhi isagciniwe. Ungayikhipha uma ukugcinwa sekuphelile; usuku lusesikhwameni sakho.
+2338|Kukhokhiwe, kulindwe umthengisi
+2339|I-oda liyalungiswa
+2340|Kuthunyelwe
+2341|Kulethiwe
+2342|Kutholiwe
+2343|Isimo kumthumeli
+2344|Ngilungisa i-oda
+2345|Kumaphasela, faka inombolo yokulandelela evela kumthumeli noma eposini. I-Econarca ilandelela iphasela bese imaka i-oda njengelilethiwe uma umthumeli enza kanjalo.
+2346|Kunikezwe ngqo, ngaphandle komthumeli
+2347|Maka njengokuthunyelwe
+2348|Leli oda alinakushintshwa manje.
+2349|Faka inombolo yokulandelela evela kumthumeli noma eposini, noma ukhethe ukunikeza ngqo.
+2350|Umthengi ubona ukuthi ulungisa i-oda.
+2351|Kumakwe njengokuthunyelwe. Umthengi angalandelela iphasela.
+2352|I-invoyisi
+2353|Ama-invoyisi
+2354|Uma ibhizinisi lithengisa ku-Econarca, i-invoyisi ikhishwa ngokuzenzakalelayo uma ukuthengisa kuqediwe, enemininingwane yazo zombili izinhlangothi kanye nenani nge-USDC nangemali yasekhaya yohlangothi ngalunye ngaleso sikhathi. Umthengisi nomthengi bayithola lapha futhi bangayiphrinta noma bayigcine njenge-PDF.
+2355|Imininingwane yakho ye-invoyisi
+2356|Inombolo yentela noma ye-VAT (akuphoqelekile)
+2357|Uma ushiya kungenalutho, i-Econarca isebenzisa ubunikazi bakho obuqinisekisiwe, imininingwane yenkampani esekhasini lesitolo sakho kanye nedolobha lakho nezwe lakho.
+2358|Usuku
+2359|Ukuhlola
+2360|Awekho ama-invoyisi okwamanje. Avela uma ukuthengisa kwebhizinisi kuqediwe.
+2361|Ukuze ukhiphe ama-invoyisi okuthengisa kwakho, vula ikhasi lesitolo.
+2362|Ikhasi lesitolo
+2363|Phrinta noma ugcine njenge-PDF
+2364|I-USDC yokuhlola: ayikho imali yangempela ekhokhiwe. Lena akuyona idokhumenti yentela.
+2365|Inombolo yentela noma ye-VAT
+2366|Ubunikazi buqinisekisiwe ku-Econarca
+2367|Inani
+2368|Inani ngemali yasekhaya ngesikhathi sokuthengisa
+2369|I-USDC iyidola ledijithali (1 USDC = idola laseMelika elingu-1). Amanani aqoshwe ngo-{at}, umthombo: {src}. Iziphathimandla zakho zentela zingafuna inani lazo elisemthethweni (isibonelo inani lebhange elikhulu langalolo suku).
+2370|Ikhishwe ngokuzenzakalelayo yi-Econarca ngemininingwane umthengisi nomthengi abayinikeze kumaphrofayela abo. Umthengisi unesibopho sokulandela imithetho ye-invoyisi neyentela yezwe lakhe, njengezinhlelo zikazwelonke ze-e-invoyisi.
+2371|Intela yokungenisa yasemdlalweni (umgcinimafa wezwe ku-Econarca, hhayi intela yangempela)
+2372|Kugciniwe. Ama-invoyisi amasha asebenzisa le mininingwane.
+2373|Inani alikwazi ukudlula lokho isiphakamiso esakucela.
+2374|Amanani esewonke adlula isabelomali salo mjikelezo.
+2375|Okuthunyelwe kushintshiwe.
+2376|Amazwana ashintshiwe.
+2377|Isaziso sishintshiwe.
+2378|Umbhali kuphela ongashintsha lesi saziso.

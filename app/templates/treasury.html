@@ -1,0 +1,118 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ t("Treasury") }}, {{ n.name }} - Econarca{% endblock %}{% block body %}
+{% set r = v.round %}{% set me = v.me %}
+{% macro who(x) %}{% if x.shop_name %}{{ x.shop_name }} <small>({{ x.beneficiary_name }})</small>{% else %}<a href="{{ '/' ~ x.beneficiary_handle if x.beneficiary_handle else '/profile/' ~ x.beneficiary_id }}">{{ x.beneficiary_name }}</a>{% endif %}{% endmacro %}
+<header class="plate mhead">{{ pic("treasury", "", "(min-width:900px) 620px, 100vw") }}
+  <div><h1>{{ t("Treasury") }}</h1><p><a href="/c/{{ n.code }}">{{ n.name }}</a></p></div>
+</header>
+{% include "_about.html" %}
+
+<div class="tsum">
+  <section class="plate tbalance"><h2>{{ t("In the treasury") }}</h2>
+    <p class="tbal money">{{ v.balance|usdc }} <small>{{ t("Test USDC") }}</small></p>{% if v.real %}<p class="money"><b>{{ v.real|usdc }}</b> <small>{{ t("Real USDC") }}</small></p>{% endif %}
+    <p class="soft">{{ t("Every completed order pays a small tax to the country, and buyers from abroad pay import duty. That money waits here until the citizens decide how to spend it.") }}</p></section>
+  <section class="plate"><h2>{{ t("Where it comes from") }}</h2>
+    <table>{% for key, mname in MARKETS.items() %}<tr><td>{{ t("Tax on") }} {{ t(mname)|lower }}</td><td class="num">{{ v.tax.get(key, 0)|usdc }}</td></tr>{% endfor %}
+    <tr><td>{{ t("Import duty") }}</td><td class="num">{{ v.duty|usdc }}</td></tr>
+    <tr class="tot"><td>{{ t("Total collected") }}</td><td class="num">{{ v.collected|usdc }}</td></tr>
+    <tr class="tot"><td>{{ t("Paid out by citizens' decision") }}</td><td class="num">{{ v.paid|usdc }}</td></tr></table></section>
+</div>
+
+<section class="tflow" aria-labelledby="h-how"><h2 id="h-how">{{ t("How the money is spent") }}</h2>
+  <p class="soft" style="max-width:66ch">{{ t("Nobody spends the treasury alone. Every round goes through five steps, each with a deadline, and every step is public.") }}</p>
+  <ol class="tsteps">{% for key, name, what in STEPS %}<li class="{{ 'now' if loop.index0 == v.step else ('done' if loop.index0 < v.step else '') }}">
+    <b>{{ t(name) }}</b><span>{{ t(what) }}</span>{% if loop.index0 == v.step %}<small>{{ t("Now, until") }} {{ r.phase_ends.strftime("%Y-%m-%d %H:%M") }} UTC</small>{% endif %}</li>{% endfor %}</ol>
+</section>
+
+<section class="plate tround" id="step"><h2>{{ t("Round") }} {{ r.id }}: {{ t(STEPS[v.step][1]) }}</h2>
+{% if r.status == "proposals" %}
+  <p>{{ t("Read the proposals below and support the ones you want. When the proposal days end, the five with the most support go forward.") }}</p>
+  <p class="soft">{{ t("Budget of this round") }}: <b class="money">{{ v.pot|usdc }} USDC</b> ({{ t("half of the treasury") }}).</p>
+{% elif r.status == "allocation" %}
+  <p>{{ t("The governor and the council decide how much of the round's budget each of the five receives. The amounts go to the citizens' vote when the governor and a majority of the council have signed. If they do not decide in time, the amounts are set in proportion to the support each proposal received.") }}</p>
+  <p class="soft">{{ t("Budget of this round") }}: <b class="money">{{ v.pot|usdc }} USDC</b>. {{ t("Set so far") }}: <b class="money">{{ v.allocated|usdc }}</b>.</p>
+  {% if me.governor %}<form method="post" action="/c/{{ n.code }}/treasury/allocate" class="talloc"><input type="hidden" name="csrf" value="{{ csrf }}">
+    {% for x in v.finalists %}<div class="arow"><label for="a-{{ x.id }}"><b>{{ x.title }}</b><small>{{ t("to") }} {{ who(x) }}, {{ t("asked") }} {{ x.asked|usdc }}</small></label>
+    <input id="a-{{ x.id }}" name="a_{{ x.id }}" value="{{ '%.2f'|format(x.allocated / 1000000) if x.allocated else '' }}" inputmode="decimal" placeholder="0.00"></div>{% endfor %}
+    <button>{{ t("Save and sign the amounts") }}</button></form>
+  {% elif me.adviser and r.allocated_by and not me.signed %}<form method="post" action="/c/{{ n.code }}/treasury/sign"><input type="hidden" name="csrf" value="{{ csrf }}"><button>{{ t("Sign the distribution") }}</button></form>{% endif %}
+  {% if r.allocated_by %}<p class="soft">{{ t("Signed by") }}: {{ v.signed|length }} {{ t("of") }} {{ v.council|length + 1 }}.</p>{% endif %}
+{% elif r.status == "vote" %}
+  <p>{{ t("This is how the governor and the council propose to share the money. Vote yes to pay it, no to keep the money in the treasury. At least 51% of the weighted votes decide; at least five citizens must vote.") }}</p>
+  {% if r.auto_allocated %}<p class="soft">{{ t("The governor did not decide in time, so the amounts were set in proportion to support.") }}</p>{% endif %}
+  <table class="tdist">{% for x in v.finalists %}<tr><td><b>{{ x.title }}</b><br><small>{{ t(PURPOSES[x.purpose][0]) }} &middot; {{ t("to") }} {{ who(x) }}</small></td><td class="num money">{{ x.allocated|usdc }}</td></tr>{% endfor %}
+  <tr class="tot"><td>{{ t("Total") }}</td><td class="num money">{{ v.allocated|usdc }}</td></tr></table>
+  <div class="tmeter" role="img" aria-label="{{ t('Yes') }} {{ '%.0f'|format(v.share or 0) }}%"><span style="width:{{ '%.1f'|format(v.share or 0) }}%"></span><i style="left:51%"></i></div>
+  <p class="soft">{{ t("Yes") }} {{ '%.1f'|format(v.yes) }} &middot; {{ t("No") }} {{ '%.1f'|format(v.no) }} &middot; {{ v.voters }} {{ t("voters") }}{% if v.share is not none %} &middot; {{ '%.0f'|format(v.share) }}% {{ t("yes") }}{% endif %}</p>
+  {% if me and me.weight > 0 and not me.governor and not me.adviser %}<form class="inline" method="post" action="/c/{{ n.code }}/treasury/vote"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <button name="v" value="yes"{% if me.vote is sameas true %} class="on"{% endif %}>{{ t("Yes, pay it") }}</button> <button class="alt" name="v" value="no">{{ t("No, keep the money") }}</button></form>
+    {% if me.vote is not none %}<p class="soft">{{ t("Your vote") }}: <b>{{ t("Yes") if me.vote else t("No") }}</b>. {{ t("You can change it until the vote closes.") }}</p>{% endif %}{% endif %}
+{% endif %}
+{% if user and citizen %}<p class="tweight">{% if me.weight > 0 %}{{ t("Your voice counts") }} <b>&times;{{ me.weight }}</b>. {{ t("It grows with your standing, up to three times.") }}{% else %}{{ t(me.why) }}{% endif %}</p>
+{% elif not user %}<p><a class="btn" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+</section>
+
+<section id="proposals" aria-labelledby="h-prop"><h2 id="h-prop">{% if r.status == "proposals" %}{{ t("Proposals") }}{% else %}{{ t("The final five") }}{% endif %}</h2>
+{% for x in (v.uses if r.status == "proposals" else v.finalists) %}<article class="plate tprop{% if x.finalist %} fin{% endif %}">
+  <p class="tp-head"><span class="tag">{{ t(PURPOSES[x.purpose][0]) }}</span> <b class="money">{{ x.asked|usdc }} USDC</b></p>
+  <h3>{{ x.title }}</h3>
+  <p class="tp-who">{{ t("Money goes to") }} {{ who(x) }} &middot; {{ t("proposed by") }} {{ x.author_name }}</p>
+  <p class="tp-body">{{ x.body }}</p>
+  <p class="tp-foot"><span><b>{{ '%.1f'|format(x.support) }}</b> {{ t("support") }} &middot; {{ x.supporters }} {{ t("citizens") }}</span>
+  {% if r.status == "proposals" and user and citizen %}
+    {% if x.author_id == user.id %}<form class="inline" method="post" action="/c/{{ n.code }}/treasury/withdraw"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="item" value="{{ x.id }}"><button class="alt small">{{ t("Withdraw") }}</button></form>
+    {% elif x.mine %}<form class="inline" method="post" action="/c/{{ n.code }}/treasury/unsupport"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="item" value="{{ x.id }}"><button class="alt small on">{{ t("Supported") }}</button></form>
+    {% else %}<form class="inline" method="post" action="/c/{{ n.code }}/treasury/support"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="item" value="{{ x.id }}"><button class="small">{{ t("Support") }}</button></form>{% endif %}
+  {% endif %}</p>
+</article>{% else %}<p class="empty">{{ t("No proposal yet in this round. Any citizen with the rank of Resident can make the first one.") }}</p>{% endfor %}
+{% if r.status == "proposals" and user and citizen %}{% if me.can_propose and not me.has_proposal %}
+<details class="plate tnew"{% if not v.uses %} open{% endif %}><summary>{{ t("Propose how to use the money") }}</summary>
+<form method="post" action="/c/{{ n.code }}/treasury/propose"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="p-purpose">{{ t("What is the money for?") }}</label><select id="p-purpose" name="purpose">{% for key, p in PURPOSES.items() %}<option value="{{ key }}">{{ t(p[0]) }}</option>{% endfor %}</select>
+  <label for="p-title">{{ t("Title") }}</label><input id="p-title" name="title" required minlength="6" maxlength="120" placeholder="{{ t('New oven for the village bakery') }}">
+  <label for="p-body">{{ t("What will the money pay for, and what do citizens get?") }}</label><textarea id="p-body" name="body" required minlength="30" maxlength="1500" rows="5"></textarea>
+  <fieldset class="tto"><legend>{{ t("Who receives the money?") }}</legend>
+    <label class="chk"><input type="radio" name="to" value="shop" checked> {{ t("A business of this country") }}</label>
+    <select name="shop" aria-label="{{ t('Business') }}">{% for s in shops %}<option value="{{ s.id }}">{{ s.name }}</option>{% endfor %}</select>
+    <label class="chk"><input type="radio" name="to" value="citizen"> {{ t("A citizen") }}</label>
+    <input name="citizen" placeholder="{{ t('Citizen number or public address, for example EA00000012') }}" aria-label="{{ t('A citizen') }}">
+    <label class="chk"><input type="radio" name="to" value="me"> {{ t("Me") }}</label></fieldset>
+  <label for="p-amount">{{ t("Amount asked (USDC)") }}</label><input id="p-amount" name="amount" inputmode="decimal" required placeholder="50.00">
+  <small>{{ t("Up to the round's budget") }}: {{ v.pot|usdc }} USDC. {{ t("One proposal per citizen per round. The governor and the council cannot receive money.") }}</small><br>
+  <button>{{ t("Publish the proposal") }}</button></form></details>
+{% elif not me.can_propose %}<p class="soft">{{ t("To propose, you need the rank of Resident (20 points of standing) and 14 days as a citizen. Until then you can support proposals.") }}</p>{% endif %}{% endif %}
+</section>
+
+<div class="acc tlower">
+<section class="plate" id="council"><h2>{{ t("Governor and council") }}</h2>
+  <p class="soft">{{ t("Citizens elect the governor and the four council members every month. Together they set the amounts in step 3; none of them may receive money from a round or vote on it.") }} <a href="/c/{{ n.code }}/assembly#council">{{ t("Council election") }}</a></p>
+  {% if v.governor_id %}<p><b>{{ t("Governor") }}</b>: <a href="/profile/{{ v.governor_id }}">{{ t("see the profile") }}</a></p>{% else %}<p class="soft">{{ t("No governor yet: the amounts are set in proportion to support.") }}</p>{% endif %}
+  {% for m in v.council %}<div class="qrow"><span><a href="/profile/{{ m.user_id }}">{{ m.display_name }}</a> <small class="soft">{{ t("Council member") }}{% if m.votes %}, {{ m.votes }} {{ t("votes") }}{% endif %}</small></span>
+    {% if user and user.id == m.user_id %}<form method="post" action="/c/{{ n.code }}/treasury/unadviser"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="item" value="{{ m.user_id }}"><button class="alt small">{{ t("Step down") }}</button></form>{% endif %}</div>
+  {% else %}<p class="empty">{{ t("No council elected yet. The next election fills the seats.") }}</p>{% endfor %}
+</section>
+<section class="plate"><h2>{{ t("Against fake accounts") }}</h2>
+  <ul class="tsafe">
+    <li>{{ t("Each voice counts with the citizen's standing, from 1 to 3 times. A new account with no completed order, vote or jury duty counts 0.") }}</li>
+    <li>{{ t("Accounts count from their 14th day.") }}</li>
+    <li>{{ t("Several accounts registered from the same network count once together.") }}</li>
+    <li>{{ t("Whoever would receive money cannot support or vote for it, nor can accounts from their network.") }}</li>
+    <li>{{ t("The governor and the council cannot receive money from the rounds they decide.") }}</li>
+    <li>{{ t("Every payment is a public entry in the ledger, with the name of who received it.") }}</li></ul>
+</section>
+</div>
+
+<h2>{{ t("What each purpose means") }}</h2>
+<dl class="tpurp">{% for key, p in PURPOSES.items() %}<div><dt>{{ t(p[0]) }}</dt><dd>{{ t(p[1]) }}</dd></div>{% endfor %}</dl>
+
+<h2>{{ t("Where the money went") }}</h2>
+{% if v.payments or v.old %}<div style="overflow-x:auto"><table>{% for x in v.payments %}<tr><td style="white-space:nowrap"><small>{{ x.decided_at.strftime("%Y-%m-%d") }}</small></td>
+<td><b>{{ x.title }}</b><br><small>{{ t(PURPOSES[x.purpose][0]) }} &middot; {{ who(x) }} &middot; {{ t("round") }} {{ x.round_id }}</small></td><td class="num money">{{ x.allocated|usdc }}</td></tr>{% endfor %}
+{% for b in v.old %}<tr><td><small>{{ b.decided_at.strftime("%Y-%m-%d") if b.decided_at else "" }}</small></td><td>{{ b.display_name }}</td><td class="num money">{{ b.amount|usdc }}</td></tr>{% endfor %}</table></div>
+{% else %}<p class="empty">{{ t("No payment has been made yet.") }}</p>{% endif %}
+{% if v.history %}<h2>{{ t("Past rounds") }}</h2><table>{% for h in v.history %}<tr><td>{{ t("Round") }} {{ h.id }}</td><td><span class="stamp stamp-{{ 'completed' if h.status == 'paid' else 'refunded' }}" style="font-size:11px">{{ t(h.status) }}</span> <small>{{ h.note }}</small></td>
+<td class="num money">{{ h.paid_total|usdc }}</td></tr>{% endfor %}</table>{% endif %}
+<details style="margin-top:18px"><summary>{{ t("Latest movements of the treasury account") }}</summary>
+{% if v.moves %}<div style="overflow-x:auto"><table>{% for m in v.moves %}<tr><td style="white-space:nowrap"><small>{{ m.created_at.strftime("%Y-%m-%d") }}</small></td><td>{{ t(m.kind) }} <small>{{ m.ref }}</small></td>
+<td class="num">{{ "+" if m.amount > 0 else "" }}{{ m.amount|usdc }}</td></tr>{% endfor %}</table></div>{% else %}<p class="empty">{{ t("Nothing has moved yet.") }}</p>{% endif %}</details>
+<p style="margin-top:18px"><a class="btn ghost" href="/c/{{ n.code }}/assembly">{{ t("Assembly") }}</a></p>
+{% endblock %}

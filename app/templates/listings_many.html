@@ -1,0 +1,10 @@
+{% extends layout %}{% block title %}{{ t("Create several listings") }} - Econarca{% endblock %}{% block body %}
+<header class="chead"><div><h1>{{ t("Create several listings") }}</h1></div><a class="btn switch" href="/my/listings">{{ t("My listings") }}</a></header>
+<form class="plate narrow" method="post" action="/listings/many"><input type="hidden" name="csrf" value="{{ csrf }}">
+<p>{{ t("Choose how many you want to add. You fill in one form after another on the same page: photos, title, description, price and where it is shown. Save, and the next one opens with the same market, category and city already chosen.") }}</p>
+<label for="m-n">{{ t("How many listings") }}</label><input id="m-n" name="n" type="number" min="1" max="50" value="5" required>
+{% if tpls %}<label for="m-t">{{ t("Template (optional)") }}</label><select id="m-t" name="template"><option value="">-</option>{% for tp in tpls %}<option value="{{ tp.id }}">{{ tp.name }}</option>{% endfor %}</select>{% endif %}
+<button>{{ t("Start") }}</button>
+<p class="soft">{{ t("Have them in a spreadsheet already?") }} <a href="/listings/import">{{ t("Import from a file") }}</a></p>
+</form>
+{% endblock %}

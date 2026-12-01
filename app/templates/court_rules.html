@@ -1,0 +1,25 @@
+{% extends layout %}{% block title %}{{ t("How cases are decided, and the laws that protect you") }} - Econarca{% endblock %}{% block body %}
+<article class="plate guide">
+<h1>{{ t("How cases are decided, and the laws that protect you") }}</h1>
+<p class="lead">{{ t("Econarca connects buyers and sellers. The contract for each order is between the buyer and the seller; Econarca is not a party to it and is not liable for the goods or the work. What Econarca does is hold the money in escrow and run a fair, documented process to decide who gets it.") }}</p>
+<h2>{{ t("The steps and their deadlines") }}</h2>
+<ol class="gsteps">
+<li><span>{{ t("The buyer opens a case with evidence. The offer as it stood when the order was paid is kept on the file.") }}</span></li>
+<li><span>{{ t("The seller has 3 days to answer. Without an answer the buyer is refunded automatically.") }}</span></li>
+<li><span>{{ t("If there is no agreement, three qualified reviewers decide within 3 days: refund, pay the seller, or split.") }}</span></li>
+<li><span>{{ t("The decision takes effect after 2 days unless one side appeals with new facts; then Econarca staff decide.") }}</span></li>
+<li><span>{{ t("Orders of 500 USDC or more, and cases without enough qualified reviewers, are decided by Econarca staff.") }}</span></li></ol>
+<h2>{{ t("Who can review") }}</h2>
+<p>{{ t("A citizen for at least 90 days, with at least 10 completed orders and no case lost in the last year, who read the reviewer guide. Never someone who traded with either side or registered from the same network. Reviewers see the case without the names of the parties.") }}</p>
+<h2>{{ t("Laws that apply") }}</h2>
+<ul>
+<li>{{ t("EU Consumer Rights Directive 2011/83/EU: when you buy at a distance from a business, you usually have 14 days to withdraw.") }}</li>
+<li>{{ t("EU Sale of Goods Directive (EU) 2019/771: goods bought from a business must conform to the contract, with at least a two-year legal guarantee.") }}</li>
+<li>{{ t("EU Digital Services Act (EU) 2022/2065: marketplaces must identify business sellers (Art. 30) and offer a complaint system (Art. 20) and access to certified out-of-court dispute settlement for platform decisions (Art. 21).") }}</li>
+<li>{{ t("Sales between two private people are usually not covered by consumer law; the agreement between them and the evidence decide.") }}</li>
+<li>{{ t("National consumer law applies too: in Romania, the consumer authority ANPC and the Civil Code; in every country, its own consumer body and courts.") }}</li></ul>
+<p>{{ t("The EU online dispute resolution platform closed on 20 July 2025. For a consumer dispute with a business seller you can still use an approved alternative dispute resolution body in your country, or the European Consumer Centre for a seller in another EU country.") }}</p>
+<p>{{ t("A decision on Econarca does not take away your right to go to court or to a consumer authority.") }}</p>
+<p class="gnote">{{ t("During the pilot all money is test USDC. These rules will be reviewed by a lawyer before real money is enabled.") }}</p>
+</article>
+{% endblock %}

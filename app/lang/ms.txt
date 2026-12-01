@@ -1,0 +1,2378 @@
+0|Pasaran
+1|Dompet
+2|Pesanan
+3|Negara
+4|Ketelusan
+5|Log masuk
+6|Daftar
+7|Log keluar
+8|Profil saya
+9|Jual
+10|Perintis: USDC ujian sahaja. Tiada wang sebenar.
+11|Perkhidmatan jarak jauh
+12|Kerja di lokasi
+13|Kedai
+14|Barangan peribadi
+15|Tempatan
+16|Penyenaraian terbaharu
+17|Belum ada apa-apa di sini.
+18|E-mel
+19|Kata laluan
+20|Nama paparan
+21|Negara
+22|Cipta akaun
+23|Baki
+24|Tuntut 1,000 USDC ujian
+25|Sejarah
+26|Penyenaraian baharu
+27|Pasaran
+28|Tajuk
+29|Penerangan
+30|Harga (USDC)
+31|Terbitkan
+32|Beli sekarang
+33|Penjual
+34|Harga
+35|Yuran platform
+36|Cukai negara
+37|Penjual menerima
+38|Pembeli
+39|Status
+40|Tandakan sudah dihantar
+41|Sahkan sudah diterima
+42|Bayar balik kepada pembeli
+43|Pengangkut
+44|Nombor penjejakan
+45|Warganegara
+46|Perbendaharaan
+47|Keluaran
+48|Cukai ke atas perkhidmatan
+49|Cukai ke atas barangan
+50|Simpan
+51|Tentang saya
+52|Kemahiran dan pekerjaan
+53|Kelayakan
+54|Tambah kelayakan
+55|Pengeluar
+56|Tahun
+57|Pautan bukti (https)
+58|diisytiharkan
+59|disemak
+60|Pesanan selesai
+61|Penyenaraian
+62|Tutup penyenaraian
+63|dibayar
+64|dihantar
+65|selesai
+66|dibayar balik
+67|dipertikaikan
+68|Negara yang anda bina dengan bekerja.
+69|Tawarkan perkhidmatan, jual hasil buatan anda, upah seorang tukang. Kerjanya nyata, bayarannya dalam USDC, dan warganegara yang mentadbir negara.
+71|Sertai
+72|Saya
+73|Negara
+74|Warganegara sejak
+75|Reka bentuk, pengekodan, terjemahan, pengajaran: kerja yang disiapkan dalam talian.
+76|Tukang bina, tukang paip, juruelektrik, pembersih: kerja dibuat di alamat anda.
+77|Barangan baharu dari kedai warganegara sendiri.
+78|Barang terpakai, dijual daripada warganegara kepada warganegara.
+79|Makanan, hasil tani dan perkhidmatan berhampiran anda.
+80|Belum ada penyenaraian di sini. Anda boleh jadi yang pertama.
+81|Belum ada pergerakan. Tuntut USDC ujian anda untuk bermula.
+82|Belum ada pesanan. Beli atau jual sesuatu dan ia akan muncul di sini.
+83|Belum ada kelayakan ditambah.
+84|Lihat halaman awam saya
+85|Log masuk untuk membeli
+86|bukti
+87|Pili USDC
+88|Pesanan dibayar
+89|Pesanan dilepaskan
+90|Pesanan dibayar balik
+91|Semakan lejar
+92|USDC ujian dikeluarkan
+93|Dipegang dalam semua akaun
+94|Dalam dompet warganegara
+95|Dalam akaun jaminan
+96|Dalam perbendaharaan negara
+97|Yuran platform terkumpul
+98|Setiap unit yang dikeluarkan dikira.
+99|Lejar tidak sepadan. Pengendali telah dimaklumkan.
+100|Dunia
+101|Pilih tempat anda masuk
+102|negara dibuka
+103|dibuka kemudian
+104|Masuk
+105|Ibu negara
+106|Bahasa
+107|Bandar
+108|Negara
+109|Tukar negara
+110|Seluruh benua
+111|Ketik sebuah negara pada peta atau dalam senarai.
+112|Bandar atau pekan
+113|Apa pekerjaan anda?
+114|Profesion
+115|Institusi
+116|Dewan
+117|Eropah
+118|Amerika Utara
+119|Amerika Selatan
+120|Afrika
+121|Asia
+122|Oceania
+123|Papar semua negara
+124|Papar negara saya sahaja
+125|Warganegara akan memilih seorang gabenor di sini dan mengundi cukai negara.
+126|Menyimpan cukai daripada setiap pesanan yang selesai. Warganegara menentukan cara ia dibelanjakan.
+127|Setiap negara yang dibuka mempunyai warganegara, perbendaharaan dan cukainya sendiri. Lebih banyak negara dibuka apabila projek perintis berkembang.
+128|Warganegara
+129|Petani atau penanam
+130|Tukang bina
+131|Juruelektrik, tukang paip atau pemasang
+132|Tukang atau pembuat kraf
+133|Pereka, pengaturcara atau profesional dalam talian
+134|Pemilik kedai
+135|Pembuat roti, tukang masak atau pemilik restoran
+136|Kurier atau pemandu
+137|Pengimport atau pengeksport
+138|Penjual barang terpakai
+139|Akaun saya
+140|Butiran pasport
+141|Keselamatan
+142|Kata laluan semasa
+143|Kata laluan baharu
+144|Tukar kata laluan
+145|Sekurang-kurangnya 8 aksara.
+146|Buang
+147|Tunjuk
+148|Sembunyi
+149|Sudah menjadi warganegara?
+150|Baru di sini?
+151|Negara anda tidak boleh ditukar selepas anda menyertai.
+152|Log masuk sebagai
+153|Nombor warganegara
+154|Tambah kelayakan
+155|Anda menyertai sebagai warganegara bagi negara yang anda pilih. Projek perintis ini hanya menggunakan USDC ujian.
+156|E-mel atau kata laluan salah.
+157|Profil disimpan.
+158|Kata laluan ditukar.
+159|Kata laluan semasa salah.
+160|Kata laluan mesti sekurang-kurangnya 8 aksara
+161|Terlalu banyak percubaan. Tunggu 15 minit dan cuba lagi.
+162|Selamat datang, warganegara. Tuntut USDC ujian anda untuk bermula.
+163|Negara ini belum dibuka.
+164|Pilih negara yang sudah dibuka
+165|USDC dalam dompet anda tidak mencukupi.
+166|Kelayakan ditambah sebagai diisytiharkan.
+167|Kelayakan dibuang.
+168|E-mel ini sudah didaftarkan
+169|1,000 USDC ujian ditambah ke dompet anda.
+170|Dibayar ke dalam akaun jaminan. Penjual telah dimaklumkan untuk menghantar.
+171|Ditandakan sudah dihantar.
+172|Disahkan. Wang dalam akaun jaminan dilepaskan kepada penjual.
+173|Dibayar balik kepada pembeli.
+174|Pertikaian dinilai oleh tiga penilai berkelayakan.
+175|Kes terbuka
+176|Kes yang diputuskan oleh penilai
+177|Undi penilai yang diberikan
+178|Kes menunggu undi anda
+179|Kes
+180|Dipesan
+181|Pembeli berkata
+182|Penjual menjawab
+183|Belum ada jawapan.
+184|Keputusan anda
+185|Pulangkan wang kepada pembeli
+186|Bayar kepada penjual
+187|Sebab anda
+188|Nama pembeli dan penjual disembunyikan daripada penilai. Dua undi menentukan kes.
+189|Hantar undi saya
+190|Tiada kes menunggu anda.
+191|Anda telah menilai
+192|Kes anda sendiri
+193|Tiga penilai sedang memutuskan.
+194|telah mengundi.
+195|Belum cukup penilai: pengendali akan memutuskan.
+196|Cara pusat penyelesaian berfungsi
+197|Pembeli membuka pertikaian. Wang kekal dalam akaun jaminan.
+198|Tiga penilai daripada kedua-dua negara dipilih. Pihak yang terlibat dan warganegara demo tidak boleh menjadi penilai.
+199|Penjual boleh menjawab. Setiap penilai membaca kedua-dua pihak dan mengundi dengan sebab bertulis.
+200|Dua undi menentukan: wang dipulangkan kepada pembeli, atau kepada penjual.
+201|Penjual masih boleh membayar balik, atau pembeli boleh mengesahkan.
+202|Jawab pertikaian
+203|kes menunggu undi anda.
+204|Pertikaian diputuskan oleh penilai.
+205|Undi anda direkodkan. Terima kasih kerana berkhidmat.
+206|Jawapan anda ada dalam fail kes.
+207|Pejabat statistik
+208|Statistik
+209|Setem
+210|tertinggi
+211|Angka awam bagi seluruh ekonomi, dikira daripada lejar. Dagangan warganegara demo disertakan dan menggunakan USDC ujian.
+212|Dagangan dalam 30 hari
+213|Kelajuan wang
+214|Sebaran kekayaan (Gini)
+215|Dagangan sehari
+216|Pesanan selesai sehari
+217|Warganegara baharu sehari
+218|warganegara
+219|warganegara demo
+220|Harga purata mengikut pasaran
+221|Di mana wang berada
+222|Kelajuan wang: dagangan dalam 30 hari dibahagi dengan USDC dalam edaran. Gini: 0 bermakna semua orang memegang jumlah yang sama, 1 bermakna seorang warganegara memegang segalanya.
+223|Angka awam bagi seluruh ekonomi.
+224|Jualan pertama
+225|Pembelian pertama
+226|Pengundi
+227|Sepuluh pesanan
+228|Berkelayakan
+229|Dalam perniagaan
+230|Pernah memegang jawatan
+231|Penilai
+232|Pemilik perniagaan
+233|Penyenaraian saya
+234|Sunting halaman perniagaan
+235|pesanan
+236|ditutup
+237|Tutup
+238|Buka semula
+239|Padam
+240|Padam penyenaraian ini selama-lamanya?
+241|Anda belum mempunyai penyenaraian.
+242|Sunting penyenaraian
+243|Foto
+244|Muka depan
+245|Tambah foto
+246|lagi dibenarkan
+247|Untuk menukar foto, tandakan Buang pada foto lama dan tambah yang baharu.
+248|Batalkan pesanan ini dan ambil balik wang anda?
+249|Batalkan pesanan
+250|Pertikaian
+251|Wang kekal dalam akaun jaminan. Penjual boleh membayar balik, atau pembeli boleh mengesahkan; penilai akan memutuskan selebihnya.
+252|Ada masalah
+253|Apa yang tidak kena?
+254|Buka pertikaian
+255|Buang gambar
+256|Padam halaman perniagaan? Penyenaraian anda kekal.
+257|Padam halaman perniagaan
+258|Buang foto
+259|dibatalkan
+260|Pesanan dibatalkan. USDC anda kembali ke dalam dompet anda.
+261|Pertikaian dibuka. Wang kekal dalam akaun jaminan sehingga diselesaikan.
+262|Ulasan dibuang.
+263|Penyenaraian dikemas kini.
+264|Penyenaraian dibuka semula.
+265|Penyenaraian ditutup. Anda boleh membukanya semula pada bila-bila masa.
+266|Penyenaraian dipadam.
+267|Foto dibuang.
+268|Gambar dibuang.
+269|Halaman perniagaan dipadam. Penyenaraian anda kekal pada profil anda.
+270|Pesanan dibatalkan
+271|Suapan
+272|Peringkat
+273|Mesej
+274|Mesej
+275|Semua negara
+276|Kawasan tempatan
+277|Seluruh negara
+278|Semua
+279|Pesanan
+280|Terbaharu
+281|Paling disukai
+282|Harga terendah
+283|Ibu jari ke atas
+284|Ibu jari ke bawah
+285|Ulasan
+286|Belum ada ulasan. Hanya pembeli yang telah menyelesaikan pesanan boleh menulis ulasan.
+287|Tanya penjual dahulu
+288|Foto (sehingga 6)
+289|Foto disaizkan semula secara automatik. Yang pertama ialah muka depan.
+290|Sediakan halaman perniagaan anda
+291|Pengangkut (dikesan secara automatik)
+292|Ulasan anda
+293|Tulis ulasan
+294|Bintang
+295|Bagaimana pengalamannya?
+296|Semak apa yang kami baca daripada CV anda
+297|Tiada apa-apa disimpan sehingga anda mengesahkan. Betulkan apa-apa yang salah. Fail CV itu sendiri tidak disimpan.
+298|Tajuk utama
+299|Simpan ke profil saya
+300|Batal
+301|Tambah
+302|Halaman perniagaan anda
+303|Nama perniagaan
+304|Apa yang anda tawarkan?
+305|Kedai, bengkel, klinik, gerai ladang: satu halaman yang menghimpunkan apa yang anda tawarkan. Hanya nama diperlukan; tambah selebihnya bila-bila masa anda mahu.
+306|Tentang perniagaan (pilihan)
+307|Gambar atau logo (pilihan)
+308|Lihat halaman awam
+309|Produk
+310|Perkhidmatan
+311|Produk dan perkhidmatan
+312|Makanan dan hasil tempatan
+313|Sunting
+314|Ditawarkan
+315|Perniagaan
+316|menunggu jawapan
+317|ingin menghubungi anda
+318|Belum ada perbualan. Gunakan Tanya penjual pada penyenaraian, atau Mesej pada profil.
+319|Tentang
+320|Semua mesej
+321|Ini warganegara demo dan tidak boleh menjawab mesej.
+322|Perbualan ini telah ditutup.
+323|Permintaan anda sedang menunggu. Anda boleh menulis lagi selepas ia diterima.
+324|Perkenalkan diri anda. Mesej pertama ialah permintaan untuk berhubung.
+325|Tulis mesej
+326|Hantar
+327|Peringkat dan statistik
+328|USDC dalam edaran
+329|Kedudukan
+330|Diperoleh melalui pesanan selesai, ulasan baik, kelayakan yang disemak, mengundi dan memegang jawatan. Bayaran balik mengurangkannya.
+331|Belum ada sesiapa yang mempunyai mata.
+332|Sumbangan awam
+333|Cukai yang dibayar ke perbendaharaan negara melalui jualan yang selesai.
+334|Belum ada cukai dibayar.
+335|Liga negara
+336|Dagangan mengikut pasaran
+337|Pendatang baharu
+338|Penduduk
+339|Warganegara dipercayai
+340|Mahir
+341|Tonggak negara
+342|Foto anda
+343|Muat naik foto
+344|Isi profil saya daripada CV saya
+345|Fail CV (PDF, Word .docx atau teks)
+346|Baca CV saya
+347|Kami membacanya, menunjukkan apa yang kami temui dan anda mengesahkannya. Fail tidak disimpan.
+348|Tukang jubin mahir, 12 tahun pengalaman
+349|Pautan ke halaman anda yang lain
+350|Satu halaman untuk kedai, bengkel atau klinik anda. Ia dipaparkan pada profil anda dan menghimpunkan apa yang anda tawarkan.
+351|Foto disimpan.
+352|Halaman perniagaan anda disimpan.
+353|Terima kasih. Ulasan anda terbuka kepada umum.
+354|Profil diisi daripada CV anda. Semak dan betulkan apa-apa yang salah.
+355|Pasport
+356|Buka pasport anda
+357|Ketik untuk buka
+358|Demo
+359|Selamat datang, warganegara. Ini pasport anda. Bukalah.
+360|Sunting butiran saya
+361|Gabenor
+362|Belum ada gabenor
+363|Anda telah mengundi.
+364|Mengundi atau bertanding sebagai calon.
+365|Negara anda, cukainya dan apa yang dimilikinya.
+366|Daftar
+367|Butiran dan kelayakan anda.
+368|dalam fail
+369|Beli perkhidmatan, barangan dan hasil tempatan.
+370|Bengkel
+371|Tawarkan perkhidmatan atau produk.
+372|disenaraikan
+373|Pejabat pos
+374|Pesanan, penghantaran dan nombor penjejakan.
+375|USDC anda, dengan setiap pergerakan disenaraikan.
+376|Pusat penyelesaian
+377|Pertikaian diputuskan oleh penilai. Dibuka kemudian.
+378|Kastam
+379|Dagangan antara negara. Dibuka kemudian.
+380|Langkah pertama anda
+381|Tuntut USDC ujian anda
+382|Nyatakan di mana anda tinggal dan apa kerja anda
+383|Tawarkan perkhidmatan atau produk
+384|Mengundi seorang gabenor
+385|Beli atau jual sekali
+386|Seorang warganegara mencalonkan anda sebagai gabenor.
+387|Jawab di Dewan
+388|Warganegara memilih gabenor setiap bulan. Gabenor menetapkan cukai dalam had yang tetap.
+389|Pilihan raya pertama yang menentukan.
+390|Tukar cukai
+391|Had: perkhidmatan 1 hingga 5%, barangan 0.5 hingga 2%. Hanya terpakai pada pesanan baharu.
+392|Pilihan raya
+393|Ditutup pada
+394|undi diberikan
+395|undi
+396|Dicalonkan oleh
+397|Undi anda
+398|Mengundi
+399|Belum ada calon. Jadilah yang pertama.
+400|mencalonkan anda sebagai gabenor.
+401|Terima
+402|Tolak
+403|Tarik balik pencalonan saya
+404|Bertanding sebagai calon
+405|Apa yang akan anda lakukan sebagai gabenor?
+406|Calonkan warganegara lain
+407|Nombor itu terdapat pada setiap pasport. Warganegara itu mesti menerima sebelum muncul dalam senarai.
+408|Calonkan
+409|Hanya warganegara negara ini boleh mengundi di sini.
+410|Warta
+411|Belum ada apa-apa diterbitkan.
+412|Anda bertanding sebagai gabenor.
+413|Pencalonan dihantar. Ia muncul dalam senarai sebaik sahaja warganegara itu menerima.
+414|Pencalonan ditolak.
+415|Anda tidak lagi menjadi calon.
+416|Undi anda direkodkan. Anda boleh mengubahnya sehingga pilihan raya ditutup.
+417|Cukai dikemas kini dan diterbitkan dalam warta.
+418|digantung
+419|Akaun ini digantung. Tulis kepada support@econarca.com.
+420|Cari
+421|Kategori
+422|Semua kategori
+423|Cari penyenaraian
+424|Reka bentuk
+425|Pengaturcaraan
+426|Penulisan dan terjemahan
+427|Pengajaran
+428|Perniagaan dan perakaunan
+429|Foto dan video
+430|Pembinaan dan pembaikan
+431|Kerja paip
+432|Elektrik
+433|Mengecat
+434|Dapur dan pemasangan
+435|Taman
+436|Pembersihan
+437|Rumah
+438|Pakaian
+439|Kraf tangan
+440|Makanan dan minuman
+441|Elektronik
+442|Kecantikan
+443|Basikal dan sukan
+444|Muzik
+445|Buku
+446|Perabot
+447|Bakeri
+448|Buah-buahan dan sayur-sayuran
+449|Tenusu dan telur
+450|Hidangan
+451|Madu dan jeruk
+452|Lain-lain
+453|Jemput
+454|Pautan jemputan anda
+455|Kongsikan pautan ini. Orang yang menyertai melaluinya ialah warganegara yang anda perkenalkan.
+456|Warganegara yang anda perkenalkan
+457|Belum ada sesiapa.
+458|Setiap bulan, 49% daripada keuntungan platform dikongsi dalam kalangan warganegara mengikut sumbangan: komisen daripada warganegara yang anda perkenalkan (24 bulan pertama mereka) serta 70% daripada komisen jualan anda sendiri, dinaikkan melalui kesetiaan. Tiada bayaran untuk pendaftaran semata-mata.
+459|menyertai
+460|Duti import
+461|Barangan yang dibeli dari negara lain dikenakan duti import kepada negara pembeli. Setiap kerajaan menetapkan kadarnya sendiri, daripada 0 hingga 5%.
+462|Eksport
+463|Import
+464|Dagangan antara negara
+465|Dilepaskan kepada penjual secara automatik pada
+466|kecuali anda membuka pertikaian.
+467|Padam akaun saya
+468|Profil, penyenaraian, mesej dan halaman perniagaan anda dibuang. Pesanan dan ulasan kekal tanpa nama anda. Ini tidak boleh dibatalkan.
+469|Selesaikan atau batalkan pesanan terbuka anda dahulu.
+470|Akaun dipadam.
+471|Duti import %
+472|jualan selesai
+473|Salin
+474|Bayaran berperingkat (pilihan)
+475|Untuk kerja yang dibuat secara berperingkat. Pembeli membayar semuanya ke dalam akaun jaminan dan melepaskan setiap peringkat apabila ia siap.
+476|Peringkat
+477|Bahagian %
+478|Setiap peringkat memerlukan nama dan bahagian dalam peratus.
+479|Peringkat hanya untuk perkhidmatan dan kerja di lokasi.
+480|Gunakan dua hingga empat peringkat, setiap satu sekurang-kurangnya 5% dan berjumlah 100%.
+481|Peringkat ini tidak boleh dilepaskan.
+482|Lepaskan peringkat mengikut turutan.
+483|Dibayar berperingkat
+484|Lepaskan peringkat ini
+485|dilepaskan
+486|dalam akaun jaminan
+487|Peringkat dilepaskan kepada penjual.
+488|Dipulangkan kepada pembeli
+489|Akhbar
+490|Notis dan tawaran kerja daripada warganegara, di sebelah warta rasmi.
+491|Notis
+492|Tawaran kerja
+493|Dicari
+494|Acara
+495|Semua
+496|Siarkan notis
+497|Jenis
+498|Teks
+499|Hanya warganegara negara ini boleh menyiarkan dalam akhbarnya.
+500|Berikan tajuk kepada notis.
+501|Pilih jenis notis.
+502|Had ialah tiga notis sehari.
+503|Notis anda sudah ada dalam akhbar.
+504|Notis dibuang.
+505|Belum ada notis. Jadilah yang pertama menyiarkannya.
+506|Baca akhbar
+507|Warta rasmi
+508|Syarikat
+509|Syarikat ialah nama awam dan sebuah pasukan. Setiap orang tetap dibayar untuk penyenaraiannya sendiri.
+510|Jemputan
+511|menjemput anda menyertai
+512|Tubuhkan syarikat
+513|Nama syarikat
+514|Tentang syarikat
+515|Tubuhkan syarikat
+516|Orang
+517|Pengasas
+518|Ahli
+519|dijemput
+520|Jemput warganegara
+521|Sunting syarikat
+522|Tutup syarikat ini? Penyenaraiannya kekal pada penjual masing-masing.
+523|Tutup syarikat
+524|Tinggalkan syarikat
+525|Belum ada apa-apa ditawarkan di bawah nama ini.
+526|Tawarkan ini di bawah nama syarikat
+527|Ditawarkan oleh
+528|Bekerja di
+529|Jemput ke syarikat saya
+530|jemputan menunggu jawapan anda.
+531|Bekerjasama dengan orang lain di bawah satu nama.
+532|Syarikat ditubuhkan. Jemput orang yang anda bekerjasama.
+533|Disimpan.
+534|Jemputan dihantar. Ia muncul pada pasport mereka.
+535|Selamat datang ke syarikat.
+536|Jemputan ditolak.
+537|Anda telah meninggalkan syarikat.
+538|Dikeluarkan daripada syarikat.
+539|Syarikat ditutup.
+540|Berikan nama kepada syarikat.
+541|Anda sudah menjadi ahli sebuah syarikat. Tinggalkannya dahulu.
+542|Syarikat dengan nama ini sudah wujud.
+543|Hanya pengasas boleh berbuat demikian.
+544|Tiada warganegara dengan nombor itu.
+545|Buat masa ini sebuah syarikat boleh mempunyai sehingga 50 orang.
+546|Jemputan ini tidak lagi terbuka.
+547|Pengasas tidak boleh keluar. Tutup syarikat sebaliknya.
+548|Datuk Bandar
+549|Belum ada datuk bandar
+550|Datuk bandar bercakap bagi pihak bandar. Dipilih setiap bulan oleh warganegara yang tinggal di sini.
+551|Datuk bandar dipilih apabila tiga warganegara tinggal di sini.
+552|warganegara tinggal di sini
+553|Apa yang akan anda lakukan sebagai datuk bandar?
+554|Tetapkan bandar anda dalam butiran anda untuk mengambil bahagian di sini.
+555|Belum ada sesiapa tinggal di sini.
+556|Penyenaraian dari bandar ini
+557|Belum ada apa-apa ditawarkan dari bandar ini.
+558|Hanya warganegara yang tinggal di bandar ini boleh berbuat demikian.
+559|Anda berada dalam senarai calon.
+560|Pencalonan ditarik balik.
+561|Undi anda direkodkan.
+562|Calon ini tiada dalam senarai.
+563|Perubahan komisen diumumkan
+564|Kadar baharu terpakai pada pesanan yang dibeli dari
+565|Hari ini
+566|Bandar, pekan atau kampung
+567|Taip bandar, pekan atau kampung anda. Tambah daerah atau negeri untuk menyempitkan senarai.
+568|Nama tempat: GeoNames, CC BY 4.0.
+569|Kumpulan
+570|Berhimpun berdasarkan pekerjaan, minat atau tempat. Siarkan, beri komen dan kenali ahli lain.
+571|permintaan untuk menyertai menunggu jawapan anda.
+572|Cari kumpulan
+573|Topik
+574|Semua topik
+575|Negara saya sahaja
+576|Kumpulan saya
+577|Seluruh dunia
+578|kumpulan tertutup
+579|ahli
+580|diminta
+581|Tiada kumpulan sepadan. Mulakan yang pertama.
+582|Mulakan kumpulan
+583|Nama kumpulan
+584|Apakah kumpulan ini tentang?
+585|Untuk siapa?
+586|Kumpulan tertutup: orang meminta untuk menyertai dan hanya ahli boleh membaca siaran
+587|Mulakan kumpulan
+588|Dimulakan oleh
+589|Log masuk untuk menyertai
+590|Minta menyertai
+591|Sertai kumpulan
+592|Tarik balik permintaan
+593|Tinggalkan kumpulan
+594|Semua kumpulan
+595|Kongsikan sesuatu dengan kumpulan
+596|Foto (pilihan)
+597|Siarkan
+598|Ini kumpulan tertutup. Siarannya hanya dibaca oleh ahli.
+599|Tulis komen
+600|Buang siaran ini?
+601|Buang siaran
+602|Belum ada siaran. Jadilah yang pertama.
+603|Ahli
+604|Pemilik
+605|Sunting kumpulan
+606|Padam kumpulan ini dan siarannya?
+607|Padam kumpulan
+608|kumpulan yang anda sertai.
+609|Kenali orang yang berkongsi pekerjaan atau minat dengan anda.
+610|Pertukangan dan pembinaan
+611|Pertanian dan berkebun
+612|Makanan dan memasak
+613|Teknologi
+614|Kraf dan pembuatan
+615|Kehidupan tempatan
+616|Budaya dan seni
+617|Sukan dan aktiviti luar
+618|Pembelajaran dan bahasa
+619|Kumpulan dicipta. Kongsikan halamannya untuk mengajak orang.
+620|Anda berada dalam kumpulan.
+621|Permintaan dihantar. Pemilik kumpulan yang memutuskan.
+622|Anda telah meninggalkan kumpulan.
+623|Dikeluarkan daripada kumpulan.
+624|Kumpulan dipadam.
+625|Berikan nama kepada kumpulan.
+626|Kumpulan dengan nama ini sudah wujud.
+627|Anda boleh mengendalikan sehingga lima kumpulan.
+628|Hanya pemilik kumpulan boleh berbuat demikian.
+629|Sertai kumpulan dahulu.
+630|Kumpulan ini sudah tiada.
+631|Pemilik tidak boleh keluar. Padam kumpulan sebaliknya.
+632|Tulis sesuatu atau tambah foto.
+633|Had ialah dua puluh siaran sehari.
+634|Siaran ini sudah tiada.
+635|Tulis komen dahulu.
+636|Anda tidak boleh membuang siaran ini.
+637|Anda tidak boleh membuang komen ini.
+638|Beli dan jual
+639|Negara saya
+640|Seluruh ekonomi
+641|Bantuan
+642|Beli
+643|Halaman perniagaan saya
+644|Laman utama negara
+645|Bandar saya
+646|Menu
+647|Cara ia berfungsi
+648|Tunjukkan saya sekeliling
+649|Semua yang ditawarkan: perkhidmatan, kerja di lokasi, barangan kedai, barang terpakai dan makanan tempatan. Tapis mengikut negara, bandar, pasaran atau kategori.
+650|Tawarkan perkhidmatan, kerja yang boleh anda lakukan, produk atau sesuatu yang tidak anda perlukan lagi. Anda menetapkan harga; pembeli membayar ke dalam akaun jaminan.
+651|Sunting, jeda atau padam apa yang anda tawarkan, dan gantikan fotonya.
+652|Apa yang anda beli dan apa yang anda jual. Tandakan sudah dihantar, sahkan, lepaskan peringkat, batalkan, bayar balik atau buka pertikaian di sini.
+653|Baki anda dan setiap bayaran masuk dan keluar. Dalam projek perintis, anda menuntut USDC ujian percuma di sini.
+654|Perbualan peribadi. Hubungan baharu meminta dahulu; anda menerima atau menolak.
+655|Halaman awam untuk kedai, bengkel atau perkhidmatan anda, lengkap dengan penyenaraian anda.
+656|Bekerjasama dengan orang lain di bawah satu nama. Jemput orang; setiap seorang tetap dibayar untuk penyenaraiannya sendiri.
+657|Lima pasaran negara anda, perbendaharaannya, gabenornya dan penyenaraian terbaharu.
+658|Pilih gabenor setiap bulan, bertanding sebagai calon, dan lihat cukai yang ditetapkan gabenor.
+659|Notis, tawaran kerja dan acara yang disiarkan warganegara, di sebelah warta rasmi.
+660|Orang dan penyenaraian di bandar atau kampung anda, serta datuk bandar yang dipilih.
+661|Pertikaian antara pembeli dan penjual dinilai oleh tiga penilai berkelayakan. Anda mungkin dipanggil untuk menilai.
+662|Duti import yang dikenakan setiap negara ke atas barangan yang dibeli dari luar negara, dan dagangan antara negara.
+663|Warganegara dengan kedudukan terbaik, penyumbang terbesar, dan perbandingan antara negara.
+664|Pautan jemputan anda, dan bonus bulanan yang dikongsi dengan warganegara yang membawa masuk dagangan sebenar.
+665|Rumah anda: identiti, kedudukan, setem yang anda peroleh dan pintu ke setiap institusi.
+666|Foto, tempat, profesion, kelayakan, CV, pautan sosial dan kata laluan.
+667|Cara warganegara lain melihat anda.
+668|Peta: benua, negara dan bandar. Masuk ke mana-mana negara yang dibuka untuk meninjau.
+669|Semua negara bersama warganegara, keluaran dan kadar cukainya.
+670|Bukti bahawa setiap unit wang dikira, dan sebarang perubahan komisen yang diumumkan.
+671|Segala-galanya dalam Econarca, dan kegunaan setiap bahagian.
+672|Apa itu Econarca, sepuluh minit pertama anda, dan cara pembelian berfungsi.
+673|Lawatan ringkas ke menu. Ia mengambil masa setengah minit.
+674|Tulis kepada kami apabila ada sesuatu yang tidak jelas atau tidak berfungsi.
+675|Cara Econarca berfungsi
+676|Econarca ialah sebuah negara orang yang berdagang barangan sebenar sesama mereka: perkhidmatan, kerja di lokasi, barangan kedai, barang terpakai dan makanan tempatan.
+677|Anda warganegara bagi negara anda. Warganegara memilih gabenor, membayar cukai kecil ke atas apa yang mereka jual, dan menyelesaikan pertikaian melalui penilai berkelayakan.
+678|Semasa projek perintis, semua wang ialah USDC ujian. Tiada apa-apa di sini yang memerlukan atau menghasilkan wang sebenar buat masa ini.
+679|Sepuluh minit pertama anda
+680|Dapatkan pasport anda
+681|Daftar, pilih negara anda dan bandar, pekan atau kampung anda.
+682|Buka Dompet dan ambil wang ujian percuma, supaya anda boleh mencuba membeli.
+683|Nyatakan apa kerja anda
+684|Tambah profesion, kemahiran, foto dan kelayakan anda, atau muat naik CV anda.
+685|Tawarkan sesuatu
+686|Buka Jual dan senaraikan perkhidmatan, pekerjaan, produk atau barang, lengkap dengan foto dan harga.
+687|Beli sesuatu
+688|Cari dalam Beli dan bayar. Wang menunggu dalam akaun jaminan sehingga anda menerima apa yang anda bayar.
+689|Ambil bahagian
+690|Undi gabenor anda, sertai kumpulan, baca akhbar.
+691|Cara pembelian berfungsi
+692|Anda membayar. Wang keluar daripada dompet anda dan menunggu dalam akaun jaminan. Penjual belum boleh menyentuhnya.
+693|Penjual menghantar dan menandakan pesanan sebagai dihantar, dengan nombor penjejakan untuk bungkusan.
+694|Anda mengesahkan dan penjual dibayar. Jika anda tidak berbuat apa-apa selama 7 hari, pesanan dilepaskan dengan sendirinya.
+695|Jika ada masalah, buka pertikaian. Penjual boleh membayar balik kepada anda, atau tiga penilai memutuskan.
+696|Ke mana wang pergi
+697|Pembeli membayar harga yang disenaraikan. Penjual menerimanya tolak komisen platform dan cukai negara; kedua-duanya ditunjukkan pada setiap penyenaraian sebelum anda membeli.
+698|Cukai masuk ke perbendaharaan negara penjual. Kadarnya terbuka kepada umum, dan gabenor hanya boleh mengubahnya dalam had yang tetap.
+699|Apa yang setiap menu lakukan
+700|Ada soalan? Tulis kepada
+701|Selamat datang ke Econarca
+702|Segala yang ditawarkan warganegara, berhampiran anda atau di mana-mana.
+703|Tawarkan kerja anda, produk anda atau barang yang tidak anda perlukan lagi.
+704|Jejaki apa yang anda beli dan jual. Sahkan, atau buka pertikaian.
+705|Identiti anda dan pintu ke institusi negara anda.
+706|Ini baki anda. Ketik untuk membuka dompet.
+707|Setiap bahagian Econarca, dengan satu baris tentang kegunaannya. Panduan pun ada di situ.
+708|Seterusnya
+709|Langkau
+710|Selesai
+711|Apakah halaman ini?
+712|Perniagaan
+713|Perniagaan dan profesional
+714|Kedai, bengkel, ladang dan profesional mengikut negara, bandar dan pekerjaan.
+715|Profesional
+716|Bidang
+717|Semua bidang
+718|Pekerjaan
+719|Semua pekerjaan
+720|Nama atau perkhidmatan
+721|menawarkan
+722|Belum ada yang sepadan. Tukar penapis.
+723|Tiada perniagaan sepadan. Tukar penapis atau cipta perniagaan anda.
+724|Pekerjaan atau industri
+725|Pilih yang paling hampir
+726|Perkhidmatan atau produk, dipisahkan dengan koma (pilihan)
+727|Dengan memilih pekerjaan, halaman anda muncul dalam direktori perniagaan di bawah pekerjaan itu dan bandar anda.
+728|Pembinaan dan pengubahsuaian
+729|Kontraktor am
+730|Tukang batu
+731|Tukang kayu
+732|Tukang bumbung
+733|Tukang jubin
+734|Tukang plaster dan papan dinding
+735|Tukang cat dan penghias
+736|Pemasang lantai
+737|Pemasang tingkap dan pintu
+738|Pemasang penebat dan fasad
+739|Konkrit dan asas bangunan
+740|Pemasang perancah
+741|Perobohan dan penggalian
+742|Kontraktor turapan dan landskap
+743|Arkitek
+744|Jurutera struktur
+745|Juruukur tanah
+746|Pengurus tapak
+747|Pereka dalaman
+748|Pemasangan dan pembaikan rumah
+749|Tukang paip
+750|Juruelektrik
+751|Jurutera pemanasan
+752|Pemasang gas
+753|Penyaman udara dan pengudaraan
+754|Pemasang panel solar
+755|Tukang kunci
+756|Pembaikan perkakas
+757|Tukang buat pelbagai kerja
+758|Pembersih serombong
+759|Kawalan perosak
+760|Pemasang penggera dan kamera
+761|Penggerudian telaga dan sistem air
+762|Juruteknik lif
+763|Pembersihan, taman dan isi rumah
+764|Pembersihan rumah
+765|Pembersihan pejabat dan komersial
+766|Pembersihan tingkap
+767|Pembersihan permaidani dan upholsteri
+768|Dobi dan seterika
+769|Tukang kebun
+770|Pakar pokok
+771|Pembantu rumah
+772|Perpindahan rumah
+773|Pembuangan sisa dan runtuhan
+774|Pembersihan salji
+775|Kenderaan dan pengangkutan
+776|Mekanik kereta
+777|Juruelektrik kereta
+778|Bengkel badan dan cat kereta
+779|Perkhidmatan tayar
+780|Cuci dan rawatan kereta
+781|Pemeriksaan kenderaan
+782|Pembaikan motosikal
+783|Pembaikan basikal
+784|Teksi dan pemandu persendirian
+785|Kurier dan penghantaran
+786|Pengangkutan dan lori
+787|Pemandu bas dan koc
+788|Penunda dan bantuan tepi jalan
+789|Jurulatih memandu
+790|Sewa kereta dan van
+791|Pembaikan jentera ladang
+792|Pembaikan dan perkhidmatan bot
+793|Pertanian, perhutanan dan perikanan
+794|Petani tanaman
+795|Penanam sayur-sayuran
+796|Penanam buah-buahan
+797|Penternak ruminan
+798|Penternak tenusu
+799|Ayam itik dan telur
+800|Penternak lebah
+801|Penanam anggur
+802|Gembala
+803|Nelayan dan penternak ikan
+804|Renjer hutan dan pembalak
+805|Tapak semaian
+806|Kontraktor ladang
+807|Penanam cendawan
+808|Penanam herba dan bunga
+809|Agronomis
+810|Pastri dan kek
+811|Penjual daging
+812|Pembuat keju
+813|Restoran
+814|Kafe
+815|Makanan segera dan bungkus
+816|Katering
+817|Tukang masak
+818|Bartender dan barista
+819|Pelayan
+820|Jeruk dan makanan buatan sendiri
+821|Kilang bir, wain atau penyulingan
+822|Kedai runcit
+823|Gerai pasar
+824|Pengilang tepung
+825|Aiskrim dan manisan
+826|Kedai dan barangan
+827|Pakaian dan kasut
+828|Elektronik dan telefon
+829|Komputer dan aksesori
+830|Barangan rumah dan taman
+831|Bahan binaan
+832|Peralatan dan perkakasan
+833|Buku dan alat tulis
+834|Mainan dan barangan kanak-kanak
+835|Barangan sukan
+836|Kosmetik dan minyak wangi
+837|Barang kemas dan jam tangan
+838|Bunga dan tumbuhan
+839|Keperluan haiwan peliharaan
+840|Farmasi dan produk kesihatan
+841|Barang antik dan koleksi
+842|Alat ganti kereta
+843|Kedai barang terpakai
+844|Hadiah dan cenderamata
+845|Alat muzik
+846|Kedai dalam talian
+847|Kraf dan pembuatan
+848|Tukang jahit
+849|Tukang kasut
+850|Pembuat perabot
+851|Tukang besi dan pekerja logam
+852|Tukang kimpal
+853|Pembuat tembikar dan seramik
+854|Pekerja kaca
+855|Tukang emas dan tukang permata
+856|Pekerja kulit
+857|Tukang upholsteri
+858|Kedai cetak
+859|Tukang batu ukir
+860|Rajutan dan tekstil
+861|Pembuat lilin dan sabun
+862|Pembuat mainan
+863|Juruteknik mesin dan operator CNC
+864|Percetakan 3D
+865|Pembuat pembungkusan
+866|Operator kilang
+867|Pembaikan jam
+868|Pembaikan telefon dan elektronik
+869|Teknologi dan perisian
+870|Pembangun perisian
+871|Pembangun web
+872|Pembangun aplikasi mudah alih
+873|Pembangun permainan
+874|Penganalisis data
+875|Jurutera AI dan pembelajaran mesin
+876|Pentadbir sistem
+877|Pakar keselamatan siber
+878|Sokongan IT dan pembaikan komputer
+879|Pemasang rangkaian
+880|Pentadbir pangkalan data
+881|Penguji perisian
+882|Pereka UX dan UI
+883|Jurutera elektronik dan benam
+884|Jurutera robotik
+885|Perkhidmatan awan dan pengehosan
+886|Reka bentuk, media dan seni
+887|Pereka grafik
+888|Ilustrator
+889|Jurugambar
+890|Jurukamera dan penyunting video
+891|Animator dan artis 3D
+892|Pemuzik
+893|Penyanyi
+894|DJ dan juruteknik bunyi
+895|Pelakon dan penghibur
+896|Pelukis dan pemahat
+897|Penulis dan penulis iklan
+898|Wartawan
+899|Penterjemah dan jurubahasa
+900|Pengisi suara
+901|Pereka fesyen
+902|Artis tatu
+903|Penyunting dan penyemak bukti
+904|Pemasaran dan jualan
+905|Pemasaran digital
+906|Pengurus media sosial
+907|Pakar SEO
+908|Pengiklanan
+909|Perhubungan awam
+910|Ejen jualan
+911|Penyelidikan pasaran
+912|Penganjur acara
+913|Perunding jenama
+914|Pusat panggilan dan sokongan pelanggan
+915|Perniagaan, kewangan dan undang-undang
+916|Akauntan
+917|Pegawai simpan kira
+918|Penasihat cukai
+919|Juruaudit
+920|Peguam
+921|Notari
+922|Perunding kewangan
+923|Ejen insurans
+924|Perunding perniagaan
+925|Pengambilan pekerja dan sumber manusia
+926|Pengurus projek
+927|Pembantu maya
+928|Setiausaha dan pentadbiran pejabat
+929|Ejen hartanah
+930|Pengurus hartanah
+931|Broker kastam
+932|Broker pinjaman dan gadai janji
+933|Pengasas atau pengurus syarikat
+934|Pendidikan dan latihan
+935|Guru sekolah
+936|Tutor persendirian
+937|Guru bahasa
+938|Guru muzik
+939|Guru tadika
+940|Pensyarah universiti
+941|Jurulatih vokasional
+942|Jurulatih sukan
+943|Guru tarian
+944|Persediaan peperiksaan
+945|Pendidik keperluan khas
+946|Pustakawan
+947|Pencipta kursus dalam talian
+948|Kesihatan dan penjagaan
+949|Doktor
+950|Doktor gigi
+951|Jururawat
+952|Ahli farmasi
+953|Ahli fisioterapi
+954|Ahli psikologi dan terapi
+955|Pengamal optik
+956|Pakar diet
+957|Bidan
+958|Penjagaan warga emas
+959|Pengasuh kanak-kanak
+960|Tukang urut
+961|Doktor haiwan
+962|Juruteknik pergigian
+963|Paramedik
+964|Ahli terapi pertuturan
+965|Juruteknik makmal perubatan
+966|Kecantikan dan kesejahteraan
+967|Penata rambut
+968|Tukang gunting rambut lelaki
+969|Pakar kecantikan
+970|Manikur dan pedikur
+971|Jurusolek
+972|Spa dan sauna
+973|Jurulatih peribadi
+974|Pengajar yoga dan pilates
+975|Pelancongan, hospitaliti dan acara
+976|Hotel atau rumah tumpangan
+977|Pelancongan luar bandar
+978|Pemandu pelancong
+979|Ejen pelancongan
+980|Perancang acara
+981|Perkhidmatan perkahwinan
+982|Penghibur kanak-kanak
+983|Sewa tempat
+984|Perkhemahan
+985|Pemandu gunung dan ski
+986|Penyambut tetamu
+987|Tenaga, industri dan alam sekitar
+988|Jurutera elektrik
+989|Jurutera mekanikal
+990|Jurutera kimia
+991|Jurutera awam
+992|Juruteknik perindustrian
+993|Perlombongan dan kuari
+994|Minyak dan gas
+995|Tenaga boleh baharu
+996|Air dan kumbahan
+997|Kitar semula dan pengurusan sisa
+998|Perunding alam sekitar
+999|Juruteknik makmal
+1000|Pemeriksa kualiti
+1001|Pegawai keselamatan dan kesihatan
+1002|Logistik dan perdagangan
+1003|Pekerja gudang
+1004|Pengangkut kargo
+1005|Pemborong
+1006|Pembungkus
+1007|Penghantar
+1008|Perkhidmatan pos
+1009|Perkhidmatan perkapalan dan pelabuhan
+1010|Perkhidmatan penerbangan
+1011|Perkhidmatan kereta api
+1012|Operator forklift
+1013|Perkhidmatan awam dan komuniti
+1014|Penjawat awam
+1015|Pekerja sosial
+1016|Pengawal keselamatan
+1017|Pegawai bomba dan penyelamat
+1018|Pegawai polis
+1019|Tentera
+1020|Pemimpin agama
+1021|Pekerja badan amal dan NGO
+1022|Perkhidmatan pengurusan jenazah
+1023|Penganjur komuniti
+1024|Haiwan dan haiwan peliharaan
+1025|Jurulatih anjing
+1026|Pendandan haiwan peliharaan
+1027|Penjaga haiwan peliharaan dan pengajak anjing berjalan
+1028|Pembiak haiwan
+1029|Sekolah berkuda dan kandang
+1030|Tukang ladam kuda
+1031|Sains dan penyelidikan
+1032|Penyelidik
+1033|Ahli biologi
+1034|Ahli kimia
+1035|Ahli fizik
+1036|Ahli matematik dan statistik
+1037|Ahli geologi
+1038|Ahli ekonomi
+1039|Ahli sejarah dan arkeologi
+1040|Ahli meteorologi
+1041|Pelajar
+1042|Pesara
+1043|Suri rumah
+1044|Pencari kerja
+1045|Buruh am
+1046|Pekerja bermusim
+1047|Pekerja bebas
+1048|Pekerjaan lain
+1049|Paparkan halaman perniagaan saya di Google dan enjin carian lain
+1050|Paparkan profil saya di Google dan enjin carian lain
+1051|Paparkan penyenaraian saya di Google dan enjin carian lain
+1052|Anda yang menentukan. Matikan mana-mana bila-bila masa; enjin carian akan membuang halaman itu pada lawatan seterusnya.
+1053|Menghantar…
+1054|Memuat naik
+1055|Foto lebih besar daripada 20 MB. Pilih yang lebih kecil.
+1056|Tidak dihantar. Semak sambungan anda dan cuba lagi.
+1057|apa itu institusi ini
+1058|Untuk apa ia
+1059|Siapa yang mengendalikannya
+1060|Apa yang boleh anda lakukan di sini
+1061|Wang
+1062|Rumah negara anda: pasaran, institusi dan rakyatnya.
+1063|Para warganegara. Mereka memilih gabenor setiap bulan; tiada sesiapa memiliki sebuah negara.
+1064|Layari lima pasaran, buka institusi, kenali perniagaan dan kumpulan, baca akhbar.
+1065|Cukai kecil ke atas setiap jualan masuk ke perbendaharaan negara. Warganegara menentukan cara ia dibelanjakan.
+1066|Tempat negara ditadbir: pilihan raya, cukai dan warta rasmi.
+1067|Gabenor, dipilih selama satu bulan oleh warganegara, seorang satu undi.
+1068|Mengundi, bertanding sebagai calon, calonkan warganegara lain, dan baca setiap keputusan dalam warta.
+1069|Gabenor menetapkan cukai jualan (perkhidmatan 1 hingga 5%, barangan 0.5 hingga 2%) dan duti import (0 hingga 5%). Wang itu masuk ke perbendaharaan, tidak pernah kepada gabenor.
+1070|Wang awam negara: setiap unit yang dikutip dan setiap unit yang dibelanjakan, secara terbuka.
+1071|Gabenor mencadangkan setiap bayaran; warganegara meluluskan atau menolaknya melalui undi.
+1072|Lihat dari mana wang datang, undi cadangan perbelanjaan, dan semak setiap bayaran.
+1073|Hanya lima tujuan dibenarkan: geran untuk pendatang baharu, promosi penjual tempatan, latihan, hadiah peraduan dan kerja awam. Gabenor tidak boleh dibayar daripadanya.
+1074|Tempat perselisihan antara pembeli dan penjual diselesaikan.
+1075|Tiga penilai bagi setiap kes. Bukan pengendali, bukan gabenor.
+1076|Jika anda dipanggil, baca kedua-dua pihak dan mengundi. Jika anda terlibat dalam pertikaian, nyatakan kes anda pada pesanan.
+1077|Bayaran yang dipertikaikan kekal dalam akaun jaminan sehingga penilai memutuskan siapa yang menerimanya. Penilai belum dibayar.
+1078|Sempadan antara negara: apa yang dikenakan setiap negara ke atas barangan yang dibeli dari luar negara.
+1079|Gabenor setiap negara menetapkan duti importnya, antara 0 dan 5%.
+1080|Bandingkan duti dan lihat berapa banyak setiap negara menjual kepada dan membeli daripada negara lain.
+1081|Duti dibayar oleh pembeli di atas harga dan masuk ke perbendaharaan negara pembeli. Perkhidmatan merentas sempadan secara percuma.
+1082|Papan kenyataan negara: notis, tawaran kerja, iklan dicari dan acara.
+1083|Mana-mana warganegara boleh menyiarkan, sehingga tiga notis sehari. Warta di sebelahnya ialah rekod rasmi.
+1084|Siarkan notis, jawab satu melalui mesej, dan ikuti apa yang diputuskan kerajaan.
+1085|Menyiarkan adalah percuma.
+1086|Angka awam bagi seluruh ekonomi, sama untuk semua orang.
+1087|Tiada sesiapa menyuntingnya: ia dikira daripada lejar dan pesanan.
+1088|Lihat berapa banyak yang dihasilkan dan didagangkan, di mana, dan bagaimana negara-negara dibandingkan.
+1089|Setiap jumlah yang dipaparkan ialah USDC ujian semasa projek perintis.
+1090|Bandar, pekan atau kampung anda: penduduk, perniagaan dan penyenaraiannya.
+1091|Datuk bandar dipilih setiap bulan, setelah tiga warganegara tinggal di sini.
+1092|Cari perniagaan tempatan dan jiran, bertanding sebagai datuk bandar, mengundi.
+1093|Sebuah bandar belum mempunyai belanjawan sendiri; wang awam dipegang oleh perbendaharaan negara.
+1094|Bukti bahawa wang itu tepat.
+1095|Lejar itu sendiri: setiap bayaran ditulis dua kali, dan jumlahnya mesti sepadan.
+1096|Semak bahawa wang yang dikeluarkan sama dengan wang yang dipegang, dan lihat sebarang perubahan komisen yang diumumkan.
+1097|Komisen platform (1.5 hingga 5% mengikut pasaran) membayar pelayan, pembangunan dan sokongan; 49% daripada keuntungan dikongsi dengan warganegara melalui bonus sumbangan.
+1098|Setiap negara membelanjakan perbendaharaannya hanya melalui undi awam: gabenor mencadangkan bayaran dan warganegara meluluskan atau menolaknya.
+1099|Wang awam negara: dari mana ia datang, dan perbelanjaan yang diundi oleh warganegara.
+1100|Menunggu undi
+1101|Pendapatan mengikut sumber
+1102|Cukai ke atas
+1103|Jumlah dikutip
+1104|Dibayar keluar
+1105|Cadangan perbelanjaan
+1106|Cadangan lulus apabila lebih ramai mengundi ya daripada tidak dan sekurang-kurangnya tiga pengundi. Kemudian bayaran dibuat secara automatik.
+1107|kepada
+1108|Pengundian ditutup pada
+1109|Ya
+1110|Tidak
+1111|Tarik balik cadangan
+1112|Belum ada cadangan.
+1113|Cadangkan bayaran
+1114|Tujuan
+1115|Jumlah (USDC)
+1116|Penerima (nombor warganegara)
+1117|Mengapa bayaran ini?
+1118|Satu bayaran paling banyak 30% daripada perbendaharaan.
+1119|Gabenor tidak boleh menjadi penerima.
+1120|Cadangan yang diputuskan
+1121|Belum ada bayaran dibuat.
+1122|Pergerakan terkini
+1123|Belum ada apa-apa bergerak.
+1124|Geran untuk pendatang baharu
+1125|Promosi penjual tempatan
+1126|Latihan
+1127|Hadiah peraduan
+1128|Kerja awam
+1129|ditolak
+1130|luput
+1131|ditarik balik
+1132|Hanya gabenor boleh mencadangkan bayaran.
+1133|Pilih satu tujuan.
+1134|Penerima mestilah warganegara negara ini.
+1135|Terangkan bayaran ini dalam satu atau dua ayat.
+1136|Masukkan jumlah yang boleh ditampung perbendaharaan.
+1137|Sehingga tiga cadangan boleh dibuka pada satu masa.
+1138|Cadangan ini telah ditutup.
+1139|Penerima tidak boleh mengundi bayaran ini.
+1140|Cadangan diterbitkan. Warganegara boleh mengundi selama tiga hari.
+1141|Cadangan ditarik balik.
+1142|Alamat halaman awam saya
+1143|Alamat halaman perniagaan saya
+1144|Huruf, digit dan tanda sempang. Ini ialah pautan yang anda kongsi.
+1145|Pautan untuk dikongsi
+1146|Tambah produk atau perkhidmatan
+1147|Gunakan 3 hingga 30 huruf, digit atau tanda sempang untuk alamat anda.
+1148|Alamat ini sudah diambil. Pilih yang lain.
+1149|Gunakan 3 hingga 40 huruf, digit atau tanda sempang untuk alamat perniagaan anda.
+1150|Amerika Tengah dan Caribbean
+1151|Saya tersedia untuk bekerja
+1152|Kerja apa, bila dan di mana
+1153|Pemasangan jubin dan mengecat, hujung minggu, dalam lingkungan 30 km dari Cluj
+1154|Anda tidak perlukan halaman perniagaan. Warganegara yang mencari pekerja akan melihat anda di bawah Perniagaan, Profesional, Tersedia untuk bekerja.
+1155|Paparkan CV saya pada halaman awam saya
+1156|Paparkan profil dan CV saya di Google dan enjin carian lain
+1157|CV saya
+1158|Pengalaman kerja, pendidikan dan bahasa. Tambah secara manual atau baca daripada fail CV anda dalam Butiran pasport.
+1159|Pengalaman kerja
+1160|Pendidikan
+1161|Bahasa
+1162|Tambah pengalaman kerja
+1163|Tambah pendidikan
+1164|Tambah bahasa
+1165|Tahap
+1166|bahasa ibunda, fasih, B2
+1167|Jawatan
+1168|Kursus atau ijazah
+1169|Majikan
+1170|Sekolah atau universiti
+1171|Bandar dan negara
+1172|Dari tahun
+1173|Hingga tahun
+1174|kosong = hingga kini
+1175|Apa yang anda lakukan
+1176|Apa yang anda pelajari
+1177|Tambah ke CV saya
+1178|kini
+1179|Tersedia untuk bekerja
+1180|Hanya anda yang melihat CV anda di sini. Hidupkannya dalam Butiran saya untuk dipaparkan kepada semua orang.
+1181|Kami tidak menemui baris kerja atau pendidikan bertarikh dalam fail ini. Anda boleh menambahnya secara manual di bawah CV Saya.
+1182|Tulis sekurang-kurangnya jawatan.
+1183|CV anda sudah mempunyai 60 baris. Buang satu dahulu.
+1184|Ditambah ke CV anda.
+1185|Baris CV disimpan.
+1186|Dibuang daripada CV anda.
+1187|Dalam perbendaharaan
+1188|Setiap pesanan yang selesai membayar cukai kecil kepada negara, dan pembeli dari luar negara membayar duti import. Wang itu menunggu di sini sehingga warganegara memutuskan cara membelanjakannya.
+1189|Dari mana ia datang
+1190|Dibayar keluar mengikut keputusan warganegara
+1191|Cara wang dibelanjakan
+1192|Tiada sesiapa membelanjakan perbendaharaan seorang diri. Setiap pusingan melalui lima langkah, setiap satu dengan tarikh akhir, dan setiap langkah terbuka kepada umum.
+1193|Sekarang, hingga
+1194|Pusingan
+1195|Baca cadangan di bawah dan sokong yang anda mahu. Apabila hari cadangan tamat, lima yang paling banyak sokongan diteruskan.
+1196|Belanjawan pusingan ini
+1197|separuh daripada perbendaharaan
+1198|Gabenor dan majlis memutuskan berapa banyak belanjawan pusingan itu diterima setiap satu daripada lima. Jumlahnya dibawa ke undi warganegara apabila gabenor dan majoriti majlis telah menandatangani. Jika mereka tidak memutuskan pada masanya, jumlah ditetapkan mengikut nisbah sokongan yang diterima setiap cadangan.
+1199|Ditetapkan setakat ini
+1200|diminta
+1201|Simpan dan tandatangani jumlah
+1202|Tandatangani pengagihan
+1203|Ditandatangani oleh
+1204|/
+1205|Beginilah gabenor dan majlis mencadangkan pembahagian wang itu. Undi ya untuk membayarnya, tidak untuk mengekalkan wang dalam perbendaharaan. Sekurang-kurangnya 51% undi berpemberat menentukan; sekurang-kurangnya lima warganegara mesti mengundi.
+1206|Gabenor tidak memutuskan pada masanya, jadi jumlah ditetapkan mengikut nisbah sokongan.
+1207|Jumlah
+1208|pengundi
+1209|Ya, bayarlah
+1210|Tidak, kekalkan wang
+1211|Anda boleh mengubahnya sehingga undi ditutup.
+1212|Suara anda diambil kira
+1213|Ia bertambah dengan kedudukan anda, sehingga tiga kali ganda.
+1214|Cadangan
+1215|Lima terakhir
+1216|Wang pergi kepada
+1217|sokongan
+1218|Tarik balik
+1219|Disokong
+1220|Belum ada cadangan dalam pusingan ini. Mana-mana warganegara berpangkat Penduduk boleh membuat yang pertama.
+1221|Cadangkan cara menggunakan wang
+1222|Untuk apa wang itu?
+1223|Wang itu akan membayar untuk apa, dan apa yang warganegara dapat?
+1224|Siapa yang menerima wang?
+1225|Sebuah perniagaan negara ini
+1226|Seorang warganegara
+1227|Jumlah diminta (USDC)
+1228|Sehingga belanjawan pusingan
+1229|Satu cadangan bagi setiap warganegara setiap pusingan. Gabenor dan majlis tidak boleh menerima wang.
+1230|Terbitkan cadangan
+1231|Untuk mencadangkan, anda memerlukan pangkat Penduduk (20 mata kedudukan) dan 14 hari sebagai warganegara. Sehingga itu anda boleh menyokong cadangan.
+1232|Gabenor dan majlis
+1233|Gabenor yang dipilih melantik sehingga empat penasihat. Bersama-sama mereka menetapkan jumlah pada langkah 3; tiada seorang pun boleh menerima wang daripada pusingan atau mengundinya.
+1234|lihat profil
+1235|Belum ada gabenor: jumlah ditetapkan mengikut nisbah sokongan.
+1236|penasihat
+1237|Tiada penasihat dilantik.
+1238|Lantik penasihat
+1239|Terhadap akaun palsu
+1240|Setiap suara dikira mengikut kedudukan warganegara, daripada 1 hingga 3 kali. Akaun baharu tanpa pesanan selesai, undi atau tugas penilai dikira 0.
+1241|Akaun dikira bermula pada hari ke-14.
+1242|Beberapa akaun yang didaftarkan dari rangkaian yang sama dikira sekali bersama.
+1243|Sesiapa yang akan menerima wang tidak boleh menyokong atau mengundinya, begitu juga akaun dari rangkaiannya.
+1244|Gabenor dan majlis tidak boleh menerima wang daripada pusingan yang mereka putuskan.
+1245|Setiap bayaran ialah catatan awam dalam lejar, dengan nama penerimanya.
+1246|Maksud setiap tujuan
+1247|Ke mana wang pergi
+1248|Pusingan lalu
+1249|Pergerakan terkini akaun perbendaharaan
+1250|Ketuhar baharu untuk bakeri kampung
+1251|Nombor warganegara atau alamat awam, contohnya EA00000012
+1252|Nombor warganegara atau alamat awam
+1253|Geran untuk perniagaan
+1254|Wang untuk memulakan atau mengembangkan perniagaan warganegara: peralatan, stok, bengkel, laman web.
+1255|Bantuan untuk pendatang baharu
+1256|Dorongan pertama untuk warganegara yang baru tiba: peralatan pertama atau penyenaraian pertama mereka.
+1257|Kerja yang dibuat untuk semua orang di sebuah bandar atau kampung, dibayar kepada warganegara yang melakukannya: pembersihan, pembaikan, penanaman.
+1258|Latihan dan kursus
+1259|Kursus, pelajaran atau sijil untuk warganegara yang mahu mempelajari sesuatu pekerjaan.
+1260|Pengiklanan yang membawa pembeli kepada penjual negara.
+1261|Peraduan dan hadiah
+1262|Peraduan dengan hadiah: kedai terbaik, foto terbaik, ulasan terbaik bulan ini.
+1263|Komuniti dan budaya
+1264|Acara, kumpulan, akhbar tempatan dan perkara lain yang mengeratkan warganegara.
+1265|Mana-mana warganegara mencadangkan cara menggunakan wang dan siapa yang menerimanya. Warganegara menyokong cadangan yang mereka suka.
+1266|Lima terakhir
+1267|Lima cadangan dengan sokongan terbanyak diteruskan.
+1268|Jumlah
+1269|Gabenor dan majlis menetapkan berapa banyak yang diterima setiap satu daripada lima.
+1270|Undi warganegara
+1271|Setiap warganegara mengundi pengagihan itu. Sekurang-kurangnya 51% undi berpemberat menentukan.
+1272|Bayaran
+1273|Wang berpindah dari perbendaharaan kepada setiap orang yang dinamakan, dalam lejar awam.
+1274|Hanya gabenor melantik majlis.
+1275|Gabenor sudah mengetuai majlis.
+1276|Majlis mempunyai paling banyak empat penasihat.
+1277|Penasihat mestilah warganegara negara ini yang mempunyai kedudukan.
+1278|Penasihat tidak boleh didaftarkan dari rangkaian gabenor sendiri.
+1279|Hanya gabenor atau penasihat boleh melakukan ini.
+1280|Cadangan ditutup untuk pusingan ini. Pusingan seterusnya dibuka selepas undi.
+1281|Untuk mencadangkan, anda memerlukan pangkat Penduduk (20 mata kedudukan) dan 14 hari sebagai warganegara.
+1282|Pilih untuk apa wang itu.
+1283|Berikan tajuk kepada cadangan dan terangkan dalam beberapa ayat apa yang dibayar oleh wang itu dan apa yang warganegara dapat.
+1284|Anda sudah mempunyai cadangan dalam pusingan ini.
+1285|Halaman perniagaan itu tidak wujud.
+1286|Wang mesti pergi kepada warganegara atau perniagaan negara ini.
+1287|Gabenor dan majlis tidak boleh menerima wang daripada pusingan yang mereka putuskan.
+1288|Sokongan ditutup untuk cadangan ini.
+1289|Anda tidak boleh menyokong cadangan yang membayar anda atau rangkaian anda sendiri.
+1290|Hanya penulis boleh menarik balik, dan hanya semasa cadangan dibuka.
+1291|Jumlah ditetapkan hanya pada langkah 3 sesuatu pusingan.
+1292|Hanya gabenor menetapkan jumlah.
+1293|Berikan sekurang-kurangnya satu cadangan sesuatu jumlah.
+1294|Belum ada pengagihan untuk ditandatangani.
+1295|Hanya ahli majlis menandatangani pengagihan.
+1296|Tiada pengagihan untuk diundi sekarang.
+1297|Gabenor dan majlis menetapkan jumlah; undi milik warganegara lain.
+1298|Anda akan menerima wang daripada pengagihan ini, jadi anda tidak mengundinya.
+1299|Hanya warganegara negara ini mengambil bahagian.
+1300|Akaun ini tidak mengambil bahagian.
+1301|Suara anda dikira mulai hari ke-14 anda sebagai warganegara.
+1302|Suara anda dikira setelah anda mempunyai kedudukan: pesanan selesai, undi atau tugas penilai.
+1303|Cadangan diterbitkan. Warganegara boleh menyokongnya sehingga hari cadangan tamat.
+1304|Sokongan ditarik balik.
+1305|Jumlah disimpan dan ditandatangani. Ia dibawa ke undi warganegara apabila majoriti majlis telah menandatangani.
+1306|Anda menandatangani pengagihan itu.
+1307|Undi anda direkodkan. Anda boleh mengubahnya sehingga undi ditutup.
+1308|Penasihat dilantik.
+1309|Dikeluarkan daripada majlis.
+1310|Para warganegara. Sesiapa mencadangkan satu kegunaan, lima yang paling disokong diteruskan, gabenor dan majlisnya menetapkan jumlah, dan semua warganegara mengundi pengagihan itu.
+1311|Cadangkan satu kegunaan (geran untuk perniagaan, kerja awam, latihan dan lain-lain), sokong cadangan, undi pengagihan, dan semak setiap bayaran.
+1312|Tujuh tujuan, daripada geran untuk perniagaan hingga komuniti dan budaya. Gabenor dan majlis tidak boleh menerima wang, dan undi diberi pemberat mengikut kedudukan supaya akaun palsu tidak bernilai.
+1313|Wang awam negara: dari mana ia datang, cara warganegara memutuskan untuk membelanjakannya, dan ke mana ia pergi.
+1314|Apa yang memerlukan anda hari ini, wang anda dan negara anda.
+1315|Helo
+1316|Perlu anda
+1317|hingga
+1318|Wang anda
+1319|Tawaran anda
+1320|Pesanan terbuka
+1321|Tiada apa-apa menunggu anda. Tawarkan sesuatu, atau lihat apa yang dijual jiran anda.
+1322|Pesanan untuk dihantar
+1323|Penghantaran untuk disahkan
+1324|Kes menunggu keputusan anda
+1325|Mesej belum dibaca
+1326|Undi pengagihan perbendaharaan
+1327|Sokong cadangan perbendaharaan
+1328|Belum ada foto. Penyenaraian dengan foto lebih laku.
+1329|Penjual belum menambah foto.
+1330|Cara penjualan berfungsi
+1331|Anda menerbitkan
+1332|Tawaran anda muncul dalam pasaran yang anda pilih, dalam negara anda dan pada halaman perniagaan anda.
+1333|Pembeli membayar ke dalam akaun jaminan
+1334|Wang disimpan dengan selamat sehingga kerja atau barangan dihantar. Tiada sesiapa boleh membelanjakannya sementara itu.
+1335|Anda menghantar
+1336|Tandakan pesanan sebagai dihantar. Untuk kerja besar, bahagikan harga kepada peringkat; setiap peringkat dibayar apabila siap.
+1337|Anda dibayar
+1338|Apabila pembeli mengesahkan, atau secara automatik selepas 7 hari tanpa aduan.
+1339|Yuran, mengikut pasaran
+1340|Negara anda juga mengenakan cukai kecil ke atas setiap jualan yang selesai, ditetapkan oleh gabenor yang dipilih. Ia masuk ke perbendaharaan.
+1341|Halaman utama
+1342|Econarca sedang diselenggara seketika. Anda boleh melihat-lihat; perubahan dijeda.
+1343|Pekan
+1344|Dataran
+1345|Reka bentuk lama
+1346|Menghantar.
+1347|Bandar
+1348|Ketik sebuah bangunan untuk masuk.
+1349|Di dataran bandar
+1350|Tempat di bandar
+1351|Pilih negara anda
+1352|Cari negara
+1353|Peta dunia. Seret untuk menggerakkan, skrol atau cubit untuk zum, ketik sebuah negara.
+1354|Memuatkan peta
+1355|Zum masuk
+1356|Zum keluar
+1357|Seluruh dunia
+1358|Semua negara sebagai senarai
+1359|Apa yang baharu dalam kerja atau bandar anda?
+1360|Foto
+1361|Siarkan sebagai
+1362|untuk menyiarkan, menyukai dan memberi komen.
+1363|komen
+1364|Dataran ini sunyi. Jadilah yang pertama menyiarkan.
+1365|Siaran lama
+1366|Sekitar bandar
+1367|Umumkan juga di dataran bandar
+1368|Beberapa patah perkataan untuk dataran (pilihan)
+1369|Dewan bandar
+1370|Pilih gabenor, lihat majlis bekerja dan cukai yang mereka tetapkan.
+1371|Wang negara: apa yang masuk, dan untuk apa warganegara memutuskan membelanjakannya.
+1372|Pusat penyelesaian
+1373|Tiga penilai berkelayakan menyelesaikan pertikaian antara pembeli dan penjual.
+1374|Lima gerai: kerja dalam talian, kerja di alamat anda, kedai, barang terpakai, makanan tempatan.
+1375|Dewan persatuan
+1376|Setiap perniagaan dan profesional negara, mengikut pekerjaan dan bandar.
+1377|Dataran bandar
+1378|Apa yang disiarkan warganegara dan perniagaan hari ini. Berkata sesuatu, suka, beri komen.
+1379|Pesanan anda: hantar, sahkan, lepaskan peringkat, buka pertikaian.
+1380|Bank
+1381|Dompet anda: baki, setiap bayaran, wang ujian percuma dalam projek perintis.
+1382|Notis, pekerjaan dan acara, di sebelah warta rasmi.
+1383|Rumah kelab
+1384|Kumpulan berdasarkan pekerjaan, hobi atau tempat.
+1385|Pelabuhan
+1386|Berdagang dengan negara lain dan duti yang dikenakan setiap satu.
+1387|Balai cerap
+1388|Angka bagi seluruh ekonomi, dikira daripada lejar.
+1389|Akaun ini tidak boleh menyiarkan.
+1390|Kerusi kosong
+1391|Gabenor melantik sehingga empat penasihat daripada warganegara yang berkedudukan baik. Bersama-sama mereka menetapkan berapa banyak yang diterima setiap penggunaan belanjawan; warganegara kemudian mengundi.
+1392|Pilihan raya majlis
+1393|Empat kerusi. Setiap warganegara mempunyai satu undi majlis; empat yang mendapat undi terbanyak dipilih.
+1394|Bertanding untuk majlis
+1395|Siapa yang akan anda wakili dalam majlis?
+1396|Anda boleh bertanding untuk satu jawatan dalam setiap pilihan raya. Bertanding untuk majlis mengeluarkan anda daripada senarai gabenor.
+1397|Ahli majlis
+1398|Warganegara memilih empat ahli majlis, seorang satu undi, supaya majlis mewakili lebih daripada majoriti. Bersama gabenor mereka menetapkan berapa banyak yang diterima setiap penggunaan belanjawan; warganegara kemudian mengundi.
+1399|Warganegara memilih gabenor dan empat ahli majlis setiap bulan. Bersama-sama mereka menetapkan jumlah pada langkah 3; tiada seorang pun boleh menerima wang daripada pusingan atau mengundinya.
+1400|Letak jawatan
+1401|Belum ada majlis dipilih. Pilihan raya seterusnya mengisi kerusi.
+1402|Anda bertanding untuk majlis.
+1403|Anda meletak jawatan daripada majlis.
+1404|Ahli majlis dipilih oleh warganegara. Hanya ahli itu boleh meletak jawatan.
+1405|Negara lain
+1406|Anda menyiarkan di dataran negara lain. Anda boleh berbuat demikian tiga kali sehari.
+1407|Bersopan dan kekal pada topik. Perkataan kasar, siaran berulang dan banjir pautan dihentikan secara automatik.
+1408|disunting
+1409|Pilihan
+1410|Reaksi
+1411|Kongsi
+1412|Pautan disalin.
+1413|Anda di sini
+1414|Foto sebelumnya
+1415|Foto seterusnya
+1416|Skrin penuh
+1417|bulan
+1418|Perintis: harga dalam USDC ujian. Tiada wang sebenar bertukar tangan di sini; jika bertemu secara peribadi, anda juga boleh bersetuju membayar dalam wang tempatan.
+1419|syarikat:
+1420|butiran
+1421|Kongsi dalam salah satu kumpulan anda
+1422|Kumpulan
+1423|Beberapa patah perkataan (pilihan)
+1424|Kongsi dalam kumpulan
+1425|Lagi daripada penjual ini
+1426|Salin pautan
+1427|Tempat kerja dibuat atau tempat barang boleh dilihat. Pembeli mencari mengikut bandar.
+1428|Tulis sebanyak yang anda perlukan. Baris kosong memulakan perenggan baharu; baris yang bermula dengan - menjadi item senarai.
+1429|Foto (sehingga 12)
+1430|Sesetengah perkataan tidak diterima. Versi yang lebih lembut ada dalam kotak: semaknya dan siarkan semula.
+1431|Terlalu banyak pautan dalam satu siaran. Simpan paling banyak tiga.
+1432|Sila jangan tulis segalanya dengan huruf besar.
+1433|Sila jangan ulang aksara atau perkataan yang sama berkali-kali.
+1434|Anda sudah menyiarkan teks ini. Ubahnya atau siarkan sesuatu yang baharu.
+1435|Anda boleh menyiarkan di dataran negara lain tiga kali sehari.
+1436|Hanya penulis boleh mengubah siaran ini.
+1437|Anda sudah menulis komen ini di sini.
+1438|Terlalu banyak komen dalam masa singkat. Tunggu sebentar dan cuba lagi.
+1439|Hanya penulis boleh mengubah komen ini.
+1440|Anda sudah menyiarkan teks ini dalam kumpulan ini.
+1441|Tawaran ini telah dikongsi dalam kumpulan ini dalam tujuh hari lepas.
+1442|Masukkan jumlah yang sah
+1443|Jumlah mesti antara 0.01 dan 1,000,000
+1444|Masukkan alamat e-mel yang sah
+1445|Masukkan nama paparan
+1446|Pesanan ini tidak dipertikaikan.
+1447|Kaunter USDC ujian ditutup buat masa ini.
+1448|USDC ujian sudah dituntut untuk akaun ini
+1449|Akaun admin tidak boleh dipadam daripada laman web.
+1450|Penyenaraian tidak ditemui
+1451|Anda tidak boleh membeli penyenaraian anda sendiri
+1452|Pesanan ini tidak boleh ditandakan sebagai dihantar
+1453|Pesanan ini tidak boleh disahkan
+1454|Pesanan ini tidak boleh dibayar balik
+1455|Hanya pesanan yang belum dihantar boleh dibatalkan.
+1456|Nyatakan apa yang tidak kena, dalam satu atau dua ayat.
+1457|Pesanan ini tidak boleh dipertikaikan.
+1458|Pilih pasaran
+1459|Masukkan tajuk
+1460|Masukkan bandar, pekan atau kampung tempat ini ditawarkan.
+1461|Sesetengah perkataan dalam tajuk atau penerangan tidak diterima. Sila tulis semula.
+1462|Tawaran ini tidak lagi tersedia.
+1463|Masukkan nombor warganegara orang yang anda calonkan.
+1464|Tindakan tidak diketahui.
+1465|Pilih fail CV anda dahulu.
+1466|Tiada apa-apa yang boleh digunakan ditemui dalam CV ini. Isi ruangan secara manual, atau cuba PDF dengan teks sebenar.
+1467|Kata laluan salah. Tiada apa-apa diubah.
+1468|Tulis sebab perubahan ini. Tiada apa-apa diubah.
+1469|Itu tidak kelihatan seperti kod pengesahan Google.
+1470|Rumah dan pangsapuri
+1471|Kereta dan kenderaan
+1472|Pangsapuri, rumah, tanah dan pejabat, untuk dijual atau disewa, daripada pemilik dan agensi.
+1473|Kereta, motosikal, van dan alat ganti, daripada pemilik dan peniaga.
+1474|Perisian dan aplikasi
+1475|Lesen perisian
+1476|Pangsapuri
+1477|Rumah
+1478|Tanah
+1479|Pejabat dan kedai
+1480|Bilik
+1481|Rumah percutian
+1482|Kereta
+1483|Motosikal
+1484|Van dan lori
+1485|Jentera ladang
+1486|Alat ganti dan aksesori
+1487|Bot
+1488|Untuk dijual atau disewa
+1489|Keluasan (m²)
+1490|Tingkat
+1491|Tahun dibina
+1492|Pemanasan
+1493|Buatan
+1494|Model
+1495|Kilometer
+1496|Bahan api
+1497|Gear
+1498|Untuk dijual
+1499|Untuk disewa, sebulan
+1500|Petrol
+1501|Diesel
+1502|Hibrid
+1503|Elektrik
+1504|LPG
+1505|Manual
+1506|Automatik
+1507|Suka
+1508|Sayang
+1509|Kelakar
+1510|Mengejutkan
+1511|Sedih
+1512|Syabas
+1513|Pusat penyelesaian
+1514|Kedudukan kes
+1515|Kakitangan
+1516|Langkah seterusnya pada
+1517|Jika penjual tidak menjawab pada masa itu, wang dikembalikan kepada pembeli secara automatik.
+1518|Jika tiada sesiapa membuat rayuan pada masa itu, keputusan berkuat kuasa.
+1519|Jika penilai tidak selesai pada masa itu, kakitangan Econarca memutuskan.
+1520|Buka kes
+1521|Tulis kepada penjual dahulu: kebanyakan masalah selesai di situ. Buka kes apabila berbincang tidak membantu. Wang kekal dalam akaun jaminan sehingga kes diselesaikan.
+1522|Masalah jenis apa?
+1523|Apa yang dipersetujui
+1524|Tawaran, harga, tarikh, apa yang termasuk.
+1525|Apa yang diminta atau diubah kemudian
+1526|Apa yang tidak kena
+1527|Bukti: foto barangan atau kerja, tangkapan skrin mesej (sehingga 8)
+1528|Buka kes
+1529|Tawaran, seperti asalnya
+1530|Masalah
+1531|Fail kes
+1532|Kakitangan Econarca
+1533|Bukti
+1534|Belum ada apa-apa dalam fail.
+1535|Jawapan anda
+1536|Jumlah untuk dikembalikan (hanya untuk bayaran balik separa)
+1537|Terangkan
+1538|Bukti (sehingga 8 foto)
+1539|Hantar jawapan saya
+1540|Tawaran penjual
+1541|Kembalikan sebahagian wang
+1542|Baiki masalah menjelang tarikh tertentu
+1543|Minta keputusan
+1544|Boleh dibuat selepas penjual menjawab, atau selepas tiga hari.
+1545|Rayu keputusan
+1546|Hanya dengan fakta baharu. Kakitangan Econarca akan menyemak keseluruhan kes.
+1547|Rayuan
+1548|Tambah bukti
+1549|Tambah ke fail kes
+1550|Putuskan berdasarkan bukti dan apa yang dipersetujui. Nama pembeli dan penjual disembunyikan daripada anda.
+1551|Cara kes diputuskan, dan undang-undang yang melindungi anda
+1552|Kes ditutup
+1553|Diselesaikan antara kedua-dua pihak
+1554|Penilai berkelayakan
+1555|Cara masalah diselesaikan
+1556|Berbincang dahulu
+1557|Tulis kepada pihak lain daripada pesanan. Kebanyakan masalah selesai di situ.
+1558|Buka kes dengan bukti
+1559|Nyatakan apa yang dipersetujui, apa yang diminta kemudian dan apa yang tidak kena; tambah foto. Wang kekal dalam akaun jaminan.
+1560|Penjual mempunyai tiga hari
+1561|Bayaran balik, bayaran balik separa, pembaikan menjelang tarikh tertentu, atau pihaknya dengan bukti. Tiada jawapan bermakna bayaran balik automatik.
+1562|Penilai berkelayakan memutuskan
+1563|Jika anda masih tidak bersetuju, tiga penilai dengan rekod panjang dan bersih memutuskan: bayaran balik, bayar penjual, atau bahagi dua. Bukan melalui undian.
+1564|Rayuan kepada kakitangan
+1565|Dalam masa dua hari, dengan fakta baharu. Pesanan bernilai tinggi sentiasa dibawa kepada kakitangan Econarca.
+1566|Kes anda
+1567|Jadi penilai
+1568|Penilai ialah warganegara dengan rekod panjang dan bersih. Mereka dipilih bagi setiap kes mengikut pengalaman dalam pasaran yang sama dan mengikut sedikitnya kes yang mereka kendalikan baru-baru ini, tidak pernah melalui undian, dan tidak pernah jika mereka pernah berdagang dengan mana-mana pihak.
+1569|Warganegara sekurang-kurangnya 90 hari
+1570|Sekurang-kurangnya 10 pesanan selesai
+1571|Tiada kes yang kalah dalam setahun lepas
+1572|Anda berada dalam senarai penilai.
+1573|Keluar daripada senarai
+1574|Panduan penilai
+1575|Putuskan hanya berdasarkan apa yang dipersetujui dan bukti dalam fail.
+1576|Bukti penghantaran yang tiada merugikan penjual; bukti kecacatan yang tiada merugikan pembeli.
+1577|Pilih bahagi dua apabila kedua-dua pihak sebahagiannya betul.
+1578|Jangan sekali-kali menghubungi pihak terlibat. Laporkan sebarang konflik kepentingan dan jangan mengundi.
+1579|Saya telah membaca panduan dan akan mematuhinya.
+1580|Sertai penilai
+1581|Anda belum boleh menilai kes: lihat apa yang masih kurang.
+1582|Econarca menghubungkan pembeli dan penjual. Kontrak bagi setiap pesanan adalah antara pembeli dan penjual; Econarca bukan pihak kepadanya dan tidak bertanggungjawab ke atas barangan atau kerja. Apa yang Econarca lakukan ialah memegang wang dalam akaun jaminan dan menjalankan proses yang adil dan didokumenkan untuk memutuskan siapa yang menerimanya.
+1583|Langkah dan tarikh akhirnya
+1584|Pembeli membuka kes dengan bukti. Tawaran seperti keadaannya semasa pesanan dibayar disimpan dalam fail.
+1585|Penjual mempunyai 3 hari untuk menjawab. Tanpa jawapan, pembeli dibayar balik secara automatik.
+1586|Jika tiada persetujuan, tiga penilai berkelayakan memutuskan dalam masa 3 hari: bayaran balik, bayar penjual, atau bahagi dua.
+1587|Keputusan berkuat kuasa selepas 2 hari melainkan satu pihak merayu dengan fakta baharu; kemudian kakitangan Econarca memutuskan.
+1588|Pesanan bernilai 500 USDC atau lebih, dan kes tanpa penilai berkelayakan yang mencukupi, diputuskan oleh kakitangan Econarca.
+1589|Siapa boleh menilai
+1590|Warganegara sekurang-kurangnya 90 hari, dengan sekurang-kurangnya 10 pesanan selesai dan tiada kes yang kalah dalam setahun lepas, yang telah membaca panduan penilai. Bukan sesiapa yang pernah berdagang dengan mana-mana pihak atau berdaftar dari rangkaian yang sama. Penilai melihat kes tanpa nama pihak terlibat.
+1591|Undang-undang yang terpakai
+1592|Arahan Hak Pengguna EU 2011/83/EU: apabila anda membeli dari jarak jauh daripada perniagaan, anda biasanya mempunyai 14 hari untuk menarik diri.
+1593|Arahan Jualan Barangan EU (EU) 2019/771: barangan yang dibeli daripada perniagaan mesti mematuhi kontrak, dengan jaminan undang-undang sekurang-kurangnya dua tahun.
+1594|Akta Perkhidmatan Digital EU (EU) 2022/2065: pasaran mesti mengenal pasti penjual perniagaan (Perkara 30) dan menawarkan sistem aduan (Perkara 20) serta akses kepada penyelesaian pertikaian luar mahkamah yang diperakui bagi keputusan platform (Perkara 21).
+1595|Jualan antara dua individu persendirian biasanya tidak dilindungi oleh undang-undang pengguna; perjanjian antara mereka dan bukti yang menentukan.
+1596|Undang-undang pengguna negara juga terpakai: di Romania, pihak berkuasa pengguna ANPC dan Kanun Sivil; di setiap negara, badan pengguna dan mahkamahnya sendiri.
+1597|Platform penyelesaian pertikaian dalam talian EU ditutup pada 20 Julai 2025. Bagi pertikaian pengguna dengan penjual perniagaan, anda masih boleh menggunakan badan penyelesaian pertikaian alternatif yang diluluskan di negara anda, atau Pusat Pengguna Eropah bagi penjual di negara EU lain.
+1598|Keputusan di Econarca tidak menghapuskan hak anda untuk pergi ke mahkamah atau pihak berkuasa pengguna.
+1599|Semasa projek perintis semua wang ialah USDC ujian. Peraturan ini akan disemak oleh peguam sebelum wang sebenar diaktifkan.
+1600|Buka fail kes
+1601|Tulis kepada penjual
+1602|Ada masalah: buka kes
+1603|Apakah Econarca?
+1604|Econarca ialah pasaran dan negara warganegara: orang di {country} menawarkan perkhidmatan, kerja di sesuatu alamat, barangan, rumah dan kereta, serta menjalankan perbendaharaan, dewan bandar dan pusat penyelesaian mereka sendiri.
+1605|Bagaimana saya mencari kerja atau pelanggan di {country}?
+1606|Jadi warganegara, pilih pekerjaan dan bandar anda, dan terbitkan apa yang anda tawarkan. Pembeli mencari mengikut pasaran, pekerjaan dan bandar; halaman perniagaan dan CV anda membantu mereka memilih anda.
+1607|Bagaimana wang saya dilindungi?
+1608|Pembeli membayar ke dalam akaun jaminan. Wang sampai kepada penjual apabila pembeli mengesahkan, selepas masa pelepasan, atau selepas keputusan pusat penyelesaian.
+1609|Berapakah kosnya?
+1610|Menerbitkan adalah percuma. Komisen kecil dikenakan hanya daripada jualan yang selesai, dan cukai negara, yang ditetapkan oleh gabenornya yang dipilih, masuk ke perbendaharaannya. Semua kadar terbuka kepada umum pada halaman ketelusan.
+1611|Adakah ini wang sebenar?
+1612|Belum lagi: projek perintis berjalan dengan USDC ujian. USDC sebenar akan dihidupkan apabila Econarca mempunyai cukup warga untuk ia bermakna. Jika anda bertemu secara peribadi, anda juga boleh bersetuju membayar dalam wang tempatan di luar platform.
+1613|Siapa yang mentadbir {country} di Econarca?
+1614|Warganegaranya: setiap bulan mereka memilih seorang gabenor dan empat ahli majlis, dan mereka mengundi cara perbendaharaan dibelanjakan.
+1615|Soalan tentang Econarca di {country}
+1616|USDC sebenar: belum lagi
+1617|Hari ini setiap baki di Econarca ialah USDC ujian: ia tiada nilai dan tidak boleh dikeluarkan. Anda masih boleh menerbitkan, membeli, menjual dan menggunakan setiap perkhidmatan dengannya. Jika anda bertemu pembeli atau penjual secara peribadi, anda boleh bersetuju membayar dalam wang tempatan di luar platform; Econarca tidak mengendalikan wang itu.
+1618|USDC sebenar akan dihidupkan apabila Econarca mempunyai cukup warga untuk ia bermakna. Kemudian anda boleh menerima bayaran keluar ke dompet anda sendiri. Anda boleh menyimpan alamat USDC anda di sini sekarang, beberapa alamat jika mahu, dan membuangnya pada bila-bila masa. Econarca tidak pernah meminta kunci persendirian atau perkataan pemulihan anda.
+1619|Tambah alamat USDC
+1620|Rangkaian
+1621|Alamat
+1622|Nama (pilihan)
+1623|Contohnya: dompet telefon saya
+1624|Simpan alamat
+1625|Data undang-undang
+1626|Syarikat dan peniaga tunggal berdaftar boleh memaparkan data rasmi mereka. Ia disemak serta-merta dengan daftar awam: ANAF di Romania, VIES untuk nombor VAT EU.
+1627|Disahkan oleh
+1628|pada
+1629|Nama sah
+1630|Nombor syarikat (CUI, nombor pendaftaran)
+1631|Nombor VAT
+1632|Simpan dan semak
+1633|Syarikat disahkan
+1634|No. syarikat
+1635|VAT
+1636|tidak disemak
+1637|Membuka kes
+1638|Menambah bukti
+1639|Memulangkan wang
+1640|Menawarkan bayaran balik separa
+1641|Menawarkan untuk membaikinya
+1642|Menjawab dan tidak bersetuju
+1643|Menerima tawaran
+1644|Menolak tawaran
+1645|Meminta keputusan
+1646|Penilai dipilih
+1647|Dihantar kepada kakitangan Econarca
+1648|Penilai memutuskan
+1649|Merayu
+1650|Kakitangan memutuskan
+1651|Keputusan automatik
+1652|Kes ditutup
+1653|Kes dibuka
+1654|Pembeli dan penjual berbincang
+1655|Penilai memutuskan
+1656|Masa untuk merayu
+1657|Ditutup
+1658|Pulangkan semua wang
+1659|Saya tidak bersetuju: ini pihak saya
+1660|Kakitangan Econarca memutuskan
+1661|Kes ini sudah ditutup.
+1662|Hanya pembeli dan penjual boleh menambah pada fail kes.
+1663|Hanya penjual boleh menjawab kes ini.
+1664|Kes ini sudah berada pada penilai.
+1665|Tawarkan sebahagian harga: lebih daripada tiada dan kurang daripada keseluruhan.
+1666|Nyatakan apa yang akan anda baiki dan bila.
+1667|Terangkan pihak anda dalam satu atau dua ayat.
+1668|Hanya pembeli boleh menjawab tawaran penjual.
+1669|Tiada tawaran yang menunggu jawapan.
+1670|Baca panduan penilai dan tandakan kotak dahulu.
+1671|Hanya pembeli dan penjual boleh meminta keputusan.
+1672|Penjual mempunyai tiga hari untuk menjawab sebelum keputusan boleh diminta.
+1673|Pilih salah satu keputusan.
+1674|Berikan sebab anda dalam satu atau dua ayat.
+1675|Kes ini tidak menunggu penilai.
+1676|Anda bukan penilai kes ini, atau anda sudah mengundi.
+1677|Hanya pembeli dan penjual boleh merayu.
+1678|Tiada keputusan untuk dirayu.
+1679|Rayuan memerlukan fakta baharu: terangkan dalam beberapa ayat.
+1680|Tiada syarikat dengan CUI ini dalam daftar ANAF.
+1681|Pembayar cukai tidak aktif dalam daftar ANAF.
+1682|Daftar VAT negara ini tidak menjawab sekarang. Cuba lagi kemudian.
+1683|Daftar tidak dapat dihubungi. Cuba lagi kemudian.
+1684|Belum ada daftar awam percuma disambungkan untuk negara ini. Nombor dipaparkan seperti yang anda masukkan.
+1685|Sediakan halaman perniagaan anda dahulu.
+1686|Masukkan nombor syarikat atau nombor VAT.
+1687|Pilih rangkaian bagi alamat itu.
+1688|Ini tidak kelihatan seperti alamat pada rangkaian itu. Salin semula daripada aplikasi dompet anda.
+1689|Sepuluh alamat sahaja. Buang satu dahulu.
+1690|Alamat ini sudah ada dalam senarai anda.
+1691|Alamat ini tiada dalam senarai anda.
+1692|Disiarkan di dataran bandar.
+1693|Dikongsi dalam kumpulan.
+1694|Tidak dihantar
+1695|Tidak seperti diterangkan
+1696|Kerja tidak siap
+1697|Kualiti rendah
+1698|Sesuatu yang lain
+1699|Bahagi wang separuh-separuh
+1700|Apa yang ditawarkan penjual, seperti keadaannya semasa kes dibuka (penyenaraian mungkin berubah kemudian).
+1701|Tujuh pasaran: kerja dalam talian, kerja di alamat anda, kedai, barang terpakai, makanan tempatan, rumah dan kereta.
+1702|Penilai
+1703|Pertikaian antara pembeli dan penjual diselesaikan dahulu dengan berbincang, kemudian oleh tiga penilai berkelayakan dengan rekod panjang dan bersih. Bukan melalui undian.
+1704|Jika ada masalah, buka kes. Penjual boleh membayar balik kepada anda, atau tiga penilai berkelayakan memutuskan.
+1705|Tiga penilai berkelayakan dengan rekod panjang dan bersih bagi setiap kes. Bukan melalui undian, bukan pengendali, bukan gabenor.
+1706|Bayaran yang dipertikaikan kekal dalam akaun jaminan sehingga kes diputuskan. Penilai belum dibayar.
+1707|Penilai berkelayakan menyelesaikan pertikaian antara pembeli dan penjual, berdasarkan bukti.
+1708|Lupa kata laluan?
+1709|Sila semak e-mel anda.
+1710|Jika ada akaun yang menggunakan alamat ini, kami telah menghantar pautan untuk memilih kata laluan baharu. Pautan sah selama satu jam.
+1711|Jika masih belum sampai dalam beberapa minit, semak folder spam anda.
+1712|Masukkan e-mel akaun anda. Kami akan menghantar pautan untuk memilih kata laluan baharu.
+1713|Hantar pautan
+1714|Pilih kata laluan baharu
+1715|Pautan ini telah tamat tempoh atau sudah digunakan. Minta pautan baharu.
+1716|Hantar pautan baharu
+1717|Peranti lain yang log masuk ke akaun ini akan dilog keluar.
+1718|Simpan kata laluan baharu
+1719|Kod pengesah
+1720|Kod 6 digit daripada aplikasi pengesah anda
+1721|Lima kod yang salah akan mengunci langkah ini selama 15 minit. Telefon hilang? Tulis kepada support@econarca.com.
+1722|Hubungi kami dan laporan pepijat
+1723|Terima kasih. Mesej anda telah kami terima.
+1724|Nombor
+1725|Kami membaca setiap laporan. Jika perlukan butiran lanjut, kami akan membalas ke e-mel anda; semak juga folder spam.
+1726|Jumpa sesuatu yang tidak berfungsi, atau kelihatan salah? Beritahu kami apa yang anda lakukan dan apa yang berlaku. Tangkapan skrin sangat membantu.
+1727|Tentang apa?
+1728|Ada yang tidak berfungsi (pepijat)
+1729|Soalan
+1730|Idea
+1731|E-mel anda
+1732|Halaman tempat ia berlaku (pilihan)
+1733|Apa yang berlaku?
+1734|Tangkapan skrin atau foto (sehingga 4)
+1735|Hanya pasukan kami yang boleh melihatnya. Sorokkan kata laluan dan butiran peribadi sebelum menghantar.
+1736|disahkan
+1737|Sahkan e-mel anda: kami telah menghantar pautan ke
+1738|Jika belum sampai, semak folder spam.
+1739|Hantar semula
+1740|Kod pengesah (pilihan)
+1741|Hidup
+1742|Selepas kata laluan, log masuk akan meminta kod 6 digit daripada aplikasi pengesah anda.
+1743|Matikan pengesah
+1744|Kod 6 digit semasa
+1745|Matikan
+1746|Langkah kedua memastikan akaun anda selamat walaupun ada yang tahu kata laluan anda. Tambahkan kunci ini ke aplikasi pengesah (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), kemudian sahkan dengan kod.
+1747|Kunci
+1748|Buka dalam aplikasi pengesah pada telefon ini
+1749|Kod 6 digit yang dipaparkan oleh aplikasi
+1750|Simpan salinan kunci di tempat yang selamat. Jika telefon hilang, tulis kepada support@econarca.com dan kami akan menetapkannya semula selepas memastikan ia anda.
+1751|Hidupkan
+1752|Laporkan pepijat
+1753|Kami telah menghantar tiga e-mel dalam jam ini. Tunggu sebentar, dan semak folder spam.
+1754|Sahkan e-mel anda dahulu. Kami telah menghantar pautan; jika belum sampai, semak folder spam atau hantar semula daripada profil anda.
+1755|Terlalu banyak percubaan. Tunggu sejam dan cuba lagi.
+1756|Pengesah sudah dihidupkan.
+1757|Pengesah sudah dimatikan.
+1758|Terangkan apa yang berlaku dalam beberapa patah perkataan.
+1759|Anda telah menghantar banyak laporan hari ini. Terima kasih; kami akan membacanya sebelum laporan lain diterima.
+1760|Log masuk semula: langkah kod telah tamat tempoh selepas 10 minit.
+1761|E-mel anda telah disahkan. Terima kasih.
+1762|Kami telah menghantar semula e-mel itu. Jika belum sampai dalam beberapa minit, semak folder spam.
+1763|Kata laluan baharu anda telah disimpan. Log masuk dengannya.
+1764|Pengesah dihidupkan. Mulai sekarang, log masuk akan meminta kod.
+1765|Pengesah dimatikan.
+1766|Tulis kepada Econarca, atau laporkan pepijat dengan tangkapan skrin.
+1767|Kami telah menghantar e-mel untuk mengesahkan alamat anda. Jika belum sampai dalam beberapa minit, semak folder spam.
+1768|Sahkan e-mel anda untuk Econarca
+1769|Tetapkan semula kata laluan Econarca anda
+1770|Tulis kepada kami, atau laporkan pepijat dengan tangkapan skrin supaya kami dapat membetulkannya.
+1771|Helo {name},
+1772|Sahkan alamat e-mel anda untuk Econarca dengan membuka pautan ini:
+1773|Pautan sah selama 48 jam. Jika anda tidak mencipta akaun, abaikan e-mel ini.
+1774|Seseorang telah meminta untuk menetapkan semula kata laluan akaun Econarca anda. Untuk memilih kata laluan baharu, buka pautan ini:
+1775|Pautan sah selama satu jam dan hanya boleh digunakan sekali. Jika bukan anda, abaikan e-mel ini; kata laluan anda kekal sama.
+1776|{country} di Econarca: perkhidmatan, kerja di lokasi, kedai, barang terpakai dan makanan tempatan yang ditawarkan warganya.
+1777|{country} di Econarca: sebuah bandar yang anda bina dengan bekerja.
+1778|{country}: apa yang disiarkan warganegara dan perniagaan di Econarca.
+1779|{country}: perkhidmatan, kerja dan barangan yang ditawarkan di Econarca.
+1780|{city}, {country}: warganegara, perniagaan dan senarai iklan di Econarca.
+1781|{country}: wang awam di Econarca, dari mana datangnya, bagaimana warganegara memutuskan membelanjakannya dan ke mana perginya.
+1782|Cara Econarca menyelesaikan masalah antara pembeli dan penjual, serta undang-undang yang melindungi kedua-duanya.
+1784|pasaran dalam talian, perkhidmatan, kerja bebas, kerja tempatan, jual beli, barang terpakai, makanan tempatan, kedai, permainan ekonomi, warganegara, pilihan raya
+1785|{country}: perkhidmatan, kerja dan barangan
+1786|Halaman perniagaan anda sudah siap. Tambah apa yang anda tawarkan: setiap penyenaraian muncul di sini dan boleh ditemui di Google.
+1787|Halaman perniagaan anda kini sebuah syarikat. Jemput orang yang anda bekerja bersama.
+1788|Syarikat ditutup. Halaman perniagaan anda kekal.
+1789|Tunjukkan juga di pasaran, bukan hanya di halaman perniagaan saya
+1790|Dalam kedua-dua keadaan, ia ada di halaman perniagaan anda dan boleh ditemui di Google.
+1791|Ia diterbitkan di halaman perniagaan anda
+1792|Pasukan
+1793|Belum ada apa-apa yang ditawarkan. Tambah produk atau perkhidmatan pertama anda: ia muncul di sini dan boleh ditemui di Google.
+1794|Bekerja dengan orang lain di bawah nama ini? Jadikan halaman ini sebuah syarikat dan jemput mereka. Setiap orang tetap dibayar untuk penyenaraian mereka sendiri.
+1795|Jadikan syarikat
+1796|Syarikat ialah halaman perniagaan anda dengan sebuah pasukan. Anda tidak perlukannya untuk menjual: halaman perniagaan anda sudah memadai. Jadikan ia syarikat apabila anda bekerja dengan orang lain di bawah satu nama.
+1797|Halaman perniagaannya dibuat bersama.
+1798|Halaman anda untuk apa yang anda jual atau tawarkan, boleh ditemui di Google. Tambah pasukan untuk menjadikannya syarikat.
+1799|hanya di halaman perniagaan anda
+1800|Sekat
+1801|Nyahsekat
+1802|Warga yang disekat
+1803|Mesej dipadam
+1804|Anda telah menyekat warga ini. Mereka tidak boleh menulis kepada anda.
+1805|Tiada sesiapa yang disekat.
+1806|Disekat. Mereka tidak lagi boleh menulis kepada anda.
+1807|Sekatan dibuang.
+1808|Hanya penghantar boleh mengubah mesej.
+1809|Mesej ini telah dipadam.
+1810|{name} dipilih sebagai gabenor.
+1811|Pilihan raya ditutup tanpa undi. Jawatan kekal seperti dahulu.
+1812|Tiada calon majlis yang mendapat undi. Majlis kekal seperti dahulu.
+1813|Dipilih ke majlis: {names}.
+1814|{name} bertanding untuk jawatan gabenor.
+1815|{name} bertanding untuk majlis.
+1816|{name} menerima cadangan dan bertanding untuk jawatan gabenor.
+1817|Duti import ditetapkan {duty}% bagi barangan yang dibeli dari negara lain. Pesanan baharu sahaja.
+1818|Cukai ditetapkan {services}% bagi perkhidmatan dan {goods}% bagi barangan. Pesanan baharu sahaja.
+1819|Pengendali menetapkan cukai {services}% bagi perkhidmatan dan {goods}% bagi barangan. Pesanan baharu sahaja.
+1820|{name} dipilih sebagai datuk bandar {city}.
+1821|{name} bertanding untuk jawatan datuk bandar {city}.
+1822|Kes {case} ditutup: wang dipulangkan kepada pembeli.
+1823|Kes {case} ditutup: penjual dibayar.
+1824|Kes {case} ditutup: wang dibahagi antara pembeli dan penjual.
+1825|{name} dipilih sebagai gabenor (kerajaan demo).
+1826|{name} meninggalkan majlis.
+1827|Cadangan baharu dalam pusingan bajet {round}: "{title}", {amount} USDC kepada {name}.
+1828|Pusingan bajet {round}: agihan {amount} USDC ditetapkan secara automatik mengikut sokongan. Rakyat mengundi selama {days} hari.
+1829|Pusingan bajet {round}: agihan {amount} USDC ditetapkan oleh gabenor dan majlis. Rakyat mengundi selama {days} hari.
+1830|Pusingan bajet {round} ditutup tanpa keputusan: tiada cadangan yang disokong. Pusingan baharu dibuka.
+1831|Pusingan bajet {round}: {count} cadangan diteruskan. Gabenor dan majlis menetapkan jumlah dalam had {amount} USDC.
+1832|Pusingan bajet {round} luput: kurang daripada {min} rakyat mengundi. Wang kekal dalam perbendaharaan.
+1833|Pusingan bajet {round} ditolak: {pct}% setuju. Wang kekal dalam perbendaharaan.
+1834|Pusingan bajet {round} lulus dengan {pct}% setuju: {amount} USDC dibayar daripada perbendaharaan.
+1835|Seluruh ekonomi
+1836|Harga mengikut masa
+1837|Indeks harga: harga purata setiap pasaran berbanding minggu dagangan pertamanya (= 100), 12 minggu terakhir.
+1838|Belum cukup dagangan untuk menunjukkan harga mengikut masa.
+1839|Halaman ini tidak wujud
+1840|Alamat mungkin tersalah taip, atau pemilik telah membuang halaman ini.
+1841|Ada masalah di pihak kami
+1842|Tiada apa yang hilang dan tiada wang dipindahkan. Kembali dan cuba sekali lagi; jika anda menghantar foto, cuba yang lebih kecil.
+1843|Fail terlalu besar
+1844|Foto boleh sehingga 20 MB. Pilih yang lebih kecil dan cuba lagi.
+1845|Borang telah tamat tempoh
+1846|Kembali, muat semula halaman dan hantar lagi. Tiada apa yang berubah.
+1847|Ini tidak boleh dilakukan
+1848|Kembali dan cuba lagi.
+1849|Kembali
+1850|Jika berterusan, tulis kepada {email} dan nyatakan apa yang anda lakukan. Kod {code}.
+1851|Penyemak diganti
+1852|Keuntungan dikira negara demi negara: apa yang diperoleh di negara anda hanya dibahagi antara warganya, dan bagi anda hanya warga yang anda jemput di negara sendiri dikira.
+1853|mencadangkan anda untuk majlis.
+1854|Nombor warga atau nama penuh
+1855|Tiada warga negara ini dengan nama atau nombor itu.
+1985|Terlalu banyak permintaan
+1986|Tunggu seminit dan cuba lagi.
+1856|Kertas putih
+1857|Soalan dan jawapan
+1858|Cara menggunakan Econarca
+1859|Komisen platform mengikut pasaran
+1860|Kemas kini terakhir
+1861|Soalan yang orang tanya tentang Econarca: keselamatan, yuran, bonus bulanan, pilihan raya, pertikaian, penyulitan dan USDC sebenar.
+1862|Langkah demi langkah: jadi warganegara, menjual, membeli dengan selamat, buka halaman perniagaan, selesaikan masalah, mengundi, gunakan perbendaharaan, jemput orang dan lindungi akaun anda.
+1863|Apa itu Econarca, masalah yang diselesaikannya, cara ekonomi, perkongsian keuntungan dan kerajaannya berfungsi, keselamatannya dan rancangan untuk USDC sebenar.
+1864|Apa itu Econarca
+1865|Econarca ialah pasaran dan negara warga di setiap negara di dunia.
+1866|Orang ramai menawarkan perkhidmatan, kerja di alamat, barangan kedai, barang terpakai, makanan tempatan, rumah dan kenderaan, dan pembeli membayar melalui akaun eskrow.
+1867|Setiap negara di Econarca ditadbir oleh warganya sendiri: setiap bulan mereka memilih gabenor dan majlis, mengundi cara perbendaharaan dibelanjakan dan menyelesaikan pertikaian melalui penilai yang layak.
+1868|Ia dibina dan dikendalikan oleh Qubitpage. Semasa perintis setiap baki ialah USDC ujian: belum ada yang berbayar atau memberi wang sebenar.
+1869|Masalah yang dihadapi orang hari ini
+1870|Sukar mencari kerja yang jujur dan pelanggan yang jujur. Tukang tempatan, petani dan kedai kecil bergantung pada platform besar yang mengenakan yuran tinggi, menyembunyikan peraturan dan boleh menutup akaun tanpa penjelasan.
+1871|Pembeli dan penjual yang tidak saling mengenali tiada cara selamat untuk membayar: satu pihak sentiasa menanggung risiko menghantar wang atau barang dahulu.
+1872|Bayaran rentas sempadan perlahan dan mahal, dan ramai orang tiada akaun bank atau kad yang berfungsi di luar negara.
+1873|Ulasan palsu, akaun palsu dan pertikaian yang tidak jelas membuatkan perdagangan dalam talian terasa tidak selamat.
+1874|Warga jarang melihat cara wang awam dikutip dan dibelanjakan, dan mereka hanya sedikit bersuara mengenainya.
+1875|Apa yang diselesaikan oleh Econarca
+1876|Eskrow untuk setiap pesanan: wang pembeli menunggu dalam akaun neutral dan sampai kepada penjual hanya apabila pembeli mengesahkan, apabila masa pelepasan tamat atau selepas keputusan pertikaian.
+1877|Yuran rendah dan terbuka: komisen kecil diambil hanya daripada jualan yang selesai, dan kadar setiap pasaran ditunjukkan sebelum anda membeli atau menjual.
+1878|Satu mata wang untuk semua: harga dan bayaran dalam USDC, dolar digital, supaya tukang bina di Romania dan pelanggan di Brazil boleh berdagang tanpa pengurup wang.
+1879|Pertikaian yang adil: mula-mula kedua-dua pihak berbincang; kemudian penilai dengan rekod panjang dan bersih membuat keputusan; kes bernilai tinggi dan rayuan pergi kepada kakitangan. Tidak sekali-kali melalui cabutan undi.
+1880|Wang awam yang telus: cukai jualan kecil setiap negara masuk ke perbendaharaannya sendiri, dan warga memutuskan cara ia dibelanjakan dalam pusingan bajet terbuka yang boleh diikuti sesiapa dalam lejar.
+1881|Sebahagian keuntungan untuk orang yang membinanya: 49% keuntungan platform dikongsi setiap bulan dengan warga yang membawa perdagangan sebenar, negara demi negara.
+1882|Cara ekonomi berfungsi
+1883|Setiap bayaran ditulis dua kali dalam lejar catatan bergu, jadi jumlah semua akaun sentiasa seimbang. Sesiapa boleh menyemaknya di halaman Ketelusan.
+1884|Apabila pesanan selesai, penjual menerima harga tolak komisen platform dan cukai negara.
+1885|Komisen platform membayar pelayan, pembangunan dan sokongan. Baki selepas kos ialah keuntungan.
+1886|Akaun disimpan negara demi negara. 49% keuntungan setiap negara dikongsi hanya antara warga negara itu; pengendali menyimpan 51%.
+1887|Bahagian anda bergantung pada komisen daripada warga yang anda perkenalkan di negara anda sendiri (24 bulan pertama mereka) serta 70% komisen daripada jualan anda sendiri, didarab dengan kesetiaan, yang meningkat dari 1.0 ke 2.0 dalam tempoh 24 bulan.
+1888|Tiada sesiapa mengambil lebih daripada 5% dana negara apabila penyumbang ramai; apa yang tidak dapat diambil oleh warga yang mencapai had pergi kepada yang lain. Pendaftaran semata-mata tidak memberi apa-apa.
+1889|Cara negara mentadbir dirinya
+1890|Setiap bulan warga memilih gabenor dan majlis empat orang. Sesiapa boleh bertanding, dan sesiapa boleh mencadangkan warga lain, yang muncul dalam senarai hanya selepas menerima.
+1891|Undi dikira satu bagi setiap orang: akaun yang didaftarkan dari rangkaian yang sama dikira bersama sekali.
+1892|Gabenor menetapkan cukai negara dalam had tetap: perkhidmatan 1 hingga 5%, barangan 0.5 hingga 2%, duti import 0 hingga 5%. Perubahan hanya terpakai pada pesanan baharu dan diterbitkan dalam warta.
+1893|Perbendaharaan dibelanjakan dalam pusingan bajet: warga mencadangkan kegunaan, lima yang paling disokong diteruskan, gabenor dan majlis menetapkan jumlah, dan semua warga mengundi keseluruhan agihan.
+1894|Undi perbendaharaan diberi wajaran mengikut reputasi, dari 1.0 hingga 3.0, jadi akaun palsu tidak bernilai, dan tiada sesiapa boleh mengundi untuk manfaat sendiri.
+1895|Keselamatan dan teknologi
+1896|Econarca berjalan pada pelayan khususnya sendiri, dengan Python (FastAPI) dan pangkalan data PostgreSQL di belakang pelayan web Caddy.
+1897|Semua sambungan menggunakan TLS 1.3 dengan pertukaran kunci pasca-kuantum hibrid (X25519 dengan ML-KEM-768), jadi trafik yang dirakam kekal dilindungi walaupun daripada komputer kuantum masa depan.
+1898|Pelayan hanya boleh dicapai dengan kunci Ed25519 melalui SSH yang menawarkan pertukaran kunci pasca-kuantum dahulu; kata laluan tidak boleh digunakan untuk log masuk.
+1899|Kata laluan disimpan dengan scrypt pada kos tinggi dan tidak sekali-kali dalam bentuk yang boleh dibaca. Log masuk dikunci selepas cubaan salah berulang, dan langkah kedua dengan aplikasi pengesah boleh dihidupkan; pentadbir menggunakannya.
+1900|Setiap borang dilindungi daripada pemalsuan, foto yang dimuat naik dikodkan semula, dan pengepala keselamatan yang ketat menghalang laman daripada dibingkaikan atau memuatkan skrip asing.
+1901|Kadar yuran awam, semakan lejar dan statistik terbuka kepada semua.
+1902|USDC sebenar: rancangannya
+1903|USDC sebenar akan dihidupkan apabila Econarca mempunyai cukup warga untuk ia bermakna. Sehingga itu semuanya wang ujian.
+1904|Kemudian setiap warga akan mempunyai dompet peribadi di Econarca. Anda menambah nilainya dengan menghantar USDC dari dompet anda sendiri atau bursa, pada salah satu rangkaian yang disokong.
+1905|Anda membelanjakannya di Econarca seperti hari ini: harga masuk ke eskrow dan sampai kepada penjual apabila pesanan selesai.
+1906|Anda boleh mengeluarkan pada bila-bila masa ke alamat USDC yang anda simpan dalam dompet. Dari situ anda boleh menyimpannya, menghantarnya kepada sesiapa atau menukarnya kepada wang tempatan di bursa atau dengan kad yang menerima USDC, di mana dibenarkan.
+1907|Eskrow besar akan disimpan dalam akaun dua-daripada-tiga di rantaian blok, semakan identiti akan mengikut undang-undang setiap negara, dan Econarca tidak akan sekali-kali meminta kunci peribadi atau perkataan pemulihan anda.
+1908|Adakah Econarca selamat?
+1909|Bayaran menunggu dalam eskrow sehingga pesanan selesai, setiap baki disemak oleh lejar catatan bergu, sambungan menggunakan penyulitan pasca-kuantum dan pertikaian diputuskan oleh penilai yang layak atau kakitangan. Semasa perintis hanya USDC ujian digunakan, jadi tiada wang sebenar berisiko.
+1910|Adakah Econarca percuma?
+1911|Menyertai, menerbitkan dan melayari adalah percuma. Komisen kecil diambil hanya daripada jualan yang selesai; kadar setiap pasaran terbuka.
+1912|Apa itu USDC?
+1913|USDC ialah dolar digital: satu USDC sepatutnya bernilai satu dolar AS. Econarca menggunakannya supaya orang di negara berbeza boleh berdagang dalam satu mata wang. Dalam perintis semua USDC ialah wang ujian.
+1914|Bagaimana saya memperoleh wang di Econarca?
+1915|Jual perkhidmatan, kerja, barangan atau barang yang anda tidak perlukan lagi; bekerja untuk syarikat di Econarca; menangi geran perbendaharaan; dan terima bonus sumbangan bulanan apabila anda membawa perdagangan sebenar ke negara anda.
+1916|Bagaimana bonus bulanan berfungsi?
+1917|Setiap bulan 49% keuntungan platform di negara anda dikongsi antara warganya mengikut sumbangan: komisen daripada jualan anda sendiri dikira pada 70%, dan komisen daripada warga yang anda perkenalkan di negara anda dikira sepenuhnya untuk 24 bulan pertama mereka. Kesetiaan menaikkan bahagian anda sehingga dua kali ganda dalam dua tahun.
+1918|Mengapa keuntungan dikongsi negara demi negara?
+1919|Supaya apa yang diperoleh di sesebuah negara kekal dengan orang yang menciptanya. Negara dengan ramai ahli tidak boleh mengambil bahagian negara yang lebih kecil.
+1920|Apakah yuran yang akan saya bayar?
+1921|Pembeli membayar harga yang disenaraikan. Penjual menerimanya tolak komisen platform pasaran dan cukai negara. Kedua-dua jumlah ditunjukkan pada setiap iklan sebelum anda membeli.
+1922|Bagaimana wang saya dilindungi apabila saya membeli?
+1923|Bayaran anda menunggu dalam eskrow. Penjual mendapatnya apabila anda mengesahkan penghantaran, apabila masa pelepasan tamat tanpa aduan, atau selepas keputusan pertikaian.
+1924|Apa berlaku jika sesuatu tidak kena dengan pesanan?
+1925|Buka kes daripada pesanan anda. Penjual ada tiga hari untuk menjawab; jika anda tidak bersetuju, tiga penilai yang layak membuat keputusan; anda boleh merayu kepada kakitangan dengan fakta baharu.
+1926|Siapa yang mentadbir negara saya di Econarca?
+1927|Warganya. Setiap bulan mereka memilih gabenor dan majlis empat orang, yang menetapkan cukai dalam had tetap dan memutuskan jumlah perbendaharaan yang kemudian diundi oleh semua warga.
+1928|Bolehkah saya mencadangkan orang lain sebagai gabenor atau untuk majlis?
+1929|Boleh. Di Perhimpunan, cadangkan warga lain dengan nombor pasport atau nama penuh mereka. Mereka muncul dalam senarai hanya selepas menerima.
+1930|Bolehkah akaun palsu memenangi pilihan raya atau undian?
+1931|Tidak. Undi dikira satu bagi setiap orang, akaun dari rangkaian yang sama dikira bersama sekali, dan undian perbendaharaan memerlukan akaun berusia sekurang-kurangnya 14 hari dengan reputasi sebenar.
+1932|Bagaimana saya log masuk dengan lebih selamat?
+1933|Hidupkan langkah kedua dalam akaun anda: selepas kata laluan anda memasukkan kod daripada aplikasi pengesah.
+1934|Adakah Econarca menggunakan penyulitan pasca-kuantum?
+1935|Ya. Laman web merundingkan pertukaran kunci hibrid X25519 dengan ML-KEM-768, dan SSH pelayan menawarkan pertukaran kunci pasca-kuantum dahulu.
+1936|Teknologi apa yang menjalankan Econarca?
+1937|Python dengan FastAPI, pangkalan data PostgreSQL dengan lejar catatan bergu dan pelayan web Caddy pada pelayan Ubuntu Linux.
+1938|Bolehkah saya menggunakan Econarca dalam bahasa saya?
+1939|Boleh. Econarca tersedia dalam 77 bahasa dan dibuka dalam bahasa negara anda; anda boleh menukarnya di bahagian bawah setiap halaman.
+1940|Bolehkah saya berdagang dengan orang di negara lain?
+1941|Boleh. Perkhidmatan boleh dibeli dari mana-mana. Barangan dari negara lain mungkin dikenakan duti import yang ditetapkan oleh negara pembeli, yang ditunjukkan sebelum anda membayar.
+1942|Bagaimana USDC sebenar akan berfungsi?
+1943|USDC sebenar akan dihidupkan apabila Econarca mempunyai cukup warga untuk ia bermakna. anda akan menambah nilai dompet Econarca anda dari dompet USDC anda sendiri atau bursa, membayar melalui eskrow seperti hari ini dan mengeluarkan ke alamat yang disimpan bila-bila masa anda mahu.
+1944|Bagaimana saya boleh membelanjakan USDC sebenar di luar Econarca?
+1945|Keluarkan ke dompet anda sendiri, kemudian hantar kepada sesiapa, simpan atau tukar kepada wang tempatan di bursa atau dengan kad yang menerima USDC, di mana undang-undang membenarkan.
+1946|Adakah Econarca akan pernah meminta kunci peribadi saya?
+1947|Tidak sekali-kali. Econarca tidak pernah meminta kunci peribadi atau perkataan pemulihan anda.
+1948|Siapa di sebalik Econarca?
+1949|Econarca dibina dan dikendalikan oleh Qubitpage. Hubungi: support@econarca.com.
+70|Jadi warganegara
+1950|Tekan Jadi warganegara.
+1951|Masukkan nama, e-mel dan kata laluan, dan pilih negara serta bandar, pekan atau kampung anda.
+1952|Tuntut USDC ujian percuma anda dalam Dompet.
+1953|Jual perkhidmatan atau produk
+1954|Buka Jual.
+1955|Pilih pasaran, tulis tajuk dan penerangan yang jelas, tambah foto dan tetapkan harga anda.
+1956|Terbitkan. Iklan anda muncul dalam pasaran negara anda dan pada halaman perniagaan anda.
+1957|Beli dengan selamat
+1958|Cari apa yang anda perlukan di Pasaran atau Direktori perniagaan.
+1959|Baca yuran yang ditunjukkan pada iklan dan tekan Beli.
+1960|Wang anda menunggu dalam eskrow. Sahkan apabila anda menerima apa yang anda bayar.
+1961|Buka halaman perniagaan
+1962|Buka Halaman perniagaan saya dan tambah pertukangan, bandar, perkhidmatan dan foto anda.
+1963|Tambah nombor pendaftaran syarikat anda supaya ia disemak dan ditunjukkan sebagai syarikat yang disahkan.
+1964|Jemput pasukan anda untuk menjadikannya syarikat.
+1965|Selesaikan masalah
+1966|Buka pesanan dan pilih Buka kes.
+1967|Nyatakan apa yang dipersetujui dan apa yang tidak kena, dan tambah foto.
+1968|Tunggu jawapan penjual; jika anda tidak bersetuju, minta keputusan.
+1969|Mengundi dan bertanding
+1970|Buka Perhimpunan negara anda.
+1971|Undi seorang gabenor dan seorang ahli majlis; anda boleh menukar undian sehingga pilihan raya ditutup.
+1972|Bertanding sebagai calon, atau cadangkan warga lain dengan nombor pasport atau nama.
+1973|Sertai perbendaharaan
+1974|Buka Perbendaharaan.
+1975|Cadangkan kegunaan: geran untuk perniagaan, kerja awam, latihan atau hadiah, dengan penerima dan jumlahnya.
+1976|Sokong cadangan yang anda suka dan undi agihan akhir.
+1977|Jemput orang dan peroleh bonus
+1978|Buka Jemput dan salin pautan anda.
+1979|Kongsikan dengan orang di negara anda yang menjual barang sebenar.
+1980|Setiap bulan anda menerima bahagian anda daripada dana 49% negara anda, ditunjukkan dalam Dompet.
+1981|Lindungi akaun anda
+1982|Buka tetapan akaun anda.
+1983|Hidupkan langkah kedua dan imbas kod dengan aplikasi pengesah.
+1984|Sejak itu, log masuk meminta kod enam digit selepas kata laluan anda.
+1987|Templat menambah medan anda sendiri pada borang iklan, contohnya spesifikasi telefon atau butiran kereta. CSVnya mempunyai satu lajur bagi setiap medan, jadi anda boleh mengisi banyak produk dalam hamparan dan mengimportnya.
+1988|Akaun
+1989|Tambah USDC sebenar
+1990|Jumlah ditambah
+1991|AliExpress dan Alibaba: eksport senarai produk dari pusat penjual.
+1992|Semua transaksi USDC sebenar di Econarca
+1993|Tunjukkan produk baharu juga dalam suapan utama (dalam had harian anda)
+1994|Amazon: Inventori, Laporan inventori, laporan Semua penyenaraian atau fail inventori.
+1995|Amaun
+1996|Apa-apa keadaan
+1997|Mana-mana hamparan dengan lajur tajuk dan lajur harga.
+1998|Guna
+1999|Kembali
+2000|Rantaian blok
+2001|Kedai CarphaCom: Produk, Eksport ke CSV, kemudian muat naik di sini.
+2002|Ubah mengikut peratus, contohnya 10 atau -15
+2003|Tukar kategori utama
+2004|Ubah harga sebanyak %
+2005|Semak lajur
+2006|Pilih
+2007|Pilih berapa banyak yang ingin ditambah. Anda mengisi borang satu demi satu pada halaman yang sama: foto, tajuk, keterangan, harga dan tempat dipaparkan. Simpan, dan yang seterusnya dibuka dengan pasaran, kategori dan lokasi yang sama.
+2008|Pilih kemudian
+2009|Pilih tindakan
+2010|Kod
+2011|Warna / saiz
+2012|Warna (dipisah dengan koma)
+2013|Keadaan
+2014|Cipta beberapa
+2015|Cipta beberapa iklan
+2016|Padam templat ini?
+2017|Padam {n} iklan secara kekal?
+2018|Butiran
+2019|Muat turun CSVnya
+2020|Muat turun contoh CSV
+2021|Import terdahulu
+2022|Alamat Econarca
+2023|Econarca telah memadankan lajur anda dengan medannya. Tukar yang salah; hanya tajuk dan harga yang wajib.
+2024|Edit satu demi satu
+2025|Edit templat
+2026|Setiap pindahan USDC sebenar antara Econarca dan rantaian blok, dengan pautan untuk menyemaknya di penjelajah awam.
+2027|Contoh untuk templat
+2028|Eksport ke CSV
+2029|Medan, satu setiap baris
+2030|Fail
+2031|Fail (CSV, TSV, Excel .xlsx, JSON atau XML, sehingga 5000 produk)
+2032|Selesai
+2033|Daripada
+2034|Suapan produk Google Merchant (XML) juga boleh.
+2035|Sudah ada dalam hamparan?
+2036|Harga tertinggi
+2037|Berapa iklan
+2038|Saya guna secara lalai
+2039|Import daripada fail
+2040|Import iklan
+2041|Import iklan daripada fail
+2042|Import {n} produk
+2043|Mengimport fail yang sama sekali lagi mengemas kini harga, stok dan teks produk berkod sama tanpa membuat salinan.
+2044|Templat iklan
+2045|Muat lagi
+2046|Kategori utama untuk produk ini (untuk carian dan suapan utama)
+2047|Suapan utama hari ini: {n} daripada {max} digunakan. Iklan melebihi had kekal di kedai anda dan dalam carian.
+2048|Alamat USDC saya
+2049|Pindahan rantaian blok saya
+2050|Kategori kedai saya
+2051|Nama
+2052|Baharu
+2053|Kategori baharu
+2054|Harga baharu dalam USDC
+2055|Templat baharu
+2056|Belum ada pindahan.
+2057|Tiada yang sepadan. Cuba perkataan lain atau kategori lain.
+2058|Terlama
+2059|Hanya USDC pada rangkaian ini. Syiling atau rangkaian lain akan hilang. Pindahan rantaian blok tidak boleh dibatalkan.
+2060|Hanya di kedai saya
+2061|Hanya milik saya
+2062|Aktif
+2063|Halaman
+2064|Didepositkan
+2065|Telefon
+2066|Gambar
+2067|Gambar daripada fail dimuat turun di latar belakang; ia akan muncul pada iklan dalam beberapa minit.
+2068|PrestaShop dan OpenCart: eksport katalog ke CSV.
+2069|Pratonton
+2070|Sebelumnya
+2071|Harga dalam fail adalah dalam {c}. Berapa USDC bagi 1 {c}?
+2072|Butiran produk: kod, stok, keadaan, warna, saiz
+2073|Produk sentiasa dipaparkan di kedai anda dan dalam carian. Kategori daripada fail menjadi kategori kedai anda.
+2074|Masukkan ke kategori kedai
+2075|Edit pantas
+2076|Baca fail
+2077|USDC sebenar
+2078|USDC sebenar belum dihidupkan. Buat masa ini semua di Econarca ialah USDC ujian; halaman ini akan terisi apabila USDC sebenar bermula.
+2079|Peraturan pusat penyelesaian
+2080|Baris
+2081|Baris
+2082|Baris yang dilangkau
+2083|Baris yang akan dilangkau
+2084|Simpan dan selesai
+2085|Simpan dan seterusnya
+2086|Simpan dahulu salah satu alamat USDC anda di bawah.
+2087|Simpan templat
+2088|Cari mengikut nama atau kod
+2089|Lihat iklan saya
+2090|Pilih
+2091|Pilih semua di halaman ini
+2092|Jual dengan USDC sebenar
+2093|Hantar USDC pada rangkaian {net} ke alamat ini, daripada salah satu alamat yang disimpan di bawah. Ia ditambah ke baki anda selepas beberapa pengesahan.
+2094|Tetapkan harga
+2095|Tetapkan stok
+2096|Kategori kedai
+2097|Nama kategori kedai (kosong = tiada)
+2098|Shopify: Products, Export.
+2099|Tunjukkan dalam suapan utama
+2100|Saiz (dipisah dengan koma)
+2101|Dilangkau
+2102|Habis dijual
+2103|Mula
+2104|Stok
+2105|Stok (kosong = tidak dikira)
+2106|Berhenti di sini
+2107|Sokongan
+2108|Templat (pilihan)
+2109|Templat dan kategori
+2110|Templat dan kategori kedai
+2111|USDC ujian
+2112|Baki alamat Econarca di penjelajah mesti sentiasa menampung USDC sebenar semua warganegara; semakan lejar di halaman Ketelusan menunjukkan bahagian dalam akaun.
+2113|Mohor dilukis semula setiap kali seorang warganegara menyertai.
+2114|Import ini telah dibatalkan.
+2115|Tandakan sekurang-kurangnya satu iklan dahulu.
+2116|Ke alamat saya
+2117|Pindahan
+2118|Hidupkan dahulu langkah kedua (kod pengesah) dalam akaun anda.
+2119|Penjelajah USDC
+2120|Kemas kini pratonton
+2121|Dikemas kini
+2122|Muat naik fail produk dari kedai anda yang lain atau jadual yang anda isi. Econarca mengenal pasti lajur sendiri; anda menyemaknya dan melihat pratonton sebelum apa-apa diterbitkan.
+2123|Guna semua {n} hasil
+2124|Guna salah satu templat saya
+2125|Apa
+2126|Bila
+2127|Bila (UTC)
+2128|Dari mana fail boleh datang
+2129|Dengan warna atau saiz, pembeli memilih satu sebelum membayar. Dengan stok, iklan menunjukkan Habis dijual apabila sifar.
+2130|Jumlah dikeluarkan
+2131|WooCommerce: Produk, Eksport (CSV).
+2132|Tulis satu nama medan pada setiap baris. Tambah titik bertindih dan pilihan dipisah koma untuk senarai, (nombor) untuk nombor, dan * di hujung jika wajib. Contoh: Warna: Hitam, Putih *
+2133|Kod anda (SKU)
+2134|Negara anda diteka daripada alamat internet supaya laman dibuka dalam bahasa anda; anda boleh menukar kedua-duanya bila-bila masa.
+2135|Kategori anda sendiri, dipaparkan di halaman kedai anda. Kategori utama Econarca kekal sama untuk carian dan suapan utama.
+2136|eBay: Seller Hub, Laporan, Muat turun, penyenaraian aktif (CSV) atau fail File Exchange.
+2137|medan
+2138|iklan
+2139|dibuat oleh
+2140|tiada dalam fail
+2141|belum ditetapkan
+2142|halaman {p} daripada {n}
+2143|dicadangkan oleh
+2144|sebenar
+2145|USDC sebenar
+2146|pusingan
+2147|kakitangan
+2148|stok
+2149|USDC ujian
+2150|ya
+2151|{a} iklan baharu, {b} dikemas kini, {c} dilangkau.
+2152|{a} produk sedia, {b} baris akan dilangkau.
+2153|{n} iklan
+2154|{n} baris
+2155|Pemasaran dan media sosial
+2156|Undang-undang dan dokumen
+2157|Muzik dan audio
+2158|Pentadbiran dan khidmat pelanggan
+2159|Pindah rumah dan pengangkutan
+2160|Baik pulih perkakas dan telefon
+2161|Rambut dan kecantikan
+2162|Penjagaan dan pengasuhan kanak-kanak
+2163|Acara dan katering
+2164|Bantuan komputer
+2165|Baik pulih kereta
+2166|Telefon dan aksesori
+2167|Komputer dan tablet
+2168|Perkakas rumah
+2169|Taman dan DIY
+2170|Peralatan
+2171|Bayi dan kanak-kanak
+2172|Mainan dan permainan
+2173|Kasut dan beg
+2174|Buku, filem dan muzik
+2175|Pejabat dan sekolah
+2176|Alat ganti dan aksesori kereta
+2177|Seni dan barang koleksi
+2178|Industri dan perniagaan
+2179|Parti dan hadiah
+2180|Rumah dan taman
+2181|Minuman
+2182|Daging dan ikan
+2183|Kraf tempatan
+2184|Baharu, lain-lain (kotak dibuka)
+2185|Diperbaharui
+2186|Terpakai
+2187|Untuk alat ganti atau rosak
+2188|Bahagian anda
+2189|Semua yang dikira untuk bahagian anda daripada dana penyumbang, dan semua yang tidak, berserta tarikh. Bayaran masuk ke baki Econarca anda.
+2190|Cara bahagian anda dikira
+2191|Jualan anda sendiri: apabila wang pembeli dilepaskan kepada anda, Econarca mengambil komisennya. 70% daripada komisen itu dikira sebagai mata untuk anda.
+2192|Orang yang anda jemput: apabila warga yang anda jemput dan tinggal di negara anda membuat jualan, seluruh komisen dikira sebagai mata untuk anda sepanjang 24 bulan pertama warga itu.
+2193|Kesetiaan: mata anda didarab dengan 1.0 pada bulan pertama anda sebagai warga dan naik sekata hingga 2.0 selepas 24 bulan.
+2194|Dana negara: setiap bulan, {p}% daripada keuntungan yang dibuat di negara anda dibahagikan kepada wargannya mengikut mata mereka. Dengan 20 penyumbang atau lebih, tiada siapa mendapat lebih daripada 5% dana.
+2195|Bila: jualan dikira pada bulan wang dilepaskan kepada penjual. Bulan itu dibayar {d} hari selepas tamat, selepas Econarca menyemaknya. Jualan yang dipulangkan atau dibatalkan tidak pernah dikira, dan jualan yang masih dalam simpanan atau pertikaian hanya dikira apabila wang dilepaskan.
+2196|Contoh dari awal hingga akhir
+2197|Pada bulan Mac anda menjual produk dengan harga 200 USDC. Komisen kedai ialah {r}%, jadi Econarca mengambil {f} USDC: anda mendapat {p} mata (70%).
+2198|Ana, yang anda jemput, menjual dengan harga 500 USDC pada bulan Mac. Econarca mengambil {f} USDC: anda mendapat {f} mata (100%, ini bulan ke-3 beliau).
+2199|Anda sudah menjadi warga selama 12 bulan, jadi kesetiaan ialah 1.5: ({a} + {b}) x 1.5 = {c} mata.
+2200|Semua warga negara anda bersama-sama mempunyai {t} mata pada bulan Mac dan dana negara untuk Mac ialah 1,000 USDC. Bahagian anda: {c} / {t} = 1%, iaitu 10.00 USDC.
+2201|Mac tamat pada 31 Mac; selepas tempoh menunggu {d} hari, bulan itu boleh dibayar mulai 30 April. Selepas Econarca menyemaknya, 10.00 USDC masuk ke baki anda. Jika pembeli Ana telah mendapat bayaran balik, jualannya tidak akan dikira dan anda akan mendapat kurang.
+2202|Econarca menyemak setiap bayaran sebelum dibuat dan boleh menahan bayaran, contohnya apabila melihat jualan palsu antara akaun yang berkaitan. Tiada apa dibayar untuk pendaftaran sahaja.
+2203|Bulan demi bulan
+2204|Bulan
+2205|Jualan anda: komisen
+2206|Warga dijemput: komisen
+2207|Kesetiaan
+2208|Mata
+2209|Bayaran
+2210|tiada bulan ini
+2211|sedang disemak
+2212|mulai
+2213|Belum ada mata. Ia bermula dengan jualan anda yang pertama dilepaskan atau jualan pertama warga yang anda jemput.
+2214|Jualan yang dikira untuk anda
+2215|Jualan
+2216|Komisen
+2217|Keadaan
+2218|Dikira dalam
+2219|anda
+2220|ujian
+2221|dalam pertikaian
+2222|dibayar mulai
+2223|tidak dikira
+2224|apabila wang dilepaskan
+2225|Belum ada.
+2226|Menyertai
+2227|Dikira untuk anda sehingga
+2228|Jualan selesai
+2229|Komisen daripada mereka
+2230|tinggal di negara lain: tidak dikira
+2231|Bayaran diterima
+2232|Dibayar pada
+2233|Yuran rangkaian dan komisen Econarca
+2234|Ada dua kos yang berbeza, dan ia tidak pernah dicampur.
+2235|Komisen Econarca
+2236|Peratusan setiap jualan yang diambil Econarca apabila wang dilepaskan kepada penjual. Kadarnya terbuka di halaman Ketelusan. Sebahagian keuntungan komisen dikongsi dengan warga yang menyumbang.
+2237|Yuran rangkaian
+2238|USDC wujud di rantaian blok. Setiap pemindahan di rantaian blok dikenakan yuran kecil yang dibayar kepada rangkaian (bukan Econarca). Pada rangkaian yang digunakan Econarca, biasanya hanya pecahan sen; Econarca menunjukkan yuran sebelum anda mengesahkan.
+2239|Apa yang berlaku
+2240|Di rantaian blok?
+2241|Yuran rangkaian
+2242|Anda menambah USDC dari dompet atau bursa ke alamat Econarca anda
+2243|Dompet atau bursa anda membayar pemindahan ke alamat anda. Memindahkannya ke dompet simpanan Econarca dikenakan yuran kecil kedua, yang ditolak daripada jumlah yang diterima.
+2244|Anda membeli sesuatu: wang masuk simpanan
+2245|tidak
+2246|tiada: USDC sudah berada dalam dompet simpanan Econarca; hanya rekod berubah
+2247|Wang dilepaskan kepada penjual
+2248|tiada
+2249|Pembeli mendapat bayaran balik
+2250|Anda menerima bahagian anda daripada dana penyumbang
+2251|tiada: ia masuk ke baki Econarca anda
+2252|Anda menghantar USDC keluar: ke dompet anda, orang lain atau bursa
+2253|dibayar oleh anda, ditunjukkan sebelum pengesahan dan ditambah kepada jumlah
+2254|Econarca menyimpan USDC setiap warga dalam dompet simpanannya sendiri, jadi pembelian, jualan, bayaran balik dan bayaran dalam Econarca tidak menggerakkan syiling di rantaian blok dan tidak dikenakan yuran rangkaian. Rantaian blok hanya digunakan apabila USDC masuk atau keluar. Setiap pemindahan sedemikian disenaraikan dalam penjelajah awam.
+2255|Terima USDC
+2256|Alamat USDC peribadi anda. Hantar USDC kepadanya dari mana-mana dompet atau bursa, hanya di rangkaian {net}.
+2257|Yuran rangkaian: rangkaian mengenakan bayaran kepada penghantar untuk pemindahan ke alamat ini. Kemudian Econarca memindahkan USDC ke dompet simpanannya, yang kini berharga kira-kira {f} USDC; ia ditolak daripada jumlah yang diterima. Econarca tidak menyimpan sedikit pun daripadanya.
+2258|Dapatkan alamat USDC anda sendiri untuk menerima wang dari mana-mana dompet atau bursa.
+2259|Buat alamat USDC saya
+2260|Hantar USDC
+2261|Ke alamat: dompet anda, dompet orang lain atau bursa
+2262|Yuran rangkaian sekarang: {f} USDC, ditambah kepada jumlah dan dibayar kepada rangkaian, bukan Econarca.
+2263|Jumlah ditolak daripada baki anda
+2264|yuran rangkaian
+2265|Tiada apa dibayar untuk pendaftaran sahaja.
+2266|Bahagian anda: cara dikira, dengan contoh
+2267|Yuran rangkaian
+2268|Alamat USDC peribadi anda sudah sedia.
+2269|Alamat peribadi belum sedia. Cuba lagi nanti.
+2270|Itu alamat di dalam Econarca. Untuk membayar warga, gunakan Econarca sendiri: tiada yuran rangkaian.
+2271|Alamat mesti 0x diikuti 40 huruf dan angka.
+2272|Dipindahkan ke dompet simpanan
+2273|Yuran rangkaian dibayar untuk pemindahan
+2274|Baki anda mesti menampung jumlah dan yuran rangkaian.
+2275|Tiada e-mel jualan.
+2276|Tawaran tanpa diminta untuk perkhidmatan web, SEO, pemasaran dan seumpamanya disenarai hitam secara automatik dan dilaporkan sebagai spam kepada penyedia e-mel pengirim.
+2277|Econarca membina dan mengendalikan perkhidmatan ini sendiri. Jika anda mahu membuktikan kemahiran SEO atau pemasaran, jadilah warganegara dan bawa orang sebenar yang berurus niaga di sini: anda memperoleh komisen daripada transaksi mereka, dan itulah satu-satunya cara perkhidmatan dibayar di Econarca.
+2278|Econarca ialah inovasi yang boleh anda bantu bina untuk kehidupan yang lebih baik, atau anda boleh terus berlalu.
+2279|Hanya warganegara yang mempunyai akaun Econarca boleh menghantar mesej dan laporan. Log masuk atau jadilah warganegara dahulu.
+2280|Semakan spam: tulis hasil tambah
+2281|Mesej kelihatan automatik dan tidak dihantar.
+2282|Semakan telah tamat tempoh. Selesaikan hasil tambah baharu dan hantar semula.
+2283|Borang dihantar terlalu cepat. Tunggu sebentar dan hantar semula.
+2284|Jawapan tidak betul. Cuba hasil tambah baharu.
+2285|Orang sebenar sahaja.
+2286|Setiap akaun milik orang atau syarikat sebenar dengan identiti sebenar. Akaun yang dibuat untuk menghantar spam ke sistem kami dipadam, diharamkan seumur hidup dan dilaporkan kepada pihak berkuasa.
+2287|Sehingga anda mengesahkan identiti dengan dokumen pengenalan atau dokumen syarikat, anda hanya boleh menyiarkan di halaman umum seperti suapan sekali setiap dua hari.
+2288|Saya mendaftar dengan identiti sebenar saya dan menerima peraturan ini.
+2289|Sahkan bahawa anda mendaftar dengan identiti sebenar dan menerima peraturan anti-spam.
+2290|E-mel spam tentang perkhidmatan web, SEO atau pemasaran disenarai hitam dan dilaporkan secara automatik. Mahu buktikan kemahiran? Jadilah warganegara, bawa orang sebenar yang berurus niaga dan raih komisen.
+2291|Notis
+2292|ID rangkaian
+2293|Econarca hanya menghantar di rangkaian {net}. Pastikan dompet atau bursa yang anda hantar menerima USDC di {net}; jika tidak, wang boleh hilang.
+2294|Alamat penerima menerima USDC di {net}.
+2295|Sahkan bahawa alamat penerima menerima USDC di rangkaian ini.
+2296|Duti dalam permainan dan kastam sebenar ialah dua perkara berbeza.
+2297|Duti import dan eksport Econarca ialah sebahagian daripada permainan: gabenor setiap negara, yang dipilih oleh warganegaranya, menetapkan kadar, dan wang masuk ke perbendaharaan negara itu, yang dikongsi antara warganegara untuk kebaikan semua.
+2298|Duti kastam sebenar, VAT dan peraturan untuk barangan fizikal yang dihantar antara negara sebenar adalah berasingan. Negara sebenar menetapkannya di luar Econarca, dan pembeli serta penjual mesti mematuhinya. Econarca tidak memungutnya, dan duti dalam permainan tidak menggantikannya.
+2299|Duti import ialah duti dalam permainan negara pembeli. Duti kastam dan cukai sebenar untuk penghantaran barangan fizikal adalah berasingan dan mengikut peraturan negara sebenar.
+2300|Lagi
+2301|Ini duti dalam permainan; ia masuk ke perbendaharaan negara anda. Kastam sebenar untuk barangan fizikal ditetapkan oleh negara sebenar, bukan di sini.
+2302|dalam permainan, ke perbendaharaan; kastam sebenar berasingan
+2303|Kadar pertukaran
+2304|Nilai 1 USDC dalam mata wang sebenar. USDC ialah dolar digital: 1 USDC boleh ditukar dengan 1 dolar AS. Kadar berubah setiap hari; bank atau bursa anda mungkin memberi kadar yang sedikit berbeza.
+2305|Mata wang
+2306|negara anda
+2307|Nilai 1 USDC dalam euro, dolar, yen dan semua mata wang lain, dikemas kini setiap hari.
+2308|Sahkan identiti anda
+2309|Econarca untuk orang sebenar dan syarikat sebenar. Warganegara yang disahkan menyiarkan dengan bebas; sehingga itu anda boleh menyiarkan di halaman umum seperti suapan dan dataran sekali setiap dua hari.
+2310|Identiti anda telah disahkan.
+2311|Dokumen anda sedang menunggu semakan.
+2312|Anda akan menerima e-mel apabila disemak.
+2313|Dokumen terakhir anda tidak diterima.
+2314|Saya mengesahkan
+2315|diri saya, dengan dokumen pengenalan
+2316|syarikat saya, dengan dokumen pendaftarannya
+2317|Nama penuh mengikut undang-undang, atau nama berdaftar syarikat
+2318|Dokumen
+2319|Kad pengenalan
+2320|Lesen memandu
+2321|Sijil pendaftaran syarikat
+2322|Nombor pendaftaran syarikat (syarikat sahaja)
+2323|Foto dokumen: depan, belakang dan foto anda memegangnya (sehingga 3)
+2324|Hanya pasukan semakan Econarca melihat foto ini. Foto dipadam 30 hari selepas keputusan; hanya keputusan disimpan.
+2325|Hantar untuk semakan
+2326|Identiti disahkan
+2327|Terima kasih. Dokumen anda sedang menunggu semakan; anda akan menerima mesej apabila disemak.
+2328|Sehingga identiti anda disahkan, anda boleh menyiarkan di sini sekali setiap dua hari. Sahkan identiti untuk menyiarkan lebih banyak.
+2329|Identiti anda sudah disahkan.
+2330|Dokumen anda sudah menunggu semakan.
+2331|Tulis nama penuh anda mengikut undang-undang, atau nama berdaftar syarikat.
+2332|Tulis nombor pendaftaran syarikat.
+2333|Tambah foto dokumen.
+2334|Pengeluaran wang dari akaun anda dihentikan sementara Econarca menyemaknya. Tulis kepada sokongan jika anda perlukan bantuan.
+2335|Boleh dikeluarkan: {a} USDC. Ditahan daripada jualan terkini: {h} USDC, bebas pada {d}.
+2336|Wang daripada jualan boleh dikeluarkan {n} hari selepas wang pembeli dilepaskan kepada anda. Penjual baharu menunggu 14 hari; selepas 90 hari dan 10 jualan selesai tanpa kalah pertikaian, tempoh menunggu ialah 7 hari. Ini melindungi pembeli dan penjual jujur daripada penipuan.
+2337|Sebahagian baki anda datang daripada jualan terkini dan masih ditahan. Anda boleh mengeluarkannya apabila tempoh tahanan tamat; tarikhnya ada dalam dompet anda.
+2338|Dibayar, menunggu penjual
+2339|Pesanan sedang disediakan
+2340|Dihantar
+2341|Sampai
+2342|Diterima
+2343|Status kurier
+2344|Saya sedang menyediakan pesanan
+2345|Untuk bungkusan, masukkan nombor penjejakan daripada kurier atau pejabat pos. Econarca menjejaki bungkusan dan menandakan pesanan sampai apabila kurier berbuat demikian.
+2346|Diserahkan sendiri, tanpa kurier
+2347|Tandakan dihantar
+2348|Pesanan ini tidak boleh diubah sekarang.
+2349|Masukkan nombor penjejakan daripada kurier atau pejabat pos, atau pilih serahan sendiri.
+2350|Pembeli nampak anda sedang menyediakan pesanan.
+2351|Ditandakan dihantar. Pembeli boleh menjejaki bungkusan.
+2352|Invois
+2353|Invois
+2354|Apabila perniagaan menjual di Econarca, invois dikeluarkan secara automatik apabila jualan selesai, dengan butiran kedua-dua pihak dan jumlah dalam USDC serta dalam mata wang tempatan setiap pihak pada saat itu. Penjual dan pembeli menemuinya di sini dan boleh mencetak atau menyimpannya sebagai PDF.
+2355|Butiran invois anda
+2356|Nombor cukai atau SST/VAT (pilihan)
+2357|Jika dibiarkan kosong, Econarca menggunakan identiti anda yang disahkan, data syarikat daripada halaman kedai anda, serta bandar dan negara anda.
+2358|Tarikh
+2359|Ujian
+2360|Belum ada invois. Ia muncul apabila jualan sesebuah perniagaan selesai.
+2361|Untuk mengeluarkan invois bagi jualan anda, buka halaman kedai.
+2362|Halaman kedai
+2363|Cetak atau simpan sebagai PDF
+2364|USDC ujian: tiada wang sebenar dibayar. Ini bukan dokumen cukai.
+2365|Nombor cukai atau SST/VAT
+2366|Identiti disahkan di Econarca
+2367|Kuantiti
+2368|Nilai dalam mata wang tempatan semasa jualan
+2369|USDC ialah dolar digital (1 USDC = 1 dolar AS). Kadar direkodkan pada {at}, sumber: {src}. Pihak berkuasa cukai anda mungkin memerlukan kadar rasminya sendiri (contohnya kadar bank pusat pada hari itu).
+2370|Dikeluarkan secara automatik oleh Econarca daripada butiran yang diberikan penjual dan pembeli dalam profil mereka. Penjual bertanggungjawab mematuhi peraturan invois dan cukai negaranya, seperti sistem e-invois kebangsaan.
+2371|Duti import dalam permainan (perbendaharaan negara di Econarca, bukan cukai sebenar)
+2372|Disimpan. Invois baharu menggunakan butiran ini.
+2373|Jumlah tidak boleh melebihi apa yang diminta oleh cadangan.
+2374|Jumlah keseluruhan melebihi bajet pusingan ini.
+2375|Siaran diubah.
+2376|Komen diubah.
+2377|Notis diubah.
+2378|Hanya penulis boleh mengubah notis ini.

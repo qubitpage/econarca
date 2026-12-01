@@ -1,0 +1,17 @@
+{% extends layout %}{% block title %}{{ t("Company") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Company") }}</h1>
+<p class="soft" style="max-width:60ch">{{ t("A company is your business page with a team. You do not need one to sell: your business page is enough. Make it a company when you work with others under one name.") }}</p>
+{% if inv %}<section class="plate" style="max-width:680px;margin-top:18px"><h2 style="margin-top:0">{{ t("Invitations") }}</h2>
+{% for x in inv %}<div class="qrow"><div><b><a href="/firm/{{ x.id }}">{{ x.name }}</a></b><br><small>{{ x.founder }} {{ t("invites you to join") }}</small></div>
+<div><form class="inline" method="post" action="/firm/{{ x.id }}/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="small">{{ t("Accept") }}</button></form>
+<form class="inline" method="post" action="/firm/{{ x.id }}/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Decline") }}</button></form></div></div>{% endfor %}</section>{% endif %}
+{% if shop %}<form class="narrow" style="margin-top:22px" method="post" action="/firm"><input type="hidden" name="csrf" value="{{ csrf }}">
+<p>{{ t("Your business page") }}: <a href="/shop/{{ shop.id }}"><b>{{ shop.name }}</b></a></p>
+<button>{{ t("Make it a company") }}</button></form>
+{% else %}<form class="narrow" style="margin-top:22px" method="post" action="/firm"><input type="hidden" name="csrf" value="{{ csrf }}">
+<h2 style="margin-top:0">{{ t("Found a company") }}</h2>
+<label for="f-name">{{ t("Company name") }}</label><input id="f-name" name="name" required minlength="3" maxlength="80">
+<label for="f-about">{{ t("About the company") }}</label><textarea id="f-about" name="about" maxlength="2000"></textarea>
+<small>{{ t("Its business page is created with it.") }}</small><br>
+<button>{{ t("Found the company") }}</button></form>{% endif %}
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends layout %}{% block title %}{% if single %}{{ title }}{% else %}{{ t("Town square") }}, {{ n.name }}{% endif %} - Econarca{% endblock %}{% block body %}
+{% set here = request.url.path ~ ('?' ~ request.url.query if request.url.query else '') %}
+<div class="sq">
+<div class="sq-main">
+  {% if single %}<p class="sq-back"><a href="/square{% if user and n.code != user.nation_code %}?c={{ n.code }}{% endif %}">&larr; {{ t("Town square") }}, {{ n.name }}</a></p>
+  {% else %}<nav class="sq-tabs" aria-label="{{ t('Town square') }}">
+    {% if user and abroad %}<a href="/square">{{ user.nation_name }}</a>{% endif %}
+    <a href="/square{% if abroad %}?c={{ n.code }}{% endif %}"{% if not world %} aria-current="page"{% endif %}>{% if flag(n.code) %}<img src="{{ flag(n.code) }}" alt="" width="20" height="15">{% endif %}{{ n.name }}</a>
+    <a href="/square?w=all"{% if world %} aria-current="page"{% endif %}>{{ t("All countries") }}</a>
+    <form class="sq-goto" method="get" action="/square"><label class="vh" for="sq-c">{{ t("Another country") }}</label>
+      <select id="sq-c" name="c" onchange="this.form.submit()"><option value="">{{ t("Another country") }}</option>{% for code, nm in countries_nav %}<option value="{{ code }}">{{ nm }}</option>{% endfor %}</select></form>
+  </nav>{% endif %}
+  {% if not single %}{% if user %}<form class="sq-new" id="new" method="post" action="/square" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="country" value="{{ n.code }}">
+    {% if abroad %}<p class="sq-abroad">{{ t("You are posting on the square of another country. You can do this three times a day.") }}</p>{% endif %}
+    <div class="sq-who">{% if user.photo %}<img src="{{ photo(user.photo) }}" alt="" width="44" height="44">{% else %}<span data-seal="citizen-{{ user.id }}" data-layers="4" data-w="2"></span>{% endif %}
+    <textarea name="body" maxlength="4000" rows="3" placeholder="{{ t('What is new in your work or in your town?') }}" aria-label="{{ t('Post') }}">{{ draft }}</textarea></div>
+    <div class="sq-tools"><label class="sq-photo">{{ t("Photo") }}<input type="file" name="photo" accept="image/jpeg,image/png,image/webp"></label>
+    {% if shop and not abroad %}<label class="chk"><input type="checkbox" name="as_shop" value="1"> {{ t("Post as") }} {{ shop.name }}</label>{% endif %}
+    <button>{{ t("Post") }}</button></div>
+    <small class="sq-rules">{{ t("Be kind and stay on topic. Rude words, repeated posts and link floods are stopped automatically.") }}</small></form>
+  {% else %}<p class="sq-join"><a class="t-btn" href="/register">{{ t("Become a citizen") }}</a> {{ t("to post, like and comment.") }}</p>{% endif %}{% endif %}
+  {% for p in rows %}<article class="sq-post" id="p{{ p.id }}">
+    {% set who = ('/' ~ p.nation_code|lower ~ '/' ~ p.shop_slug) if p.shop_slug else (('/' ~ p.handle) if p.handle else '/profile/' ~ p.author_id) %}
+    <header><div class="sq-author"><a href="{{ who }}" tabindex="-1" aria-hidden="true">
+      {% if p.author_photo %}<img src="{{ photo(p.author_photo) }}" alt="" width="40" height="40">{% else %}<span data-seal="{{ 'shop-' ~ p.shop_id if p.shop_id else 'citizen-' ~ p.author_id }}" data-layers="4" data-w="2"></span>{% endif %}</a>
+      <span><a href="{{ who }}"><b>{{ p.shop_name or p.display_name }}</b></a>{% if p.is_demo %} <em class="demo">{{ t("Demo") }}</em>{% endif %}
+      <small>{% if p.shop_name %}{{ p.display_name }} &middot; {% endif %}<a href="/square/p/{{ p.id }}">{{ p.created_at.strftime("%d %b %H:%M") }}</a>{% if p.edited_at %} &middot; {{ t("edited") }}{% endif %}{% if world or (p.author_country and p.author_country != p.nation_code) %} &middot; {% if flag(p.author_country) %}<img src="{{ flag(p.author_country) }}" alt="{{ p.author_country }}" width="16" height="12">{% else %}{{ p.author_country }}{% endif %}{% endif %}</small></span></div>
+      {% if user and (user.id == p.author_id or user.is_admin) %}<details class="sq-menu"><summary aria-label="{{ t('Options') }}">&middot;&middot;&middot;</summary><div>
+        {% if user.id == p.author_id %}<details class="sq-edit"><summary>{{ t("Edit") }}</summary><form method="post" action="/square/{{ p.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ here }}">
+          <textarea name="body" maxlength="4000" rows="4" aria-label="{{ t('Edit') }}">{{ p.body }}</textarea><button class="small">{{ t("Save") }}</button></form></details>{% endif %}
+        <form method="post" action="/square/{{ p.id }}/remove" onsubmit="return confirm('{{ t('Remove this post?') }}')"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ here }}"><button class="alt small">{{ t("Remove post") }}</button></form>
+      </div></details>{% endif %}</header>
+    {% if p.body %}<p class="sq-body">{{ p.body }}</p>{% endif %}
+    {% if p.photo %}<a href="{{ photo(p.photo, 'l') }}" class="sq-imgwrap"><img class="sq-img" src="{{ photo(p.photo, 'l') }}" alt="" loading="lazy"></a>{% endif %}
+    {% if p.listing_id and p.listing_title %}<a class="sq-offer" href="/listing/{{ p.listing_id }}">{% if p.listing_photo %}<img src="{{ photo(p.listing_photo) }}" alt="" width="64" height="64">{% endif %}<span>{{ t("On offer") }}</span><b>{{ p.listing_title }}</b><em>{{ p.listing_price|usdc }} USDC</em></a>{% endif %}
+    {% set rx = p.reactions or {} %}
+    <footer>
+      {% if rx %}<span class="sq-rx-sum" aria-label="{{ t('Reactions') }}">{% for key, glyph, label in reactions if rx.get(key) %}<span title="{{ t(label) }}"><img src="/static/rx/{{ key }}.svg" alt="{{ t(label) }}" width="20" height="20"><b>{{ rx[key] }}</b></span>{% endfor %}</span>{% endif %}
+      <a class="sq-count" href="/square/p/{{ p.id }}#c">{{ p.comments }} {{ t("comments") }}</a>
+      <span class="sq-share"><button type="button" class="sq-sharebtn" data-share="/square/p/{{ p.id }}" data-title="{{ (p.body or p.listing_title or '')[:80] }}">{{ t("Share") }}</button></span>
+    </footer>
+    {% if user %}<form class="sq-rx" method="post" action="/square/{{ p.id }}/react"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ here }}">
+      {% for key, glyph, label in reactions %}<button name="kind" value="{{ key }}" class="sq-rxb{% if p.my_reaction == key %} on{% endif %}" aria-pressed="{{ 'true' if p.my_reaction == key else 'false' }}" title="{{ t(label) }}" aria-label="{{ t(label) }}"><img src="/static/rx/{{ key }}.svg" alt="" width="26" height="26"></button>{% endfor %}</form>{% endif %}
+    {% if p.thread %}<ul class="sq-thread" id="{{ 'c' if single else '' }}">{% for m in p.thread %}<li id="m{{ m.id }}"><span class="sq-cav">{% if m.author_photo %}<img src="{{ photo(m.author_photo) }}" alt="" width="28" height="28">{% else %}<span data-seal="citizen-{{ m.author_id }}" data-layers="3" data-w="1"></span>{% endif %}</span>
+      <div><b><a href="{{ ('/' ~ m.handle) if m.handle else '/profile/' ~ m.author_id }}">{{ m.display_name }}</a></b> <span class="sq-cbody">{{ m.body }}</span>{% if m.edited_at %} <small>({{ t("edited") }})</small>{% endif %}
+      {% if user and (user.id == m.author_id or user.id == p.author_id or user.is_admin) %}<span class="sq-cact">
+        {% if user.id == m.author_id %}<details class="sq-edit"><summary>{{ t("Edit") }}</summary><form method="post" action="/square/c/{{ m.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="post" value="{{ p.id }}"><input type="hidden" name="back" value="{{ here }}#p{{ p.id }}">
+          <input name="body" maxlength="2000" value="{{ m.body }}" aria-label="{{ t('Edit') }}"><button class="small">{{ t("Save") }}</button></form></details>{% endif %}
+        <form method="post" action="/square/c/{{ m.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="post" value="{{ p.id }}"><input type="hidden" name="back" value="{{ here }}#p{{ p.id }}"><button class="sq-clink">{{ t("Remove") }}</button></form></span>{% endif %}</div></li>{% endfor %}</ul>{% endif %}
+    {% if user %}<form class="sq-comment" method="post" action="/square/{{ p.id }}/comment"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ here }}"><input name="body" maxlength="2000" placeholder="{{ t('Write a comment') }}" aria-label="{{ t('Write a comment') }}"><button class="alt small">{{ t("Send") }}</button></form>{% endif %}
+  </article>{% else %}<p class="empty">{{ t("The square is quiet. Be the first to post.") }}</p>{% endfor %}
+  {% if more %}<p><a class="t-btn ghost" href="/square?before={{ more }}{% if world %}&w=all{% elif abroad %}&c={{ n.code }}{% endif %}">{{ t("Older posts") }}</a></p>{% endif %}
+</div>
+<aside class="sq-side">
+  <h2>{{ t("Around town") }}</h2>
+  {% for p in places_nav[:6] %}<a class="sq-place" href="{{ p.url }}"><img src="/static/town/{{ p.art }}-960.webp" alt="" loading="lazy"><span><b>{{ t(p.name) }}</b><small>{{ t(p.what) }}</small></span></a>{% endfor %}
+</aside>
+</div>
+<script type="application/json" id="share-words">{{ {"copied": t("Link copied."), "share": t("Share")}|tojson }}</script>
+{% endblock %}

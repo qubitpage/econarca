@@ -1,0 +1,15 @@
+{% extends layout %}{% block title %}{{ t("Invoices") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Invoices") }}</h1>
+<p class="soft" style="max-width:46em">{{ t("When a business sells on Econarca, an invoice is issued automatically when the sale completes, with both parties' details and the amount in USDC and in each party's local currency at that moment. Seller and buyer both find it here and can print it or save it as PDF.") }}</p>
+<details class="plate narrow"{% if not (me.bill_name or me.bill_address) %} open{% endif %}><summary><b>{{ t("Your invoice details") }}</b></summary>
+<form method="post" action="/invoices/details"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="b-n">{{ t("Full legal name, or the company's registered name") }}</label><input id="b-n" name="name" maxlength="160" value="{{ me.bill_name }}">
+<label for="b-a">{{ t("Address") }}</label><textarea id="b-a" name="address" rows="2" maxlength="300">{{ me.bill_address }}</textarea>
+<label for="b-t">{{ t("Tax or VAT number (optional)") }}</label><input id="b-t" name="tax_id" maxlength="60" value="{{ me.bill_tax_id }}">
+<small>{{ t("Left empty, Econarca uses your verified identity, your shop's company data and your city and country.") }}</small><br>
+<button>{{ t("Save") }}</button></form></details>
+{% if rows %}<div class="tw" style="margin-top:18px"><table><tr><th>{{ t("Number") }}</th><th>{{ t("Date") }}</th><th class="hide-s">{{ t("Seller") }}</th><th class="hide-s">{{ t("Buyer") }}</th><th class="num">USDC</th></tr>
+{% for i in rows %}<tr><td><a href="/invoice/{{ i.id }}">{{ i.number }}</a>{% if i.currency != "usdc" %} <small class="demo">{{ t("Test") }}</small>{% endif %}</td><td>{{ i.issued_at.strftime("%Y-%m-%d") }}</td>
+<td class="hide-s">{{ i.seller.name }}</td><td class="hide-s">{{ i.buyer.name }}</td><td class="num">{{ i.amount|usdc }}</td></tr>{% endfor %}</table></div>
+{% else %}<p class="empty">{{ t("No invoices yet. They appear when a sale by a business completes.") }}{% if not shop %} {{ t("To issue invoices for your sales, open a shop page.") }} <a href="/shop">{{ t("Shop page") }}</a>{% endif %}</p>{% endif %}
+{% endblock %}

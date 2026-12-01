@@ -1,0 +1,17 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Nations") }}</h1>
+<p class="soft" style="margin-top:10px;max-width:44em">{{ t("Every open country has its own citizens, treasury and taxes. More countries open as the pilot grows.") }}</p>
+<div class="nlist">
+{% for n in rows %}<a class="nation" href="/c/{{ n.code }}">
+  {% if flag(n.code) %}<img class="flagimg" src="{{ flag(n.code) }}" alt="" width="56" height="42" loading="lazy">{% else %}<span class="nation-seal" data-seal="nation-{{ n.slug }}" data-layers="5" data-w="1.8"></span>{% endif %}
+  <div><h3>{{ n.name }}</h3>
+  <dl class="facts">
+    <div><dt>{{ t("Citizens") }}</dt><dd>{{ n.citizens }}</dd></div>
+    <div><dt>{{ t("Output") }}</dt><dd class="money">{{ n.output|usdc }}</dd></div>
+    <div><dt>{{ t("Treasury") }}</dt><dd class="money">{{ n.treasury|usdc }}</dd></div>
+    <div><dt>{{ t("Tax on services") }}</dt><dd>{{ "%.1f"|format(n.tax_services_bp / 100) }}%</dd></div>
+    <div><dt>{{ t("Tax on goods") }}</dt><dd>{{ "%.1f"|format(n.tax_goods_bp / 100) }}%</dd></div>
+  </dl></div>
+</a>{% endfor %}
+</div>
+{% endblock %}

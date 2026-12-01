@@ -1,0 +1,2378 @@
+0|Markeder
+1|Tegnebog
+2|Ordrer
+3|Nationer
+4|Gennemsigtighed
+5|Log ind
+6|Opret dig
+7|Log ud
+8|Min profil
+9|Sælg
+10|Pilot: kun test-USDC. Der er ingen rigtige penge involveret.
+11|Fjerntjenester
+12|Arbejde på stedet
+13|Butikker
+14|Private ting
+15|Lokalt
+16|Seneste annoncer
+17|Her er intet endnu.
+18|E-mail
+19|Adgangskode
+20|Visningsnavn
+21|Nation
+22|Opret konto
+23|Saldo
+24|Hent 1.000 test-USDC
+25|Historik
+26|Ny annonce
+27|Marked
+28|Titel
+29|Beskrivelse
+30|Pris (USDC)
+31|Udgiv
+32|Køb nu
+33|Sælger
+34|Pris
+35|Platformsgebyr
+36|Nationens skat
+37|Sælger modtager
+38|Køber
+39|Status
+40|Markér som leveret
+41|Bekræft modtaget
+42|Refundér køber
+43|Fragtfirma
+44|Sporingsnummer
+45|Borgere
+46|Statskasse
+47|Produktion
+48|Skat på tjenester
+49|Skat på varer
+50|Gem
+51|Om mig
+52|Færdigheder og fag
+53|Kvalifikationer
+54|Tilføj kvalifikation
+55|Udsteder
+56|År
+57|Link til dokumentation (https)
+58|oplyst
+59|kontrolleret
+60|Gennemførte ordrer
+61|Annoncer
+62|Luk annonce
+63|betalt
+64|leveret
+65|gennemført
+66|refunderet
+67|omstridt
+68|Et land, du bygger ved at arbejde.
+69|Tilbyd en tjeneste, sælg det, du laver, hyr en håndværker. Arbejdet er ægte, betalingen sker i USDC, og borgerne styrer nationen.
+71|Tilmeld dig
+72|Mig
+73|Land
+74|Borger siden
+75|Design, kode, oversættelse, undervisning: arbejde leveret online.
+76|Håndværkere, blikkenslagere, elektrikere, rengøring: arbejde på din adresse.
+77|Nye varer fra borgernes egne butikker.
+78|Brugte ting, solgt fra borger til borger.
+79|Mad, råvarer og tjenester nær dig.
+80|Ingen annoncer her endnu. Din kan blive den første.
+81|Ingen bevægelser endnu. Hent dine test-USDC for at begynde.
+82|Ingen ordrer endnu. Køb eller sælg noget, så vises det her.
+83|Ingen kvalifikationer tilføjet endnu.
+84|Se min offentlige side
+85|Log ind for at købe
+86|dokumentation
+87|Udlevering
+88|Ordre betalt
+89|Ordre frigivet
+90|Ordre refunderet
+91|Kontrol af hovedbogen
+92|Udstedte test-USDC
+93|På alle konti
+94|I borgernes tegnebøger
+95|I deponering
+96|I nationernes statskasser
+97|Opkrævede platformsgebyrer
+98|Hver udstedt enhed er redegjort for.
+99|Uoverensstemmelse i hovedbogen. Operatøren er blevet advaret.
+100|Verden
+101|Vælg, hvor du går ind
+102|åbne lande
+103|åbner senere
+104|Gå ind
+105|Hovedstad
+106|Sprog
+107|Byer
+108|Lande
+109|Skift land
+110|Hele kontinentet
+111|Tryk på et land på kortet eller i listen.
+112|By
+113|Hvad laver du?
+114|Erhverv
+115|Institutioner
+116|Forsamling
+117|Europa
+118|Nordamerika
+119|Sydamerika
+120|Afrika
+121|Asien
+122|Oceanien
+123|Vis alle lande
+124|Vis kun mit land
+125|Her vælger borgerne en guvernør og stemmer om landets skatter.
+126|Modtager skatten fra hver gennemført ordre. Borgerne bestemmer, hvordan den bruges.
+127|Hvert åbent land har sine egne borgere, sin egen statskasse og sine egne skatter. Flere lande åbner, efterhånden som piloten vokser.
+128|Borger
+129|Landmand eller avler
+130|Håndværker
+131|Elektriker, blikkenslager eller installatør
+132|Håndværker eller producent
+133|Designer, programmør eller onlinefagperson
+134|Butiksejer
+135|Bager, kok eller restauratør
+136|Bud eller chauffør
+137|Importør eller eksportør
+138|Sælger af brugte ting
+139|Min konto
+140|Pasoplysninger
+141|Sikkerhed
+142|Nuværende adgangskode
+143|Ny adgangskode
+144|Skift adgangskode
+145|Mindst 8 tegn.
+146|Fjern
+147|Vis
+148|Skjul
+149|Allerede borger?
+150|Ny her?
+151|Dit land kan ikke ændres, efter du har tilmeldt dig.
+152|Logget ind som
+153|Borgernummer
+154|Tilføj en kvalifikation
+155|Du bliver borger i det land, du vælger. Piloten bruger kun test-USDC.
+156|Forkert e-mail eller adgangskode.
+157|Profil gemt.
+158|Adgangskode ændret.
+159|Den nuværende adgangskode er forkert.
+160|Adgangskoden skal have mindst 8 tegn
+161|For mange forsøg. Vent 15 minutter, og prøv igen.
+162|Velkommen, borger. Hent dine test-USDC for at begynde.
+163|Dette land er ikke åbent endnu.
+164|Vælg et land, der er åbent
+165|Ikke nok USDC i din tegnebog.
+166|Kvalifikation tilføjet som oplyst.
+167|Kvalifikation fjernet.
+168|Denne e-mail er allerede registreret
+169|1.000 test-USDC er lagt i din tegnebog.
+170|Betalt til deponering. Sælgeren er bedt om at levere.
+171|Markeret som leveret.
+172|Bekræftet. Deponeringen frigivet til sælgeren.
+173|Refunderet til køberen.
+174|Tvister afgøres af en jury på tre borgere udtrukket ved lodtrækning.
+175|Åbne sager
+176|Sager behandlet af juryer
+177|Afgivne jurystemmer
+178|Sager, der venter på din stemme
+179|Sag
+180|Bestilt
+181|Køberen siger
+182|Sælgeren svarer
+183|Intet svar endnu.
+184|Din afgørelse
+185|Giv pengene tilbage til køberen
+186|Betal sælgeren
+187|Din begrundelse
+188|Købers og sælgers navne er skjult for juryen. To stemmer afgør sagen.
+189|Afgiv min stemme
+190|Ingen sag venter på dig.
+191|Du har siddet i
+192|Dine egne sager
+193|En jury på tre borgere træffer afgørelse.
+194|har stemt.
+195|Endnu ikke nok borgere til en jury: operatøren afgør.
+196|Sådan fungerer retten
+197|Køberen åbner en tvist. Pengene bliver i deponering.
+198|Tre borgere fra de to lande udtrækkes ved lodtrækning. Parterne og demoborgere kan ikke være jurymedlemmer.
+199|Sælgeren kan svare. Hvert jurymedlem læser begge sider og stemmer med en skriftlig begrundelse.
+200|To stemmer afgør: pengene går tilbage til køberen eller til sælgeren.
+201|Sælgeren kan stadig refundere, eller køberen kan bekræfte.
+202|Svar på tvisten
+203|sag(er) venter på din stemme.
+204|Tvister afgjort af borgerjuryer.
+205|Din stemme er registreret. Tak for din tjeneste.
+206|Dit svar er i sagsmappen.
+207|Statistikkontoret
+208|Statistik
+209|Stempler
+210|højeste
+211|Offentlige tal for hele økonomien, talt fra hovedbogen. Demoborgeres handler er medregnet og bruger test-USDC.
+212|Handel på 30 dage
+213|Pengenes hastighed
+214|Formuefordeling (Gini)
+215|Handel pr. dag
+216|Gennemførte ordrer pr. dag
+217|Nye borgere pr. dag
+218|borgere
+219|demoborgere
+220|Gennemsnitspris pr. marked
+221|Hvor pengene er
+222|Pengenes hastighed: handel på 30 dage divideret med USDC i omløb. Gini: 0 betyder, at alle har lige meget, 1 at én borger har alt.
+223|Offentlige tal for hele økonomien.
+224|Første salg
+225|Første køb
+226|Vælger
+227|Ti ordrer
+228|Kvalificeret
+229|I forretning
+230|Har haft embede
+231|Jurymedlem
+232|Virksomhedsejer
+233|Mine annoncer
+234|Redigér virksomhedsside
+235|ordrer
+236|lukket
+237|Luk
+238|Genåbn
+239|Slet
+240|Slet denne annonce for altid?
+241|Du har ingen annoncer endnu.
+242|Redigér annonce
+243|Fotos
+244|Forside
+245|Tilføj fotos
+246|flere tilladt
+247|For at udskifte et foto skal du sætte flueben i Fjern ved det gamle og tilføje det nye.
+248|Annullér denne ordre og få pengene tilbage?
+249|Annullér ordre
+250|Tvist
+251|Pengene bliver i deponering. Sælgeren kan refundere, eller køberen kan bekræfte; en borgerdomstol afgør resten.
+252|Noget er galt
+253|Hvad gik galt?
+254|Åbn en tvist
+255|Fjern billede
+256|Slet virksomhedssiden? Dine annoncer bliver.
+257|Slet virksomhedsside
+258|Fjern foto
+259|annulleret
+260|Ordre annulleret. Dine USDC er tilbage i tegnebogen.
+261|Tvist åbnet. Pengene bliver i deponering, indtil den er afgjort.
+262|Anmeldelse fjernet.
+263|Annonce opdateret.
+264|Annonce genåbnet.
+265|Annonce lukket. Du kan genåbne den når som helst.
+266|Annonce slettet.
+267|Foto fjernet.
+268|Billede fjernet.
+269|Virksomhedssiden slettet. Dine annoncer bliver på din profil.
+270|Ordre annulleret
+271|Opslag
+272|Rangliste
+273|Beskeder
+274|Besked
+275|Alle lande
+276|Lokalområdet
+277|Hele landet
+278|Alt
+279|Sortering
+280|Nyeste
+281|Mest synes godt om
+282|Laveste pris
+283|Tommel op
+284|Tommel ned
+285|Anmeldelser
+286|Ingen anmeldelser endnu. Kun købere, der har gennemført en ordre, kan skrive en.
+287|Spørg sælgeren først
+288|Fotos (op til 6)
+289|Fotos tilpasses automatisk. Det første er forsiden.
+290|Opret din virksomhedsside
+291|Fragtfirma (findes automatisk)
+292|Din anmeldelse
+293|Skriv en anmeldelse
+294|Stjerner
+295|Hvordan var det?
+296|Tjek, hvad vi læste i dit CV
+297|Intet gemmes, før du bekræfter. Ret alt, der er forkert. Selve CV-filen gemmes ikke.
+298|Overskrift
+299|Gem på min profil
+300|Annullér
+301|Tilføj
+302|Din virksomhedsside
+303|Virksomhedens navn
+304|Hvad tilbyder du?
+305|En butik, et værksted, en klinik, en gårdbod: én side, der samler alt, hvad du tilbyder. Kun navnet er nødvendigt; tilføj resten, når du vil.
+306|Om virksomheden (valgfrit)
+307|Billede eller logo (valgfrit)
+308|Se den offentlige side
+309|Produkter
+310|Tjenester
+311|Produkter og tjenester
+312|Mad og lokale råvarer
+313|Redigér
+314|Tilbydes
+315|Virksomhed
+316|venter på svar
+317|vil kontakte dig
+318|Ingen samtaler endnu. Brug Spørg sælgeren på en annonce eller Besked på en profil.
+319|Om
+320|Alle beskeder
+321|Dette er en demoborger, der ikke kan svare på beskeder.
+322|Denne samtale er lukket.
+323|Din anmodning venter. Du kan skrive igen, når den er accepteret.
+324|Præsentér dig selv. Den første besked er en kontaktanmodning.
+325|Skriv en besked
+326|Send
+327|Rangliste og statistik
+328|USDC i omløb
+329|Omdømme
+330|Optjenes gennem gennemførte ordrer, gode anmeldelser, kontrollerede kvalifikationer, afstemninger og embeder. Refusioner sænker det.
+331|Ingen har point endnu.
+332|Offentligt bidrag
+333|Skat indbetalt til statskassen gennem gennemførte salg.
+334|Ingen skat betalt endnu.
+335|Landenes liga
+336|Handel pr. marked
+337|Nytilkommen
+338|Indbygger
+339|Betroet borger
+340|Mester
+341|Nationens søjle
+342|Dit foto
+343|Upload foto
+344|Udfyld min profil fra mit CV
+345|CV-fil (PDF, Word .docx eller tekst)
+346|Læs mit CV
+347|Vi læser det, viser dig, hvad vi fandt, og du bekræfter. Filen gemmes ikke.
+348|Fliselæggermester, 12 års erfaring
+349|Links til dine andre sider
+350|En side til din butik, dit værksted eller din klinik. Den vises på din profil og samler alt, hvad du tilbyder.
+351|Foto gemt.
+352|Din virksomhedsside er gemt.
+353|Tak. Din anmeldelse er offentlig.
+354|Profilen er udfyldt fra dit CV. Tjek den, og ret alt, der er forkert.
+355|Pas
+356|Åbn dit pas
+357|Tryk for at åbne
+358|Demo
+359|Velkommen, borger. Dette er dit pas. Åbn det.
+360|Redigér mine oplysninger
+361|Guvernør
+362|Ingen guvernør endnu
+363|Du har stemt.
+364|Stem, eller stil op som kandidat.
+365|Dit land, dets skatter og hvad det har i kassen.
+366|Register
+367|Dine oplysninger og kvalifikationer.
+368|registreret
+369|Køb tjenester, varer og lokale råvarer.
+370|Værksted
+371|Tilbyd en tjeneste eller et produkt.
+372|udgivet
+373|Posthus
+374|Ordrer, leveringer og sporingsnumre.
+375|Dine USDC med hver bevægelse vist.
+376|Domstol
+377|Tvister afgjort af borgerjuryer. Åbner senere.
+378|Told
+379|Handel mellem lande. Åbner senere.
+380|Dine første skridt
+381|Hent dine test-USDC
+382|Fortæl, hvor du bor, og hvad du laver
+383|Tilbyd en tjeneste eller et produkt
+384|Stem på en guvernør
+385|Køb eller sælg én gang
+386|En borger har foreslået dig som guvernør.
+387|Svar i forsamlingen
+388|Borgerne vælger guvernør hver måned. Guvernøren fastsætter skatterne inden for faste grænser.
+389|Det første valg afgør.
+390|Ændr skatterne
+391|Grænser: tjenester 1 til 5 %, varer 0,5 til 2 %. Gælder kun nye ordrer.
+392|Valg
+393|Lukker den
+394|afgivne stemmer
+395|stemmer
+396|Foreslået af
+397|Din stemme
+398|Stem
+399|Ingen kandidater endnu. Bliv den første.
+400|har foreslået dig som guvernør.
+401|Acceptér
+402|Afslå
+403|Træk mit kandidatur tilbage
+404|Stil op som kandidat
+405|Hvad vil du gøre som guvernør?
+406|Foreslå en anden borger
+407|Nummeret står i hvert pas. Borgeren skal acceptere, før vedkommende kommer på listen.
+408|Foreslå
+409|Kun borgere i dette land kan stemme her.
+410|Statstidende
+411|Intet offentliggjort endnu.
+412|Du stiller op som guvernør.
+413|Forslag sendt. Det vises på listen, når borgeren accepterer.
+414|Forslag afslået.
+415|Du er ikke længere kandidat.
+416|Din stemme er registreret. Du kan ændre den, indtil valget lukker.
+417|Skatterne er opdateret og offentliggjort i statstidende.
+418|suspenderet
+419|Denne konto er suspenderet. Skriv til support@econarca.com.
+420|Søg
+421|Kategori
+422|Alle kategorier
+423|Søg i annoncer
+424|Design
+425|Programmering
+426|Skrivning og oversættelse
+427|Undervisning
+428|Forretning og regnskab
+429|Foto og video
+430|Byggeri og reparationer
+431|VVS
+432|El
+433|Maling
+434|Køkkener og montering
+435|Have
+436|Rengøring
+437|Hjem
+438|Tøj
+439|Kunsthåndværk
+440|Mad og drikke
+441|Elektronik
+442|Skønhed
+443|Cykler og sport
+444|Musik
+445|Bøger
+446|Møbler
+447|Bageri
+448|Frugt og grønt
+449|Mejeri og æg
+450|Måltider
+451|Honning og syltetøj
+452|Andet
+453|Invitér
+454|Dit invitationslink
+455|Del dette link. Folk, der tilmelder sig gennem det, er borgere, du har introduceret.
+456|Borgere, du har introduceret
+457|Ingen endnu.
+458|Hver måned deles 49 % af platformens overskud mellem borgerne efter bidrag: provisioner fra borgere, du har introduceret (deres første 24 måneder), plus 70 % af provisionerne på dit eget salg, øget for loyalitet. Der betales intet for tilmeldinger alene.
+459|tilmeldt
+460|Importtold
+461|Varer købt fra et andet land betaler importtold til købers land. Hver regering fastsætter sin egen sats fra 0 til 5 %.
+462|Eksport
+463|Import
+464|Handel mellem lande
+465|Frigives automatisk til sælgeren den
+466|medmindre du åbner en tvist.
+467|Slet min konto
+468|Din profil, dine annoncer, beskeder og din virksomhedsside fjernes. Ordrer og anmeldelser bliver uden dit navn. Det kan ikke fortrydes.
+469|Afslut eller annullér dine åbne ordrer først.
+470|Konto slettet.
+471|Importtold %
+472|gennemførte salg
+473|Kopiér
+474|Betaling i etaper (valgfrit)
+475|Til arbejde i trin. Køberen betaler alt til deponering og frigiver hver etape, når den er færdig.
+476|Etape
+477|Andel %
+478|Hver etape skal have et navn og en andel i procent.
+479|Etaper gælder kun tjenester og arbejde på stedet.
+480|Brug to til fire etaper på mindst 5 % hver, som tilsammen giver 100 %.
+481|Denne etape kan ikke frigives.
+482|Frigiv etaperne i rækkefølge.
+483|Betales i etaper
+484|Frigiv denne etape
+485|frigivet
+486|i deponering
+487|Etape frigivet til sælgeren.
+488|Returneret til køberen
+489|Avis
+490|Opslag og jobtilbud fra borgere ved siden af den officielle statstidende.
+491|Opslag
+492|Jobtilbud
+493|Søges
+494|Begivenhed
+495|Alle
+496|Lav et opslag
+497|Type
+498|Tekst
+499|Kun borgere i dette land kan skrive i dets avis.
+500|Giv opslaget en titel.
+501|Vælg en type opslag.
+502|Grænsen er tre opslag om dagen.
+503|Dit opslag er i avisen.
+504|Opslag fjernet.
+505|Ingen opslag endnu. Bliv den første.
+506|Læs avisen
+507|Officiel statstidende
+508|Selskab
+509|Et selskab er et offentligt navn og et team. Hver person får stadig betaling for sine egne annoncer.
+510|Invitationer
+511|inviterer dig til at blive en del af
+512|Stift et selskab
+513|Selskabets navn
+514|Om selskabet
+515|Stift selskabet
+516|Personer
+517|Stifter
+518|Medlem
+519|inviteret
+520|Invitér en borger
+521|Redigér selskabet
+522|Lukke dette selskab? Dets annoncer bliver hos sælgerne.
+523|Luk selskabet
+524|Forlad selskabet
+525|Intet tilbydes under dette navn endnu.
+526|Tilbyd dette under selskabets navn
+527|Tilbydes af
+528|Arbejder hos
+529|Invitér til mit selskab
+530|invitation(er) venter på dit svar.
+531|Arbejd sammen med andre under ét navn.
+532|Selskab stiftet. Invitér de folk, du arbejder med.
+533|Gemt.
+534|Invitation sendt. Den vises i deres pas.
+535|Velkommen i selskabet.
+536|Invitation afslået.
+537|Du har forladt selskabet.
+538|Fjernet fra selskabet.
+539|Selskab lukket.
+540|Giv selskabet et navn.
+541|Du hører allerede til et selskab. Forlad det først.
+542|Et selskab med dette navn findes allerede.
+543|Kun stifteren kan gøre det.
+544|Ingen borger har det nummer.
+545|Et selskab kan indtil videre have op til 50 personer.
+546|Denne invitation er ikke længere åben.
+547|Stifteren kan ikke forlade. Luk selskabet i stedet.
+548|Borgmester
+549|Ingen borgmester endnu
+550|Borgmesteren taler for byen. Vælges hver måned af de borgere, der bor her.
+551|En borgmester vælges, når tre borgere bor her.
+552|borgere bor her
+553|Hvad vil du gøre som borgmester?
+554|Angiv din by i dine oplysninger for at deltage her.
+555|Ingen bor her endnu.
+556|Annoncer fra denne by
+557|Intet tilbydes fra denne by endnu.
+558|Kun borgere, der bor i denne by, kan gøre det.
+559|Du står på kandidatlisten.
+560|Kandidatur trukket tilbage.
+561|Din stemme er registreret.
+562|Denne kandidat er ikke på listen.
+563|Varslet ændring af provision
+564|Nye satser gælder ordrer købt fra
+565|I dag
+566|By eller landsby
+567|Skriv din by eller landsby. Tilføj kommune eller region for at indsnævre listen.
+568|Stednavne: GeoNames, CC BY 4.0.
+569|Grupper
+570|Saml jer om et fag, en interesse eller et sted. Skriv opslag, kommentér og mød de andre medlemmer.
+571|anmodning(er) om at blive medlem venter på dit svar.
+572|Søg grupper
+573|Emne
+574|Alle emner
+575|Kun mit land
+576|Mine grupper
+577|Hele verden
+578|lukket gruppe
+579|medlemmer
+580|anmodet
+581|Ingen grupper passer. Start den første.
+582|Start en gruppe
+583|Gruppens navn
+584|Hvad handler gruppen om?
+585|Hvem er den for?
+586|Lukket gruppe: folk anmoder om at blive medlem, og kun medlemmer læser opslagene
+587|Start gruppen
+588|Startet af
+589|Log ind for at blive medlem
+590|Anmod om at blive medlem
+591|Bliv medlem af gruppen
+592|Træk anmodningen tilbage
+593|Forlad gruppen
+594|Alle grupper
+595|Del noget med gruppen
+596|Foto (valgfrit)
+597|Slå op
+598|Dette er en lukket gruppe. Opslagene læses kun af medlemmer.
+599|Skriv en kommentar
+600|Fjern dette opslag?
+601|Fjern opslag
+602|Intet slået op endnu. Bliv den første.
+603|Medlemmer
+604|Ejer
+605|Redigér gruppen
+606|Slet denne gruppe og dens opslag?
+607|Slet gruppen
+608|gruppe(r), du er medlem af.
+609|Mød folk med samme fag eller interesse.
+610|Håndværk og byggeri
+611|Landbrug og have
+612|Mad og madlavning
+613|Teknologi
+614|Kunsthåndværk og skaben
+615|Lokalliv
+616|Kultur og kunst
+617|Sport og friluftsliv
+618|Læring og sprog
+619|Gruppe oprettet. Del dens side for at få folk med.
+620|Du er med i gruppen.
+621|Anmodning sendt. Gruppens ejer bestemmer.
+622|Du har forladt gruppen.
+623|Fjernet fra gruppen.
+624|Gruppe slettet.
+625|Giv gruppen et navn.
+626|En gruppe med dette navn findes allerede.
+627|Du kan drive op til fem grupper.
+628|Kun gruppens ejer kan gøre det.
+629|Bliv medlem af gruppen først.
+630|Denne gruppe findes ikke længere.
+631|Ejeren kan ikke forlade. Slet gruppen i stedet.
+632|Skriv noget, eller tilføj et foto.
+633|Grænsen er tyve opslag om dagen.
+634|Dette opslag findes ikke længere.
+635|Skriv en kommentar først.
+636|Du kan ikke fjerne dette opslag.
+637|Du kan ikke fjerne denne kommentar.
+638|Køb og salg
+639|Mit land
+640|Hele økonomien
+641|Hjælp
+642|Køb
+643|Min virksomhedsside
+644|Landets forside
+645|Min by
+646|Menu
+647|Sådan fungerer det
+648|Vis mig rundt
+649|Alt, hvad der tilbydes: tjenester, arbejde på stedet, butiksvarer, brugte ting og lokal mad. Filtrér efter land, by, marked eller kategori.
+650|Tilbyd en tjeneste, et job, du kan udføre, et produkt eller noget, du ikke længere har brug for. Du fastsætter prisen; køberne betaler til deponering.
+651|Redigér, sæt på pause eller slet det, du tilbyder, og udskift dets fotos.
+652|Det, du har købt og solgt. Markér som leveret, bekræft, frigiv en etape, annullér, refundér eller åbn en tvist her.
+653|Din saldo og hver betaling ind og ud. I piloten henter du gratis test-USDC her.
+654|Private samtaler. En ny kontakt spørger først; du accepterer eller afslår.
+655|En offentlig side for din butik, dit værksted eller din tjeneste med dine annoncer.
+656|Arbejd sammen med andre under ét navn. Invitér folk; hver får stadig betaling for sine egne annoncer.
+657|Dit lands fem markeder, dets statskasse, guvernør og seneste annoncer.
+658|Vælg guvernør hver måned, stil op som kandidat, og se de skatter, guvernøren fastsætter.
+659|Opslag, jobtilbud og begivenheder fra borgere ved siden af den officielle statstidende.
+660|Menneskene og annoncerne i din by eller landsby og dens valgte borgmester.
+661|Tvister mellem køber og sælger afgøres af tre borgere udtrukket ved lodtrækning. Du kan blive indkaldt.
+662|Den importtold, hvert land opkræver på varer købt i udlandet, og handlen mellem landene.
+663|Borgerne med bedst omdømme, de største bidragydere og hvordan landene klarer sig.
+664|Dit invitationslink og den månedlige bonus, der deles med borgere, som skaber rigtig handel.
+665|Dit hjem: identitet, omdømme, de stempler, du har optjent, og dørene til hver institution.
+666|Foto, sted, erhverv, kvalifikationer, CV, sociale links og adgangskode.
+667|Sådan ser andre borgere dig.
+668|Kortet: kontinenter, lande og byer. Gå ind i et hvilket som helst åbent land, og se dig omkring.
+669|Alle lande med deres borgere, produktion og skattesatser.
+670|Bevis for, at hver pengeenhed er redegjort for, og enhver varslet ændring af provision.
+671|Alt i Econarca, og hvad hver del er til.
+672|Hvad Econarca er, dine første ti minutter, og hvordan et køb foregår.
+673|En kort rundvisning i menuen. Den tager et halvt minut.
+674|Skriv til os, når noget er uklart eller ikke virker.
+675|Sådan fungerer Econarca
+676|Econarca er en nation af mennesker, der handler rigtige ting med hinanden: tjenester, arbejde på stedet, butiksvarer, brugte ting og lokal mad.
+677|Du er borger i dit land. Borgerne vælger en guvernør, betaler en lille skat af det, de sælger, og afgør tvister ved deres egen domstol.
+678|Under piloten er alle penge test-USDC. Intet her koster eller giver rigtige penge endnu.
+679|Dine første ti minutter
+680|Få dit pas
+681|Opret dig, vælg dit land og din by eller landsby.
+682|Åbn Tegnebogen, og tag de gratis testpenge, så du kan prøve at købe.
+683|Fortæl, hvad du laver
+684|Tilføj dit erhverv, dine færdigheder, et foto og dine kvalifikationer, eller upload dit CV.
+685|Tilbyd noget
+686|Åbn Sælg, og opret en tjeneste, et job, et produkt eller en ting med fotos og pris.
+687|Køb noget
+688|Find det under Køb, og betal. Pengene venter i deponering, indtil du har fået det, du har betalt for.
+689|Deltag
+690|Stem på din guvernør, bliv medlem af en gruppe, læs avisen.
+691|Sådan foregår et køb
+692|Du betaler. Pengene forlader din tegnebog og venter i deponering. Sælgeren kan ikke røre dem endnu.
+693|Sælgeren leverer og markerer ordren som leveret, med sporingsnummer for pakker.
+694|Du bekræfter, og sælgeren får betaling. Gør du intet i 7 dage, frigives ordren af sig selv.
+695|Er noget galt, så åbn en tvist. Sælgeren kan refundere dig, eller en jury på tre borgere afgør.
+696|Hvor pengene går hen
+697|Køberen betaler den angivne pris. Sælgeren modtager den minus platformens provision og landets skat; begge vises på hver annonce, før du køber.
+698|Skatten går til statskassen i sælgerens land. Satserne er offentlige, og guvernøren kan kun ændre dem inden for faste grænser.
+699|Hvad hver menu gør
+700|Spørgsmål? Skriv til
+701|Velkommen til Econarca
+702|Alt, hvad borgerne tilbyder, nær dig eller hvor som helst.
+703|Tilbyd dit arbejde, dine produkter eller ting, du ikke længere har brug for.
+704|Følg det, du har købt og solgt. Bekræft, eller åbn en tvist.
+705|Din identitet og dørene til dit lands institutioner.
+706|Dette er din saldo. Tryk for at åbne tegnebogen.
+707|Hver del af Econarca med en linje om, hvad den er til. Guiden er der også.
+708|Næste
+709|Spring over
+710|Færdig
+711|Hvad er denne side?
+712|Virksomheder
+713|Virksomheder og fagfolk
+714|Butikker, værksteder, gårde og fagfolk efter land, by og fag.
+715|Fagfolk
+716|Område
+717|Alle områder
+718|Fag
+719|Alle fag
+720|Navn eller tjeneste
+721|tilbyder
+722|Ingen passer endnu. Ændr filtrene.
+723|Ingen virksomhed passer. Ændr filtrene, eller opret din egen.
+724|Fag eller branche
+725|Vælg den nærmeste
+726|Tjenester eller produkter adskilt med komma (valgfrit)
+727|Med et fag vises din side i virksomhedskataloget under det fag og din by.
+728|Byggeri og renovering
+729|Entreprenør
+730|Murer
+731|Tømrer og snedker
+732|Tagdækker
+733|Fliselægger
+734|Pudser og gipsmontør
+735|Maler
+736|Gulvlægger
+737|Vindues- og dørmontør
+738|Isolering og facade
+739|Beton og fundamenter
+740|Stilladsbygger
+741|Nedrivning og udgravning
+742|Belægning og anlægsgartner
+743|Arkitekt
+744|Statiker
+745|Landinspektør
+746|Byggeleder
+747|Indretningsarkitekt
+748|Installationer og reparationer i hjemmet
+749|Blikkenslager
+750|Elektriker
+751|Varmetekniker
+752|Gasmontør
+753|Aircondition og ventilation
+754|Solcelleinstallatør
+755|Låsesmed
+756|Reparation af hvidevarer
+757|Altmuligmand
+758|Skorstensfejer
+759|Skadedyrsbekæmpelse
+760|Installatør af alarm og kameraer
+761|Brøndboring og vandanlæg
+762|Elevatortekniker
+763|Rengøring, have og husholdning
+764|Rengøring af private hjem
+765|Kontor- og erhvervsrengøring
+766|Vinduespudsning
+767|Rens af tæpper og møbler
+768|Vask og strygning
+769|Gartner
+770|Træplejer
+771|Husholderske
+772|Flytning
+773|Bortkørsel af affald og byggeaffald
+774|Snerydning
+775|Køretøjer og transport
+776|Automekaniker
+777|Autoelektriker
+778|Karrosseri og autolakering
+779|Dækservice
+780|Bilvask og klargøring
+781|Synshal
+782|Motorcykelreparation
+783|Cykelreparation
+784|Taxa og privatchauffør
+785|Bud og levering
+786|Vognmand og lastbiltransport
+787|Buschauffør
+788|Bugsering og vejhjælp
+789|Kørelærer
+790|Udlejning af biler og varevogne
+791|Reparation af landbrugsmaskiner
+792|Bådreparation og service
+793|Landbrug, skovbrug og fiskeri
+794|Planteavler
+795|Grøntsagsavler
+796|Frugtavler
+797|Husdyrbruger
+798|Mælkeproducent
+799|Fjerkræ og æg
+800|Biavler
+801|Vinavler
+802|Hyrde
+803|Fisker og fiskeopdrætter
+804|Skovarbejder
+805|Planteskole
+806|Maskinstation
+807|Svampeavler
+808|Urte- og blomsteravler
+809|Agronom
+810|Konditori og kager
+811|Slagter
+812|Ostemager
+813|Restaurant
+814|Café
+815|Fastfood og takeaway
+816|Catering
+817|Kok
+818|Bartender og barista
+819|Tjener
+820|Konserves og hjemmelavet mad
+821|Bryggeri, vingård eller destilleri
+822|Dagligvarebutik
+823|Markedsbod
+824|Møller
+825|Is og slik
+826|Butikker og varer
+827|Tøj og sko
+828|Elektronik og telefoner
+829|Computere og tilbehør
+830|Varer til hus og have
+831|Byggematerialer
+832|Værktøj og isenkram
+833|Bøger og papirvarer
+834|Legetøj og børneartikler
+835|Sportsudstyr
+836|Kosmetik og parfume
+837|Smykker og ure
+838|Blomster og planter
+839|Dyreartikler
+840|Apotek og sundhedsprodukter
+841|Antikviteter og samlerobjekter
+842|Autodele
+843|Genbrugsbutik
+844|Gaver og souvenirs
+845|Musikinstrumenter
+846|Netbutik
+847|Håndværk og produktion
+848|Skrædder og syerske
+849|Skomager
+850|Møbelsnedker
+851|Smed og metalarbejder
+852|Svejser
+853|Keramiker
+854|Glaspuster
+855|Guldsmed
+856|Lædervarearbejder
+857|Møbelpolstrer
+858|Trykkeri
+859|Stenhugger
+860|Strik og tekstil
+861|Producent af lys og sæbe
+862|Legetøjsmager
+863|Maskinarbejder og CNC-operatør
+864|3D-print
+865|Emballageproducent
+866|Fabriksoperatør
+867|Urmager
+868|Reparation af telefoner og elektronik
+869|Teknologi og software
+870|Softwareudvikler
+871|Webudvikler
+872|App-udvikler
+873|Spiludvikler
+874|Dataanalytiker
+875|AI- og maskinlæringsingeniør
+876|Systemadministrator
+877|Cybersikkerhedsspecialist
+878|IT-support og computerreparation
+879|Netværksinstallatør
+880|Databaseadministrator
+881|Softwaretester
+882|UX- og UI-designer
+883|Elektronik- og embedded-ingeniør
+884|Robotingeniør
+885|Cloud- og hostingtjenester
+886|Design, medier og kunst
+887|Grafisk designer
+888|Illustrator
+889|Fotograf
+890|Videograf og videoredigerer
+891|Animator og 3D-kunstner
+892|Musiker
+893|Sanger
+894|DJ og lydtekniker
+895|Skuespiller og performer
+896|Maler og billedhugger
+897|Skribent og tekstforfatter
+898|Journalist
+899|Oversætter og tolk
+900|Speaker
+901|Modedesigner
+902|Tatovør
+903|Redaktør og korrekturlæser
+904|Markedsføring og salg
+905|Digital markedsføring
+906|Ansvarlig for sociale medier
+907|SEO-specialist
+908|Reklame
+909|PR
+910|Salgsagent
+911|Markedsanalyse
+912|Arrangør af events
+913|Brandkonsulent
+914|Callcenter og kundeservice
+915|Forretning, økonomi og jura
+916|Regnskabskonsulent
+917|Bogholder
+918|Skatterådgiver
+919|Revisor
+920|Advokat
+921|Notar
+922|Finansiel rådgiver
+923|Forsikringsagent
+924|Virksomhedskonsulent
+925|Rekruttering og HR
+926|Projektleder
+927|Virtuel assistent
+928|Sekretær og kontoradministration
+929|Ejendomsmægler
+930|Ejendomsadministrator
+931|Toldspeditør
+932|Låne- og realkreditformidler
+933|Virksomhedsstifter eller direktør
+934|Uddannelse og undervisning
+935|Skolelærer
+936|Privatlærer
+937|Sproglærer
+938|Musiklærer
+939|Pædagog i børnehave
+940|Universitetsunderviser
+941|Erhvervsunderviser
+942|Sportstræner
+943|Danselærer
+944|Eksamensforberedelse
+945|Specialpædagog
+946|Bibliotekar
+947|Skaber af onlinekurser
+948|Sundhed og omsorg
+949|Læge
+950|Tandlæge
+951|Sygeplejerske
+952|Farmaceut
+953|Fysioterapeut
+954|Psykolog og terapeut
+955|Optiker
+956|Diætist
+957|Jordemoder
+958|Ældrepleje
+959|Babysitter og barnepige
+960|Massør
+961|Dyrlæge
+962|Tandtekniker
+963|Ambulancebehandler
+964|Talepædagog
+965|Bioanalytiker
+966|Skønhed og velvære
+967|Frisør
+968|Barber
+969|Kosmetolog
+970|Manicure og pedicure
+971|Makeupartist
+972|Spa og sauna
+973|Personlig træner
+974|Yoga- og pilatesinstruktør
+975|Turisme, gæstfrihed og events
+976|Hotel eller gæstehus
+977|Landturisme
+978|Guide
+979|Rejsebureau
+980|Eventplanlægger
+981|Bryllupstjenester
+982|Børneunderholder
+983|Udlejning af lokaler
+984|Camping
+985|Bjerg- og skiguide
+986|Receptionist
+987|Energi, industri og miljø
+988|Elektroingeniør
+989|Maskiningeniør
+990|Kemiingeniør
+991|Bygningsingeniør
+992|Industritekniker
+993|Minedrift og stenbrud
+994|Olie og gas
+995|Vedvarende energi
+996|Vand og kloak
+997|Genbrug og affaldshåndtering
+998|Miljøkonsulent
+999|Laborant
+1000|Kvalitetskontrollant
+1001|Arbejdsmiljørepræsentant
+1002|Logistik og handel
+1003|Lagerarbejder
+1004|Speditør
+1005|Grossist
+1006|Pakker
+1007|Disponent
+1008|Posttjenester
+1009|Skibsfart og havnetjenester
+1010|Luftfartstjenester
+1011|Jernbanetjenester
+1012|Truckfører
+1013|Offentlig tjeneste og fællesskab
+1014|Offentligt ansat
+1015|Socialrådgiver
+1016|Vagt
+1017|Brandmand og redning
+1018|Politibetjent
+1019|Forsvaret
+1020|Præst
+1021|Medarbejder i velgørenhed og NGO
+1022|Bedemand
+1023|Lokal organisator
+1024|Dyr og kæledyr
+1025|Hundetræner
+1026|Dyrefrisør
+1027|Dyrepasser og hundeluftning
+1028|Opdrætter
+1029|Rideskole og stald
+1030|Hovslager
+1031|Videnskab og forskning
+1032|Forsker
+1033|Biolog
+1034|Kemiker
+1035|Fysiker
+1036|Matematiker og statistiker
+1037|Geolog
+1038|Økonom
+1039|Historiker og arkæolog
+1040|Meteorolog
+1041|Studerende
+1042|Pensionist
+1043|Hjemmegående
+1044|Jobsøgende
+1045|Ufaglært arbejder
+1046|Sæsonarbejder
+1047|Freelancer
+1048|Andet erhverv
+1049|Vis min virksomhedsside i Google og andre søgemaskiner
+1050|Vis min profil i Google og andre søgemaskiner
+1051|Vis mine annoncer i Google og andre søgemaskiner
+1052|Du bestemmer. Slå hver af dem fra når som helst; søgemaskinerne fjerner siden ved næste besøg.
+1053|Sender…
+1054|Uploader
+1055|Fotoet er større end 20 MB. Vælg et mindre.
+1056|Det blev ikke sendt. Tjek din forbindelse, og prøv igen.
+1057|hvad denne institution er
+1058|Hvad den er til
+1059|Hvem der styrer den
+1060|Hvad du kan gøre her
+1061|Pengene
+1062|Din nations hjem: dens markeder, institutioner og mennesker.
+1063|Borgerne. De vælger en guvernør hver måned; ingen ejer et land.
+1064|Gennemse de fem markeder, gå ind i institutionerne, mød virksomheder og grupper, læs avisen.
+1065|En lille skat på hvert salg går til landets statskasse. Borgerne bestemmer, hvordan den bruges.
+1066|Hvor landet styres: valg, skatter og den officielle statstidende.
+1067|Guvernøren, valgt for en måned af borgerne, én stemme hver.
+1068|Stem, stil op som kandidat, foreslå en anden borger, og læs hver beslutning i statstidende.
+1069|Guvernøren fastsætter skatten på salg (tjenester 1 til 5 %, varer 0,5 til 2 %) og importtolden (0 til 5 %). Pengene går til statskassen, aldrig til guvernøren.
+1070|Landets offentlige penge: hver opkrævet og hver brugt enhed, åbent.
+1071|Guvernøren foreslår hver betaling; borgerne godkender eller afviser den ved afstemning.
+1072|Se, hvor pengene kom fra, stem om udgiftsforslag, og kontrollér hver betaling.
+1073|Kun fem formål er tilladt: tilskud til nytilkomne, markedsføring af lokale sælgere, uddannelse, konkurrencepræmier og offentlige arbejder. Guvernøren kan ikke få betaling derfra.
+1074|Hvor en uenighed mellem køber og sælger afgøres.
+1075|Tre borgere udtrukket ved lodtrækning for hver sag. Ikke operatøren, ikke guvernøren.
+1076|Bliver du indkaldt, så læs begge sider og stem. Er du i en tvist, så fremlæg din sag på ordren.
+1077|Den omstridte betaling bliver i deponering, indtil juryen afgør, hvem der får den. Jurymedlemmer får endnu ikke betaling.
+1078|Grænsen mellem lande: hvad hvert land opkræver på varer købt i udlandet.
+1079|Hvert lands guvernør fastsætter dets importtold mellem 0 og 5 %.
+1080|Sammenlign told, og se, hvor meget hvert land sælger til og køber fra de andre.
+1081|Tolden betales af køberen oven i prisen og går til statskassen i købers land. Tjenester krydser grænser frit.
+1082|Landets opslagstavle: opslag, jobtilbud, søges-annoncer og begivenheder.
+1083|Enhver borger kan slå op, op til tre opslag om dagen. Statstidende ved siden af er den officielle optegnelse.
+1084|Lav et opslag, svar på et med en besked, og følg, hvad regeringen har besluttet.
+1085|Det er gratis at slå op.
+1086|Hele økonomiens offentlige tal, de samme for alle.
+1087|Ingen redigerer dem: de tælles fra hovedbogen og ordrerne.
+1088|Se, hvor meget der produceres og handles, hvor, og hvordan landene klarer sig.
+1089|Hvert viste beløb er test-USDC under piloten.
+1090|Din by eller landsby: dens mennesker, virksomheder og annoncer.
+1091|En borgmester valgt hver måned, når tre borgere bor her.
+1092|Find lokale virksomheder og naboer, stil op som borgmester, stem.
+1093|En by har endnu ikke sit eget budget; offentlige penge forvaltes af landets statskasse.
+1094|Beviset på, at pengene stemmer.
+1095|Selve hovedbogen: hver betaling skrives to gange, og summerne skal stemme.
+1096|Kontrollér, at udstedte penge er lig med beholdte penge, og se enhver varslet ændring af provision.
+1097|Platformens provision (1,5 til 5 % afhængigt af marked) betaler servere, udvikling og support; 49 % af overskuddet deles med borgerne gennem bidragsbonussen.
+1098|Hvert land bruger kun sin statskasse ved offentlig afstemning: guvernøren foreslår en betaling, og borgerne godkender eller afviser den.
+1099|Landets offentlige penge: hvor de kom fra, og de udgifter, borgerne stemmer om.
+1100|Venter på afstemning
+1101|Indtægter efter kilde
+1102|Skat på
+1103|Opkrævet i alt
+1104|Udbetalt
+1105|Udgiftsforslag
+1106|Et forslag vedtages med flere ja end nej og mindst tre stemmende. Så foretages betalingen automatisk.
+1107|til
+1108|Afstemningen lukker den
+1109|Ja
+1110|Nej
+1111|Træk forslaget tilbage
+1112|Ingen forslag endnu.
+1113|Foreslå en betaling
+1114|Formål
+1115|Beløb (USDC)
+1116|Modtager (borgernummer)
+1117|Hvorfor denne betaling?
+1118|En betaling må højst være 30 % af statskassen.
+1119|Guvernøren kan ikke være modtager.
+1120|Afgjorte forslag
+1121|Der er ikke foretaget nogen betaling endnu.
+1122|Seneste bevægelser
+1123|Intet har bevæget sig endnu.
+1124|Tilskud til nytilkomne
+1125|Markedsføring af lokale sælgere
+1126|Uddannelse
+1127|Konkurrencepræmier
+1128|Offentlige arbejder
+1129|afvist
+1130|bortfaldet
+1131|trukket tilbage
+1132|Kun guvernøren kan foreslå en betaling.
+1133|Vælg et formål.
+1134|Modtageren skal være borger i dette land.
+1135|Forklar betalingen med en sætning eller to.
+1136|Angiv et beløb, statskassen kan dække.
+1137|Op til tre forslag kan være åbne ad gangen.
+1138|Dette forslag er lukket.
+1139|Modtageren kan ikke stemme om denne betaling.
+1140|Forslaget er offentliggjort. Borgerne kan stemme i tre dage.
+1141|Forslaget er trukket tilbage.
+1142|Adresse på min offentlige side
+1143|Adresse på min virksomhedsside
+1144|Bogstaver, tal og bindestreger. Dette er linket, du deler.
+1145|Link til deling
+1146|Tilføj et produkt eller en tjeneste
+1147|Brug 3 til 30 bogstaver, tal eller bindestreger til din adresse.
+1148|Denne adresse er optaget. Vælg en anden.
+1149|Brug 3 til 40 bogstaver, tal eller bindestreger til din virksomheds adresse.
+1150|Mellemamerika og Caribien
+1151|Jeg er ledig til arbejde
+1152|Hvilket arbejde, hvornår og hvor
+1153|Fliser og maling, weekender, inden for 30 km fra Aarhus
+1154|Du behøver ikke en virksomhedsside. Borgere, der søger arbejdskraft, ser dig under Virksomheder, Fagfolk, Ledig til arbejde.
+1155|Vis mit CV på min offentlige side
+1156|Vis min profil og mit CV i Google og andre søgemaskiner
+1157|Mit CV
+1158|Erhvervserfaring, uddannelse og sprog. Tilføj dem manuelt, eller læs dem fra din CV-fil under Pasoplysninger.
+1159|Erhvervserfaring
+1160|Uddannelse
+1161|Sprog
+1162|Tilføj erhvervserfaring
+1163|Tilføj uddannelse
+1164|Tilføj et sprog
+1165|Niveau
+1166|modersmål, flydende, B2
+1167|Stillingsbetegnelse
+1168|Kursus eller grad
+1169|Arbejdsgiver
+1170|Skole eller universitet
+1171|By og land
+1172|Fra år
+1173|Til år
+1174|tomt = indtil nu
+1175|Hvad du lavede
+1176|Hvad du studerede
+1177|Tilføj til mit CV
+1178|nu
+1179|Ledig til arbejde
+1180|Kun du ser dit CV her. Slå det til under Mine oplysninger for at vise det for alle.
+1181|Vi fandt ingen daterede linjer om arbejde eller uddannelse i denne fil. Du kan tilføje dem manuelt under Mit CV.
+1182|Skriv i det mindste titlen.
+1183|Dit CV har allerede 60 linjer. Fjern en først.
+1184|Tilføjet til dit CV.
+1185|CV-linje gemt.
+1186|Fjernet fra dit CV.
+1187|I statskassen
+1188|Hver gennemført ordre betaler en lille skat til landet, og købere fra udlandet betaler importtold. De penge venter her, indtil borgerne bestemmer, hvordan de skal bruges.
+1189|Hvor de kommer fra
+1190|Udbetalt efter borgernes beslutning
+1191|Sådan bruges pengene
+1192|Ingen bruger statskassen alene. Hver runde går gennem fem trin, hver med en frist, og hvert trin er offentligt.
+1193|Nu, indtil
+1194|Runde
+1195|Læs forslagene nedenfor, og støt dem, du vil. Når forslagsdagene er slut, går de fem med mest støtte videre.
+1196|Denne rundes budget
+1197|halvdelen af statskassen
+1198|Guvernøren og rådet bestemmer, hvor meget af rundens budget hver af de fem får. Beløbene går til borgernes afstemning, når guvernøren og et flertal i rådet har underskrevet. Beslutter de ikke i tide, fastsættes beløbene i forhold til den støtte, hvert forslag fik.
+1199|Fastsat indtil videre
+1200|ansøgt
+1201|Gem og underskriv beløbene
+1202|Underskriv fordelingen
+1203|Underskrevet af
+1204|af
+1205|Sådan foreslår guvernøren og rådet at dele pengene. Stem ja for at udbetale, nej for at beholde pengene i statskassen. Mindst 51 % af de vægtede stemmer afgør; mindst fem borgere skal stemme.
+1206|Guvernøren besluttede ikke i tide, så beløbene blev fastsat i forhold til støtten.
+1207|I alt
+1208|stemmende
+1209|Ja, udbetal
+1210|Nej, behold pengene
+1211|Du kan ændre den, indtil afstemningen lukker.
+1212|Din stemme tæller
+1213|Den vokser med dit omdømme, op til tre gange.
+1214|Forslag
+1215|De fem endelige
+1216|Pengene går til
+1217|støtte
+1218|Træk tilbage
+1219|Støttet
+1220|Intet forslag endnu i denne runde. Enhver borger med rangen Indbygger kan stille det første.
+1221|Foreslå, hvordan pengene skal bruges
+1222|Hvad er pengene til?
+1223|Hvad skal pengene betale, og hvad får borgerne?
+1224|Hvem modtager pengene?
+1225|En virksomhed i dette land
+1226|En borger
+1227|Ansøgt beløb (USDC)
+1228|Op til rundens budget
+1229|Ét forslag pr. borger pr. runde. Guvernøren og rådet kan ikke modtage penge.
+1230|Offentliggør forslaget
+1231|For at stille forslag skal du have rangen Indbygger (20 point omdømme) og 14 dage som borger. Indtil da kan du støtte forslag.
+1232|Guvernør og råd
+1233|Den valgte guvernør udpeger op til fire rådgivere. Sammen fastsætter de beløbene i trin 3; ingen af dem må modtage penge fra en runde eller stemme om den.
+1234|se profilen
+1235|Ingen guvernør endnu: beløbene fastsættes i forhold til støtten.
+1236|rådgiver
+1237|Ingen rådgivere udpeget.
+1238|Udpeg en rådgiver
+1239|Mod falske konti
+1240|Hver stemme tæller med borgerens omdømme, 1 til 3 gange. En ny konto uden gennemført ordre, stemme eller jurytjeneste tæller 0.
+1241|Konti tæller fra deres 14. dag.
+1242|Flere konti registreret fra samme netværk tæller tilsammen én gang.
+1243|Den, der ville modtage pengene, kan ikke støtte eller stemme for dem, og det kan konti fra vedkommendes netværk heller ikke.
+1244|Guvernøren og rådet kan ikke modtage penge fra de runder, de beslutter om.
+1245|Hver betaling er en offentlig post i hovedbogen med navnet på modtageren.
+1246|Hvad hvert formål betyder
+1247|Hvor pengene gik hen
+1248|Tidligere runder
+1249|Seneste bevægelser på statskassens konto
+1250|Ny ovn til landsbyens bageri
+1251|Borgernummer eller offentlig adresse, for eksempel EA00000012
+1252|Borgernummer eller offentlig adresse
+1253|Tilskud til virksomheder
+1254|Penge til at starte eller udvikle en borgers virksomhed: værktøj, varelager, et værksted, en hjemmeside.
+1255|Hjælp til nytilkomne
+1256|Et første skub til borgere, der lige er kommet: deres første værktøj eller deres første annonce.
+1257|Et arbejde udført for alle i en by eller landsby, betalt til den borger, der udfører det: rengøring, reparationer, plantning.
+1258|Uddannelse og kurser
+1259|Et kursus, en lektion eller et certifikat til borgere, der vil lære et fag.
+1260|Reklame, der bringer købere til landets sælgere.
+1261|Konkurrencer og præmier
+1262|En konkurrence med præmier: bedste butik, bedste foto, månedens bedste anmeldelse.
+1263|Fællesskab og kultur
+1264|Begivenheder, grupper, lokalaviser og andet, der bringer borgerne sammen.
+1265|Enhver borger foreslår, hvordan pengene skal bruges, og hvem der modtager dem. Borgerne støtter de forslag, de kan lide.
+1266|De fem endelige
+1267|De fem forslag med mest støtte går videre.
+1268|Beløb
+1269|Guvernøren og rådet fastsætter, hvor meget hver af de fem får.
+1270|Borgernes afstemning
+1271|Hver borger stemmer om fordelingen. Mindst 51 % af de vægtede stemmer afgør.
+1272|Betaling
+1273|Pengene går fra statskassen til hver navngiven person, i den offentlige hovedbog.
+1274|Kun guvernøren udpeger rådet.
+1275|Guvernøren leder allerede rådet.
+1276|Rådet har højst fire rådgivere.
+1277|En rådgiver skal være borger i dette land med omdømme.
+1278|En rådgiver kan ikke være registreret fra guvernørens eget netværk.
+1279|Kun guvernøren eller rådgiveren kan gøre dette.
+1280|Forslagene er lukket for denne runde. Næste runde åbner efter afstemningen.
+1281|For at stille forslag skal du have rangen Indbygger (20 point omdømme) og 14 dage som borger.
+1282|Vælg, hvad pengene er til.
+1283|Giv forslaget en titel, og forklar med nogle sætninger, hvad pengene betaler, og hvad borgerne får.
+1284|Du har allerede et forslag i denne runde.
+1285|Den virksomhedsside findes ikke.
+1286|Pengene skal gå til en borger eller en virksomhed i dette land.
+1287|Guvernøren og rådet kan ikke modtage penge fra en runde, de beslutter om.
+1288|Støtten er lukket for dette forslag.
+1289|Du kan ikke støtte et forslag, der betaler dig eller dit eget netværk.
+1290|Kun forfatteren kan trække tilbage, og kun mens forslagene er åbne.
+1291|Beløb fastsættes kun i trin 3 af en runde.
+1292|Kun guvernøren fastsætter beløbene.
+1293|Giv mindst ét forslag et beløb.
+1294|Der er ingen fordeling at underskrive endnu.
+1295|Kun rådets medlemmer underskriver fordelingen.
+1296|Der er ingen fordeling at stemme om nu.
+1297|Guvernøren og rådet fastsætter beløbene; afstemningen tilhører de andre borgere.
+1298|Du ville modtage penge fra denne fordeling, så du stemmer ikke om den.
+1299|Kun borgere i dette land deltager.
+1300|Denne konto deltager ikke.
+1301|Din stemme tæller fra din 14. dag som borger.
+1302|Din stemme tæller, når du har omdømme: en gennemført ordre, en stemme eller en jurytjeneste.
+1303|Forslaget er offentliggjort. Borgerne kan støtte det, indtil forslagsdagene er slut.
+1304|Støtte trukket tilbage.
+1305|Beløbene er gemt og underskrevet. De går til borgernes afstemning, når et flertal i rådet har underskrevet.
+1306|Du har underskrevet fordelingen.
+1307|Din stemme er registreret. Du kan ændre den, indtil afstemningen lukker.
+1308|Rådgiver udpeget.
+1309|Fjernet fra rådet.
+1310|Borgerne. Enhver foreslår en anvendelse, de fem med mest støtte går videre, guvernøren og hans råd fastsætter beløbene, og alle borgere stemmer om fordelingen.
+1311|Foreslå en anvendelse (tilskud til en virksomhed, offentlige arbejder, uddannelse og mere), støt forslag, stem om fordelingen, og kontrollér hver betaling.
+1312|Syv formål, fra tilskud til virksomheder til fællesskab og kultur. Guvernøren og rådet kan ikke modtage penge, og stemmerne vægtes efter omdømme, så falske konti ikke tæller.
+1313|Landets offentlige penge: hvor de kommer fra, hvordan borgerne beslutter at bruge dem, og hvor de gik hen.
+1314|Hvad der har brug for dig i dag, dine penge og dit land.
+1315|Hej
+1316|Har brug for dig
+1317|indtil
+1318|Dine penge
+1319|Dine tilbud
+1320|Åbne ordrer
+1321|Intet venter på dig. Tilbyd noget, eller se, hvad dine naboer sælger.
+1322|Ordrer, der skal leveres
+1323|Leveringer, der skal bekræftes
+1324|Sager, der venter på din kendelse
+1325|Ulæste beskeder
+1326|Stem om statskassens fordeling
+1327|Støt et forslag til statskassen
+1328|Ingen fotos endnu. Annoncer med fotos sælger bedre.
+1329|Sælgeren har ikke tilføjet fotos.
+1330|Sådan fungerer salg
+1331|Du udgiver
+1332|Dit tilbud vises på det marked, du vælger, i dit land og på din virksomhedsside.
+1333|Køberen betaler til deponering
+1334|Pengene holdes sikkert, indtil arbejdet eller varerne er leveret. Ingen kan bruge dem imens.
+1335|Du leverer
+1336|Markér ordren som leveret. Ved store opgaver kan prisen deles i etaper; hver etape betales, når den er færdig.
+1337|Du får betaling
+1338|Når køberen bekræfter, eller automatisk efter 7 dage uden klage.
+1339|Gebyrer pr. marked
+1340|Dit land opkræver også en lille skat på hvert gennemført salg, fastsat af den valgte guvernør. Den går til statskassen.
+1341|Forside
+1342|Econarca er til vedligeholdelse et øjeblik. Du kan se dig omkring; ændringer er sat på pause.
+1343|By
+1344|Torv
+1345|Gammelt design
+1346|Sender.
+1347|Byen
+1348|Tryk på en bygning for at gå ind.
+1349|På byens torv
+1350|Steder i byen
+1351|Vælg dit land
+1352|Find et land
+1353|Verdenskort. Træk for at flytte, scroll eller knib for at zoome, tryk på et land.
+1354|Indlæser kortet
+1355|Zoom ind
+1356|Zoom ud
+1357|Hele verden
+1358|Alle lande som en liste
+1359|Hvad er nyt i dit arbejde eller i din by?
+1360|Foto
+1361|Slå op som
+1362|for at slå op, synes godt om og kommentere.
+1363|kommentarer
+1364|Der er stille på torvet. Bliv den første til at skrive.
+1365|Ældre opslag
+1366|Rundt i byen
+1367|Meddel det også på byens torv
+1368|Et par ord til torvet (valgfrit)
+1369|Rådhus
+1370|Vælg guvernøren, se rådet arbejde og de skatter, de fastsætter.
+1371|Landets penge: hvad der kom ind, og hvad borgerne besluttede at bruge dem på.
+1372|Retsbygning
+1373|Tre borgere udtrukket ved lodtrækning afgør tvister mellem køber og sælger.
+1374|Fem boder: arbejde online, arbejde på din adresse, butikker, brugte ting, lokal mad.
+1375|Laugshus
+1376|Hver virksomhed og fagperson i landet efter fag og by.
+1377|Byens torv
+1378|Hvad borgere og virksomheder slår op i dag. Sig noget, synes godt om, kommentér.
+1379|Dine ordrer: lever, bekræft, frigiv en etape, åbn en tvist.
+1380|Bank
+1381|Din tegnebog: saldo, hver betaling, gratis testpenge i piloten.
+1382|Opslag, job og begivenheder ved siden af den officielle statstidende.
+1383|Klubhuse
+1384|Grupper om et fag, en hobby eller et sted.
+1385|Havn
+1386|Handel med andre lande og den told, hvert land opkræver.
+1387|Observatorium
+1388|Hele økonomiens tal, talt fra hovedbogen.
+1389|Denne konto kan ikke slå op.
+1390|Ledig plads
+1391|Guvernøren udpeger op til fire rådgivere blandt borgere med godt omdømme. Sammen fastsætter de, hvor meget hver budgetanvendelse får; derefter stemmer borgerne.
+1392|Valg til rådet
+1393|Fire pladser. Hver borger har én stemme til rådet; de fire med flest stemmer vælges.
+1394|Stil op til rådet
+1395|Hvem vil du tale for i rådet?
+1396|Du kan stille op til ét embede ved hvert valg. At stille op til rådet fjerner dig fra listen over guvernørkandidater.
+1397|Rådsmedlem
+1398|Borgerne vælger de fire rådsmedlemmer, én stemme hver, så rådet taler for flere end flertallet. Sammen med guvernøren fastsætter de, hvor meget hver budgetanvendelse får; derefter stemmer borgerne.
+1399|Borgerne vælger guvernøren og de fire rådsmedlemmer hver måned. Sammen fastsætter de beløbene i trin 3; ingen af dem må modtage penge fra en runde eller stemme om den.
+1400|Træd tilbage
+1401|Intet råd valgt endnu. Næste valg besætter pladserne.
+1402|Du stiller op til rådet.
+1403|Du er trådt tilbage fra rådet.
+1404|Rådsmedlemmer vælges af borgerne. Kun medlemmet selv kan træde tilbage.
+1405|Et andet land
+1406|Du slår op på et andet lands torv. Det kan du gøre tre gange om dagen.
+1407|Vær venlig, og hold dig til emnet. Grove ord, gentagne opslag og mange links stoppes automatisk.
+1408|redigeret
+1409|Valgmuligheder
+1410|Reaktioner
+1411|Del
+1412|Link kopieret.
+1413|Du er her
+1414|Forrige foto
+1415|Næste foto
+1416|Fuld skærm
+1417|måned
+1418|Pilot: priserne er i test-USDC. Ingen rigtige penge skifter hænder her; mødes I personligt, kan I også aftale at betale i lokal valuta.
+1419|for
+1420|detaljer
+1421|Del i en af dine grupper
+1422|Gruppe
+1423|Et par ord (valgfrit)
+1424|Del i gruppen
+1425|Mere fra denne sælger
+1426|Kopiér link
+1427|Hvor arbejdet udføres, eller hvor tingen kan ses. Købere søger efter by.
+1428|Skriv så meget, du har brug for. En tom linje starter et nyt afsnit; en linje, der starter med -, bliver et punkt i en liste.
+1429|Fotos (op til 12)
+1430|Nogle ord blev ikke accepteret. En roligere version står i feltet: tjek den, og slå op igen.
+1431|For mange links i ét opslag. Behold højst tre.
+1432|Skriv venligst ikke alt med store bogstaver.
+1433|Gentag venligst ikke det samme tegn eller ord mange gange.
+1434|Du har allerede slået denne tekst op. Ændr den, eller slå noget nyt op.
+1435|Du kan slå op på et andet lands torv tre gange om dagen.
+1436|Kun forfatteren kan ændre dette opslag.
+1437|Du har allerede skrevet denne kommentar her.
+1438|For mange kommentarer på kort tid. Vent lidt, og prøv igen.
+1439|Kun forfatteren kan ændre denne kommentar.
+1440|Du har allerede slået denne tekst op i denne gruppe.
+1441|Dette tilbud er delt i denne gruppe inden for de seneste syv dage.
+1442|Angiv et gyldigt beløb
+1443|Beløbet skal være mellem 0,01 og 1.000.000
+1444|Angiv en gyldig e-mailadresse
+1445|Angiv et visningsnavn
+1446|Denne ordre er ikke i tvist.
+1447|Udleveringen af test-USDC er lukket indtil videre.
+1448|Test-USDC er allerede hentet for denne konto
+1449|En administratorkonto kan ikke slettes fra hjemmesiden.
+1450|Annoncen blev ikke fundet
+1451|Du kan ikke købe din egen annonce
+1452|Denne ordre kan ikke markeres som leveret
+1453|Denne ordre kan ikke bekræftes
+1454|Denne ordre kan ikke refunderes
+1455|Kun en ordre, der endnu ikke er leveret, kan annulleres.
+1456|Fortæl med en sætning eller to, hvad der gik galt.
+1457|Denne ordre kan ikke bestrides.
+1458|Vælg et marked
+1459|Angiv en titel
+1460|Angiv den by eller landsby, hvor dette tilbydes.
+1461|Nogle ord i titlen eller beskrivelsen blev ikke accepteret. Skriv dem venligst om.
+1462|Dette tilbud er ikke længere tilgængeligt.
+1463|Angiv borgernummeret på den person, du foreslår.
+1464|Ukendt handling.
+1465|Vælg din CV-fil først.
+1466|Intet brugbart blev fundet i dette CV. Udfyld felterne manuelt, eller prøv en PDF med rigtig tekst.
+1467|Forkert adgangskode. Intet blev ændret.
+1468|Skriv begrundelsen for denne ændring. Intet blev ændret.
+1469|Det ligner ikke en bekræftelseskode fra Google.
+1470|Huse og lejligheder
+1471|Biler og køretøjer
+1472|Lejligheder, huse, grunde og kontorer til salg eller leje, fra ejere og mæglere.
+1473|Biler, motorcykler, varevogne og dele, fra ejere og forhandlere.
+1474|Software og apps
+1475|Softwarelicenser
+1476|Lejligheder
+1477|Huse
+1478|Grunde
+1479|Kontorer og butikker
+1480|Værelser
+1481|Sommerhuse
+1482|Biler
+1483|Motorcykler
+1484|Varevogne og lastbiler
+1485|Landbrugsmaskiner
+1486|Dele og tilbehør
+1487|Både
+1488|Til salg eller leje
+1489|Areal (m²)
+1490|Etage
+1491|Byggeår
+1492|Opvarmning
+1493|Mærke
+1494|Model
+1495|Kilometer
+1496|Brændstof
+1497|Gearkasse
+1498|Til salg
+1499|Til leje, pr. måned
+1500|Benzin
+1501|Diesel
+1502|Hybrid
+1503|El
+1504|LPG
+1505|Manuel
+1506|Automatisk
+1507|Synes godt om
+1508|Elsker
+1509|Sjovt
+1510|Overraskende
+1511|Trist
+1512|Godt gået
+1513|Tvistcenter
+1514|Hvor sagen er
+1515|Personale
+1516|Næste skridt den
+1517|Svarer sælgeren ikke inden da, går pengene automatisk tilbage til køberen.
+1518|Klager ingen inden da, træder afgørelsen i kraft.
+1519|Bliver bedømmerne ikke færdige inden da, afgør Econarcas personale.
+1520|Åbn en sag
+1521|Skriv først til sælgeren: de fleste problemer ender der. Åbn en sag, når samtalen ikke hjalp. Pengene bliver i deponering, indtil sagen er afgjort.
+1522|Hvilken slags problem?
+1523|Hvad der var aftalt
+1524|Tilbuddet, prisen, datoen, hvad der var inkluderet.
+1525|Hvad der blev bedt om eller ændret senere
+1526|Hvad der gik galt
+1527|Dokumentation: fotos af varerne eller arbejdet, skærmbilleder af beskeder (op til 8)
+1528|Åbn sagen
+1529|Tilbuddet, som det var
+1530|Problem
+1531|Sagsmappe
+1532|Econarcas personale
+1533|Dokumentation
+1534|Intet i sagsmappen endnu.
+1535|Dit svar
+1536|Beløb, der skal returneres (kun ved delvis refusion)
+1537|Forklar
+1538|Dokumentation (op til 8 fotos)
+1539|Send mit svar
+1540|Sælgerens tilbud
+1541|Returnér en del af pengene
+1542|Afhjælp problemet inden en dato
+1543|Bed om en afgørelse
+1544|Muligt, efter sælgeren har svaret, eller efter tre dage.
+1545|Anke afgørelsen
+1546|Kun med nye fakta. Econarcas personale gennemgår hele sagen.
+1547|Anke
+1548|Tilføj dokumentation
+1549|Tilføj til sagsmappen
+1550|Afgør ud fra dokumentationen og det, der var aftalt. Købers og sælgers navne er skjult for dig.
+1551|Sådan afgøres sager, og de love, der beskytter dig
+1552|Afsluttede sager
+1553|Løst mellem parterne
+1554|Kvalificerede bedømmere
+1555|Sådan løses et problem
+1556|Tal sammen først
+1557|Skriv til den anden part fra ordren. De fleste problemer ender der.
+1558|Åbn en sag med dokumentation
+1559|Fortæl, hvad der var aftalt, hvad der blev bedt om senere, og hvad der gik galt; tilføj fotos. Pengene bliver i deponering.
+1560|Sælgeren har tre dage
+1561|Refusion, delvis refusion, afhjælpning inden en dato eller sin side med dokumentation. Intet svar betyder automatisk refusion.
+1562|Kvalificerede bedømmere afgør
+1563|Er I stadig uenige, afgør tre bedømmere med en lang og ren historik: refusion, betaling til sælgeren eller deling. Ikke ved lodtrækning.
+1564|Anke til personalet
+1565|Inden for to dage, med nye fakta. Ordrer af høj værdi går altid til Econarcas personale.
+1566|Dine sager
+1567|Bliv bedømmer
+1568|Bedømmere er borgere med en lang og ren historik. De vælges til hver sag efter erfaring på samme marked og efter, hvor få sager de har haft for nylig, aldrig ved lodtrækning og aldrig, hvis de har handlet med en af parterne.
+1569|Borger i mindst 90 dage
+1570|Mindst 10 gennemførte ordrer
+1571|Ingen tabt sag det seneste år
+1572|Du står på listen over bedømmere.
+1573|Forlad listen
+1574|Vejledning for bedømmere
+1575|Afgør kun ud fra det, der var aftalt, og dokumentationen i sagsmappen.
+1576|Manglende leveringsbevis tæller imod sælgeren; manglende bevis for fejl tæller imod køberen.
+1577|Vælg deling, når begge parter delvis har ret.
+1578|Kontakt aldrig parterne. Meld enhver interessekonflikt, og stem ikke.
+1579|Jeg har læst vejledningen og vil følge den.
+1580|Bliv en af bedømmerne
+1581|Du kan ikke bedømme sager endnu: se, hvad der stadig mangler.
+1582|Econarca forbinder købere og sælgere. Aftalen for hver ordre er mellem køberen og sælgeren; Econarca er ikke part i den og er ikke ansvarlig for varerne eller arbejdet. Det, Econarca gør, er at holde pengene i deponering og køre en retfærdig, dokumenteret proces for at afgøre, hvem der får dem.
+1583|Trinene og deres frister
+1584|Køberen åbner en sag med dokumentation. Tilbuddet, som det var, da ordren blev betalt, gemmes i sagsmappen.
+1585|Sælgeren har 3 dage til at svare. Uden svar refunderes køberen automatisk.
+1586|Opnås der ingen enighed, afgør tre kvalificerede bedømmere inden for 3 dage: refusion, betaling til sælgeren eller deling.
+1587|Afgørelsen træder i kraft efter 2 dage, medmindre en part anker med nye fakta; så afgør Econarcas personale.
+1588|Ordrer på 500 USDC eller mere og sager uden nok kvalificerede bedømmere afgøres af Econarcas personale.
+1589|Hvem kan bedømme
+1590|En borger i mindst 90 dage med mindst 10 gennemførte ordrer og ingen tabt sag det seneste år, som har læst vejledningen for bedømmere. Aldrig nogen, der har handlet med en af parterne eller er registreret fra samme netværk. Bedømmerne ser sagen uden parternes navne.
+1591|Gældende love
+1592|EU's forbrugerrettighedsdirektiv 2011/83/EU: når du køber på afstand fra en virksomhed, har du normalt 14 dages fortrydelsesret.
+1593|EU's direktiv om varekøb (EU) 2019/771: varer købt fra en virksomhed skal være i overensstemmelse med aftalen, med mindst to års lovpligtig reklamationsret.
+1594|EU's forordning om digitale tjenester (EU) 2022/2065: markedspladser skal identificere erhvervsdrivende sælgere (art. 30) og tilbyde et klagesystem (art. 20) og adgang til certificeret udenretlig tvistbilæggelse for platformens afgørelser (art. 21).
+1595|Salg mellem to privatpersoner er normalt ikke omfattet af forbrugerlovgivningen; aftalen mellem dem og dokumentationen afgør.
+1596|National forbrugerlovgivning gælder også: i Rumænien forbrugermyndigheden ANPC og den civile lovbog; i hvert land dets egen forbrugermyndighed og domstole.
+1597|EU's platform for onlinetvistbilæggelse lukkede den 20. juli 2025. Ved en forbrugertvist med en erhvervsdrivende sælger kan du stadig bruge et godkendt organ for alternativ tvistbilæggelse i dit land eller Det Europæiske Forbrugercenter, hvis sælgeren er i et andet EU-land.
+1598|En afgørelse på Econarca fratager dig ikke retten til at gå til domstolene eller en forbrugermyndighed.
+1599|Under piloten er alle penge test-USDC. Disse regler gennemgås af en advokat, før rigtige penge aktiveres.
+1600|Åbn sagsmappen
+1601|Skriv til sælgeren
+1602|Noget er galt: åbn en sag
+1603|Hvad er Econarca?
+1604|Econarca er en markedsplads og en borgernation: folk i {country} tilbyder tjenester, arbejde på adressen, varer, boliger og biler og driver deres egen statskasse, deres eget rådhus og tvistcenter.
+1605|Hvordan finder jeg arbejde eller kunder i {country}?
+1606|Bliv borger, vælg dit fag og din by, og udgiv det, du tilbyder. Købere søger efter marked, fag og by; din virksomhedsside og dit CV hjælper dem med at vælge dig.
+1607|Hvordan er mine penge beskyttet?
+1608|Køberen betaler til deponering. Pengene når sælgeren, når køberen bekræfter, efter frigivelsestiden eller efter en afgørelse fra tvistcentret.
+1609|Hvad koster det?
+1610|Det er gratis at udgive. En lille provision tages kun af gennemførte salg, og landets skat, fastsat af den valgte guvernør, går til dets statskasse. Alle satser er offentlige på siden om gennemsigtighed.
+1611|Er det rigtige penge?
+1612|Ikke endnu: piloten kører med test-USDC. Rigtige USDC slås til, når Econarca har nok borgere til, at det giver mening. Mødes I personligt, kan I også aftale at betale i lokal valuta uden for platformen.
+1613|Hvem styrer {country} på Econarca?
+1614|Dets borgere: hver måned vælger de en guvernør og fire rådsmedlemmer, og de stemmer om, hvordan statskassen bruges.
+1615|Spørgsmål om Econarca i {country}
+1616|Rigtige USDC: ikke endnu
+1617|I dag er hver saldo på Econarca test-USDC: den har ingen værdi og kan ikke hæves. Du kan stadig udgive, købe, sælge og bruge alle tjenester med den. Mødes du med en køber eller sælger personligt, kan I aftale at betale i lokal valuta uden for platformen; Econarca håndterer ikke de penge.
+1618|Rigtige USDC slås til, når Econarca har nok borgere til, at det giver mening. Så kan du modtage udbetalinger til dine egne tegnebøger. Du kan allerede nu gemme dine USDC-adresser her, gerne flere, og fjerne dem når som helst. Econarca beder aldrig om dine private nøgler eller gendannelsesord.
+1619|Tilføj en USDC-adresse
+1620|Netværk
+1621|Adresse
+1622|Navn (valgfrit)
+1623|For eksempel: tegnebogen på min telefon
+1624|Gem adressen
+1625|Juridiske oplysninger
+1626|Selskaber og registrerede enkeltmandsvirksomheder kan vise deres officielle oplysninger. De kontrolleres med det samme mod det offentlige register: ANAF i Rumænien, VIES for momsnumre i EU.
+1627|Bekræftet af
+1628|den
+1629|Juridisk navn
+1630|Virksomhedsnummer (CUI, registreringsnummer)
+1631|Momsnummer
+1632|Gem og kontrollér
+1633|Verificeret selskab
+1634|CVR-nr.
+1635|Moms
+1636|ikke kontrolleret
+1637|Åbnede sagen
+1638|Tilføjede dokumentation
+1639|Returnerede pengene
+1640|Tilbød delvis refusion
+1641|Tilbød at afhjælpe
+1642|Svarede og var uenig
+1643|Accepterede tilbuddet
+1644|Afslog tilbuddet
+1645|Bad om en afgørelse
+1646|Bedømmere valgt
+1647|Sendt til Econarcas personale
+1648|Bedømmerne afgjorde
+1649|Ankede
+1650|Personalet afgjorde
+1651|Automatisk afgørelse
+1652|Sagen afsluttet
+1653|Sagen åbnet
+1654|Køber og sælger taler sammen
+1655|Bedømmerne afgør
+1656|Ankefrist
+1657|Afsluttet
+1658|Returnér alle pengene
+1659|Jeg er uenig: her er min side
+1660|Econarcas personale afgør
+1661|Denne sag er allerede afsluttet.
+1662|Kun køberen og sælgeren kan tilføje til sagsmappen.
+1663|Kun sælgeren kan svare på denne sag.
+1664|Sagen ligger allerede hos bedømmerne.
+1665|Tilbyd en del af prisen: mere end ingenting og mindre end det hele.
+1666|Fortæl, hvad du vil afhjælpe, og hvornår.
+1667|Forklar din side med en sætning eller to.
+1668|Kun køberen kan svare på sælgerens tilbud.
+1669|Der er intet tilbud, der venter på svar.
+1670|Læs vejledningen for bedømmere, og sæt flueben i feltet først.
+1671|Kun køberen og sælgeren kan bede om en afgørelse.
+1672|Sælgeren har tre dage til at svare, før der kan bedes om en afgørelse.
+1673|Vælg en af afgørelserne.
+1674|Giv din begrundelse med en sætning eller to.
+1675|Denne sag venter ikke på bedømmere.
+1676|Du er ikke bedømmer i denne sag, eller du har allerede stemt.
+1677|Kun køberen og sælgeren kan anke.
+1678|Der er ingen afgørelse at anke.
+1679|En anke kræver nye fakta: forklar dem med nogle sætninger.
+1680|Intet selskab med dette CUI i ANAF-registret.
+1681|Inaktiv skatteyder i ANAF-registret.
+1682|Dette lands momsregister svarer ikke lige nu. Prøv igen senere.
+1683|Registret kunne ikke nås. Prøv igen senere.
+1684|Intet gratis offentligt register er tilsluttet for dette land endnu. Numrene vises, som du indtastede dem.
+1685|Opret din virksomhedsside først.
+1686|Angiv virksomhedsnummeret eller momsnummeret.
+1687|Vælg adressens netværk.
+1688|Det ligner ikke en adresse på det netværk. Kopiér den igen fra din tegnebogsapp.
+1689|Højst ti adresser. Fjern en først.
+1690|Denne adresse er allerede på din liste.
+1691|Denne adresse er ikke på din liste.
+1692|Slået op på byens torv.
+1693|Delt i gruppen.
+1694|Ikke leveret
+1695|Ikke som beskrevet
+1696|Arbejdet ikke færdigt
+1697|Dårlig kvalitet
+1698|Noget andet
+1699|Del pengene på midten
+1700|Hvad sælgeren tilbød, som det var, da sagen blev åbnet (annoncen kan ændres senere).
+1701|Syv markeder: arbejde online, arbejde på din adresse, butikker, brugte ting, lokal mad, boliger og biler.
+1702|Bedømmer
+1703|Tvister mellem køber og sælger løses først ved samtale, derefter af tre kvalificerede bedømmere med en lang og ren historik. Aldrig ved lodtrækning.
+1704|Er noget galt, så åbn en sag. Sælgeren kan refundere dig, eller tre kvalificerede bedømmere afgør.
+1705|Tre kvalificerede bedømmere med en lang og ren historik for hver sag. Ikke ved lodtrækning, ikke operatøren, ikke guvernøren.
+1706|Den omstridte betaling bliver i deponering, indtil sagen er afgjort. Bedømmerne får endnu ikke betaling.
+1707|Kvalificerede bedømmere afgør tvister mellem køber og sælger ud fra dokumentationen.
+1708|Glemt din adgangskode?
+1709|Tjek din e-mail.
+1710|Hvis der findes en konto med denne adresse, har vi sendt et link til at vælge en ny adgangskode. Det virker i en time.
+1711|Hvis den ikke er kommet frem om få minutter, så tjek din spammappe.
+1712|Skriv e-mailadressen til din konto. Vi sender dig et link til at vælge en ny adgangskode.
+1713|Send linket
+1714|Vælg en ny adgangskode
+1715|Linket er udløbet eller allerede brugt. Bed om et nyt.
+1716|Send et nyt link
+1717|Andre enheder, der er logget ind på kontoen, bliver logget ud.
+1718|Gem den nye adgangskode
+1719|Godkendelseskode
+1720|6-cifret kode fra din godkendelsesapp
+1721|Fem forkerte koder spærrer dette trin i 15 minutter. Mistet din telefon? Skriv til support@econarca.com.
+1722|Kontakt og fejlrapporter
+1723|Tak. Vi har modtaget din besked.
+1724|Nummer
+1725|Vi læser hver eneste rapport. Hvis vi har brug for flere oplysninger, svarer vi på din e-mail; tjek også din spammappe.
+1726|Har du fundet noget, der ikke virker eller ser forkert ud? Fortæl os, hvad du gjorde, og hvad der skete. Skærmbilleder hjælper meget.
+1727|Hvad handler det om?
+1728|Noget virker ikke (fejl)
+1729|Et spørgsmål
+1730|En idé
+1731|Din e-mail
+1732|Siden hvor det skete (valgfrit)
+1733|Hvad skete der?
+1734|Skærmbilleder eller fotos (op til 4)
+1735|Kun vores team kan se dem. Skjul adgangskoder og private oplysninger, før du sender.
+1736|bekræftet
+1737|Bekræft din e-mail: vi har sendt et link til
+1738|Hvis den ikke er kommet frem, så tjek din spammappe.
+1739|Send igen
+1740|Godkendelseskode (valgfrit)
+1741|Til
+1742|Login spørger efter en 6-cifret kode fra din godkendelsesapp efter adgangskoden.
+1743|Slå godkendelsesappen fra
+1744|Aktuel 6-cifret kode
+1745|Slå fra
+1746|Et ekstra trin beskytter din konto, selv hvis nogen får fat i din adgangskode. Føj denne nøgle til en godkendelsesapp (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), og bekræft derefter med en kode.
+1747|Nøgle
+1748|Åbn i en godkendelsesapp på denne telefon
+1749|6-cifret kode vist i appen
+1750|Gem en kopi af nøglen et sikkert sted. Hvis du mister din telefon, så skriv til support@econarca.com, så nulstiller vi den, når vi har tjekket, at det er dig.
+1751|Slå til
+1752|Rapportér en fejl
+1753|Vi har allerede sendt tre e-mails i denne time. Vent lidt, og tjek din spammappe.
+1754|Bekræft først din e-mail. Vi har sendt dig et link; hvis det ikke er kommet frem, så tjek din spammappe, eller send det igen fra din profil.
+1755|For mange forsøg. Vent en time, og prøv igen.
+1756|Godkendelsesappen er allerede slået til.
+1757|Godkendelsesappen er allerede slået fra.
+1758|Beskriv med få ord, hvad der skete.
+1759|Du har sendt mange rapporter i dag. Tak; vi læser dem, før der kommer flere.
+1760|Log ind igen: kodetrinnet udløb efter 10 minutter.
+1761|Din e-mail er bekræftet. Tak.
+1762|Vi har sendt e-mailen igen. Hvis den ikke er kommet frem om få minutter, så tjek din spammappe.
+1763|Din nye adgangskode er gemt. Log ind med den.
+1764|Godkendelsesappen er slået til. Login spørger fra nu af efter en kode.
+1765|Godkendelsesappen er slået fra.
+1766|Skriv til Econarca, eller rapportér en fejl med skærmbilleder.
+1767|Vi har sendt dig en e-mail for at bekræfte din adresse. Hvis den ikke er kommet frem om få minutter, så tjek din spammappe.
+1768|Bekræft din e-mail til Econarca
+1769|Nulstil din adgangskode til Econarca
+1770|Skriv til os, eller rapportér en fejl med skærmbilleder, så vi kan rette den.
+1771|Hej {name},
+1772|Bekræft din e-mailadresse til Econarca ved at åbne dette link:
+1773|Linket virker i 48 timer. Hvis du ikke har oprettet en konto, kan du se bort fra denne e-mail.
+1774|Nogen har bedt om at nulstille adgangskoden til din Econarca-konto. Åbn dette link for at vælge en ny adgangskode:
+1775|Linket virker i en time og kan kun bruges én gang. Hvis det ikke var dig, kan du se bort fra denne e-mail; din adgangskode forbliver den samme.
+1776|{country} på Econarca: tjenester, arbejde på stedet, butikker, brugte ting og lokal mad fra landets borgere.
+1777|{country} på Econarca: en by, du bygger ved at arbejde.
+1778|Econarca, {country}: hvad borgere og virksomheder slår op.
+1779|{country} på Econarca: tjenester, arbejde og varer til salg.
+1780|{city}, {country}: borgere, virksomheder og opslag på Econarca.
+1781|Offentlige penge, {country} på Econarca: hvor de kommer fra, hvordan borgerne beslutter at bruge dem, og hvor de blev af.
+1782|Sådan løser Econarca uenigheder mellem købere og sælgere, og de love, der beskytter begge parter.
+1784|online markedsplads, tjenester, freelance arbejde, lokale jobs, køb og salg, brugt, lokal mad, butikker, økonomispil, borgere, valg
+1785|Tjenester, arbejde og varer: {country}
+1786|Din virksomhedsside er klar. Tilføj det, du tilbyder: hver annonce vises her og kan findes på Google.
+1787|Din virksomhedsside er nu et selskab. Invitér de personer, du arbejder sammen med.
+1788|Selskabet er lukket. Din virksomhedsside består.
+1789|Vis den også på markedet, ikke kun på min virksomhedsside
+1790|Under alle omstændigheder er den på din virksomhedsside og kan findes på Google.
+1791|Den er udgivet på din virksomhedsside
+1792|Team
+1793|Intet tilbydes endnu. Tilføj dit første produkt eller din første ydelse: den vises her og kan findes på Google.
+1794|Arbejder du sammen med andre under dette navn? Gør denne side til et selskab og invitér dem. Hver person får stadig betaling for sine egne annoncer.
+1795|Gør det til et selskab
+1796|Et selskab er din virksomhedsside med et team. Du behøver ikke et for at sælge: din virksomhedsside er nok. Gør den til et selskab, når du arbejder sammen med andre under ét navn.
+1797|Dets virksomhedsside oprettes sammen med det.
+1798|Din side for det, du sælger eller tilbyder, som kan findes på Google. Tilføj et team for at gøre den til et selskab.
+1799|kun på din virksomhedsside
+1800|Bloker
+1801|Fjern blokering
+1802|Blokerede borgere
+1803|Besked slettet
+1804|Du har blokeret denne borger. Vedkommende kan ikke skrive til dig.
+1805|Ingen er blokeret.
+1806|Blokeret. Vedkommende kan ikke længere skrive til dig.
+1807|Blokering fjernet.
+1808|Kun afsenderen kan ændre en besked.
+1809|Denne besked er slettet.
+1810|{name} er valgt som guvernør.
+1811|Valget lukkede uden stemmer. Embedet forbliver som det var.
+1812|Ingen rådskandidat fik stemmer. Rådet forbliver som det var.
+1813|Valgt til rådet: {names}.
+1814|{name} stiller op som guvernør.
+1815|{name} stiller op til rådet.
+1816|{name} har accepteret et forslag og stiller op som guvernør.
+1817|Importtold fastsat til {duty} % på varer købt fra andre lande. Kun nye bestillinger.
+1818|Skatter fastsat til {services} % på ydelser og {goods} % på varer. Kun nye bestillinger.
+1819|Operatøren fastsatte skatterne til {services} % på ydelser og {goods} % på varer. Kun nye bestillinger.
+1820|{name} er valgt som borgmester i {city}.
+1821|{name} stiller op som borgmester i {city}.
+1822|Sag {case} lukket: pengene tilbage til køberen.
+1823|Sag {case} lukket: sælgeren betalt.
+1824|Sag {case} lukket: pengene delt mellem køber og sælger.
+1825|{name} er valgt som guvernør (demoregering).
+1826|{name} har forladt rådet.
+1827|Nyt forslag i budgetrunde {round}: “{title}”, {amount} USDC til {name}.
+1828|Budgetrunde {round}: fordelingen af {amount} USDC blev fastsat automatisk efter støtte. Borgerne stemmer i {days} dage.
+1829|Budgetrunde {round}: fordelingen af {amount} USDC blev fastsat af guvernøren og rådet. Borgerne stemmer i {days} dage.
+1830|Budgetrunde {round} lukkede uden beslutning: intet forslag havde støtte. En ny runde er åben.
+1831|Budgetrunde {round}: {count} forslag går videre. Guvernøren og rådet fastsætter beløbene inden for {amount} USDC.
+1832|Budgetrunde {round} bortfaldt: færre end {min} borgere stemte. Pengene bliver i statskassen.
+1833|Budgetrunde {round} blev afvist: {pct} % ja. Pengene bliver i statskassen.
+1834|Budgetrunde {round} vedtaget med {pct} % ja: {amount} USDC udbetalt fra statskassen.
+1835|Hele økonomien
+1836|Priser over tid
+1837|Prisindeks: gennemsnitspris for hvert marked sammenlignet med dets første handelsuge (= 100), de seneste 12 uger.
+1838|Endnu ikke nok handel til at vise priser over tid.
+1839|Denne side findes ikke
+1840|Adressen kan være stavet forkert, eller ejeren har fjernet siden.
+1841|Noget gik galt hos os
+1842|Intet gik tabt, og ingen penge blev flyttet. Gå tilbage og prøv igen; hvis du sendte et foto, så prøv et mindre.
+1843|Filen er for stor
+1844|Fotos må være op til 20 MB. Vælg et mindre og prøv igen.
+1845|Formularen er udløbet
+1846|Gå tilbage, genindlæs siden og send igen. Intet blev ændret.
+1847|Det kan ikke lade sig gøre
+1848|Gå tilbage og prøv igen.
+1849|Tilbage
+1850|Hvis det bliver ved, så skriv til {email} og fortæl, hvad du lavede. Kode {code}.
+1851|Bedømmer udskiftet
+1852|Overskuddet opgøres land for land: det, der tjenes i dit land, deles kun mellem dets borgere, og for dig tæller kun borgere, du har inviteret i dit eget land.
+1853|har foreslået dig til rådet.
+1854|Borgernummer eller fulde navn
+1855|Ingen borger i dette land har det navn eller nummer.
+1985|For mange forespørgsler
+1986|Vent et minut, og prøv igen.
+1856|Hvidbog
+1857|Spørgsmål og svar
+1858|Sådan bruger du Econarca
+1859|Platformens provision pr. marked
+1860|Senest opdateret
+1861|Spørgsmål folk stiller om Econarca: sikkerhed, gebyrer, den månedlige bonus, valg, tvister, kryptering og rigtige USDC.
+1862|Trin for trin: bliv borger, sælg, køb sikkert, åbn en virksomhedsside, løs et problem, stem, brug statskassen, inviter og beskyt din konto.
+1863|Hvad Econarca er, hvilke problemer det løser, hvordan økonomien, overskudsdelingen og styret fungerer, sikkerheden og planen for rigtige USDC.
+1864|Hvad Econarca er
+1865|Econarca er en markedsplads og en borgernation i hvert land i verden.
+1866|Folk tilbyder tjenester, arbejde på stedet, butiksvarer, brugte ting, lokal mad, boliger og køretøjer, og købere betaler via en spærret konto.
+1867|Hvert land på Econarca styres af sine egne borgere: de vælger en guvernør og et råd hver måned, stemmer om hvordan statskassen bruges, og løser tvister gennem kvalificerede bedømmere.
+1868|Det er bygget og drives af Qubitpage. I pilotfasen er hver saldo test-USDC: intet koster eller giver rigtige penge endnu.
+1869|De problemer folk møder i dag
+1870|Det er svært at finde ærligt arbejde og ærlige kunder. Lokale håndværkere, landmænd og små butikker er afhængige af store platforme, der tager høje gebyrer, skjuler reglerne og kan lukke en konto uden forklaring.
+1871|Købere og sælgere, der ikke kender hinanden, har ingen sikker måde at betale på: den ene part løber altid risikoen ved at sende penge eller varer først.
+1872|Betalinger over grænser er langsomme og dyre, og mange har ingen bankkonto eller kort, der virker i udlandet.
+1873|Falske anmeldelser, falske konti og uklare tvister får handel på nettet til at føles usikker.
+1874|Borgere ser sjældent, hvordan offentlige penge opkræves og bruges, og har kun lidt at skulle have sagt.
+1875|Hvad Econarca løser
+1876|Spærret konto for hver ordre: købers penge venter på en neutral konto og når først sælgeren, når køberen bekræfter, når frigivelsestiden udløber, eller efter en afgørelse i en tvist.
+1877|Lave, offentlige gebyrer: en lille provision tages kun af gennemførte salg, og hvert markeds sats vises, før du køber eller sælger.
+1878|Én valuta for alle: priser og betalinger i USDC, en digital dollar, så en håndværker i Rumænien og en kunde i Brasilien kan handle uden vekselkontorer.
+1879|Retfærdige tvister: først taler de to parter sammen; derefter afgør bedømmere med en lang og ren historik; sager af høj værdi og klager går til personalet. Aldrig ved lodtrækning.
+1880|Gennemsigtige offentlige penge: hvert lands lille salgsafgift går til landets egen statskasse, og borgerne bestemmer i åbne budgetrunder, som alle kan følge i regnskabet, hvordan den bruges.
+1881|En del af overskuddet til dem, der bygger det: 49 % af platformens overskud deles hver måned med borgere, der skaber reel handel, land for land.
+1882|Sådan fungerer økonomien
+1883|Hver betaling skrives to gange i et dobbelt bogholderi, så summen af alle konti altid stemmer. Alle kan kontrollere det på siden Gennemsigtighed.
+1884|Når en ordre gennemføres, modtager sælgeren prisen minus platformens provision og landets afgift.
+1885|Platformens provision betaler for servere, udvikling og support. Det, der er tilbage efter omkostningerne, er overskuddet.
+1886|Regnskabet føres land for land. 49 % af hvert lands overskud deles kun mellem landets egne borgere; operatøren beholder 51 %.
+1887|Din andel afhænger af provisionerne fra borgere, du har introduceret i dit eget land (deres første 24 måneder), plus 70 % af provisionerne på dit eget salg, ganget med loyalitet, der vokser fra 1,0 til 2,0 over 24 måneder.
+1888|Ingen får mere end 5 % af et lands pulje, når der er mange bidragydere; det, en borger ved loftet ikke kan få, går til de andre. Tilmeldinger alene giver intet.
+1889|Sådan styrer et land sig selv
+1890|Hver måned vælger borgerne en guvernør og et råd på fire. Alle kan stille op, og alle kan foreslå en anden borger, som først kommer på listen efter at have accepteret.
+1891|Stemmer tæller én pr. person: konti oprettet fra samme netværk tæller samlet én gang.
+1892|Guvernøren fastsætter landets afgifter inden for faste grænser: tjenester 1 til 5 %, varer 0,5 til 2 %, importtold 0 til 5 %. Ændringer gælder kun nye ordrer og offentliggøres i statstidende.
+1893|Statskassen bruges i budgetrunder: borgerne foreslår anvendelser, de fem med mest opbakning går videre, guvernøren og rådet fastsætter beløbene, og alle borgere stemmer om hele fordelingen.
+1894|Stemmer om statskassen vægtes efter anseelse, fra 1,0 til 3,0, så falske konti er værdiløse, og ingen kan stemme til egen fordel.
+1895|Sikkerhed og teknologi
+1896|Econarca kører på egne dedikerede servere med Python (FastAPI) og en PostgreSQL-database bag webserveren Caddy.
+1897|Alle forbindelser bruger TLS 1.3 med hybrid post-kvante-nøgleudveksling (X25519 med ML-KEM-768), så optaget trafik forbliver beskyttet selv mod fremtidige kvantecomputere.
+1898|Serverne kan kun nås med Ed25519-nøgler over SSH, som tilbyder post-kvante-nøgleudveksling først; adgangskoder kan ikke bruges til at logge ind på dem.
+1899|Adgangskoder gemmes med scrypt til en høj omkostning og aldrig i læsbar form. Login låses efter gentagne forkerte forsøg, og et andet trin med en godkendelsesapp kan slås til; administratorerne bruger det.
+1900|Hver formular er beskyttet mod forfalskning, uploadede billeder kodes om, og strenge sikkerhedsheadere forhindrer, at siden indrammes eller indlæser fremmede scripts.
+1901|Offentlige gebyrsatser, kontrollen af regnskabet og statistikken er åbne for alle.
+1902|Rigtige USDC: planen
+1903|Rigtige USDC slås til, når Econarca har nok borgere til, at det giver mening. Indtil da er alt testpenge.
+1904|Derefter får hver borger en personlig tegnebog på Econarca. Du fylder den op ved at sende USDC fra din egen tegnebog eller en børs på et af de understøttede netværk.
+1905|Du bruger den på Econarca som i dag: prisen går til en spærret konto og når sælgeren, når ordren er gennemført.
+1906|Du kan når som helst hæve til de USDC-adresser, du har gemt i din tegnebog. Derfra kan du beholde pengene, sende dem til hvem som helst eller veksle dem til lokale penge på en børs eller med et kort, der accepterer USDC, hvor det er tilladt.
+1907|Store spærrede beløb holdes på to-af-tre-konti på blockchainen, identitetskontrol følger loven i hvert land, og Econarca vil aldrig bede om dine private nøgler eller gendannelsesord.
+1908|Er Econarca sikkert?
+1909|Betalinger venter på en spærret konto, til ordren er færdig, hver saldo kontrolleres af et dobbelt bogholderi, forbindelser bruger post-kvante-kryptering, og tvister afgøres af kvalificerede bedømmere eller personalet. I pilotfasen bruges kun test-USDC, så ingen rigtige penge er i fare.
+1910|Er Econarca gratis?
+1911|Det er gratis at tilmelde sig, offentliggøre og browse. En lille provision tages kun af gennemførte salg; hvert markeds sats er offentlig.
+1912|Hvad er USDC?
+1913|USDC er en digital dollar: én USDC skal være én amerikansk dollar værd. Econarca bruger den, så folk i forskellige lande kan handle i én valuta. I pilotfasen er alle USDC testpenge.
+1914|Hvordan tjener jeg penge på Econarca?
+1915|Sælg tjenester, arbejde, varer eller ting, du ikke længere har brug for; arbejd for en virksomhed på Econarca; vind tilskud fra statskassen; og modtag den månedlige bidragsbonus, når du skaber reel handel i dit land.
+1916|Hvordan fungerer den månedlige bonus?
+1917|Hver måned deles 49 % af platformens overskud i dit land mellem dets borgere efter bidrag: provisioner på dit eget salg tæller 70 %, og provisioner fra borgere, du har introduceret i dit land, tæller fuldt i deres første 24 måneder. Loyalitet øger din andel op til det dobbelte over to år.
+1918|Hvorfor deles overskuddet land for land?
+1919|Så det, der tjenes i et land, bliver hos de mennesker, der skabte det. Et land med mange medlemmer kan ikke tage et mindre lands andel.
+1920|Hvilke gebyrer betaler jeg?
+1921|Køberen betaler den viste pris. Sælgeren modtager den minus markedets platformsprovision og landets afgift. Begge beløb vises på hver annonce, før du køber.
+1922|Hvordan er mine penge beskyttet, når jeg køber?
+1923|Din betaling venter på en spærret konto. Sælgeren får den, når du bekræfter levering, når frigivelsestiden udløber uden klage, eller efter en afgørelse i en tvist.
+1924|Hvad sker der, hvis noget går galt med en ordre?
+1925|Åbn en sag fra din ordre. Sælgeren har tre dage til at svare; hvis I ikke er enige, afgør tre kvalificerede bedømmere; du kan klage til personalet med nye fakta.
+1926|Hvem styrer mit land på Econarca?
+1927|Dets borgere. Hver måned vælger de en guvernør og et råd på fire, som fastsætter afgifter inden for faste grænser og bestemmer beløb fra statskassen, som alle borgere derefter stemmer om.
+1928|Kan jeg foreslå en anden som guvernør eller til rådet?
+1929|Ja. Foreslå i Forsamlingen en anden borger med pasnummer eller fulde navn. Vedkommende kommer først på listen efter at have accepteret.
+1930|Kan falske konti vinde valg eller afstemninger?
+1931|Nej. Stemmer tæller én pr. person, konti fra samme netværk tæller samlet én gang, og stemmer om statskassen kræver en konto på mindst 14 dage med reel anseelse.
+1932|Hvordan logger jeg sikrere ind?
+1933|Slå det andet trin til på din konto: efter din adgangskode indtaster du en kode fra en godkendelsesapp.
+1934|Bruger Econarca post-kvante-kryptering?
+1935|Ja. Webstedet forhandler hybrid nøgleudveksling X25519 med ML-KEM-768, og servernes SSH tilbyder post-kvante-nøgleudveksling først.
+1936|Hvilken teknologi driver Econarca?
+1937|Python med FastAPI, en PostgreSQL-database med dobbelt bogholderi og webserveren Caddy på Ubuntu Linux-servere.
+1938|Kan jeg bruge Econarca på mit sprog?
+1939|Ja. Econarca findes på 77 sprog og åbner på dit lands sprog; du kan skifte det nederst på hver side.
+1940|Kan jeg handle med folk i andre lande?
+1941|Ja. Tjenester kan købes fra hvor som helst. Varer fra et andet land kan pålægges den importtold, købers land har fastsat, og den vises, før du betaler.
+1942|Hvordan vil rigtige USDC fungere?
+1944|Hvordan kan jeg bruge rigtige USDC uden for Econarca?
+1945|Hæv dem til din egen tegnebog, og send dem derefter til hvem som helst, behold dem, eller veksl dem til lokale penge på en børs eller med et kort, der accepterer USDC, hvor loven tillader det.
+1946|Vil Econarca nogensinde bede om mine private nøgler?
+1947|Aldrig. Econarca beder aldrig om dine private nøgler eller gendannelsesord.
+1948|Hvem står bag Econarca?
+1949|Econarca er bygget og drives af Qubitpage. Kontakt: support@econarca.com.
+70|Bliv borger
+1950|Tryk på Bliv borger.
+1951|Indtast dit navn, din e-mail og en adgangskode, og vælg dit land og din by eller landsby.
+1952|Hent dine gratis test-USDC i Tegnebogen.
+1953|Sælg en tjeneste eller et produkt
+1954|Åbn Sælg.
+1955|Vælg markedet, skriv en klar titel og beskrivelse, tilføj billeder og sæt din pris.
+1956|Offentliggør. Din annonce vises på dit lands marked og på din virksomhedsside.
+1957|Køb sikkert
+1958|Find det, du har brug for, på Markedet eller i Virksomhedskataloget.
+1959|Læs gebyrerne på annoncen, og tryk på Køb.
+1960|Dine penge venter på en spærret konto. Bekræft, når du har modtaget det, du har betalt for.
+1961|Åbn en virksomhedsside
+1962|Åbn Min virksomhedsside, og tilføj dit fag, din by, dine tjenester og billeder.
+1963|Tilføj dit CVR-nummer for at blive kontrolleret og vist som verificeret virksomhed.
+1964|Inviter dit team for at gøre det til en virksomhed.
+1965|Løs et problem
+1966|Åbn ordren, og vælg Åbn en sag.
+1967|Fortæl, hvad der var aftalt, og hvad der gik galt, og tilføj billeder.
+1968|Vent på sælgerens svar; hvis I ikke er enige, så bed om en afgørelse.
+1969|Stem og stil op
+1970|Åbn dit lands Forsamling.
+1971|Stem på én guvernør og ét rådsmedlem; du kan ændre din stemme, indtil valget lukker.
+1972|Stil op som kandidat, eller foreslå en anden borger med pasnummer eller navn.
+1973|Deltag i statskassen
+1974|Åbn Statskassen.
+1975|Foreslå en anvendelse: et tilskud til en virksomhed, offentlige arbejder, uddannelse eller præmier, med modtager og beløb.
+1976|Støt forslag, du kan lide, og stem om den endelige fordeling.
+1977|Inviter folk og tjen bonussen
+1978|Åbn Inviter, og kopiér dit link.
+1979|Del det med folk i dit land, der sælger rigtige ting.
+1980|Hver måned modtager du din andel af dit lands pulje på 49 %, vist i din Tegnebog.
+1981|Beskyt din konto
+1982|Åbn dine kontoindstillinger.
+1983|Slå det andet trin til, og scan koden med en godkendelsesapp.
+1984|Fra da af beder login om den sekscifrede kode efter din adgangskode.
+1943|Rigtige USDC slås til, når Econarca har nok borgere til, at det giver mening. Så fylder du din Econarca-tegnebog op fra din egen USDC-tegnebog eller en børs, betaler via spærret konto som i dag og hæver til dine gemte adresser, når du vil.
+1987|En skabelon tilføjer dine egne felter til annonceformularen, for eksempel specifikationer for telefoner eller oplysninger om biler. Dens CSV har en kolonne for hvert felt, så du kan udfylde mange produkter i et regneark og importere dem.
+1988|Konto
+1989|Indsæt rigtige USDC
+1990|Indsat i alt
+1991|AliExpress og Alibaba: eksport af produktlisten fra sælgercentret.
+1992|Alle transaktioner med rigtige USDC på Econarca
+1993|Vis også nye produkter i hovedfeedet (inden for din daglige grænse)
+1994|Amazon: Lager, Lagerrapporter, rapporten Alle annoncer eller en lagerfil.
+1995|Beløb
+1996|Enhver stand
+1997|Ethvert regneark med en kolonne for titel og en for pris.
+1998|Anvend
+1999|Tilbage
+2000|Blockchain
+2001|CarphaCom-butikker: Produkter, Eksportér til CSV, og upload den så her.
+2002|Ændr med procent, for eksempel 10 eller -15
+2003|Skift hovedkategori
+2004|Ændr pris med %
+2005|Tjek kolonnerne
+2006|Vælg
+2007|Vælg hvor mange du vil tilføje. Du udfylder den ene formular efter den anden på samme side: billeder, titel, beskrivelse, pris og hvor den vises. Gem, og den næste åbner med samme marked, kategori og sted allerede valgt.
+2008|Vælg senere
+2009|Vælg hvad du vil gøre
+2010|Kode
+2011|Farve / størrelse
+2012|Farver (adskilt med komma)
+2013|Stand
+2014|Opret flere
+2015|Opret flere annoncer
+2016|Slet denne skabelon?
+2017|Slet {n} annoncer for altid?
+2018|Detaljer
+2019|Download dens CSV
+2020|Download eksempel-CSV
+2021|Tidligere importer
+2022|Econarca-adresse
+2023|Econarca har matchet dine kolonner med sine felter. Ret dem, der er forkerte; kun titel og pris er påkrævet.
+2024|Rediger én ad gangen
+2025|Rediger skabelon
+2026|Hver overførsel af rigtige USDC mellem Econarca og blockchainen, med et link til at tjekke den i den offentlige explorer.
+2027|Eksempel på skabelonen
+2028|Eksportér til CSV
+2029|Felter, ét pr. linje
+2030|Fil
+2031|Fil (CSV, TSV, Excel .xlsx, JSON eller XML, op til 5000 produkter)
+2032|Afslut
+2033|Fra
+2034|Produktfeeds fra Google Merchant (XML) virker også.
+2035|Har du dem allerede i et regneark?
+2036|Højeste pris
+2037|Hvor mange annoncer
+2038|Jeg bruger som standard
+2039|Importér fra en fil
+2040|Importér annoncer
+2041|Importér annoncer fra en fil
+2042|Importér {n} produkter
+2043|Importerer du den samme fil igen, opdateres pris, lager og tekst for produkter med samme kode i stedet for at lave kopier.
+2044|Annonceskabeloner
+2045|Indlæs flere
+2046|Hovedkategori for disse produkter (til søgning og hovedfeedet)
+2047|Hovedfeed i dag: {n} af {max} brugt. Annoncer over grænsen bliver i din butik og i søgningen.
+2048|Mine USDC-adresser
+2049|Mine overførsler på blockchainen
+2050|Mine butikskategorier
+2051|Navn
+2052|Ny
+2053|Ny kategori
+2054|Ny pris i USDC
+2055|Ny skabelon
+2056|Ingen overførsler endnu.
+2057|Intet matcher. Prøv andre ord eller en anden kategori.
+2058|Ældste
+2059|Kun USDC på dette netværk. Andre mønter eller netværk går tabt. Overførsler på blockchainen kan ikke fortrydes.
+2060|Kun i min butik
+2061|Kun mine
+2062|Aktive
+2063|Sider
+2064|Indsat
+2065|Telefoner
+2066|Billeder
+2067|Billeder fra filen downloades i baggrunden; de vises på annoncerne inden for få minutter.
+2068|PrestaShop og OpenCart: eksport af kataloget til CSV.
+2069|Forhåndsvisning
+2070|Forrige
+2071|Priserne i filen er i {c}. Hvor mange USDC er 1 {c}?
+2072|Produktdetaljer: kode, lager, stand, farver, størrelser
+2073|Produkter vises altid i din butik og i søgningen. Kategorier fra filen bliver til dine butikskategorier.
+2074|Læg i butikskategori
+2075|Hurtig redigering
+2076|Læs filen
+2077|Rigtige USDC
+2078|Rigtige USDC er ikke slået til endnu. Indtil videre er alt på Econarca test-USDC; denne side fyldes, når rigtige USDC starter.
+2079|Regler for løsningscentret
+2080|Række
+2081|Rækker
+2082|Sprungne rækker
+2083|Rækker, der springes over
+2084|Gem og afslut
+2085|Gem og næste
+2086|Gem først en af dine egne USDC-adresser nedenfor.
+2087|Gem skabelon
+2088|Søg på navn eller kode
+2089|Se mine annoncer
+2090|Vælg
+2091|Vælg alle på siden
+2092|Sælg for rigtige USDC
+2093|Send USDC på {net}-netværket til denne adresse fra en af adresserne gemt nedenfor. Det lægges til din saldo efter nogle få bekræftelser.
+2094|Angiv pris
+2095|Angiv lager
+2096|Butikskategori
+2097|Navn på butikskategori (tom = ingen)
+2098|Shopify: Products, Export.
+2099|Vis i hovedfeedet
+2100|Størrelser (adskilt med komma)
+2101|Sprunget over
+2102|Udsolgt
+2103|Start
+2104|Lager
+2105|Lager (tom = tælles ikke)
+2106|Stop her
+2107|Hjælp
+2108|Skabelon (valgfri)
+2109|Skabeloner og kategorier
+2110|Skabeloner og butikskategorier
+2111|Test-USDC
+2112|Saldoen på Econarcas adresse i exploreren skal altid dække alle borgeres rigtige USDC; kontrollen af hovedbogen på siden Gennemsigtighed viser indersiden af regnskabet.
+2113|Seglet tegnes på ny, hver gang en borger slutter sig til.
+2114|Denne import blev annulleret.
+2115|Markér først mindst én annonce.
+2116|Til min adresse
+2117|Overførsler
+2118|Slå først det andet trin (godkendelseskode) til på din konto.
+2119|USDC-explorer
+2120|Opdater forhåndsvisningen
+2121|Opdateret
+2122|Upload produktfilen fra din anden butik eller en tabel, du selv har udfyldt. Econarca genkender selv kolonnerne; du tjekker dem og ser en forhåndsvisning, før noget offentliggøres.
+2123|Brug alle {n} resultater
+2124|Brug en af mine skabeloner
+2125|Hvad
+2126|Hvornår
+2127|Hvornår (UTC)
+2128|Hvor filen kan komme fra
+2129|Med farver eller størrelser vælger køberen én, før der betales. Med lager viser annoncen Udsolgt ved nul.
+2130|Hævet i alt
+2131|WooCommerce: Produkter, Eksportér (CSV).
+2132|Skriv ét feltnavn på hver linje. Tilføj kolon og valg adskilt med komma for en liste, (tal) for tal og * til sidst, hvis det er påkrævet. Eksempel: Farve: Sort, Hvid *
+2133|Din kode (SKU)
+2134|Dit land gættes ud fra din internetadresse, så siden åbner på dit sprog; du kan ændre begge når som helst.
+2135|Dine egne kategorier, vist på din butiksside. Econarcas hovedkategorier forbliver de samme til søgning og hovedfeedet.
+2136|eBay: Seller Hub, Rapporter, Downloads, aktive annoncer (CSV) eller en File Exchange-fil.
+2137|felter
+2138|annoncer
+2139|oprettet af
+2140|ikke i filen
+2141|ikke angivet endnu
+2142|side {p} af {n}
+2143|foreslået af
+2144|rigtig
+2145|rigtige USDC
+2146|runde
+2147|personale
+2148|lager
+2149|test-USDC
+2150|ja
+2151|{a} nye annoncer, {b} opdateret, {c} sprunget over.
+2152|{a} produkter er klar, {b} rækker springes over.
+2153|{n} annoncer
+2154|{n} rækker
+2155|Markedsføring og sociale medier
+2156|Jura og papirarbejde
+2157|Musik og lyd
+2158|Administration og kundeservice
+2159|Flytning og transport
+2160|Reparation af apparater og telefoner
+2161|Hår og skønhed
+2162|Omsorg og børnepasning
+2163|Arrangementer og catering
+2164|Computerhjælp
+2165|Bilreparation
+2166|Telefoner og tilbehør
+2167|Computere og tablets
+2168|Hvidevarer
+2169|Have og gør det selv
+2170|Værktøj
+2171|Baby og børn
+2172|Legetøj og spil
+2173|Sko og tasker
+2174|Bøger, film og musik
+2175|Kontor og skole
+2176|Bildele og tilbehør
+2177|Kunst og samleobjekter
+2178|Industri og erhverv
+2179|Fest og gaver
+2180|Hjem og have
+2181|Drikkevarer
+2182|Kød og fisk
+2183|Lokalt håndværk
+2184|Ny, andet (åbnet emballage)
+2185|Istandsat
+2186|Brugt
+2187|Til reservedele eller defekt
+2188|Din andel
+2189|Alt, hvad der tæller for din andel af bidragydernes pulje, og alt, hvad der ikke tæller, med datoer. Udbetalinger går til din saldo på Econarca.
+2190|Sådan beregnes din andel
+2191|Dit eget salg: når køberens penge frigives til dig, beholder Econarca sin provision. 70 % af den provision tæller som point for dig.
+2192|Personer du har inviteret: når en borger, som du har inviteret, og som bor i dit land, sælger noget, tæller hele provisionen som point for dig i den borgers første 24 måneder.
+2193|Loyalitet: dine point ganges med 1,0 i din første måned som borger og stiger jævnt til 2,0 efter 24 måneder.
+2194|Landets pulje: hver måned deles {p} % af overskuddet i dit land mellem dets borgere i forhold til deres point. Med 20 eller flere bidragydere får ingen mere end 5 % af puljen.
+2195|Hvornår: et salg tæller i den måned, hvor pengene blev frigivet til sælgeren. Den måned udbetales {d} dage efter, at den er slut, når Econarca har kontrolleret den. Refunderede eller annullerede salg tæller aldrig, og et salg, der stadig er i deponering eller i tvist, tæller først, når pengene frigives.
+2196|Eksempel fra start til slut
+2197|I marts sælger du et produkt for 200 USDC. Provisionen i butikker er {r} %, så Econarca beholder {f} USDC: du får {p} point (70 %).
+2198|Ana, som du har inviteret, sælger for 500 USDC i marts. Econarca beholder {f} USDC: du får {f} point (100 %, det er hendes 3. måned).
+2199|Du har været borger i 12 måneder, så loyaliteten er 1,5: ({a} + {b}) x 1,5 = {c} point.
+2200|Alle borgere i dit land har tilsammen {t} point i marts, og landets pulje for marts er 1.000 USDC. Din del: {c} / {t} = 1 %, altså 10,00 USDC.
+2201|Marts slutter den 31. marts; efter ventetiden på {d} dage kan måneden udbetales fra den 30. april. Når Econarca har kontrolleret den, kommer 10,00 USDC på din saldo. Hvis Anas køber havde fået pengene tilbage, ville hendes salg ikke tælle, og du ville få mindre.
+2202|Econarca kontrollerer hver udbetaling, før den foretages, og kan tilbageholde en udbetaling, for eksempel hvis den ser falske salg mellem forbundne konti. Der betales intet for tilmeldinger alene.
+2203|Måned for måned
+2204|Måned
+2205|Dit salg: provision
+2206|Inviterede borgere: provision
+2207|Loyalitet
+2208|Point
+2209|Udbetaling
+2210|intet denne måned
+2211|bliver kontrolleret
+2212|fra
+2213|Ingen point endnu. De begynder med dit første frigivne salg eller det første salg fra en borger, du har inviteret.
+2214|Salg, der tæller for dig
+2215|Salg
+2216|Provision
+2217|Status
+2218|Tæller i
+2219|dig
+2220|test
+2221|i tvist
+2222|udbetales fra
+2223|tæller ikke
+2224|når pengene frigives
+2225|Intet endnu.
+2226|Tilmeldt
+2227|Tæller for dig indtil
+2228|Gennemførte salg
+2229|Provision fra dem
+2230|bor i et andet land: tæller ikke
+2231|Modtagne udbetalinger
+2232|Betalt den
+2233|Netværksgebyrer og Econarcas provisioner
+2234|Der findes to forskellige omkostninger, og de blandes aldrig.
+2235|Econarcas provision
+2236|En procentdel af hvert salg, som Econarca beholder, når pengene frigives til sælgeren. Satserne er offentlige på siden Gennemsigtighed. En del af overskuddet fra provisionerne deles med de borgere, der bidrager.
+2237|Netværksgebyret
+2238|USDC findes på en blockchain. Hver overførsel på blockchainen koster et lille gebyr, som betales til netværket (ikke til Econarca). På det netværk, Econarca bruger, er det som regel en brøkdel af en cent; Econarca viser gebyret, før du bekræfter.
+2239|Hvad der sker
+2240|På blockchainen?
+2241|Netværksgebyr
+2242|Du sætter USDC ind fra din tegnebog eller en børs på din Econarca-adresse
+2243|Din tegnebog eller børs betaler overførslen til din adresse. At flytte den til Econarcas deponeringstegnebog koster et andet lille gebyr, som trækkes fra det modtagne beløb.
+2244|Du køber noget: pengene går i deponering
+2245|nej
+2246|intet: USDC er allerede i Econarcas deponeringstegnebog; kun bogføringen ændres
+2247|Pengene frigives til sælgeren
+2248|intet
+2249|Køberen får pengene tilbage
+2250|Du modtager din andel af bidragydernes pulje
+2251|intet: den kommer på din saldo på Econarca
+2252|Du sender USDC ud: til din egen tegnebog, en anden person eller en børs
+2253|betales af dig, vises før du bekræfter og lægges til beløbet
+2254|Econarca opbevarer hver borgers USDC i sin egen deponeringstegnebog, så køb, salg, refusioner og udbetalinger i Econarca flytter ingen mønter på blockchainen og koster intet netværksgebyr. Blockchainen bruges kun, når USDC kommer ind eller går ud. Hver sådan overførsel vises i den offentlige stifinder.
+2255|Modtag USDC
+2256|Din personlige USDC-adresse. Send USDC til den fra en hvilken som helst tegnebog eller børs, kun på netværket {net}.
+2257|Netværksgebyr: netværket opkræver afsenderen for overførslen til denne adresse. Derefter flytter Econarca USDC til sin deponeringstegnebog, hvilket nu koster omkring {f} USDC; det trækkes fra det modtagne beløb. Econarca beholder intet af det.
+2258|Få din egen USDC-adresse for at modtage penge fra en hvilken som helst tegnebog eller børs.
+2259|Opret min USDC-adresse
+2260|Send USDC
+2261|Til adresse: din egen tegnebog, en anden persons tegnebog eller en børs
+2262|Netværksgebyr nu: {f} USDC, lægges til beløbet og betales til netværket, ikke til Econarca.
+2263|I alt trukket fra din saldo
+2264|netværksgebyr
+2265|Der betales intet for tilmeldinger alene.
+2266|Din andel: sådan beregnes den, med et eksempel
+2267|Netværksgebyrer
+2268|Din personlige USDC-adresse er klar.
+2269|Personlige adresser er ikke klar endnu. Prøv igen senere.
+2270|Det er en adresse i Econarca. For at betale en borger skal du bruge Econarca selv: det koster intet netværksgebyr.
+2271|Adressen skal være 0x efterfulgt af 40 bogstaver og cifre.
+2272|Flyttet til deponeringstegnebogen
+2273|Netværksgebyr betalt for flytningen
+2274|Din saldo skal dække beløbet og netværksgebyret.
+2275|Ingen salgsmails.
+2276|Uopfordrede tilbud om webtjenester, SEO, markedsføring og lignende kommer automatisk på en sortliste og anmeldes som spam til afsenderens mailudbyder.
+2277|Econarca bygger og driver selv disse tjenester. Vil du bevise dine evner inden for SEO eller markedsføring, så bliv borger og bring rigtige mennesker, der handler her: du tjener provision på deres handler, og det er den eneste måde, tjenester betales på Econarca.
+2278|Econarca er en innovation, du kan hjælpe med at bygge for et bedre liv, eller du kan bare gå videre.
+2279|Kun borgere med en Econarca-konto kan sende beskeder og indberetninger. Log ind eller bliv borger først.
+2280|Spamkontrol: skriv resultatet af regnestykket
+2281|Beskeden ser automatisk ud og blev ikke sendt.
+2282|Kontrollen er udløbet. Løs det nye regnestykke og send igen.
+2283|Formularen blev sendt for hurtigt. Vent et øjeblik og send igen.
+2284|Resultatet er forkert. Prøv det nye regnestykke.
+2285|Kun rigtige mennesker.
+2286|Hver konto tilhører en rigtig person eller virksomhed med en rigtig identitet. Konti oprettet for at spamme vores systemer slettes, udelukkes for altid og anmeldes til myndighederne.
+2287|Indtil du har bekræftet din identitet med et id-dokument eller virksomhedens papirer, kan du kun slå op på fælles sider som feedet én gang hver anden dag.
+2288|Jeg registrerer mig med min rigtige identitet og accepterer disse regler.
+2289|Bekræft, at du registrerer dig med din rigtige identitet og accepterer reglerne mod spam.
+2290|Spammails om webtjenester, SEO eller markedsføring kommer på sortlisten og anmeldes automatisk. Vil du bevise dine evner? Bliv borger, bring rigtige mennesker, der handler, og tjen provision.
+2291|Meddelelser
+2292|Kæde-id
+2293|Econarca sender kun på netværket {net}. Tjek, at den tegnebog eller børs, du sender til, modtager USDC på {net}; ellers kan pengene gå tabt.
+2294|Modtageradressen modtager USDC på {net}.
+2295|Bekræft, at modtageradressen modtager USDC på dette netværk.
+2296|Told i spillet og rigtig told er to forskellige ting.
+2297|Econarcas import- og eksporttold er en del af spillet: guvernøren i hvert land, valgt af borgerne, fastsætter satsen, og pengene går til landets statskasse, som deles mellem borgerne til gavn for alle.
+2298|Rigtig told, moms og regler for fysiske varer, der sendes mellem rigtige lande, er noget andet. De rigtige lande fastsætter dem uden for Econarca, og køber og sælger skal overholde dem. Econarca opkræver dem ikke, og tolden i spillet erstatter dem ikke.
+2299|Importtolden er spillets told i køberens land. Rigtig told og afgifter for at sende fysiske varer kommer oveni og følger de rigtige landes regler.
+2300|Mere
+2301|Dette er tolden i spillet; den går til dit lands statskasse. Rigtig told på fysiske varer fastsættes af de rigtige lande, ikke her.
+2302|i spillet, til statskassen; rigtig told er særskilt
+2303|Valutakurser
+2304|Hvad 1 USDC er værd i rigtige valutaer. USDC er en digital dollar: 1 USDC kan veksles til 1 amerikansk dollar. Kurserne ændrer sig hver dag; din bank eller børs kan give en lidt anden kurs.
+2305|Valuta
+2306|dit land
+2307|Hvad 1 USDC er værd i euro, dollar, yen og alle andre valutaer, opdateret dagligt.
+2308|Bekræft din identitet
+2309|Econarca er for rigtige mennesker og rigtige virksomheder. Bekræftede borgere slår frit op; indtil da kan du slå op på fælles sider som feedet og torvet én gang hver anden dag.
+2310|Din identitet er bekræftet.
+2311|Dine dokumenter venter på gennemgang.
+2312|Du får en mail, når de er gennemgået.
+2313|Dine seneste dokumenter blev ikke godkendt.
+2314|Jeg bekræfter
+2315|mig selv, med et id-dokument
+2316|min virksomhed, med dens registreringspapirer
+2317|Fulde juridiske navn, eller virksomhedens registrerede navn
+2318|Dokument
+2319|Id-kort
+2320|Kørekort
+2321|Registreringsbevis for virksomheden
+2322|CVR-nummer (kun virksomheder)
+2323|Fotos af dokumentet: forside, bagside og et foto, hvor du holder det (højst 3)
+2324|Kun Econarcas gennemgangsteam ser disse fotos. De slettes 30 dage efter afgørelsen; kun resultatet gemmes.
+2325|Send til gennemgang
+2326|Bekræftet identitet
+2327|Tak. Dine dokumenter venter på gennemgang; du får en besked, når de er gennemgået.
+2328|Indtil din identitet er bekræftet, kan du slå op her én gang hver anden dag. Bekræft din identitet for at slå mere op.
+2329|Din identitet er allerede bekræftet.
+2330|Dine dokumenter venter allerede på gennemgang.
+2331|Skriv dit fulde juridiske navn, eller virksomhedens registrerede navn.
+2332|Skriv virksomhedens CVR-nummer.
+2333|Tilføj et foto af dokumentet.
+2334|Udbetalinger fra din konto er sat på pause, mens Econarca gennemgår den. Skriv til support, hvis du har brug for hjælp.
+2335|Til rådighed for udbetaling: {a} USDC. Tilbageholdt fra nye salg: {h} USDC, frigives {d}.
+2336|Penge fra et salg kan udbetales {n} dage efter, at køberens penge er frigivet til dig. Nye sælgere venter 14 dage; efter 90 dage og 10 gennemførte salg uden tabt tvist er ventetiden 7 dage. Det beskytter købere og ærlige sælgere mod svindel.
+2337|En del af din saldo stammer fra nye salg og er stadig tilbageholdt. Du kan udbetale den, når tilbageholdelsen slutter; datoen står i din tegnebog.
+2338|Betalt, venter på sælgeren
+2339|Ordren gøres klar
+2340|Afsendt
+2341|Leveret
+2342|Modtaget
+2343|Status hos fragtfirmaet
+2344|Jeg gør ordren klar
+2345|For pakker, indtast sporingsnummeret fra fragtfirmaet eller posten. Econarca følger pakken og markerer ordren som leveret, når fragtfirmaet gør det.
+2346|Overleveret personligt, uden fragtfirma
+2347|Markér som afsendt
+2348|Denne ordre kan ikke ændres nu.
+2349|Indtast sporingsnummeret fra fragtfirmaet eller posten, eller vælg personlig overlevering.
+2350|Køberen kan se, at du gør ordren klar.
+2351|Markeret som afsendt. Køberen kan følge pakken.
+2352|Faktura
+2353|Fakturaer
+2354|Når en virksomhed sælger på Econarca, udstedes en faktura automatisk, når salget afsluttes, med begge parters oplysninger og beløbet i USDC og i hver parts lokale valuta på det tidspunkt. Sælger og køber finder den her og kan udskrive den eller gemme den som PDF.
+2355|Dine fakturaoplysninger
+2356|CVR- eller momsnummer (valgfrit)
+2357|Lader du feltet stå tomt, bruger Econarca din bekræftede identitet, virksomhedsoplysningerne fra din butiksside samt din by og dit land.
+2358|Dato
+2359|Test
+2360|Ingen fakturaer endnu. De vises, når en virksomheds salg afsluttes.
+2361|Åbn en butiksside for at udstede fakturaer for dine salg.
+2362|Butiksside
+2363|Udskriv eller gem som PDF
+2364|Test-USDC: der blev ikke betalt rigtige penge. Dette er ikke et skattedokument.
+2365|CVR- eller momsnummer
+2366|Identitet bekræftet på Econarca
+2367|Antal
+2368|Værdi i lokal valuta på salgstidspunktet
+2369|USDC er en digital dollar (1 USDC = 1 amerikansk dollar). Kurser registreret {at}, kilde: {src}. Din skattemyndighed kan kræve sin egen officielle kurs (for eksempel centralbankens kurs den dag).
+2370|Udstedt automatisk af Econarca ud fra de oplysninger, sælger og køber har givet i deres profiler. Sælgeren er ansvarlig for at overholde sit lands regler for fakturering og skat, såsom nationale e-fakturasystemer.
+2371|Importtold i spillet (landets statskasse på Econarca, ikke en rigtig skat)
+2372|Gemt. Nye fakturaer bruger disse oplysninger.
+2373|Et beløb kan ikke være større end det, forslaget bad om.
+2374|Beløbene tilsammen overstiger rundens budget.
+2375|Opslaget er ændret.
+2376|Kommentaren er ændret.
+2377|Meddelelsen er ændret.
+2378|Kun forfatteren kan ændre denne meddelelse.

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="{{ lang }}"{% if rtl %} dir="rtl"{% endif %}>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{% block title %}{% if at %}{{ t(at.name) }} - {% endif %}Econarca{% endblock %}</title>
+<meta name="robots" content="{{ 'index,follow' if seo.index else 'noindex' }}"><meta name="theme-color" content="#FBF6EC">
+<link rel="canonical" href="{{ seo.canonical }}">
+{% for k, u in seo.alternates %}<link rel="alternate" hreflang="{{ k }}" href="{{ u }}">{% endfor %}
+{% if seo.desc %}<meta name="description" content="{{ seo.desc }}"><meta property="og:description" content="{{ seo.desc }}">{% endif %}
+{% if seo.image %}<meta property="og:image" content="{{ seo.image }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">{% else %}<meta name="twitter:card" content="summary">{% endif %}
+<meta property="og:locale" content="{{ seo.locale }}">{% if seo.index %}<meta name="keywords" content="{{ seo.kw }}">{% endif %}
+<meta property="og:title" content="{{ self.title() }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ seo.canonical }}"><meta property="og:site_name" content="Econarca">
+{% if seo.ld %}<script type="application/ld+json">{{ seo.ld|safe }}</script>{% endif %}
+{% if gsv is defined and gsv and not gsv.endswith(".html") %}<meta name="google-site-verification" content="{{ gsv }}">{% endif %}
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" href="/static/icon.svg?v={{ VERSION }}" type="image/svg+xml"><link rel="apple-touch-icon" href="/static/apple-touch-icon.png?v={{ VERSION }}"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/static/style.css?v={{ VERSION }}">
+<link rel="stylesheet" href="/static/town.css?v={{ VERSION }}">
+</head>
+{% set path = request.url.path %}
+{% set here_place = (places_nav|selectattr("url", "equalto", path)|first) %}
+{% set PLACE_OF = [("/assembly", "townhall"), ("/treasury", "treasury"), ("/court", "court"), ("/feed", "market"), ("/market/", "market"), ("/listing/", "market"), ("/businesses", "guild"), ("/shop/", "guild"), ("/square", "square"), ("/orders", "post"), ("/wallet", "bank"), ("/paper", "paper"), ("/group", "clubs"), ("/customs", "harbour"), ("/stats", "stats")] %}
+{% set ns = namespace(p=None) %}{% for frag, key in PLACE_OF %}{% if not ns.p and frag in path %}{% set ns.p = (places_nav|selectattr("key", "equalto", key)|first) %}{% endif %}{% endfor %}
+<body class="t2{{ ' signed' if user else ' guest' }}{{ ' admin' if path.startswith('/admin') else '' }}">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-up" viewBox="0 0 24 24"><path d="M2 21h4V9H2v12zm20-11a2 2 0 0 0-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 0 0-.5-1L13.2 1 6.6 7.6A2 2 0 0 0 6 9v10a2 2 0 0 0 2 2h9a2 2 0 0 0 1.8-1.2l3-7a2 2 0 0 0 .2-.8v-2z"/></symbol></svg>
+{% if ticker %}<div class="ticker" role="region" aria-label="{{ t('Notices') }}"><span class="ticker-pilot">{{ t("Pilot: test USDC only. No real money is involved.") }}</span><div class="ticker-run"><div class="ticker-track" id="ticker">{% for n in ticker %}<span class="ticker-item">{% if n.url %}<a href="{{ n.url }}">{{ n.text }}</a>{% else %}{{ n.text }}{% endif %}</span>{% endfor %}</div></div></div>
+<script>(function(){var tr=document.getElementById("ticker");if(!tr)return;function esc(s){var d=document.createElement("span");d.textContent=s;return d.innerHTML}
+function fill(rows){var h=rows.map(function(n){return '<span class="ticker-item">'+(n.url?'<a href="'+esc(n.url)+'">'+esc(n.text)+'</a>':esc(n.text))+'</span>'}).join("");tr.innerHTML=h+h;tr.style.animationDuration=Math.max(25,tr.scrollWidth/2/60)+"s"}
+fill([].map.call(tr.children,function(e){var a=e.querySelector("a");return{text:e.textContent,url:a?a.getAttribute("href"):""}}));
+setInterval(function(){fetch("/notices.json").then(function(r){return r.json()}).then(function(rows){if(rows.length)fill(rows)}).catch(function(){})},60000);})();</script>{% endif %}
+<p class="t-pilot{{ ' with-ticker' if ticker else '' }}">{{ t("Pilot: test USDC only. No real money is involved.") }}</p>
+{% if maint and maint.on %}<p class="t-pilot t-maint">{{ maint.note or t("Econarca is in maintenance for a short while. You can look around; changes are paused.") }}</p>{% endif %}
+<header class="t-top">
+  <a class="t-brand" href="/"><img class="t-logo" src="/static/icon.svg?v={{ VERSION }}" alt="" width="40" height="40"><span class="t-name">Econarca</span></a>
+  <nav class="t-main" aria-label="{{ t('Menu') }}">
+    <a href="/"{% if path == "/" %} aria-current="page"{% endif %}>{{ t("Town") }}</a>
+    <a href="/square"{% if path.startswith("/square") %} aria-current="page"{% endif %}>{{ t("Square") }}</a>
+    <a href="/feed" data-t="buy"{% if ns.p and ns.p.key == "market" %} aria-current="page"{% endif %}>{{ t("Market") }}</a>
+    {% if user %}<a href="/listings/new" data-t="sell"{% if path == "/listings/new" %} aria-current="page"{% endif %}>{{ t("Sell") }}</a>
+    <a href="/orders" data-t="orders"{% if path == "/orders" %} aria-current="page"{% endif %}>{{ t("Orders") }}</a>{% endif %}
+    {% if here %}<a href="/c/{{ here }}"{% if path.startswith("/c/") %} aria-current="page"{% endif %}>{{ t("My country") }}</a>{% else %}<a href="/world"{% if path == "/world" %} aria-current="page"{% endif %}>{{ t("World") }}</a>{% endif %}
+    <a href="/menu" data-t="menu"{% if path == "/menu" %} aria-current="page"{% endif %}>{{ t("Menu") }}</a>
+  </nav>
+  <div class="t-me">{% if user %}
+    <a class="t-chip t-msg{% if unread %} new{% endif %}" href="/messages" aria-label="{{ t('Messages') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>{% if unread %}<b>{{ unread }}</b>{% endif %}</a>
+    <a class="t-chip t-coin" href="/wallet" data-t="wallet" aria-label="{{ t('Wallet') }}" title="{{ t('Wallet') }}">{{ my_balance|usdc }}</a>
+    <a class="t-avatar" href="/passport" data-t="passport" aria-label="{{ t('Passport') }}">{% if user.photo %}<img src="{{ photo(user.photo) }}" alt="" width="36" height="36">{% else %}<span data-seal="citizen-{{ user.id }}" data-layers="4" data-w="2"></span>{% endif %}</a>
+  {% else %}<a class="t-link" href="/login">{{ t("Sign in") }}</a><a class="t-btn" href="/register">{{ t("Become a citizen") }}</a>{% endif %}
+    <a class="t-menu" href="/menu" aria-label="{{ t('Menu') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></a></div>
+</header>
+{% if ns.p %}<section class="t-place{% if path.startswith(('/listing/', '/shop/', '/case/', '/group/', '/u/', '/messages/')) %} small{% endif %}" style="--art:url('/static/town/{{ ns.p.art }}-1920.webp')">
+  <div class="t-place-text"><p class="t-place-where"><a href="/">{{ t("Town") }}</a></p>{% set hx = "h1" if path == "/court" or path.startswith("/square") else "p" %}<{{ hx }} class="t-place-name">{{ t(ns.p.name) }}</{{ hx }}><p>{{ t(ns.p.what) }}</p></div>
+</section>{% endif %}
+<main class="t-body{% if ns.p %} in-place{% endif %}">
+{% set CRUMB = [("/invoices", "Passport", "/passport"), ("/invoice/", "Invoices", "/invoices"), ("/identity", "Passport", "/passport"), ("/earnings", "Passport", "/passport"),
+  ("/invite", "Passport", "/passport"), ("/me", "Passport", "/passport"), ("/rates", "Bank", "/wallet"), ("/fees", "Bank", "/wallet"), ("/explorer", "Bank", "/wallet")] %}
+{% set cb = namespace(v=None) %}{% for pre, label, url in CRUMB %}{% if not cb.v and (path == pre or (pre.endswith("/") and path.startswith(pre))) %}{% set cb.v = (label, url) %}{% endif %}{% endfor %}
+{% if cb.v and not ns.p %}<nav class="crumbs t-crumbs" aria-label="{{ t('You are here') }}"><a href="/">{{ t("Town") }}</a> <span aria-hidden="true">/</span> <a href="{{ cb.v[1] }}">{{ t(cb.v[0]) }}</a></nav>{% endif %}
+{% if flash %}<div class="flash{% if flash_bad %} bad{% endif %}" role="{{ 'alert' if flash_bad else 'status' }}" data-flash>{{ t(flash) }}</div>{% endif %}
+{% if user and user.email_ok == false and path not in ("/me",) and not path.startswith("/admin") %}<div class="flash verify-note" role="status">{{ t("Confirm your email: we sent a link to") }} <b>{{ user.email }}</b>. {{ t("If it has not arrived, check your spam folder.") }}
+<form method="post" action="/verify/resend" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small" style="margin:6px 0 0">{{ t("Send it again") }}</button></form></div>{% endif %}
+{% block body %}{% endblock %}
+{% if page_help and not about %}<details class="what"><summary>{{ t("What is this page?") }}</summary><p><b>{{ t(page_help[0]) }}.</b> {{ t(page_help[1]) }} <a href="/menu">{{ t("Menu") }}</a></p></details>{% endif %}
+</main>
+{% if tour %}<script type="application/json" id="tour-data">{{ {"steps": tour_steps, "next": t("Next"), "skip": t("Skip"), "done": t("Done"), "auth": (1 if user else 0)}|tojson }}</script>{% endif %}
+<nav class="t-dock" aria-label="{{ t('Menu') }}">
+  <a href="/"{% if path == "/" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>{{ t("Town") }}</a>
+  <a href="/square"{% if path.startswith("/square") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg>{{ t("Square") }}</a>
+  <a href="{{ '/listings/new' if user else '/register' }}" class="t-dock-sell"><svg viewBox="0 0 24 24"><path d="M11 4h2v7h7v2h-7v7h-2v-7H4v-2h7z"/></svg>{{ t("Sell") }}</a>
+  <a href="{{ '/orders' if user else '/feed' }}"{% if path == "/orders" %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM12 11 3 7m9 4 9-4m-9 4v10"/></svg>{{ t("Orders") if user else t("Market") }}</a>
+  <a href="{{ '/passport' if user else '/login' }}"{% if path in ("/passport", "/me") %} aria-current="page"{% endif %}><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 5-7 8-7s7 2 8 7z"/></svg>{{ t("Me") }}</a>
+</nav>
+<footer class="t-foot"><span>Econarca v{{ VERSION }}</span><a href="/guide">{{ t("How it works") }}</a><a href="/whitepaper">{{ t("White paper") }}</a><a href="/faq">{{ t("Questions and answers") }}</a><a href="/fees">{{ t("Network fees") }}</a><a href="/rates">{% if fx %}1 USDC &asymp; {{ fxfmt(1000000, fx) }}{% else %}{{ t("Exchange rates") }}{% endif %}</a><a href="mailto:{{ SUPPORT_EMAIL }}">{{ SUPPORT_EMAIL }}</a><a href="/contact?from={{ path|urlencode }}">{{ t("Report a bug") }}</a>
+  <form method="post" action="/lang"><input type="hidden" name="csrf" value="{{ csrf }}"><select name="lang" aria-label="Language" onchange="this.form.submit()">{% for code, name in LANGS.items() %}<option value="{{ code }}"{% if code == lang %} selected{% endif %}>{{ name }}</option>{% endfor %}</select></form>
+  <a href="/menu">{{ t("Menu") }}</a>
+  {% if user and user.is_admin %}<a href="/admin">Admin</a>{% endif %}
+  {% if user %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Sign out") }}</button></form>{% endif %}</footer>
+<script type="application/json" id="ui-words">{{ {"sending": t("Sending."), "uploading": t("Uploading"), "big": t("The photo is larger than 20 MB. Choose a smaller one."), "failed": t("It was not sent. Check your connection and try again.")}|tojson }}</script>
+<script src="/static/seal.js?v={{ VERSION }}" defer></script>
+<script src="/static/ui.js?v={{ VERSION }}" defer></script>
+<script src="/static/town.js?v={{ VERSION }}" defer></script>
+</body>
+</html>

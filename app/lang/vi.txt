@@ -1,0 +1,2378 @@
+0|Chợ
+1|Ví
+2|Đơn hàng
+3|Quốc gia
+4|Minh bạch
+5|Đăng nhập
+6|Đăng ký
+7|Đăng xuất
+8|Hồ sơ của tôi
+9|Bán
+10|Thử nghiệm: chỉ dùng USDC thử. Không có tiền thật.
+11|Dịch vụ từ xa
+12|Làm việc tại chỗ
+13|Cửa hàng
+14|Đồ cá nhân
+15|Địa phương
+16|Tin đăng mới nhất
+17|Chưa có gì ở đây.
+18|Email
+19|Mật khẩu
+20|Tên hiển thị
+21|Quốc gia
+22|Tạo tài khoản
+23|Số dư
+24|Nhận 1.000 USDC thử
+25|Lịch sử
+26|Tin đăng mới
+27|Chợ
+28|Tiêu đề
+29|Mô tả
+30|Giá (USDC)
+31|Đăng
+32|Mua ngay
+33|Người bán
+34|Giá
+35|Phí nền tảng
+36|Thuế quốc gia
+37|Người bán nhận
+38|Người mua
+39|Trạng thái
+40|Đánh dấu đã giao
+41|Xác nhận đã nhận
+42|Hoàn tiền cho người mua
+43|Đơn vị vận chuyển
+44|Mã vận đơn
+45|Công dân
+46|Ngân khố
+47|Sản lượng
+48|Thuế dịch vụ
+49|Thuế hàng hóa
+50|Lưu
+51|Giới thiệu bản thân
+52|Kỹ năng và nghề
+53|Bằng cấp
+54|Thêm bằng cấp
+55|Nơi cấp
+56|Năm
+57|Liên kết minh chứng (https)
+58|tự khai
+59|đã kiểm tra
+60|Đơn hàng đã hoàn tất
+61|Tin đăng
+62|Đóng tin đăng
+63|đã thanh toán
+64|đã giao
+65|hoàn tất
+66|đã hoàn tiền
+67|đang tranh chấp
+68|Một đất nước bạn xây dựng bằng lao động.
+69|Cung cấp dịch vụ, bán những gì bạn làm ra, thuê thợ. Công việc là thật, trả bằng USDC, và công dân điều hành đất nước.
+71|Tham gia
+72|Tôi
+73|Quốc gia
+74|Công dân từ
+75|Thiết kế, lập trình, dịch thuật, dạy học: công việc giao qua mạng.
+76|Thợ xây, thợ ống nước, thợ điện, người dọn dẹp: công việc tại địa chỉ của bạn.
+77|Hàng mới từ cửa hàng riêng của công dân.
+78|Đồ cũ, công dân bán cho công dân.
+79|Thực phẩm, nông sản và dịch vụ gần bạn.
+80|Chưa có tin đăng nào ở đây. Tin của bạn có thể là tin đầu tiên.
+81|Chưa có giao dịch. Nhận USDC thử để bắt đầu.
+82|Chưa có đơn hàng. Mua hoặc bán gì đó và nó sẽ hiện ở đây.
+83|Chưa thêm bằng cấp nào.
+84|Xem trang công khai của tôi
+85|Đăng nhập để mua
+86|minh chứng
+87|Vòi phát tiền
+88|Đơn hàng đã thanh toán
+89|Đã giải ngân đơn hàng
+90|Đơn hàng đã hoàn tiền
+91|Kiểm tra sổ cái
+92|USDC thử đã phát hành
+93|Nằm trong mọi tài khoản
+94|Trong ví công dân
+95|Trong ký quỹ
+96|Trong ngân khố quốc gia
+97|Phí nền tảng đã thu
+98|Mọi đơn vị phát hành đều được ghi nhận.
+99|Sổ cái không khớp. Đã báo cho nhà vận hành.
+100|Thế giới
+101|Chọn nơi bạn vào
+102|quốc gia đã mở
+103|mở sau
+104|Vào
+105|Thủ đô
+106|Ngôn ngữ
+107|Thành phố
+108|Quốc gia
+109|Đổi quốc gia
+110|Cả châu lục
+111|Chạm vào một quốc gia trên bản đồ hoặc trong danh sách.
+112|Thành phố hoặc thị trấn
+113|Bạn làm nghề gì?
+114|Nghề nghiệp
+115|Thể chế
+116|Hội đồng
+117|Châu Âu
+118|Bắc Mỹ
+119|Nam Mỹ
+120|Châu Phi
+121|Châu Á
+122|Châu Đại Dương
+123|Hiện mọi quốc gia
+124|Chỉ hiện quốc gia của tôi
+125|Công dân sẽ bầu thống đốc ở đây và bỏ phiếu về thuế của quốc gia.
+126|Giữ thuế từ mỗi đơn hàng hoàn tất. Công dân quyết định cách chi tiêu.
+127|Mỗi quốc gia đã mở có công dân, ngân khố và thuế riêng. Sẽ mở thêm quốc gia khi thử nghiệm mở rộng.
+128|Công dân
+129|Nông dân hoặc người trồng trọt
+130|Thợ xây
+131|Thợ điện, thợ ống nước hoặc thợ lắp đặt
+132|Thợ thủ công hoặc nhà sản xuất nhỏ
+133|Nhà thiết kế, lập trình viên hoặc chuyên gia trực tuyến
+134|Chủ cửa hàng
+135|Thợ làm bánh, đầu bếp hoặc chủ quán ăn
+136|Người giao hàng hoặc tài xế
+137|Nhà nhập khẩu hoặc xuất khẩu
+138|Người bán đồ cũ
+139|Tài khoản của tôi
+140|Thông tin hộ chiếu
+141|Bảo mật
+142|Mật khẩu hiện tại
+143|Mật khẩu mới
+144|Đổi mật khẩu
+145|Ít nhất 8 ký tự.
+146|Xóa
+147|Hiện
+148|Ẩn
+149|Đã là công dân?
+150|Mới đến?
+151|Không thể đổi quốc gia sau khi tham gia.
+152|Đăng nhập với tên
+153|Số công dân
+154|Thêm một bằng cấp
+155|Bạn tham gia với tư cách công dân của quốc gia bạn chọn. Thử nghiệm chỉ dùng USDC thử.
+156|Sai email hoặc mật khẩu.
+157|Đã lưu hồ sơ.
+158|Đã đổi mật khẩu.
+159|Mật khẩu hiện tại không đúng.
+160|Mật khẩu phải có ít nhất 8 ký tự
+161|Quá nhiều lần thử. Hãy đợi 15 phút rồi thử lại.
+162|Chào mừng công dân. Nhận USDC thử để bắt đầu.
+163|Quốc gia này chưa mở.
+164|Hãy chọn quốc gia đã mở
+165|Ví của bạn không đủ USDC.
+166|Đã thêm bằng cấp ở dạng tự khai.
+167|Đã xóa bằng cấp.
+168|Email này đã được đăng ký
+169|Đã thêm 1.000 USDC thử vào ví của bạn.
+170|Đã thanh toán vào ký quỹ. Người bán đã được yêu cầu giao hàng.
+171|Đã đánh dấu đã giao.
+172|Đã xác nhận. Ký quỹ đã giải ngân cho người bán.
+173|Đã hoàn tiền cho người mua.
+174|Tranh chấp do các người xét duyệt đủ điều kiện quyết định.
+175|Vụ việc đang mở
+176|Vụ việc đã xét
+177|Phiếu đã bỏ
+178|Vụ việc chờ phiếu của bạn
+179|Vụ việc
+180|Ngày đặt
+181|Người mua nói
+182|Người bán trả lời
+183|Chưa có trả lời.
+184|Quyết định của bạn
+185|Trả tiền lại cho người mua
+186|Trả cho người bán
+187|Lý do của bạn
+188|Tên người mua và người bán được ẩn với người xét duyệt. Đa số quyết định vụ việc.
+189|Bỏ phiếu
+190|Không có vụ việc nào chờ bạn.
+191|Bạn đã tham gia xét
+192|Vụ việc của bạn
+193|Người xét duyệt đang quyết định.
+194|người đã bỏ phiếu.
+195|Chưa đủ người xét duyệt: đội Econarca sẽ quyết định.
+196|Trung tâm giải quyết hoạt động thế nào
+197|Người mua mở tranh chấp. Tiền vẫn nằm trong ký quỹ.
+198|Người xét duyệt đủ điều kiện được chọn theo hồ sơ, không bốc thăm. Các bên và công dân demo không thể làm người xét duyệt.
+199|Người bán có thể trả lời. Mỗi người xét duyệt đọc cả hai bên và bỏ phiếu kèm lý do bằng văn bản.
+200|Đa số quyết định: tiền trả lại người mua, trả cho người bán, hoặc chia đôi.
+201|Người bán vẫn có thể hoàn tiền, hoặc người mua có thể xác nhận.
+202|Trả lời tranh chấp
+203|vụ việc chờ phiếu của bạn.
+204|Tranh chấp do các người xét duyệt đủ điều kiện quyết định.
+205|Đã ghi nhận phiếu của bạn. Cảm ơn bạn đã tham gia.
+206|Câu trả lời của bạn đã vào hồ sơ vụ việc.
+207|Cục thống kê
+208|Thống kê
+209|Con dấu
+210|cao nhất
+211|Số liệu công khai của cả nền kinh tế, tính từ sổ cái. Có cả giao dịch của công dân demo và dùng USDC thử.
+212|Giao dịch trong 30 ngày
+213|Tốc độ lưu thông tiền
+214|Phân bố của cải (Gini)
+215|Giao dịch mỗi ngày
+216|Đơn hoàn tất mỗi ngày
+217|Công dân mới mỗi ngày
+218|công dân
+219|công dân demo
+220|Giá trung bình theo chợ
+221|Tiền ở đâu
+222|Tốc độ lưu thông tiền: giao dịch 30 ngày chia cho USDC đang lưu hành. Gini: 0 là ai cũng có như nhau, 1 là một công dân nắm tất cả.
+223|Số liệu công khai của cả nền kinh tế.
+224|Lần bán đầu
+225|Lần mua đầu
+226|Cử tri
+227|Mười đơn hàng
+228|Có bằng cấp
+229|Đang kinh doanh
+230|Từng giữ chức
+231|Người xét duyệt
+232|Chủ doanh nghiệp
+233|Tin đăng của tôi
+234|Sửa trang doanh nghiệp
+235|đơn hàng
+236|đã đóng
+237|Đóng
+238|Mở lại
+239|Xóa
+240|Xóa vĩnh viễn tin đăng này?
+241|Bạn chưa có tin đăng nào.
+242|Sửa tin đăng
+243|Ảnh
+244|Ảnh bìa
+245|Thêm ảnh
+246|ảnh nữa có thể thêm
+247|Để thay ảnh, đánh dấu Xóa ở ảnh cũ rồi thêm ảnh mới.
+248|Hủy đơn hàng này và lấy lại tiền?
+249|Hủy đơn hàng
+250|Tranh chấp
+251|Tiền vẫn nằm trong ký quỹ. Người bán có thể hoàn tiền, hoặc người mua có thể xác nhận; phần còn lại do trung tâm giải quyết quyết định.
+252|Có vấn đề
+253|Đã xảy ra chuyện gì?
+254|Mở tranh chấp
+255|Xóa hình
+256|Xóa trang doanh nghiệp? Tin đăng của bạn vẫn còn.
+257|Xóa trang doanh nghiệp
+258|Xóa ảnh
+259|đã hủy
+260|Đã hủy đơn. USDC của bạn đã về lại ví.
+261|Đã mở tranh chấp. Tiền nằm trong ký quỹ đến khi giải quyết xong.
+262|Đã xóa đánh giá.
+263|Đã cập nhật tin đăng.
+264|Đã mở lại tin đăng.
+265|Đã đóng tin đăng. Bạn có thể mở lại bất cứ lúc nào.
+266|Đã xóa tin đăng.
+267|Đã xóa ảnh.
+268|Đã xóa hình.
+269|Đã xóa trang doanh nghiệp. Tin đăng vẫn ở trên hồ sơ của bạn.
+270|Đơn hàng đã hủy
+271|Bảng tin
+272|Xếp hạng
+273|Tin nhắn
+274|Nhắn tin
+275|Tất cả quốc gia
+276|Khu vực lân cận
+277|Cả nước
+278|Tất cả
+279|Sắp xếp
+280|Mới nhất
+281|Được thích nhiều nhất
+282|Giá thấp nhất
+283|Thích
+284|Không thích
+285|Đánh giá
+286|Chưa có đánh giá. Chỉ người mua đã hoàn tất đơn mới có thể viết.
+287|Hỏi người bán trước
+288|Ảnh (tối đa 6)
+289|Ảnh được tự động thu nhỏ. Ảnh đầu tiên là ảnh bìa.
+290|Tạo trang doanh nghiệp
+291|Đơn vị vận chuyển (tự nhận diện)
+292|Đánh giá của bạn
+293|Viết đánh giá
+294|Sao
+295|Trải nghiệm thế nào?
+296|Kiểm tra những gì chúng tôi đọc được từ CV của bạn
+297|Không có gì được lưu cho đến khi bạn xác nhận. Hãy sửa chỗ sai. Bản thân tệp CV không được giữ lại.
+298|Dòng giới thiệu
+299|Lưu vào hồ sơ của tôi
+300|Hủy
+301|Thêm
+302|Trang doanh nghiệp của bạn
+303|Tên doanh nghiệp
+304|Bạn cung cấp gì?
+305|Cửa hàng, xưởng, phòng khám, quầy nông sản: một trang gom mọi thứ bạn cung cấp. Chỉ cần tên; phần còn lại thêm khi bạn muốn.
+306|Giới thiệu doanh nghiệp (không bắt buộc)
+307|Hình hoặc logo (không bắt buộc)
+308|Xem trang công khai
+309|Sản phẩm
+310|Dịch vụ
+311|Sản phẩm và dịch vụ
+312|Thực phẩm và nông sản địa phương
+313|Sửa
+314|Đang cung cấp
+315|Doanh nghiệp
+316|đang chờ trả lời
+317|muốn liên hệ với bạn
+318|Chưa có cuộc trò chuyện nào. Dùng "Hỏi người bán" trên tin đăng, hoặc "Nhắn tin" trên hồ sơ.
+319|Giới thiệu
+320|Mọi tin nhắn
+321|Đây là công dân demo và không thể trả lời tin nhắn.
+322|Cuộc trò chuyện này đã đóng.
+323|Yêu cầu của bạn đang chờ. Bạn có thể nhắn lại khi được chấp nhận.
+324|Hãy giới thiệu bản thân. Tin nhắn đầu tiên là một yêu cầu liên hệ.
+325|Viết tin nhắn
+326|Gửi
+327|Xếp hạng và thống kê
+328|USDC đang lưu hành
+329|Uy tín
+330|Có được nhờ đơn hoàn tất, đánh giá tốt, bằng cấp đã kiểm tra, bỏ phiếu và giữ chức. Hoàn tiền làm giảm uy tín.
+331|Chưa ai có điểm.
+332|Đóng góp công
+333|Thuế nộp vào ngân khố quốc gia qua các đơn bán hoàn tất.
+334|Chưa nộp thuế.
+335|Bảng xếp hạng các quốc gia
+336|Giao dịch theo chợ
+337|Người mới
+338|Cư dân
+339|Công dân đáng tin
+340|Bậc thầy
+341|Trụ cột quốc gia
+342|Ảnh của bạn
+343|Tải ảnh lên
+344|Điền hồ sơ từ CV của tôi
+345|Tệp CV (PDF, Word .docx hoặc văn bản)
+346|Đọc CV của tôi
+347|Chúng tôi đọc, cho bạn xem những gì tìm thấy và bạn xác nhận. Tệp không được giữ lại.
+348|Thợ lát gạch lành nghề, 12 năm kinh nghiệm
+349|Liên kết đến các trang khác của bạn
+350|Trang cho cửa hàng, xưởng hoặc phòng khám của bạn. Hiện trên hồ sơ và gom mọi thứ bạn cung cấp.
+351|Đã lưu ảnh.
+352|Đã lưu trang doanh nghiệp.
+353|Cảm ơn bạn. Đánh giá đã được công khai.
+354|Đã điền hồ sơ từ CV. Hãy kiểm tra và sửa chỗ sai.
+355|Hộ chiếu
+356|Mở hộ chiếu
+357|Chạm để mở
+358|Demo
+359|Chào mừng công dân. Đây là hộ chiếu của bạn. Hãy mở ra.
+360|Sửa thông tin
+361|Thống đốc
+362|Chưa có thống đốc
+363|Bạn đã bỏ phiếu.
+364|Bỏ phiếu hoặc ra ứng cử.
+365|Quốc gia của bạn, thuế và tài sản của nó.
+366|Phòng hộ tịch
+367|Thông tin và bằng cấp của bạn.
+368|đã lưu hồ sơ
+369|Mua dịch vụ, hàng hóa và nông sản địa phương.
+370|Xưởng
+371|Cung cấp một dịch vụ hoặc sản phẩm.
+372|đang đăng
+373|Bưu điện
+374|Đơn hàng, giao hàng và mã vận đơn.
+375|USDC của bạn, kèm mọi giao dịch.
+376|Tòa án
+377|Tranh chấp do các người xét duyệt đủ điều kiện quyết định.
+378|Hải quan
+379|Thương mại giữa các quốc gia. Mở sau.
+380|Những bước đầu tiên
+381|Nhận USDC thử
+382|Cho biết nơi bạn sống và nghề của bạn
+383|Cung cấp dịch vụ hoặc sản phẩm
+384|Bầu thống đốc
+385|Mua hoặc bán một lần
+386|Một công dân đã đề cử bạn làm thống đốc.
+387|Trả lời tại Hội đồng
+388|Công dân bầu thống đốc mỗi tháng. Thống đốc đặt thuế trong giới hạn cố định.
+389|Cuộc bầu cử đầu tiên sẽ quyết định.
+390|Thay đổi thuế
+391|Giới hạn: dịch vụ 1 đến 5%, hàng hóa 0,5 đến 2%. Chỉ áp dụng cho đơn mới.
+392|Bầu cử
+393|Kết thúc vào
+394|phiếu đã bỏ
+395|phiếu
+396|Người đề cử
+397|Phiếu của bạn
+398|Bỏ phiếu
+399|Chưa có ứng viên. Hãy là người đầu tiên.
+400|đã đề cử bạn làm thống đốc.
+401|Chấp nhận
+402|Từ chối
+403|Rút ứng cử
+404|Ra ứng cử
+405|Bạn sẽ làm gì khi là thống đốc?
+406|Đề cử công dân khác
+407|Số có trên mọi hộ chiếu. Công dân phải chấp nhận trước khi xuất hiện trong danh sách.
+408|Đề cử
+409|Chỉ công dân của quốc gia này mới được bỏ phiếu ở đây.
+410|Công báo
+411|Chưa có gì được công bố.
+412|Bạn đang ứng cử thống đốc.
+413|Đã gửi đề cử. Sẽ hiện trong danh sách khi công dân chấp nhận.
+414|Đề cử bị từ chối.
+415|Bạn không còn là ứng viên.
+416|Đã ghi nhận phiếu. Bạn có thể đổi đến khi kết thúc bầu cử.
+417|Đã cập nhật thuế và đăng trên công báo.
+418|bị đình chỉ
+419|Tài khoản này bị đình chỉ. Hãy viết cho support@econarca.com.
+420|Tìm kiếm
+421|Danh mục
+422|Mọi danh mục
+423|Tìm tin đăng
+424|Thiết kế
+425|Lập trình
+426|Viết và dịch
+427|Dạy học
+428|Kinh doanh và kế toán
+429|Ảnh và video
+430|Xây dựng và sửa chữa
+431|Ống nước
+432|Điện
+433|Sơn
+434|Bếp và lắp đặt
+435|Vườn
+436|Dọn dẹp
+437|Nhà cửa
+438|Quần áo
+439|Thủ công
+440|Đồ ăn và thức uống
+441|Điện tử
+442|Làm đẹp
+443|Xe đạp và thể thao
+444|Âm nhạc
+445|Sách
+446|Nội thất
+447|Bánh mì
+448|Trái cây và rau
+449|Sữa và trứng
+450|Món ăn
+451|Mật ong và mứt
+452|Khác
+453|Mời
+454|Liên kết mời của bạn
+455|Chia sẻ liên kết này. Người tham gia qua đó là công dân do bạn giới thiệu.
+456|Công dân bạn giới thiệu
+457|Chưa có ai.
+458|Mỗi tháng, 49% lợi nhuận của nền tảng được chia cho công dân theo đóng góp: hoa hồng từ công dân bạn giới thiệu (24 tháng đầu của họ) cộng 70% hoa hồng trên các đơn bán của chính bạn, tăng dần theo mức gắn bó. Chỉ đăng ký thì không được trả gì.
+459|đã tham gia
+460|Thuế nhập khẩu
+461|Hàng mua từ quốc gia khác phải nộp thuế nhập khẩu cho quốc gia của người mua. Mỗi chính phủ tự đặt mức từ 0 đến 5%.
+462|Xuất khẩu
+463|Nhập khẩu
+464|Thương mại giữa các quốc gia
+465|Tự động giải ngân cho người bán vào
+466|trừ khi bạn mở tranh chấp.
+467|Xóa tài khoản của tôi
+468|Hồ sơ, tin đăng, tin nhắn và trang doanh nghiệp của bạn sẽ bị xóa. Đơn hàng và đánh giá vẫn còn nhưng không có tên bạn. Không thể hoàn tác.
+469|Hãy hoàn tất hoặc hủy các đơn đang mở trước.
+470|Đã xóa tài khoản.
+471|Thuế nhập khẩu %
+472|đơn bán hoàn tất
+473|Sao chép
+474|Thanh toán theo giai đoạn (không bắt buộc)
+475|Cho công việc làm theo từng bước. Người mua trả toàn bộ vào ký quỹ và giải ngân từng giai đoạn khi xong.
+476|Giai đoạn
+477|Tỷ lệ %
+478|Mỗi giai đoạn cần một tên và một tỷ lệ phần trăm.
+479|Giai đoạn chỉ dành cho dịch vụ và công việc tại chỗ.
+480|Dùng từ hai đến bốn giai đoạn, mỗi giai đoạn ít nhất 5%, tổng là 100%.
+481|Không thể giải ngân giai đoạn này.
+482|Hãy giải ngân các giai đoạn theo thứ tự.
+483|Thanh toán theo giai đoạn
+484|Giải ngân giai đoạn này
+485|đã giải ngân
+486|trong ký quỹ
+487|Đã giải ngân giai đoạn cho người bán.
+488|Đã trả lại người mua
+489|Báo
+490|Thông báo và tin tuyển dụng của công dân, bên cạnh công báo.
+491|Thông báo
+492|Tuyển dụng
+493|Cần tìm
+494|Sự kiện
+495|Tất cả
+496|Đăng thông báo
+497|Loại
+498|Nội dung
+499|Chỉ công dân của quốc gia này mới được đăng lên báo của nước đó.
+500|Hãy đặt tiêu đề cho thông báo.
+501|Hãy chọn loại thông báo.
+502|Tối đa ba thông báo mỗi ngày.
+503|Thông báo của bạn đã lên báo.
+504|Đã xóa thông báo.
+505|Chưa có thông báo. Hãy là người đầu tiên đăng.
+506|Đọc báo
+507|Công báo
+508|Công ty
+509|Công ty là một tên chung và một đội. Mỗi người vẫn nhận tiền từ tin đăng của riêng mình.
+510|Lời mời
+511|mời bạn tham gia
+512|Thành lập công ty
+513|Tên công ty
+514|Giới thiệu công ty
+515|Thành lập công ty
+516|Thành viên
+517|Người sáng lập
+518|Thành viên
+519|đã mời
+520|Mời một công dân
+521|Sửa công ty
+522|Đóng công ty này? Tin đăng vẫn thuộc về người bán.
+523|Đóng công ty
+524|Rời công ty
+525|Chưa có gì được cung cấp dưới tên này.
+526|Cung cấp dưới tên công ty
+527|Cung cấp bởi
+528|Làm việc tại
+529|Mời vào công ty của tôi
+530|lời mời đang chờ bạn trả lời.
+531|Làm việc cùng người khác dưới một tên.
+532|Đã thành lập công ty. Hãy mời những người làm việc cùng bạn.
+533|Đã lưu.
+534|Đã gửi lời mời. Lời mời hiện trên hộ chiếu của họ.
+535|Chào mừng bạn đến với công ty.
+536|Đã từ chối lời mời.
+537|Bạn đã rời công ty.
+538|Đã đưa ra khỏi công ty.
+539|Đã đóng công ty.
+540|Hãy đặt tên cho công ty.
+541|Bạn đã thuộc một công ty. Hãy rời công ty đó trước.
+542|Đã có công ty trùng tên.
+543|Chỉ người sáng lập mới làm được.
+544|Không có công dân nào mang số này.
+545|Hiện một công ty có tối đa 50 người.
+546|Lời mời này không còn hiệu lực.
+547|Người sáng lập không thể rời đi. Hãy đóng công ty thay vào đó.
+548|Thị trưởng
+549|Chưa có thị trưởng
+550|Thị trưởng đại diện cho thành phố. Do công dân sống ở đây bầu mỗi tháng.
+551|Thị trưởng được bầu khi có ba công dân sống ở đây.
+552|công dân sống ở đây
+553|Bạn sẽ làm gì khi là thị trưởng?
+554|Hãy đặt thành phố trong thông tin của bạn để tham gia ở đây.
+555|Chưa có ai sống ở đây.
+556|Tin đăng từ thành phố này
+557|Chưa có gì được cung cấp từ thành phố này.
+558|Chỉ công dân sống ở thành phố này mới làm được.
+559|Bạn đã có tên trong danh sách ứng viên.
+560|Đã rút ứng cử.
+561|Đã ghi nhận phiếu của bạn.
+562|Ứng viên này không có trong danh sách.
+563|Thông báo thay đổi hoa hồng
+564|Mức mới áp dụng cho đơn mua từ
+565|Hôm nay
+566|Thành phố, thị trấn hoặc làng
+567|Nhập thành phố, thị trấn hoặc làng của bạn. Thêm huyện hoặc tỉnh để thu hẹp danh sách.
+568|Tên địa danh: GeoNames, CC BY 4.0.
+569|Nhóm
+570|Tụ họp quanh một nghề, một sở thích hay một nơi chốn. Đăng bài, bình luận và gặp các thành viên khác.
+571|yêu cầu tham gia đang chờ bạn trả lời.
+572|Tìm nhóm
+573|Chủ đề
+574|Mọi chủ đề
+575|Chỉ quốc gia của tôi
+576|Nhóm của tôi
+577|Toàn thế giới
+578|nhóm kín
+579|thành viên
+580|đã yêu cầu
+581|Không có nhóm phù hợp. Hãy lập nhóm đầu tiên.
+582|Lập nhóm
+583|Tên nhóm
+584|Nhóm nói về điều gì?
+585|Dành cho ai?
+586|Nhóm kín: người khác xin tham gia và chỉ thành viên đọc được bài đăng
+587|Lập nhóm
+588|Người lập
+589|Đăng nhập để tham gia
+590|Xin tham gia
+591|Tham gia nhóm
+592|Rút yêu cầu
+593|Rời nhóm
+594|Mọi nhóm
+595|Chia sẻ điều gì đó với nhóm
+596|Ảnh (không bắt buộc)
+597|Đăng
+598|Đây là nhóm kín. Chỉ thành viên đọc được bài đăng.
+599|Viết bình luận
+600|Xóa bài đăng này?
+601|Xóa bài đăng
+602|Chưa có bài đăng nào. Hãy là người đầu tiên.
+603|Thành viên
+604|Chủ nhóm
+605|Sửa nhóm
+606|Xóa nhóm này cùng các bài đăng?
+607|Xóa nhóm
+608|nhóm bạn đang tham gia.
+609|Gặp những người cùng nghề hoặc cùng sở thích.
+610|Nghề và xây dựng
+611|Nông nghiệp và làm vườn
+612|Ẩm thực và nấu ăn
+613|Công nghệ
+614|Thủ công và chế tạo
+615|Đời sống địa phương
+616|Văn hóa và nghệ thuật
+617|Thể thao và ngoài trời
+618|Học tập và ngôn ngữ
+619|Đã lập nhóm. Hãy chia sẻ trang nhóm để mời mọi người.
+620|Bạn đã ở trong nhóm.
+621|Đã gửi yêu cầu. Chủ nhóm sẽ quyết định.
+622|Bạn đã rời nhóm.
+623|Đã đưa ra khỏi nhóm.
+624|Đã xóa nhóm.
+625|Hãy đặt tên cho nhóm.
+626|Đã có nhóm trùng tên.
+627|Bạn có thể quản lý tối đa năm nhóm.
+628|Chỉ chủ nhóm mới làm được.
+629|Hãy tham gia nhóm trước.
+630|Nhóm này không còn tồn tại.
+631|Chủ nhóm không thể rời đi. Hãy xóa nhóm thay vào đó.
+632|Viết gì đó hoặc thêm một ảnh.
+633|Tối đa hai mươi bài mỗi ngày.
+634|Bài đăng này không còn tồn tại.
+635|Hãy viết bình luận trước.
+636|Bạn không thể xóa bài đăng này.
+637|Bạn không thể xóa bình luận này.
+638|Mua và bán
+639|Quốc gia của tôi
+640|Toàn bộ nền kinh tế
+641|Trợ giúp
+642|Mua
+643|Trang doanh nghiệp của tôi
+644|Trang chủ quốc gia
+645|Thành phố của tôi
+646|Menu
+647|Cách hoạt động
+648|Dẫn tôi đi xem
+649|Mọi thứ đang được cung cấp: dịch vụ, công việc tại chỗ, hàng cửa hàng, đồ cũ và thực phẩm địa phương. Lọc theo quốc gia, thành phố, chợ hoặc danh mục.
+650|Cung cấp một dịch vụ, một việc bạn làm được, một sản phẩm hoặc thứ bạn không còn cần. Bạn đặt giá; người mua trả vào ký quỹ.
+651|Sửa, tạm dừng hoặc xóa những gì bạn đăng, và thay ảnh.
+652|Những gì bạn đã mua và bán. Đánh dấu đã giao, xác nhận, giải ngân giai đoạn, hủy, hoàn tiền hoặc mở tranh chấp tại đây.
+653|Số dư và mọi khoản thu chi. Trong thử nghiệm, bạn nhận USDC thử miễn phí tại đây.
+654|Trò chuyện riêng. Người liên hệ mới phải hỏi trước; bạn chấp nhận hoặc từ chối.
+655|Trang công khai cho cửa hàng, xưởng hoặc dịch vụ của bạn, kèm tin đăng.
+656|Làm việc cùng người khác dưới một tên. Mời mọi người; mỗi người vẫn nhận tiền từ tin đăng của mình.
+657|Các chợ, ngân khố, thống đốc và tin đăng mới nhất của quốc gia bạn.
+658|Bầu thống đốc mỗi tháng, ra ứng cử, và xem mức thuế thống đốc đặt.
+659|Thông báo, tin tuyển dụng và sự kiện do công dân đăng, bên cạnh công báo.
+660|Người dân và tin đăng ở thành phố hoặc làng của bạn, cùng thị trưởng được bầu.
+661|Tranh chấp giữa người mua và người bán trước hết được giải quyết bằng trao đổi, sau đó bởi ba người xét duyệt đủ điều kiện với hồ sơ dài và trong sạch. Không bao giờ bốc thăm.
+662|Thuế nhập khẩu mỗi quốc gia thu trên hàng mua từ nước ngoài, và thương mại giữa các quốc gia.
+663|Công dân uy tín nhất, người đóng góp nhiều nhất, và so sánh giữa các quốc gia.
+664|Liên kết mời của bạn, và khoản thưởng hằng tháng chia cho công dân mang lại giao dịch thật.
+665|Ngôi nhà của bạn: danh tính, uy tín, con dấu đã đạt và cửa vào mọi thể chế.
+666|Ảnh, nơi ở, nghề nghiệp, bằng cấp, CV, liên kết mạng xã hội và mật khẩu.
+667|Cách các công dân khác nhìn thấy bạn.
+668|Bản đồ: châu lục, quốc gia và thành phố. Vào bất kỳ quốc gia đã mở nào để tham quan.
+669|Mọi quốc gia cùng công dân, sản lượng và mức thuế.
+670|Bằng chứng rằng mọi đơn vị tiền đều được ghi nhận, và mọi thông báo thay đổi hoa hồng.
+671|Mọi thứ trong Econarca và công dụng của từng phần.
+672|Econarca là gì, mười phút đầu của bạn, và cách một lần mua diễn ra.
+673|Một vòng ngắn qua menu. Mất nửa phút.
+674|Hãy viết cho chúng tôi khi có gì chưa rõ hoặc không hoạt động.
+675|Econarca hoạt động thế nào
+676|Econarca là một quốc gia của những người trao đổi những thứ thật với nhau: dịch vụ, công việc tại chỗ, hàng cửa hàng, đồ cũ và thực phẩm địa phương.
+677|Bạn là công dân của quốc gia mình. Công dân bầu thống đốc, đóng một khoản thuế nhỏ trên hàng bán, và giải quyết tranh chấp tại trung tâm giải quyết.
+678|Trong thử nghiệm, mọi khoản tiền là USDC thử. Ở đây chưa có gì tốn hay kiếm được tiền thật.
+679|Mười phút đầu của bạn
+680|Nhận hộ chiếu
+681|Đăng ký, chọn quốc gia và thành phố, thị trấn hoặc làng của bạn.
+682|Mở Ví và nhận tiền thử miễn phí để thử mua.
+683|Cho biết bạn làm gì
+684|Thêm nghề, kỹ năng, ảnh và bằng cấp, hoặc tải CV lên.
+685|Cung cấp thứ gì đó
+686|Mở Bán và đăng một dịch vụ, công việc, sản phẩm hoặc món đồ, kèm ảnh và giá.
+687|Mua thứ gì đó
+688|Tìm trong Mua và thanh toán. Tiền chờ trong ký quỹ đến khi bạn nhận được thứ đã trả.
+689|Tham gia
+690|Bầu thống đốc, tham gia một nhóm, đọc báo.
+691|Một lần mua diễn ra thế nào
+692|Bạn thanh toán. Tiền rời ví và chờ trong ký quỹ. Người bán chưa động vào được.
+693|Người bán giao hàng và đánh dấu đơn đã giao, kèm mã vận đơn cho bưu kiện.
+694|Bạn xác nhận và người bán được trả tiền. Nếu bạn không làm gì trong 7 ngày, đơn tự giải ngân.
+695|Nếu có vấn đề, hãy mở vụ việc. Người bán có thể hoàn tiền, hoặc ba người xét duyệt đủ điều kiện quyết định.
+696|Tiền đi đâu
+697|Người mua trả giá niêm yết. Người bán nhận số đó trừ hoa hồng nền tảng và thuế quốc gia; cả hai đều hiện trên mỗi tin đăng trước khi mua.
+698|Thuế vào ngân khố của quốc gia người bán. Mức thuế công khai, và thống đốc chỉ được thay đổi trong giới hạn cố định.
+699|Mỗi menu làm gì
+700|Có câu hỏi? Viết cho
+701|Chào mừng đến Econarca
+702|Mọi thứ công dân cung cấp, gần bạn hay ở bất cứ đâu.
+703|Cung cấp công việc, sản phẩm hoặc những thứ bạn không còn cần.
+704|Theo dõi những gì bạn mua và bán. Xác nhận, hoặc mở tranh chấp.
+705|Danh tính của bạn và cửa vào các thể chế của quốc gia.
+706|Đây là số dư của bạn. Chạm để mở ví.
+707|Mọi phần của Econarca, kèm một dòng về công dụng. Hướng dẫn cũng ở đó.
+708|Tiếp
+709|Bỏ qua
+710|Xong
+711|Trang này là gì?
+712|Doanh nghiệp
+713|Doanh nghiệp và chuyên gia
+714|Cửa hàng, xưởng, trang trại và chuyên gia theo quốc gia, thành phố và nghề.
+715|Chuyên gia
+716|Lĩnh vực
+717|Mọi lĩnh vực
+718|Nghề
+719|Mọi nghề
+720|Tên hoặc dịch vụ
+721|đang cung cấp
+722|Chưa có kết quả phù hợp. Hãy đổi bộ lọc.
+723|Không có doanh nghiệp phù hợp. Đổi bộ lọc hoặc tạo trang của bạn.
+724|Nghề hoặc ngành
+725|Chọn mục gần nhất
+726|Dịch vụ hoặc sản phẩm, cách nhau bằng dấu phẩy (không bắt buộc)
+727|Khi chọn nghề, trang của bạn hiện trong danh bạ doanh nghiệp theo nghề đó và thành phố của bạn.
+728|Xây dựng và cải tạo
+729|Nhà thầu xây dựng tổng hợp
+730|Thợ nề
+731|Thợ mộc
+732|Thợ lợp mái
+733|Thợ lát gạch
+734|Thợ trát và thạch cao
+735|Thợ sơn và trang trí
+736|Thợ lắp sàn
+737|Thợ lắp cửa và cửa sổ
+738|Thợ cách nhiệt và mặt tiền
+739|Bê tông và móng
+740|Thợ giàn giáo
+741|Phá dỡ và đào đất
+742|Nhà thầu lát đường và cảnh quan
+743|Kiến trúc sư
+744|Kỹ sư kết cấu
+745|Kỹ sư trắc địa
+746|Chỉ huy công trường
+747|Nhà thiết kế nội thất
+748|Lắp đặt và sửa nhà
+749|Thợ ống nước
+750|Thợ điện
+751|Kỹ thuật viên sưởi
+752|Thợ lắp gas
+753|Điều hòa và thông gió
+754|Thợ lắp pin mặt trời
+755|Thợ khóa
+756|Sửa đồ gia dụng
+757|Thợ sửa chữa đa năng
+758|Thợ thông ống khói
+759|Diệt côn trùng
+760|Thợ lắp báo động và camera
+761|Khoan giếng và hệ thống nước
+762|Kỹ thuật viên thang máy
+763|Dọn dẹp, vườn và việc nhà
+764|Dọn nhà
+765|Vệ sinh văn phòng và cửa hàng
+766|Lau kính
+767|Giặt thảm và sofa
+768|Giặt và ủi
+769|Người làm vườn
+770|Chuyên gia chăm sóc cây
+771|Người giúp việc
+772|Chuyển nhà
+773|Dọn rác và xà bần
+774|Dọn tuyết
+775|Xe cộ và vận tải
+776|Thợ sửa ô tô
+777|Thợ điện ô tô
+778|Gò hàn và sơn xe
+779|Dịch vụ lốp xe
+780|Rửa và dọn xe
+781|Đăng kiểm xe
+782|Sửa xe máy
+783|Sửa xe đạp
+784|Taxi và tài xế riêng
+785|Giao hàng
+786|Vận tải hàng hóa
+787|Tài xế xe buýt
+788|Kéo xe và cứu hộ
+789|Giáo viên dạy lái xe
+790|Cho thuê ô tô và xe tải nhỏ
+791|Sửa máy nông nghiệp
+792|Sửa chữa và dịch vụ tàu thuyền
+793|Nông nghiệp, lâm nghiệp và đánh cá
+794|Nông dân trồng cây lương thực
+795|Người trồng rau
+796|Người trồng cây ăn quả
+797|Người chăn nuôi
+798|Nông dân nuôi bò sữa
+799|Gia cầm và trứng
+800|Người nuôi ong
+801|Người trồng nho
+802|Người chăn cừu
+803|Ngư dân và nuôi trồng thủy sản
+804|Người làm rừng và khai thác gỗ
+805|Vườn ươm cây
+806|Dịch vụ nông nghiệp thuê
+807|Người trồng nấm
+808|Người trồng thảo dược và hoa
+809|Kỹ sư nông học
+810|Bánh ngọt
+811|Hàng thịt
+812|Người làm phô mai
+813|Nhà hàng
+814|Quán cà phê
+815|Đồ ăn nhanh và mang đi
+816|Nấu ăn đặt tiệc
+817|Đầu bếp
+818|Bartender và barista
+819|Người phục vụ
+820|Mứt và đồ ăn nhà làm
+821|Nhà máy bia, rượu vang hoặc chưng cất
+822|Tiệm tạp hóa
+823|Sạp chợ
+824|Thợ xay
+825|Kem và kẹo
+826|Cửa hàng và hàng hóa
+827|Quần áo và giày dép
+828|Điện tử và điện thoại
+829|Máy tính và phụ kiện
+830|Đồ gia dụng và làm vườn
+831|Vật liệu xây dựng
+832|Dụng cụ và kim khí
+833|Sách và văn phòng phẩm
+834|Đồ chơi và đồ trẻ em
+835|Đồ thể thao
+836|Mỹ phẩm và nước hoa
+837|Trang sức và đồng hồ
+838|Hoa và cây cảnh
+839|Đồ thú cưng
+840|Nhà thuốc và sản phẩm sức khỏe
+841|Đồ cổ và đồ sưu tầm
+842|Phụ tùng ô tô
+843|Cửa hàng đồ cũ
+844|Quà tặng và đồ lưu niệm
+845|Nhạc cụ
+846|Cửa hàng trực tuyến
+847|Thủ công và sản xuất
+848|Thợ may
+849|Thợ đóng giày
+850|Thợ đóng đồ gỗ
+851|Thợ rèn và gia công kim loại
+852|Thợ hàn
+853|Thợ gốm
+854|Thợ thủy tinh
+855|Thợ kim hoàn
+856|Thợ da
+857|Thợ bọc nệm
+858|Tiệm in
+859|Thợ đá
+860|Đan và dệt
+861|Làm nến và xà phòng
+862|Làm đồ chơi
+863|Thợ cơ khí và vận hành CNC
+864|In 3D
+865|Sản xuất bao bì
+866|Công nhân vận hành nhà máy
+867|Sửa đồng hồ
+868|Sửa điện thoại và đồ điện tử
+869|Công nghệ và phần mềm
+870|Lập trình viên phần mềm
+871|Lập trình viên web
+872|Lập trình viên ứng dụng di động
+873|Lập trình viên game
+874|Chuyên viên phân tích dữ liệu
+875|Kỹ sư AI và học máy
+876|Quản trị hệ thống
+877|Chuyên gia an ninh mạng
+878|Hỗ trợ IT và sửa máy tính
+879|Thợ lắp đặt mạng
+880|Quản trị cơ sở dữ liệu
+881|Kiểm thử phần mềm
+882|Nhà thiết kế UX và UI
+883|Kỹ sư điện tử và hệ thống nhúng
+884|Kỹ sư robot
+885|Dịch vụ đám mây và lưu trữ
+886|Thiết kế, truyền thông và nghệ thuật
+887|Nhà thiết kế đồ họa
+888|Họa sĩ minh họa
+889|Nhiếp ảnh gia
+890|Quay phim và dựng video
+891|Họa sĩ hoạt hình và 3D
+892|Nhạc sĩ
+893|Ca sĩ
+894|DJ và kỹ thuật viên âm thanh
+895|Diễn viên và nghệ sĩ biểu diễn
+896|Họa sĩ và nhà điêu khắc
+897|Nhà văn và người viết quảng cáo
+898|Nhà báo
+899|Biên dịch và phiên dịch viên
+900|Nghệ sĩ lồng tiếng
+901|Nhà thiết kế thời trang
+902|Thợ xăm
+903|Biên tập viên và người hiệu đính
+904|Tiếp thị và bán hàng
+905|Tiếp thị số
+906|Quản lý mạng xã hội
+907|Chuyên gia SEO
+908|Quảng cáo
+909|Quan hệ công chúng
+910|Đại lý bán hàng
+911|Nghiên cứu thị trường
+912|Người tổ chức sự kiện
+913|Tư vấn thương hiệu
+914|Tổng đài và chăm sóc khách hàng
+915|Kinh doanh, tài chính và pháp luật
+916|Kế toán viên
+917|Người ghi sổ
+918|Tư vấn thuế
+919|Kiểm toán viên
+920|Luật sư
+921|Công chứng viên
+922|Tư vấn tài chính
+923|Đại lý bảo hiểm
+924|Tư vấn kinh doanh
+925|Tuyển dụng và nhân sự
+926|Quản lý dự án
+927|Trợ lý ảo
+928|Thư ký và hành chính văn phòng
+929|Môi giới bất động sản
+930|Quản lý bất động sản
+931|Đại lý hải quan
+932|Môi giới vay và thế chấp
+933|Người sáng lập hoặc quản lý công ty
+934|Giáo dục và đào tạo
+935|Giáo viên phổ thông
+936|Gia sư
+937|Giáo viên ngoại ngữ
+938|Giáo viên âm nhạc
+939|Giáo viên mầm non
+940|Giảng viên đại học
+941|Giảng viên dạy nghề
+942|Huấn luyện viên thể thao
+943|Giáo viên dạy múa
+944|Luyện thi
+945|Giáo viên giáo dục đặc biệt
+946|Thủ thư
+947|Người làm khóa học trực tuyến
+948|Y tế và chăm sóc
+949|Bác sĩ
+950|Nha sĩ
+951|Y tá
+952|Dược sĩ
+953|Chuyên viên vật lý trị liệu
+954|Nhà tâm lý và nhà trị liệu
+955|Chuyên viên đo mắt kính
+956|Chuyên gia dinh dưỡng
+957|Nữ hộ sinh
+958|Chăm sóc người cao tuổi
+959|Người trông trẻ và bảo mẫu
+960|Chuyên viên xoa bóp
+961|Bác sĩ thú y
+962|Kỹ thuật viên nha khoa
+963|Nhân viên cấp cứu
+964|Chuyên viên trị liệu ngôn ngữ
+965|Kỹ thuật viên xét nghiệm y khoa
+966|Làm đẹp và sức khỏe
+967|Thợ làm tóc
+968|Thợ cắt tóc nam
+969|Chuyên viên thẩm mỹ
+970|Làm móng tay và móng chân
+971|Chuyên viên trang điểm
+972|Spa và xông hơi
+973|Huấn luyện viên cá nhân
+974|Huấn luyện viên yoga và pilates
+975|Du lịch, khách sạn và sự kiện
+976|Khách sạn hoặc nhà nghỉ
+977|Du lịch nông thôn
+978|Hướng dẫn viên du lịch
+979|Đại lý du lịch
+980|Người lên kế hoạch sự kiện
+981|Dịch vụ cưới hỏi
+982|Hoạt náo viên cho trẻ em
+983|Cho thuê địa điểm
+984|Cắm trại
+985|Hướng dẫn leo núi và trượt tuyết
+986|Lễ tân
+987|Năng lượng, công nghiệp và môi trường
+988|Kỹ sư điện
+989|Kỹ sư cơ khí
+990|Kỹ sư hóa học
+991|Kỹ sư xây dựng
+992|Kỹ thuật viên công nghiệp
+993|Khai mỏ và khai thác đá
+994|Dầu khí
+995|Năng lượng tái tạo
+996|Cấp thoát nước
+997|Tái chế và quản lý chất thải
+998|Tư vấn môi trường
+999|Kỹ thuật viên phòng thí nghiệm
+1000|Nhân viên kiểm tra chất lượng
+1001|Cán bộ an toàn và sức khỏe
+1002|Hậu cần và thương mại
+1003|Công nhân kho
+1004|Công ty giao nhận
+1005|Người bán buôn
+1006|Người đóng gói
+1007|Điều phối viên
+1008|Dịch vụ bưu chính
+1009|Dịch vụ hàng hải và cảng
+1010|Dịch vụ hàng không
+1011|Dịch vụ đường sắt
+1012|Lái xe nâng
+1013|Dịch vụ công và cộng đồng
+1014|Công chức
+1015|Nhân viên công tác xã hội
+1016|Bảo vệ
+1017|Cứu hỏa và cứu hộ
+1018|Cảnh sát
+1019|Quân nhân
+1020|Chức sắc tôn giáo
+1021|Nhân viên từ thiện và NGO
+1022|Dịch vụ tang lễ
+1023|Người tổ chức cộng đồng
+1024|Động vật và thú cưng
+1025|Huấn luyện chó
+1026|Chăm sóc lông thú cưng
+1027|Trông thú cưng và dắt chó đi dạo
+1028|Người nhân giống vật nuôi
+1029|Trường dạy cưỡi ngựa và chuồng ngựa
+1030|Thợ đóng móng ngựa
+1031|Khoa học và nghiên cứu
+1032|Nhà nghiên cứu
+1033|Nhà sinh học
+1034|Nhà hóa học
+1035|Nhà vật lý
+1036|Nhà toán học và thống kê
+1037|Nhà địa chất
+1038|Nhà kinh tế học
+1039|Nhà sử học và khảo cổ học
+1040|Nhà khí tượng học
+1041|Học sinh, sinh viên
+1042|Nghỉ hưu
+1043|Nội trợ
+1044|Người tìm việc
+1045|Lao động phổ thông
+1046|Lao động thời vụ
+1047|Người làm tự do
+1048|Nghề khác
+1049|Hiện trang doanh nghiệp của tôi trên Google và các công cụ tìm kiếm khác
+1050|Hiện hồ sơ của tôi trên Google và các công cụ tìm kiếm khác
+1051|Hiện tin đăng của tôi trên Google và các công cụ tìm kiếm khác
+1052|Bạn quyết định. Tắt bất cứ lúc nào; công cụ tìm kiếm sẽ gỡ trang ở lần ghé tiếp theo.
+1053|Đang gửi…
+1054|Đang tải lên
+1055|Ảnh lớn hơn 20 MB. Hãy chọn ảnh nhỏ hơn.
+1056|Chưa gửi được. Hãy kiểm tra kết nối và thử lại.
+1057|thể chế này là gì
+1058|Để làm gì
+1059|Ai điều hành
+1060|Bạn có thể làm gì ở đây
+1061|Tiền
+1062|Ngôi nhà của quốc gia bạn: chợ, thể chế và con người.
+1063|Công dân. Họ bầu thống đốc mỗi tháng; không ai sở hữu một quốc gia.
+1064|Xem các chợ, mở các thể chế, gặp doanh nghiệp và nhóm, đọc báo.
+1065|Một khoản thuế nhỏ trên mỗi đơn bán vào ngân khố quốc gia. Công dân quyết định cách chi tiêu.
+1066|Nơi quốc gia được điều hành: bầu cử, thuế và công báo.
+1067|Thống đốc, do công dân bầu trong một tháng, mỗi người một phiếu.
+1068|Bỏ phiếu, ra ứng cử, đề cử công dân khác, và đọc mọi quyết định trên công báo.
+1069|Thống đốc đặt thuế bán hàng (dịch vụ 1 đến 5%, hàng hóa 0,5 đến 2%) và thuế nhập khẩu (0 đến 5%). Tiền vào ngân khố, không bao giờ vào túi thống đốc.
+1070|Tiền công của quốc gia: mọi đơn vị thu và chi, công khai.
+1071|Thống đốc đề xuất từng khoản chi; công dân chấp thuận hoặc bác bỏ bằng bỏ phiếu.
+1072|Xem tiền đến từ đâu, bỏ phiếu cho các đề xuất chi tiêu và kiểm tra mọi khoản chi.
+1073|Chỉ năm mục đích được phép: hỗ trợ người mới, quảng bá người bán địa phương, đào tạo, giải thưởng cuộc thi và công trình công cộng. Thống đốc không được nhận tiền từ đây.
+1074|Nơi giải quyết bất đồng giữa người mua và người bán.
+1075|Mỗi vụ việc có ba người xét duyệt đủ điều kiện với hồ sơ dài và trong sạch. Không bốc thăm, không phải nhà vận hành, không phải thống đốc.
+1076|Nếu được mời, hãy đọc cả hai bên và bỏ phiếu. Nếu bạn đang tranh chấp, hãy trình bày trên đơn hàng.
+1077|Khoản tiền tranh chấp nằm trong ký quỹ đến khi vụ việc được quyết định. Người xét duyệt chưa được trả công.
+1078|Biên giới giữa các quốc gia: mỗi nước thu bao nhiêu trên hàng mua từ nước ngoài.
+1079|Thống đốc mỗi nước đặt thuế nhập khẩu từ 0 đến 5%.
+1080|So sánh thuế và xem mỗi nước bán cho và mua từ các nước khác bao nhiêu.
+1081|Thuế do người mua trả thêm trên giá và vào ngân khố quốc gia của người mua. Dịch vụ qua biên giới không chịu thuế.
+1082|Bảng tin của quốc gia: thông báo, tuyển dụng, cần tìm và sự kiện.
+1083|Bất kỳ công dân nào cũng có thể đăng tối đa ba thông báo mỗi ngày. Công báo bên cạnh là văn bản chính thức.
+1084|Đăng thông báo, trả lời bằng tin nhắn và theo dõi quyết định của chính quyền.
+1085|Đăng miễn phí.
+1086|Số liệu công khai của cả nền kinh tế, như nhau với mọi người.
+1087|Không ai chỉnh sửa: được tính từ sổ cái và đơn hàng.
+1088|Xem sản xuất và giao dịch bao nhiêu, ở đâu, và các quốc gia so với nhau ra sao.
+1089|Mọi số tiền hiển thị trong thử nghiệm đều là USDC thử.
+1090|Thành phố, thị trấn hoặc làng của bạn: con người, doanh nghiệp và tin đăng.
+1091|Thị trưởng được bầu mỗi tháng, khi có ba công dân sống ở đây.
+1092|Tìm doanh nghiệp và hàng xóm địa phương, ứng cử thị trưởng, bỏ phiếu.
+1093|Thành phố chưa có ngân sách riêng; tiền công do ngân khố quốc gia giữ.
+1094|Bằng chứng rằng tiền khớp.
+1095|Chính sổ cái: mỗi khoản chi được ghi hai lần, và tổng phải khớp.
+1096|Kiểm tra tiền phát hành bằng tiền đang giữ, và xem các thông báo thay đổi hoa hồng.
+1097|Hoa hồng nền tảng (1,5 đến 5% theo chợ) trả cho máy chủ, phát triển và hỗ trợ; 49% lợi nhuận được chia cho công dân qua thưởng đóng góp.
+1098|Mỗi quốc gia chỉ chi ngân khố qua bỏ phiếu công khai: thống đốc đề xuất một khoản chi và công dân chấp thuận hoặc bác bỏ.
+1099|Tiền công của quốc gia: đến từ đâu, và các khoản chi công dân bỏ phiếu.
+1100|Đang chờ bỏ phiếu
+1101|Thu theo nguồn
+1102|Thuế trên
+1103|Tổng đã thu
+1104|Đã chi
+1105|Đề xuất chi tiêu
+1106|Đề xuất được thông qua khi phiếu đồng ý nhiều hơn phản đối và có ít nhất ba người bỏ phiếu. Sau đó khoản chi được thực hiện tự động.
+1107|cho
+1108|Bỏ phiếu kết thúc vào
+1109|Đồng ý
+1110|Phản đối
+1111|Rút đề xuất
+1112|Chưa có đề xuất.
+1113|Đề xuất khoản chi
+1114|Mục đích
+1115|Số tiền (USDC)
+1116|Người nhận (số công dân)
+1117|Vì sao cần khoản chi này?
+1118|Một khoản chi tối đa bằng 30% ngân khố.
+1119|Thống đốc không được là người nhận.
+1120|Đề xuất đã quyết
+1121|Chưa có khoản chi nào.
+1122|Biến động gần đây
+1123|Chưa có biến động.
+1124|Hỗ trợ người mới
+1125|Quảng bá người bán địa phương
+1126|Đào tạo
+1127|Giải thưởng cuộc thi
+1128|Công trình công cộng
+1129|bị bác
+1130|hết hạn
+1131|đã rút
+1132|Chỉ thống đốc mới được đề xuất khoản chi.
+1133|Hãy chọn mục đích.
+1134|Người nhận phải là công dân của quốc gia này.
+1135|Giải thích khoản chi trong một hai câu.
+1136|Nhập số tiền ngân khố có thể chi trả.
+1137|Tối đa ba đề xuất được mở cùng lúc.
+1138|Đề xuất này đã đóng.
+1139|Người nhận không được bỏ phiếu cho khoản chi này.
+1140|Đã công bố đề xuất. Công dân có thể bỏ phiếu trong ba ngày.
+1141|Đã rút đề xuất.
+1142|Địa chỉ trang công khai của tôi
+1143|Địa chỉ trang doanh nghiệp của tôi
+1144|Chữ, số và gạch nối. Đây là liên kết bạn chia sẻ.
+1145|Liên kết để chia sẻ
+1146|Thêm sản phẩm hoặc dịch vụ
+1147|Dùng 3 đến 30 chữ, số hoặc gạch nối cho địa chỉ.
+1148|Địa chỉ này đã có người dùng. Hãy chọn địa chỉ khác.
+1149|Dùng 3 đến 40 chữ, số hoặc gạch nối cho địa chỉ doanh nghiệp.
+1150|Trung Mỹ và Caribe
+1151|Tôi sẵn sàng nhận việc
+1152|Việc gì, khi nào và ở đâu
+1153|Lát gạch và sơn, cuối tuần, trong bán kính 30 km quanh Cluj
+1154|Bạn không cần trang doanh nghiệp. Công dân tìm thợ sẽ thấy bạn ở Doanh nghiệp, Chuyên gia, Sẵn sàng nhận việc.
+1155|Hiện CV trên trang công khai của tôi
+1156|Hiện hồ sơ và CV của tôi trên Google và các công cụ tìm kiếm khác
+1157|CV của tôi
+1158|Kinh nghiệm làm việc, học vấn và ngôn ngữ. Thêm thủ công hoặc đọc từ tệp CV trong Thông tin hộ chiếu.
+1159|Kinh nghiệm làm việc
+1160|Học vấn
+1161|Ngôn ngữ
+1162|Thêm kinh nghiệm làm việc
+1163|Thêm học vấn
+1164|Thêm ngôn ngữ
+1165|Trình độ
+1166|tiếng mẹ đẻ, thành thạo, B2
+1167|Chức danh
+1168|Khóa học hoặc bằng cấp
+1169|Nơi làm việc
+1170|Trường hoặc đại học
+1171|Thành phố và quốc gia
+1172|Từ năm
+1173|Đến năm
+1174|để trống = đến nay
+1175|Bạn đã làm gì
+1176|Bạn đã học gì
+1177|Thêm vào CV của tôi
+1178|nay
+1179|Sẵn sàng nhận việc
+1180|Chỉ bạn thấy CV ở đây. Bật trong Thông tin của tôi để mọi người cùng thấy.
+1181|Chúng tôi không tìm thấy dòng công việc hay học vấn có ngày tháng trong tệp này. Bạn có thể thêm thủ công trong CV của tôi.
+1182|Hãy viết ít nhất tiêu đề.
+1183|CV của bạn đã có 60 dòng. Hãy xóa một dòng trước.
+1184|Đã thêm vào CV của bạn.
+1185|Đã lưu dòng CV.
+1186|Đã xóa khỏi CV của bạn.
+1187|Trong ngân khố
+1188|Mỗi đơn hoàn tất đóng một khoản thuế nhỏ cho quốc gia, và người mua nước ngoài đóng thuế nhập khẩu. Số tiền đó chờ ở đây đến khi công dân quyết định cách chi.
+1189|Nguồn thu
+1190|Đã chi theo quyết định của công dân
+1191|Tiền được chi thế nào
+1192|Không ai một mình chi ngân khố. Mỗi vòng qua năm bước, mỗi bước có hạn chót và đều công khai.
+1193|Hiện tại, đến
+1194|Vòng
+1195|Đọc các đề xuất bên dưới và ủng hộ những đề xuất bạn muốn. Khi hết thời gian đề xuất, năm đề xuất được ủng hộ nhiều nhất sẽ đi tiếp.
+1196|Ngân sách vòng này
+1197|một nửa ngân khố
+1198|Thống đốc và hội đồng quyết định mỗi đề xuất trong năm đề xuất nhận bao nhiêu từ ngân sách vòng. Số tiền được đưa ra công dân bỏ phiếu khi thống đốc và đa số hội đồng đã ký. Nếu không quyết kịp, số tiền được chia theo tỷ lệ ủng hộ mà mỗi đề xuất nhận được.
+1199|Đã đặt đến nay
+1200|đã xin
+1201|Lưu và ký số tiền
+1202|Ký phương án phân bổ
+1203|Đã ký bởi
+1204|trên
+1205|Đây là cách thống đốc và hội đồng đề xuất chia tiền. Chọn đồng ý để chi, phản đối để giữ tiền trong ngân khố. Ít nhất 51% số phiếu có trọng số quyết định; phải có ít nhất năm công dân bỏ phiếu.
+1206|Thống đốc không quyết kịp, nên số tiền được đặt theo tỷ lệ ủng hộ.
+1207|Tổng
+1208|người bỏ phiếu
+1209|Đồng ý, chi tiền
+1210|Phản đối, giữ tiền
+1211|Bạn có thể đổi đến khi kết thúc bỏ phiếu.
+1212|Trọng số phiếu của bạn
+1213|Tăng theo uy tín, tối đa gấp ba.
+1214|Đề xuất
+1215|Năm đề xuất cuối
+1216|Tiền chuyển cho
+1217|ủng hộ
+1218|Rút
+1219|Đã ủng hộ
+1220|Vòng này chưa có đề xuất. Bất kỳ công dân hạng Cư dân nào cũng có thể đưa đề xuất đầu tiên.
+1221|Đề xuất cách dùng tiền
+1222|Tiền dùng để làm gì?
+1223|Tiền sẽ trả cho việc gì, và công dân nhận được gì?
+1224|Ai nhận tiền?
+1225|Một doanh nghiệp của quốc gia này
+1226|Một công dân
+1227|Số tiền xin (USDC)
+1228|Tối đa bằng ngân sách vòng
+1229|Mỗi công dân một đề xuất mỗi vòng. Thống đốc và hội đồng không được nhận tiền.
+1230|Công bố đề xuất
+1231|Để đề xuất, bạn cần hạng Cư dân (20 điểm uy tín) và 14 ngày làm công dân. Trước đó bạn có thể ủng hộ đề xuất.
+1232|Thống đốc và hội đồng
+1233|Thống đốc và các thành viên hội đồng do công dân bầu cùng đặt số tiền ở bước 3; không ai trong họ được nhận tiền từ vòng đó hoặc bỏ phiếu cho nó.
+1234|xem hồ sơ
+1235|Chưa có thống đốc: số tiền được đặt theo tỷ lệ ủng hộ.
+1236|thành viên hội đồng
+1237|Chưa có thành viên hội đồng.
+1238|Thành viên hội đồng
+1239|Chống tài khoản giả
+1240|Mỗi phiếu được tính theo uy tín của công dân, từ 1 đến 3 lần. Tài khoản mới chưa có đơn hoàn tất, phiếu bầu hay lần xét duyệt nào được tính là 0.
+1241|Tài khoản được tính từ ngày thứ 14.
+1242|Nhiều tài khoản đăng ký từ cùng một mạng được tính chung là một.
+1243|Người sẽ nhận tiền không được ủng hộ hay bỏ phiếu cho khoản đó, các tài khoản trong mạng của họ cũng vậy.
+1244|Thống đốc và hội đồng không được nhận tiền từ các vòng họ quyết định.
+1245|Mỗi khoản chi là một dòng công khai trong sổ cái, kèm tên người nhận.
+1246|Ý nghĩa của từng mục đích
+1247|Tiền đã đi đâu
+1248|Các vòng trước
+1249|Biến động gần đây của tài khoản ngân khố
+1250|Lò nướng mới cho tiệm bánh của làng
+1251|Số công dân hoặc địa chỉ công khai, ví dụ EA00000012
+1252|Số công dân hoặc địa chỉ công khai
+1253|Hỗ trợ doanh nghiệp
+1254|Tiền để công dân khởi nghiệp hoặc mở rộng kinh doanh: dụng cụ, hàng hóa, xưởng, website.
+1255|Hỗ trợ người mới
+1256|Một cú hích đầu tiên cho công dân mới đến: dụng cụ đầu tiên hoặc tin đăng đầu tiên.
+1257|Một công việc cho cả thị trấn hoặc làng, trả cho công dân thực hiện: dọn dẹp, sửa chữa, trồng cây.
+1258|Đào tạo và khóa học
+1259|Khóa học, bài học hoặc chứng chỉ cho công dân muốn học nghề.
+1260|Quảng cáo đưa người mua đến với người bán trong nước.
+1261|Cuộc thi và giải thưởng
+1262|Cuộc thi có giải: cửa hàng đẹp nhất, ảnh đẹp nhất, đánh giá hay nhất trong tháng.
+1263|Cộng đồng và văn hóa
+1264|Sự kiện, nhóm, báo địa phương và những thứ khác gắn kết công dân.
+1265|Bất kỳ công dân nào cũng đề xuất cách dùng tiền và ai nhận. Công dân ủng hộ các đề xuất mình thích.
+1266|Năm đề xuất cuối
+1267|Năm đề xuất được ủng hộ nhiều nhất sẽ đi tiếp.
+1268|Số tiền
+1269|Thống đốc và hội đồng đặt số tiền cho từng đề xuất trong năm đề xuất.
+1270|Công dân bỏ phiếu
+1271|Mọi công dân bỏ phiếu cho phương án phân bổ. Ít nhất 51% số phiếu có trọng số quyết định.
+1272|Chi trả
+1273|Tiền đi từ ngân khố đến từng người được nêu tên, trong sổ cái công khai.
+1274|Hội đồng do công dân bầu.
+1275|Thống đốc đã đứng đầu hội đồng.
+1276|Hội đồng có tối đa bốn thành viên.
+1277|Thành viên hội đồng phải là công dân có uy tín của quốc gia này.
+1278|Thành viên hội đồng không được đăng ký từ cùng mạng với thống đốc.
+1279|Chỉ thống đốc hoặc chính thành viên đó làm được.
+1280|Đề xuất của vòng này đã đóng. Vòng tiếp theo mở sau khi bỏ phiếu.
+1281|Để đề xuất, bạn cần hạng Cư dân (20 điểm uy tín) và 14 ngày làm công dân.
+1282|Chọn mục đích của khoản tiền.
+1283|Đặt tiêu đề cho đề xuất và giải thích vài câu tiền sẽ trả cho việc gì và công dân nhận được gì.
+1284|Bạn đã có một đề xuất trong vòng này.
+1285|Trang doanh nghiệp đó không tồn tại.
+1286|Tiền phải đến một công dân hoặc doanh nghiệp của quốc gia này.
+1287|Thống đốc và hội đồng không được nhận tiền từ vòng họ quyết định.
+1288|Đề xuất này đã ngừng nhận ủng hộ.
+1289|Bạn không thể ủng hộ đề xuất trả tiền cho bạn hoặc mạng của bạn.
+1290|Chỉ tác giả mới rút được, và chỉ khi đề xuất còn mở.
+1291|Số tiền chỉ được đặt ở bước 3 của một vòng.
+1292|Chỉ thống đốc đặt số tiền.
+1293|Hãy đặt số tiền cho ít nhất một đề xuất.
+1294|Chưa có phương án phân bổ để ký.
+1295|Chỉ thành viên hội đồng ký phương án phân bổ.
+1296|Hiện không có phương án phân bổ để bỏ phiếu.
+1297|Thống đốc và hội đồng đặt số tiền; quyền bỏ phiếu thuộc về các công dân khác.
+1298|Bạn sẽ nhận tiền từ phương án này, nên bạn không bỏ phiếu.
+1299|Chỉ công dân của quốc gia này tham gia.
+1300|Tài khoản này không tham gia.
+1301|Phiếu của bạn được tính từ ngày thứ 14 làm công dân.
+1302|Phiếu của bạn được tính khi bạn có uy tín: một đơn hoàn tất, một lần bỏ phiếu hoặc một lần xét duyệt.
+1303|Đã công bố đề xuất. Công dân có thể ủng hộ đến hết thời gian đề xuất.
+1304|Đã rút ủng hộ.
+1305|Đã lưu và ký số tiền. Sẽ đưa ra công dân bỏ phiếu khi đa số hội đồng đã ký.
+1306|Bạn đã ký phương án phân bổ.
+1307|Đã ghi nhận phiếu. Bạn có thể đổi đến khi kết thúc bỏ phiếu.
+1308|Đã thêm thành viên hội đồng.
+1309|Đã đưa ra khỏi hội đồng.
+1310|Công dân. Ai cũng có thể đề xuất cách dùng, năm đề xuất được ủng hộ nhiều nhất đi tiếp, thống đốc và hội đồng được bầu đặt số tiền, và mọi công dân bỏ phiếu cho phương án phân bổ.
+1311|Đề xuất cách dùng (hỗ trợ doanh nghiệp, công trình công cộng, đào tạo và hơn thế), ủng hộ đề xuất, bỏ phiếu cho phương án phân bổ và kiểm tra mọi khoản chi.
+1312|Bảy mục đích, từ hỗ trợ doanh nghiệp đến cộng đồng và văn hóa. Thống đốc và hội đồng không được nhận tiền, và phiếu được tính theo uy tín nên tài khoản giả vô giá trị.
+1313|Tiền công của quốc gia: đến từ đâu, công dân quyết định chi thế nào, và đã đi đâu.
+1314|Việc cần bạn hôm nay, tiền của bạn và quốc gia của bạn.
+1315|Xin chào
+1316|Cần bạn xử lý
+1317|đến
+1318|Tiền của bạn
+1319|Tin đăng của bạn
+1320|Đơn đang mở
+1321|Không có gì chờ bạn. Hãy đăng gì đó, hoặc xem hàng xóm đang bán gì.
+1322|Đơn cần giao
+1323|Đơn cần xác nhận
+1324|Vụ việc chờ phán quyết của bạn
+1325|Tin nhắn chưa đọc
+1326|Bỏ phiếu phân bổ ngân khố
+1327|Ủng hộ một đề xuất ngân khố
+1328|Chưa có ảnh. Tin có ảnh bán chạy hơn.
+1329|Người bán chưa thêm ảnh.
+1330|Cách bán hàng
+1331|Bạn đăng
+1332|Tin của bạn hiện ở chợ bạn chọn, ở quốc gia bạn và trên trang doanh nghiệp.
+1333|Người mua trả vào ký quỹ
+1334|Tiền được giữ an toàn đến khi công việc hoặc hàng hóa được giao. Trong lúc đó không ai tiêu được.
+1335|Bạn giao hàng
+1336|Đánh dấu đơn đã giao. Với việc lớn, chia giá thành các giai đoạn; mỗi giai đoạn được trả khi xong.
+1337|Bạn nhận tiền
+1338|Khi người mua xác nhận, hoặc tự động sau 7 ngày không có khiếu nại.
+1339|Phí theo chợ
+1340|Quốc gia của bạn cũng thu một khoản thuế nhỏ trên mỗi đơn bán hoàn tất, do thống đốc được bầu đặt. Khoản này vào ngân khố.
+1341|Trang chủ
+1342|Econarca đang bảo trì trong chốc lát. Bạn vẫn xem được; mọi thay đổi tạm dừng.
+1343|Thị trấn
+1344|Quảng trường
+1345|Giao diện cũ
+1346|Đang gửi.
+1347|Thị trấn
+1348|Chạm vào một tòa nhà để vào.
+1349|Trên quảng trường thị trấn
+1350|Các nơi trong thị trấn
+1351|Chọn quốc gia của bạn
+1352|Tìm quốc gia
+1353|Bản đồ thế giới. Kéo để di chuyển, cuộn hoặc chụm để phóng to, chạm vào một quốc gia.
+1354|Đang tải bản đồ
+1355|Phóng to
+1356|Thu nhỏ
+1357|Cả thế giới
+1358|Mọi quốc gia dạng danh sách
+1359|Công việc hay thị trấn của bạn có gì mới?
+1360|Ảnh
+1361|Đăng với tư cách
+1362|để đăng bài, thích và bình luận.
+1363|bình luận
+1364|Quảng trường đang yên ắng. Hãy là người đăng đầu tiên.
+1365|Bài cũ hơn
+1366|Quanh thị trấn
+1367|Cũng thông báo trên quảng trường thị trấn
+1368|Vài lời cho quảng trường (không bắt buộc)
+1369|Tòa thị chính
+1370|Bầu thống đốc, xem hội đồng làm việc và các mức thuế họ đặt.
+1371|Tiền của quốc gia: đã thu gì, và công dân quyết định chi vào đâu.
+1372|Tòa án
+1373|Người xét duyệt đủ điều kiện giải quyết tranh chấp giữa người mua và người bán dựa trên bằng chứng.
+1374|Năm quầy: việc trực tuyến, việc tại địa chỉ của bạn, cửa hàng, đồ cũ, thực phẩm địa phương.
+1375|Hội quán phường nghề
+1376|Mọi doanh nghiệp và chuyên gia của quốc gia, theo nghề và thị trấn.
+1377|Quảng trường thị trấn
+1378|Công dân và doanh nghiệp đăng gì hôm nay. Nói gì đó, thích, bình luận.
+1379|Đơn hàng của bạn: giao, xác nhận, giải ngân giai đoạn, mở tranh chấp.
+1380|Ngân hàng
+1381|Ví của bạn: số dư, mọi khoản thanh toán, tiền thử miễn phí trong thử nghiệm.
+1382|Thông báo, việc làm và sự kiện, bên cạnh công báo.
+1383|Nhà câu lạc bộ
+1384|Nhóm theo nghề, sở thích hoặc nơi chốn.
+1385|Bến cảng
+1386|Thương mại với các nước khác và mức thuế mỗi nước thu.
+1387|Đài quan sát
+1388|Số liệu của cả nền kinh tế, tính từ sổ cái.
+1389|Tài khoản này không thể đăng bài.
+1390|Ghế trống
+1391|Công dân bầu bốn thành viên hội đồng. Cùng thống đốc, họ đặt mỗi khoản ngân sách được bao nhiêu; sau đó công dân bỏ phiếu.
+1392|Bầu hội đồng
+1393|Bốn ghế. Mỗi công dân có một phiếu bầu hội đồng; bốn người nhiều phiếu nhất đắc cử.
+1394|Ứng cử hội đồng
+1395|Bạn sẽ nói thay cho ai trong hội đồng?
+1396|Mỗi kỳ bầu cử bạn chỉ ứng cử một chức vụ. Ứng cử hội đồng sẽ đưa bạn khỏi danh sách thống đốc.
+1397|Thành viên hội đồng
+1398|Công dân bầu bốn thành viên hội đồng, mỗi người một phiếu, để hội đồng nói thay cho nhiều người hơn chỉ đa số. Cùng thống đốc, họ đặt mỗi khoản ngân sách được bao nhiêu; sau đó công dân bỏ phiếu.
+1399|Công dân bầu thống đốc và bốn thành viên hội đồng mỗi tháng. Họ cùng đặt số tiền ở bước 3; không ai trong họ được nhận tiền từ vòng đó hoặc bỏ phiếu cho nó.
+1400|Từ chức
+1401|Chưa bầu hội đồng. Kỳ bầu cử tới sẽ lấp các ghế.
+1402|Bạn đang ứng cử hội đồng.
+1403|Bạn đã rời hội đồng.
+1404|Thành viên hội đồng do công dân bầu. Chỉ chính thành viên mới từ chức được.
+1405|Quốc gia khác
+1406|Bạn đang đăng lên quảng trường của quốc gia khác. Bạn có thể làm vậy ba lần mỗi ngày.
+1407|Hãy tử tế và đúng chủ đề. Từ ngữ thô tục, bài đăng lặp lại và quá nhiều liên kết sẽ tự động bị chặn.
+1408|đã sửa
+1409|Tùy chọn
+1410|Cảm xúc
+1411|Chia sẻ
+1412|Đã sao chép liên kết.
+1413|Bạn đang ở đây
+1414|Ảnh trước
+1415|Ảnh tiếp
+1416|Toàn màn hình
+1417|tháng
+1418|Thử nghiệm: giá tính bằng USDC thử. Ở đây không có tiền thật đổi tay; nếu gặp trực tiếp, bạn cũng có thể thỏa thuận trả bằng tiền địa phương.
+1419|cho
+1420|chi tiết
+1421|Chia sẻ vào một nhóm của bạn
+1422|Nhóm
+1423|Vài lời (không bắt buộc)
+1424|Chia sẻ vào nhóm
+1425|Thêm từ người bán này
+1426|Sao chép liên kết
+1427|Nơi làm việc hoặc nơi có thể xem món đồ. Người mua tìm theo thành phố.
+1428|Viết bao nhiêu tùy bạn. Dòng trống bắt đầu đoạn mới; dòng bắt đầu bằng - trở thành mục danh sách.
+1429|Ảnh (tối đa 12)
+1430|Một số từ không được chấp nhận. Trong ô có một phiên bản nhẹ nhàng hơn: kiểm tra rồi đăng lại.
+1431|Quá nhiều liên kết trong một bài. Giữ tối đa ba.
+1432|Vui lòng đừng viết toàn bộ bằng chữ in hoa.
+1433|Vui lòng đừng lặp lại một ký tự hay từ quá nhiều lần.
+1434|Bạn đã đăng nội dung này rồi. Hãy sửa hoặc đăng điều gì mới.
+1435|Bạn có thể đăng lên quảng trường của quốc gia khác ba lần mỗi ngày.
+1436|Chỉ tác giả mới sửa được bài này.
+1437|Bạn đã viết bình luận này ở đây rồi.
+1438|Quá nhiều bình luận trong thời gian ngắn. Hãy đợi một chút rồi thử lại.
+1439|Chỉ tác giả mới sửa được bình luận này.
+1440|Bạn đã đăng nội dung này trong nhóm này rồi.
+1441|Tin này đã được chia sẻ trong nhóm trong bảy ngày qua.
+1442|Nhập số tiền hợp lệ
+1443|Số tiền phải từ 0,01 đến 1.000.000
+1444|Nhập địa chỉ email hợp lệ
+1445|Nhập tên hiển thị
+1446|Đơn này không có tranh chấp.
+1447|Quầy USDC thử hiện đang đóng.
+1448|Tài khoản này đã nhận USDC thử rồi
+1449|Không thể xóa tài khoản quản trị từ website.
+1450|Không tìm thấy tin đăng
+1451|Bạn không thể mua tin đăng của chính mình
+1452|Không thể đánh dấu đơn này là đã giao
+1453|Không thể xác nhận đơn này
+1454|Không thể hoàn tiền đơn này
+1455|Chỉ đơn chưa giao mới được hủy.
+1456|Hãy nói điều gì không ổn, trong một hai câu.
+1457|Không thể mở tranh chấp cho đơn này.
+1458|Chọn một chợ
+1459|Nhập tiêu đề
+1460|Nhập thành phố, thị trấn hoặc làng nơi cung cấp.
+1461|Một số từ trong tiêu đề hoặc mô tả không được chấp nhận. Vui lòng viết lại.
+1462|Tin này không còn nữa.
+1463|Nhập số công dân của người bạn đề cử.
+1464|Thao tác không xác định.
+1465|Hãy chọn tệp CV trước.
+1466|Không tìm thấy gì dùng được trong CV này. Hãy điền thủ công, hoặc thử một tệp PDF có chữ thật.
+1467|Sai mật khẩu. Không có gì thay đổi.
+1468|Hãy ghi lý do thay đổi. Không có gì thay đổi.
+1469|Đây có vẻ không phải mã xác minh của Google.
+1470|Nhà và căn hộ
+1471|Ô tô và xe cộ
+1472|Căn hộ, nhà, đất và văn phòng, bán hoặc cho thuê, từ chủ nhà và công ty môi giới.
+1473|Ô tô, xe máy, xe tải nhỏ và phụ tùng, từ chủ xe và đại lý.
+1474|Phần mềm và ứng dụng
+1475|Giấy phép phần mềm
+1476|Căn hộ
+1477|Nhà
+1478|Đất
+1479|Văn phòng và cửa hàng
+1480|Phòng
+1481|Nhà nghỉ dưỡng
+1482|Ô tô
+1483|Xe máy
+1484|Xe tải nhỏ và xe tải
+1485|Máy nông nghiệp
+1486|Phụ tùng và phụ kiện
+1487|Thuyền
+1488|Bán hoặc cho thuê
+1489|Diện tích (m²)
+1490|Tầng
+1491|Năm xây
+1492|Sưởi
+1493|Hãng
+1494|Mẫu
+1495|Số km
+1496|Nhiên liệu
+1497|Hộp số
+1498|Bán
+1499|Cho thuê, theo tháng
+1500|Xăng
+1501|Dầu diesel
+1502|Hybrid
+1503|Điện
+1504|LPG
+1505|Số sàn
+1506|Số tự động
+1507|Thích
+1508|Yêu
+1509|Hài
+1510|Ngạc nhiên
+1511|Buồn
+1512|Giỏi lắm
+1513|Trung tâm giải quyết
+1514|Vụ việc đang ở đâu
+1515|Đội ngũ
+1516|Bước tiếp theo vào
+1517|Nếu người bán không trả lời trước lúc đó, tiền tự động trả lại người mua.
+1518|Nếu không ai kháng nghị trước lúc đó, quyết định có hiệu lực.
+1519|Nếu người xét duyệt không xong trước lúc đó, đội Econarca quyết định.
+1520|Mở vụ việc
+1521|Hãy viết cho người bán trước: đa số vấn đề kết thúc ở đó. Mở vụ việc khi trao đổi không giúp được. Tiền nằm trong ký quỹ đến khi vụ việc được giải quyết.
+1522|Loại vấn đề gì?
+1523|Đã thỏa thuận gì
+1524|Lời chào bán, giá, ngày, những gì đã bao gồm.
+1525|Sau đó đã yêu cầu hoặc thay đổi gì
+1526|Điều gì không ổn
+1527|Bằng chứng: ảnh hàng hóa hoặc công việc, ảnh chụp tin nhắn (tối đa 8)
+1528|Mở vụ việc
+1529|Lời chào bán, như ban đầu
+1530|Vấn đề
+1531|Hồ sơ vụ việc
+1532|Đội Econarca
+1533|Bằng chứng
+1534|Hồ sơ chưa có gì.
+1535|Câu trả lời của bạn
+1536|Số tiền trả lại (chỉ khi hoàn một phần)
+1537|Giải thích
+1538|Bằng chứng (tối đa 8 ảnh)
+1539|Gửi câu trả lời
+1540|Đề nghị của người bán
+1541|Trả lại một phần tiền
+1542|Sửa vấn đề trước một ngày
+1543|Yêu cầu quyết định
+1544|Có thể sau khi người bán trả lời, hoặc sau ba ngày.
+1545|Kháng nghị quyết định
+1546|Chỉ khi có tình tiết mới. Đội Econarca sẽ xem lại toàn bộ vụ việc.
+1547|Kháng nghị
+1548|Thêm bằng chứng
+1549|Thêm vào hồ sơ vụ việc
+1550|Hãy quyết định dựa trên bằng chứng và những gì đã thỏa thuận. Tên người mua và người bán được ẩn với bạn.
+1551|Vụ việc được quyết định thế nào, và luật bảo vệ bạn
+1552|Vụ việc đã đóng
+1553|Hai bên tự giải quyết
+1554|Người xét duyệt đủ điều kiện
+1555|Một vấn đề được giải quyết thế nào
+1556|Trao đổi trước
+1557|Viết cho bên kia từ đơn hàng. Đa số vấn đề kết thúc ở đó.
+1558|Mở vụ việc kèm bằng chứng
+1559|Nói những gì đã thỏa thuận, những gì được yêu cầu sau đó và điều gì không ổn; thêm ảnh. Tiền nằm trong ký quỹ.
+1560|Người bán có ba ngày
+1561|Hoàn tiền, hoàn một phần, sửa trước một ngày, hoặc trình bày kèm bằng chứng. Không trả lời nghĩa là tự động hoàn tiền.
+1562|Người xét duyệt đủ điều kiện quyết định
+1563|Nếu vẫn bất đồng, ba người xét duyệt có hồ sơ dài và trong sạch quyết định: hoàn tiền, trả người bán, hoặc chia. Không bốc thăm.
+1564|Kháng nghị lên đội ngũ
+1565|Trong hai ngày, kèm tình tiết mới. Đơn giá trị cao luôn do đội Econarca xử lý.
+1566|Vụ việc của bạn
+1567|Trở thành người xét duyệt
+1568|Người xét duyệt là công dân có hồ sơ dài và trong sạch. Họ được chọn cho mỗi vụ việc theo kinh nghiệm trong cùng chợ và việc gần đây ít vụ việc, không bao giờ bốc thăm, và không bao giờ nếu đã giao dịch với một trong hai bên.
+1569|Là công dân ít nhất 90 ngày
+1570|Ít nhất 10 đơn hoàn tất
+1571|Không thua vụ việc nào trong năm qua
+1572|Bạn có trong danh sách người xét duyệt.
+1573|Rời danh sách
+1574|Hướng dẫn cho người xét duyệt
+1575|Chỉ quyết định dựa trên những gì đã thỏa thuận và bằng chứng trong hồ sơ.
+1576|Thiếu bằng chứng giao hàng bất lợi cho người bán; thiếu bằng chứng lỗi bất lợi cho người mua.
+1577|Chọn chia khi cả hai bên đều đúng một phần.
+1578|Không bao giờ liên lạc với các bên. Báo mọi xung đột lợi ích và không bỏ phiếu.
+1579|Tôi đã đọc hướng dẫn và sẽ tuân theo.
+1580|Tham gia làm người xét duyệt
+1581|Bạn chưa thể xét vụ việc: xem còn thiếu gì.
+1582|Econarca kết nối người mua và người bán. Hợp đồng của mỗi đơn hàng là giữa người mua và người bán; Econarca không phải một bên và không chịu trách nhiệm về hàng hóa hay công việc. Econarca giữ tiền trong ký quỹ và vận hành một quy trình công bằng, có hồ sơ để quyết định ai nhận tiền.
+1583|Các bước và thời hạn
+1584|Người mua mở vụ việc kèm bằng chứng. Lời chào bán tại thời điểm thanh toán được lưu trong hồ sơ.
+1585|Người bán có 3 ngày để trả lời. Không trả lời thì người mua được hoàn tiền tự động.
+1586|Nếu không thỏa thuận được, ba người xét duyệt đủ điều kiện quyết định trong 3 ngày: hoàn tiền, trả người bán, hoặc chia.
+1587|Quyết định có hiệu lực sau 2 ngày trừ khi một bên kháng nghị kèm tình tiết mới; khi đó đội Econarca quyết định.
+1588|Đơn từ 500 USDC trở lên và vụ việc không đủ người xét duyệt đủ điều kiện do đội Econarca quyết định.
+1589|Ai có thể xét duyệt
+1590|Công dân ít nhất 90 ngày, có ít nhất 10 đơn hoàn tất và không thua vụ việc nào trong năm qua, đã đọc hướng dẫn cho người xét duyệt. Không bao giờ là người từng giao dịch với một trong hai bên hoặc đăng ký từ cùng mạng. Người xét duyệt xem vụ việc không kèm tên các bên.
+1591|Luật áp dụng
+1592|Chỉ thị Quyền người tiêu dùng EU 2011/83/EU: khi mua từ xa từ một doanh nghiệp, bạn thường có 14 ngày để rút lại.
+1593|Chỉ thị Bán hàng hóa EU (EU) 2019/771: hàng mua từ doanh nghiệp phải phù hợp hợp đồng, với bảo hành theo luật ít nhất hai năm.
+1594|Đạo luật Dịch vụ số EU (EU) 2022/2065: sàn thương mại phải xác minh người bán là doanh nghiệp (Điều 30), cung cấp hệ thống khiếu nại (Điều 20) và quyền tiếp cận giải quyết tranh chấp ngoài tòa án đã được chứng nhận cho các quyết định của nền tảng (Điều 21).
+1595|Mua bán giữa hai cá nhân thường không thuộc phạm vi luật bảo vệ người tiêu dùng; thỏa thuận giữa họ và bằng chứng sẽ quyết định.
+1596|Luật bảo vệ người tiêu dùng quốc gia cũng áp dụng: ở Romania là cơ quan ANPC và Bộ luật Dân sự; ở mỗi nước là cơ quan bảo vệ người tiêu dùng và tòa án của nước đó.
+1597|Nền tảng giải quyết tranh chấp trực tuyến của EU đã đóng ngày 20 tháng 7 năm 2025. Với tranh chấp tiêu dùng với người bán là doanh nghiệp, bạn vẫn có thể nhờ một cơ quan giải quyết tranh chấp thay thế được công nhận ở nước mình, hoặc Trung tâm Người tiêu dùng châu Âu nếu người bán ở nước EU khác.
+1598|Quyết định trên Econarca không lấy đi quyền của bạn được ra tòa hoặc đến cơ quan bảo vệ người tiêu dùng.
+1599|Trong thử nghiệm mọi khoản tiền là USDC thử. Các quy định này sẽ được luật sư xem xét trước khi bật tiền thật.
+1600|Mở hồ sơ vụ việc
+1601|Viết cho người bán
+1602|Có vấn đề: mở vụ việc
+1603|Econarca là gì?
+1604|Econarca là một chợ và một quốc gia của công dân: người dân {country} cung cấp dịch vụ, công việc tại chỗ, hàng hóa, nhà và xe, và tự điều hành ngân khố, tòa thị chính và trung tâm giải quyết.
+1605|Làm sao tìm việc hoặc khách hàng ở {country}?
+1606|Trở thành công dân, chọn nghề và thành phố, rồi đăng những gì bạn cung cấp. Người mua tìm theo chợ, nghề và thành phố; trang doanh nghiệp và CV giúp họ chọn bạn.
+1607|Tiền của tôi được bảo vệ thế nào?
+1608|Người mua trả vào ký quỹ. Tiền đến người bán khi người mua xác nhận, sau thời hạn giải ngân, hoặc sau quyết định của trung tâm giải quyết.
+1609|Chi phí bao nhiêu?
+1610|Đăng tin miễn phí. Chỉ thu một khoản hoa hồng nhỏ từ đơn bán hoàn tất, và thuế quốc gia do thống đốc được bầu đặt sẽ vào ngân khố. Mọi mức phí đều công khai trên trang minh bạch.
+1611|Đây có phải tiền thật không?
+1612|Chưa: thử nghiệm chạy bằng USDC thử. USDC thật sẽ được bật khi Econarca có đủ công dân để việc đó có ý nghĩa. Nếu gặp trực tiếp, bạn cũng có thể thỏa thuận trả bằng tiền địa phương bên ngoài nền tảng.
+1613|Ai điều hành {country} trên Econarca?
+1614|Công dân của nước đó: mỗi tháng họ bầu một thống đốc và bốn thành viên hội đồng, và bỏ phiếu về cách chi ngân khố.
+1615|Câu hỏi về Econarca tại {country}
+1616|USDC thật: chưa có
+1617|Hiện mọi số dư trên Econarca đều là USDC thử: không có giá trị và không rút được. Bạn vẫn có thể đăng, mua, bán và dùng mọi dịch vụ bằng nó. Nếu gặp trực tiếp người mua hoặc người bán, bạn có thể thỏa thuận trả bằng tiền địa phương bên ngoài nền tảng; Econarca không xử lý khoản tiền đó.
+1618|USDC thật sẽ được bật khi Econarca có đủ công dân để việc đó có ý nghĩa. Khi đó bạn có thể nhận tiền về ví riêng. Ngay bây giờ bạn có thể lưu địa chỉ USDC ở đây, nhiều địa chỉ nếu muốn, và xóa bất cứ lúc nào. Econarca không bao giờ hỏi khóa riêng hay cụm từ khôi phục của bạn.
+1619|Thêm địa chỉ USDC
+1620|Mạng
+1621|Địa chỉ
+1622|Tên (không bắt buộc)
+1623|Ví dụ: ví trên điện thoại
+1624|Lưu địa chỉ
+1625|Thông tin pháp lý
+1626|Công ty và hộ kinh doanh đã đăng ký có thể hiện thông tin chính thức. Thông tin được đối chiếu ngay với sổ đăng ký công khai: ANAF ở Romania, VIES cho mã số VAT của EU.
+1627|Xác nhận bởi
+1628|ngày
+1629|Tên pháp lý
+1630|Mã số doanh nghiệp (CUI, số đăng ký)
+1631|Mã số VAT
+1632|Lưu và kiểm tra
+1633|Công ty đã xác minh
+1634|Mã DN
+1635|VAT
+1636|chưa kiểm tra
+1637|Đã mở vụ việc
+1638|Đã thêm bằng chứng
+1639|Đã trả lại tiền
+1640|Đã đề nghị hoàn một phần
+1641|Đã đề nghị sửa
+1642|Đã trả lời và không đồng ý
+1643|Đã chấp nhận đề nghị
+1644|Đã từ chối đề nghị
+1645|Đã yêu cầu quyết định
+1646|Đã chọn người xét duyệt
+1647|Đã chuyển đến đội Econarca
+1648|Người xét duyệt đã quyết định
+1649|Đã kháng nghị
+1650|Đội ngũ đã quyết định
+1651|Quyết định tự động
+1652|Đã đóng vụ việc
+1653|Đã mở vụ việc
+1654|Người mua và người bán trao đổi
+1655|Người xét duyệt quyết định
+1656|Thời gian kháng nghị
+1657|Đã đóng
+1658|Trả lại toàn bộ tiền
+1659|Tôi không đồng ý: đây là ý kiến của tôi
+1660|Đội Econarca quyết định
+1661|Vụ việc này đã đóng.
+1662|Chỉ người mua và người bán được thêm vào hồ sơ vụ việc.
+1663|Chỉ người bán được trả lời vụ việc này.
+1664|Vụ việc đã ở chỗ người xét duyệt.
+1665|Đề nghị một phần giá: hơn không và ít hơn toàn bộ.
+1666|Nói bạn sẽ sửa gì và đến khi nào.
+1667|Trình bày ý kiến của bạn trong một hai câu.
+1668|Chỉ người mua được trả lời đề nghị của người bán.
+1669|Không có đề nghị nào đang chờ trả lời.
+1670|Hãy đọc hướng dẫn cho người xét duyệt và đánh dấu ô trước.
+1671|Chỉ người mua và người bán được yêu cầu quyết định.
+1672|Người bán có ba ngày để trả lời trước khi có thể yêu cầu quyết định.
+1673|Chọn một quyết định.
+1674|Nêu lý do trong một hai câu.
+1675|Vụ việc này không chờ người xét duyệt.
+1676|Bạn không phải người xét duyệt vụ này, hoặc bạn đã bỏ phiếu.
+1677|Chỉ người mua và người bán được kháng nghị.
+1678|Không có quyết định nào để kháng nghị.
+1679|Kháng nghị cần tình tiết mới: hãy giải thích trong vài câu.
+1680|Không có công ty nào với CUI này trong sổ đăng ký ANAF.
+1681|Người nộp thuế ngừng hoạt động trong sổ đăng ký ANAF.
+1682|Sổ đăng ký VAT của nước này hiện không phản hồi. Hãy thử lại sau.
+1683|Không kết nối được sổ đăng ký. Hãy thử lại sau.
+1684|Nước này chưa kết nối sổ đăng ký công khai miễn phí nào. Các số được hiển thị như bạn đã nhập.
+1685|Hãy tạo trang doanh nghiệp trước.
+1686|Nhập mã số doanh nghiệp hoặc mã số VAT.
+1687|Chọn mạng của địa chỉ.
+1688|Đây không giống địa chỉ trên mạng đó. Hãy sao chép lại từ ứng dụng ví.
+1689|Tối đa mười địa chỉ. Hãy xóa một địa chỉ trước.
+1690|Địa chỉ này đã có trong danh sách của bạn.
+1691|Địa chỉ này không có trong danh sách của bạn.
+1692|Đã đăng lên quảng trường thị trấn.
+1693|Đã chia sẻ vào nhóm.
+1694|Chưa giao
+1695|Không như mô tả
+1696|Công việc chưa xong
+1697|Chất lượng kém
+1698|Vấn đề khác
+1699|Chia đôi số tiền
+1700|Những gì người bán chào bán lúc mở vụ việc (tin đăng có thể thay đổi sau đó).
+1701|Bảy chợ: việc trực tuyến, việc tại địa chỉ của bạn, cửa hàng, đồ cũ, thực phẩm địa phương, nhà và xe.
+1702|Người xét duyệt
+1703|Tranh chấp giữa người mua và người bán trước hết được giải quyết bằng trao đổi, sau đó bởi ba người xét duyệt đủ điều kiện với hồ sơ dài và trong sạch. Không bao giờ bốc thăm.
+1704|Nếu có vấn đề, hãy mở vụ việc. Người bán có thể hoàn tiền, hoặc ba người xét duyệt đủ điều kiện quyết định.
+1705|Mỗi vụ việc có ba người xét duyệt đủ điều kiện với hồ sơ dài và trong sạch. Không bốc thăm, không phải nhà vận hành, không phải thống đốc.
+1706|Khoản tiền tranh chấp nằm trong ký quỹ đến khi vụ việc được quyết định. Người xét duyệt chưa được trả công.
+1707|Người xét duyệt đủ điều kiện giải quyết tranh chấp giữa người mua và người bán dựa trên bằng chứng.
+1708|Quên mật khẩu?
+1709|Hãy kiểm tra email của bạn.
+1710|Nếu có tài khoản dùng địa chỉ này, chúng tôi đã gửi một liên kết để chọn mật khẩu mới. Liên kết có hiệu lực trong một giờ.
+1711|Nếu sau vài phút vẫn chưa thấy, hãy kiểm tra thư mục spam.
+1712|Nhập email của tài khoản. Chúng tôi sẽ gửi cho bạn một liên kết để chọn mật khẩu mới.
+1713|Gửi liên kết
+1714|Chọn mật khẩu mới
+1715|Liên kết này đã hết hạn hoặc đã được dùng. Hãy yêu cầu liên kết mới.
+1716|Gửi liên kết mới
+1717|Các thiết bị khác đang đăng nhập tài khoản này sẽ bị đăng xuất.
+1718|Lưu mật khẩu mới
+1719|Mã xác thực
+1720|Mã 6 chữ số từ ứng dụng xác thực của bạn
+1721|Nhập sai năm lần, bước này sẽ bị khóa 15 phút. Mất điện thoại? Hãy viết cho support@econarca.com.
+1722|Liên hệ và báo lỗi
+1723|Cảm ơn bạn. Chúng tôi đã nhận được tin nhắn.
+1724|Số
+1725|Chúng tôi đọc mọi báo cáo. Nếu cần thêm chi tiết, chúng tôi sẽ trả lời qua email của bạn; hãy kiểm tra cả thư mục spam.
+1726|Bạn thấy chỗ nào không hoạt động hoặc hiển thị sai? Hãy cho chúng tôi biết bạn đã làm gì và chuyện gì xảy ra. Ảnh chụp màn hình rất hữu ích.
+1727|Về vấn đề gì?
+1728|Có gì đó không hoạt động (lỗi)
+1729|Một câu hỏi
+1730|Một ý tưởng
+1731|Email của bạn
+1732|Trang xảy ra sự cố (không bắt buộc)
+1733|Chuyện gì đã xảy ra?
+1734|Ảnh chụp màn hình hoặc ảnh (tối đa 4)
+1735|Chỉ đội ngũ của chúng tôi xem được. Hãy che mật khẩu và thông tin riêng tư trước khi gửi.
+1736|đã xác nhận
+1737|Xác nhận email của bạn: chúng tôi đã gửi một liên kết tới
+1738|Nếu chưa thấy, hãy kiểm tra thư mục spam.
+1739|Gửi lại
+1740|Mã xác thực (không bắt buộc)
+1741|Bật
+1742|Sau mật khẩu, đăng nhập sẽ yêu cầu mã 6 chữ số từ ứng dụng xác thực của bạn.
+1743|Tắt xác thực
+1744|Mã 6 chữ số hiện tại
+1745|Tắt
+1746|Bước thứ hai giúp tài khoản an toàn ngay cả khi ai đó biết mật khẩu của bạn. Hãy thêm khóa này vào một ứng dụng xác thực (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), rồi xác nhận bằng một mã.
+1747|Khóa
+1748|Mở trong ứng dụng xác thực trên điện thoại này
+1749|Mã 6 chữ số do ứng dụng hiển thị
+1750|Hãy lưu một bản sao của khóa ở nơi an toàn. Nếu mất điện thoại, hãy viết cho support@econarca.com và chúng tôi sẽ đặt lại sau khi xác minh là bạn.
+1751|Bật
+1752|Báo lỗi
+1753|Chúng tôi đã gửi ba email trong giờ này. Hãy chờ một chút và kiểm tra thư mục spam.
+1754|Hãy xác nhận email trước. Chúng tôi đã gửi cho bạn một liên kết; nếu chưa thấy, hãy kiểm tra thư mục spam hoặc gửi lại từ hồ sơ của bạn.
+1755|Quá nhiều lần thử. Hãy chờ một giờ rồi thử lại.
+1756|Xác thực đã được bật.
+1757|Xác thực đã được tắt.
+1758|Hãy mô tả ngắn gọn chuyện gì đã xảy ra.
+1759|Hôm nay bạn đã gửi nhiều báo cáo. Cảm ơn bạn; chúng tôi sẽ đọc hết trước khi nhận thêm.
+1760|Hãy đăng nhập lại: bước nhập mã đã hết hạn sau 10 phút.
+1761|Email của bạn đã được xác nhận. Cảm ơn bạn.
+1762|Chúng tôi đã gửi lại email. Nếu sau vài phút vẫn chưa thấy, hãy kiểm tra thư mục spam.
+1763|Mật khẩu mới đã được lưu. Hãy đăng nhập bằng mật khẩu đó.
+1764|Xác thực đã được bật. Từ nay đăng nhập sẽ yêu cầu mã.
+1765|Xác thực đã được tắt.
+1766|Viết cho Econarca, hoặc báo lỗi kèm ảnh chụp màn hình.
+1767|Chúng tôi đã gửi cho bạn một email để xác nhận địa chỉ. Nếu sau vài phút vẫn chưa thấy, hãy kiểm tra thư mục spam.
+1768|Xác nhận email của bạn cho Econarca
+1769|Đặt lại mật khẩu Econarca của bạn
+1770|Hãy viết cho chúng tôi, hoặc báo lỗi kèm ảnh chụp màn hình để chúng tôi sửa.
+1771|Xin chào {name},
+1772|Hãy xác nhận địa chỉ email của bạn cho Econarca bằng cách mở liên kết này:
+1773|Liên kết có hiệu lực trong 48 giờ. Nếu bạn không tạo tài khoản, hãy bỏ qua email này.
+1774|Có người đã yêu cầu đặt lại mật khẩu tài khoản Econarca của bạn. Để chọn mật khẩu mới, hãy mở liên kết này:
+1775|Liên kết có hiệu lực trong một giờ và chỉ dùng được một lần. Nếu không phải bạn, hãy bỏ qua email này; mật khẩu của bạn sẽ không thay đổi.
+1776|{country} trên Econarca: dịch vụ, công việc tại chỗ, cửa hàng, đồ cũ và thực phẩm địa phương do công dân cung cấp.
+1777|{country} trên Econarca: thị trấn bạn xây nên bằng lao động.
+1778|Những gì công dân và doanh nghiệp của {country} đăng trên Econarca.
+1779|Dịch vụ, công việc và hàng hóa tại {country} trên Econarca.
+1780|{city}, {country}: công dân, doanh nghiệp và tin đăng trên Econarca.
+1781|Công quỹ của {country} trên Econarca: từ đâu ra, công dân quyết định chi tiêu thế nào và đã chi vào đâu.
+1782|Cách Econarca giải quyết tranh chấp giữa người mua và người bán, cùng các quy định bảo vệ cả hai bên.
+1784|chợ online, dịch vụ, việc làm freelance, việc làm gần nhà, mua bán, đồ cũ, thực phẩm địa phương, cửa hàng, game kinh tế, công dân, bầu cử
+1785|Dịch vụ, việc làm và hàng hóa tại {country}
+1786|Trang doanh nghiệp của bạn đã sẵn sàng. Hãy thêm những gì bạn cung cấp: mỗi tin đăng sẽ hiện ở đây và có thể tìm thấy trên Google.
+1787|Trang doanh nghiệp của bạn giờ là một công ty. Hãy mời những người bạn làm việc cùng.
+1788|Đã đóng công ty. Trang doanh nghiệp của bạn vẫn còn.
+1789|Hiển thị cả trên chợ, không chỉ trên trang doanh nghiệp của tôi
+1790|Dù chọn cách nào, nó vẫn nằm trên trang doanh nghiệp của bạn và có thể tìm thấy trên Google.
+1791|Đã đăng trên trang doanh nghiệp của bạn
+1792|Nhóm
+1793|Chưa có gì được cung cấp. Hãy thêm sản phẩm hoặc dịch vụ đầu tiên của bạn: nó sẽ hiện ở đây và có thể tìm thấy trên Google.
+1794|Làm việc cùng người khác dưới tên này? Hãy biến trang này thành công ty và mời họ. Mỗi người vẫn được trả tiền riêng cho các tin đăng của mình.
+1795|Biến thành công ty
+1796|Công ty là trang doanh nghiệp của bạn có thêm một nhóm. Bạn không cần công ty để bán hàng: trang doanh nghiệp là đủ. Hãy biến nó thành công ty khi bạn làm việc cùng người khác dưới một tên.
+1797|Trang doanh nghiệp của công ty được tạo cùng lúc.
+1798|Trang của bạn cho những gì bạn bán hoặc cung cấp, có thể tìm thấy trên Google. Thêm một nhóm để biến nó thành công ty.
+1799|chỉ trên trang doanh nghiệp của bạn
+1800|Chặn
+1801|Bỏ chặn
+1802|Công dân đã chặn
+1803|Tin nhắn đã bị xóa
+1804|Bạn đã chặn công dân này. Họ không thể nhắn cho bạn.
+1805|Không chặn ai.
+1806|Đã chặn. Họ không thể nhắn cho bạn nữa.
+1807|Đã bỏ chặn.
+1808|Chỉ người gửi mới có thể sửa tin nhắn.
+1809|Tin nhắn này đã bị xóa.
+1810|{name} đã được bầu làm thống đốc.
+1811|Cuộc bầu cử kết thúc mà không có phiếu bầu. Chức vụ giữ nguyên.
+1812|Không ứng viên hội đồng nào nhận được phiếu. Hội đồng giữ nguyên.
+1813|Được bầu vào hội đồng: {names}.
+1814|{name} ứng cử thống đốc.
+1815|{name} ứng cử vào hội đồng.
+1816|{name} đã chấp nhận một đề nghị và ứng cử thống đốc.
+1817|Thuế nhập khẩu được đặt ở mức {duty}% với hàng mua từ nước khác. Chỉ áp dụng cho đơn mới.
+1818|Thuế được đặt ở mức {services}% với dịch vụ và {goods}% với hàng hóa. Chỉ áp dụng cho đơn mới.
+1819|Nhà vận hành đặt thuế ở mức {services}% với dịch vụ và {goods}% với hàng hóa. Chỉ áp dụng cho đơn mới.
+1820|{name} đã được bầu làm thị trưởng {city}.
+1821|{name} ứng cử thị trưởng {city}.
+1822|Vụ việc {case} đã đóng: tiền được hoàn lại cho người mua.
+1823|Vụ việc {case} đã đóng: người bán đã được trả tiền.
+1824|Vụ việc {case} đã đóng: tiền được chia giữa người mua và người bán.
+1825|{name} đã được bầu làm thống đốc (chính quyền mẫu).
+1826|{name} đã rời hội đồng.
+1827|Đề xuất mới trong vòng ngân sách {round}: "{title}", {amount} USDC cho {name}.
+1828|Vòng ngân sách {round}: việc phân bổ {amount} USDC được đặt tự động theo mức ủng hộ. Công dân bỏ phiếu trong {days} ngày.
+1829|Vòng ngân sách {round}: việc phân bổ {amount} USDC do thống đốc và hội đồng đặt. Công dân bỏ phiếu trong {days} ngày.
+1830|Vòng ngân sách {round} kết thúc mà không có quyết định: không đề xuất nào được ủng hộ. Một vòng mới đã mở.
+1831|Vòng ngân sách {round}: {count} đề xuất đi tiếp. Thống đốc và hội đồng đặt số tiền trong phạm vi {amount} USDC.
+1832|Vòng ngân sách {round} hết hiệu lực: ít hơn {min} công dân bỏ phiếu. Tiền vẫn ở trong ngân khố.
+1833|Vòng ngân sách {round} bị bác: {pct}% đồng ý. Tiền vẫn ở trong ngân khố.
+1834|Vòng ngân sách {round} được thông qua với {pct}% đồng ý: {amount} USDC được chi từ ngân khố.
+1835|Toàn bộ nền kinh tế
+1836|Giá theo thời gian
+1837|Chỉ số giá: giá trung bình của mỗi thị trường so với tuần giao dịch đầu tiên (= 100), 12 tuần gần nhất.
+1838|Chưa đủ giao dịch để vẽ giá theo thời gian.
+1839|Trang này không tồn tại
+1840|Có thể địa chỉ bị gõ sai, hoặc chủ sở hữu đã xóa trang.
+1841|Đã có lỗi từ phía chúng tôi
+1842|Không có gì bị mất và không có khoản tiền nào bị chuyển. Hãy quay lại và thử thêm lần nữa; nếu bạn đang gửi ảnh, hãy thử ảnh nhỏ hơn.
+1843|Tệp quá lớn
+1844|Ảnh có thể tối đa 20 MB. Hãy chọn ảnh nhỏ hơn và thử lại.
+1845|Biểu mẫu đã hết hạn
+1846|Hãy quay lại, tải lại trang và gửi lại. Không có gì thay đổi.
+1847|Không thể thực hiện việc này
+1848|Hãy quay lại và thử lại.
+1849|Quay lại
+1850|Nếu vẫn xảy ra, hãy viết cho {email} và cho biết bạn đang làm gì. Mã {code}.
+1851|Đã thay người xét duyệt
+1852|Lợi nhuận được tính theo từng quốc gia: phần kiếm được ở nước bạn chỉ chia cho công dân nước đó, và chỉ những công dân bạn mời trong chính nước mình mới được tính cho bạn.
+1853|đã đề cử bạn vào hội đồng.
+1854|Số công dân hoặc họ tên đầy đủ
+1855|Không có công dân nào của nước này có tên hoặc số đó.
+1856|Sách trắng
+1857|Hỏi và đáp
+1858|Cách sử dụng Econarca
+1859|Hoa hồng nền tảng theo thị trường
+1860|Cập nhật lần cuối
+1861|Những điều mọi người hỏi về Econarca: an toàn, phí, thưởng hằng tháng, bầu cử, tranh chấp, mã hóa và USDC thật.
+1862|Từng bước: trở thành công dân, bán, mua an toàn, mở trang doanh nghiệp, giải quyết vấn đề, bỏ phiếu, tham gia ngân khố, mời người khác và bảo vệ tài khoản.
+1863|Econarca là gì, giải quyết những vấn đề nào, nền kinh tế, việc chia lợi nhuận và bộ máy điều hành hoạt động ra sao, mức độ an toàn và kế hoạch cho USDC thật.
+1864|Econarca là gì
+1865|Econarca là một khu chợ và một quốc gia của công dân ở mọi quốc gia trên thế giới.
+1866|Mọi người cung cấp dịch vụ, việc làm tại chỗ, hàng hóa cửa hàng, đồ cũ, thực phẩm địa phương, nhà ở và xe cộ, còn người mua thanh toán qua tài khoản ký quỹ.
+1867|Mỗi quốc gia trên Econarca do chính công dân của mình điều hành: hằng tháng họ bầu một thống đốc và một hội đồng, bỏ phiếu về cách chi ngân khố và giải quyết tranh chấp thông qua những người xét duyệt đủ điều kiện.
+1868|Econarca do Qubitpage xây dựng và vận hành. Trong giai đoạn thử nghiệm mọi số dư đều là USDC thử nghiệm: chưa có gì tốn hay kiếm ra tiền thật.
+1869|Những vấn đề con người gặp phải hôm nay
+1870|Tìm được việc làm trung thực và khách hàng trung thực rất khó. Thợ thủ công, nông dân và cửa hàng nhỏ phụ thuộc vào các nền tảng lớn thu phí cao, che giấu quy định và có thể đóng tài khoản mà không giải thích.
+1871|Người mua và người bán không quen biết nhau không có cách thanh toán an toàn: luôn có một bên chịu rủi ro gửi tiền hoặc hàng trước.
+1872|Thanh toán giữa các nước chậm và đắt, và nhiều người không có tài khoản ngân hàng hay thẻ dùng được ở nước ngoài.
+1873|Đánh giá giả, tài khoản giả và tranh chấp không rõ ràng khiến buôn bán trực tuyến có cảm giác không an toàn.
+1874|Công dân hiếm khi thấy tiền công được thu và chi như thế nào, và gần như không có tiếng nói.
+1875|Econarca giải quyết điều gì
+1876|Ký quỹ cho mọi đơn hàng: tiền của người mua chờ trong một tài khoản trung lập và chỉ đến tay người bán khi người mua xác nhận, khi hết thời hạn giải ngân hoặc sau quyết định tranh chấp.
+1877|Phí thấp và công khai: chỉ thu một khoản hoa hồng nhỏ từ các giao dịch đã hoàn tất, và mức phí của từng thị trường được hiển thị trước khi mua hoặc bán.
+1878|Một đồng tiền cho mọi người: giá và thanh toán bằng USDC, một đồng đô la số, để một thợ xây ở Romania và một khách hàng ở Brazil giao dịch mà không cần đổi tiền.
+1879|Tranh chấp công bằng: trước tiên hai bên trao đổi; sau đó những người xét duyệt có lý lịch dài và trong sạch quyết định; các vụ giá trị cao và kháng nghị được chuyển cho nhân viên. Không bao giờ bốc thăm.
+1880|Tiền công minh bạch: khoản thuế bán hàng nhỏ của mỗi nước vào ngân khố của chính nước đó, và công dân quyết định cách chi trong các vòng ngân sách công khai mà ai cũng có thể theo dõi trong sổ cái.
+1881|Một phần lợi nhuận cho những người xây dựng nó: 49% lợi nhuận của nền tảng được chia hằng tháng cho những công dân mang lại giao dịch thật, theo từng quốc gia.
+1882|Nền kinh tế hoạt động thế nào
+1883|Mỗi khoản thanh toán được ghi hai lần trong sổ cái kép, nên tổng của mọi tài khoản luôn khớp. Ai cũng có thể kiểm tra trên trang Minh bạch.
+1884|Khi đơn hàng hoàn tất, người bán nhận giá trừ đi hoa hồng nền tảng và thuế của quốc gia.
+1885|Hoa hồng nền tảng trả cho máy chủ, phát triển và hỗ trợ. Phần còn lại sau chi phí là lợi nhuận.
+1886|Sổ sách được ghi riêng cho từng quốc gia. 49% lợi nhuận của mỗi nước chỉ được chia cho công dân nước đó; nhà vận hành giữ 51%.
+1887|Phần của bạn phụ thuộc vào hoa hồng từ những công dân bạn mời trong chính nước mình (trong 24 tháng đầu của họ) cộng với 70% hoa hồng từ các giao dịch bán của bạn, nhân với hệ số gắn bó, tăng từ 1,0 lên 2,0 trong 24 tháng.
+1888|Khi có nhiều người đóng góp, không ai nhận quá 5% quỹ của một quốc gia; phần mà người đã chạm mức trần không nhận được sẽ chia cho những người khác. Chỉ đăng ký thì không được gì.
+1889|Một quốc gia tự điều hành ra sao
+1890|Hằng tháng công dân bầu một thống đốc và một hội đồng bốn người. Ai cũng có thể ứng cử và ai cũng có thể đề cử một công dân khác, người đó chỉ xuất hiện trong danh sách sau khi đồng ý.
+1891|Phiếu bầu tính một người một phiếu: các tài khoản đăng ký từ cùng một mạng được tính chung một lần.
+1892|Thống đốc đặt thuế của quốc gia trong giới hạn cố định: dịch vụ từ 1 đến 5%, hàng hóa từ 0,5 đến 2%, thuế nhập khẩu từ 0 đến 5%. Thay đổi chỉ áp dụng cho đơn hàng mới và được đăng trên công báo.
+1893|Ngân khố được chi theo các vòng ngân sách: công dân đề xuất mục đích, năm đề xuất được ủng hộ nhiều nhất đi tiếp, thống đốc và hội đồng định số tiền, rồi mọi công dân bỏ phiếu cho toàn bộ phương án phân bổ.
+1894|Phiếu về ngân khố được tính trọng số theo uy tín, từ 1,0 đến 3,0, nên tài khoản giả vô giá trị, và không ai có thể bỏ phiếu vì lợi ích của chính mình.
+1895|An toàn và công nghệ
+1896|Econarca chạy trên các máy chủ riêng, dùng Python (FastAPI) và cơ sở dữ liệu PostgreSQL phía sau máy chủ web Caddy.
+1897|Mọi kết nối dùng TLS 1.3 với trao đổi khóa lai hậu lượng tử (X25519 kết hợp ML-KEM-768), nên lưu lượng bị ghi lại vẫn được bảo vệ ngay cả trước máy tính lượng tử trong tương lai.
+1898|Chỉ có thể truy cập máy chủ bằng khóa Ed25519 qua SSH, vốn ưu tiên trao đổi khóa hậu lượng tử; không thể dùng mật khẩu để đăng nhập vào chúng.
+1899|Mật khẩu được lưu bằng scrypt với chi phí cao và không bao giờ ở dạng đọc được. Đăng nhập bị khóa sau nhiều lần thử sai, và có thể bật bước thứ hai bằng ứng dụng xác thực; các quản trị viên đều dùng.
+1900|Mọi biểu mẫu đều được bảo vệ chống giả mạo, ảnh tải lên được mã hóa lại, và các tiêu đề bảo mật nghiêm ngặt ngăn trang bị nhúng vào nơi khác hoặc tải tập lệnh lạ.
+1901|Mức hoa hồng, việc kiểm tra sổ cái và số liệu thống kê đều công khai cho mọi người.
+1902|USDC thật: kế hoạch
+1903|USDC thật sẽ được bật khi Econarca có đủ công dân để việc đó có ý nghĩa. Cho đến lúc đó tất cả đều là tiền thử nghiệm.
+1904|Khi đó mỗi công dân sẽ có một ví cá nhân trên Econarca. Bạn nạp tiền bằng cách gửi USDC từ ví của mình hoặc từ sàn giao dịch, qua một trong các mạng được hỗ trợ.
+1905|Bạn chi tiêu trên Econarca như hiện nay: số tiền vào tài khoản ký quỹ và đến tay người bán khi đơn hàng hoàn tất.
+1906|Bạn có thể rút bất cứ lúc nào về các địa chỉ USDC đã lưu trong ví. Từ đó bạn có thể giữ, gửi cho bất kỳ ai, hoặc đổi sang tiền địa phương tại sàn giao dịch hay bằng thẻ chấp nhận USDC, ở nơi được phép.
+1907|Các khoản ký quỹ lớn sẽ được giữ trong tài khoản trên chuỗi cần hai trong ba chữ ký, việc xác minh danh tính sẽ tuân theo luật của từng nước, và Econarca sẽ không bao giờ hỏi khóa riêng hay cụm từ khôi phục của bạn.
+1908|Econarca có an toàn không?
+1909|Các khoản thanh toán chờ trong tài khoản ký quỹ cho đến khi đơn hàng xong, mọi số dư được kiểm tra bằng sổ cái kép, kết nối dùng mã hóa hậu lượng tử, và tranh chấp do người xét duyệt đủ điều kiện hoặc nhân viên quyết định. Trong giai đoạn thử nghiệm chỉ dùng USDC thử nghiệm, nên không có tiền thật nào gặp rủi ro.
+1910|Econarca có miễn phí không?
+1911|Đăng ký, đăng tin và xem đều miễn phí. Chỉ thu một khoản hoa hồng nhỏ từ các giao dịch đã hoàn tất; mức phí của từng thị trường được công khai.
+1912|USDC là gì?
+1913|USDC là một đồng đô la số: một USDC được thiết kế để có giá trị bằng một đô la Mỹ. Econarca dùng nó để người ở các nước khác nhau giao dịch bằng một đồng tiền. Trong giai đoạn thử nghiệm mọi USDC đều là tiền thử nghiệm.
+1914|Tôi kiếm tiền trên Econarca bằng cách nào?
+1915|Bán dịch vụ, công sức, hàng hóa hoặc đồ bạn không dùng nữa; làm việc cho một công ty trên Econarca; nhận tài trợ từ ngân khố; và nhận thưởng đóng góp hằng tháng khi bạn mang giao dịch thật về cho nước mình.
+1916|Thưởng hằng tháng hoạt động thế nào?
+1917|Hằng tháng 49% lợi nhuận của nền tảng tại nước bạn được chia cho công dân theo mức đóng góp: hoa hồng từ giao dịch bán của bạn tính 70%, còn hoa hồng của những công dân bạn mời trong nước tính đủ trong 24 tháng đầu của họ. Hệ số gắn bó tăng phần của bạn lên tới gấp đôi trong hai năm.
+1918|Vì sao lợi nhuận được chia theo từng quốc gia?
+1919|Để những gì kiếm được ở một nước ở lại với những người đã tạo ra nó. Một nước đông thành viên không thể lấy phần của một nước nhỏ hơn.
+1920|Tôi sẽ trả những khoản phí nào?
+1921|Người mua trả giá niêm yết. Người bán nhận số tiền đó trừ hoa hồng nền tảng của thị trường và thuế của quốc gia. Cả hai khoản đều hiển thị trên mỗi tin trước khi mua.
+1922|Tiền của tôi được bảo vệ thế nào khi mua?
+1923|Khoản thanh toán của bạn chờ trong tài khoản ký quỹ. Người bán nhận được khi bạn xác nhận đã nhận hàng, khi hết thời hạn giải ngân mà không có khiếu nại, hoặc sau quyết định tranh chấp.
+1924|Nếu đơn hàng có vấn đề thì sao?
+1925|Mở một vụ việc từ đơn hàng của bạn. Người bán có ba ngày để trả lời; nếu hai bên không thống nhất, ba người xét duyệt đủ điều kiện sẽ quyết định; bạn có thể kháng nghị lên nhân viên với tình tiết mới.
+1926|Ai điều hành nước tôi trên Econarca?
+1927|Chính công dân nước đó. Hằng tháng họ bầu một thống đốc và một hội đồng bốn người, những người đặt thuế trong giới hạn cố định và quyết định số tiền từ ngân khố, sau đó mọi công dân bỏ phiếu.
+1928|Tôi có thể đề cử người khác làm thống đốc hoặc vào hội đồng không?
+1929|Có. Trong Hội nghị, hãy đề cử một công dân khác bằng số hộ chiếu hoặc họ tên đầy đủ. Người đó chỉ xuất hiện trong danh sách sau khi đồng ý.
+1930|Tài khoản giả có thể thắng bầu cử hoặc bỏ phiếu không?
+1931|Không. Phiếu tính một người một phiếu, các tài khoản cùng mạng được tính chung một lần, và phiếu về ngân khố yêu cầu tài khoản ít nhất 14 ngày tuổi với uy tín thật.
+1932|Làm sao đăng nhập an toàn hơn?
+1933|Bật bước thứ hai trong tài khoản: sau mật khẩu bạn nhập mã từ ứng dụng xác thực.
+1934|Econarca có dùng mã hóa hậu lượng tử không?
+1935|Có. Trang web thương lượng trao đổi khóa lai X25519 với ML-KEM-768, và SSH của máy chủ ưu tiên trao đổi khóa hậu lượng tử.
+1936|Econarca chạy bằng công nghệ gì?
+1937|Python với FastAPI, cơ sở dữ liệu PostgreSQL với sổ cái kép, và máy chủ web Caddy trên các máy chủ Ubuntu Linux.
+1938|Tôi có thể dùng Econarca bằng ngôn ngữ của mình không?
+1939|Có. Econarca có 77 ngôn ngữ và mở bằng ngôn ngữ của nước bạn; bạn có thể đổi ở cuối mỗi trang.
+1940|Tôi có thể giao dịch với người ở nước khác không?
+1941|Có. Dịch vụ có thể mua từ bất cứ đâu. Hàng hóa từ nước khác có thể chịu thuế nhập khẩu do nước của người mua đặt ra, được hiển thị trước khi thanh toán.
+1942|USDC thật sẽ hoạt động thế nào?
+1943|USDC thật sẽ được bật khi Econarca có đủ công dân để việc đó có ý nghĩa. bạn sẽ nạp ví Econarca từ ví USDC của mình hoặc từ sàn giao dịch, thanh toán qua ký quỹ như hiện nay và rút về các địa chỉ đã lưu bất cứ lúc nào.
+1944|Làm sao tiêu USDC thật bên ngoài Econarca?
+1945|Rút về ví của bạn, rồi gửi cho bất kỳ ai, giữ lại, hoặc đổi sang tiền địa phương tại sàn giao dịch hay bằng thẻ chấp nhận USDC, ở nơi pháp luật cho phép.
+1946|Econarca có bao giờ hỏi khóa riêng của tôi không?
+1947|Không bao giờ. Econarca không bao giờ hỏi khóa riêng hay cụm từ khôi phục của bạn.
+1948|Ai đứng sau Econarca?
+1949|Econarca do Qubitpage xây dựng và vận hành. Liên hệ: support@econarca.com.
+70|Trở thành công dân
+1950|Nhấn Trở thành công dân.
+1951|Nhập tên, email và mật khẩu, rồi chọn quốc gia và thành phố, thị trấn hoặc làng của bạn.
+1952|Nhận USDC thử nghiệm miễn phí trong Ví.
+1953|Bán một dịch vụ hoặc sản phẩm
+1954|Mở Bán.
+1955|Chọn thị trường, viết tiêu đề và mô tả rõ ràng, thêm ảnh và đặt giá.
+1956|Đăng. Tin của bạn xuất hiện ở chợ của nước bạn và trên trang doanh nghiệp của bạn.
+1957|Mua an toàn
+1958|Tìm thứ bạn cần ở Chợ hoặc trong danh bạ Doanh nghiệp.
+1959|Đọc các khoản phí hiển thị trên tin và nhấn Mua.
+1960|Tiền của bạn chờ trong tài khoản ký quỹ. Xác nhận khi bạn nhận được thứ đã trả tiền.
+1961|Mở trang doanh nghiệp
+1962|Mở Trang doanh nghiệp của tôi và thêm ngành nghề, thành phố, dịch vụ và ảnh.
+1963|Thêm mã số doanh nghiệp để được kiểm tra và hiển thị là công ty đã xác minh.
+1964|Mời nhóm của bạn để biến nó thành một công ty.
+1965|Giải quyết vấn đề
+1966|Mở đơn hàng và chọn Mở vụ việc.
+1967|Nói rõ điều đã thỏa thuận và điều gì sai, rồi thêm ảnh.
+1968|Chờ người bán trả lời; nếu bạn không đồng ý, hãy yêu cầu quyết định.
+1969|Bỏ phiếu và ứng cử
+1970|Mở Hội nghị của nước bạn.
+1971|Bỏ phiếu cho một thống đốc và một thành viên hội đồng; bạn có thể đổi phiếu đến khi bầu cử kết thúc.
+1972|Tự ứng cử hoặc đề cử một công dân khác bằng số hộ chiếu hoặc tên.
+1973|Tham gia ngân khố
+1974|Mở Ngân khố.
+1975|Đề xuất một mục đích: tài trợ cho doanh nghiệp, công trình công cộng, đào tạo hoặc giải thưởng, kèm người nhận và số tiền.
+1976|Ủng hộ các đề xuất bạn thích và bỏ phiếu cho phương án phân bổ cuối cùng.
+1977|Mời người khác và nhận thưởng
+1978|Mở Mời và sao chép liên kết của bạn.
+1979|Chia sẻ với những người ở nước bạn đang bán đồ thật.
+1980|Mỗi tháng bạn nhận phần của mình từ quỹ 49% của nước bạn, hiển thị trong Ví.
+1981|Bảo vệ tài khoản
+1982|Mở phần cài đặt tài khoản.
+1983|Bật bước thứ hai và quét mã bằng ứng dụng xác thực.
+1984|Từ đó trở đi, khi đăng nhập sẽ được hỏi mã sáu chữ số sau mật khẩu.
+1985|Quá nhiều yêu cầu
+1986|Hãy đợi một phút rồi thử lại.
+1987|Mẫu thêm các trường của riêng bạn vào biểu mẫu tin đăng, ví dụ thông số điện thoại hoặc thông tin xe hơi. Tệp CSV của nó có một cột cho mỗi trường, để bạn điền nhiều sản phẩm trong bảng tính rồi nhập vào.
+1988|Tài khoản
+1989|Nạp USDC thật
+1990|Tổng đã nạp
+1991|AliExpress và Alibaba: xuất danh sách sản phẩm từ trung tâm người bán.
+1992|Mọi giao dịch USDC thật trên Econarca
+1993|Hiển thị sản phẩm mới cả trên bảng tin chính (trong giới hạn hằng ngày)
+1994|Amazon: Kho hàng, Báo cáo kho, báo cáo Tất cả tin đăng hoặc tệp kho hàng.
+1995|Số tiền
+1996|Mọi tình trạng
+1997|Bất kỳ bảng tính nào có cột tiêu đề và cột giá.
+1998|Áp dụng
+1999|Quay lại
+2000|Blockchain
+2001|Cửa hàng CarphaCom: Sản phẩm, Xuất ra CSV, rồi tải lên tại đây.
+2002|Thay đổi theo phần trăm, ví dụ 10 hoặc -15
+2003|Đổi danh mục chính
+2004|Đổi giá theo %
+2005|Kiểm tra các cột
+2006|Chọn
+2007|Chọn số lượng muốn thêm. Bạn điền lần lượt từng biểu mẫu trên cùng một trang: ảnh, tiêu đề, mô tả, giá và nơi hiển thị. Lưu lại, biểu mẫu tiếp theo mở ra với cùng chợ, danh mục và địa điểm.
+2008|Chọn sau
+2009|Chọn việc cần làm
+2010|Mã
+2011|Màu / cỡ
+2012|Màu (cách nhau bằng dấu phẩy)
+2013|Tình trạng
+2014|Tạo nhiều
+2015|Tạo nhiều tin đăng
+2016|Xóa mẫu này?
+2017|Xóa vĩnh viễn {n} tin đăng?
+2018|Chi tiết
+2019|Tải CSV của nó
+2020|Tải CSV mẫu
+2021|Các lần nhập trước
+2022|Địa chỉ Econarca
+2023|Econarca đã ghép các cột của bạn với trường của nó. Sửa những cột sai; chỉ tiêu đề và giá là bắt buộc.
+2024|Sửa từng cái một
+2025|Sửa mẫu
+2026|Mọi giao dịch chuyển USDC thật giữa Econarca và blockchain, kèm liên kết để kiểm tra trên trình khám phá công khai.
+2027|Ví dụ cho mẫu
+2028|Xuất ra CSV
+2029|Các trường, mỗi dòng một trường
+2030|Tệp
+2031|Tệp (CSV, TSV, Excel .xlsx, JSON hoặc XML, tối đa 5000 sản phẩm)
+2032|Hoàn tất
+2033|Từ
+2034|Nguồn cấp sản phẩm Google Merchant (XML) cũng dùng được.
+2035|Đã có sẵn trong bảng tính?
+2036|Giá cao nhất
+2037|Bao nhiêu tin đăng
+2038|Tôi dùng mặc định
+2039|Nhập từ tệp
+2040|Nhập tin đăng
+2041|Nhập tin đăng từ tệp
+2042|Nhập {n} sản phẩm
+2043|Nhập lại cùng một tệp sẽ cập nhật giá, tồn kho và nội dung của các sản phẩm cùng mã thay vì tạo bản sao.
+2044|Mẫu tin đăng
+2045|Tải thêm
+2046|Danh mục chính cho các sản phẩm này (cho tìm kiếm và bảng tin chính)
+2047|Bảng tin chính hôm nay: đã dùng {n} trên {max}. Tin vượt giới hạn vẫn ở trong cửa hàng và trong tìm kiếm.
+2048|Địa chỉ USDC của tôi
+2049|Giao dịch chuyển blockchain của tôi
+2050|Danh mục cửa hàng của tôi
+2051|Tên
+2052|Mới
+2053|Danh mục mới
+2054|Giá mới bằng USDC
+2055|Mẫu mới
+2056|Chưa có giao dịch chuyển nào.
+2057|Không có kết quả. Hãy thử từ khác hoặc danh mục khác.
+2058|Cũ nhất
+2059|Chỉ USDC trên mạng này. Đồng tiền hoặc mạng khác sẽ bị mất. Giao dịch blockchain không thể hoàn tác.
+2060|Chỉ trong cửa hàng của tôi
+2061|Chỉ của tôi
+2062|Đang mở
+2063|Trang
+2064|Đã nạp
+2065|Điện thoại
+2066|Hình ảnh
+2067|Ảnh trong tệp được tải xuống ngầm; chúng sẽ hiện trên tin đăng sau vài phút.
+2068|PrestaShop và OpenCart: xuất danh mục ra CSV.
+2069|Xem trước
+2070|Trước
+2071|Giá trong tệp tính bằng {c}. 1 {c} bằng bao nhiêu USDC?
+2072|Chi tiết sản phẩm: mã, tồn kho, tình trạng, màu, cỡ
+2073|Sản phẩm luôn hiện trong cửa hàng của bạn và trong tìm kiếm. Danh mục trong tệp trở thành danh mục cửa hàng của bạn.
+2074|Đưa vào danh mục cửa hàng
+2075|Sửa nhanh
+2076|Đọc tệp
+2077|USDC thật
+2078|USDC thật chưa được bật. Hiện mọi thứ trên Econarca là USDC thử nghiệm; trang này sẽ có dữ liệu khi USDC thật bắt đầu.
+2079|Quy tắc trung tâm giải quyết
+2080|Dòng
+2081|Dòng
+2082|Dòng bị bỏ qua
+2083|Dòng sẽ bị bỏ qua
+2084|Lưu và hoàn tất
+2085|Lưu và tiếp
+2086|Trước tiên hãy lưu một địa chỉ USDC của bạn bên dưới.
+2087|Lưu mẫu
+2088|Tìm theo tên hoặc mã
+2089|Xem tin đăng của tôi
+2090|Chọn
+2091|Chọn tất cả trên trang này
+2092|Bán bằng USDC thật
+2093|Gửi USDC trên mạng {net} tới địa chỉ này, từ một trong các địa chỉ đã lưu bên dưới. Số tiền được cộng vào số dư sau vài xác nhận.
+2094|Đặt giá
+2095|Đặt tồn kho
+2096|Danh mục cửa hàng
+2097|Tên danh mục cửa hàng (trống = không có)
+2098|Shopify: Products, Export.
+2099|Hiển thị trên bảng tin chính
+2100|Cỡ (cách nhau bằng dấu phẩy)
+2101|Đã bỏ qua
+2102|Hết hàng
+2103|Bắt đầu
+2104|Tồn kho
+2105|Tồn kho (trống = không tính)
+2106|Dừng ở đây
+2107|Hỗ trợ
+2108|Mẫu (không bắt buộc)
+2109|Mẫu và danh mục
+2110|Mẫu và danh mục cửa hàng
+2111|USDC thử nghiệm
+2112|Số dư địa chỉ Econarca trên trình khám phá phải luôn đủ cho USDC thật của mọi công dân; kiểm tra sổ cái trên trang Minh bạch cho thấy bên trong sổ sách.
+2113|Con dấu được vẽ lại mỗi khi có công dân tham gia.
+2114|Lần nhập này đã bị hủy.
+2115|Hãy đánh dấu ít nhất một tin đăng trước.
+2116|Tới địa chỉ của tôi
+2117|Giao dịch chuyển
+2118|Trước tiên hãy bật bước thứ hai (mã xác thực) trong tài khoản.
+2119|Trình khám phá USDC
+2120|Cập nhật xem trước
+2121|Đã cập nhật
+2122|Tải lên tệp sản phẩm từ cửa hàng khác của bạn hoặc bảng bạn tự điền. Econarca tự nhận ra các cột; bạn kiểm tra và xem trước trước khi đăng bất cứ thứ gì.
+2123|Dùng tất cả {n} kết quả
+2124|Dùng một mẫu của tôi
+2125|Nội dung
+2126|Khi nào
+2127|Khi nào (UTC)
+2128|Tệp có thể lấy từ đâu
+2129|Với màu hoặc cỡ, người mua chọn một trước khi trả tiền. Với tồn kho, tin đăng hiện Hết hàng khi về không.
+2130|Tổng đã rút
+2131|WooCommerce: Sản phẩm, Xuất (CSV).
+2132|Viết một tên trường trên mỗi dòng. Thêm dấu hai chấm và các lựa chọn cách nhau bằng dấu phẩy cho danh sách, (số) cho số, và * ở cuối nếu bắt buộc. Ví dụ: Màu: Đen, Trắng *
+2133|Mã của bạn (SKU)
+2134|Quốc gia của bạn được đoán từ địa chỉ internet để trang mở bằng ngôn ngữ của bạn; bạn có thể đổi cả hai bất cứ lúc nào.
+2135|Danh mục riêng của bạn, hiển thị trên trang cửa hàng. Danh mục chính của Econarca vẫn giữ nguyên cho tìm kiếm và bảng tin chính.
+2136|eBay: Seller Hub, Báo cáo, Tải xuống, tin đang hoạt động (CSV) hoặc tệp File Exchange.
+2137|trường
+2138|tin đăng
+2139|tạo bởi
+2140|không có trong tệp
+2141|chưa đặt
+2142|trang {p} / {n}
+2143|đề xuất bởi
+2144|thật
+2145|USDC thật
+2146|vòng
+2147|nhân viên
+2148|tồn kho
+2149|USDC thử nghiệm
+2150|có
+2151|{a} tin mới, {b} cập nhật, {c} bỏ qua.
+2152|{a} sản phẩm sẵn sàng, {b} dòng sẽ bị bỏ qua.
+2153|{n} tin đăng
+2154|{n} dòng
+2155|Tiếp thị và mạng xã hội
+2156|Pháp lý và giấy tờ
+2157|Âm nhạc và âm thanh
+2158|Hành chính và chăm sóc khách hàng
+2159|Chuyển nhà và vận chuyển
+2160|Sửa thiết bị và điện thoại
+2161|Tóc và làm đẹp
+2162|Chăm sóc và trông trẻ
+2163|Sự kiện và tiệc
+2164|Hỗ trợ máy tính
+2165|Sửa ô tô
+2166|Điện thoại và phụ kiện
+2167|Máy tính và máy tính bảng
+2168|Đồ gia dụng
+2169|Vườn và tự làm
+2170|Dụng cụ
+2171|Mẹ và bé
+2172|Đồ chơi và trò chơi
+2173|Giày và túi
+2174|Sách, phim và nhạc
+2175|Văn phòng và trường học
+2176|Phụ tùng và phụ kiện ô tô
+2177|Nghệ thuật và đồ sưu tầm
+2178|Công nghiệp và doanh nghiệp
+2179|Tiệc và quà tặng
+2180|Nhà và vườn
+2181|Đồ uống
+2182|Thịt và cá
+2183|Thủ công địa phương
+2184|Mới, khác (đã mở hộp)
+2185|Tân trang
+2186|Đã qua sử dụng
+2187|Lấy linh kiện hoặc hỏng
+2188|Phần của bạn
+2189|Mọi thứ được tính vào phần của bạn trong quỹ người đóng góp, và mọi thứ không được tính, kèm ngày tháng. Tiền chi trả vào số dư Econarca của bạn.
+2190|Cách tính phần của bạn
+2191|Doanh số của chính bạn: khi tiền của người mua được giải ngân cho bạn, Econarca giữ phí hoa hồng của mình. 70% phí đó được tính thành điểm cho bạn.
+2192|Người bạn đã mời: khi một công dân do bạn mời, sống ở nước bạn, bán được hàng, toàn bộ phí hoa hồng được tính thành điểm cho bạn trong 24 tháng đầu của công dân đó.
+2193|Trung thành: điểm của bạn được nhân 1,0 trong tháng đầu làm công dân và tăng đều lên 2,0 sau 24 tháng.
+2194|Quỹ của quốc gia: mỗi tháng, {p}% lợi nhuận tạo ra ở nước bạn được chia cho công dân theo tỷ lệ điểm. Khi có từ 20 người đóng góp trở lên, không ai nhận quá 5% quỹ.
+2195|Khi nào: một giao dịch được tính vào tháng tiền được giải ngân cho người bán. Tháng đó được chi trả {d} ngày sau khi kết thúc, sau khi Econarca kiểm tra. Giao dịch đã hoàn tiền hoặc đã hủy không bao giờ được tính, và giao dịch còn đang ký quỹ hoặc tranh chấp chỉ được tính khi tiền được giải ngân.
+2196|Ví dụ từ đầu đến cuối
+2197|Tháng 3 bạn bán một sản phẩm giá 200 USDC. Phí hoa hồng cửa hàng là {r}%, nên Econarca giữ {f} USDC: bạn nhận {p} điểm (70%).
+2198|Ana, người bạn mời, bán được 500 USDC trong tháng 3. Econarca giữ {f} USDC: bạn nhận {f} điểm (100%, đây là tháng thứ 3 của cô ấy).
+2199|Bạn đã là công dân 12 tháng, nên trung thành là 1,5: ({a} + {b}) x 1,5 = {c} điểm.
+2200|Tất cả công dân nước bạn cộng lại có {t} điểm trong tháng 3 và quỹ của quốc gia cho tháng 3 là 1.000 USDC. Phần của bạn: {c} / {t} = 1%, tức là 10,00 USDC.
+2201|Tháng 3 kết thúc ngày 31/3; sau thời gian chờ {d} ngày, tháng đó có thể được chi trả từ ngày 30/4. Khi Econarca đã kiểm tra, 10,00 USDC vào số dư của bạn. Nếu người mua của Ana được hoàn tiền, giao dịch của cô ấy sẽ không được tính và bạn nhận ít hơn.
+2202|Econarca kiểm tra mọi khoản chi trả trước khi thực hiện và có thể giữ lại một khoản, ví dụ khi thấy giao dịch giả giữa các tài khoản liên kết. Không trả gì chỉ vì đăng ký.
+2203|Từng tháng
+2204|Tháng
+2205|Doanh số của bạn: hoa hồng
+2206|Công dân được mời: hoa hồng
+2207|Trung thành
+2208|Điểm
+2209|Chi trả
+2210|tháng này không có
+2211|đang kiểm tra
+2212|từ
+2213|Chưa có điểm. Điểm bắt đầu từ giao dịch đầu tiên được giải ngân của bạn hoặc giao dịch đầu tiên của công dân bạn mời.
+2214|Các giao dịch được tính cho bạn
+2215|Giao dịch
+2216|Hoa hồng
+2217|Trạng thái
+2218|Tính vào
+2219|bạn
+2220|thử nghiệm
+2221|đang tranh chấp
+2222|chi trả từ
+2223|không được tính
+2224|khi tiền được giải ngân
+2225|Chưa có gì.
+2226|Tham gia
+2227|Tính cho bạn đến
+2228|Giao dịch hoàn tất
+2229|Hoa hồng từ họ
+2230|sống ở nước khác: không được tính
+2231|Các khoản đã nhận
+2232|Đã trả ngày
+2233|Phí mạng và hoa hồng của Econarca
+2234|Có hai khoản chi phí khác nhau và chúng không bao giờ bị trộn lẫn.
+2235|Hoa hồng của Econarca
+2236|Một tỷ lệ phần trăm của mỗi giao dịch mà Econarca giữ khi tiền được giải ngân cho người bán. Mức phí được công khai trên trang Minh bạch. Một phần lợi nhuận từ hoa hồng được chia cho các công dân đóng góp.
+2237|Phí mạng
+2238|USDC tồn tại trên một blockchain. Mỗi lần chuyển trên blockchain tốn một khoản phí nhỏ trả cho mạng (không phải cho Econarca). Trên mạng Econarca sử dụng, phí thường chỉ là một phần nhỏ của một xu; Econarca hiển thị phí trước khi bạn xác nhận.
+2239|Điều gì xảy ra
+2240|Trên blockchain?
+2241|Phí mạng
+2242|Bạn nạp USDC từ ví của mình hoặc từ sàn vào địa chỉ Econarca của bạn
+2243|Ví hoặc sàn của bạn trả phí chuyển đến địa chỉ của bạn. Chuyển nó vào ví ký quỹ của Econarca tốn một khoản phí nhỏ thứ hai, được trừ vào số tiền nhận.
+2244|Bạn mua thứ gì đó: tiền vào ký quỹ
+2245|không
+2246|không có: USDC đã ở trong ví ký quỹ của Econarca; chỉ sổ sách thay đổi
+2247|Tiền được giải ngân cho người bán
+2248|không có
+2249|Người mua được hoàn tiền
+2250|Bạn nhận phần của mình từ quỹ người đóng góp
+2251|không có: tiền vào số dư Econarca của bạn
+2252|Bạn gửi USDC ra ngoài: tới ví của bạn, người khác hoặc sàn
+2253|do bạn trả, hiển thị trước khi xác nhận và cộng vào số tiền
+2254|Econarca giữ USDC của mỗi công dân trong ví ký quỹ của mình, vì vậy mua, bán, hoàn tiền và chi trả bên trong Econarca không di chuyển đồng tiền nào trên blockchain và không tốn phí mạng. Blockchain chỉ được dùng khi USDC đi vào hoặc đi ra. Mỗi lần chuyển như vậy đều có trong trình khám phá công khai.
+2255|Nhận USDC
+2256|Địa chỉ USDC cá nhân của bạn. Gửi USDC đến đây từ bất kỳ ví hoặc sàn nào, chỉ trên mạng {net}.
+2257|Phí mạng: mạng thu phí của người gửi cho lần chuyển đến địa chỉ này. Sau đó Econarca chuyển USDC vào ví ký quỹ của mình, hiện tốn khoảng {f} USDC; khoản này được trừ vào số tiền nhận. Econarca không giữ chút nào.
+2258|Lấy địa chỉ USDC của riêng bạn để nhận tiền từ bất kỳ ví hoặc sàn nào.
+2259|Tạo địa chỉ USDC của tôi
+2260|Gửi USDC
+2261|Tới địa chỉ: ví của bạn, ví của người khác hoặc sàn
+2262|Phí mạng hiện tại: {f} USDC, cộng vào số tiền và trả cho mạng, không phải cho Econarca.
+2263|Tổng trừ vào số dư của bạn
+2264|phí mạng
+2265|Không trả gì chỉ vì đăng ký.
+2266|Phần của bạn: cách tính, kèm ví dụ
+2267|Phí mạng
+2268|Địa chỉ USDC cá nhân của bạn đã sẵn sàng.
+2269|Địa chỉ cá nhân chưa sẵn sàng. Hãy thử lại sau.
+2270|Đó là địa chỉ bên trong Econarca. Để trả cho một công dân, hãy dùng chính Econarca: không tốn phí mạng.
+2271|Địa chỉ phải là 0x theo sau là 40 chữ cái và chữ số.
+2272|Đã chuyển vào ví ký quỹ
+2273|Đã trả phí mạng cho việc chuyển
+2274|Số dư của bạn phải đủ cho số tiền và phí mạng.
+2275|Không nhận email chào hàng.
+2276|Các lời chào mời không được yêu cầu về dịch vụ web, SEO, tiếp thị và những thứ tương tự sẽ tự động bị đưa vào danh sách đen và báo cáo là thư rác tới nhà cung cấp email của người gửi.
+2277|Econarca tự xây dựng và vận hành các dịch vụ này. Nếu bạn muốn chứng minh kỹ năng SEO hoặc tiếp thị, hãy trở thành công dân và mang đến những người thật giao dịch ở đây: bạn nhận hoa hồng từ giao dịch của họ, và đó là cách duy nhất để dịch vụ được trả tiền trên Econarca.
+2278|Econarca là một sáng kiến mà bạn có thể góp sức xây dựng vì một cuộc sống tốt đẹp hơn, hoặc bạn có thể đơn giản là đi tiếp.
+2279|Chỉ công dân có tài khoản Econarca mới có thể gửi tin nhắn và báo cáo. Hãy đăng nhập hoặc trở thành công dân trước.
+2280|Kiểm tra chống thư rác: viết kết quả của phép cộng
+2281|Tin nhắn trông như tự động và chưa được gửi.
+2282|Lượt kiểm tra đã hết hạn. Giải phép cộng mới và gửi lại.
+2283|Biểu mẫu được gửi quá nhanh. Chờ một chút rồi gửi lại.
+2284|Kết quả chưa đúng. Hãy thử phép cộng mới.
+2285|Chỉ người thật.
+2286|Mỗi tài khoản thuộc về một người hoặc công ty thật với danh tính thật. Tài khoản tạo ra để gửi thư rác vào hệ thống của chúng tôi sẽ bị xóa, cấm vĩnh viễn và báo cáo cho cơ quan chức năng.
+2287|Cho đến khi bạn xác minh danh tính bằng giấy tờ tùy thân hoặc giấy tờ công ty, bạn chỉ có thể đăng trên các trang chung như bảng tin hai ngày một lần.
+2288|Tôi đăng ký bằng danh tính thật của mình và chấp nhận các quy tắc này.
+2289|Hãy xác nhận rằng bạn đăng ký bằng danh tính thật và chấp nhận các quy tắc chống thư rác.
+2290|Email rác về dịch vụ web, SEO hoặc tiếp thị bị đưa vào danh sách đen và tự động báo cáo. Muốn chứng minh năng lực? Hãy trở thành công dân, mang đến người thật giao dịch và kiếm hoa hồng.
+2291|Thông báo
+2292|ID chuỗi
+2293|Econarca chỉ gửi trên mạng {net}. Hãy kiểm tra ví hoặc sàn mà bạn gửi tới có nhận USDC trên {net} không; nếu không, tiền có thể bị mất.
+2294|Địa chỉ nhận chấp nhận USDC trên {net}.
+2295|Hãy xác nhận rằng địa chỉ nhận chấp nhận USDC trên mạng này.
+2296|Thuế trong trò chơi và hải quan thật là hai chuyện khác nhau.
+2297|Thuế nhập khẩu và xuất khẩu của Econarca là một phần của trò chơi: thống đốc mỗi nước, do công dân bầu ra, đặt mức thuế, và tiền vào ngân khố của nước đó, được chia cho công dân vì lợi ích chung.
+2298|Thuế hải quan thật, VAT và quy định đối với hàng hóa vật chất gửi giữa các nước thật là chuyện riêng. Các nước thật đặt ra chúng bên ngoài Econarca, và người mua lẫn người bán phải tuân theo. Econarca không thu các khoản này, và thuế trong trò chơi không thay thế chúng.
+2299|Thuế nhập khẩu là thuế trong trò chơi của nước người mua. Thuế hải quan và thuế thật khi gửi hàng vật chất là riêng và theo quy định của các nước thật.
+2300|Thêm
+2301|Đây là thuế trong trò chơi; nó vào ngân khố nước bạn. Hải quan thật đối với hàng hóa vật chất do các nước thật quy định, không phải ở đây.
+2302|trong trò chơi, vào ngân khố; hải quan thật là riêng
+2303|Tỷ giá
+2304|1 USDC đáng giá bao nhiêu trong các đồng tiền thật. USDC là một đô la kỹ thuật số: 1 USDC có thể đổi lấy 1 đô la Mỹ. Tỷ giá thay đổi mỗi ngày; ngân hàng hoặc sàn của bạn có thể đưa ra tỷ giá hơi khác.
+2305|Tiền tệ
+2306|nước của bạn
+2307|1 USDC đáng giá bao nhiêu euro, đô la, yên và mọi đồng tiền khác, cập nhật hằng ngày.
+2308|Xác minh danh tính
+2309|Econarca dành cho người thật và công ty thật. Công dân đã xác minh đăng bài tự do; cho đến lúc đó bạn có thể đăng trên các trang chung như bảng tin và quảng trường hai ngày một lần.
+2310|Danh tính của bạn đã được xác minh.
+2311|Giấy tờ của bạn đang chờ xét duyệt.
+2312|Bạn sẽ nhận email khi giấy tờ được xét duyệt.
+2313|Giấy tờ lần trước của bạn không được chấp nhận.
+2314|Tôi xác minh
+2315|bản thân, bằng giấy tờ tùy thân
+2316|công ty của tôi, bằng giấy tờ đăng ký
+2317|Họ tên đầy đủ theo pháp luật, hoặc tên đăng ký của công ty
+2318|Giấy tờ
+2319|Căn cước công dân
+2320|Giấy phép lái xe
+2321|Giấy chứng nhận đăng ký doanh nghiệp
+2322|Mã số đăng ký công ty (chỉ công ty)
+2323|Ảnh giấy tờ: mặt trước, mặt sau và ảnh bạn cầm giấy tờ (tối đa 3)
+2324|Chỉ đội xét duyệt của Econarca thấy những ảnh này. Ảnh bị xóa 30 ngày sau quyết định; chỉ giữ lại kết quả.
+2325|Gửi xét duyệt
+2326|Đã xác minh danh tính
+2327|Cảm ơn. Giấy tờ của bạn đang chờ xét duyệt; bạn sẽ nhận tin nhắn khi giấy tờ được xét duyệt.
+2328|Cho đến khi danh tính được xác minh, bạn có thể đăng ở đây hai ngày một lần. Hãy xác minh danh tính để đăng nhiều hơn.
+2329|Danh tính của bạn đã được xác minh rồi.
+2330|Giấy tờ của bạn đã đang chờ xét duyệt.
+2331|Hãy viết họ tên đầy đủ theo pháp luật, hoặc tên đăng ký của công ty.
+2332|Hãy viết mã số đăng ký công ty.
+2333|Hãy thêm ảnh giấy tờ.
+2334|Việc rút tiền từ tài khoản của bạn đang tạm dừng trong khi Econarca kiểm tra. Hãy viết cho bộ phận hỗ trợ nếu bạn cần giúp đỡ.
+2335|Có thể rút: {a} USDC. Giữ lại từ các đơn bán gần đây: {h} USDC, được giải phóng vào {d}.
+2336|Tiền từ một đơn bán có thể rút sau {n} ngày kể từ khi tiền của người mua được chuyển cho bạn. Người bán mới chờ 14 ngày; sau 90 ngày và 10 đơn bán hoàn tất mà không thua tranh chấp nào, thời gian chờ là 7 ngày. Điều này bảo vệ người mua và người bán trung thực khỏi gian lận.
+2337|Một phần số dư của bạn đến từ các đơn bán gần đây và vẫn đang bị giữ. Bạn có thể rút khi hết thời gian giữ; ngày cụ thể có trong ví của bạn.
+2338|Đã thanh toán, đang chờ người bán
+2339|Đang chuẩn bị đơn hàng
+2340|Đã gửi
+2341|Đã giao
+2342|Đã nhận
+2343|Trạng thái vận chuyển
+2344|Tôi đang chuẩn bị đơn hàng
+2345|Với bưu kiện, hãy nhập mã vận đơn của hãng vận chuyển hoặc bưu điện. Econarca theo dõi bưu kiện và đánh dấu đơn hàng đã giao khi hãng vận chuyển báo đã giao.
+2346|Giao tận tay, không qua hãng vận chuyển
+2347|Đánh dấu đã gửi
+2348|Đơn hàng này không thể thay đổi lúc này.
+2349|Hãy nhập mã vận đơn của hãng vận chuyển hoặc bưu điện, hoặc chọn giao tận tay.
+2350|Người mua thấy bạn đang chuẩn bị đơn hàng.
+2351|Đã đánh dấu là đã gửi. Người mua có thể theo dõi bưu kiện.
+2352|Hóa đơn
+2353|Hóa đơn
+2354|Khi một doanh nghiệp bán hàng trên Econarca, hóa đơn được lập tự động khi giao dịch hoàn tất, gồm thông tin hai bên và số tiền bằng USDC cùng bằng nội tệ của mỗi bên tại thời điểm đó. Người bán và người mua tìm thấy hóa đơn ở đây và có thể in hoặc lưu thành PDF.
+2355|Thông tin hóa đơn của bạn
+2356|Mã số thuế hoặc mã VAT (không bắt buộc)
+2357|Nếu để trống, Econarca dùng danh tính đã xác minh của bạn, thông tin công ty trên trang cửa hàng và thành phố, quốc gia của bạn.
+2358|Ngày
+2359|Thử nghiệm
+2360|Chưa có hóa đơn. Hóa đơn xuất hiện khi một đơn bán của doanh nghiệp hoàn tất.
+2361|Để lập hóa đơn cho các đơn bán của bạn, hãy mở trang cửa hàng.
+2362|Trang cửa hàng
+2363|In hoặc lưu thành PDF
+2364|USDC thử nghiệm: không có tiền thật được thanh toán. Đây không phải chứng từ thuế.
+2365|Mã số thuế hoặc mã VAT
+2366|Đã xác minh danh tính trên Econarca
+2367|SL
+2368|Giá trị bằng nội tệ tại thời điểm bán
+2369|USDC là một đô la kỹ thuật số (1 USDC = 1 đô la Mỹ). Tỷ giá được ghi lúc {at}, nguồn: {src}. Cơ quan thuế của bạn có thể yêu cầu tỷ giá chính thức riêng (ví dụ tỷ giá của ngân hàng trung ương ngày hôm đó).
+2370|Được Econarca lập tự động từ thông tin người bán và người mua đã cung cấp trong hồ sơ. Người bán chịu trách nhiệm tuân thủ quy định về hóa đơn và thuế của nước mình, như hệ thống hóa đơn điện tử quốc gia.
+2371|Thuế nhập khẩu trong trò chơi (ngân khố quốc gia trên Econarca, không phải thuế thật)
+2372|Đã lưu. Hóa đơn mới sẽ dùng thông tin này.
+2373|Số tiền không được lớn hơn số đề xuất đã yêu cầu.
+2374|Tổng các khoản vượt quá ngân sách của vòng này.
+2375|Đã sửa bài đăng.
+2376|Đã sửa bình luận.
+2377|Đã sửa thông báo.
+2378|Chỉ tác giả mới có thể sửa thông báo này.

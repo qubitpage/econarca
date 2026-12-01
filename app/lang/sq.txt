@@ -1,0 +1,2378 @@
+0|Tregjet
+1|Portofoli
+2|Porositë
+3|Kombet
+4|Transparenca
+5|Hyr
+6|Regjistrohu
+7|Dil
+8|Profili im
+9|Shit
+10|Pilot: vetëm USDC prove. Pa para të vërteta.
+11|Shërbime në distancë
+12|Punë në vend
+13|Dyqane
+14|Sende personale
+15|Vendore
+16|Njoftimet më të reja
+17|Këtu nuk ka ende asgjë.
+18|Email
+19|Fjalëkalimi
+20|Emri i shfaqur
+21|Kombi
+22|Krijo llogari
+23|Bilanci
+24|Merr 1.000 USDC prove
+25|Historiku
+26|Njoftim i ri
+27|Tregu
+28|Titulli
+29|Përshkrimi
+30|Çmimi (USDC)
+31|Publiko
+32|Bli tani
+33|Shitësi
+34|Çmimi
+35|Tarifa e platformës
+36|Taksa e kombit
+37|Shitësi merr
+38|Blerësi
+39|Gjendja
+40|Shëno si të dorëzuar
+41|Konfirmo marrjen
+42|Kthe paratë blerësit
+43|Transportuesi
+44|Numri i gjurmimit
+45|Qytetarët
+46|Thesari
+47|Prodhimi
+48|Taksa mbi shërbimet
+49|Taksa mbi mallrat
+50|Ruaj
+51|Rreth meje
+52|Aftësi dhe zanate
+53|Kualifikime
+54|Shto kualifikim
+55|Lëshuesi
+56|Viti
+57|Lidhje te prova (https)
+58|deklaruar
+59|verifikuar
+60|Porosi të përfunduara
+61|Njoftime
+62|Mbyll njoftimin
+63|paguar
+64|dorëzuar
+65|përfunduar
+66|rimbursuar
+67|në mosmarrëveshje
+68|Një vend që e ndërton duke punuar.
+69|Ofro një shërbim, shit atë që bën, punëso një ndërtues. Puna është e vërtetë, pagesa bëhet në USDC dhe kombin e drejtojnë qytetarët.
+71|Bashkohu
+72|Unë
+73|Vendi
+74|Qytetar që nga
+75|Dizajn, kod, përkthime, mësim: punë e dorëzuar në internet.
+76|Ndërtues, hidraulikë, elektricistë, pastrues: punë në adresën tënde.
+77|Mallra të reja nga dyqanet e vetë qytetarëve.
+78|Sende të përdorura, nga qytetari te qytetari.
+79|Ushqim, prodhime dhe shërbime pranë teje.
+80|Këtu nuk ka ende njoftime. I yti mund të jetë i pari.
+81|Ende pa lëvizje. Merr USDC prove për të filluar.
+82|Ende pa porosi. Bli ose shit diçka dhe do të shfaqet këtu.
+83|Ende nuk janë shtuar kualifikime.
+84|Faqja ime publike
+85|Hyr për të blerë
+86|prova
+87|Shpërndarja
+88|Porosia u pagua
+89|Porosia u lirua
+90|Porosia u rimbursua
+91|Kontrolli i librit kryesor
+92|USDC prove të lëshuara
+93|Në të gjitha llogaritë
+94|Në portofolat e qytetarëve
+95|Në llogari garancie
+96|Në thesaret e kombeve
+97|Tarifat e mbledhura të platformës
+98|Çdo njësi e lëshuar është e regjistruar.
+99|Mospërputhje në librin kryesor. Operatori është njoftuar.
+100|Bota
+101|Zgjidh ku do të hysh
+102|vende të hapura
+103|hapet më vonë
+104|Hyr
+105|Kryeqyteti
+106|Gjuha
+107|Qytetet
+108|Vendet
+109|Ndrysho vendin
+110|I gjithë kontinenti
+111|Prek një vend në hartë ose në listë.
+112|Qyteti ose fshati
+113|Çfarë bën?
+114|Profesioni
+115|Institucionet
+116|Kuvendi
+117|Evropa
+118|Amerika e Veriut
+119|Amerika e Jugut
+120|Afrika
+121|Azia
+122|Oqeania
+123|Shfaq të gjitha vendet
+124|Shfaq vetëm vendin tim
+125|Këtu qytetarët zgjedhin një guvernator dhe votojnë për taksat e vendit.
+126|Mban taksën nga çdo porosi e përfunduar. Qytetarët vendosin si të shpenzohet.
+127|Çdo vend i hapur ka qytetarët, thesarin dhe taksat e veta. Me rritjen e pilotit do të hapen vende të tjera.
+128|Qytetar
+129|Fermer ose kultivues
+130|Ndërtues
+131|Elektricist, hidraulik ose montues
+132|Zejtar ose prodhues
+133|Dizajner, programues ose profesionist në internet
+134|Tregtar
+135|Furrtar, kuzhinier ose restorantier
+136|Korrier ose shofer
+137|Importues ose eksportues
+138|Shitës mallrash të përdorura
+139|Llogaria ime
+140|Të dhënat në pasaportë
+141|Siguria
+142|Fjalëkalimi aktual
+143|Fjalëkalimi i ri
+144|Ndrysho fjalëkalimin
+145|Të paktën 8 karaktere.
+146|Hiq
+147|Shfaq
+148|Fshih
+149|Je tashmë qytetar?
+150|I ri këtu?
+151|Vendi nuk mund të ndryshohet pas bashkimit.
+152|I identifikuar si
+153|Numri i qytetarit
+154|Shto një kualifikim
+155|Bëhesh qytetar i vendit që zgjedh. Piloti përdor vetëm USDC prove.
+156|Email ose fjalëkalim i gabuar.
+157|Profili u ruajt.
+158|Fjalëkalimi u ndryshua.
+159|Fjalëkalimi aktual nuk është i saktë.
+160|Fjalëkalimi duhet të ketë të paktën 8 karaktere
+161|Shumë përpjekje. Prit 15 minuta dhe provo përsëri.
+162|Mirë se erdhe, qytetar. Merr USDC prove për të filluar.
+163|Ky vend nuk është hapur ende.
+164|Zgjidh një vend të hapur
+165|Nuk ke mjaftueshëm USDC në portofol.
+166|Kualifikimi u shtua si i deklaruar.
+167|Kualifikimi u hoq.
+168|Ky email është regjistruar tashmë
+169|1.000 USDC prove u shtuan në portofolin tënd.
+170|U pagua në llogari garancie. Shitësi u njoftua të dorëzojë.
+171|U shënua si i dorëzuar.
+172|U konfirmua. Paratë nga llogaria e garancisë iu dhanë shitësit.
+173|Paratë iu kthyen blerësit.
+174|Mosmarrëveshjet vendosen nga një juri me tre qytetarë të zgjedhur me short.
+175|Çështje të hapura
+176|Çështje të shqyrtuara nga juritë
+177|Vota të dhëna nga jurorët
+178|Çështje që presin votën tënde
+179|Çështja
+180|Porositur
+181|Blerësi thotë
+182|Shitësi përgjigjet
+183|Ende pa përgjigje.
+184|Vendimi yt
+185|Kthe paratë te blerësi
+186|Paguaj shitësin
+187|Arsyeja jote
+188|Emrat e blerësit dhe shitësit janë të fshehur nga juria. Dy vota e vendosin çështjen.
+189|Jep votën
+190|Asnjë çështje nuk të pret.
+191|Ke shërbyer në
+192|Çështjet e tua
+193|Vendos një juri me tre qytetarë.
+194|kanë votuar.
+195|Ende nuk ka mjaftueshëm qytetarë për juri: vendos operatori.
+196|Si funksionon gjykata
+197|Blerësi hap një mosmarrëveshje. Paratë mbeten në llogarinë e garancisë.
+198|Tre qytetarë nga dy vendet zgjidhen me short. Palët dhe qytetarët demo nuk mund të jenë jurorë.
+199|Shitësi mund të përgjigjet. Çdo juror lexon të dyja palët dhe voton me një arsye të shkruar.
+200|Dy vota vendosin: paratë kthehen te blerësi ose shkojnë te shitësi.
+201|Shitësi ende mund t'i kthejë paratë ose blerësi mund të konfirmojë.
+202|Përgjigju mosmarrëveshjes
+203|çështje presin votën tënde.
+204|Mosmarrëveshje të vendosura nga juritë e qytetarëve.
+205|Vota jote u regjistrua. Faleminderit për shërbimin.
+206|Përgjigja jote është në dosje.
+207|Zyra e Statistikave
+208|Statistika
+209|Vulat
+210|më i larti
+211|Shifra publike të gjithë ekonomisë, të llogaritura nga libri kryesor. Përfshihen tregtitë e qytetarëve demo, që përdorin USDC prove.
+212|Tregtia në 30 ditë
+213|Shpejtësia e parasë
+214|Shpërndarja e pasurisë (Gini)
+215|Tregtia në ditë
+216|Porosi të përfunduara në ditë
+217|Qytetarë të rinj në ditë
+218|qytetarë
+219|qytetarë demo
+220|Çmimi mesatar sipas tregut
+221|Ku janë paratë
+222|Shpejtësia e parasë: tregtia në 30 ditë pjesëtuar me USDC në qarkullim. Gini: 0 do të thotë që të gjithë kanë njësoj, 1 që një qytetar ka gjithçka.
+223|Shifra publike të gjithë ekonomisë.
+224|Shitja e parë
+225|Blerja e parë
+226|Votues
+227|Dhjetë porosi
+228|I kualifikuar
+229|Në biznes
+230|Ka mbajtur detyrë
+231|Juror
+232|Pronar biznesi
+233|Njoftimet e mia
+234|Ndrysho faqen e biznesit
+235|porosi
+236|mbyllur
+237|Mbyll
+238|Rihap
+239|Fshi
+240|Ta fshijmë këtë njoftim përgjithmonë?
+241|Nuk ke ende njoftime.
+242|Ndrysho njoftimin
+243|Fotot
+244|Kopertina
+245|Shto foto
+246|të tjera të lejuara
+247|Për të zëvendësuar një foto, shëno Hiq te e vjetra dhe shto të renë.
+248|Ta anulojmë këtë porosi dhe t'i kthejmë paratë?
+249|Anulo porosinë
+250|Mosmarrëveshje
+251|Paratë mbeten në llogarinë e garancisë. Shitësi mund t'i kthejë ose blerësi mund të konfirmojë; pjesën tjetër e vendos gjykata e qytetarëve.
+252|Diçka nuk shkon
+253|Çfarë shkoi keq?
+254|Hap mosmarrëveshje
+255|Hiq imazhin
+256|Ta fshijmë faqen e biznesit? Njoftimet e tua mbeten.
+257|Fshi faqen e biznesit
+258|Hiq foton
+259|anuluar
+260|Porosia u anulua. USDC e tua janë sërish në portofol.
+261|Mosmarrëveshja u hap. Paratë mbeten në llogarinë e garancisë derisa të zgjidhet.
+262|Vlerësimi u hoq.
+263|Njoftimi u përditësua.
+264|Njoftimi u rihap.
+265|Njoftimi u mbyll. Mund ta rihapësh kurdo.
+266|Njoftimi u fshi.
+267|Fotoja u hoq.
+268|Imazhi u hoq.
+269|Faqja e biznesit u fshi. Njoftimet e tua mbeten në profil.
+270|Porosia u anulua
+271|Postimet
+272|Renditjet
+273|Mesazhet
+274|Mesazh
+275|Të gjitha vendet
+276|Afër
+277|I gjithë vendi
+278|Të gjitha
+279|Renditja
+280|Më të rejat
+281|Më të pëlqyerat
+282|Çmimi më i ulët
+283|Gishti lart
+284|Gishti poshtë
+285|Vlerësimet
+286|Ende pa vlerësime. Vetëm blerësit me porosi të përfunduar mund të shkruajnë një.
+287|Pyet fillimisht shitësin
+288|Foto (deri në 6)
+289|Madhësia e fotove rregullohet automatikisht. E para është kopertina.
+290|Krijo faqen e biznesit tënd
+291|Transportuesi (njihet automatikisht)
+292|Vlerësimi yt
+293|Shkruaj një vlerësim
+294|Yje
+295|Si ishte?
+296|Kontrollo çfarë lexuam nga CV-ja jote
+297|Asgjë nuk ruhet derisa të konfirmosh. Korrigjo gjithçka që është gabim. Vetë skedari i CV-së nuk ruhet.
+298|Titulli
+299|Ruaje në profilin tim
+300|Anulo
+301|Shto
+302|Faqja e biznesit tënd
+303|Emri i biznesit
+304|Çfarë ofron?
+305|Një dyqan, punishte, klinikë, stendë ferme: një faqe që mbledh gjithçka që ofron. Mjafton emri; pjesën tjetër shtoje kur të duash.
+306|Rreth biznesit (opsionale)
+307|Imazh ose logo (opsionale)
+308|Shiko faqen publike
+309|Produkte
+310|Shërbime
+311|Produkte dhe shërbime
+312|Ushqim dhe prodhime vendore
+313|Ndrysho
+314|Në ofertë
+315|Biznes
+316|pret përgjigje
+317|dëshiron të të kontaktojë
+318|Ende pa biseda. Përdor Pyet shitësin te një njoftim ose Mesazh te një profil.
+319|Rreth
+320|Të gjitha mesazhet
+321|Ky është një qytetar demo dhe nuk mund t'u përgjigjet mesazheve.
+322|Kjo bisedë është mbyllur.
+323|Kërkesa jote është në pritje. Mund të shkruash sërish kur të pranohet.
+324|Prezantohu. Mesazhi i parë është një kërkesë kontakti.
+325|Shkruaj një mesazh
+326|Dërgo
+327|Renditje dhe statistika
+328|USDC në qarkullim
+329|Reputacioni
+330|Fitohet me porosi të përfunduara, vlerësime të mira, kualifikime të verifikuara, votim dhe mbajtje detyre. Rimbursimet e ulin.
+331|Askush nuk ka ende pikë.
+332|Kontributi publik
+333|Taksa e paguar në thesarin e kombit përmes shitjeve të përfunduara.
+334|Ende nuk janë paguar taksa.
+335|Liga e vendeve
+336|Tregtia sipas tregut
+337|I sapoardhur
+338|Banor
+339|Qytetar i besuar
+340|Mjeshtër
+341|Shtylla e kombit
+342|Fotoja jote
+343|Ngarko foto
+344|Plotëso profilin nga CV-ja ime
+345|Skedari i CV-së (PDF, Word .docx ose tekst)
+346|Lexo CV-në time
+347|E lexojmë, të tregojmë çfarë gjetëm dhe ti konfirmon. Skedari nuk ruhet.
+348|Mjeshtër pllakash, 12 vjet përvojë
+349|Lidhje te faqet e tua të tjera
+350|Një faqe për dyqanin, punishten ose klinikën tënde. Shfaqet në profilin tënd dhe mbledh gjithçka që ofron.
+351|Fotoja u ruajt.
+352|Faqja e biznesit tënd u ruajt.
+353|Faleminderit. Vlerësimi yt është publik.
+354|Profili u plotësua nga CV-ja jote. Kontrolloje dhe korrigjo gjithçka që është gabim.
+355|Pasaporta
+356|Hap pasaportën
+357|Prek për ta hapur
+358|Demo
+359|Mirë se erdhe, qytetar. Kjo është pasaporta jote. Hape.
+360|Ndrysho të dhënat e mia
+361|Guvernatori
+362|Ende pa guvernator
+363|Ke votuar.
+364|Voto ose kandidohu.
+365|Vendi yt, taksat e tij dhe çfarë mban në thesar.
+366|Gjendja civile
+367|Të dhënat dhe kualifikimet e tua.
+368|të regjistruar
+369|Bli shërbime, mallra dhe prodhime vendore.
+370|Punishtja
+371|Ofro një shërbim ose produkt.
+372|të publikuara
+373|Posta
+374|Porosi, dorëzime dhe numra gjurmimi.
+375|USDC e tua, me çdo lëvizje.
+376|Gjykata
+377|Mosmarrëveshje të vendosura nga juritë e qytetarëve. Hapet më vonë.
+378|Dogana
+379|Tregtia mes vendeve. Hapet më vonë.
+380|Hapat e tu të parë
+381|Merr USDC prove
+382|Thuaj ku jeton dhe çfarë bën
+383|Ofro një shërbim ose produkt
+384|Voto për një guvernator
+385|Bli ose shit një herë
+386|Një qytetar të ka propozuar për guvernator.
+387|Përgjigju në Kuvend
+388|Qytetarët zgjedhin guvernatorin çdo muaj. Guvernatori vendos taksat brenda kufijve të caktuar.
+389|Do të vendosin zgjedhjet e para.
+390|Ndrysho taksat
+391|Kufijtë: shërbimet nga 1% deri në 5%, mallrat nga 0,5% deri në 2%. Vlen vetëm për porositë e reja.
+392|Zgjedhjet
+393|Mbyllen më
+394|vota të dhëna
+395|vota
+396|Propozuar nga
+397|Vota jote
+398|Voto
+399|Ende pa kandidatë. Bëhu i pari.
+400|të ka propozuar për guvernator.
+401|Prano
+402|Refuzo
+403|Tërhiq kandidaturën time
+404|Kandidohu
+405|Çfarë do të bësh si guvernator?
+406|Propozo një qytetar tjetër
+407|Numri gjendet në çdo pasaportë. Qytetari duhet ta pranojë para se të shfaqet në listë.
+408|Propozo
+409|Këtu mund të votojnë vetëm qytetarët e këtij vendi.
+410|Fletorja zyrtare
+411|Ende nuk është publikuar asgjë.
+412|Je kandidat për guvernator.
+413|Propozimi u dërgua. Do të shfaqet në listë kur qytetari ta pranojë.
+414|Propozimi u refuzua.
+415|Nuk je më kandidat.
+416|Vota jote u regjistrua. Mund ta ndryshosh deri në mbylljen e zgjedhjeve.
+417|Taksat u përditësuan dhe u publikuan në fletoren zyrtare.
+418|pezulluar
+419|Kjo llogari është pezulluar. Shkruaj te support@econarca.com.
+420|Kërko
+421|Kategoria
+422|Të gjitha kategoritë
+423|Kërko njoftime
+424|Dizajn
+425|Programim
+426|Shkrim dhe përkthim
+427|Mësim
+428|Biznes dhe kontabilitet
+429|Foto dhe video
+430|Ndërtim dhe riparime
+431|Hidraulikë
+432|Elektrike
+433|Lyerje
+434|Kuzhina dhe montim
+435|Kopsht
+436|Pastrim
+437|Shtëpi
+438|Veshje
+439|Punime dore
+440|Ushqim dhe pije
+441|Elektronikë
+442|Bukuri
+443|Biçikleta dhe sport
+444|Muzikë
+445|Libra
+446|Mobilje
+447|Furrë buke
+448|Fruta dhe perime
+449|Bulmet dhe vezë
+450|Gatime
+451|Mjaltë dhe reçel
+452|Të tjera
+453|Fto
+454|Lidhja jote e ftesës
+455|Ndaje këtë lidhje. Njerëzit që bashkohen përmes saj janë qytetarë që i ke sjellë ti.
+456|Qytetarë që i ke sjellë
+457|Ende askush.
+458|Çdo muaj 49% e fitimit të platformës ndahet mes qytetarëve sipas kontributit: komisione nga qytetarët që ke sjellë (24 muajt e tyre të parë) plus 70% e komisioneve nga shitjet e tua, të rritura për besnikëri. Për regjistrimet vetëm nuk paguhet asgjë.
+459|u bashkua
+460|Dogana e importit
+461|Mallrat e blera nga një vend tjetër paguajnë doganë importi te vendi i blerësit. Çdo qeveri vendos normën e vet, nga 0% deri në 5%.
+462|Eksportet
+463|Importet
+464|Tregtia mes vendeve
+465|Lirohet automatikisht te shitësi më
+466|përveç nëse hap një mosmarrëveshje.
+467|Fshi llogarinë time
+468|Profili, njoftimet, mesazhet dhe faqja e biznesit tënd do të hiqen. Porositë dhe vlerësimet mbeten pa emrin tënd. Kjo nuk mund të zhbëhet.
+469|Fillimisht përfundo ose anulo porositë e hapura.
+470|Llogaria u fshi.
+471|Dogana e importit %
+472|shitje të përfunduara
+473|Kopjo
+474|Pagesë me faza (opsionale)
+475|Për punë me hapa. Blerësi paguan gjithçka në llogari garancie dhe liron çdo fazë kur mbaron.
+476|Faza
+477|Pjesa %
+478|Çdo fazë ka nevojë për emër dhe pjesë në përqindje.
+479|Fazat janë vetëm për shërbime dhe punë në vend.
+480|Përdor dy deri në katër faza me të paktën 5% secila, që bëjnë bashkë 100%.
+481|Kjo fazë nuk mund të lirohet.
+482|Liroji fazat sipas radhës.
+483|Paguhet me faza
+484|Liro këtë fazë
+485|liruar
+486|në llogari garancie
+487|Faza iu lirua shitësit.
+488|Iu kthye blerësit
+489|Gazeta
+490|Njoftime dhe oferta pune nga qytetarët, pranë fletores zyrtare.
+491|Njoftim
+492|Ofertë pune
+493|Kërkohet
+494|Ngjarje
+495|Të gjitha
+496|Publiko njoftim
+497|Lloji
+498|Teksti
+499|Vetëm qytetarët e këtij vendi mund të publikojnë në gazetën e tij.
+500|Jepi njoftimit një titull.
+501|Zgjidh llojin e njoftimit.
+502|Kufiri është tre njoftime në ditë.
+503|Njoftimi yt është në gazetë.
+504|Njoftimi u hoq.
+505|Ende pa njoftime. Publiko të parin.
+506|Lexo gazetën
+507|Fletorja zyrtare
+508|Shoqëria
+509|Shoqëria është një emër publik dhe një ekip. Secili vazhdon të paguhet për njoftimet e veta.
+510|Ftesat
+511|të fton të bashkohesh me
+512|Themelo një shoqëri
+513|Emri i shoqërisë
+514|Rreth shoqërisë
+515|Themelo shoqërinë
+516|Njerëzit
+517|Themeluesi
+518|Anëtar
+519|i ftuar
+520|Fto një qytetar
+521|Ndrysho shoqërinë
+522|Ta mbyllim këtë shoqëri? Njoftimet e saj mbeten te shitësit.
+523|Mbyll shoqërinë
+524|Largohu nga shoqëria
+525|Ende nuk ofrohet asgjë me këtë emër.
+526|Ofroje me emrin e shoqërisë
+527|Ofruar nga
+528|Punon te
+529|Fto në shoqërinë time
+530|ftesa presin përgjigjen tënde.
+531|Puno me të tjerët nën një emër.
+532|Shoqëria u themelua. Fto njerëzit me të cilët punon.
+533|U ruajt.
+534|Ftesa u dërgua. Do të shfaqet në pasaportën e tyre.
+535|Mirë se erdhe në shoqëri.
+536|Ftesa u refuzua.
+537|U largove nga shoqëria.
+538|U hoq nga shoqëria.
+539|Shoqëria u mbyll.
+540|Jepi shoqërisë një emër.
+541|Bën pjesë tashmë në një shoqëri. Largohu prej saj fillimisht.
+542|Ekziston tashmë një shoqëri me këtë emër.
+543|Këtë mund ta bëjë vetëm themeluesi.
+544|Asnjë qytetar nuk e ka këtë numër.
+545|Një shoqëri mund të ketë për momentin deri në 50 njerëz.
+546|Kjo ftesë nuk është më e hapur.
+547|Themeluesi nuk mund të largohet. Në vend të kësaj, mbylle shoqërinë.
+548|Kryetari i bashkisë
+549|Ende pa kryetar
+550|Kryetari flet në emër të qytetit. Zgjidhet çdo muaj nga qytetarët që jetojnë këtu.
+551|Kryetari zgjidhet kur këtu jetojnë tre qytetarë.
+552|qytetarë jetojnë këtu
+553|Çfarë do të bësh si kryetar?
+554|Vendos qytetin tënd te të dhënat për të marrë pjesë këtu.
+555|Këtu nuk jeton ende askush.
+556|Njoftime nga ky qytet
+557|Ende nuk ofrohet asgjë nga ky qytet.
+558|Këtë mund ta bëjnë vetëm qytetarët që jetojnë në këtë qytet.
+559|Je në listën e kandidatëve.
+560|Kandidatura u tërhoq.
+561|Vota jote u regjistrua.
+562|Ky kandidat nuk është në listë.
+563|Ndryshim i njoftuar i komisionit
+564|Normat e reja vlejnë për porositë e blera nga
+565|Sot
+566|Qyteti, qyteza ose fshati
+567|Shkruaj qytetin, qytezën ose fshatin tënd. Shto bashkinë ose qarkun për ta ngushtuar listën.
+568|Emrat e vendeve: GeoNames, CC BY 4.0.
+569|Grupet
+570|Mblidhuni rreth një zanati, interesi ose vendi. Posto, komento dhe njih anëtarët e tjerë.
+571|kërkesa anëtarësimi presin përgjigjen tënde.
+572|Kërko grupe
+573|Tema
+574|Të gjitha temat
+575|Vetëm vendi im
+576|Grupet e mia
+577|E gjithë bota
+578|grup i mbyllur
+579|anëtarë
+580|kërkuar
+581|Asnjë grup nuk përputhet. Krijo të parin.
+582|Krijo një grup
+583|Emri i grupit
+584|Për çfarë është grupi?
+585|Për kë është?
+586|Grup i mbyllur: njerëzit kërkojnë të bashkohen dhe vetëm anëtarët lexojnë postimet
+587|Krijo grupin
+588|Krijuar nga
+589|Hyr për t'u bashkuar
+590|Kërko të bashkohesh
+591|Bashkohu me grupin
+592|Tërhiq kërkesën
+593|Largohu nga grupi
+594|Të gjitha grupet
+595|Ndaj diçka me grupin
+596|Foto (opsionale)
+597|Posto
+598|Ky është grup i mbyllur. Postimet e tij i lexojnë vetëm anëtarët.
+599|Shkruaj një koment
+600|Ta heqim këtë postim?
+601|Hiq postimin
+602|Ende nuk është postuar asgjë. Bëhu i pari.
+603|Anëtarët
+604|Pronari
+605|Ndrysho grupin
+606|Ta fshijmë këtë grup dhe postimet e tij?
+607|Fshi grupin
+608|grupe ku bën pjesë.
+609|Njih njerëz me të njëjtin zanat ose interes.
+610|Zanate dhe ndërtim
+611|Bujqësi dhe kopshtari
+612|Ushqim dhe gatim
+613|Teknologji
+614|Punime dore dhe krijim
+615|Jeta vendore
+616|Kulturë dhe art
+617|Sport dhe natyrë
+618|Mësim dhe gjuhë
+619|Grupi u krijua. Ndaje faqen e tij për të sjellë njerëz.
+620|Je në grup.
+621|Kërkesa u dërgua. Vendos pronari i grupit.
+622|U largove nga grupi.
+623|U hoq nga grupi.
+624|Grupi u fshi.
+625|Jepi grupit një emër.
+626|Ekziston tashmë një grup me këtë emër.
+627|Mund të drejtosh deri në pesë grupe.
+628|Këtë mund ta bëjë vetëm pronari i grupit.
+629|Bashkohu fillimisht me grupin.
+630|Ky grup nuk ekziston më.
+631|Pronari nuk mund të largohet. Në vend të kësaj, fshije grupin.
+632|Shkruaj diçka ose shto një foto.
+633|Kufiri është njëzet postime në ditë.
+634|Ky postim nuk ekziston më.
+635|Shkruaj fillimisht një koment.
+636|Nuk mund ta heqësh këtë postim.
+637|Nuk mund ta heqësh këtë koment.
+638|Blej dhe shit
+639|Vendi im
+640|E gjithë ekonomia
+641|Ndihmë
+642|Bli
+643|Faqja e biznesit tim
+644|Kreu i vendit
+645|Qyteti im
+646|Menyja
+647|Si funksionon
+648|Më shoqëro
+649|Gjithçka që ofrohet: shërbime, punë në vend, mallra dyqanesh, sende të përdorura dhe ushqim vendor. Filtro sipas vendit, qytetit, tregut ose kategorisë.
+650|Ofro një shërbim, një punë që di ta bësh, një produkt ose diçka që s'të duhet më. Çmimin e vendos ti; blerësit paguajnë në llogari garancie.
+651|Ndrysho, pezullo ose fshi atë që ofron dhe zëvendëso fotot.
+652|Çfarë ke blerë dhe çfarë ke shitur. Këtu shënon dorëzimin, konfirmon, liron një fazë, anulon, rimburson ose hap një mosmarrëveshje.
+653|Bilanci yt dhe çdo pagesë hyrëse dhe dalëse. Në pilot këtu merr USDC prove falas.
+654|Biseda private. Një kontakt i ri pyet fillimisht; ti pranon ose refuzon.
+655|Një faqe publike për dyqanin, punishten ose shërbimin tënd, me njoftimet e tua.
+656|Puno me të tjerët nën një emër. Fto njerëz; secili vazhdon të paguhet për njoftimet e veta.
+657|Pesë tregjet e vendit tënd, thesari i tij, guvernatori dhe njoftimet më të reja.
+658|Zgjidh guvernatorin çdo muaj, kandidohu dhe shiko taksat që vendos guvernatori.
+659|Njoftime, oferta pune dhe ngjarje nga qytetarët, pranë fletores zyrtare.
+660|Njerëzit dhe njoftimet e qytetit ose fshatit tënd dhe kryetari i zgjedhur.
+661|Mosmarrëveshjet blerës-shitës i shqyrtojnë tre qytetarë të zgjedhur me short. Mund të thirresh edhe ti.
+662|Dogana e importit që çdo vend vendos për mallrat e blera jashtë dhe tregtia mes vendeve.
+663|Qytetarët me reputacionin më të mirë, kontribuuesit më të mëdhenj dhe krahasimi i vendeve.
+664|Lidhja jote e ftesës dhe bonusi mujor që ndahet me qytetarët që sjellin tregti të vërtetë.
+665|Shtëpia jote: identiteti, reputacioni, vulat e fituara dhe dyert e çdo institucioni.
+666|Foto, vendi, profesioni, kualifikimet, CV-ja, lidhjet sociale dhe fjalëkalimi.
+667|Si të shohin qytetarët e tjerë.
+668|Harta: kontinente, vende dhe qytete. Hyr në cilindo vend të hapur dhe shiko përreth.
+669|Të gjitha vendet me qytetarët, prodhimin dhe normat e taksave.
+670|Prova që çdo njësi parash është e regjistruar dhe çdo ndryshim i njoftuar i komisionit.
+671|Gjithçka në Econarca dhe për çfarë shërben secila pjesë.
+672|Çfarë është Econarca, dhjetë minutat e tua të para dhe si bëhet një blerje.
+673|Një shëtitje e shkurtër në menynë. Zgjat gjysmë minute.
+674|Na shkruaj kur diçka nuk është e qartë ose nuk funksionon.
+675|Si funksionon Econarca
+676|Econarca është një komb njerëzish që tregtojnë mes tyre gjëra të vërteta: shërbime, punë në vend, mallra dyqanesh, sende të përdorura dhe ushqim vendor.
+677|Je qytetar i vendit tënd. Qytetarët zgjedhin një guvernator, paguajnë një taksë të vogël për atë që shesin dhe i zgjidhin mosmarrëveshjet në gjykatën e tyre.
+678|Gjatë pilotit të gjitha paratë janë USDC prove. Këtu ende asgjë nuk kushton dhe nuk sjell para të vërteta.
+679|Dhjetë minutat e tua të para
+680|Merr pasaportën
+681|Regjistrohu, zgjidh vendin dhe qytetin, qytezën ose fshatin tënd.
+682|Hap Portofolin dhe merr paratë prove falas, që të provosh të blesh.
+683|Thuaj çfarë bën
+684|Shto profesionin, aftësitë, një foto dhe kualifikimet, ose ngarko CV-në.
+685|Ofro diçka
+686|Hap Shit dhe publiko një shërbim, punë, produkt ose send, me foto dhe çmim.
+687|Bli diçka
+688|Gjeje te Bli dhe paguaj. Paratë presin në llogari garancie derisa të marrësh atë që ke paguar.
+689|Merr pjesë
+690|Voto për guvernatorin, bashkohu me një grup, lexo gazetën.
+691|Si bëhet një blerje
+692|Paguan. Paratë dalin nga portofoli dhe presin në llogari garancie. Shitësi nuk mund t'i prekë ende.
+693|Shitësi dorëzon dhe e shënon porosinë si të dorëzuar, me numër gjurmimi për pakot.
+694|Konfirmon dhe shitësi paguhet. Nëse nuk bën asgjë për 7 ditë, porosia lirohet vetë.
+695|Nëse diçka nuk shkon, hap një mosmarrëveshje. Shitësi mund të të rimbursojë, ose vendos një juri me tre qytetarë.
+696|Ku shkojnë paratë
+697|Blerësi paguan çmimin e shpallur. Shitësi e merr pa komisionin e platformës dhe taksën e vendit; të dyja shfaqen në çdo njoftim para blerjes.
+698|Taksa shkon në thesarin e vendit të shitësit. Normat janë publike dhe guvernatori mund t'i ndryshojë vetëm brenda kufijve të caktuar.
+699|Çfarë bën secila meny
+700|Pyetje? Shkruaj te
+701|Mirë se erdhe në Econarca
+702|Gjithçka që ofrojnë qytetarët, pranë teje ose kudo.
+703|Ofro punën tënde, produktet ose sende që nuk të duhen më.
+704|Ndiq çfarë ke blerë dhe shitur. Konfirmo ose hap një mosmarrëveshje.
+705|Identiteti yt dhe dyert e institucioneve të vendit tënd.
+706|Ky është bilanci yt. Prek për të hapur portofolin.
+707|Çdo pjesë e Econarca me një rresht për atë që shërben. Udhëzuesi është gjithashtu këtu.
+708|Tjetër
+709|Kapërce
+710|U krye
+711|Çfarë është kjo faqe?
+712|Biznese
+713|Biznese dhe profesionistë
+714|Dyqane, punishte, ferma dhe profesionistë sipas vendit, qytetit dhe zanatit.
+715|Profesionistë
+716|Fusha
+717|Të gjitha fushat
+718|Zanati
+719|Të gjitha zanatet
+720|Emri ose shërbimi
+721|ofron
+722|Ende askush nuk përputhet. Ndrysho filtrat.
+723|Asnjë biznes nuk përputhet. Ndrysho filtrat ose krijo tëndin.
+724|Zanati ose sektori
+725|Zgjidh më të afërtin
+726|Shërbime ose produkte, të ndara me presje (opsionale)
+727|Me një zanat, faqja jote shfaqet në drejtorinë e bizneseve nën atë zanat dhe qytetin tënd.
+728|Ndërtim dhe rinovim
+729|Ndërtues
+730|Murator
+731|Marangoz
+732|Mbulues çatish
+733|Shtrues pllakash
+734|Suvatues dhe montues gipsi
+735|Bojaxhi
+736|Shtrues dyshemesh
+737|Montues dritaresh dhe dyersh
+738|Izolime dhe fasada
+739|Beton dhe themele
+740|Montues skelash
+741|Prishje dhe gërmime
+742|Shtrim oborresh dhe peizazh
+743|Arkitekt
+744|Inxhinier strukturash
+745|Topograf
+746|Përgjegjës kantieri
+747|Dizajner i brendshëm
+748|Instalime dhe riparime shtëpiake
+749|Hidraulik
+750|Elektricist
+751|Teknik ngrohjeje
+752|Instalues gazi
+753|Kondicionim dhe ventilim
+754|Instalues panelesh diellore
+755|Bravandreqës
+756|Riparim pajisjesh shtëpiake
+757|Mjeshtër për gjithçka
+758|Pastrues oxhaqesh
+759|Dezinsektim dhe deratizim
+760|Instalues alarmesh dhe kamerash
+761|Shpim pusesh dhe sisteme uji
+762|Teknik ashensorësh
+763|Pastrim, kopsht dhe shtëpi
+764|Pastrim shtëpish
+765|Pastrim zyrash dhe ambientesh tregtare
+766|Larje xhamash
+767|Pastrim qilimash dhe mobiljesh
+768|Larje dhe hekurosje
+769|Kopshtar
+770|Arborist
+771|Shërbyese shtëpie
+772|Transferime shtëpie
+773|Largim mbetjesh dhe inertesh
+774|Pastrim dëbore
+775|Automjete dhe transport
+776|Mekanik automjetesh
+777|Elektricist automjetesh
+778|Llamarinë dhe bojë automjetesh
+779|Gomist
+780|Larje dhe pastrim i plotë automjetesh
+781|Kolaudim automjetesh
+782|Riparim motoçikletash
+783|Riparim biçikletash
+784|Taksi dhe shofer privat
+785|Korrier dhe shpërndarje
+786|Transport mallrash
+787|Shofer autobusi
+788|Rimorkim dhe ndihmë rrugore
+789|Instruktor drejtimi
+790|Qira makinash dhe furgonësh
+791|Riparim makinerish bujqësore
+792|Riparim dhe shërbim varkash
+793|Bujqësi, pylltari dhe peshkim
+794|Kultivues drithërash
+795|Kultivues perimesh
+796|Kultivues frutash
+797|Blegtor
+798|Fermë qumështi
+799|Shpendë dhe vezë
+800|Bletar
+801|Vreshtar
+802|Bari
+803|Peshkatar dhe rritës peshku
+804|Pylltar dhe druvar
+805|Fidanishte
+806|Shërbime bujqësore
+807|Kultivues kërpudhash
+808|Kultivues bimësh mjekësore dhe lulesh
+809|Agronom
+810|Ëmbëltore dhe torta
+811|Kasap
+812|Prodhues djathi
+813|Restorant
+814|Kafene
+815|Ushqim i shpejtë dhe për ta marrë me vete
+816|Katering
+817|Kuzhinier
+818|Banakier dhe barist
+819|Kamarier
+820|Turshi dhe ushqim shtëpie
+821|Birrari, verari ose distileri
+822|Ushqimore
+823|Tezgë tregu
+824|Mullixhi
+825|Akullore dhe ëmbëlsira
+826|Dyqane dhe mallra
+827|Veshje dhe këpucë
+828|Elektronikë dhe telefona
+829|Kompjuterë dhe aksesorë
+830|Artikuj shtëpie dhe kopshti
+831|Materiale ndërtimi
+832|Vegla dhe hekurishte
+833|Libra dhe kancelari
+834|Lodra dhe artikuj për fëmijë
+835|Artikuj sportivë
+836|Kozmetikë dhe parfume
+837|Bizhuteri dhe ora
+838|Lule dhe bimë
+839|Artikuj për kafshë shtëpiake
+840|Farmaci dhe produkte shëndetësore
+841|Antikitete dhe objekte koleksioni
+842|Pjesë këmbimi automjetesh
+843|Dyqan i dorës së dytë
+844|Dhurata dhe suvenire
+845|Instrumente muzikore
+846|Dyqan në internet
+847|Zeje dhe prodhim
+848|Rrobaqepës
+849|Këpucar
+850|Prodhues mobiljesh
+851|Farkëtar dhe punues metali
+852|Saldator
+853|Poçar dhe qeramikë
+854|Fryrës xhami
+855|Argjendar
+856|Lëkurëpunues
+857|Tapiceri
+858|Shtypshkronjë
+859|Gurgdhendës
+860|Thurje dhe tekstil
+861|Prodhim qirinjsh dhe sapunësh
+862|Prodhues lodrash
+863|Tornitor dhe operator CNC
+864|Printim 3D
+865|Prodhim paketimesh
+866|Punëtor fabrike
+867|Orëndreqës
+868|Riparim telefonash dhe elektronike
+869|Teknologji dhe softuer
+870|Zhvillues softueri
+871|Zhvillues uebi
+872|Zhvillues aplikacionesh celulare
+873|Zhvillues lojërash
+874|Analist të dhënash
+875|Inxhinier i inteligjencës artificiale dhe mësimit makinerik
+876|Administrator sistemesh
+877|Specialist i sigurisë kibernetike
+878|Mbështetje IT dhe riparim kompjuterash
+879|Instalues rrjetesh
+880|Administrator bazash të dhënash
+881|Testues softueri
+882|Dizajner UX dhe UI
+883|Inxhinier elektronike dhe sistemesh të integruara
+884|Inxhinier robotike
+885|Shërbime cloud dhe hostimi
+886|Dizajn, media dhe art
+887|Dizajner grafik
+888|Ilustrues
+889|Fotograf
+890|Kameraman dhe montazhier
+891|Animator dhe artist 3D
+892|Muzikant
+893|Këngëtar
+894|DJ dhe teknik zëri
+895|Aktor dhe interpretues
+896|Piktor dhe skulptor
+897|Shkrimtar dhe tekstshkrues reklamash
+898|Gazetar
+899|Përkthyes dhe interpret
+900|Aktor zëri
+901|Stilist mode
+902|Tatuazhist
+903|Redaktor dhe korrektor
+904|Marketing dhe shitje
+905|Marketing dixhital
+906|Menaxher rrjetesh sociale
+907|Specialist SEO
+908|Reklamim
+909|Marrëdhënie me publikun
+910|Agjent shitjesh
+911|Kërkim tregu
+912|Organizator eventesh
+913|Konsulent marke
+914|Qendër thirrjesh dhe shërbim klienti
+915|Biznes, financa dhe ligj
+916|Kontabilist
+917|Llogaritar
+918|Këshilltar tatimor
+919|Auditues
+920|Avokat
+921|Noter
+922|Këshilltar financiar
+923|Agjent sigurimesh
+924|Konsulent biznesi
+925|Rekrutim dhe burime njerëzore
+926|Menaxher projekti
+927|Asistent virtual
+928|Sekretar dhe administrim zyre
+929|Agjent pasurish të paluajtshme
+930|Administrator pronash
+931|Agjent doganor
+932|Ndërmjetës kredie dhe hipoteke
+933|Themelues ose drejtues biznesi
+934|Arsim dhe trajnim
+935|Mësues
+936|Mësues privat
+937|Mësues gjuhësh
+938|Mësues muzike
+939|Edukatore kopshti
+940|Pedagog universiteti
+941|Trajner profesional
+942|Trajner sportiv
+943|Mësues vallëzimi
+944|Përgatitje për provime
+945|Mësues për nevoja të veçanta
+946|Bibliotekar
+947|Krijues kursesh në internet
+948|Shëndet dhe kujdes
+949|Mjek
+950|Stomatolog
+951|Infermier
+952|Farmacist
+953|Fizioterapist
+954|Psikolog dhe terapist
+955|Optometrist
+956|Dietolog
+957|Mami
+958|Kujdes për të moshuarit
+959|Dado
+960|Masazhator
+961|Veteriner
+962|Teknik dentar
+963|Ndihmës mjekësor i urgjencës
+964|Logoped
+965|Laborant mjekësor
+966|Bukuri dhe mirëqenie
+967|Parukier
+968|Berber
+969|Estetiste
+970|Manikyr dhe pedikyr
+971|Grimiere
+972|Spa dhe saunë
+973|Trajner personal
+974|Instruktor joge dhe pilatesi
+975|Turizëm, mikpritje dhe evente
+976|Hotel ose bujtinë
+977|Agroturizëm
+978|Guidë turistike
+979|Agjenci udhëtimesh
+980|Planifikues eventesh
+981|Shërbime dasme
+982|Animator për fëmijë
+983|Qira sallash
+984|Kamping
+985|Guidë mali dhe skijimi
+986|Recepsionist
+987|Energji, industri dhe mjedis
+988|Inxhinier elektrik
+989|Inxhinier mekanik
+990|Inxhinier kimik
+991|Inxhinier ndërtimi
+992|Teknik industrial
+993|Miniera dhe gurore
+994|Naftë dhe gaz
+995|Energji e rinovueshme
+996|Ujë dhe kanalizime
+997|Riciklim dhe menaxhim mbetjesh
+998|Konsulent mjedisor
+999|Teknik laboratori
+1000|Kontrollues cilësie
+1001|Specialist sigurie në punë
+1002|Logjistikë dhe tregti
+1003|Punëtor magazine
+1004|Spedicioner
+1005|Tregtar me shumicë
+1006|Paketues
+1007|Dispeçer
+1008|Shërbime postare
+1009|Shërbime detare dhe portuale
+1010|Shërbime ajrore
+1011|Shërbime hekurudhore
+1012|Operator pirunjtës
+1013|Shërbim publik dhe komunitet
+1014|Nëpunës civil
+1015|Punonjës social
+1016|Roje sigurie
+1017|Zjarrfikës dhe shpëtimtar
+1018|Polic
+1019|Ushtria
+1020|Klerik
+1021|Punonjës organizate bamirësie ose jofitimprurëse
+1022|Shërbime funerale
+1023|Organizator komuniteti
+1024|Kafshë dhe kafshë shtëpiake
+1025|Stërvitës qensh
+1026|Qethje kafshësh shtëpiake
+1027|Kujdes për kafshë dhe shëtitje qensh
+1028|Mbarështues kafshësh
+1029|Shkollë kalërimi dhe stallë
+1030|Nallbant
+1031|Shkencë dhe kërkim
+1032|Studiues
+1033|Biolog
+1034|Kimist
+1035|Fizikan
+1036|Matematikan dhe statisticien
+1037|Gjeolog
+1038|Ekonomist
+1039|Historian dhe arkeolog
+1040|Meteorolog
+1041|Student
+1042|Pensionist
+1043|Shtëpiake
+1044|Në kërkim pune
+1045|Punëtor i përgjithshëm
+1046|Punëtor sezonal
+1047|I vetëpunësuar
+1048|Profesion tjetër
+1049|Shfaq faqen e biznesit tim në Google dhe motorë të tjerë kërkimi
+1050|Shfaq profilin tim në Google dhe motorë të tjerë kërkimi
+1051|Shfaq njoftimet e mia në Google dhe motorë të tjerë kërkimi
+1052|Vendos ti. Çdo opsion mund ta fikësh kurdo; motorët e kërkimit e heqin faqen në vizitën e radhës.
+1053|Po dërgohet…
+1054|Po ngarkohet
+1055|Fotoja është më e madhe se 20 MB. Zgjidh një më të vogël.
+1056|Nuk u dërgua. Kontrollo lidhjen dhe provo përsëri.
+1057|çfarë është ky institucion
+1058|Për çfarë shërben
+1059|Kush e drejton
+1060|Çfarë mund të bësh këtu
+1061|Paratë
+1062|Shtëpia e kombit tënd: tregjet, institucionet dhe njerëzit e tij.
+1063|Qytetarët. Zgjedhin një guvernator çdo muaj; askush nuk e zotëron vendin.
+1064|Shfleto pesë tregjet, hyr në institucione, njih biznese dhe grupe, lexo gazetën.
+1065|Një taksë e vogël mbi çdo shitje shkon në thesarin e vendit. Qytetarët vendosin si të shpenzohet.
+1066|Ku qeveriset vendi: zgjedhje, taksa dhe fletorja zyrtare.
+1067|Guvernatori, i zgjedhur për një muaj nga qytetarët, me nga një votë secili.
+1068|Voto, kandidohu, propozo një qytetar tjetër dhe lexo çdo vendim në fletoren zyrtare.
+1069|Guvernatori vendos taksën mbi shitjet (shërbimet nga 1% deri në 5%, mallrat nga 0,5% deri në 2%) dhe doganën e importit (nga 0% deri në 5%). Paratë shkojnë në thesar, kurrë te guvernatori.
+1070|Paratë publike të vendit: çdo njësi e mbledhur dhe çdo njësi e shpenzuar, hapur.
+1071|Guvernatori propozon çdo pagesë; qytetarët e miratojnë ose e refuzojnë me votë.
+1072|Shiko nga erdhën paratë, voto për propozimet e shpenzimeve dhe kontrollo çdo pagesë.
+1073|Lejohen vetëm pesë qëllime: grante për të ardhurit e rinj, promovim i shitësve vendorë, trajnim, çmime konkursesh dhe punë publike. Guvernatori nuk mund të paguhet prej tij.
+1074|Ku zgjidhet një mosmarrëveshje mes blerësit dhe shitësit.
+1075|Tre qytetarë të zgjedhur me short për çdo çështje. Jo operatori, jo guvernatori.
+1076|Nëse të thërrasin, lexo të dyja palët dhe voto. Nëse je në mosmarrëveshje, paraqit qëndrimin tënd te porosia.
+1077|Pagesa e kontestuar mbetet në llogari garancie derisa juria të vendosë kush e merr. Jurorët ende nuk paguhen.
+1078|Kufiri mes vendeve: sa vendos secili për mallrat e blera jashtë.
+1079|Guvernatori i çdo vendi vendos doganën e importit, mes 0% dhe 5%.
+1080|Krahaso doganat dhe shiko sa i shet dhe sa blen secili vend nga të tjerët.
+1081|Doganën e paguan blerësi mbi çmimin dhe shkon në thesarin e vendit të blerësit. Shërbimet kalojnë kufijtë lirisht.
+1082|Tabela e njoftimeve e vendit: njoftime, oferta pune, kërkesa dhe ngjarje.
+1083|Çdo qytetar mund të publikojë deri në tre njoftime në ditë. Fletorja zyrtare pranë tyre është regjistri zyrtar.
+1084|Publiko një njoftim, përgjigju me mesazh dhe ndiq çfarë ka vendosur qeveria.
+1085|Publikimi është falas.
+1086|Shifrat publike të gjithë ekonomisë, të njëjta për të gjithë.
+1087|Askush nuk i ndryshon: llogariten nga libri kryesor dhe porositë.
+1088|Shiko sa prodhohet dhe tregtohet, ku dhe si krahasohen vendet.
+1089|Çdo shumë e shfaqur gjatë pilotit është në USDC prove.
+1090|Qyteti, qyteza ose fshati yt: njerëzit, bizneset dhe njoftimet.
+1091|Një kryetar i zgjedhur çdo muaj, kur këtu jetojnë tre qytetarë.
+1092|Gjej biznese vendore dhe fqinjë, kandidohu për kryetar, voto.
+1093|Qyteti nuk ka ende buxhet të vetin; paratë publike i mban thesari i vendit.
+1094|Prova që paratë përputhen.
+1095|Vetë libri kryesor: çdo pagesë shkruhet dy herë dhe shumat duhet të përputhen.
+1096|Kontrollo që paratë e lëshuara janë të barabarta me ato të mbajtura dhe shiko çdo ndryshim të njoftuar të komisionit.
+1097|Komisioni i platformës (nga 1,5% deri në 5% sipas tregut) paguan serverët, zhvillimin dhe mbështetjen; 49% e fitimit ndahet me qytetarët përmes bonusit të kontributit.
+1098|Çdo vend e shpenzon thesarin vetëm me votim publik: guvernatori propozon një pagesë dhe qytetarët e miratojnë ose e refuzojnë.
+1099|Paratë publike të vendit: nga erdhën dhe shpenzimet për të cilat votojnë qytetarët.
+1100|Në pritje të votimit
+1101|Të ardhurat sipas burimit
+1102|Taksa mbi
+1103|Gjithsej të mbledhura
+1104|Të paguara
+1105|Propozime shpenzimesh
+1106|Një propozim kalon me më shumë vota pro se kundër dhe të paktën tre votues. Atëherë pagesa bëhet automatikisht.
+1107|për
+1108|Votimi mbyllet më
+1109|Pro
+1110|Kundër
+1111|Tërhiq propozimin
+1112|Ende pa propozime.
+1113|Propozo një pagesë
+1114|Qëllimi
+1115|Shuma (USDC)
+1116|Marrësi (numri i qytetarit)
+1117|Pse kjo pagesë?
+1118|Një pagesë mund të jetë maksimumi 30% e thesarit.
+1119|Guvernatori nuk mund të jetë marrës.
+1120|Propozime të vendosura
+1121|Ende nuk është bërë asnjë pagesë.
+1122|Lëvizjet e fundit
+1123|Ende nuk ka lëvizur asgjë.
+1124|Grante për të ardhurit e rinj
+1125|Promovim i shitësve vendorë
+1126|Trajnim
+1127|Çmime konkursesh
+1128|Punë publike
+1129|refuzuar
+1130|skaduar
+1131|tërhequr
+1132|Vetëm guvernatori mund të propozojë një pagesë.
+1133|Zgjidh një qëllim.
+1134|Marrësi duhet të jetë qytetar i këtij vendi.
+1135|Shpjegoje pagesën me një ose dy fjali.
+1136|Shkruaj një shumë që thesari mund ta mbulojë.
+1137|Njëkohësisht mund të jenë të hapura deri në tre propozime.
+1138|Ky propozim është mbyllur.
+1139|Marrësi nuk mund të votojë për këtë pagesë.
+1140|Propozimi u publikua. Qytetarët mund të votojnë për tre ditë.
+1141|Propozimi u tërhoq.
+1142|Adresa e faqes sime publike
+1143|Adresa e faqes së biznesit tim
+1144|Shkronja, shifra dhe viza. Kjo është lidhja që ndan.
+1145|Lidhje për ndarje
+1146|Shto një produkt ose shërbim
+1147|Përdor 3 deri në 30 shkronja, shifra ose viza për adresën.
+1148|Kjo adresë është e zënë. Zgjidh një tjetër.
+1149|Përdor 3 deri në 40 shkronja, shifra ose viza për adresën e biznesit.
+1150|Amerika Qendrore dhe Karaibet
+1151|Jam i disponueshëm për punë
+1152|Çfarë pune, kur dhe ku
+1153|Shtrim pllakash dhe lyerje, në fundjavë, deri në 30 km nga Durrësi
+1154|Nuk të duhet faqe biznesi. Qytetarët që kërkojnë punëtorë të shohin te Biznese, Profesionistë, Të disponueshëm për punë.
+1155|Shfaq CV-në time në faqen publike
+1156|Shfaq profilin dhe CV-në time në Google dhe motorë të tjerë kërkimi
+1157|CV-ja ime
+1158|Përvoja pune, arsimimi dhe gjuhët. Shtoji me dorë ose lexoji nga skedari i CV-së te Të dhënat në pasaportë.
+1159|Përvoja pune
+1160|Arsimimi
+1161|Gjuhët
+1162|Shto përvojë pune
+1163|Shto arsimim
+1164|Shto një gjuhë
+1165|Niveli
+1166|amtare, rrjedhshëm, B2
+1167|Pozicioni
+1168|Kursi ose diploma
+1169|Punëdhënësi
+1170|Shkolla ose universiteti
+1171|Qyteti dhe vendi
+1172|Nga viti
+1173|Deri në vitin
+1174|bosh = deri tani
+1175|Çfarë bëje
+1176|Çfarë studiove
+1177|Shto në CV
+1178|tani
+1179|I disponueshëm për punë
+1180|Vetëm ti e sheh CV-në këtu. Aktivizoje te Të dhënat e mia që ta shohin të gjithë.
+1181|Nuk gjetëm rreshta me data për punë ose arsimim në këtë skedar. Mund t'i shtosh me dorë te CV-ja ime.
+1182|Shkruaj të paktën titullin.
+1183|CV-ja jote ka tashmë 60 rreshta. Hiq fillimisht një.
+1184|U shtua në CV.
+1185|Rreshti i CV-së u ruajt.
+1186|U hoq nga CV-ja.
+1187|Në thesar
+1188|Çdo porosi e përfunduar i paguan vendit një taksë të vogël dhe blerësit nga jashtë paguajnë doganë importi. Këto para presin këtu derisa qytetarët të vendosin si t'i shpenzojnë.
+1189|Nga vijnë
+1190|Të paguara me vendim të qytetarëve
+1191|Si shpenzohen paratë
+1192|Askush nuk e shpenzon thesarin vetëm. Çdo raund kalon nëpër pesë hapa, secili me afat, dhe çdo hap është publik.
+1193|Tani, deri më
+1194|Raundi
+1195|Lexo propozimet më poshtë dhe mbështet ato që do. Kur mbarojnë ditët e propozimeve, kalojnë pesë më të mbështeturit.
+1196|Buxheti i këtij raundi
+1197|gjysma e thesarit
+1198|Guvernatori dhe këshilli vendosin sa nga buxheti i raundit merr secili nga të pestët. Shumat shkojnë në votimin e qytetarëve sapo t'i nënshkruajnë guvernatori dhe shumica e këshillit. Nëse nuk vendosin në kohë, shumat caktohen në raport me mbështetjen që mori secili propozim.
+1199|Caktuar deri tani
+1200|kërkuar
+1201|Ruaj dhe nënshkruaj shumat
+1202|Nënshkruaj ndarjen
+1203|Nënshkruar nga
+1204|nga
+1205|Kështu guvernatori dhe këshilli propozojnë ndarjen e parave. Voto pro për pagesën, kundër për t'i mbajtur paratë në thesar. Vendos të paktën 51% e votave të peshuara; duhet të votojnë të paktën pesë qytetarë.
+1206|Guvernatori nuk vendosi në kohë, prandaj shumat u caktuan në raport me mbështetjen.
+1207|Gjithsej
+1208|votues
+1209|Pro, paguaj
+1210|Kundër, mbaji paratë
+1211|Mund ta ndryshosh deri në mbylljen e votimit.
+1212|Vota jote ka peshë
+1213|Rritet me reputacionin tënd, deri në tre herë.
+1214|Propozimet
+1215|Pesë finalistët
+1216|Paratë shkojnë për
+1217|mbështetje
+1218|Tërhiq
+1219|Mbështetur
+1220|Ende pa propozime në këtë raund. Çdo qytetar me gradën Banor mund të bëjë të parin.
+1221|Propozo si të përdoren paratë
+1222|Për çfarë janë paratë?
+1223|Çfarë do të paguajnë paratë dhe çfarë marrin qytetarët?
+1224|Kush i merr paratë?
+1225|Një biznes i këtij vendi
+1226|Një qytetar
+1227|Shuma e kërkuar (USDC)
+1228|Deri në buxhetin e raundit
+1229|Një propozim për qytetar në çdo raund. Guvernatori dhe këshilli nuk mund të marrin para.
+1230|Publiko propozimin
+1231|Për të propozuar të duhet grada Banor (20 pikë reputacioni) dhe 14 ditë si qytetar. Deri atëherë mund të mbështetësh propozime.
+1232|Guvernatori dhe këshilli
+1233|Guvernatori i zgjedhur emëron deri në katër këshilltarë. Bashkë caktojnë shumat në hapin 3; asnjëri prej tyre nuk mund të marrë para nga raundi apo të votojë për të.
+1234|shiko profilin
+1235|Ende pa guvernator: shumat caktohen në raport me mbështetjen.
+1236|këshilltar
+1237|Nuk ka këshilltarë të emëruar.
+1238|Emëro një këshilltar
+1239|Kundër llogarive të rreme
+1240|Çdo votë llogaritet sipas reputacionit të qytetarit, nga 1 deri në 3 herë. Një llogari e re pa porosi të përfunduar, votë ose shërbim juror llogaritet 0.
+1241|Llogaritë numërohen nga dita e tyre e 14-të.
+1242|Disa llogari të regjistruara nga i njëjti rrjet numërohen bashkë një herë.
+1243|Kush do t'i merrte paratë nuk mund t'i mbështesë apo të votojë për to, as llogaritë nga rrjeti i tij.
+1244|Guvernatori dhe këshilli nuk mund të marrin para nga raundet për të cilat vendosin.
+1245|Çdo pagesë është një regjistrim publik në librin kryesor, me emrin e marrësit.
+1246|Çfarë do të thotë secili qëllim
+1247|Ku shkuan paratë
+1248|Raundet e mëparshme
+1249|Lëvizjet e fundit në llogarinë e thesarit
+1250|Furrë e re për furrën e fshatit
+1251|Numri i qytetarit ose adresa publike, për shembull EA00000012
+1252|Numri i qytetarit ose adresa publike
+1253|Grante për biznese
+1254|Para për të nisur ose rritur biznesin e një qytetari: vegla, mall, punishte, faqe interneti.
+1255|Ndihmë për të ardhurit e rinj
+1256|Një shtysë e parë për qytetarët që sapo kanë ardhur: veglat e para ose njoftimi i parë.
+1257|Një punë e bërë për të gjithë në një qytet ose fshat, e paguar qytetarit që e kryen: pastrim, riparime, mbjellje.
+1258|Trajnime dhe kurse
+1259|Një kurs, mësim ose certifikatë për qytetarët që duan të mësojnë një zanat.
+1260|Reklama që sjellin blerës te shitësit e vendit.
+1261|Konkurse dhe çmime
+1262|Një konkurs me çmime: dyqani më i mirë, fotoja më e mirë, vlerësimi më i mirë i muajit.
+1263|Komunitet dhe kulturë
+1264|Evente, grupe, gazeta vendore dhe gjëra të tjera që i bashkojnë qytetarët.
+1265|Çdo qytetar propozon si të përdoren paratë dhe kush t'i marrë. Qytetarët mbështesin propozimet që u pëlqejnë.
+1266|Pesë finalistët
+1267|Kalojnë pesë propozimet më të mbështetura.
+1268|Shumat
+1269|Guvernatori dhe këshilli caktojnë sa merr secili nga të pestët.
+1270|Votimi i qytetarëve
+1271|Çdo qytetar voton për ndarjen. Vendos të paktën 51% e votave të peshuara.
+1272|Pagesa
+1273|Paratë shkojnë nga thesari te çdo person i përmendur, në librin kryesor publik.
+1274|Këshillin e emëron vetëm guvernatori.
+1275|Guvernatori e drejton tashmë këshillin.
+1276|Këshilli ka maksimumi katër këshilltarë.
+1277|Këshilltari duhet të jetë qytetar i këtij vendi me reputacion.
+1278|Këshilltari nuk mund të jetë i regjistruar nga rrjeti i vetë guvernatorit.
+1279|Këtë mund ta bëjë vetëm guvernatori ose këshilltari.
+1280|Propozimet për këtë raund janë mbyllur. Raundi tjetër hapet pas votimit.
+1281|Për të propozuar të duhet grada Banor (20 pikë reputacioni) dhe 14 ditë si qytetar.
+1282|Zgjidh për çfarë janë paratë.
+1283|Jepi propozimit një titull dhe shpjego me disa fjali çfarë paguajnë paratë dhe çfarë marrin qytetarët.
+1284|Ke tashmë një propozim në këtë raund.
+1285|Kjo faqe biznesi nuk ekziston.
+1286|Paratë duhet të shkojnë te një qytetar ose biznes i këtij vendi.
+1287|Guvernatori dhe këshilli nuk mund të marrin para nga një raund për të cilin vendosin.
+1288|Mbështetja për këtë propozim është mbyllur.
+1289|Nuk mund të mbështesësh një propozim që të paguan ty ose rrjetin tënd.
+1290|Vetëm autori mund ta tërheqë, dhe vetëm ndërsa propozimet janë të hapura.
+1291|Shumat caktohen vetëm në hapin 3 të raundit.
+1292|Shumat i cakton vetëm guvernatori.
+1293|Cakto një shumë për të paktën një propozim.
+1294|Ende nuk ka ndarje për të nënshkruar.
+1295|Ndarjen e nënshkruajnë vetëm anëtarët e këshillit.
+1296|Tani nuk ka ndarje për të votuar.
+1297|Guvernatori dhe këshilli caktojnë shumat; votimi u përket qytetarëve të tjerë.
+1298|Do të merrje para nga kjo ndarje, prandaj nuk voton për të.
+1299|Marrin pjesë vetëm qytetarët e këtij vendi.
+1300|Kjo llogari nuk merr pjesë.
+1301|Vota jote llogaritet nga dita jote e 14-të si qytetar.
+1302|Vota jote llogaritet kur ke reputacion: një porosi të përfunduar, një votë ose shërbim juror.
+1303|Propozimi u publikua. Qytetarët mund ta mbështesin deri në fund të ditëve të propozimeve.
+1304|Mbështetja u tërhoq.
+1305|Shumat u ruajtën dhe u nënshkruan. Shkojnë në votimin e qytetarëve kur t'i nënshkruajë shumica e këshillit.
+1306|Nënshkrove ndarjen.
+1307|Vota jote u regjistrua. Mund ta ndryshosh deri në mbylljen e votimit.
+1308|Këshilltari u emërua.
+1309|U hoq nga këshilli.
+1310|Qytetarët. Kushdo propozon një përdorim, pesë më të mbështeturit kalojnë, guvernatori dhe këshilli i tij caktojnë shumat dhe të gjithë qytetarët votojnë për ndarjen.
+1311|Propozo një përdorim (grant për biznes, punë publike, trajnim e të tjera), mbështet propozime, voto për ndarjen dhe kontrollo çdo pagesë.
+1312|Shtatë qëllime, nga grantet për biznese te komuniteti dhe kultura. Guvernatori dhe këshilli nuk mund të marrin para dhe votat peshohen me reputacion, kështu që llogaritë e rreme nuk llogariten.
+1313|Paratë publike të vendit: nga vijnë, si vendosin qytetarët t'i shpenzojnë dhe ku shkuan.
+1314|Çfarë të pret sot, paratë e tua dhe vendi yt.
+1315|Përshëndetje
+1316|Të pret
+1317|deri më
+1318|Paratë e tua
+1319|Ofertat e tua
+1320|Porosi të hapura
+1321|Asgjë nuk të pret. Ofro diçka ose shiko çfarë shesin fqinjët.
+1322|Porosi për t'u dorëzuar
+1323|Dorëzime për t'u konfirmuar
+1324|Çështje që presin vendimin tënd
+1325|Mesazhe të palexuara
+1326|Voto për ndarjen e thesarit
+1327|Mbështet një propozim për thesarin
+1328|Ende pa foto. Njoftimet me foto shiten më mirë.
+1329|Shitësi nuk ka shtuar foto.
+1330|Si funksionon shitja
+1331|Publikon
+1332|Oferta jote shfaqet në tregun që zgjedh, në vendin tënd dhe në faqen e biznesit tënd.
+1333|Blerësi paguan në llogari garancie
+1334|Paratë mbahen të sigurta derisa puna ose mallrat të dorëzohen. Ndërkohë askush nuk mund t'i shpenzojë.
+1335|Dorëzon
+1336|Shëno porosinë si të dorëzuar. Për punë të mëdha, ndaje çmimin në faza; çdo fazë paguhet kur mbaron.
+1337|Paguhesh
+1338|Kur blerësi konfirmon, ose automatikisht pas 7 ditësh pa ankesë.
+1339|Tarifat sipas tregut
+1340|Vendi yt merr gjithashtu një taksë të vogël mbi çdo shitje të përfunduar, të caktuar nga guvernatori i zgjedhur. Ajo shkon në thesar.
+1341|Faqja kryesore
+1342|Econarca është për pak kohë në mirëmbajtje. Mund të shikosh; ndryshimet janë pezulluar.
+1343|Qyteti
+1344|Sheshi
+1345|Dizajni i vjetër
+1346|Po dërgohet.
+1347|Qyteti
+1348|Prek një ndërtesë për të hyrë.
+1349|Në sheshin e qytetit
+1350|Vende në qytet
+1351|Zgjidh vendin tënd
+1352|Gjej një vend
+1353|Harta e botës. Tërhiq për të lëvizur, rrotullo ose shtrëngo për zmadhim, prek një vend.
+1354|Po ngarkohet harta
+1355|Zmadho
+1356|Zvogëlo
+1357|E gjithë bota
+1358|Të gjitha vendet si listë
+1359|Çfarë ka të re në punën tënde ose në qytetin tënd?
+1360|Foto
+1361|Posto si
+1362|për të postuar, pëlqyer dhe komentuar.
+1363|komente
+1364|Sheshi është i qetë. Posto i pari.
+1365|Postime më të vjetra
+1366|Nëpër qytet
+1367|Njoftoje edhe në sheshin e qytetit
+1368|Disa fjalë për sheshin (opsionale)
+1369|Bashkia
+1370|Zgjidh guvernatorin, shiko punën e këshillit dhe taksat që vendos.
+1371|Paratë e vendit: çfarë hyri dhe për çfarë vendosën qytetarët t'i shpenzojnë.
+1372|Pallati i drejtësisë
+1373|Tre qytetarë të zgjedhur me short zgjidhin mosmarrëveshjet mes blerësit dhe shitësit.
+1374|Pesë tezga: punë në internet, punë në adresën tënde, dyqane, të përdorura, ushqim vendor.
+1375|Shtëpia e esnafëve
+1376|Çdo biznes dhe çdo profesionist i vendit, sipas zanatit dhe qytetit.
+1377|Sheshi i qytetit
+1378|Çfarë postojnë sot qytetarët dhe bizneset. Thuaj diçka, pëlqe, komento.
+1379|Porositë e tua: dorëzo, konfirmo, liro një fazë, hap mosmarrëveshje.
+1380|Banka
+1381|Portofoli yt: bilanci, çdo pagesë, para prove falas në pilot.
+1382|Njoftime, punë dhe ngjarje, pranë fletores zyrtare.
+1383|Klubet
+1384|Grupe rreth një zanati, hobi ose vendi.
+1385|Porti
+1386|Tregtia me vendet e tjera dhe dogana që vendos secili.
+1387|Observatori
+1388|Shifrat e gjithë ekonomisë, të llogaritura nga libri kryesor.
+1389|Kjo llogari nuk mund të postojë.
+1390|Vend i lirë
+1391|Guvernatori emëron deri në katër këshilltarë nga qytetarët me reputacion të mirë. Bashkë caktojnë sa merr çdo përdorim i buxhetit; pastaj votojnë qytetarët.
+1392|Zgjedhjet për këshillin
+1393|Katër vende. Çdo qytetar ka një votë për këshillin; zgjidhen të katërt me më shumë vota.
+1394|Kandidohu për këshillin
+1395|Në emër të kujt do të flasësh në këshill?
+1396|Në çdo zgjedhje mund të kandidosh për një detyrë. Kandidimi për këshillin të heq nga lista e kandidatëve për guvernator.
+1397|Anëtar i këshillit
+1398|Qytetarët zgjedhin katër anëtarët e këshillit, me nga një votë secili, që këshilli të flasë për më shumë njerëz se vetëm shumica. Me guvernatorin caktojnë sa merr çdo përdorim i buxhetit; pastaj votojnë qytetarët.
+1399|Qytetarët zgjedhin çdo muaj guvernatorin dhe katër anëtarët e këshillit. Bashkë caktojnë shumat në hapin 3; asnjëri prej tyre nuk mund të marrë para nga raundi apo të votojë për të.
+1400|Jep dorëheqje
+1401|Ende nuk është zgjedhur këshilli. Zgjedhjet e ardhshme do t'i plotësojnë vendet.
+1402|Je kandidat për këshillin.
+1403|Dhe dorëheqje nga këshilli.
+1404|Anëtarët e këshillit i zgjedhin qytetarët. Dorëheqje mund të japë vetëm vetë anëtari.
+1405|Një vend tjetër
+1406|Po poston në sheshin e një vendi tjetër. Mund ta bësh tre herë në ditë.
+1407|Ji i sjellshëm dhe qëndro te tema. Fjalët e rënda, postimet e përsëritura dhe vërshimet e lidhjeve ndalen automatikisht.
+1408|ndryshuar
+1409|Opsione
+1410|Reagime
+1411|Ndaj
+1412|Lidhja u kopjua.
+1413|Je këtu
+1414|Foto e mëparshme
+1415|Foto tjetër
+1416|Ekran i plotë
+1417|muaj
+1418|Pilot: çmimet janë në USDC prove. Këtu nuk ndërrojnë duar para të vërteta; nëse takoheni personalisht, mund të bini dakord edhe për pagesë në monedhë vendore.
+1419|për
+1420|detaje
+1421|Ndaje në një nga grupet e tua
+1422|Grupi
+1423|Disa fjalë (opsionale)
+1424|Ndaje në grup
+1425|Më shumë nga ky shitës
+1426|Kopjo lidhjen
+1427|Ku bëhet puna ose ku mund të shihet sendi. Blerësit kërkojnë sipas qytetit.
+1428|Shkruaj sa të duhet. Një rresht bosh nis një paragraf të ri; një rresht që fillon me - bëhet pikë liste.
+1429|Foto (deri në 12)
+1430|Disa fjalë nuk u pranuan. Një version më i qetë është në fushë: kontrolloje dhe posto përsëri.
+1431|Shumë lidhje në një postim. Mbaj maksimumi tre.
+1432|Të lutem, mos shkruaj gjithçka me shkronja të mëdha.
+1433|Të lutem, mos përsërit shumë herë të njëjtin karakter ose fjalë.
+1434|E ke postuar tashmë këtë tekst. Ndryshoje ose posto diçka të re.
+1435|Mund të postosh në sheshin e një vendi tjetër tre herë në ditë.
+1436|Këtë postim mund ta ndryshojë vetëm autori.
+1437|E ke shkruar tashmë këtu këtë koment.
+1438|Shumë komente në kohë të shkurtër. Prit pak dhe provo përsëri.
+1439|Këtë koment mund ta ndryshojë vetëm autori.
+1440|E ke postuar tashmë këtë tekst në këtë grup.
+1441|Kjo ofertë është ndarë në këtë grup në shtatë ditët e fundit.
+1442|Shkruaj një shumë të vlefshme
+1443|Shuma duhet të jetë mes 0,01 dhe 1.000.000
+1444|Shkruaj një adresë email të vlefshme
+1445|Shkruaj një emër të shfaqur
+1446|Kjo porosi nuk është në mosmarrëveshje.
+1447|Shpërndarja e USDC prove është e mbyllur për momentin.
+1448|USDC prove janë marrë tashmë për këtë llogari
+1449|Një llogari administratori nuk mund të fshihet nga faqja.
+1450|Njoftimi nuk u gjet
+1451|Nuk mund të blesh njoftimin tënd
+1452|Kjo porosi nuk mund të shënohet si e dorëzuar
+1453|Kjo porosi nuk mund të konfirmohet
+1454|Kjo porosi nuk mund të rimbursohet
+1455|Mund të anulohet vetëm një porosi që nuk është dorëzuar ende.
+1456|Thuaj me një ose dy fjali çfarë shkoi keq.
+1457|Për këtë porosi nuk mund të hapet mosmarrëveshje.
+1458|Zgjidh një treg
+1459|Shkruaj një titull
+1460|Shkruaj qytetin, qytezën ose fshatin ku ofrohet kjo.
+1461|Disa fjalë në titull ose përshkrim nuk u pranuan. Të lutem, rishkruaji.
+1462|Kjo ofertë nuk është më e disponueshme.
+1463|Shkruaj numrin e qytetarit të personit që propozon.
+1464|Veprim i panjohur.
+1465|Zgjidh fillimisht skedarin e CV-së.
+1466|Në këtë CV nuk gjetëm asgjë të përdorshme. Plotëso fushat me dorë ose provo një PDF me tekst të vërtetë.
+1467|Fjalëkalim i gabuar. Asgjë nuk u ndryshua.
+1468|Shkruaj arsyen e këtij ndryshimi. Asgjë nuk u ndryshua.
+1469|Ky nuk duket si kod verifikimi nga Google.
+1470|Shtëpi dhe apartamente
+1471|Makina dhe automjete
+1472|Apartamente, shtëpi, troje dhe zyra për shitje ose me qira, nga pronarët dhe agjencitë.
+1473|Makina, motoçikleta, furgonë dhe pjesë, nga pronarët dhe tregtarët.
+1474|Softuer dhe aplikacione
+1475|Licenca softueri
+1476|Apartamente
+1477|Shtëpi
+1478|Troje
+1479|Zyra dhe dyqane
+1480|Dhoma
+1481|Shtëpi pushimi
+1482|Makina
+1483|Motoçikleta
+1484|Furgonë dhe kamionë
+1485|Makineri bujqësore
+1486|Pjesë dhe aksesorë
+1487|Varka
+1488|Shitje ose qira
+1489|Sipërfaqja (m²)
+1490|Kati
+1491|Viti i ndërtimit
+1492|Ngrohja
+1493|Marka
+1494|Modeli
+1495|Kilometrazhi
+1496|Karburanti
+1497|Kambio
+1498|Në shitje
+1499|Me qira, në muaj
+1500|Benzinë
+1501|Naftë
+1502|Hibrid
+1503|Elektrik
+1504|Gaz (LPG)
+1505|Manuale
+1506|Automatike
+1507|Pëlqej
+1508|E dua
+1509|Qesharake
+1510|Befasuese
+1511|E trishtë
+1512|Bravo
+1513|Qendra e zgjidhjes së mosmarrëveshjeve
+1514|Ku ndodhet çështja
+1515|Stafi
+1516|Hapi tjetër më
+1517|Nëse shitësi nuk përgjigjet deri atëherë, paratë i kthehen automatikisht blerësit.
+1518|Nëse askush nuk ankohet deri atëherë, vendimi hyn në fuqi.
+1519|Nëse vlerësuesit nuk mbarojnë deri atëherë, vendos stafi i Econarca.
+1520|Hap një çështje
+1521|Shkruaji fillimisht shitësit: shumica e problemeve mbarojnë aty. Hap një çështje kur biseda nuk ndihmoi. Paratë mbeten në llogari garancie derisa çështja të zgjidhet.
+1522|Çfarë lloj problemi?
+1523|Çfarë u ra dakord
+1524|Oferta, çmimi, data, çfarë përfshihej.
+1525|Çfarë u kërkua ose u ndryshua më vonë
+1526|Çfarë shkoi keq
+1527|Prova: foto të mallrave ose punës, pamje ekrani të mesazheve (deri në 8)
+1528|Hap çështjen
+1529|Oferta, siç ishte
+1530|Problemi
+1531|Dosja e çështjes
+1532|Stafi i Econarca
+1533|Prova
+1534|Ende asgjë në dosje.
+1535|Përgjigja jote
+1536|Shuma për t'u kthyer (vetëm për rimbursim të pjesshëm)
+1537|Shpjego
+1538|Prova (deri në 8 foto)
+1539|Dërgo përgjigjen
+1540|Oferta e shitësit
+1541|Kthe një pjesë të parave
+1542|Rregullo problemin deri në një datë
+1543|Kërko një vendim
+1544|E mundur pasi shitësi të përgjigjet, ose pas tri ditësh.
+1545|Apelo vendimin
+1546|Vetëm me fakte të reja. Stafi i Econarca shqyrton gjithë çështjen.
+1547|Apelo
+1548|Shto prova
+1549|Shto në dosje
+1550|Vendos sipas provave dhe asaj që u ra dakord. Emrat e blerësit dhe shitësit janë të fshehur nga ti.
+1551|Si vendosen çështjet dhe ligjet që të mbrojnë
+1552|Çështje të mbyllura
+1553|Zgjidhur mes palëve
+1554|Vlerësues të kualifikuar
+1555|Si zgjidhet një problem
+1556|Fillimisht bisedë
+1557|Shkruaji palës tjetër nga porosia. Shumica e problemeve mbarojnë aty.
+1558|Hap një çështje me prova
+1559|Thuaj çfarë u ra dakord, çfarë u kërkua më vonë dhe çfarë shkoi keq; shto foto. Paratë mbeten në llogari garancie.
+1560|Shitësi ka tri ditë
+1561|Rimbursim, rimbursim i pjesshëm, rregullim deri në një datë, ose qëndrimi i tij me prova. Mungesa e përgjigjes do të thotë rimbursim automatik.
+1562|Vendosin vlerësues të kualifikuar
+1563|Nëse ende nuk bini dakord, vendosin tre vlerësues me histori të gjatë dhe të pastër: rimbursim, pagesë te shitësi ose ndarje. Jo me short.
+1564|Apel te stafi
+1565|Brenda dy ditëve, me fakte të reja. Porositë me vlerë të lartë shkojnë gjithmonë te stafi i Econarca.
+1566|Çështjet e tua
+1567|Bëhu vlerësues
+1568|Vlerësuesit janë qytetarë me histori të gjatë dhe të pastër. Zgjidhen për çdo çështje sipas përvojës në të njëjtin treg dhe sa pak çështje kanë pasur së fundmi, kurrë me short dhe kurrë nëse kanë tregtuar me ndonjërën palë.
+1569|Qytetar të paktën 90 ditë
+1570|Të paktën 10 porosi të përfunduara
+1571|Asnjë çështje e humbur në vitin e fundit
+1572|Je në listën e vlerësuesve.
+1573|Dil nga lista
+1574|Udhëzuesi i vlerësuesit
+1575|Vendos vetëm sipas asaj që u ra dakord dhe provave në dosje.
+1576|Mungesa e provës së dorëzimit shkon kundër shitësit; mungesa e provës së defektit shkon kundër blerësit.
+1577|Zgjidh ndarjen kur të dyja palët kanë pjesërisht të drejtë.
+1578|Mos kontakto kurrë palët. Raporto çdo konflikt interesi dhe mos voto.
+1579|E lexova udhëzuesin dhe do ta ndjek.
+1580|Bashkohu me vlerësuesit
+1581|Ende nuk mund të shqyrtosh çështje: shiko çfarë mungon ende.
+1582|Econarca lidh blerësit dhe shitësit. Kontrata e çdo porosie është mes blerësit dhe shitësit; Econarca nuk është palë në të dhe nuk përgjigjet për mallrat apo punën. Econarca i mban paratë në llogari garancie dhe drejton një procedurë të drejtë e të dokumentuar për të vendosur kush i merr.
+1583|Hapat dhe afatet e tyre
+1584|Blerësi hap një çështje me prova. Oferta siç ishte kur u pagua porosia ruhet në dosje.
+1585|Shitësi ka 3 ditë për t'u përgjigjur. Pa përgjigje, blerësi rimbursohet automatikisht.
+1586|Nëse nuk ka marrëveshje, tre vlerësues të kualifikuar vendosin brenda 3 ditëve: rimbursim, pagesë te shitësi ose ndarje.
+1587|Vendimi hyn në fuqi pas 2 ditësh, përveç nëse një palë apelon me fakte të reja; atëherë vendos stafi i Econarca.
+1588|Porositë prej 500 USDC e lart dhe çështjet pa mjaftueshëm vlerësues të kualifikuar i vendos stafi i Econarca.
+1589|Kush mund të vlerësojë
+1590|Një qytetar të paktën 90 ditë, me të paktën 10 porosi të përfunduara dhe asnjë çështje të humbur në vitin e fundit, që ka lexuar udhëzuesin e vlerësuesit. Kurrë dikush që ka tregtuar me ndonjërën palë ose është regjistruar nga i njëjti rrjet. Vlerësuesit e shohin çështjen pa emrat e palëve.
+1591|Ligjet që zbatohen
+1592|Direktiva e BE-së për të drejtat e konsumatorit 2011/83/BE: kur blen në distancë nga një tregtar, zakonisht ke 14 ditë për t'u tërhequr.
+1593|Direktiva e BE-së për shitjen e mallrave (BE) 2019/771: mallrat e blera nga një tregtar duhet të jenë në përputhje me kontratën, me garanci ligjore të paktën dy vjet.
+1594|Akti i BE-së për shërbimet dixhitale (BE) 2022/2065: tregjet në internet duhet të identifikojnë tregtarët (neni 30) dhe të ofrojnë sistem ankesash (neni 20) dhe qasje në zgjidhje të certifikuar jashtëgjyqësore të mosmarrëveshjeve për vendimet e platformës (neni 21).
+1595|Shitjet mes dy personave privatë zakonisht nuk mbulohen nga ligji i konsumatorit; vendosin marrëveshja mes tyre dhe provat.
+1596|Zbatohet edhe ligji kombëtar i konsumatorit: në Rumani autoriteti i konsumatorit ANPC dhe Kodi Civil; në çdo vend autoriteti i tij i konsumatorit dhe gjykatat.
+1597|Platforma e BE-së për zgjidhjen online të mosmarrëveshjeve u mbyll më 20 korrik 2025. Në një mosmarrëveshje konsumatori me një tregtar mund t'i drejtohesh ende një organi të miratuar për zgjidhje alternative të mosmarrëveshjeve në vendin tënd, ose Qendrës Evropiane të Konsumatorit kur shitësi është në një vend tjetër të BE-së.
+1598|Një vendim në Econarca nuk të heq të drejtën t'i drejtohesh gjykatës ose autoritetit të konsumatorit.
+1599|Gjatë pilotit të gjitha paratë janë USDC prove. Këto rregulla do t'i shqyrtojë një avokat para se të aktivizohen paratë e vërteta.
+1600|Hap dosjen e çështjes
+1601|Shkruaji shitësit
+1602|Diçka nuk shkon: hap një çështje
+1603|Çfarë është Econarca?
+1604|Econarca është një treg dhe një komb qytetarësh: njerëzit në {country} ofrojnë shërbime, punë në adresë, mallra, shtëpi dhe makina dhe drejtojnë thesarin, bashkinë dhe qendrën e tyre të zgjidhjes së mosmarrëveshjeve.
+1605|Si të gjej punë ose klientë në {country}?
+1606|Bëhu qytetar, zgjidh zanatin dhe qytetin dhe publiko atë që ofron. Blerësit kërkojnë sipas tregut, zanatit dhe qytetit; faqja e biznesit dhe CV-ja jote i ndihmojnë të të zgjedhin ty.
+1607|Si mbrohen paratë e mia?
+1608|Blerësi paguan në llogari garancie. Paratë arrijnë te shitësi kur blerësi konfirmon, pas afatit të lirimit ose pas një vendimi të qendrës së zgjidhjes së mosmarrëveshjeve.
+1609|Sa kushton?
+1610|Publikimi është falas. Një komision i vogël merret vetëm nga shitjet e përfunduara dhe taksa e vendit, e caktuar nga guvernatori i zgjedhur, shkon në thesarin e tij. Të gjitha normat janë publike në faqen e transparencës.
+1611|A janë para të vërteta?
+1612|Jo ende: piloti punon me USDC prove. USDC i vërtetë do të aktivizohet kur Econarca të ketë mjaftueshëm qytetarë që të ketë kuptim. Nëse takoheni personalisht, mund të bini dakord edhe për pagesë në monedhë vendore jashtë platformës.
+1613|Kush e drejton {country} në Econarca?
+1614|Qytetarët e tij: çdo muaj zgjedhin një guvernator dhe katër anëtarë këshilli dhe votojnë si të shpenzohet thesari.
+1615|Pyetje për Econarca në {country}
+1616|USDC të vërteta: jo ende
+1617|Sot çdo bilanc në Econarca është në USDC prove: nuk ka vlerë dhe nuk mund të tërhiqet. Megjithatë me të mund të publikosh, blesh, shesësh dhe të përdorësh çdo shërbim. Nëse takon personalisht një blerës ose shitës, mund të bini dakord për pagesë në monedhë vendore jashtë platformës; Econarca nuk i trajton ato para.
+1618|USDC i vërtetë do të aktivizohet kur Econarca të ketë mjaftueshëm qytetarë që të ketë kuptim. Atëherë do të mund të marrësh pagesa në portofolat e tu. Që tani mund të ruash këtu adresat e tua USDC, edhe disa, dhe t'i heqësh kurdo. Econarca nuk kërkon kurrë çelësat e tu privatë ose fjalët e rikuperimit.
+1619|Shto një adresë USDC
+1620|Rrjeti
+1621|Adresa
+1622|Emri (opsional)
+1623|Për shembull: portofoli në telefon
+1624|Ruaj adresën
+1625|Të dhëna ligjore
+1626|Shoqëritë dhe tregtarët individualë të regjistruar mund të shfaqin të dhënat e tyre zyrtare. Ato kontrollohen menjëherë në regjistrin publik: ANAF në Rumani, VIES për numrat e TVSH-së në BE.
+1627|Konfirmuar nga
+1628|më
+1629|Emri ligjor
+1630|Numri i identifikimit (CUI, numri i regjistrimit)
+1631|Numri i TVSH-së
+1632|Ruaj dhe kontrollo
+1633|Shoqëri e verifikuar
+1634|NIPT
+1635|TVSH
+1636|i pakontrolluar
+1637|Hapi çështjen
+1638|Shtoi prova
+1639|Ktheu paratë
+1640|Ofroi rimbursim të pjesshëm
+1641|Ofroi rregullim
+1642|U përgjigj dhe nuk ra dakord
+1643|Pranoi ofertën
+1644|Refuzoi ofertën
+1645|Kërkoi një vendim
+1646|Vlerësuesit u zgjodhën
+1647|Iu dërgua stafit të Econarca
+1648|Vlerësuesit vendosën
+1649|Apeloi
+1650|Stafi vendosi
+1651|Vendim automatik
+1652|Çështja u mbyll
+1653|Çështja u hap
+1654|Blerësi dhe shitësi bisedojnë
+1655|Vlerësuesit vendosin
+1656|Koha për apel
+1657|Mbyllur
+1658|Kthe të gjitha paratë
+1659|Nuk jam dakord: ky është qëndrimi im
+1660|Vendos stafi i Econarca
+1661|Kjo çështje është mbyllur tashmë.
+1662|Vetëm blerësi dhe shitësi mund të shtojnë në dosje.
+1663|Vetëm shitësi mund t'i përgjigjet kësaj çështjeje.
+1664|Çështja është tashmë te vlerësuesit.
+1665|Ofro një pjesë të çmimit: më shumë se asgjë dhe më pak se i gjithi.
+1666|Thuaj çfarë do të rregullosh dhe deri kur.
+1667|Shpjego qëndrimin tënd me një ose dy fjali.
+1668|Vetëm blerësi mund t'i përgjigjet ofertës së shitësit.
+1669|Nuk ka ofertë që pret përgjigje.
+1670|Lexo fillimisht udhëzuesin e vlerësuesit dhe shëno kutinë.
+1671|Vetëm blerësi dhe shitësi mund të kërkojnë një vendim.
+1672|Shitësi ka tri ditë për t'u përgjigjur para se të mund të kërkohet një vendim.
+1673|Zgjidh një nga vendimet.
+1674|Jep arsyen tënde me një ose dy fjali.
+1675|Kjo çështje nuk pret vlerësues.
+1676|Nuk je vlerësues në këtë çështje, ose ke votuar tashmë.
+1677|Vetëm blerësi dhe shitësi mund të apelojnë.
+1678|Nuk ka vendim për t'u apeluar.
+1679|Apeli kërkon fakte të reja: shpjegoji me disa fjali.
+1680|Nuk ka shoqëri me këtë CUI në regjistrin ANAF.
+1681|Tatimpagues joaktiv në regjistrin ANAF.
+1682|Regjistri i TVSH-së i këtij vendi nuk përgjigjet tani. Provo më vonë.
+1683|Regjistri nuk u arrit. Provo më vonë.
+1684|Për këtë vend nuk është lidhur ende asnjë regjistër publik falas. Numrat shfaqen siç i ke shkruar.
+1685|Krijo fillimisht faqen e biznesit tënd.
+1686|Shkruaj numrin e identifikimit ose numrin e TVSH-së.
+1687|Zgjidh rrjetin e adresës.
+1688|Kjo nuk duket si adresë në atë rrjet. Kopjoje sërish nga aplikacioni i portofolit.
+1689|Maksimumi dhjetë adresa. Hiq fillimisht një.
+1690|Kjo adresë është tashmë në listën tënde.
+1691|Kjo adresë nuk është në listën tënde.
+1692|U postua në sheshin e qytetit.
+1693|U nda në grup.
+1694|Nuk u dorëzua
+1695|Jo siç u përshkrua
+1696|Puna nuk u përfundua
+1697|Cilësi e dobët
+1698|Diçka tjetër
+1699|Ndaji paratë përgjysmë
+1700|Çfarë ofronte shitësi, siç ishte kur u hap çështja (njoftimi mund të ndryshojë më vonë).
+1701|Shtatë tregje: punë në internet, punë në adresën tënde, dyqane, të përdorura, ushqim vendor, shtëpi dhe makina.
+1702|Vlerësues
+1703|Mosmarrëveshjet mes blerësit dhe shitësit zgjidhen fillimisht me bisedë, pastaj nga tre vlerësues të kualifikuar me histori të gjatë dhe të pastër. Kurrë me short.
+1704|Nëse diçka nuk shkon, hap një çështje. Shitësi mund të të rimbursojë, ose vendosin tre vlerësues të kualifikuar.
+1705|Tre vlerësues të kualifikuar me histori të gjatë dhe të pastër për çdo çështje. Jo me short, jo operatori, jo guvernatori.
+1706|Pagesa e kontestuar mbetet në llogari garancie derisa çështja të vendoset. Vlerësuesit ende nuk paguhen.
+1707|Vlerësues të kualifikuar zgjidhin mosmarrëveshjet mes blerësit dhe shitësit sipas provave.
+1708|Harruat fjalëkalimin?
+1709|Kontrolloni emailin tuaj.
+1710|Nëse një llogari përdor këtë adresë, kemi dërguar një lidhje për të zgjedhur një fjalëkalim të ri. Vlen për një orë.
+1711|Nëse nuk arrin brenda pak minutash, kontrolloni dosjen e spamit.
+1712|Shkruani emailin e llogarisë suaj. Do t'ju dërgojmë një lidhje për të zgjedhur një fjalëkalim të ri.
+1713|Dërgo lidhjen
+1714|Zgjidhni një fjalëkalim të ri
+1715|Kjo lidhje ka skaduar ose është përdorur tashmë. Kërkoni një të re.
+1716|Dërgo një lidhje të re
+1717|Pajisjet e tjera të hyra në këtë llogari do të dalin.
+1718|Ruaj fjalëkalimin e ri
+1719|Kodi i autentikuesit
+1720|Kodi 6-shifror nga aplikacioni juaj i autentikimit (authenticator)
+1721|Pesë kode të gabuara e bllokojnë këtë hap për 15 minuta. Humbët telefonin? Na shkruani te support@econarca.com.
+1722|Kontakt dhe raporte gabimesh
+1723|Faleminderit. Mesazhi juaj u mor.
+1724|Numri
+1725|Lexojmë çdo raport. Nëse na duhen më shumë detaje, do t'ju përgjigjemi në email; kontrolloni edhe dosjen e spamit.
+1726|Keni gjetur diçka që nuk funksionon, ose duket gabim? Na tregoni çfarë bëtë dhe çfarë ndodhi. Pamjet e ekranit ndihmojnë shumë.
+1727|Për çfarë bëhet fjalë?
+1728|Diçka nuk funksionon (gabim)
+1729|Një pyetje
+1730|Një ide
+1731|Emaili juaj
+1732|Faqja ku ndodhi (opsionale)
+1733|Çfarë ndodhi?
+1734|Pamje ekrani ose foto (deri në 4)
+1735|Vetëm ekipi ynë mund t'i shohë. Fshihni fjalëkalimet dhe të dhënat private përpara se t'i dërgoni.
+1736|konfirmuar
+1737|Konfirmoni emailin tuaj: kemi dërguar një lidhje te
+1738|Nëse nuk ka arritur, kontrolloni dosjen e spamit.
+1739|Dërgoje përsëri
+1740|Kodi i autentikuesit (opsional)
+1741|Aktiv
+1742|Hyrja kërkon një kod 6-shifror nga aplikacioni juaj i autentikimit pas fjalëkalimit.
+1743|Çaktivizo autentikuesin
+1744|Kodi aktual 6-shifror
+1745|Çaktivizo
+1746|Një hap i dytë e mban llogarinë tuaj të sigurt edhe nëse dikush e mëson fjalëkalimin tuaj. Shtoni këtë çelës në një aplikacion autentikimi (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), pastaj konfirmoni me një kod.
+1747|Çelësi
+1748|Hap në një aplikacion autentikimi në këtë telefon
+1749|Kodi 6-shifror që shfaq aplikacioni
+1750|Mbajeni një kopje të çelësit diku të sigurt. Nëse humbni telefonin, na shkruani te support@econarca.com dhe do ta rivendosim pasi të verifikojmë që jeni ju.
+1751|Aktivizo
+1752|Raporto një gabim
+1753|Kemi dërguar tashmë tre emaile këtë orë. Prisni pak dhe kontrolloni dosjen e spamit.
+1754|Së pari konfirmoni emailin tuaj. Ju dërguam një lidhje; nëse nuk ka arritur, kontrolloni dosjen e spamit ose dërgojeni përsëri nga profili juaj.
+1755|Shumë përpjekje. Prisni një orë dhe provoni përsëri.
+1756|Autentikuesi është aktiv tashmë.
+1757|Autentikuesi është çaktivizuar tashmë.
+1758|Përshkruani me pak fjalë çfarë ndodhi.
+1759|Keni dërguar shumë raporte sot. Faleminderit; do t'i lexojmë përpara se të vijnë të tjera.
+1760|Hyni përsëri: hapi i kodit skadoi pas 10 minutash.
+1761|Emaili juaj u konfirmua. Faleminderit.
+1762|E dërguam emailin përsëri. Nëse nuk arrin brenda pak minutash, kontrolloni dosjen e spamit.
+1763|Fjalëkalimi juaj i ri u ruajt. Hyni me të.
+1764|Autentikuesi është aktiv. Hyrja do të kërkojë një kod nga tani e tutje.
+1765|Autentikuesi është çaktivizuar.
+1766|Na shkruani te Econarca, ose raportoni një gabim me pamje ekrani.
+1767|Ju dërguam një email për të konfirmuar adresën tuaj. Nëse nuk arrin brenda pak minutash, kontrolloni dosjen e spamit.
+1768|Konfirmoni emailin tuaj për Econarca
+1769|Rivendosni fjalëkalimin tuaj të Econarca
+1770|Na shkruani, ose raportoni një gabim me pamje ekrani që ta rregullojmë.
+1771|Përshëndetje {name},
+1772|Konfirmoni adresën tuaj të emailit për Econarca duke hapur këtë lidhje:
+1773|Lidhja vlen për 48 orë. Nëse nuk keni krijuar llogari, injoroni këtë email.
+1774|Dikush ka kërkuar të rivendosë fjalëkalimin e llogarisë suaj në Econarca. Për të zgjedhur një fjalëkalim të ri, hapni këtë lidhje:
+1775|Lidhja vlen për një orë dhe mund të përdoret vetëm një herë. Nëse nuk ishit ju, injoroni këtë email; fjalëkalimi juaj mbetet i njëjtë.
+1776|{country}: shërbime, punë në vend, mallra dyqanesh, sende të përdorura dhe ushqim vendor që ofrojnë qytetarët në Econarca.
+1777|{country}: një qytet që e ndërton duke punuar, në Econarca.
+1778|{country}: çfarë postojnë qytetarët dhe bizneset në Econarca.
+1779|{country}: shërbime, punë dhe mallra në Econarca.
+1780|{city}, {country}: qytetarë, biznese dhe shpallje në Econarca.
+1781|{country}: paratë publike në Econarca. Nga vijnë, si vendosin qytetarët t'i shpenzojnë dhe ku shkuan.
+1782|Si i zgjidh Econarca problemet mes blerësve dhe shitësve, dhe ligjet që mbrojnë të dyja palët.
+1784|treg online, shërbime, punë freelance, punë lokale, blej dhe shit, sende të përdorura, ushqim vendor, dyqane, lojë ekonomike, qytetarë, zgjedhje
+1785|{country}: shërbime, punë dhe mallra
+1786|Faqja e biznesit tënd është gati. Shto çfarë ofron: çdo shpallje shfaqet këtu dhe mund të gjendet në Google.
+1787|Faqja e biznesit tënd tani është shoqëri. Fto njerëzit me të cilët punon.
+1788|Shoqëria u mbyll. Faqja e biznesit tënd mbetet.
+1789|Shfaqe edhe në treg, jo vetëm në faqen e biznesit tim
+1790|Në çdo rast është në faqen e biznesit tënd dhe mund të gjendet në Google.
+1791|Është publikuar në faqen e biznesit tënd
+1792|Ekipi
+1793|Ende nuk ofrohet asgjë. Shto produktin ose shërbimin tënd të parë: shfaqet këtu dhe mund të gjendet në Google.
+1794|Punon me të tjerë nën një emër? Bëje këtë faqe shoqëri dhe fto ata. Secili paguhet prapë për shpalljet e veta.
+1795|Bëje shoqëri
+1796|Shoqëria është faqja e biznesit tënd me një ekip. Nuk të nevojitet për të shitur: faqja e biznesit të mjafton. Bëje shoqëri kur punon me të tjerë nën një emër.
+1797|Faqja e biznesit të saj krijohet bashkë me të.
+1798|Faqja jote për atë që shet ose ofron, e gjendshme në Google. Shto një ekip që ta bësh shoqëri.
+1799|vetëm në faqen e biznesit tënd
+1800|Blloko
+1801|Zhblloko
+1802|Qytetarë të bllokuar
+1803|Mesazhi u fshi
+1804|E ke bllokuar këtë qytetar. Nuk mund të të shkruajë.
+1805|Nuk ka asnjë të bllokuar.
+1806|U bllokua. Nuk mund të të shkruajë më.
+1807|U zhbllokua.
+1808|Vetëm dërguesi mund ta ndryshojë mesazhin.
+1809|Ky mesazh u fshi.
+1810|{name} u zgjodh guvernator.
+1811|Zgjedhjet u mbyllën pa vota. Detyra mbetet siç ishte.
+1812|Asnjë kandidat për këshillin nuk mori vota. Këshilli mbetet siç ishte.
+1813|Të zgjedhur në këshill: {names}.
+1814|{name} kandidon për guvernator.
+1815|{name} kandidon për këshillin.
+1816|{name} pranoi një propozim dhe kandidon për guvernator.
+1817|Taksa doganore u vendos {duty}% për mallrat e blera nga vende të tjera. Vetëm porositë e reja.
+1818|Taksat u vendosën {services}% për shërbimet dhe {goods}% për mallrat. Vetëm porositë e reja.
+1819|Operatori i vendosi taksat {services}% për shërbimet dhe {goods}% për mallrat. Vetëm porositë e reja.
+1820|{name} u zgjodh kryetar i {city}.
+1821|{name} kandidon për kryetar të {city}.
+1822|Çështja {case} u mbyll: paratë iu kthyen blerësit.
+1823|Çështja {case} u mbyll: shitësi u pagua.
+1824|Çështja {case} u mbyll: paratë u ndanë mes blerësit dhe shitësit.
+1825|{name} u zgjodh guvernator (qeveri demonstruese).
+1826|{name} u largua nga këshilli.
+1827|Propozim i ri në raundin e buxhetit {round}: "{title}", {amount} USDC për {name}.
+1828|Raundi i buxhetit {round}: ndarja e {amount} USDC u vendos automatikisht sipas mbështetjes. Qytetarët votojnë për {days} ditë.
+1829|Raundi i buxhetit {round}: ndarjen e {amount} USDC e vendosën guvernatori dhe këshilli. Qytetarët votojnë për {days} ditë.
+1830|Raundi i buxhetit {round} u mbyll pa vendim: asnjë propozim nuk pati mbështetje. U hap një raund i ri.
+1831|Raundi i buxhetit {round}: {count} propozime vazhdojnë. Guvernatori dhe këshilli vendosin shumat brenda {amount} USDC.
+1832|Raundi i buxhetit {round} skadoi: votuan më pak se {min} qytetarë. Paratë mbeten në thesar.
+1833|Raundi i buxhetit {round} u refuzua: {pct}% po. Paratë mbeten në thesar.
+1834|Raundi i buxhetit {round} u miratua me {pct}% po: {amount} USDC u paguan nga thesari.
+1835|E gjithë ekonomia
+1836|Çmimet në kohë
+1837|Indeksi i çmimeve: çmimi mesatar i çdo tregu krahasuar me javën e tij të parë të tregtisë (= 100), 12 javët e fundit.
+1838|Ende nuk ka mjaft tregti për të treguar çmimet në kohë.
+1839|Kjo faqe nuk ekziston
+1840|Adresa mund të jetë shkruar gabim, ose faqja është hequr nga pronari.
+1841|Diçka shkoi keq nga ana jonë
+1842|Asgjë nuk humbi dhe asnjë para nuk lëvizi. Kthehuni dhe provoni edhe një herë; nëse po dërgonit një foto, provoni një më të vogël.
+1843|Skedari është shumë i madh
+1844|Fotot mund të jenë deri në 20 MB. Zgjidhni një më të vogël dhe provoni përsëri.
+1845|Formulari ka skaduar
+1846|Kthehuni, ringarkoni faqen dhe dërgojeni përsëri. Asgjë nuk ndryshoi.
+1847|Kjo nuk mund të bëhet
+1848|Kthehuni dhe provoni përsëri.
+1849|Kthehu
+1850|Nëse vazhdon, shkruani te {email} dhe tregoni çfarë po bënit. Kodi {code}.
+1851|Shqyrtuesi u zëvendësua
+1852|Fitimi llogaritet vend për vend: ajo që fitohet në vendin tuaj ndahet vetëm mes qytetarëve të tij, dhe për ju llogariten vetëm qytetarët që keni ftuar në vendin tuaj.
+1853|ju propozoi për këshillin.
+1854|Numri i qytetarit ose emri i plotë
+1855|Asnjë qytetar i këtij vendi nuk e ka këtë emër ose numër.
+1985|Shumë kërkesa
+1986|Prisni një minutë dhe provoni përsëri.
+1856|Libri i bardhë
+1857|Pyetje dhe përgjigje
+1858|Si të përdorni Econarca
+1859|Komisioni i platformës sipas tregut
+1860|Përditësuar së fundi
+1861|Pyetje që njerëzit bëjnë për Econarca: siguria, tarifat, bonusi mujor, zgjedhjet, mosmarrëveshjet, enkriptimi dhe USDC i vërtetë.
+1862|Hap pas hapi: bëhuni qytetar, shisni, blini të sigurt, hapni një faqe biznesi, zgjidhni një problem, votoni, përdorni thesarin, ftoni njerëz dhe mbroni llogarinë tuaj.
+1863|Çfarë është Econarca, cilat probleme zgjidh, si funksionojnë ekonomia, ndarja e fitimit dhe qeverisja e saj, siguria dhe plani për USDC të vërtetë.
+1864|Çfarë është Econarca
+1865|Econarca është një treg dhe një komb qytetarësh në çdo vend të botës.
+1866|Njerëzit ofrojnë shërbime, punë në adresë, mallra dyqani, sende të përdorura, ushqim vendor, shtëpi dhe automjete, dhe blerësit paguajnë përmes një llogarie garancie.
+1867|Çdo vend në Econarca drejtohet nga qytetarët e vet: çdo muaj zgjedhin një guvernator dhe një këshill, votojnë si shpenzohet thesari i tyre dhe zgjidhin mosmarrëveshjet përmes vlerësuesve të kualifikuar.
+1868|Është ndërtuar dhe drejtohet nga Qubitpage. Gjatë pilotit çdo bilanc është USDC prove: asgjë ende nuk kushton dhe nuk sjell para të vërteta.
+1869|Problemet që njerëzit përballojnë sot
+1870|Është e vështirë të gjesh punë të ndershme dhe klientë të ndershëm. Zejtarët vendorë, fermerët dhe dyqanet e vogla varen nga platforma të mëdha që marrin tarifa të larta, fshehin rregullat dhe mund të mbyllin një llogari pa shpjegim.
+1871|Blerësit dhe shitësit që nuk njihen nuk kanë mënyrë të sigurt për të paguar: njëra palë gjithmonë merr rrezikun të dërgojë e para paratë ose mallin.
+1872|Pagesat ndërkufitare janë të ngadalta dhe të shtrenjta, dhe shumë njerëz nuk kanë llogari bankare ose kartë që funksionon jashtë vendit.
+1873|Vlerësimet e rreme, llogaritë e rreme dhe mosmarrëveshjet e paqarta e bëjnë tregtinë në internet të duket e pasigurt.
+1874|Qytetarët rrallë shohin si mblidhen dhe shpenzohen paratë publike, dhe kanë pak fjalë në këtë.
+1875|Çfarë zgjidh Econarca
+1876|Garanci për çdo porosi: paratë e blerësit presin në një llogari neutrale dhe arrijnë te shitësi vetëm kur blerësi konfirmon, kur kalon koha e lirimit ose pas një vendimi për mosmarrëveshje.
+1877|Tarifa të ulëta dhe publike: një komision i vogël merret vetëm nga shitjet e përfunduara, dhe norma e çdo tregu shfaqet para se të blini ose shisni.
+1878|Një monedhë për të gjithë: çmime dhe pagesa në USDC, një dollar dixhital, që një ndërtues në Rumani dhe një klient në Brazil të tregtojnë pa zyra këmbimi.
+1879|Mosmarrëveshje të drejta: fillimisht flasin dy palët; pastaj vendosin vlerësues me histori të gjatë dhe të pastër; rastet me vlerë të lartë dhe ankesat shkojnë te stafi. Kurrë me short.
+1880|Para publike transparente: taksa e vogël e shitjeve e çdo vendi shkon në thesarin e tij, dhe qytetarët vendosin si shpenzohet në raunde publike buxheti që çdokush mund t'i ndjekë në librin e llogarive.
+1881|Një pjesë e fitimit për njerëzit që e ndërtojnë: 49% e fitimit të platformës ndahet çdo muaj me qytetarët që sjellin tregti të vërtetë, vend pas vendi.
+1882|Si funksionon ekonomia
+1883|Çdo pagesë shkruhet dy herë në një libër me hyrje të dyfishtë, kështu që totali i të gjitha llogarive gjithmonë përputhet. Çdokush mund ta kontrollojë në faqen Transparenca.
+1884|Kur një porosi përfundon, shitësi merr çmimin minus komisionin e platformës dhe taksën e vendit.
+1885|Komisioni i platformës paguan serverët, zhvillimin dhe mbështetjen. Ajo që mbetet pas kostove është fitimi.
+1886|Llogaritë mbahen vend pas vendi. 49% e fitimit të çdo vendi ndahet vetëm ndërmjet qytetarëve të atij vendi; operatori mban 51%.
+1887|Pjesa juaj varet nga komisionet e qytetarëve që keni sjellë në vendin tuaj (24 muajt e tyre të parë) plus 70% të komisioneve nga shitjet tuaja, shumëzuar me besnikërinë, e cila rritet nga 1,0 në 2,0 gjatë 24 muajve.
+1888|Askush nuk merr më shumë se 5% të fondit të një vendi kur ka shumë kontribues; ajo që nuk mund ta marrë një qytetar në kufi shkon te të tjerët. Vetëm regjistrimet nuk sjellin asgjë.
+1889|Si qeveriset një vend vetë
+1890|Çdo muaj qytetarët zgjedhin një guvernator dhe një këshill prej katër vetash. Çdokush mund të kandidojë dhe çdokush mund të propozojë një qytetar tjetër, i cili shfaqet në listë vetëm pasi pranon.
+1891|Votat numërohen një për person: llogaritë e regjistruara nga i njëjti rrjet numërohen bashkë një herë.
+1892|Guvernatori vendos taksat e vendit brenda kufijve të caktuar: shërbime 1 deri 5%, mallra 0,5 deri 2%, doganë importi 0 deri 5%. Ndryshimet vlejnë vetëm për porosi të reja dhe publikohen në fletoren zyrtare.
+1893|Thesari shpenzohet në raunde buxheti: qytetarët propozojnë përdorime, pesë me më shumë mbështetje kalojnë, guvernatori dhe këshilli vendosin shumat, dhe të gjithë qytetarët votojnë për ndarjen e plotë.
+1894|Votat për thesarin peshohen sipas reputacionit, nga 1,0 në 3,0, kështu që llogaritë e rreme nuk kanë vlerë dhe askush nuk mund të votojë për përfitimin e vet.
+1895|Siguria dhe teknologjia
+1896|Econarca punon në serverët e saj të dedikuar, me Python (FastAPI) dhe një bazë të dhënash PostgreSQL pas serverit të uebit Caddy.
+1897|Të gjitha lidhjet përdorin TLS 1.3 me shkëmbim hibrid çelësash post-kuantik (X25519 me ML-KEM-768), kështu që trafiku i regjistruar mbetet i mbrojtur edhe ndaj kompjuterëve kuantikë të ardhshëm.
+1898|Te serverët arrihet vetëm me çelësa Ed25519 përmes SSH që ofron fillimisht shkëmbim çelësash post-kuantik; fjalëkalimet nuk mund të përdoren për t'u futur në to.
+1899|Fjalëkalimet ruhen me scrypt me kosto të lartë dhe kurrë në formë të lexueshme. Hyrja bllokohet pas përpjekjeve të gabuara të përsëritura, dhe mund të aktivizohet një hap i dytë me aplikacion vërtetimi; administratorët e përdorin.
+1900|Çdo formular mbrohet nga falsifikimi, fotot e ngarkuara rikodohen, dhe koka të rrepta sigurie e pengojnë faqen të futet në kornizë ose të ngarkojë skripte të huaja.
+1901|Normat publike të tarifave, kontrolli i librit të llogarive dhe statistikat janë të hapura për të gjithë.
+1902|USDC i vërtetë: plani
+1903|USDC i vërtetë do të aktivizohet kur Econarca të ketë mjaftueshëm qytetarë që të ketë kuptim. Deri atëherë gjithçka është para prove.
+1904|Atëherë çdo qytetar do të ketë një portofol personal në Econarca. E mbushni duke dërguar USDC nga portofoli juaj ose nga një bursë, në një nga rrjetet e mbështetura.
+1905|E shpenzoni në Econarca si sot: çmimi shkon në garanci dhe arrin te shitësi kur porosia përfundon.
+1906|Mund të tërhiqni në çdo kohë në adresat USDC që keni ruajtur në portofol. Prej andej mund t'i mbani, t'ia dërgoni kujtdo ose t'i këmbeni me para vendore në një bursë ose me një kartë që pranon USDC, aty ku lejohet.
+1907|Garancitë e mëdha do të mbahen në llogari dy-nga-tre në blockchain, kontrollet e identitetit do të ndjekin ligjin e çdo vendi, dhe Econarca nuk do t'ju kërkojë kurrë çelësat privatë ose fjalët e rikuperimit.
+1908|A është Econarca e sigurt?
+1909|Pagesat presin në garanci derisa porosia të përfundojë, çdo bilanc kontrollohet nga një libër me hyrje të dyfishtë, lidhjet përdorin enkriptim post-kuantik, dhe mosmarrëveshjet vendosen nga vlerësues të kualifikuar ose stafi. Gjatë pilotit përdoret vetëm USDC prove, kështu që asnjë para e vërtetë nuk është në rrezik.
+1910|A është Econarca falas?
+1911|Anëtarësimi, publikimi dhe shfletimi janë falas. Një komision i vogël merret vetëm nga shitjet e përfunduara; norma e çdo tregu është publike.
+1912|Çfarë është USDC?
+1913|USDC është një dollar dixhital: një USDC duhet të vlejë një dollar amerikan. Econarca e përdor që njerëzit në vende të ndryshme të tregtojnë në një monedhë. Në pilot të gjithë USDC janë para prove.
+1914|Si fitoj para në Econarca?
+1915|Shisni shërbime, punë, mallra ose sende që nuk ju duhen më; punoni për një kompani në Econarca; fitoni grante nga thesari; dhe merrni bonusin mujor të kontributit kur sillni tregti të vërtetë në vendin tuaj.
+1916|Si funksionon bonusi mujor?
+1917|Çdo muaj 49% e fitimit të platformës në vendin tuaj ndahet ndërmjet qytetarëve sipas kontributit: komisionet nga shitjet tuaja numërohen me 70%, dhe komisionet e qytetarëve që keni sjellë në vendin tuaj numërohen plotësisht gjatë 24 muajve të tyre të parë. Besnikëria e rrit pjesën tuaj deri në dyfish brenda dy vjetëve.
+1918|Pse fitimi ndahet vend pas vendi?
+1919|Që ajo që fitohet në një vend të mbetet te njerëzit që e krijuan. Një vend me shumë anëtarë nuk mund të marrë pjesën e një vendi më të vogël.
+1920|Çfarë tarifash do të paguaj?
+1921|Blerësi paguan çmimin e shpallur. Shitësi e merr minus komisionin e platformës për atë treg dhe taksën e vendit. Të dyja shumat shfaqen në çdo njoftim para blerjes.
+1922|Si mbrohen paratë e mia kur blej?
+1923|Pagesa juaj pret në garanci. Shitësi e merr kur konfirmoni dorëzimin, kur kalon koha e lirimit pa ankesë ose pas një vendimi për mosmarrëveshje.
+1924|Çfarë ndodh nëse diçka shkon keq me një porosi?
+1925|Hapni një rast nga porosia juaj. Shitësi ka tri ditë për t'u përgjigjur; nëse nuk bini dakord, vendosin tre vlerësues të kualifikuar; mund të ankoheni te stafi me fakte të reja.
+1926|Kush e drejton vendin tim në Econarca?
+1927|Qytetarët e tij. Çdo muaj ata zgjedhin një guvernator dhe një këshill prej katër vetash, që vendosin taksat brenda kufijve të caktuar dhe vendosin shumat e thesarit, për të cilat pastaj votojnë të gjithë qytetarët.
+1928|A mund të propozoj dikë tjetër për guvernator ose për këshillin?
+1929|Po. Në Kuvend, propozoni një qytetar tjetër me numrin e pasaportës ose emrin e plotë. Shfaqet në listë vetëm pasi pranon.
+1930|A mund të fitojnë llogaritë e rreme zgjedhje ose votime?
+1931|Jo. Votat numërohen një për person, llogaritë nga i njëjti rrjet numërohen bashkë një herë, dhe votimet për thesarin kërkojnë një llogari të paktën 14 ditëshe me reputacion të vërtetë.
+1932|Si të hyj më sigurt?
+1933|Aktivizoni hapin e dytë në llogarinë tuaj: pas fjalëkalimit futni një kod nga një aplikacion vërtetimi.
+1934|A përdor Econarca enkriptim post-kuantik?
+1935|Po. Faqja negocion shkëmbim hibrid çelësash X25519 me ML-KEM-768, dhe SSH i serverëve ofron fillimisht shkëmbim çelësash post-kuantik.
+1936|Çfarë teknologjie e vë në punë Econarca?
+1937|Python me FastAPI, një bazë të dhënash PostgreSQL me libër me hyrje të dyfishtë dhe serveri i uebit Caddy në serverë Ubuntu Linux.
+1938|A mund ta përdor Econarca në gjuhën time?
+1939|Po. Econarca është e disponueshme në 77 gjuhë dhe hapet në gjuhën e vendit tuaj; mund ta ndryshoni në fund të çdo faqeje.
+1940|A mund të tregtoj me njerëz në vende të tjera?
+1941|Po. Shërbimet mund të blihen nga kudo. Mallrat nga një vend tjetër mund të kenë doganën e importit të vendosur nga vendi i blerësit, e cila shfaqet para pagesës.
+1942|Si do të funksionojë USDC i vërtetë?
+1943|USDC i vërtetë do të aktivizohet kur Econarca të ketë mjaftueshëm qytetarë që të ketë kuptim. do ta mbushni portofolin tuaj në Econarca nga portofoli juaj USDC ose nga një bursë, do të paguani përmes garancisë si sot dhe do të tërhiqni në adresat e ruajtura kur të doni.
+1944|Si mund ta shpenzoj USDC të vërtetë jashtë Econarca?
+1945|Tërhiqeni në portofolin tuaj, pastaj dërgojeni te kushdo, mbajeni ose këmbejeni me para vendore në një bursë ose me një kartë që pranon USDC, aty ku ligji e lejon.
+1946|A do të më kërkojë ndonjëherë Econarca çelësat privatë?
+1947|Kurrë. Econarca nuk kërkon kurrë çelësat tuaj privatë ose fjalët e rikuperimit.
+1948|Kush qëndron pas Econarca?
+1949|Econarca është ndërtuar dhe drejtohet nga Qubitpage. Kontakt: support@econarca.com.
+70|Bëhuni qytetar
+1950|Shtypni Bëhu qytetar.
+1951|Shkruani emrin, emailin dhe një fjalëkalim, dhe zgjidhni vendin dhe qytetin, qytezën ose fshatin tuaj.
+1952|Merrni USDC prove falas në Portofol.
+1953|Shisni një shërbim ose produkt
+1954|Hapni Shit.
+1955|Zgjidhni tregun, shkruani një titull dhe përshkrim të qartë, shtoni foto dhe vendosni çmimin.
+1956|Publikoni. Njoftimi juaj shfaqet në tregun e vendit tuaj dhe në faqen e biznesit tuaj.
+1957|Blini të sigurt
+1958|Gjeni atë që ju duhet në Treg ose në Drejtorinë e bizneseve.
+1959|Lexoni tarifat që shfaqen në njoftim dhe shtypni Bli.
+1960|Paratë tuaja presin në garanci. Konfirmoni kur të merrni atë që keni paguar.
+1961|Hapni një faqe biznesi
+1962|Hapni Faqja ime e biznesit dhe shtoni zanatin, qytetin, shërbimet dhe fotot tuaja.
+1963|Shtoni numrin e regjistrimit të kompanisë që të kontrollohet dhe të shfaqet si kompani e verifikuar.
+1964|Ftoni ekipin tuaj që të bëhet kompani.
+1965|Zgjidhni një problem
+1966|Hapni porosinë dhe zgjidhni Hap një rast.
+1967|Thoni çfarë ishte rënë dakord dhe çfarë shkoi keq, dhe shtoni foto.
+1968|Prisni përgjigjen e shitësit; nëse nuk bini dakord, kërkoni një vendim.
+1969|Votoni dhe kandidoni
+1970|Hapni Kuvendin e vendit tuaj.
+1971|Votoni për një guvernator dhe një anëtar këshilli; mund ta ndryshoni votën derisa të mbyllen zgjedhjet.
+1972|Kandidoni vetë, ose propozoni një qytetar tjetër me numër pasaporte ose emër.
+1973|Merrni pjesë në thesar
+1974|Hapni Thesarin.
+1975|Propozoni një përdorim: një grant për një biznes, punë publike, trajnim ose çmime, me përfituesin dhe shumën.
+1976|Mbështetni propozimet që ju pëlqejnë dhe votoni për ndarjen përfundimtare.
+1977|Ftoni njerëz dhe fitoni bonusin
+1978|Hapni Fto dhe kopjoni lidhjen tuaj.
+1979|Ndajeni me njerëz në vendin tuaj që shesin gjëra të vërteta.
+1980|Çdo muaj merrni pjesën tuaj nga fondi 49% i vendit tuaj, që shfaqet në Portofol.
+1981|Mbroni llogarinë tuaj
+1982|Hapni cilësimet e llogarisë.
+1983|Aktivizoni hapin e dytë dhe skanoni kodin me një aplikacion vërtetimi.
+1984|Që atëherë, hyrja kërkon kodin gjashtëshifror pas fjalëkalimit.
+1987|Shablloni shton fushat tuaja në formularin e njoftimit, për shembull specifikimet e telefonave ose të dhënat e makinave. CSV-ja e tij ka një kolonë për çdo fushë, kështu që mund të plotësoni shumë produkte në një tabelë dhe t'i importoni.
+1988|Llogaria
+1989|Shto USDC të vërtetë
+1990|Shtuar gjithsej
+1991|AliExpress dhe Alibaba: eksport i listës së produkteve nga qendra e shitësit.
+1992|Të gjitha transaksionet me USDC të vërtetë në Econarca
+1993|Shfaq produktet e reja edhe në rrjedhën kryesore (brenda kufirit ditor)
+1994|Amazon: Inventari, Raportet e inventarit, raporti Të gjitha njoftimet ose një skedar inventari.
+1995|Shuma
+1996|Çdo gjendje
+1997|Çdo tabelë me një kolonë titulli dhe një çmimi.
+1998|Zbato
+1999|Mbrapa
+2000|Blockchain
+2001|Dyqanet CarphaCom: Produktet, Eksporto në CSV, pastaj ngarkojeni këtu.
+2002|Ndrysho me përqindje, për shembull 10 ose -15
+2003|Ndrysho kategorinë kryesore
+2004|Ndrysho çmimin me %
+2005|Kontrolloni kolonat
+2006|Zgjidh
+2007|Zgjidhni sa doni të shtoni. Plotësoni një formular pas tjetrit në të njëjtën faqe: foto, titull, përshkrim, çmim dhe ku shfaqet. Ruajeni dhe tjetri hapet me të njëjtin treg, kategori dhe vend.
+2008|Zgjedh më vonë
+2009|Zgjidhni çfarë të bëni
+2010|Kodi
+2011|Ngjyra / madhësia
+2012|Ngjyrat (të ndara me presje)
+2013|Gjendja
+2014|Krijo disa
+2015|Krijo disa njoftime
+2016|Të fshihet ky shabllon?
+2017|Të fshihen përgjithmonë {n} njoftime?
+2018|Detajet
+2019|Shkarko CSV-në e tij
+2020|Shkarko CSV-në shembull
+2021|Importet e mëparshme
+2022|Adresa e Econarca
+2023|Econarca i përputhi kolonat tuaja me fushat e saj. Ndryshoni ato të gabuarat; vetëm titulli dhe çmimi janë të detyrueshëm.
+2024|Ndrysho një nga një
+2025|Ndrysho shabllonin
+2026|Çdo transferim USDC të vërtetë midis Econarca dhe blockchain-it, me një lidhje për ta kontrolluar në eksploruesin publik.
+2027|Shembull për shabllonin
+2028|Eksporto në CSV
+2029|Fushat, një për rresht
+2030|Skedari
+2031|Skedari (CSV, TSV, Excel .xlsx, JSON ose XML, deri në 5000 produkte)
+2032|Përfundo
+2033|Nga
+2034|Funksionojnë edhe rrjedhat e produkteve të Google Merchant (XML).
+2035|I keni tashmë në një tabelë?
+2036|Çmimi më i lartë
+2037|Sa njoftime
+2038|Përdor si parazgjedhje
+2039|Importo nga skedari
+2040|Importo njoftime
+2041|Importo njoftime nga skedari
+2042|Importo {n} produkte
+2043|Importimi i sërishëm i të njëjtit skedar përditëson çmimin, stokun dhe tekstin e produkteve me të njëjtin kod në vend që të krijojë kopje.
+2044|Shabllonet e njoftimeve
+2045|Ngarko më shumë
+2046|Kategoria kryesore për këto produkte (për kërkimin dhe rrjedhën kryesore)
+2047|Rrjedha kryesore sot: përdorur {n} nga {max}. Njoftimet mbi kufirin mbeten në dyqanin tuaj dhe në kërkim.
+2048|Adresat e mia USDC
+2049|Transferimet e mia në blockchain
+2050|Kategoritë e dyqanit tim
+2051|Emri
+2052|I ri
+2053|Kategori e re
+2054|Çmim i ri në USDC
+2055|Shabllon i ri
+2056|Ende nuk ka transferime.
+2057|Asgjë nuk përputhet. Provoni fjalë të tjera ose një kategori tjetër.
+2058|Më të vjetrat
+2059|Vetëm USDC në këtë rrjet. Monedhat ose rrjetet e tjera humbasin. Transferimet në blockchain nuk mund të zhbëhen.
+2060|Vetëm në dyqanin tim
+2061|Vetëm të miat
+2062|Aktive
+2063|Faqe
+2064|Depozituar
+2065|Telefona
+2066|Fotografi
+2067|Fotografitë nga skedari shkarkohen në sfond; shfaqen në njoftime brenda pak minutash.
+2068|PrestaShop dhe OpenCart: eksport i katalogut në CSV.
+2069|Parapamje
+2070|Para
+2071|Çmimet në skedar janë në {c}. Sa USDC është 1 {c}?
+2072|Detajet e produktit: kodi, stoku, gjendja, ngjyrat, madhësitë
+2073|Produktet shfaqen gjithmonë në dyqanin tuaj dhe në kërkim. Kategoritë nga skedari bëhen kategoritë e dyqanit tuaj.
+2074|Vendos në kategorinë e dyqanit
+2075|Ndryshim i shpejtë
+2076|Lexo skedarin
+2077|USDC e vërtetë
+2078|USDC e vërtetë ende nuk është aktivizuar. Tani për tani gjithçka në Econarca është USDC prove; kjo faqe do të mbushet kur të fillojë USDC e vërtetë.
+2079|Rregullat e qendrës së zgjidhjes
+2080|Rresht
+2081|Rreshta
+2082|Rreshta të kapërcyer
+2083|Rreshta që do të kapërcehen
+2084|Ruaj dhe përfundo
+2085|Ruaj dhe tjetri
+2086|Ruani së pari më poshtë një nga adresat tuaja USDC.
+2087|Ruaj shabllonin
+2088|Kërko sipas emrit ose kodit
+2089|Shiko njoftimet e mia
+2090|Zgjidh
+2091|Zgjidh të gjitha në këtë faqe
+2092|Shit për USDC të vërtetë
+2093|Dërgoni USDC në rrjetin {net} në këtë adresë, nga një prej adresave të ruajtura më poshtë. Shtohet në balancën tuaj pas disa konfirmimeve.
+2094|Cakto çmimin
+2095|Cakto stokun
+2096|Kategoria e dyqanit
+2097|Emri i kategorisë së dyqanit (bosh = asnjë)
+2098|Shopify: Products, Export.
+2099|Shfaq në rrjedhën kryesore
+2100|Madhësitë (të ndara me presje)
+2101|Të kapërcyera
+2102|E shitur
+2103|Fillimi
+2104|Stoku
+2105|Stoku (bosh = nuk numërohet)
+2106|Ndalo këtu
+2107|Ndihmë
+2108|Shablloni (opsional)
+2109|Shabllonet dhe kategoritë
+2110|Shabllonet dhe kategoritë e dyqanit
+2111|USDC prove
+2112|Balanca e adresës së Econarca në eksplorues duhet të mbulojë gjithmonë USDC-në e vërtetë të të gjithë qytetarëve; kontrolli i librit në faqen Transparenca tregon brendësinë e llogarive.
+2113|Vula rivizatohet sa herë që bashkohet një qytetar.
+2114|Ky import u anulua.
+2115|Shënoni së pari të paktën një njoftim.
+2116|Te adresa ime
+2117|Transferimet
+2118|Aktivizoni së pari hapin e dytë (kodin e vërtetimit) në llogarinë tuaj.
+2119|Eksploruesi USDC
+2120|Përditëso parapamjen
+2121|Përditësuar
+2122|Ngarkoni skedarin e produkteve nga dyqani juaj tjetër ose një tabelë që e keni plotësuar vetë. Econarca i njeh vetë kolonat; ju i kontrolloni dhe shihni një parapamje para se të publikohet ndonjë gjë.
+2123|Përdor të gjitha {n} rezultatet
+2124|Përdor një nga shabllonet e mia
+2125|Çfarë
+2126|Kur
+2127|Kur (UTC)
+2128|Nga mund të vijë skedari
+2129|Me ngjyra ose madhësi, blerësi zgjedh një para se të paguajë. Me stok, njoftimi tregon E shitur në zero.
+2130|Tërhequr gjithsej
+2131|WooCommerce: Produktet, Eksporto (CSV).
+2132|Shkruani një emër fushe në çdo rresht. Shtoni dy pika dhe zgjedhje të ndara me presje për një listë, (numër) për numra dhe * në fund nëse është e detyrueshme. Shembull: Ngjyra: E zezë, E bardhë *
+2133|Kodi juaj (SKU)
+2134|Vendi juaj merret me mend nga adresa e internetit që faqja të hapet në gjuhën tuaj; mund t'i ndryshoni të dyja në çdo kohë.
+2135|Kategoritë tuaja, të shfaqura në faqen e dyqanit. Kategoritë kryesore të Econarca mbeten të njëjta për kërkimin dhe rrjedhën kryesore.
+2136|eBay: Seller Hub, Raportet, Shkarkimet, njoftimet aktive (CSV) ose një skedar File Exchange.
+2137|fusha
+2138|njoftime
+2139|krijuar nga
+2140|nuk është në skedar
+2141|ende i pacaktuar
+2142|faqja {p} nga {n}
+2143|propozuar nga
+2144|i vërtetë
+2145|USDC e vërtetë
+2146|raundi
+2147|stafi
+2148|stoku
+2149|USDC prove
+2150|po
+2151|{a} njoftime të reja, {b} të përditësuara, {c} të kapërcyera.
+2152|{a} produkte janë gati, {b} rreshta do të kapërcehen.
+2153|{n} njoftime
+2154|{n} rreshta
+2155|Marketing dhe media sociale
+2156|Ligjore dhe dokumente
+2157|Muzikë dhe audio
+2158|Administratë dhe shërbim klienti
+2159|Transferime dhe transport
+2160|Riparim pajisjesh dhe telefonash
+2161|Flokë dhe bukuri
+2162|Kujdes dhe kujdestari fëmijësh
+2163|Ngjarje dhe katering
+2164|Ndihmë me kompjuterin
+2165|Riparim makinash
+2166|Telefona dhe aksesorë
+2167|Kompjuterë dhe tableta
+2168|Pajisje shtëpiake
+2169|Kopsht dhe bëje vetë
+2170|Vegla
+2171|Foshnja dhe fëmijë
+2172|Lodra dhe lojëra
+2173|Këpucë dhe çanta
+2174|Libra, filma dhe muzikë
+2175|Zyrë dhe shkollë
+2176|Pjesë dhe aksesorë makinash
+2177|Art dhe koleksione
+2178|Industri dhe biznes
+2179|Festa dhe dhurata
+2180|Shtëpi dhe kopsht
+2181|Pije
+2182|Mish dhe peshk
+2183|Artizanat vendor
+2184|I ri, tjetër (kuti e hapur)
+2185|I rinovuar
+2186|I përdorur
+2187|Për pjesë ose jo funksional
+2188|Pjesa jote
+2189|Gjithçka që llogaritet për pjesën tënde nga fondi i kontribuuesve, dhe gjithçka që nuk llogaritet, me data. Pagesat vijnë në bilancin tënd në Econarca.
+2190|Si llogaritet pjesa jote
+2191|Shitjet e tua: kur paratë e blerësit lirohen për ty, Econarca mban komisionin e saj. 70% e atij komisioni llogaritet si pikë për ty.
+2192|Njerëzit që ke ftuar: kur një qytetar që ke ftuar, i cili jeton në vendin tënd, bën një shitje, i gjithë komisioni llogaritet si pikë për ty, gjatë 24 muajve të parë të atij qytetari.
+2193|Besnikëria: pikët e tua shumëzohen me 1,0 në muajin tënd të parë si qytetar dhe rriten në mënyrë të njëtrajtshme deri në 2,0 pas 24 muajsh.
+2194|Fondi i vendit: çdo muaj {p}% e fitimit të bërë në vendin tënd ndahet mes qytetarëve të tij sipas pikëve të tyre. Me 20 ose më shumë kontribuues askush nuk merr më shumë se 5% të fondit.
+2195|Kur: një shitje llogaritet në muajin kur paratë u liruan për shitësin. Ai muaj paguhet {d} ditë pasi mbaron, pasi Econarca ta ketë kontrolluar. Shitjet e rimbursuara ose të anuluara nuk llogariten kurrë, dhe një shitje ende në depozitë ose në mosmarrëveshje llogaritet vetëm kur paratë lirohen.
+2196|Shembull nga fillimi në fund
+2197|Në mars shet një produkt për 200 USDC. Komisioni në dyqane është {r}%, kështu që Econarca mban {f} USDC: merr {p} pikë (70%).
+2198|Ana, të cilën e ke ftuar, shet në mars për 500 USDC. Econarca mban {f} USDC: merr {f} pikë (100%, është muaji i saj i 3-të).
+2199|Je qytetar prej 12 muajsh, kështu që besnikëria është 1,5: ({a} + {b}) x 1,5 = {c} pikë.
+2200|Të gjithë qytetarët e vendit tënd së bashku kanë {t} pikë në mars dhe fondi i vendit për mars është 1.000 USDC. Pjesa jote: {c} / {t} = 1%, pra 10,00 USDC.
+2201|Marsi mbaron më 31 mars; pas pritjes prej {d} ditësh muaji mund të paguhet nga 30 prilli. Pasi Econarca ta ketë kontrolluar, 10,00 USDC vijnë në bilancin tënd. Nëse blerësit të Anës do t'i ishin kthyer paratë, shitja e saj nuk do të llogaritej dhe do të merrje më pak.
+2202|Econarca kontrollon çdo pagesë para se ta bëjë dhe mund të mbajë një pagesë, për shembull kur sheh shitje të rreme mes llogarive të lidhura. Asgjë nuk paguhet vetëm për regjistrime.
+2203|Muaj pas muaji
+2204|Muaji
+2205|Shitjet e tua: komision
+2206|Qytetarët e ftuar: komision
+2207|Besnikëria
+2208|Pikë
+2209|Pagesa
+2210|asgjë këtë muaj
+2211|në kontroll
+2212|nga
+2213|Ende nuk ke pikë. Fillojnë me shitjen tënde të parë të liruar ose me shitjen e parë të një qytetari që ke ftuar.
+2214|Shitjet që llogariten për ty
+2215|Shitja
+2216|Komision
+2217|Gjendja
+2218|Llogaritet në
+2219|ti
+2220|test
+2221|në mosmarrëveshje
+2222|paguhet nga
+2223|nuk llogaritet
+2224|kur paratë lirohen
+2225|Ende asgjë.
+2226|U bashkua
+2227|Llogaritet për ty deri më
+2228|Shitje të përfunduara
+2229|Komision prej tyre
+2230|jeton në një vend tjetër: nuk llogaritet
+2231|Pagesat e marra
+2232|Paguar më
+2233|Tarifat e rrjetit dhe komisionet e Econarca
+2234|Ekzistojnë dy kosto të ndryshme dhe nuk përzihen kurrë.
+2235|Komisioni i Econarca
+2236|Një përqindje e çdo shitjeje, që Econarca e mban kur paratë lirohen për shitësin. Normat janë publike në faqen Transparenca. Një pjesë e fitimit nga komisionet ndahet me qytetarët që kontribuojnë.
+2237|Tarifa e rrjetit
+2238|USDC ekziston në një blockchain. Çdo transfertë në blockchain kushton një tarifë të vogël, të paguar rrjetit (jo Econarca-s). Në rrjetin që përdor Econarca zakonisht është një pjesë e centit; Econarca e tregon tarifën para se të konfirmosh.
+2239|Çfarë ndodh
+2240|Në blockchain?
+2241|Tarifa e rrjetit
+2242|Shton USDC nga portofoli yt ose nga një bursë në adresën tënde në Econarca
+2243|Portofoli ose bursa jote paguan transfertën në adresën tënde. Kalimi në portofolin e depozitës së Econarca kushton një tarifë të dytë të vogël, që zbritet nga shuma e marrë.
+2244|Blen diçka: paratë shkojnë në depozitë
+2245|jo
+2246|asnjë: USDC është tashmë në portofolin e depozitës së Econarca; ndryshojnë vetëm regjistrimet
+2247|Paratë lirohen për shitësin
+2248|asnjë
+2249|Blerësit i kthehen paratë
+2250|Merr pjesën tënde nga fondi i kontribuuesve
+2251|asnjë: vjen në bilancin tënd në Econarca
+2252|Dërgon USDC jashtë: në portofolin tënd, te një person tjetër ose në një bursë
+2253|e paguan ti, shfaqet para konfirmimit dhe i shtohet shumës
+2254|Econarca e mban USDC-në e çdo qytetari në portofolin e vet të depozitës, prandaj blerjet, shitjet, rimbursimet dhe pagesat brenda Econarca nuk lëvizin monedha në blockchain dhe nuk kushtojnë tarifë rrjeti. Blockchain-i përdoret vetëm kur USDC hyn ose del. Çdo transfertë e tillë shfaqet në eksploruesin publik.
+2255|Merr USDC
+2256|Adresa jote personale USDC. Dërgo USDC në të nga çdo portofol ose bursë, vetëm në rrjetin {net}.
+2257|Tarifa e rrjetit: rrjeti ia ngarkon dërguesit transfertën në këtë adresë. Pastaj Econarca e kalon USDC-në në portofolin e vet të depozitës, gjë që tani kushton rreth {f} USDC; kjo zbritet nga shuma e marrë. Econarca nuk mban asgjë prej saj.
+2258|Merr adresën tënde USDC për të marrë para nga çdo portofol ose bursë.
+2259|Krijo adresën time USDC
+2260|Dërgo USDC
+2261|Te adresa: portofoli yt, portofoli i një personi tjetër ose një bursë
+2262|Tarifa e rrjetit tani: {f} USDC, i shtohet shumës dhe i paguhet rrjetit, jo Econarca-s.
+2263|Gjithsej e zbritur nga bilanci yt
+2264|tarifë rrjeti
+2265|Asgjë nuk paguhet vetëm për regjistrime.
+2266|Pjesa jote: si llogaritet, me një shembull
+2267|Tarifat e rrjetit
+2268|Adresa jote personale USDC është gati.
+2269|Adresat personale nuk janë ende gati. Provo më vonë.
+2270|Kjo është një adresë brenda Econarca. Për të paguar një qytetar, përdor vetë Econarca-n: nuk kushton tarifë rrjeti.
+2271|Adresa duhet të jetë 0x e ndjekur nga 40 shkronja dhe shifra.
+2272|U kalua në portofolin e depozitës
+2273|U pagua tarifa e rrjetit për kalimin
+2274|Bilanci yt duhet të mbulojë shumën dhe tarifën e rrjetit.
+2275|Pa email-e shitjeje.
+2276|Ofertat e pakërkuara për shërbime web, SEO, marketing dhe të ngjashme vihen automatikisht në listën e zezë dhe raportohen si spam te ofruesi i email-it të dërguesit.
+2277|Econarca i ndërton dhe i drejton vetë këto shërbime. Nëse doni të provoni aftësitë tuaja në SEO ose marketing, bëhuni qytetar dhe sillni njerëz të vërtetë që tregtojnë këtu: fitoni komision nga transaksionet e tyre, dhe vetëm kështu paguhen shërbimet në Econarca.
+2278|Econarca është një risi që mund ta ndihmoni ta ndërtoni për një jetë më të mirë, ose thjesht mund të vazhdoni rrugën.
+2279|Vetëm qytetarët me llogari Econarca mund të dërgojnë mesazhe dhe raportime. Hyni ose bëhuni qytetar më parë.
+2280|Kontroll kundër spam-it: shkruani rezultatin e mbledhjes
+2281|Mesazhi duket automatik dhe nuk u dërgua.
+2282|Kontrolli skadoi. Zgjidhni mbledhjen e re dhe dërgoni përsëri.
+2283|Formulari u dërgua shumë shpejt. Prisni pak dhe dërgoni përsëri.
+2284|Rezultati nuk është i saktë. Provoni mbledhjen e re.
+2285|Vetëm njerëz të vërtetë.
+2286|Çdo llogari i përket një personi ose kompanie të vërtetë me identitet të vërtetë. Llogaritë e krijuara për të bërë spam në sistemet tona fshihen, ndalohen përjetë dhe raportohen te autoritetet.
+2287|Derisa të verifikoni identitetin me një dokument identifikimi ose me dokumentet e kompanisë, mund të postoni në faqet e përbashkëta si rrjedha vetëm një herë në dy ditë.
+2288|Regjistrohem me identitetin tim të vërtetë dhe i pranoj këto rregulla.
+2289|Konfirmoni që regjistroheni me identitetin tuaj të vërtetë dhe pranoni rregullat kundër spam-it.
+2290|Email-et spam për shërbime web, SEO ose marketing vihen në listën e zezë dhe raportohen automatikisht. Doni të provoni aftësitë? Bëhuni qytetar, sillni njerëz të vërtetë që tregtojnë dhe fitoni komisione.
+2291|Njoftime
+2292|ID e rrjetit
+2293|Econarca dërgon vetëm në rrjetin {net}. Kontrolloni që portofoli ose bursa ku dërgoni pranon USDC në {net}; përndryshe paratë mund të humbasin.
+2294|Adresa marrëse pranon USDC në {net}.
+2295|Konfirmoni që adresa marrëse pranon USDC në këtë rrjet.
+2296|Dogana në lojë dhe dogana e vërtetë janë dy gjëra të ndryshme.
+2297|Taksat e importit dhe eksportit në Econarca janë pjesë e lojës: guvernatori i çdo vendi, i zgjedhur nga qytetarët, cakton normën, dhe paratë shkojnë në thesarin e atij vendi, që ndahet mes qytetarëve për të mirën e të gjithëve.
+2298|Detyrimet doganore të vërteta, TVSH-ja dhe rregullat për mallrat fizike të dërguara mes vendeve të vërteta janë të veçanta. I caktojnë vendet e vërteta jashtë Econarca, dhe blerësi e shitësi duhet t'i respektojnë. Econarca nuk i mbledh, dhe dogana në lojë nuk i zëvendëson.
+2299|Taksa e importit është dogana në lojë e vendit të blerësit. Detyrimet doganore dhe taksat e vërteta për dërgimin e mallrave fizike janë të veçanta dhe ndjekin rregullat e vendeve të vërteta.
+2300|Më shumë
+2301|Kjo është dogana në lojë; shkon në thesarin e vendit tuaj. Doganën e vërtetë për mallrat fizike e caktojnë vendet e vërteta, jo këtu.
+2302|në lojë, në thesar; dogana e vërtetë është e veçantë
+2303|Kurset e këmbimit
+2304|Sa vlen 1 USDC në monedha të vërteta. USDC është një dollar dixhital: 1 USDC mund të këmbehet me 1 dollar amerikan. Kurset ndryshojnë çdo ditë; banka ose bursa juaj mund të japë një kurs pak të ndryshëm.
+2305|Monedha
+2306|vendi juaj
+2307|Sa vlen 1 USDC në euro, dollarë, jen dhe të gjitha monedhat e tjera, përditësohet çdo ditë.
+2308|Verifikoni identitetin tuaj
+2309|Econarca është për njerëz të vërtetë dhe kompani të vërteta. Qytetarët e verifikuar postojnë lirshëm; deri atëherë mund të postoni në faqet e përbashkëta si rrjedha dhe sheshi një herë në dy ditë.
+2310|Identiteti juaj është verifikuar.
+2311|Dokumentet tuaja presin shqyrtimin.
+2312|Do të merrni një email kur të shqyrtohen.
+2313|Dokumentet tuaja të fundit nuk u pranuan.
+2314|Verifikoj
+2315|veten, me një dokument identifikimi
+2316|kompaninë time, me dokumentet e regjistrimit
+2317|Emri i plotë ligjor, ose emri i regjistruar i kompanisë
+2318|Dokumenti
+2319|Letërnjoftim
+2320|Leje drejtimi
+2321|Certifikata e regjistrimit të kompanisë
+2322|Numri i regjistrimit të kompanisë (vetëm kompanitë)
+2323|Foto të dokumentit: para, prapa dhe një foto ku e mbani në dorë (deri në 3)
+2324|Këto foto i sheh vetëm ekipi i shqyrtimit të Econarca. Fshihen 30 ditë pas vendimit; ruhet vetëm rezultati.
+2325|Dërgo për shqyrtim
+2326|Identitet i verifikuar
+2327|Faleminderit. Dokumentet tuaja presin shqyrtimin; do të merrni një mesazh kur të shqyrtohen.
+2328|Derisa identiteti juaj të verifikohet, mund të postoni këtu një herë në dy ditë. Verifikoni identitetin për të postuar më shumë.
+2329|Identiteti juaj është verifikuar tashmë.
+2330|Dokumentet tuaja presin tashmë shqyrtimin.
+2331|Shkruani emrin tuaj të plotë ligjor, ose emrin e regjistruar të kompanisë.
+2332|Shkruani numrin e regjistrimit të kompanisë.
+2333|Shtoni një foto të dokumentit.
+2334|Tërheqjet nga llogaria juaj janë pezulluar ndërsa Econarca e kontrollon. Shkruani te mbështetja nëse ju duhet ndihmë.
+2335|E disponueshme për tërheqje: {a} USDC. E mbajtur nga shitje të fundit: {h} USDC, e lirë më {d}.
+2336|Paratë nga një shitje mund të tërhiqen {n} ditë pasi paratë e blerësit ju janë liruar. Shitësit e rinj presin 14 ditë; pas 90 ditësh dhe 10 shitjesh të përfunduara pa humbur asnjë mosmarrëveshje, pritja është 7 ditë. Kjo i mbron blerësit dhe shitësit e ndershëm nga mashtrimi.
+2337|Një pjesë e bilancit tuaj vjen nga shitje të fundit dhe ende mbahet. Mund ta tërhiqni kur mbaron mbajtja; data është në portofolin tuaj.
+2338|E paguar, pret shitësin
+2339|Porosia po përgatitet
+2340|E dërguar
+2341|E dorëzuar
+2342|E marrë
+2343|Statusi te korrieri
+2344|Po e përgatis porosinë
+2345|Për pako, vendosni numrin e gjurmimit nga korrieri ose posta. Econarca e ndjek pakon dhe e shënon porosinë të dorëzuar kur e bën korrieri.
+2346|Dorëzuar personalisht, pa korrier
+2347|Shëno si të dërguar
+2348|Kjo porosi nuk mund të ndryshohet tani.
+2349|Vendosni numrin e gjurmimit nga korrieri ose posta, ose zgjidhni dorëzimin personal.
+2350|Blerësi sheh që po e përgatitni porosinë.
+2351|U shënua si e dërguar. Blerësi mund ta ndjekë pakon.
+2352|Faturë
+2353|Fatura
+2354|Kur një biznes shet në Econarca, në përfundim të shitjes lëshohet automatikisht një faturë me të dhënat e të dyja palëve dhe shumën në USDC dhe në monedhën vendase të secilës palë në atë çast. Shitësi dhe blerësi e gjejnë këtu dhe mund ta printojnë ose ta ruajnë si PDF.
+2355|Të dhënat tuaja të faturimit
+2356|NIPT ose numër TVSH (opsionale)
+2357|Nëse e lini bosh, Econarca përdor identitetin tuaj të verifikuar, të dhënat e kompanisë nga faqja e dyqanit tuaj dhe qytetin e vendin tuaj.
+2358|Data
+2359|Test
+2360|Ende nuk ka fatura. Ato shfaqen kur përfundon një shitje e një biznesi.
+2361|Për të lëshuar fatura për shitjet tuaja, hapni një faqe dyqani.
+2362|Faqja e dyqanit
+2363|Printo ose ruaj si PDF
+2364|USDC test: nuk u paguan para të vërteta. Ky nuk është dokument tatimor.
+2365|NIPT ose numër TVSH
+2366|Identitet i verifikuar në Econarca
+2367|Sasia
+2368|Vlera në monedhën vendase në kohën e shitjes
+2369|USDC është një dollar dixhital (1 USDC = 1 dollar amerikan). Kurset u regjistruan më {at}, burimi: {src}. Autoriteti tatimor mund të kërkojë kursin e vet zyrtar (për shembull kursin e bankës qendrore të asaj dite).
+2370|Lëshuar automatikisht nga Econarca sipas të dhënave që shitësi dhe blerësi dhanë në profilet e tyre. Shitësi është përgjegjës për respektimin e rregullave të faturimit dhe tatimeve të vendit të vet, si sistemet kombëtare të faturës elektronike.
+2371|Taksë importi në lojë (thesari i vendit në Econarca, jo taksë e vërtetë)
+2372|U ruajt. Faturat e reja përdorin këto të dhëna.
+2373|Një shumë nuk mund të jetë më e madhe se sa kërkoi propozimi.
+2374|Shumat së bashku e kalojnë buxhetin e raundit.
+2375|Postimi u ndryshua.
+2376|Komenti u ndryshua.
+2377|Njoftimi u ndryshua.
+2378|Vetëm autori mund ta ndryshojë këtë njoftim.

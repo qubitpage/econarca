@@ -1,0 +1,30 @@
+{% extends layout %}{% block title %}{{ n.name }}: {{ t("Newspaper") }} - Econarca{% endblock %}{% block body %}
+<article class="plate paper">
+  <header class="masthead"><img src="/static/flags/{{ n.code|lower }}.svg" alt="" width="40" height="30">
+    <h1>{{ n.name }}: {{ t("Newspaper") }}</h1>
+    <p>{{ t("Notices and job offers from citizens, beside the official gazette.") }}</p></header>
+{% include "_about.html" %}
+  <nav class="kinds" aria-label="{{ t('Kind') }}"><a href="/c/{{ n.code }}/paper"{% if not k %} aria-current="page"{% endif %}>{{ t("All") }}</a>{% for key, name in kinds.items() %}<a href="/c/{{ n.code }}/paper?k={{ key }}"{% if k == key %} aria-current="page"{% endif %}>{{ t(name) }}</a>{% endfor %}</nav>
+  <div class="cols">
+    <section>
+      {% if citizen %}<details class="post"><summary>{{ t("Post a notice") }}</summary>
+      <form method="post" action="/c/{{ n.code }}/paper"><input type="hidden" name="csrf" value="{{ csrf }}">
+      <label for="p-kind">{{ t("Kind") }}</label><select id="p-kind" name="kind">{% for key, name in kinds.items() %}<option value="{{ key }}">{{ t(name) }}</option>{% endfor %}</select>
+      <label for="p-title">{{ t("Title") }}</label><input id="p-title" name="title" required minlength="5" maxlength="120">
+      <label for="p-body">{{ t("Text") }}</label><textarea id="p-body" name="body" maxlength="1200" style="min-height:110px"></textarea>
+      <button>{{ t("Publish") }}</button></form></details>{% endif %}
+      {% for x in rows %}<div class="notice">
+        <p class="nk">{{ t(kinds[x.kind]) }}</p><h3>{{ x.title }}</h3>
+        {% if x.body %}<p class="nb">{{ x.body }}</p>{% endif %}
+        <p class="by"><a href="/profile/{{ x.author_id }}">{{ x.display_name }}</a>{% if x.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}{% if x.city %}, {{ x.city|place }}{% endif %}, {{ x.created_at.strftime("%Y-%m-%d") }}{% if x.edited_at %} &middot; {{ t("edited") }}{% endif %}
+        {% if user and x.author_id != user.id and not x.is_demo %} <a href="/messages/{{ x.author_id }}">{{ t("Message") }}</a>{% endif %}
+        {% if user and x.author_id == user.id %}<details class="sq-edit"><summary>{{ t("Edit") }}</summary><form method="post" action="/notice/{{ x.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><input name="title" required minlength="5" maxlength="120" value="{{ x.title }}" aria-label="{{ t('Title') }}"><textarea name="body" maxlength="1200" rows="3" aria-label="{{ t('Text') }}">{{ x.body }}</textarea><button class="small">{{ t("Save") }}</button></form></details>{% endif %}
+        {% if user and (x.author_id == user.id or user.is_admin) %}<form class="inline" method="post" action="/notice/{{ x.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove") }}</button></form>{% endif %}</p>
+      </div>{% else %}<p class="empty">{{ t("No notices yet. Be the first to post one.") }}</p>{% endfor %}
+    </section>
+    <aside><h2>{{ t("Official gazette") }}</h2>
+      {% for g in news %}<p class="gz"><small>{{ g.created_at.strftime("%Y-%m-%d") }}</small><br>{{ gzline(g, t) }}</p>{% else %}<p class="empty">{{ t("Nothing published yet.") }}</p>{% endfor %}
+      <p><a href="/c/{{ n.code }}/assembly">{{ t("Assembly") }}</a></p></aside>
+  </div>
+</article>
+{% endblock %}

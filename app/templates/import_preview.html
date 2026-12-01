@@ -1,0 +1,31 @@
+{% extends layout %}{% block title %}{{ t("Import listings") }} - Econarca{% endblock %}{% block body %}
+<header class="chead"><div><h1>{{ im.file }}</h1><p class="soft">{{ t("{n} rows").replace("{n}", im.rows|string) }} &middot; {{ t("made by") }} <b>{{ im.source }}</b> &middot; {{ im.kind|upper }}</p></div><a class="btn switch" href="/listings/import">{{ t("Back") }}</a></header>
+{% if im.status == "done" %}
+<section class="plate" style="max-width:760px"><h2>{{ t("Done") }}</h2>
+<p>{{ t("{a} new listings, {b} updated, {c} skipped.").replace("{a}", im.created|string).replace("{b}", im.updated|string).replace("{c}", im.failed|string) }}</p>
+<p class="soft">{{ t("Pictures from the file are downloaded in the background; they appear on the listings in a few minutes.") }}</p>
+{% if im.report %}<details><summary>{{ t("Rows that were skipped") }}</summary><ul>{% for r in im.report %}<li>{{ t("Row") }} {{ r.row }}: {{ t(r.why) }}</li>{% endfor %}</ul></details>{% endif %}
+<p><a class="btn" href="/my/listings">{{ t("See my listings") }}</a></p></section>
+{% elif im.status == "cancelled" %}<p class="plate">{{ t("This import was cancelled.") }}</p>
+{% else %}
+<form method="post" action="/listings/import/{{ im.id }}/run" class="plate" style="max-width:980px"><input type="hidden" name="csrf" value="{{ csrf }}">
+<h2>1. {{ t("Check the columns") }}</h2>
+<p class="soft">{{ t("Econarca matched your columns to its fields. Change any that are wrong; only the title and the price are required.") }}</p>
+<div class="map-grid">{% for key, f in fields.items() %}<label>{{ t(f[0]) }}{% if key in ("title", "price") %} *{% endif %}<select name="m_{{ key }}"><option value="">{{ t("not in the file") }}</option>{% for h in im.heads %}<option value="{{ h }}"{% if im.mapping.get(key) == h %} selected{% endif %}>{{ h }}</option>{% endfor %}</select></label>{% endfor %}</div>
+<button class="alt" formaction="/listings/import/{{ im.id }}/map">{{ t("Update the preview") }}</button>
+<h2>2. {{ t("Preview") }}</h2>
+<p>{{ t("{a} products are ready, {b} rows will be skipped.").replace("{a}", ndrafts|string).replace("{b}", nproblems|string) }}</p>
+<div class="tw"><table><tr><th>{{ t("Row") }}</th><th>{{ t("Title") }}</th><th>{{ t("Price") }}</th><th>{{ t("Code") }}</th><th>{{ t("Stock") }}</th><th>{{ t("Condition") }}</th><th>{{ t("Shop category") }}</th><th>{{ t("Pictures") }}</th></tr>
+{% for d in drafts %}<tr><td>{{ d.row }}</td><td>{{ d.title }}</td><td>{{ '%.2f'|format(d.price / 1000000) }} {{ d.currency or "" }}</td><td>{{ d.sku }}</td><td>{{ '' if d.stock is none else d.stock }}</td><td>{{ t(CONDITIONS[d.cond]) if d.cond else '' }}</td><td>{{ d.shop_cat }}</td><td>{{ d.images|length }}</td></tr>{% endfor %}</table></div>
+{% if problems %}<details><summary>{{ t("Rows that will be skipped") }}</summary><ul>{% for r, why in problems %}<li>{{ t("Row") }} {{ r }}: {{ t(why) }}</li>{% endfor %}</ul></details>{% endif %}
+<h2>3. {{ t("Publish") }}</h2>
+{% if curs %}<label for="i-r">{{ t("Prices in the file are in {c}. How many USDC is 1 {c}?").replace("{c}", curs|join(", ")) }}</label><input id="i-r" name="rate" value="1" inputmode="decimal" required style="max-width:160px">{% else %}<input type="hidden" name="rate" value="1">{% endif %}
+<label for="i-m">{{ t("Main category for these products (for search and the main feed)") }}</label>
+<select id="i-m" name="market">{% for k, v in MARKETS.items() %}<option value="{{ k }}"{% if k == "shop" %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select>
+<select name="category"><option value="">{{ t("Choose later") }}</option>{% for k, v in MARKETS.items() %}<optgroup label="{{ t(v) }}">{% for ck, cv in CATEGORIES[k].items() %}<option value="{{ ck }}">{{ t(cv) }}</option>{% endfor %}</optgroup>{% endfor %}</select>
+<label class="chk"><input type="checkbox" name="in_feed" value="1"> {{ t("Also show new products in the main feed (within your daily limit)") }}</label>
+<p class="soft">{{ t("Products always appear in your shop and in search. Categories from the file become your shop categories.") }}</p>
+<button>{{ t("Import {n} products").replace("{n}", ndrafts|string) }}</button>
+<button class="alt" formaction="/listings/import/{{ im.id }}/cancel" formnovalidate>{{ t("Cancel") }}</button>
+</form>{% endif %}
+{% endblock %}

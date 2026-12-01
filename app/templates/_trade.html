@@ -1,0 +1,3 @@
+{% macro trade_select(name, id, value="", empty="") %}<select id="{{ id }}" name="{{ name }}">{% if empty %}<option value="">{{ t(empty) }}</option>{% endif %}
+{% if value and value not in TRADE %}<option value="{{ value }}" selected>{{ t(PROFESSIONS[value][0]) if value in PROFESSIONS else value }}</option>{% endif %}
+{% for skey, sname, pic, items in SECTORS %}<optgroup label="{{ t(sname) }}">{% for k, tname in items %}<option value="{{ k }}"{% if value == k %} selected{% endif %}>{{ t(tname) }}</option>{% endfor %}</optgroup>{% endfor %}</select>{% endmacro %}

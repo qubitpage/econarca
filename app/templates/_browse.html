@@ -1,0 +1,10 @@
+{% if b and b.show %}<form class="browse" method="get" role="search">
+  <label class="b-q"><span class="sr">{{ t("Search") }}</span><input name="q" value="{{ b.q }}" placeholder="{{ t('Search by name or code') }}" type="search"></label>
+  {% if b.scats or b.cats|length > 1 %}<label><span class="sr">{{ t("Category") }}</span><select name="cat" onchange="this.form.submit()"><option value="">{{ t("All categories") }}</option>
+    {% for c in b.scats %}<option value="s{{ c.id }}"{% if b.cat == 's' ~ c.id %} selected{% endif %}>{{ c.name }} ({{ c.n }})</option>{% endfor %}
+    {% for c in b.cats %}{% set key = c.market ~ ('.' ~ c.category if c.category else '') %}<option value="{{ key }}"{% if b.cat == key %} selected{% endif %}>{{ t(MARKETS[c.market]) }}{% if c.category and CATEGORIES[c.market] and CATEGORIES[c.market][c.category] %}: {{ t(CATEGORIES[c.market][c.category]) }}{% endif %} ({{ c.n }})</option>{% endfor %}</select></label>{% endif %}
+  <label><span class="sr">{{ t("Condition") }}</span><select name="cond" onchange="this.form.submit()"><option value="">{{ t("Any condition") }}</option>{% for k, v in CONDITIONS.items() %}<option value="{{ k }}"{% if b.cond == k %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select></label>
+  <label><span class="sr">{{ t("Order") }}</span><select name="sort" onchange="this.form.submit()"><option value="new">{{ t("Newest") }}</option><option value="price"{% if b.sort == 'price' %} selected{% endif %}>{{ t("Lowest price") }}</option><option value="price_desc"{% if b.sort == 'price_desc' %} selected{% endif %}>{{ t("Highest price") }}</option><option value="old"{% if b.sort == 'old' %} selected{% endif %}>{{ t("Oldest") }}</option></select></label>
+  <button class="alt">{{ t("Search") }}</button>
+</form>
+<p class="soft b-count">{{ t("{n} listings").replace("{n}", b.total|string) }}{% if b.pages > 1 %} &middot; {{ t("page {p} of {n}").replace("{p}", b.page|string).replace("{n}", b.pages|string) }}{% endif %}</p>{% endif %}

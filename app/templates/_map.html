@@ -1,0 +1,7 @@
+<svg class="map" viewBox="0 0 1000 {{ m.h }}" data-h="{{ m.h }}" data-cont="{{ cont }}" role="img" aria-label="{{ CONTINENTS[cont] }}">
+<path class="bg" d="{{ m.bg }}"/>
+{% for code, d in m.paths.items() if code not in active %}<path class="land" d="{{ d }}"/>{% endfor %}
+{% for code, d in m.paths.items() if code in active %}<path class="land on" data-c="{{ code }}" d="{{ d }}"/>{% endfor %}
+{% for code, p in m.pts.items() if p[2] and code in active %}<circle class="dot" data-c="{{ code }}" cx="{{ p[0] }}" cy="{{ p[1] }}" r="9"/>{% endfor %}
+{% for code, cs in m.cities.items() if code in active %}<g class="cities" data-for="{{ code }}">{% for c in cs %}<circle cx="{{ c[1] }}" cy="{{ c[2] }}" r="2.4"/><text x="{{ c[1] }}" y="{{ c[2] }}" dx=".45em" dy=".34em">{{ c[0] }}</text>{% endfor %}</g>{% endfor %}
+</svg>

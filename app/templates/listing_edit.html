@@ -1,0 +1,26 @@
+{% extends layout %}{% from "_trade.html" import trade_select with context %}{% block body %}
+<h1>{{ t("Edit listing") }}</h1>
+<form class="narrow" style="margin-top:22px;max-width:620px" method="post" action="/listing/{{ l.id }}/edit" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="e-market">{{ t("Market") }}</label><select id="e-market" name="market">{% for key, name in MARKETS.items() %}<option value="{{ key }}"{% if key == l.market %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}</select>
+<label for="n-cat">{{ t("Category") }}</label><select id="n-cat" name="category" data-cats><option value="">{{ t("Other") }}</option>
+{% for mk, cats in CATEGORIES.items() %}{% for key, name in cats.items() %}<option value="{{ key }}" data-m="{{ mk }}"{% if l is defined and l.market == mk and l.category == key %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}{% endfor %}</select><label for="e-title">{{ t("Title") }}</label><input id="e-title" name="title" required maxlength="120" value="{{ l.title }}">
+<label for="l-trade">{{ t("Trade or industry") }}</label>{{ trade_select("trade", "l-trade", l.trade if l is defined else "", "Choose the closest one") }}
+{% include "_listing_extra.html" %}
+<label for="e-desc">{{ t("Description") }}</label><textarea id="e-desc" name="description" maxlength="10000" rows="12">{{ l.description }}</textarea>
+<small>{{ t("Write as much as you need. An empty line starts a new paragraph; a line starting with - becomes a list item.") }}</small>
+{% if real %}<label for="e-cur">{{ t("Paid in") }}</label><select id="e-cur" name="currency"><option value="test">{{ t("Test USDC") }}</option><option value="usdc"{% if l.currency == 'usdc' %} selected{% endif %}>{{ t("Real USDC") }}</option></select>{% endif %}
+<label for="e-price">{{ t("Price (USDC)") }}</label><input id="e-price" name="price" inputmode="decimal" required value="{{ '%.2f'|format(l.price / 1000000) }}">
+{% include "_stages.html" %}
+{% if myshop %}<input type="hidden" name="feed_box" value="1"><label class="chk"><input type="checkbox" name="in_feed" value="1"{% if l.in_feed %} checked{% endif %}> {{ t("Also show it in the market, not only on my business page") }}</label>{% endif %}
+{% if myfirm %}<label class="chk"><input type="checkbox" name="firm" value="1"{% if l is not defined or l.firm_id %} checked{% endif %}> {{ t("Offer this under the company name") }}: {{ myfirm.name }}</label>{% endif %}
+{% if photos %}<label>{{ t("Photos") }}</label><div class="pedit">{% for p in photos %}<div><img src="{{ photo(p.key) }}" alt="" width="160" height="120">
+<label class="chk"><input type="radio" name="cover" value="{{ p.id }}"{% if loop.first %} checked{% endif %}> {{ t("Cover") }}</label>
+<label class="chk"><input type="checkbox" name="remove" value="{{ p.id }}"> {{ t("Remove") }}</label></div>{% endfor %}</div>{% endif %}
+<label for="e-photos">{{ t("Add photos") }} ({{ 12 - photos|length }} {{ t("more allowed") }})</label><input id="e-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+<small>{{ t("To replace a photo, tick Remove on the old one and add the new one.") }}</small><br>
+{% if step %}<button>{% if step[0] < step[1] %}{{ t("Save and next") }}{% else %}{{ t("Save and finish") }}{% endif %}</button></form>
+<div class="queue-bar"><span><b>{{ step[0] }}</b> / {{ step[1] }}</span><progress max="{{ step[1] }}" value="{{ step[0] - 1 }}"></progress>
+<form class="inline" method="post" action="/my/listings/queue/skip"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Skip") }}</button></form>
+<form class="inline" method="post" action="/my/listings/queue/finish"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Finish") }}</button></form></div>
+{% else %}<button>{{ t("Save") }}</button> <a href="/my/listings" class="t-link" style="margin-left:12px">{{ t("Cancel") }}</a></form>{% endif %}
+{% endblock %}

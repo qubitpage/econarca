@@ -1,0 +1,18 @@
+{# The team of a company. Used on the business page (and on the old company page while a company has none). #}
+<section class="plate team" id="team"><h2>{{ t("Team") }}</h2>
+  <p class="soft">{{ t("A company is a public name and a team. Each person is still paid for their own listings.") }}</p>
+  {% if me_ and not me_.accepted %}<div class="flash">{{ f.founder_name }} {{ t("invites you to join") }}
+  <form class="inline" method="post" action="/firm/{{ f.id }}/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="small">{{ t("Accept") }}</button></form>
+  <form class="inline" method="post" action="/firm/{{ f.id }}/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Decline") }}</button></form></div>{% endif %}
+  {% for p in people if p.accepted or founder %}<div class="qrow"><div>{% if p.photo %}<img class="avatar" src="{{ photo(p.photo, 's') }}" alt="" width="40" height="40" style="vertical-align:middle;margin-right:8px">{% endif %}<b><a href="/profile/{{ p.id }}">{{ p.display_name }}</a></b>
+    <span class="tag">{{ t("Founder") if p.role == "founder" else (t("Member") if p.accepted else t("invited")) }}</span><br>
+    <small>{{ t(PROFESSIONS.get(p.profession, PROFESSIONS["citizen"])[0]) }}{% if p.city %}, {{ p.city|place }}{% endif %}</small></div>
+    {% if founder and p.role != "founder" %}<form method="post" action="/firm/{{ f.id }}/remove"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="citizen" value="{{ p.id }}"><button class="alt small">{{ t("Remove") }}</button></form>{% endif %}</div>{% endfor %}
+  {% if founder %}<details><summary>{{ t("Invite a citizen") }}</summary>
+  <form method="post" action="/firm/{{ f.id }}/invite"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="i-c">{{ t("Citizen number") }}</label><input id="i-c" name="citizen" placeholder="EA00000012" required>
+  <small>{{ t("The number is on every passport. The citizen must accept before appearing on the list.") }}</small><br><button>{{ t("Invite") }}</button></form></details>
+  <form method="post" action="/firm/{{ f.id }}/close" data-confirm="{{ t('Close this company? Its listings stay with their sellers.') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Close the company") }}</button></form>
+  {% elif me_ and me_.accepted %}<p><a class="btn" href="/listings/new">{{ t("New listing") }}</a></p>
+  <form method="post" action="/firm/{{ f.id }}/leave"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Leave the company") }}</button></form>{% endif %}
+</section>

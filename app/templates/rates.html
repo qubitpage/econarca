@@ -1,0 +1,8 @@
+{% extends layout %}{% block title %}{{ t("Exchange rates") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Exchange rates") }}</h1>
+<p class="soft" style="max-width:44em">{{ t("What 1 USDC is worth in real currencies. USDC is a digital dollar: 1 USDC can be exchanged for 1 US dollar. Rates change every day; your bank or exchange may give a slightly different rate.") }}</p>
+{% if updated %}<p class="soft"><small>{{ t("Updated") }}: <span data-ts="{{ updated }}"></span> &middot; <a href="{{ credit[1] }}" rel="noopener" target="_blank">{{ credit[0] }}</a></small></p>{% endif %}
+<div class="tw"><table class="rates"><tr><th>{{ t("Currency") }}</th><th class="num">1 USDC =</th></tr>
+{% for code, r in rows %}<tr{% if code == mine %} class="mine"{% endif %}><td><b>{{ code }}</b>{% if code == mine %} <small>({{ t("your country") }})</small>{% endif %}</td><td class="num">{{ fxfmt(1000000, {"code": code, "rate": r}) }}</td></tr>{% endfor %}</table></div>
+<script>document.querySelectorAll("[data-ts]").forEach(function(e){var d=new Date(+e.dataset.ts*1000);if(+e.dataset.ts)e.textContent=d.toISOString().slice(0,16).replace("T"," ")+" UTC"})</script>
+{% endblock %}

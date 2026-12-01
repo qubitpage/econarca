@@ -1,0 +1,35 @@
+{% extends layout %}{% from "_trade.html" import trade_select with context %}{% from "_captcha.html" import captcha_box with context %}{% block body %}
+<div class="t-auth"><aside class="t-auth-art" style="--art:url('/static/town/{{ 'square' if mode == 'register' else 'townhall' }}-960.webp')">
+  <p><b>{{ t("A country you build by working.") }}</b></p>
+  <ul><li>{{ t("Offer a service, sell what you make, hire a builder. The work is real, the pay is in USDC, and the citizens run the nation.") }}</li><li>{{ t("Pilot: test USDC only. No real money is involved.") }}</li></ul>
+</aside><div class="t-auth-form">
+{% if mode == "register" %}
+<h1>{{ t("Become a citizen") }}</h1>
+<p class="soft" style="margin:10px 0 0;max-width:34em">{{ t("You join as a citizen of the country you choose. The pilot uses test USDC only.") }}</p>
+<form class="narrow" style="margin-top:22px" method="post" action="/register"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="r-name">{{ t("Display name") }}</label><input id="r-name" name="name" required maxlength="60" autocomplete="name">
+<label for="r-email">{{ t("Email") }}</label><input id="r-email" name="email" type="email" required autocapitalize="none" autocomplete="email">
+<label for="r-pw">{{ t("Password") }}</label><div class="pwrow"><input id="r-pw" name="password" type="password" required minlength="8" autocomplete="new-password"><button type="button" class="alt small" data-pw data-show="{{ t('Show') }}" data-hide="{{ t('Hide') }}">{{ t("Show") }}</button></div><small>{{ t("At least 8 characters.") }}</small>
+<label for="r-country">{{ t("Country") }}</label><select id="r-country" name="country" required>
+{% for key, cont in CONTINENTS.items() %}{% set ns = loc_countries(nations, lang)|selectattr("continent", "equalto", key)|list %}{% if ns %}<optgroup label="{{ t(cont) }}">{% for n in ns %}<option value="{{ n.code }}"{% if n.code == pick %} selected{% endif %}>{{ n.name }}</option>{% endfor %}</optgroup>{% endif %}{% endfor %}</select>
+<label for="r-city">{{ t("City, town or village") }}</label><input id="r-city" name="city" maxlength="120" autocomplete="off" data-place-from="r-country"><datalist id="r-cities"></datalist><input type="hidden" name="place_id" value=""><div class="plist" hidden></div><small class="phint">{{ t("Type your city, town or village. Add the commune or county to narrow the list.") }} {{ t("Place names: GeoNames, CC BY 4.0.") }}</small>
+<label for="r-prof">{{ t("What do you do?") }}</label>{{ trade_select("profession", "r-prof", "citizen") }}
+<script type="application/json" id="r-data">{{ cities|tojson }}</script>
+<script>(function(){var d=JSON.parse(document.getElementById("r-data").textContent),s=document.getElementById("r-country"),l=document.getElementById("r-cities");function f(){l.innerHTML="";(d[s.value]||[]).forEach(function(c){var o=document.createElement("option");o.value=c[0];l.appendChild(o);});}s.addEventListener("change",f);f();})();</script>
+<div class="plate warnbox"><p><b>{{ t("Real people only.") }}</b> {{ t("Every account belongs to a real person or company with a real identity. Accounts made to spam our systems are deleted, banned for life and reported to the authorities.") }}</p>
+<p>{{ t("Until you verify your identity with an ID document or company papers, you can post on common pages such as the feed only once every two days.") }}</p></div>
+<label class="check"><input type="checkbox" name="agree_rules" value="1" required> {{ t("I register with my real identity and accept these rules.") }}</label>
+{{ captcha_box() }}
+<button>{{ t("Become a citizen") }}</button></form>
+<p style="margin-top:16px">{{ t("Already a citizen?") }} <a href="/login">{{ t("Sign in") }}</a></p>
+{% else %}
+<h1>{{ t("Sign in") }}</h1>
+<form class="narrow" style="margin-top:22px" method="post" action="/login"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="l-email">{{ t("Email") }}</label><input id="l-email" name="email" type="email" required autocapitalize="none" autocomplete="email">
+<label for="l-pw">{{ t("Password") }}</label><div class="pwrow"><input id="l-pw" name="password" type="password" required autocomplete="current-password"><button type="button" class="alt small" data-pw data-show="{{ t('Show') }}" data-hide="{{ t('Hide') }}">{{ t("Show") }}</button></div>
+<button>{{ t("Sign in") }}</button></form>
+<p style="margin-top:16px"><a href="/forgot">{{ t("Forgot your password?") }}</a></p>
+<p style="margin-top:6px">{{ t("New here?") }} <a href="/register">{{ t("Become a citizen") }}</a></p>
+{% endif %}
+</div></div>
+{% endblock %}

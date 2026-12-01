@@ -1,0 +1,8 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ t(MARKETS[market]) }} - Econarca{% endblock %}{% block body %}
+<header class="plate mhead">{{ pic(MARKET_IMG[market], "", "(min-width:900px) 620px, 100vw") }}
+  <div><h1>{{ t(MARKETS[market]) }}</h1><p>{{ t(MARKET_INFO[market]) }}</p></div>
+</header>
+<p class="mfilter">{% if n %}<span class="tag">{{ n.name }}</span> <a href="/market/{{ market }}">{{ t("Show every country") }}</a>{% elif here %}<a href="/market/{{ market }}?c={{ here }}">{{ t("Show only my country") }}</a>{% endif %}
+{% if user %}<a class="btn" style="margin:0 0 0 auto" href="/listings/new">{{ t("New listing") }}</a>{% endif %}</p>
+{% include "_cards.html" %}
+{% endblock %}

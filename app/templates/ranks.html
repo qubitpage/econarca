@@ -1,0 +1,23 @@
+{% extends layout %}{% block title %}{{ t("Ranks and statistics") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Ranks and statistics") }}</h1>
+<p class="mfilter">{% if n %}<span class="tag">{{ n.name }}</span> <a href="/ranks?c=all">{{ t("Show every country") }}</a>{% else %}<span class="tag">{{ t("All countries") }}</span>{% if here %} <a href="/ranks?c={{ here }}">{{ t("Show only my country") }}</a>{% endif %}{% endif %}</p>
+<dl class="census" style="margin-top:0">
+  <div><dt>{{ t("USDC in circulation") }}</dt><dd>{{ s.held|usdc }}</dd></div>
+  <div><dt>{{ t("In escrow") }}</dt><dd>{{ s.escrow|usdc }}</dd></div>
+  <div><dt>{{ t("In nation treasuries") }}</dt><dd>{{ s.nations|usdc }}</dd></div>
+</dl>
+<div class="acc">
+<section><h2>{{ t("Standing") }}</h2><p class="soft">{{ t("Earned by completed orders, good reviews, checked qualifications, voting and holding office. Refunds lower it.") }}</p>
+<table>{% for r in top %}<tr><td class="num" style="width:2.2em">{{ loop.index }}</td><td><a href="/profile/{{ r.id }}">{{ r.display_name }}</a>{% if r.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}<br><small>{{ t(r.rank) }}{% if not n %} · {{ r.nation_name }}{% endif %}</small></td><td class="num money">{{ r.score }}</td></tr>
+{% else %}<tr><td class="soft">{{ t("Nobody has points yet.") }}</td></tr>{% endfor %}</table></section>
+<section><h2>{{ t("Public contribution") }}</h2><p class="soft">{{ t("Tax paid into the national treasury through completed sales.") }}</p>
+<table>{% for r in givers %}<tr><td class="num" style="width:2.2em">{{ loop.index }}</td><td><a href="/profile/{{ r.id }}">{{ r.display_name }}</a>{% if r.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}{% if not n %}<br><small>{{ r.nation_name }}</small>{% endif %}</td><td class="num money">{{ r.tax|usdc }}</td></tr>
+{% else %}<tr><td class="soft">{{ t("No taxes paid yet.") }}</td></tr>{% endfor %}</table></section>
+</div>
+<h2>{{ t("League of countries") }}</h2>
+<div class="tw"><table><tr><th></th><th>{{ t("Country") }}</th><th class="num">{{ t("Citizens") }}</th><th class="num">{{ t("Orders") }}</th><th class="num">{{ t("Output") }}</th><th class="num hide-s">{{ t("Treasury") }}</th></tr>
+{% for r in league %}<tr><td class="num">{{ loop.index }}</td><td>{% if flag(r.code) %}<img class="flagimg" src="{{ flag(r.code) }}" alt="" width="24" height="18" loading="lazy" style="vertical-align:-3px;margin-right:6px">{% endif %}<a href="/c/{{ r.code }}">{{ r.name }}</a></td>
+<td class="num">{{ r.citizens }}</td><td class="num">{{ r.orders }}</td><td class="num money">{{ r.output|usdc }}</td><td class="num hide-s">{{ r.treasury|usdc }}</td></tr>{% endfor %}</table></div>
+<h2>{{ t("Trade by market") }}</h2>
+<table style="max-width:560px">{% for key, name in MARKETS.items() %}<tr><td>{{ t(name) }}</td><td class="num">{{ vol[key].orders if key in vol else 0 }}</td><td class="num money">{{ (vol[key].volume if key in vol else 0)|usdc }}</td></tr>{% endfor %}</table>
+{% endblock %}

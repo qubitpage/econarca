@@ -1,0 +1,51 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Orders") }}</h1>
+<div style="margin-top:22px;max-width:680px">
+{% if rows %}{% for o in rows %}
+<article class="plate voucher">
+  <header><span class="serial">No. {{ "%06d"|format(o.id) }}</span><span class="stamp stamp-{{ o.status }}">{{ t(o.status) }}</span></header>
+  <h3>{{ o.title }}</h3>
+  <dl class="facts">
+    <div><dt>{{ t("Buyer") }}</dt><dd>{{ o.buyer_name }}</dd></div>
+    <div><dt>{{ t("Seller") }}</dt><dd>{{ o.seller_name }}</dd></div>
+    <div><dt>{{ t("Price") }}</dt><dd class="money">{{ o.price|usdc }}</dd></div>
+    {% if o.tracking_number %}{% set tr = track(o.tracking_number) %}<div><dt>{{ o.tracking_carrier or tr[0] or t("Carrier") }}</dt><dd>{% if tr[2] %}<a href="{{ tr[2] }}" target="_blank" rel="noopener nofollow">{{ o.tracking_number }}</a>{% else %}{{ o.tracking_number }}{% endif %}</dd></div>{% endif %}
+  </dl>
+  {% if o.stages %}<ol class="stages">{% for s in o.stages %}<li><span>{{ s.name }}</span><b class="num money">{{ s.amount|usdc }}</b>
+  {% if s.done %}<i class="ok">{{ t("released") }}</i>{% elif o.buyer_id == user.id and o.status in ("paid", "delivered") and (loop.first or o.stages[loop.index0 - 1].done) %}<form class="inline" method="post" action="/orders/{{ o.id }}/stage"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="i" value="{{ loop.index0 }}"><button class="small">{{ t("Release this stage") }}</button></form>{% elif o.status in ("paid", "delivered", "disputed") %}<i>{{ t("in escrow") }}</i>{% endif %}</li>{% endfor %}</ol>{% endif %}
+  {% if o.returned %}<p style="margin:8px 0 0"><small>{{ t("Returned to the buyer") }}: {{ o.returned|usdc }}</small></p>{% endif %}
+  {% if o.status in ("paid", "delivered", "completed") %}{% set cur = "received" if o.status == "completed" else ("delivered" if o.status == "delivered" else o.ship_status) %}
+  <ol class="shipsteps">{% for k, label in [("pending", "Paid, waiting for the seller"), ("preparing", "Preparing the order"), ("shipped", "Shipped"), ("delivered", "Delivered"), ("received", "Received")] %}
+  {% set order_ = ["pending", "preparing", "shipped", "delivered", "received"] %}<li class="{{ 'done' if order_.index(k) < order_.index(cur) else ('now' if k == cur else '') }}">{{ t(label) }}</li>{% endfor %}</ol>
+  {% if o.ship_status == "shipped" and o.track_state %}<p class="soft"><small>{{ t("Courier status") }}: {{ o.track_state|replace("_", " ") }}{% if o.track_checked %} &middot; {{ o.track_checked.strftime("%Y-%m-%d %H:%M") }} UTC{% endif %}</small></p>{% endif %}{% endif %}
+  {% if o.seller_id == user.id and o.status == "paid" %}
+  {% if o.ship_status == "pending" %}<form class="inline" method="post" action="/orders/{{ o.id }}/prepare"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("I am preparing the order") }}</button></form>{% endif %}
+  {% if o.ship_status in ("pending", "preparing") %}<form method="post" action="/orders/{{ o.id }}/ship"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <div class="rowf"><input name="tracking" aria-label="{{ t('Tracking number') }}" placeholder="{{ t('Tracking number') }}"><input name="carrier" aria-label="{{ t('Carrier') }}" placeholder="{{ t('Carrier (found automatically)') }}"></div>
+  {% if o.market in PHYSICAL %}<small>{{ t("For parcels, enter the tracking number from the courier or post office. Econarca follows the parcel and marks it delivered when the courier does.") }}</small>
+  <label class="check"><input type="checkbox" name="by_hand" value="1"> {{ t("Handed over in person, no courier") }}</label>{% else %}<input type="hidden" name="by_hand" value="1">{% endif %}
+  <button>{{ t("Mark shipped") }}</button></form>{% endif %}
+  <form class="inline" method="post" action="/orders/{{ o.id }}/deliver"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Mark delivered") }}</button></form>{% endif %}
+  {% if o.import_duty %}<p style="margin:8px 0 0"><small>{{ t("Import duty") }}: {{ o.import_duty|usdc }} ({{ t("in-game, to the treasury; real customs are separate") }})</small></p>{% endif %}
+  {% if o.status == "delivered" %}<p style="margin:8px 0 0"><small>{{ t("Releases to the seller automatically on") }} {{ (o.updated_at + release).strftime("%Y-%m-%d") }} {{ t("unless you open a dispute.") }}</small></p>{% endif %}
+  {% if o.buyer_id == user.id and o.status in ("paid", "delivered", "disputed") %}
+  <form class="inline" method="post" action="/orders/{{ o.id }}/confirm"><input type="hidden" name="csrf" value="{{ csrf }}"><button>{{ t("Confirm received") }}</button></form>{% endif %}
+  {% if o.buyer_id == user.id and o.status == "paid" %}
+  <form class="inline" method="post" action="/orders/{{ o.id }}/cancel" data-confirm="{{ t('Cancel this order and take the money back?') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Cancel order") }}</button></form>{% endif %}
+  {% if o.status == "disputed" or o.dispute_stage %}<p class="case-note"><b>{{ t("Case") }} {{ "%06d"|format(o.id) }}</b> &middot; {{ t({"talk": "Buyer and seller talk", "panel": "Reviewers decide", "staff": "Econarca staff decide", "proposed": "Time to appeal", "closed": "Closed"}.get(o.dispute_stage, "Open")) }}
+  <a class="t-btn small" href="/case/{{ o.id }}">{{ t("Open the case file") }}</a></p>{% endif %}
+  {% if o.buyer_id == user.id and o.status in ("paid", "delivered") %}<p class="case-note"><a href="/messages/{{ o.seller_id }}">{{ t("Write to the seller") }}</a> &middot; <a href="/case/{{ o.id }}">{{ t("Something is wrong: open a case") }}</a></p>{% endif %}
+  {% if o.seller_id == user.id and o.status in ("paid", "delivered", "disputed") %}
+  <form class="inline" method="post" action="/orders/{{ o.id }}/refund"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Refund buyer") }}</button></form>{% endif %}
+  {% if o.buyer_id == user.id and o.status == "completed" %}{% if o.reviewed %}<p style="margin:10px 0 0"><span class="stars">{{ "★" * o.reviewed }}<i>{{ "★" * (5 - o.reviewed) }}</i></span> {{ t("Your review") }} <form class="inline" method="post" action="/orders/{{ o.id }}/unreview"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove") }}</button></form></p>
+  {% else %}<details><summary>{{ t("Write a review") }}</summary><form method="post" action="/orders/{{ o.id }}/review"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="rv-{{ o.id }}">{{ t("Stars") }}</label><select id="rv-{{ o.id }}" name="rating">{% for i in [5, 4, 3, 2, 1] %}<option value="{{ i }}">{{ "★" * i }}</option>{% endfor %}</select>
+  <label for="rb-{{ o.id }}">{{ t("What was it like?") }}</label><textarea id="rb-{{ o.id }}" name="body" maxlength="1000" style="min-height:80px"></textarea>
+  <button>{{ t("Publish") }}</button></form></details>{% endif %}{% endif %}
+  {% if o.invoice_id %}<p style="margin:8px 0 0"><a href="/invoice/{{ o.invoice_id }}">{{ t("Invoice") }}</a></p>{% endif %}
+  {% set other = o.seller_id if o.buyer_id == user.id else o.buyer_id %}<p style="margin:10px 0 0"><a href="/messages/{{ other }}">{{ t("Message") }}</a></p>
+</article>{% endfor %}
+{% else %}<p class="empty">{{ t("No orders yet. Buy or sell something and it appears here.") }}</p>
+<p><a class="btn" href="/feed">{{ t("Buy") }}</a> <a class="btn ghost" href="/listings/new">{{ t("Offer something") }}</a></p>{% endif %}
+</div>
+{% endblock %}

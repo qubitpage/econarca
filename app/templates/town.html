@@ -1,0 +1,24 @@
+{% extends layout %}{% block title %}{{ n.name }} - Econarca{% endblock %}{% block body %}
+<section class="t-hello">
+  <div>{% if user %}<h1>{{ t("Hello") }}, {{ user.display_name.split()[0] }}</h1>{% else %}<h1>{{ t("A country you build by working.") }}</h1>{% endif %}
+  <p class="t-nation">{% if flag(n.code) %}<img src="{{ flag(n.code) }}" alt="" width="28" height="21">{% endif %}<b>{{ n.name }}</b> &middot; {{ stats.citizens }} {{ t("citizens") }} &middot; {{ stats.listings }} {{ t("offers") }} &middot; <a href="/world">{{ t("Change country") }}</a></p></div>
+  {% if not user %}<a class="t-btn big" href="/register">{{ t("Become a citizen") }}</a>{% endif %}
+</section>
+<div class="t-town" data-town>
+  <div class="t-town-pan">
+    <img class="t-town-art" src="/static/town/town-1920.webp" srcset="/static/town/town-960.webp 960w, /static/town/town-1920.webp 1920w" sizes="(min-width:1100px) 1100px, 200vw" alt="{{ t('The town of') }} {{ n.name }}" width="1920" height="1080">
+    <span class="t-cloud c1"></span><span class="t-cloud c2"></span>
+    {% for p in places_nav %}<a class="t-spot" href="{{ p.url }}" style="left:{{ p.x }}%;top:{{ p.y }}%" data-key="{{ p.key }}"><i></i><em>{{ t(p.name) }}</em><span><b>{{ t(p.name) }}</b><small>{{ t(p.what) }}</small></span></a>{% endfor %}
+  </div>
+  <p class="t-town-hint">{{ t("Tap a building to go in.") }}</p>
+</div>
+<section class="t-mkts"><h2>{{ t("Markets") }}</h2><div class="t-mkt-row">
+  {% for key, name in MARKETS.items() %}<a class="t-mkt m-{{ key }}" href="/market/{{ key }}?c={{ n.code }}"><b>{{ t(name) }}</b><small>{{ t(MARKET_INFO[key]) }}</small></a>{% endfor %}</div></section>
+{% if desk and desk.todo %}<section class="t-todo"><h2>{{ t("Needs you") }}</h2><div class="t-todo-row">
+  {% for label, value, url in desk.todo %}<a href="{{ url }}"><span>{{ t(label) }}</span>{% if value %}<b>{% if value is string %}{{ t("until") }} {% endif %}{{ value }}</b>{% endif %}</a>{% endfor %}</div></section>{% endif %}
+{% if posts %}<section class="t-feedpeek"><h2><a href="/square">{{ t("On the town square") }}</a></h2><div class="t-peek">
+  {% for p in posts %}<a class="t-peek-card" href="/square#p{{ p.id }}">{% if p.photo %}<img src="{{ photo(p.photo) }}" alt="" loading="lazy">{% endif %}<span><b>{{ p.shop_name or p.display_name }}</b>{{ p.body|truncate(110) }}</span></a>{% endfor %}</div></section>{% endif %}
+<section class="t-places"><h2>{{ t("Places in town") }}</h2><div class="t-place-grid">
+  {% for p in places_nav %}<a class="t-place-card" href="{{ p.url }}"><img src="/static/town/{{ p.art }}-960.webp" alt="" loading="lazy" width="960" height="540"><span><b>{{ t(p.name) }}</b><small>{{ t(p.what) }}</small></span></a>{% endfor %}
+</div></section>
+{% endblock %}

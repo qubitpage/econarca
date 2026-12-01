@@ -1,0 +1,16 @@
+{% extends layout %}{% block body %}
+<h1>{% if show_blocked %}{{ t("Blocked citizens") }}{% else %}{{ t("Messages") }}{% endif %}</h1>
+{% if show_blocked %}<p><a href="/messages">{{ t("All messages") }}</a></p>
+<div class="inbox">{% for b in blocked %}<a class="irow" href="/messages/{{ b.id }}">{% if b.photo %}<img class="avatar" src="{{ photo(b.photo) }}" alt="" width="48" height="48">{% else %}<span class="avatar" data-seal="citizen-{{ b.id }}" data-layers="4" data-w="2"></span>{% endif %}<span><b>{{ b.display_name }}</b></span></a>
+{% else %}<p class="empty">{{ t("Nobody is blocked.") }}</p>{% endfor %}</div>
+{% else %}
+<div class="inbox">
+{% for k in rows %}<a class="irow{% if k.unread %} new{% endif %}" href="/messages/{{ k.other_id }}">
+  {% if k.photo %}<img class="avatar" src="{{ photo(k.photo) }}" alt="" width="48" height="48">{% else %}<span class="avatar" data-seal="citizen-{{ k.other_id }}" data-layers="4" data-w="2"></span>{% endif %}
+  <span><b>{{ k.display_name }}</b>{% if k.status == "pending" %} <span class="tag">{% if k.requested_by == user.id %}{{ t("waiting for an answer") }}{% else %}{{ t("wants to contact you") }}{% endif %}</span>{% endif %}
+  <small>{{ (k.last_body or "")|truncate(70) }}</small></span>
+  {% if k.unread %}<span class="count">{{ k.unread }}</span>{% endif %}
+</a>{% else %}<p class="empty">{{ t("No conversations yet. Use Ask the seller on a listing, or Message on a profile.") }}</p>{% endfor %}
+</div>
+<p><a href="/messages/blocked">{{ t("Blocked citizens") }}</a></p>{% endif %}
+{% endblock %}

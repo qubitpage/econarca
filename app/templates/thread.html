@@ -1,0 +1,22 @@
+{% extends layout %}{% block title %}{{ other.display_name }} - Econarca{% endblock %}{% block body %}
+<header class="chead" style="padding-top:8px">
+  {% if other.photo %}<img class="avatar" src="{{ photo(other.photo) }}" alt="" width="48" height="48">{% else %}<span class="avatar" data-seal="citizen-{{ other.id }}" data-layers="4" data-w="2"></span>{% endif %}
+  <div><h1 style="font-size:clamp(20px,4vw,28px)"><a href="/profile/{{ other.id }}" style="color:inherit;text-decoration:none">{{ other.display_name }}</a></h1>
+  {% if about %}<p class="soft" style="margin:2px 0 0">{{ t("About") }}: <a href="/listing/{{ about.id }}">{{ about.title }}</a></p>{% endif %}</div>
+  <a class="btn ghost switch" href="/messages">{{ t("All messages") }}</a>
+  {% if not other.is_demo and not (k and k.status == "blocked") %}<form class="inline" method="post" action="/messages/{{ other.id }}/block"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Block") }}</button></form>{% endif %}
+</header>
+<div class="chat" data-chat="/messages/{{ other.id }}">{% include "_msgs.html" %}</div>
+{% if other.is_demo %}<p class="soft">{{ t("This is a demo citizen and cannot answer messages.") }}</p>
+{% elif k and k.status == "blocked" and k.blocked_by == user.id %}<p class="soft">{{ t("You blocked this citizen. They cannot write to you.") }}</p>
+<form method="post" action="/messages/{{ other.id }}/unblock"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Unblock") }}</button></form>
+{% elif k and k.status == "blocked" %}<p class="soft">{{ t("This conversation is closed.") }}</p>
+{% elif k and k.status == "pending" and k.requested_by == user.id %}<p class="flash">{{ t("Your request is waiting. You can write again once it is accepted.") }}</p>
+{% else %}
+{% if k and k.status == "pending" %}<div class="flash">{{ other.display_name }} {{ t("wants to contact you") }}.
+  <form class="inline" method="post" action="/messages/{{ other.id }}/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="small">{{ t("Accept") }}</button></form>
+  <form class="inline" method="post" action="/messages/{{ other.id }}/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Decline") }}</button></form></div>{% endif %}
+<form class="chat-send" method="post" action="/messages/{{ other.id }}/send"><input type="hidden" name="csrf" value="{{ csrf }}">{% if about %}<input type="hidden" name="listing" value="{{ about.id }}">{% endif %}
+<textarea name="body" required maxlength="2000" aria-label="{{ t('Message') }}" placeholder="{% if not k %}{{ t('Introduce yourself. The first message is a contact request.') }}{% else %}{{ t('Write a message') }}{% endif %}"></textarea>
+<button>{{ t("Send") }}</button></form>{% endif %}
+{% endblock %}

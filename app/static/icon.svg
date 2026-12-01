@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Econarca">
+  <title>Econarca</title>
+  <rect width="128" height="128" rx="28" fill="#FBF6EC"/>
+  <!-- the coin rising behind the ark -->
+  <circle cx="64" cy="42" r="24" fill="#E8B04B" stroke="#2B2A33" stroke-width="3.2"/>
+  <circle cx="64" cy="42" r="16" fill="none" stroke="#2B2A33" stroke-width="2.2" stroke-dasharray="2.6 3.2"/>
+  <path d="M64 31v22M58 36.5c0-2.6 2.6-4.2 6-4.2s6 1.4 6 4M58 47.5c0 2.6 2.6 4.2 6 4.2s6-1.6 6-4.2c0-6.6-12-4-12-10" fill="none" stroke="#2B2A33" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- the house on deck -->
+  <path d="M40 72V59h48v13" fill="#F1E3C6" stroke="#2B2A33" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M35 60l29-13 29 13" fill="#C8553D" stroke="#2B2A33" stroke-width="3.2" stroke-linejoin="round"/>
+  <rect x="47" y="62" width="8" height="7" rx="1.5" fill="#2B2A33"/><rect x="73" y="62" width="8" height="7" rx="1.5" fill="#2B2A33"/>
+  <!-- the wooden ark -->
+  <path d="M12 68c6 3 14 4 22 4h60c8 0 16-1 22-4-2 14-10 26-26 28H38C22 94 14 82 12 68z" fill="#A9432F" stroke="#2B2A33" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M18 78c10 4 82 4 92 0M24 87c14 3 66 3 80 0" fill="none" stroke="#2B2A33" stroke-width="2.2" stroke-linecap="round" opacity=".55"/>
+  <!-- water -->
+  <path d="M12 108c8 0 9-5 17-5s9 5 17 5 9-5 17-5 9 5 17 5 9-5 17-5 9 5 17 5" fill="none" stroke="#3E8FB0" stroke-width="3.6" stroke-linecap="round"/>
+</svg>

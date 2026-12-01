@@ -1,0 +1,38 @@
+{% extends layout %}{% from "_trade.html" import trade_select with context %}{% block body %}
+<h1>{{ t("New listing") }}{% if cq %} <small class="soft">{{ cq.done + 1 }} / {{ cq.total }}</small>{% endif %}</h1>
+{% if cq %}<div class="queue-bar" style="position:static"><progress max="{{ cq.total }}" value="{{ cq.done }}"></progress><form class="inline" method="post" action="/listings/many/stop"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Stop here") }}</button></form></div>{% endif %}
+{% if quota %}<p class="soft">{{ t("Main feed today: {n} of {max} used. Listings over the limit stay in your shop and in search.").replace("{n}", quota[0]|string).replace("{max}", quota[1]|string) }}</p>{% endif %}
+<div class="formwrap">
+<form class="narrow" style="margin-top:22px" method="post" action="/listings/new" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="n-market">{{ t("Market") }}</label><select id="n-market" name="market">{% for key, name in MARKETS.items() %}<option value="{{ key }}"{% if prev and prev.market == key %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}</select>
+<label for="n-cat">{{ t("Category") }}</label><select id="n-cat" name="category" data-cats><option value="">{{ t("Other") }}</option>
+{% for mk, cats in CATEGORIES.items() %}{% for key, name in cats.items() %}<option value="{{ key }}" data-m="{{ mk }}"{% if (l is defined and l.market == mk and l.category == key) or (prev and prev.market == mk and prev.category == key) %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}{% endfor %}</select><label for="n-title">{{ t("Title") }}</label><input id="n-title" name="title" required maxlength="120">
+<label for="l-trade">{{ t("Trade or industry") }}</label>{{ trade_select("trade", "l-trade", l.trade if l is defined else "", "Choose the closest one") }}
+{% include "_listing_extra.html" %}
+<label for="n-desc">{{ t("Description") }}</label><textarea id="n-desc" name="description" maxlength="10000" rows="10"></textarea>
+<small>{{ t("Write as much as you need. An empty line starts a new paragraph; a line starting with - becomes a list item.") }}</small>
+<label for="n-photos">{{ t("Photos (up to 12)") }}</label><input id="n-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+<small>{{ t("Photos are resized automatically. The first one is the cover.") }}</small>
+{% if real %}<label for="n-cur">{{ t("Paid in") }}</label><select id="n-cur" name="currency"><option value="test">{{ t("Test USDC") }}</option><option value="usdc"{% if user.money_mode == 'usdc' %} selected{% endif %}>{{ t("Real USDC") }}</option></select>{% endif %}
+<label for="n-price">{{ t("Price (USDC)") }}</label><input id="n-price" name="price" inputmode="decimal" required placeholder="25.00">
+{% include "_stages.html" %}
+{% if myfirm %}<label class="chk"><input type="checkbox" name="firm" value="1"{% if l is not defined or l.firm_id %} checked{% endif %}> {{ t("Offer this under the company name") }}: {{ myfirm.name }}</label>{% endif %}
+{% if myshop %}<input type="hidden" name="feed_box" value="1"><label class="chk"><input type="checkbox" name="in_feed" value="1"{% if l is not defined or l.in_feed %} checked{% endif %}> {{ t("Also show it in the market, not only on my business page") }}</label>
+<small>{{ t("Either way it is on your business page and can be found on Google.") }}</small>{% endif %}
+<label class="chk"><input type="checkbox" name="to_square" value="1" checked> {{ t("Also announce it on the town square") }}</label>
+<input name="square_text" maxlength="300" placeholder="{{ t('A few words for the square (optional)') }}" aria-label="{{ t('A few words for the square (optional)') }}">
+<button>{% if cq and cq.done + 1 < cq.total %}{{ t("Save and next") }}{% elif cq %}{{ t("Save and finish") }}{% else %}{{ t("Publish") }}{% endif %}</button></form>
+<aside class="howto">
+  <h2>{{ t("How selling works") }}</h2>
+  <ol class="hsteps">
+    <li><b>{{ t("You publish") }}</b><span>{{ t("Your offer appears in the market you choose, in your country and on your business page.") }}</span></li>
+    <li><b>{{ t("The buyer pays into escrow") }}</b><span>{{ t("The money is held safely until the work or the goods are delivered. Nobody can spend it in between.") }}</span></li>
+    <li><b>{{ t("You deliver") }}</b><span>{{ t("Mark the order as delivered. For big jobs, split the price into stages; each stage is paid when it is done.") }}</span></li>
+    <li><b>{{ t("You are paid") }}</b><span>{{ t("When the buyer confirms, or automatically after 7 days without a complaint.") }}</span></li></ol>
+  <h3>{{ t("Fees, by market") }}</h3>
+  <table class="feet">{% for key, name in MARKETS.items() %}<tr><td>{{ t(name) }}</td><td class="num">{{ "%.1f"|format(PLATFORM_FEES[key] / 100) }}%</td></tr>{% endfor %}</table>
+  <p class="soft" style="font-size:14px">{{ t("Your country also takes a small tax on each completed sale, set by the elected governor. It goes to the treasury.") }}</p>
+  {% if myshop %}<p>{{ t("It is published on your business page") }}: <a href="/shop/{{ myshop.id }}">{{ myshop.name }}</a></p>{% else %}<p><a href="/shop">{{ t("Set up your business page") }}</a></p>{% endif %}
+</aside>
+</div>
+{% endblock %}

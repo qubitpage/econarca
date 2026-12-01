@@ -1,0 +1,2378 @@
+0|Mercats
+1|Cartera
+2|Comandes
+3|Nacions
+4|Transparència
+5|Inicia la sessió
+6|Registra't
+7|Tanca la sessió
+8|El meu perfil
+9|Ven
+10|Pilot: només USDC de prova. Sense diners reals.
+11|Serveis en línia
+12|Feina a domicili
+13|Botigues
+14|Articles personals
+15|Local
+16|Últims anuncis
+17|Encara no hi ha res.
+18|Correu electrònic
+19|Contrasenya
+20|Nom visible
+21|Nació
+22|Crea el compte
+23|Saldo
+24|Reclama 1.000 USDC de prova
+25|Historial
+26|Nou anunci
+27|Mercat
+28|Títol
+29|Descripció
+30|Preu (USDC)
+31|Publica
+32|Compra ara
+33|Venedor
+34|Preu
+35|Comissió de la plataforma
+36|Impost de la nació
+37|El venedor rep
+38|Comprador
+39|Estat
+40|Marca com a lliurat
+41|Confirma la recepció
+42|Reemborsa el comprador
+43|Transportista
+44|Número de seguiment
+45|Ciutadans
+46|Tresoreria
+47|Producció
+48|Impost sobre serveis
+49|Impost sobre béns
+50|Desa
+51|Sobre mi
+52|Habilitats i oficis
+53|Titulacions
+54|Afegeix una titulació
+55|Emissor
+56|Any
+57|Enllaç de la prova (https)
+58|declarada
+59|verificada
+60|Comandes completades
+61|Anuncis
+62|Tanca l'anunci
+63|pagada
+64|lliurada
+65|completada
+66|reemborsada
+67|en disputa
+68|Un país que es construeix treballant.
+69|Ofereix un servei, ven el que fas, contracta un professional. La feina és real, el pagament és en USDC i els ciutadans governen la nació.
+71|Uneix-te
+72|Jo
+73|País
+74|Ciutadà des de
+75|Disseny, programació, traducció, classes: feina lliurada en línia.
+76|Paletes, lampistes, electricistes, netejadors: feina feta a casa teva.
+77|Productes nous de les botigues dels mateixos ciutadans.
+78|Coses de segona mà, venudes de ciutadà a ciutadà.
+79|Menjar, productes de l'hort i serveis a prop teu.
+80|Encara no hi ha anuncis. El teu pot ser el primer.
+81|Encara no hi ha moviments. Reclama els teus USDC de prova per començar.
+82|Encara no hi ha comandes. Compra o ven alguna cosa i apareixerà aquí.
+83|Encara no hi ha titulacions.
+84|Veure la meva pàgina pública
+85|Inicia la sessió per comprar
+86|prova
+87|Aixeta
+88|Comanda pagada
+89|Comanda alliberada
+90|Comanda reemborsada
+91|Control del llibre major
+92|USDC de prova emesos
+93|Retinguts en tots els comptes
+94|A les carteres dels ciutadans
+95|En comptes de garantia
+96|A les tresoreries de les nacions
+97|Comissions de la plataforma cobrades
+98|Cada unitat emesa està comptabilitzada.
+99|El llibre major no quadra. S'ha avisat l'operador.
+100|Món
+101|Tria per on entres
+102|països oberts
+103|s'obre més endavant
+104|Entra
+105|Capital
+106|Llengua
+107|Ciutats
+108|Països
+109|Canvia de país
+110|Tot el continent
+111|Toca un país al mapa o a la llista.
+112|Ciutat o poble
+113|A què et dediques?
+114|Professió
+115|Institucions
+116|Assemblea
+117|Europa
+118|Amèrica del Nord
+119|Amèrica del Sud
+120|Àfrica
+121|Àsia
+122|Oceania
+123|Mostra tots els països
+124|Mostra només el meu país
+125|Els ciutadans hi elegiran un governador i votaran els impostos del país.
+126|Guarda l'impost de cada comanda completada. Els ciutadans decideixen com es gasta.
+127|Cada país obert té els seus ciutadans, la seva tresoreria i els seus impostos. S'obriran més països a mesura que creixi el pilot.
+128|Ciutadà
+129|Pagès o productor
+130|Constructor
+131|Electricista, lampista o instal·lador
+132|Artesà o creador
+133|Dissenyador, programador o professional en línia
+134|Botiguer
+135|Forner, cuiner o amo de restaurant
+136|Missatger o conductor
+137|Importador o exportador
+138|Venedor de segona mà
+139|El meu compte
+140|Dades del passaport
+141|Seguretat
+142|Contrasenya actual
+143|Contrasenya nova
+144|Canvia la contrasenya
+145|Almenys 8 caràcters.
+146|Elimina
+147|Mostra
+148|Amaga
+149|Ja ets ciutadà?
+150|Ets nou aquí?
+151|El teu país no es pot canviar després d'unir-te.
+152|Sessió iniciada com a
+153|Número de ciutadà
+154|Afegeix una titulació
+155|T'uneixes com a ciutadà del país que triïs. El pilot només utilitza USDC de prova.
+156|Correu electrònic o contrasenya incorrectes.
+157|Perfil desat.
+158|Contrasenya canviada.
+159|La contrasenya actual no és correcta.
+160|La contrasenya ha de tenir almenys 8 caràcters
+161|Massa intents. Espera 15 minuts i torna-ho a provar.
+162|Et donem la benvinguda, ciutadà. Reclama els teus USDC de prova per començar.
+163|Aquest país encara no està obert.
+164|Tria un país que estigui obert
+165|No tens prou USDC a la cartera.
+166|Titulació afegida com a declarada.
+167|Titulació eliminada.
+168|Aquest correu electrònic ja està registrat
+169|S'han afegit 1.000 USDC de prova a la teva cartera.
+170|Pagat al compte de garantia. S'ha avisat el venedor que ho lliuri.
+171|Marcat com a lliurat.
+172|Confirmat. Els diners del compte de garantia s'han alliberat al venedor.
+173|Reemborsat al comprador.
+174|Les disputes les jutja un grup de tres revisors triats per sorteig.
+175|Casos oberts
+176|Casos revisats
+177|Vots emesos pels revisors
+178|Casos que esperen el teu vot
+179|Cas
+180|Comanda feta
+181|El comprador diu
+182|El venedor respon
+183|Encara no hi ha resposta.
+184|La teva decisió
+185|Torna els diners al comprador
+186|Paga el venedor
+187|El teu motiu
+188|Els noms del comprador i del venedor estan amagats als revisors. Dos vots decideixen el cas.
+189|Emet el meu vot
+190|Cap cas no t'espera.
+191|Has participat en
+192|Els teus casos
+193|Un grup de tres ciutadans està decidint.
+194|han votat.
+195|Encara no hi ha prou ciutadans per formar el grup: decidirà l'operador.
+196|Com funciona el tribunal
+197|El comprador obre una disputa. Els diners es queden al compte de garantia.
+198|Es trien per sorteig tres ciutadans dels dos països. Les parts i els ciutadans de demostració no poden ser revisors.
+199|El venedor pot respondre. Cada revisor llegeix les dues parts i vota amb un motiu per escrit.
+200|Dos vots decideixen: els diners tornen al comprador o van al venedor.
+201|El venedor encara pot reemborsar, o el comprador pot confirmar.
+202|Respon la disputa
+203|cas(os) esperen el teu vot.
+204|Disputes jutjades per ciutadans.
+205|El teu vot s'ha registrat. Gràcies per participar-hi.
+206|La teva resposta consta a l'expedient.
+207|Oficina d'estadística
+208|Estadístiques
+209|Segells
+210|més alt
+211|Xifres públiques de tota l'economia, comptades a partir del llibre major. Hi ha inclosos els intercanvis dels ciutadans de demostració, que fan servir USDC de prova.
+212|Comerç en 30 dies
+213|Velocitat del diner
+214|Distribució de la riquesa (Gini)
+215|Comerç per dia
+216|Comandes completades per dia
+217|Ciutadans nous per dia
+218|ciutadans
+219|ciutadans de demostració
+220|Preu mitjà per mercat
+221|On són els diners
+222|Velocitat del diner: comerç en 30 dies dividit pels USDC en circulació. Gini: 0 vol dir que tothom té el mateix, 1 vol dir que un sol ciutadà ho té tot.
+223|Xifres públiques de tota l'economia.
+224|Primera venda
+225|Primera compra
+226|Votant
+227|Deu comandes
+228|Qualificat
+229|En marxa
+230|Ha exercit un càrrec
+231|Revisor
+232|Propietari d'empresa
+233|Els meus anuncis
+234|Edita la pàgina de l'empresa
+235|comandes
+236|tancat
+237|Tanca
+238|Reobre
+239|Elimina
+240|Vols eliminar aquest anunci definitivament?
+241|Encara no tens cap anunci.
+242|Edita l'anunci
+243|Fotos
+244|Portada
+245|Afegeix fotos
+246|més permeses
+247|Per canviar una foto, marca Elimina a l'antiga i afegeix la nova.
+248|Vols cancel·lar aquesta comanda i recuperar els diners?
+249|Cancel·la la comanda
+250|Disputa
+251|Els diners es queden al compte de garantia. El venedor pot reemborsar, o el comprador pot confirmar; la resta la decidirà un tribunal de ciutadans.
+252|Alguna cosa no va bé
+253|Què ha anat malament?
+254|Obre una disputa
+255|Elimina la imatge
+256|Vols eliminar la pàgina de l'empresa? Els anuncis es mantenen.
+257|Elimina la pàgina de l'empresa
+258|Elimina la foto
+259|cancel·lada
+260|Comanda cancel·lada. Els teus USDC han tornat a la cartera.
+261|Disputa oberta. Els diners es queden al compte de garantia fins que es resolgui.
+262|Ressenya eliminada.
+263|Anunci actualitzat.
+264|Anunci reobert.
+265|Anunci tancat. Pots reobrir-lo quan vulguis.
+266|Anunci eliminat.
+267|Foto eliminada.
+268|Imatge eliminada.
+269|Pàgina de l'empresa eliminada. Els anuncis es mantenen al teu perfil.
+270|Comanda cancel·lada
+271|Mur
+272|Classificacions
+273|Missatges
+274|Missatge
+275|Tots els països
+276|Zona local
+277|Tot el país
+278|Tot
+279|Comanda
+280|Més recents
+281|Més valorats
+282|Preu més baix
+283|M'agrada
+284|No m'agrada
+285|Ressenyes
+286|Encara no hi ha ressenyes. Només els compradors que han completat una comanda en poden escriure.
+287|Pregunta primer al venedor
+288|Fotos (fins a 6)
+289|Les fotos es redimensionen automàticament. La primera és la portada.
+290|Crea la pàgina de la teva empresa
+291|Transportista (detectat automàticament)
+292|La teva ressenya
+293|Escriu una ressenya
+294|Estrelles
+295|Què tal ha anat?
+296|Revisa el que hem llegit del teu CV
+297|No es desa res fins que ho confirmis. Corregeix el que no sigui correcte. El fitxer del CV no es conserva.
+298|Titular
+299|Desa al meu perfil
+300|Cancel·la
+301|Afegeix
+302|La pàgina de la teva empresa
+303|Nom de l'empresa
+304|Què ofereixes?
+305|Una botiga, un taller, una consulta, una parada de pagès: una pàgina que reuneix el que ofereixes. Només cal el nom; afegeix la resta quan vulguis.
+306|Sobre l'empresa (opcional)
+307|Imatge o logotip (opcional)
+308|Veure la pàgina pública
+309|Productes
+310|Serveis
+311|Productes i serveis
+312|Menjar i productes locals
+313|Edita
+314|En oferta
+315|Empresa
+316|esperant resposta
+317|vol contactar amb tu
+318|Encara no hi ha converses. Fes servir Pregunta al venedor en un anunci, o Missatge en un perfil.
+319|Sobre
+320|Tots els missatges
+321|Aquest és un ciutadà de demostració i no pot respondre missatges.
+322|Aquesta conversa està tancada.
+323|La teva sol·licitud està en espera. Podràs tornar a escriure quan s'accepti.
+324|Presenta't. El primer missatge és una sol·licitud de contacte.
+325|Escriu un missatge
+326|Envia
+327|Classificacions i estadístiques
+328|USDC en circulació
+329|Posició
+330|Es guanya amb comandes completades, bones ressenyes, titulacions verificades, votant i exercint un càrrec. Els reemborsaments la rebaixen.
+331|Encara ningú té punts.
+332|Contribució pública
+333|Impost pagat a la tresoreria nacional a través de vendes completades.
+334|Encara no s'ha pagat cap impost.
+335|Lliga de països
+336|Comerç per mercat
+337|Nouvingut
+338|Resident
+339|Ciutadà de confiança
+340|Mestre
+341|Pilar de la nació
+342|La teva foto
+343|Puja una foto
+344|Omple el meu perfil amb el CV
+345|Fitxer del CV (PDF, Word .docx o text)
+346|Llegeix el meu CV
+347|El llegim, et mostrem què hem trobat i tu ho confirmes. El fitxer no es conserva.
+348|Mestre enrajolador, 12 anys d'experiència
+349|Enllaços a les teves altres pàgines
+350|Una pàgina per a la teva botiga, taller o consulta. Es veu al teu perfil i reuneix el que ofereixes.
+351|Foto desada.
+352|La pàgina de la teva empresa s'ha desat.
+353|Gràcies. La teva ressenya és pública.
+354|Perfil omplert amb el CV. Revisa'l i corregeix el que no sigui correcte.
+355|Passaport
+356|Obre el teu passaport
+357|Toca per obrir
+358|Demo
+359|Et donem la benvinguda, ciutadà. Aquest és el teu passaport. Obre'l.
+360|Edita les meves dades
+361|Governador
+362|Encara no hi ha governador
+363|Has votat.
+364|Vota o presenta't com a candidat.
+365|El teu país, els seus impostos i el que té.
+366|Registre
+367|Les teves dades i titulacions.
+368|registrat
+369|Compra serveis, productes i aliments locals.
+370|Taller
+371|Ofereix un servei o un producte.
+372|publicat
+373|Correus
+374|Comandes, lliuraments i números de seguiment.
+375|Els teus USDC, amb tots els moviments.
+376|Tribunal
+377|Disputes jutjades per ciutadans. S'obre més endavant.
+378|Duana
+379|Comerç entre països. S'obre més endavant.
+380|Els teus primers passos
+381|Reclama els teus USDC de prova
+382|Digues on vius i a què et dediques
+383|Ofereix un servei o un producte
+384|Vota un governador
+385|Compra o ven una vegada
+386|Un ciutadà t'ha proposat com a governador.
+387|Respon a l'Assemblea
+388|Els ciutadans trien el governador cada mes. El governador fixa els impostos dins d'uns límits establerts.
+389|Decideix la primera elecció.
+390|Canvia els impostos
+391|Límits: serveis d'1 a 5%, béns de 0,5 a 2%. S'aplica només a les comandes noves.
+392|Elecció
+393|Es tanca el
+394|vots emesos
+395|vots
+396|Proposat per
+397|El teu vot
+398|Vota
+399|Encara no hi ha candidats. Sigues el primer.
+400|t'ha proposat com a governador.
+401|Accepta
+402|Rebutja
+403|Retira la meva candidatura
+404|Presenta't com a candidat
+405|Què faràs com a governador?
+406|Proposa un altre ciutadà
+407|El número és al passaport de cada ciutadà. El ciutadà ha d'acceptar abans d'aparèixer a la llista.
+408|Proposa
+409|Aquí només poden votar els ciutadans d'aquest país.
+410|Butlletí oficial
+411|Encara no s'ha publicat res.
+412|T'has presentat a governador.
+413|Proposta enviada. Apareixerà a la llista quan el ciutadà accepti.
+414|Proposta rebutjada.
+415|Ja no ets candidat.
+416|El teu vot s'ha registrat. El pots canviar fins que es tanqui l'elecció.
+417|Impostos actualitzats i publicats al butlletí oficial.
+418|suspès
+419|Aquest compte està suspès. Escriu a support@econarca.com.
+420|Cerca
+421|Categoria
+422|Totes les categories
+423|Cerca anuncis
+424|Disseny
+425|Programació
+426|Escriptura i traducció
+427|Ensenyament
+428|Empresa i comptabilitat
+429|Foto i vídeo
+430|Obres i reparacions
+431|Lampisteria
+432|Electricitat
+433|Pintura
+434|Cuines i mobiliari a mida
+435|Jardí
+436|Neteja
+437|Llar
+438|Roba
+439|Artesania
+440|Menjar i beure
+441|Electrònica
+442|Bellesa
+443|Bicicletes i esport
+444|Música
+445|Llibres
+446|Mobles
+447|Fleca
+448|Fruita i verdura
+449|Llet i ous
+450|Menjars
+451|Mel i conserves
+452|Altres
+453|Convida
+454|El teu enllaç d'invitació
+455|Comparteix aquest enllaç. Les persones que s'hi uneixen són els ciutadans que has presentat.
+456|Ciutadans que has presentat
+457|Encara ningú.
+458|Cada mes, el 49% del benefici de la plataforma es reparteix entre els ciutadans segons la seva contribució: comissions dels ciutadans que has presentat (els seus primers 24 mesos) més el 70% de les comissions de les teves pròpies vendes, ampliat per fidelitat. No es paga res només per registres.
+459|s'hi ha unit
+460|Dret d'importació
+461|Els productes comprats a un altre país paguen un dret d'importació al país del comprador. Cada govern fixa la seva pròpia taxa, del 0 al 5%.
+462|Exportacions
+463|Importacions
+464|Comerç entre països
+465|S'allibera automàticament al venedor el
+466|tret que obris una disputa.
+467|Elimina el meu compte
+468|S'eliminen el teu perfil, anuncis, missatges i pàgina d'empresa. Les comandes i ressenyes es mantenen sense el teu nom. Això no es pot desfer.
+469|Primer acaba o cancel·la les teves comandes obertes.
+470|Compte eliminat.
+471|Dret d'importació %
+472|vendes completades
+473|Copia
+474|Pagament per fases (opcional)
+475|Per a feines fetes per fases. El comprador paga tot al compte de garantia i allibera cada fase quan es completa.
+476|Fase
+477|Part %
+478|Cada fase necessita un nom i una part en percentatge.
+479|Les fases són només per a serveis i feina a domicili.
+480|Fes servir de dues a quatre fases d'almenys 5% cadascuna que sumin 100%.
+481|Aquesta fase no es pot alliberar.
+482|Allibera les fases per ordre.
+483|Pagat per fases
+484|Allibera aquesta fase
+485|alliberada
+486|al compte de garantia
+487|Fase alliberada al venedor.
+488|Retornat al comprador
+489|Diari
+490|Avisos i ofertes de feina dels ciutadans, al costat del butlletí oficial.
+491|Avís
+492|Oferta de feina
+493|Es busca
+494|Esdeveniment
+495|Tot
+496|Publica un avís
+497|Tipus
+498|Text
+499|Només els ciutadans d'aquest país poden publicar al seu diari.
+500|Posa un títol a l'avís.
+501|Tria un tipus d'avís.
+502|El límit és de tres avisos al dia.
+503|El teu avís és al diari.
+504|Avís eliminat.
+505|Encara no hi ha avisos. Sigues el primer a publicar-ne un.
+506|Llegeix el diari
+507|Butlletí oficial
+508|Empresa
+509|Una empresa és un nom públic i un equip. Cada persona cobra pels seus propis anuncis.
+510|Invitacions
+511|et convida a unir-te a
+512|Funda una empresa
+513|Nom de l'empresa
+514|Sobre l'empresa
+515|Funda l'empresa
+516|Persones
+517|Fundador
+518|Membre
+519|convidat
+520|Convida un ciutadà
+521|Edita l'empresa
+522|Vols tancar aquesta empresa? Els anuncis es queden amb els seus venedors.
+523|Tanca l'empresa
+524|Deixa l'empresa
+525|Encara no hi ha res en oferta amb aquest nom.
+526|Ofereix això amb el nom de l'empresa
+527|Ofert per
+528|Treballa a
+529|Convida a la meva empresa
+530|invitació(ns) esperen la teva resposta.
+531|Treballa amb altres persones sota un sol nom.
+532|Empresa fundada. Convida les persones amb qui treballes.
+533|Desat.
+534|Invitació enviada. Apareix al seu passaport.
+535|Et donem la benvinguda a l'empresa.
+536|Invitació rebutjada.
+537|Has deixat l'empresa.
+538|Eliminat de l'empresa.
+539|Empresa tancada.
+540|Posa un nom a l'empresa.
+541|Ja pertanys a una empresa. Deixa-la primer.
+542|Ja existeix una empresa amb aquest nom.
+543|Només ho pot fer el fundador.
+544|Cap ciutadà té aquest número.
+545|De moment, una empresa pot tenir fins a 50 persones.
+546|Aquesta invitació ja no és oberta.
+547|El fundador no pot marxar. Tanca l'empresa.
+548|Alcalde
+549|Encara no hi ha alcalde
+550|L'alcalde parla en nom de la ciutat. L'escullen cada mes els ciutadans que hi viuen.
+551|S'elegeix un alcalde quan hi viuen tres ciutadans.
+552|ciutadans hi viuen
+553|Què faràs com a alcalde?
+554|Indica la teva ciutat a les teves dades per participar-hi.
+555|Encara no hi viu ningú.
+556|Anuncis d'aquesta ciutat
+557|Encara no hi ha res en oferta des d'aquesta ciutat.
+558|Només ho poden fer els ciutadans que viuen en aquesta ciutat.
+559|Ets a la llista de candidats.
+560|Candidatura retirada.
+561|El teu vot s'ha registrat.
+562|Aquest candidat no és a la llista.
+563|Canvi de comissió anunciat
+564|Les noves taxes s'apliquen a les comandes comprades a
+565|Avui
+566|Ciutat, poble o llogaret
+567|Escriu la teva ciutat, poble o llogaret. Afegeix el municipi o la comarca per reduir la llista.
+568|Noms de lloc: GeoNames, CC BY 4.0.
+569|Grups
+570|Reuneix-te al voltant d'un ofici, un interès o un lloc. Publica, comenta i coneix la resta de membres.
+571|sol·licitud(s) d'ingrés esperen la teva resposta.
+572|Cerca grups
+573|Tema
+574|Tots els temes
+575|Només el meu país
+576|Els meus grups
+577|A tot el món
+578|grup tancat
+579|membres
+580|sol·licitat
+581|Cap grup coincideix. Crea el primer.
+582|Crea un grup
+583|Nom del grup
+584|De què va el grup?
+585|Per a qui és?
+586|Grup tancat: la gent demana d'unir-s'hi i només els membres llegeixen les publicacions
+587|Crea el grup
+588|Creat per
+589|Inicia la sessió per unir-t'hi
+590|Demana unir-t'hi
+591|Uneix-te al grup
+592|Retira la sol·licitud
+593|Deixa el grup
+594|Tots els grups
+595|Comparteix alguna cosa amb el grup
+596|Foto (opcional)
+597|Publica
+598|Aquest és un grup tancat. Només els membres en llegeixen les publicacions.
+599|Escriu un comentari
+600|Vols eliminar aquesta publicació?
+601|Elimina la publicació
+602|Encara no hi ha res publicat. Sigues el primer.
+603|Membres
+604|Propietari
+605|Edita el grup
+606|Vols eliminar aquest grup i les seves publicacions?
+607|Elimina el grup
+608|grup(s) als quals pertanys.
+609|Coneix gent que comparteix el teu ofici o interès.
+610|Oficis i construcció
+611|Agricultura i jardineria
+612|Menjar i cuina
+613|Tecnologia
+614|Artesania i creació
+615|Vida local
+616|Cultura i arts
+617|Esport i natura
+618|Aprenentatge i llengües
+619|Grup creat. Comparteix-ne la pàgina per atraure gent.
+620|Ja ets al grup.
+621|Sol·licitud enviada. Ho decideix el propietari del grup.
+622|Has deixat el grup.
+623|Eliminat del grup.
+624|Grup eliminat.
+625|Posa un nom al grup.
+626|Ja existeix un grup amb aquest nom.
+627|Pots gestionar fins a cinc grups.
+628|Només ho pot fer el propietari del grup.
+629|Primer uneix-te al grup.
+630|Aquest grup ja no existeix.
+631|El propietari no pot marxar. Elimina el grup.
+632|Escriu alguna cosa o afegeix una foto.
+633|El límit és de vint publicacions al dia.
+634|Aquesta publicació ja no existeix.
+635|Primer escriu un comentari.
+636|No pots eliminar aquesta publicació.
+637|No pots eliminar aquest comentari.
+638|Compra i ven
+639|El meu país
+640|Tota l'economia
+641|Ajuda
+642|Compra
+643|La pàgina de la meva empresa
+644|Inici del país
+645|La meva ciutat
+646|Menú
+647|Com funciona
+648|Fes-me una visita
+649|Tot el que s'ofereix: serveis, feina a domicili, productes de botiga, articles de segona mà i menjar local. Filtra per país, ciutat, mercat o categoria.
+650|Ofereix un servei, una feina que saps fer, un producte o alguna cosa que ja no necessites. Tu poses el preu; els compradors paguen a un compte de garantia.
+651|Edita, posa en pausa o elimina el que ofereixes i canvia'n les fotos.
+652|El que has comprat i el que has venut. Aquí pots marcar com a lliurat, confirmar, alliberar una fase, cancel·lar, reemborsar o obrir una disputa.
+653|El teu saldo i tots els pagaments d'entrada i sortida. Al pilot, aquí reclames USDC de prova gratuïts.
+654|Converses privades. Un contacte nou ha de demanar-ho primer; tu acceptes o rebutges.
+655|Una pàgina pública per a la teva botiga, taller o servei, amb els teus anuncis.
+656|Treballa amb altres persones sota un sol nom. Convida gent; cadascú cobra pels seus propis anuncis.
+657|Els cinc mercats del teu país, la seva tresoreria, el seu governador i els últims anuncis.
+658|Tria el governador cada mes, presenta't com a candidat i consulta els impostos que fixa el governador.
+659|Avisos, ofertes de feina i esdeveniments publicats pels ciutadans, al costat del butlletí oficial.
+660|Les persones i els anuncis de la teva ciutat o poble, i el seu alcalde electe.
+661|Les disputes entre comprador i venedor les jutgen tres revisors triats per sorteig. És possible que et cridin a participar-hi.
+662|L'dret d'importació que cada país aplica als productes comprats a l'estranger, i el comerç entre països.
+663|Els ciutadans amb millor posició, els qui més contribueixen i com es comparen els països.
+664|El teu enllaç d'invitació, i la bonificació mensual repartida entre els ciutadans que porten comerç real.
+665|La teva llar: identitat, posició, els segells que has guanyat i les portes a totes les institucions.
+666|Foto, lloc, professió, titulacions, CV, xarxes socials i contrasenya.
+667|Com et veuen els altres ciutadans.
+668|El mapa: continents, països i ciutats. Entra a qualsevol país obert per fer-hi un cop d'ull.
+669|Tots els països amb els seus ciutadans, producció i taxes d'impostos.
+670|La prova que cada unitat de diner està comptabilitzada, i qualsevol canvi de comissió anunciat.
+671|Tot el que hi ha a Econarca i per a què serveix cada part.
+672|Què és Econarca, els teus primers deu minuts i com funciona una compra.
+673|Una visita breu pel menú. Dura mig minut.
+674|Escriu-nos quan alguna cosa no estigui clara o no funcioni.
+675|Com funciona Econarca
+676|Econarca és una nació de persones que intercanvien coses reals: serveis, feina a domicili, productes de botiga, articles de segona mà i menjar local.
+677|Ets ciutadà del teu país. Els ciutadans trien un governador, paguen un petit impost pel que venen i resolen les disputes amb el seu propi tribunal.
+678|Durant el pilot, tots els diners són USDC de prova. Aquí res costa ni guanya encara diners reals.
+679|Els teus primers deu minuts
+680|Aconsegueix el passaport
+681|Registra't, tria el teu país i la teva ciutat, poble o llogaret.
+682|Obre la Cartera i agafa els diners de prova gratuïts, per poder provar de comprar.
+683|Digues a què et dediques
+684|Afegeix la teva professió, habilitats, una foto i les teves titulacions, o puja el teu CV.
+685|Ofereix alguna cosa
+686|Obre Ven i publica un servei, una feina, un producte o un article, amb fotos i un preu.
+687|Compra alguna cosa
+688|Troba-ho a Compra i paga. Els diners esperen al compte de garantia fins que rebis allò que has pagat.
+689|Participa
+690|Vota el teu governador, uneix-te a un grup, llegeix el diari.
+691|Com funciona una compra
+692|Tu pagues. Els diners surten de la teva cartera i esperen al compte de garantia. El venedor encara no hi pot tocar.
+693|El venedor lliura i marca la comanda com a lliurada, amb un número de seguiment per als paquets.
+694|Tu confirmes i el venedor cobra. Si no fas res durant 7 dies, la comanda s'allibera sola.
+695|Si alguna cosa no va bé, obre una disputa. El venedor et pot reemborsar, o ho decideixen tres revisors.
+696|On van els diners
+697|El comprador paga el preu publicat. El venedor el rep menys la comissió de la plataforma i l'impost del país; tots dos es mostren a cada anunci abans de comprar.
+698|L'impost va a la tresoreria del país del venedor. Les taxes són públiques i el governador només les pot canviar dins d'uns límits establerts.
+699|Què fa cada menú
+700|Tens dubtes? Escriu a
+701|Et donem la benvinguda a Econarca
+702|Tot el que ofereixen els ciutadans, a prop teu o a qualsevol lloc.
+703|Ofereix la teva feina, els teus productes o coses que ja no necessites.
+704|Segueix el que has comprat i venut. Confirma o obre una disputa.
+705|La teva identitat i les portes a les institucions del teu país.
+706|Aquest és el teu saldo. Toca'l per obrir la cartera.
+707|Totes les parts d'Econarca, amb una línia sobre per a què serveixen. També hi ha la guia.
+708|Següent
+709|Omet
+710|Fet
+711|Què és aquesta pàgina?
+712|Empreses
+713|Empreses i professionals
+714|Botigues, tallers, granges i professionals per país, ciutat i ofici.
+715|Professionals
+716|Àmbit
+717|Tots els àmbits
+718|Ofici
+719|Tots els oficis
+720|Nom o servei
+721|ofereix
+722|Encara no coincideix ningú. Canvia els filtres.
+723|Cap empresa coincideix. Canvia els filtres o crea la teva.
+724|Ofici o sector
+725|Tria el més proper
+726|Serveis o productes, separats per comes (opcional)
+727|Amb un ofici, la pàgina apareix al directori d'empreses d'aquest ofici i de la teva ciutat.
+728|Construcció i reformes
+729|Constructor general
+730|Paleta i mestre d'obres
+731|Fuster
+732|Teulader
+733|Enrajolador
+734|Guixaire i instal·lador de pladur
+735|Pintor i decorador
+736|Instal·lador de terres
+737|Instal·lador de finestres i portes
+738|Instal·lador d'aïllament i façanes
+739|Formigó i fonaments
+740|Muntador de bastides
+741|Enderroc i excavació
+742|Contractista de paviments i paisatgisme
+743|Arquitecte
+744|Enginyer d'estructures
+745|Topògraf
+746|Cap d'obra
+747|Interiorista
+748|Instal·lacions i reparacions de la llar
+749|Lampista
+750|Electricista
+751|Tècnic de calefacció
+752|Instal·lador de gas
+753|Aire condicionat i ventilació
+754|Instal·lador de plaques solars
+755|Manyà
+756|Reparació d'electrodomèstics
+757|Manetes
+758|Escura-xemeneies
+759|Control de plagues
+760|Instal·lador d'alarmes i càmeres
+761|Perforació de pous i sistemes d'aigua
+762|Tècnic d'ascensors
+763|Neteja, jardí i llar
+764|Neteja de cases
+765|Neteja d'oficines i locals
+766|Neteja de vidres
+767|Neteja d'alfombres i tapisseria
+768|Bugaderia i planxa
+769|Jardiner
+770|Podador d'arbres
+771|Assistent de la llar
+772|Mudances
+773|Retirada de residus i runa
+774|Retirada de neu
+775|Vehicles i transport
+776|Mecànic d'automòbils
+777|Electricista d'automòbils
+778|Carrosseria i pintura d'automòbils
+779|Servei de pneumàtics
+780|Rentat i detall d'automòbils
+781|Inspecció de vehicles
+782|Reparació de motos
+783|Reparació de bicicletes
+784|Taxi i xofer privat
+785|Missatgeria i repartiment
+786|Transport de mercaderies
+787|Conductor d'autobús i autocar
+788|Grua i assistència en carretera
+789|Professor d'autoescola
+790|Lloguer de cotxes i furgonetes
+791|Reparació de maquinària agrícola
+792|Reparació i serveis nàutics
+793|Agricultura, silvicultura i pesca
+794|Agricultor de conreus
+795|Hortolà
+796|Fruiter
+797|Ramader
+798|Ramader de llet
+799|Aviram i ous
+800|Apicultor
+801|Viticultor
+802|Pastor
+803|Pescador i piscicultor
+804|Guardabosc i llenyataire
+805|Viver de plantes
+806|Contractista agrícola
+807|Cultivador de bolets
+808|Cultivador d'herbes i flors
+809|Agrònom
+810|Pastisseria i pastissos
+811|Carnisser
+812|Formatger
+813|Restaurant
+814|Cafeteria
+815|Menjar ràpid i per emportar
+816|Càtering
+817|Cuiner
+818|Cambrer de bar i barista
+819|Cambrer
+820|Conserves i menjar casolà
+821|Cervesera, celler o destil·leria
+822|Botiga de queviures
+823|Parada de mercat
+824|Moliner
+825|Gelats i dolços
+826|Botigues i productes
+827|Roba i calçat
+828|Electrònica i telèfons
+829|Ordinadors i accessoris
+830|Productes per a la llar i el jardí
+831|Materials de construcció
+832|Eines i ferreteria
+833|Llibres i papereria
+834|Joguines i articles infantils
+835|Articles d'esport
+836|Cosmètics i perfums
+837|Joieria i rellotges
+838|Flors i plantes
+839|Articles per a mascotes
+840|Farmàcia i productes de salut
+841|Antiguitats i col·leccionisme
+842|Recanvis d'automòbil
+843|Botiga de segona mà
+844|Regals i records
+845|Instruments musicals
+846|Botiga en línia
+847|Artesania i fabricació
+848|Sastre i modista
+849|Sabater
+850|Ebenista
+851|Ferrer i manyà
+852|Soldador
+853|Terrissaire i ceràmica
+854|Vidrier
+855|Orfebre i joier
+856|Marroquiner
+857|Tapisser
+858|Impremta
+859|Picapedrer
+860|Teixits i punt
+861|Fabricant d'espelmes i sabons
+862|Fabricant de joguines
+863|Mecanitzador i operari de CNC
+864|Impressió 3D
+865|Fabricant d'embalatges
+866|Operari de fàbrica
+867|Reparació de rellotges
+868|Reparació de telèfons i electrònica
+869|Tecnologia i programari
+870|Desenvolupador de programari
+871|Desenvolupador web
+872|Desenvolupador d'aplicacions mòbils
+873|Desenvolupador de videojocs
+874|Analista de dades
+875|Enginyer d'IA i aprenentatge automàtic
+876|Administrador de sistemes
+877|Especialista en ciberseguretat
+878|Suport informàtic i reparació d'ordinadors
+879|Instal·lador de xarxes
+880|Administrador de bases de dades
+881|Provador de programari
+882|Dissenyador UX i UI
+883|Enginyer d'electrònica i sistemes encastats
+884|Enginyer de robòtica
+885|Serveis de núvol i allotjament
+886|Disseny, mitjans i arts
+887|Dissenyador gràfic
+888|Il·lustrador
+889|Fotògraf
+890|Videògraf i editor de vídeo
+891|Animador i artista 3D
+892|Músic
+893|Cantant
+894|DJ i tècnic de so
+895|Actor i intèrpret
+896|Pintor i escultor
+897|Escriptor i redactor publicitari
+898|Periodista
+899|Traductor i intèrpret
+900|Locutor
+901|Dissenyador de moda
+902|Tatuador
+903|Editor i corrector
+904|Màrqueting i vendes
+905|Màrqueting digital
+906|Gestor de xarxes socials
+907|Especialista en SEO
+908|Publicitat
+909|Relacions públiques
+910|Agent comercial
+911|Estudis de mercat
+912|Promotor d'esdeveniments
+913|Consultor de marca
+914|Centre de trucades i atenció al client
+915|Empresa, finances i dret
+916|Comptable
+917|Auxiliar comptable
+918|Assessor fiscal
+919|Auditor
+920|Advocat
+921|Notari
+922|Consultor financer
+923|Agent d'assegurances
+924|Consultor d'empreses
+925|Selecció de personal i recursos humans
+926|Gestor de projectes
+927|Assistent virtual
+928|Secretari i administració d'oficina
+929|Agent immobiliari
+930|Administrador de finques
+931|Agent de duanes
+932|Intermediari de préstecs i hipoteques
+933|Fundador o directiu d'empresa
+934|Educació i formació
+935|Mestre d'escola
+936|Professor particular
+937|Professor d'idiomes
+938|Professor de música
+939|Mestre de parvulari
+940|Professor universitari
+941|Formador professional
+942|Entrenador esportiu
+943|Professor de ball
+944|Preparació d'exàmens
+945|Educador d'educació especial
+946|Bibliotecari
+947|Creador de cursos en línia
+948|Salut i cures
+949|Metge
+950|Dentista
+951|Infermer
+952|Farmacèutic
+953|Fisioterapeuta
+954|Psicòleg i terapeuta
+955|Òptic
+956|Dietista
+957|Llevadora
+958|Cura de gent gran
+959|Cangur i mainadera
+960|Massatgista
+961|Veterinari
+962|Tècnic dental
+963|Sanitari d'emergències
+964|Logopeda
+965|Tècnic de laboratori clínic
+966|Bellesa i benestar
+967|Perruquer
+968|Barber
+969|Esteticista
+970|Manicura i pedicura
+971|Maquillador
+972|Spa i sauna
+973|Entrenador personal
+974|Monitor de ioga i pilates
+975|Turisme, hostaleria i esdeveniments
+976|Hotel o pensió
+977|Turisme rural
+978|Guia turístic
+979|Agent de viatges
+980|Organitzador d'esdeveniments
+981|Serveis per a casaments
+982|Animador infantil
+983|Lloguer d'espais
+984|Càmping
+985|Guia de muntanya i esquí
+986|Recepcionista
+987|Energia, indústria i medi ambient
+988|Enginyer elèctric
+989|Enginyer mecànic
+990|Enginyer químic
+991|Enginyer civil
+992|Tècnic industrial
+993|Mineria i pedreres
+994|Petroli i gas
+995|Energies renovables
+996|Aigua i sanejament
+997|Reciclatge i gestió de residus
+998|Consultor mediambiental
+999|Tècnic de laboratori
+1000|Inspector de qualitat
+1001|Responsable de seguretat i salut
+1002|Logística i comerç
+1003|Operari de magatzem
+1004|Transitari
+1005|Majorista
+1006|Embalador
+1007|Despatxador
+1008|Serveis postals
+1009|Serveis marítims i portuaris
+1010|Serveis d'aviació
+1011|Serveis ferroviaris
+1012|Operador de carretó elevador
+1013|Servei públic i comunitat
+1014|Funcionari
+1015|Treballador social
+1016|Guàrdia de seguretat
+1017|Bomber i rescat
+1018|Policia
+1019|Militar
+1020|Clergue
+1021|Treballador d'ONG i caritat
+1022|Serveis funeraris
+1023|Dinamitzador comunitari
+1024|Animals i mascotes
+1025|Ensinistrador de gossos
+1026|Perruquer de mascotes
+1027|Cuidador de mascotes i passejador de gossos
+1028|Criador d'animals
+1029|Escola d'equitació i quadres
+1030|Ferrador
+1031|Ciència i recerca
+1032|Investigador
+1033|Biòleg
+1034|Químic
+1035|Físic
+1036|Matemàtic i estadístic
+1037|Geòleg
+1038|Economista
+1039|Historiador i arqueòleg
+1040|Meteoròleg
+1041|Estudiant
+1042|Jubilat
+1043|Persona a la llar
+1044|Cercant feina
+1045|Peó
+1046|Treballador de temporada
+1047|Autònom
+1048|Altra ocupació
+1049|Mostra la pàgina de la meva empresa a Google i altres cercadors
+1050|Mostra el meu perfil a Google i altres cercadors
+1051|Mostra els meus anuncis a Google i altres cercadors
+1052|Decideixes tu. Pots desactivar-ho en qualsevol moment; els cercadors treuen la pàgina a la visita següent.
+1053|Enviant…
+1054|Pujant
+1055|La foto pesa més de 20 MB. Tria'n una de més petita.
+1056|No s'ha enviat. Comprova la connexió i torna-ho a provar.
+1057|què és aquesta institució
+1058|Per a què serveix
+1059|Qui la dirigeix
+1060|Què hi pots fer
+1061|Els diners
+1062|La llar de la teva nació: els mercats, les institucions i la gent.
+1063|Els ciutadans. Trien un governador cada mes; ningú no és amo d'un país.
+1064|Explora els cinc mercats, obre les institucions, coneix empreses i grups, llegeix el diari.
+1065|Un petit impost sobre cada venda va a la tresoreria del país. Els ciutadans decideixen com es gasta.
+1066|On es governa el país: eleccions, impostos i el butlletí oficial.
+1067|El governador, elegit per un mes pels ciutadans, amb un vot cadascú.
+1068|Vota, presenta't com a candidat, proposa un altre ciutadà i llegeix cada decisió al butlletí oficial.
+1069|El governador fixa l'impost sobre les vendes (serveis d'1 a 5%, béns de 0,5 a 2%) i l'dret d'importació (de 0 a 5%). Els diners van a la tresoreria, mai al governador.
+1070|Els diners públics del país: cada unitat recaptada i cada unitat gastada, a la vista de tothom.
+1071|El governador proposa cada pagament; els ciutadans l'aproven o el refusen amb el seu vot.
+1072|Mira d'on han vingut els diners, vota les propostes de despesa i comprova cada pagament.
+1073|Només es permeten cinc finalitats: ajudes per als nouvinguts, promoció dels venedors locals, formació, premis de concursos i obres públiques. El governador no en pot cobrar res.
+1074|On es resol un desacord entre comprador i venedor.
+1075|Tres ciutadans triats per sorteig per a cada cas. Ni l'operador, ni el governador.
+1076|Si et criden, llegeix les dues parts i vota. Si ets en una disputa, explica el teu cas a la comanda.
+1077|El pagament en disputa es queda al compte de garantia fins que els revisors decideixin qui el rep. Els revisors encara no cobren.
+1078|La frontera entre països: què cobra cadascun pels productes comprats a l'estranger.
+1079|El governador de cada país fixa el seu dret d'importació, entre 0 i 5%.
+1080|Compara drets d'importació i mira quant ven i compra cada país als altres.
+1081|El dret d'importació el paga el comprador a sobre del preu i va a la tresoreria del país del comprador. Els serveis creuen fronteres sense cost.
+1082|El tauler d'anuncis del país: avisos, ofertes de feina, ofertes de compra i esdeveniments.
+1083|Qualsevol ciutadà pot publicar, fins a tres avisos al dia. El butlletí oficial al seu costat és el registre oficial.
+1084|Publica un avís, respon-ne un per missatge i segueix el que ha decidit el govern.
+1085|Publicar és gratuït.
+1086|Les xifres públiques de tota l'economia, iguals per a tothom.
+1087|Ningú no les edita: es compten a partir del llibre major i de les comandes.
+1088|Mira quant es produeix i es comercia, on, i com es comparen els països.
+1089|Tots els imports mostrats són USDC de prova durant el pilot.
+1090|La teva ciutat, poble o llogaret: la seva gent, empreses i anuncis.
+1091|Un alcalde elegit cada mes, quan hi viuen tres ciutadans.
+1092|Troba empreses i veïns locals, presenta't a alcalde, vota.
+1093|Una ciutat encara no té pressupost propi; els diners públics els guarda la tresoreria del país.
+1094|La prova que els diners quadren.
+1095|El llibre major: cada pagament s'hi anota dues vegades i els totals han de coincidir.
+1096|Comprova que els diners emesos són iguals als diners retinguts i consulta qualsevol canvi de comissió anunciat.
+1097|La comissió de la plataforma (d'1,5 a 5% segons el mercat) paga els servidors, el desenvolupament i el suport; el 49% del benefici es reparteix entre els ciutadans amb la bonificació per contribució.
+1098|Cada país només gasta la seva tresoreria per votació pública: el governador proposa un pagament i els ciutadans l'aproven o el refusen.
+1099|Els diners públics del país: d'on han vingut i les despeses que voten els ciutadans.
+1100|Esperant un vot
+1101|Ingressos per origen
+1102|Impost sobre
+1103|Total recaptat
+1104|Pagat
+1105|Propostes de despesa
+1106|Una proposta s'aprova amb més sí que no i almenys tres votants. Aleshores el pagament es fa automàticament.
+1107|a
+1108|La votació es tanca el
+1109|Sí
+1110|No
+1111|Retira la proposta
+1112|Encara no hi ha propostes.
+1113|Proposa un pagament
+1114|Finalitat
+1115|Import (USDC)
+1116|Destinatari (número de ciutadà)
+1117|Per què aquest pagament?
+1118|Un pagament pot ser com a màxim el 30% de la tresoreria.
+1119|El governador no pot ser el destinatari.
+1120|Propostes decidides
+1121|Encara no s'ha fet cap pagament.
+1122|Últims moviments
+1123|Encara no s'ha mogut res.
+1124|Ajudes per als nouvinguts
+1125|Promoció dels venedors locals
+1126|Formació
+1127|Premis de concursos
+1128|Obres públiques
+1129|refusada
+1130|caducada
+1131|retirada
+1132|Només el governador pot proposar un pagament.
+1133|Tria una finalitat.
+1134|El destinatari ha de ser un ciutadà d'aquest país.
+1135|Explica el pagament en una o dues frases.
+1136|Introdueix un import que la tresoreria pugui cobrir.
+1137|Pot haver-hi fins a tres propostes obertes alhora.
+1138|Aquesta proposta està tancada.
+1139|El destinatari no pot votar aquest pagament.
+1140|Proposta publicada. Els ciutadans poden votar durant tres dies.
+1141|Proposta retirada.
+1142|Adreça de la meva pàgina pública
+1143|Adreça de la pàgina de la meva empresa
+1144|Lletres, xifres i guions. Aquest és l'enllaç que comparteixes.
+1145|Enllaç per compartir
+1146|Afegeix un producte o servei
+1147|Fes servir de 3 a 30 lletres, xifres o guions per a l'adreça.
+1148|Aquesta adreça ja està en ús. Tria'n una altra.
+1149|Fes servir de 3 a 40 lletres, xifres o guions per a l'adreça de la teva empresa.
+1150|Amèrica Central i el Carib
+1151|Estic disponible per treballar
+1152|Quina feina, quan i on
+1153|Enrajolat i pintura, caps de setmana, a menys de 30 km de Cluj
+1154|No cal una pàgina d'empresa. Els ciutadans que busquen treballadors et veuen a Empreses, Professionals, Disponibles per treballar.
+1155|Mostra el meu CV a la meva pàgina pública
+1156|Mostra el meu perfil i el meu CV a Google i altres cercadors
+1157|El meu CV
+1158|Experiència laboral, formació i llengües. Afegeix-les a mà o llegeix-les del fitxer del CV a Dades del passaport.
+1159|Experiència laboral
+1160|Formació
+1161|Llengües
+1162|Afegeix experiència laboral
+1163|Afegeix formació
+1164|Afegeix una llengua
+1165|Nivell
+1166|nadiu, fluid, B2
+1167|Càrrec
+1168|Curs o titulació
+1169|Empresa contractant
+1170|Escola o universitat
+1171|Ciutat i país
+1172|Des de l'any
+1173|Fins a l'any
+1174|buit = fins ara
+1175|Què feies
+1176|Què vas estudiar
+1177|Afegeix al meu CV
+1178|ara
+1179|Disponible per treballar
+1180|Només tu veus aquí el teu CV. Activa'l a Les meves dades per mostrar-lo a tothom.
+1181|No hem trobat línies de feina o formació amb dates en aquest fitxer. Les pots afegir a mà a El meu CV.
+1182|Escriu almenys el títol.
+1183|El teu CV ja té 60 línies. Elimina'n una primer.
+1184|Afegit al teu CV.
+1185|Línia del CV desada.
+1186|Eliminat del teu CV.
+1187|A la tresoreria
+1188|Cada comanda completada paga un petit impost al país, i els compradors de l'estranger paguen dret d'importació. Aquests diners esperen aquí fins que els ciutadans decideixin com gastar-los.
+1189|D'on ve
+1190|Pagat per decisió dels ciutadans
+1191|Com es gasten els diners
+1192|Ningú no gasta la tresoreria sol. Cada ronda passa per cinc passos, cadascun amb un termini, i tots els passos són públics.
+1193|Ara, fins al
+1194|Ronda
+1195|Llegeix les propostes de sota i dona suport a les que vulguis. Quan acabin els dies de propostes, passen les cinc amb més suport.
+1196|Pressupost d'aquesta ronda
+1197|la meitat de la tresoreria
+1198|El governador i el consell decideixen quant del pressupost de la ronda rep cadascuna de les cinc. Els imports passen al vot dels ciutadans quan el governador i una majoria del consell els han signat. Si no decideixen a temps, els imports es fixen proporcionalment al suport que ha rebut cada proposta.
+1199|Fixat fins ara
+1200|demanat
+1201|Desa i signa els imports
+1202|Signa el repartiment
+1203|Signat per
+1204|/
+1205|Així és com el governador i el consell proposen repartir els diners. Vota sí per pagar-ho, no per mantenir els diners a la tresoreria. Decideix almenys el 51% dels vots ponderats; han de votar almenys cinc ciutadans.
+1206|El governador no ha decidit a temps, així que els imports s'han fixat proporcionalment al suport.
+1207|Total
+1208|votants
+1209|Sí, que es pagui
+1210|No, que es quedin els diners
+1211|Ho pots canviar fins que es tanqui la votació.
+1212|La teva veu compta
+1213|Creix amb la teva posició, fins a tres vegades.
+1214|Propostes
+1215|Les cinc finalistes
+1216|Els diners van a
+1217|suport
+1218|Retira
+1219|Donat suport
+1220|Encara no hi ha cap proposta en aquesta ronda. Qualsevol ciutadà amb el rang de Resident pot fer la primera.
+1221|Proposa com utilitzar els diners
+1222|Per a què són els diners?
+1223|Què pagaran els diners i què hi guanyen els ciutadans?
+1224|Qui rep els diners?
+1225|Una empresa d'aquest país
+1226|Un ciutadà
+1227|Import demanat (USDC)
+1228|Fins al pressupost de la ronda
+1229|Una proposta per ciutadà i ronda. El governador i el consell no poden rebre diners.
+1230|Publica la proposta
+1231|Per proposar, necessites el rang de Resident (20 punts de posició) i 14 dies com a ciutadà. Fins llavors pots donar suport a propostes.
+1232|Governador i consell
+1233|El governador elegit nomena fins a quatre assessors. Junts fixen els imports al pas 3; cap d'ells no pot rebre diners d'una ronda ni votar-hi.
+1234|veure el perfil
+1235|Encara no hi ha governador: els imports es fixen proporcionalment al suport.
+1236|assessor
+1237|No hi ha assessors nomenats.
+1238|Nomena un assessor
+1239|Contra els comptes falsos
+1240|Cada veu compta segons la posició del ciutadà, d'1 a 3 vegades. Un compte nou sense cap comanda completada, vot ni servei com a revisor compta 0.
+1241|Els comptes compten a partir del 14è dia.
+1242|Diversos comptes registrats des de la mateixa xarxa compten un cop en conjunt.
+1243|Qui rebria diners no pot donar-hi suport ni votar-los, ni tampoc els comptes de la seva xarxa.
+1244|El governador i el consell no poden rebre diners de les rondes que decideixen.
+1245|Cada pagament és una anotació pública al llibre major, amb el nom de qui el rep.
+1246|Què vol dir cada finalitat
+1247|On han anat els diners
+1248|Rondes anteriors
+1249|Últims moviments del compte de la tresoreria
+1250|Forn nou per a la fleca del poble
+1251|Número de ciutadà o adreça pública, per exemple EA00000012
+1252|Número de ciutadà o adreça pública
+1253|Ajudes per a empreses
+1254|Diners per començar o fer créixer l'empresa d'un ciutadà: eines, existències, un taller, un web.
+1255|Ajuda per als nouvinguts
+1256|Un primer impuls per als ciutadans que acaben d'arribar: les seves primeres eines o el primer anunci.
+1257|Una feina feta per a tothom en una ciutat o poble, pagada al ciutadà que la fa: neteja, reparacions, plantacions.
+1258|Formació i cursos
+1259|Un curs, una classe o un certificat per als ciutadans que volen aprendre un ofici.
+1260|Publicitat que porta compradors als venedors del país.
+1261|Concursos i premis
+1262|Un concurs amb premis: la millor botiga, la millor foto, la millor ressenya del mes.
+1263|Comunitat i cultura
+1264|Esdeveniments, grups, diaris locals i altres coses que uneixen els ciutadans.
+1265|Qualsevol ciutadà proposa com utilitzar els diners i qui els rep. Els ciutadans donen suport a les propostes que els agraden.
+1266|Cinc finalistes
+1267|Passen les cinc propostes amb més suport.
+1268|Imports
+1269|El governador i el consell fixen quant rep cadascuna de les cinc.
+1270|Vot dels ciutadans
+1271|Cada ciutadà vota el repartiment. Decideix almenys el 51% dels vots ponderats.
+1272|Pagament
+1273|Els diners van de la tresoreria a cada persona esmentada, al llibre major públic.
+1274|Només el governador nomena el consell.
+1275|El governador ja presideix el consell.
+1276|El consell té quatre assessors com a màxim.
+1277|Un assessor ha de ser un ciutadà d'aquest país amb posició.
+1278|Un assessor no pot estar registrat des de la mateixa xarxa que el governador.
+1279|Només ho pot fer el governador o l'assessor.
+1280|Les propostes estan tancades en aquesta ronda. La ronda següent s'obre després de la votació.
+1281|Per proposar, necessites el rang de Resident (20 punts de posició) i 14 dies com a ciutadà.
+1282|Tria per a què són els diners.
+1283|Posa un títol a la proposta i explica en unes frases què paguen els diners i què hi guanyen els ciutadans.
+1284|Ja tens una proposta en aquesta ronda.
+1285|Aquesta pàgina d'empresa no existeix.
+1286|Els diners han d'anar a un ciutadà o a una empresa d'aquest país.
+1287|El governador i el consell no poden rebre diners d'una ronda que decideixen.
+1288|El suport està tancat per a aquesta proposta.
+1289|No pots donar suport a una proposta que et paga a tu o a la teva pròpia xarxa.
+1290|Només l'autor la pot retirar, i només mentre les propostes són obertes.
+1291|Els imports només es fixen al pas 3 d'una ronda.
+1292|Només el governador fixa els imports.
+1293|Posa un import almenys a una proposta.
+1294|Encara no hi ha cap repartiment per signar.
+1295|Només els membres del consell signen el repartiment.
+1296|Ara no hi ha cap repartiment per votar.
+1297|El governador i el consell fixen els imports; el vot és dels altres ciutadans.
+1298|Rebries diners d'aquest repartiment, així que no el votes.
+1299|Només hi participen els ciutadans d'aquest país.
+1300|Aquest compte no hi participa.
+1301|La teva veu compta a partir del 14è dia com a ciutadà.
+1302|La teva veu compta quan tens posició: una comanda completada, un vot o un servei com a revisor.
+1303|Proposta publicada. Els ciutadans hi poden donar suport fins que acabin els dies de propostes.
+1304|Suport retirat.
+1305|Imports desats i signats. Passen al vot dels ciutadans quan una majoria del consell els hagi signat.
+1306|Has signat el repartiment.
+1307|El teu vot s'ha registrat. El pots canviar fins que es tanqui la votació.
+1308|Assessor nomenat.
+1309|Eliminat del consell.
+1310|Els ciutadans. Qualsevol proposa un ús, passen les cinc més recolzades, el governador i el seu consell fixen els imports, i tots els ciutadans voten el repartiment.
+1311|Proposa un ús (una ajuda a una empresa, obres públiques, formació i més), dona suport a propostes, vota el repartiment i comprova cada pagament.
+1312|Set finalitats, des d'ajudes a empreses fins a comunitat i cultura. El governador i el consell no poden rebre diners, i els vots es ponderen per posició, de manera que els comptes falsos no compten per a res.
+1313|Els diners públics del país: d'on vénen, com decideixen els ciutadans gastar-los i on han anat.
+1314|El que et necessita avui, els teus diners i el teu país.
+1315|Hola
+1316|Et necessita:
+1317|fins al
+1318|Els teus diners
+1319|Les teves ofertes
+1320|Comandes obertes
+1321|No hi ha res esperant-te. Ofereix alguna cosa o mira què venen els teus veïns.
+1322|Comandes per lliurar
+1323|Lliuraments per confirmar
+1324|Casos que esperen el teu veredicte
+1325|Missatges no llegits
+1326|Vota el repartiment de la tresoreria
+1327|Dona suport a una proposta de la tresoreria
+1328|Encara no hi ha fotos. Els anuncis amb fotos es venen millor.
+1329|El venedor no ha afegit fotos.
+1330|Com funciona vendre
+1331|Tu publiques
+1332|La teva oferta apareix al mercat que triïs, al teu país i a la pàgina de la teva empresa.
+1333|El comprador paga al compte de garantia
+1334|Els diners es guarden amb seguretat fins que es lliura la feina o els productes. Ningú no els pot gastar entremig.
+1335|Tu lliures
+1336|Marca la comanda com a lliurada. Per a feines grans, divideix el preu en fases; cada fase es paga quan es completa.
+1337|Cobres
+1338|Quan el comprador confirma, o automàticament passats 7 dies sense cap queixa.
+1339|Comissions, per mercat
+1340|El teu país també cobra un petit impost per cada venda completada, fixat pel governador elegit. Va a la tresoreria.
+1341|Pàgina d'inici
+1342|Econarca està en manteniment un moment. Pots mirar-ho tot; els canvis estan en pausa.
+1343|Poble
+1344|Plaça
+1345|Disseny antic
+1346|Enviant.
+1347|El poble de:
+1348|Toca un edifici per entrar-hi.
+1349|A la plaça del poble
+1350|Llocs del poble
+1351|Tria el teu país
+1352|Cerca un país
+1353|Mapa del món. Arrossega per moure, desplaça o pessiga per fer zoom, toca un país.
+1354|Carregant el mapa
+1355|Amplia
+1356|Redueix
+1357|Tot el món
+1358|Tots els països en llista
+1359|Què hi ha de nou a la teva feina o al teu poble?
+1360|Foto
+1361|Publica com a
+1362|per publicar, donar m'agrada i comentar.
+1363|comentaris
+1364|La plaça és tranquil·la. Sigues el primer a publicar.
+1365|Publicacions anteriors
+1366|Pel poble
+1367|Anuncia-ho també a la plaça del poble
+1368|Unes paraules per a la plaça (opcional)
+1369|Ajuntament
+1370|Elegeix el governador, mira com treballa el consell i els impostos que fixa.
+1371|Els diners del país: què ha entrat i en què han decidit gastar-los els ciutadans.
+1372|Jutjat
+1373|Tres ciutadans triats per sorteig resolen les disputes entre comprador i venedor.
+1374|Cinc parades: feina en línia, feina a domicili, botigues, segona mà, menjar local.
+1375|Casal dels gremis
+1376|Totes les empreses i professionals del país, per ofici i població.
+1377|Plaça del poble
+1378|El que publiquen avui ciutadans i empreses. Digues la teva, dona m'agrada, comenta.
+1379|Les teves comandes: lliura, confirma, allibera una fase, obre una disputa.
+1380|Banc
+1381|La teva cartera: saldo, tots els pagaments, diners de prova gratuïts al pilot.
+1382|Avisos, feines i esdeveniments, al costat del butlletí oficial.
+1383|Casals
+1384|Grups al voltant d'un ofici, una afició o un lloc.
+1385|Port
+1386|Comerç amb altres països i el dret d'importació que cobra cadascun.
+1387|Observatori
+1388|Les xifres de tota l'economia, comptades a partir del llibre major.
+1389|Aquest compte no pot publicar.
+1390|Escó buit
+1391|El governador nomena fins a quatre assessors entre ciutadans de bona reputació. Junts fixen quant rep cada ús del pressupost; després els ciutadans voten.
+1392|Elecció del consell
+1393|Quatre escons. Cada ciutadà té un vot per al consell; són elegits els quatre amb més vots.
+1394|Presenta't al consell
+1395|De qui seràs la veu al consell?
+1396|Et pots presentar a un sol càrrec a cada elecció. Presentar-te al consell et treu de la llista de governador.
+1397|Membre del consell
+1398|Els ciutadans trien els quatre membres del consell, amb un vot cadascú, de manera que el consell representa més que la majoria. Amb el governador fixen quant rep cada ús del pressupost; després els ciutadans voten.
+1399|Els ciutadans trien cada mes el governador i els quatre membres del consell. Junts fixen els imports al pas 3; cap d'ells no pot rebre diners d'una ronda ni votar-hi.
+1400|Dimiteix
+1401|Encara no hi ha consell elegit. La propera elecció omplirà els escons.
+1402|T'has presentat al consell.
+1403|Has dimitit del consell.
+1404|Els membres del consell els elegeixen els ciutadans. Només el membre pot dimitir.
+1405|Un altre país
+1406|Estàs publicant a la plaça d'un altre país. Ho pots fer tres vegades al dia.
+1407|Sigues amable i no t'allunyis del tema. Les paraules grolleres, les publicacions repetides i les allaus d'enllaços s'aturen automàticament.
+1408|editat
+1409|Opcions
+1410|Reaccions
+1411|Comparteix
+1412|Enllaç copiat.
+1413|Ets aquí
+1414|Foto anterior
+1415|Foto següent
+1416|Pantalla completa
+1417|mes
+1418|Pilot: els preus són en USDC de prova. Aquí no canvia de mans cap diner real; si us trobeu en persona, també podeu acordar pagar en moneda local.
+1419|empresa:
+1420|detalls
+1421|Comparteix en un dels teus grups
+1422|Grup
+1423|Unes paraules (opcional)
+1424|Comparteix al grup
+1425|Més d'aquest venedor
+1426|Copia l'enllaç
+1427|On es fa la feina o on es pot veure l'article. Els compradors cerquen per ciutat.
+1428|Escriu tant com necessitis. Una línia buida comença un paràgraf nou; una línia que comenci per - es converteix en un element de llista.
+1429|Fotos (fins a 12)
+1430|Algunes paraules no s'han acceptat. Al quadre hi ha una versió més amable: revisa-la i torna a publicar.
+1431|Massa enllaços en una publicació. En pots posar tres com a màxim.
+1432|Si us plau, no ho escriguis tot en majúscules.
+1433|Si us plau, no repeteixis el mateix caràcter o paraula moltes vegades.
+1434|Ja has publicat aquest text. Canvia'l o publica alguna cosa nova.
+1435|Pots publicar a la plaça d'un altre país tres vegades al dia.
+1436|Només l'autor pot canviar aquesta publicació.
+1437|Ja has escrit aquest comentari aquí.
+1438|Massa comentaris en poc temps. Espera una mica i torna-ho a provar.
+1439|Només l'autor pot canviar aquest comentari.
+1440|Ja has publicat aquest text en aquest grup.
+1441|Aquesta oferta s'ha compartit en aquest grup en els últims set dies.
+1442|Introdueix un import vàlid
+1443|L'import ha d'estar entre 0,01 i 1.000.000
+1444|Introdueix una adreça de correu electrònic vàlida
+1445|Introdueix un nom visible
+1446|Aquesta comanda no està en disputa.
+1447|El taulell d'USDC de prova està tancat de moment.
+1448|Els USDC de prova ja s'han reclamat per a aquest compte
+1449|Un compte d'administrador no es pot eliminar des del web.
+1450|Anunci no trobat
+1451|No pots comprar el teu propi anunci
+1452|Aquesta comanda no es pot marcar com a lliurada
+1453|Aquesta comanda no es pot confirmar
+1454|Aquesta comanda no es pot reemborsar
+1455|Només es pot cancel·lar una comanda que encara no s'ha lliurat.
+1456|Digues què ha anat malament, en una o dues frases.
+1457|Aquesta comanda no es pot disputar.
+1458|Tria un mercat
+1459|Introdueix un títol
+1460|Introdueix la ciutat, poble o llogaret on s'ofereix.
+1461|Algunes paraules del títol o de la descripció no s'han acceptat. Reescriu-les.
+1462|Aquesta oferta ja no està disponible.
+1463|Introdueix el número de ciutadà de la persona que proposes.
+1464|Acció desconeguda.
+1465|Tria primer el fitxer del teu CV.
+1466|No s'ha trobat res d'útil en aquest CV. Omple els camps a mà o prova un PDF amb text real.
+1467|Contrasenya incorrecta. No s'ha canviat res.
+1468|Escriu el motiu d'aquest canvi. No s'ha canviat res.
+1469|Això no sembla un codi de verificació de Google.
+1470|Cases i pisos
+1471|Cotxes i vehicles
+1472|Pisos, cases, terrenys i oficines, en venda o lloguer, de particulars i agències.
+1473|Cotxes, motos, furgonetes i recanvis, de particulars i concessionaris.
+1474|Programari i aplicacions
+1475|Llicències de programari
+1476|Pisos
+1477|Cases
+1478|Terrenys
+1479|Oficines i locals
+1480|Habitacions
+1481|Cases de vacances
+1482|Cotxes
+1483|Motos
+1484|Furgonetes i camions
+1485|Maquinària agrícola
+1486|Peces i accessoris
+1487|Vaixells
+1488|Venda o lloguer
+1489|Superfície (m²)
+1490|Planta
+1491|Any de construcció
+1492|Calefacció
+1493|Marca
+1494|Model
+1495|Quilòmetres
+1496|Combustible
+1497|Caixa de canvis
+1498|En venda
+1499|En lloguer, per mes
+1500|Gasolina
+1501|Dièsel
+1502|Híbrid
+1503|Elèctric
+1504|GLP
+1505|Manual
+1506|Automàtic
+1507|M'agrada
+1508|M'encanta
+1509|Divertit
+1510|Sorprenent
+1511|Trist
+1512|Ben fet
+1513|Centre de resolució
+1514|Com va el cas
+1515|Personal
+1516|Pas següent el
+1517|Si el venedor no respon abans d'aquesta data, els diners tornen automàticament al comprador.
+1518|Si ningú no recorre abans d'aquesta data, la decisió té efecte.
+1519|Si els revisors no acaben abans d'aquesta data, decideix el personal d'Econarca.
+1520|Obre un cas
+1521|Primer escriu al venedor: la majoria de problemes s'acaben allà. Obre un cas quan parlar no hagi servit. Els diners es queden al compte de garantia fins que el cas es resolgui.
+1522|Quin tipus de problema és?
+1523|Què es va acordar
+1524|L'oferta, el preu, la data, què incloïa.
+1525|Què es va demanar o canviar després
+1526|Què ha anat malament
+1527|Proves: fotos dels productes o de la feina, captures de missatges (fins a 8)
+1528|Obre el cas
+1529|L'oferta, tal com era
+1530|Problema
+1531|Expedient del cas
+1532|Personal d'Econarca
+1533|Proves
+1534|Encara no hi ha res a l'expedient.
+1535|La teva resposta
+1536|Import a retornar (només per a un reembossament parcial)
+1537|Explica
+1538|Proves (fins a 8 fotos)
+1539|Envia la meva resposta
+1540|L'oferta del venedor
+1541|Retorna una part dels diners
+1542|Soluciona el problema abans d'una data
+1543|Demana una decisió
+1544|Es pot fer quan el venedor ha respost, o passats tres dies.
+1545|Recorre la decisió
+1546|Només amb fets nous. El personal d'Econarca revisarà tot el cas.
+1547|Recurs
+1548|Afegeix proves
+1549|Afegeix a l'expedient
+1550|Decideix segons les proves i el que es va acordar. Els noms del comprador i del venedor se't amaguen.
+1551|Com es decideixen els casos i les lleis que et protegeixen
+1552|Casos tancats
+1553|Resolts entre les dues parts
+1554|Revisors qualificats
+1555|Com es resol un problema
+1556|Primer parleu
+1557|Escriu a l'altra part des de la comanda. La majoria de problemes s'acaben allà.
+1558|Obre un cas amb proves
+1559|Digues què es va acordar, què es va demanar després i què ha anat malament; afegeix fotos. Els diners es queden al compte de garantia.
+1560|El venedor té tres dies
+1561|Reembossament, reembossament parcial, una solució abans d'una data, o la seva versió amb proves. Si no respon, es reemborsa automàticament.
+1562|Decideixen revisors qualificats
+1563|Si continueu en desacord, tres revisors amb un llarg historial net decideixen: reembossament, pagar el venedor o repartir. Mai per sorteig.
+1564|Recurs al personal
+1565|En dos dies, amb fets nous. Les comandes d'alt valor sempre passen al personal d'Econarca.
+1566|Els teus casos
+1567|Fes-te revisor
+1568|Els revisors són ciutadans amb un llarg historial net. Se'ls tria per a cada cas segons l'experiència al mateix mercat i els pocs casos que han tingut últimament, mai per sorteig, i mai si han comerciat amb alguna de les parts.
+1569|Ciutadà des de fa almenys 90 dies
+1570|Almenys 10 comandes completades
+1571|Cap cas perdut l'últim any
+1572|Ets a la llista de revisors.
+1573|Surt de la llista
+1574|Guia del revisor
+1575|Decideix només segons el que es va acordar i les proves de l'expedient.
+1576|La falta de prova de lliurament compta en contra del venedor; la falta de prova d'un defecte compta en contra del comprador.
+1577|Tria repartir quan les dues parts tenen una mica de raó.
+1578|No contactis mai amb les parts. Comunica qualsevol conflicte d'interessos i no votis.
+1579|He llegit la guia i la seguiré.
+1580|Uneix-te als revisors
+1581|Encara no pots revisar casos: mira què et falta.
+1582|Econarca connecta compradors i venedors. El contracte de cada comanda és entre el comprador i el venedor; Econarca no hi és part i no es fa responsable dels productes ni de la feina. El que fa Econarca és guardar els diners en un compte de garantia i dur un procés just i documentat per decidir qui els rep.
+1583|Els passos i els seus terminis
+1584|El comprador obre un cas amb proves. L'oferta tal com era quan es va pagar la comanda es conserva a l'expedient.
+1585|El venedor té 3 dies per respondre. Si no respon, el comprador és reemborsat automàticament.
+1586|Si no hi ha acord, tres revisors qualificats decideixen en 3 dies: reembossament, pagar el venedor o repartir.
+1587|La decisió té efecte als 2 dies tret que una part recorri amb fets nous; llavors decideix el personal d'Econarca.
+1588|Les comandes de 500 USDC o més, i els casos sense prou revisors qualificats, els decideix el personal d'Econarca.
+1589|Qui pot revisar
+1590|Un ciutadà des de fa almenys 90 dies, amb almenys 10 comandes completades i cap cas perdut l'últim any, que hagi llegit la guia del revisor. Mai algú que hagi comerciat amb alguna de les parts o s'hagi registrat des de la mateixa xarxa. Els revisors veuen el cas sense els noms de les parts.
+1591|Lleis aplicables
+1592|Directiva 2011/83/UE sobre els drets dels consumidors: quan compres a distància a una empresa, normalment tens 14 dies per desistir.
+1593|Directiva (UE) 2019/771 sobre la venda de béns: els béns comprats a una empresa han de ser conformes al contracte, amb una garantia legal d'almenys dos anys.
+1594|Reglament de Serveis Digitals de la UE (UE) 2022/2065: els mercats en línia han d'identificar els venedors professionals (art. 30) i oferir un sistema de reclamacions (art. 20) i accés a la resolució extrajudicial certificada de conflictes per a les decisions de la plataforma (art. 21).
+1595|Les vendes entre dues persones particulars normalment no queden cobertes per la llei de consum; decideixen l'acord entre elles i les proves.
+1596|També s'aplica la llei de consum nacional: a Romania, l'autoritat de consum ANPC i el Codi Civil; a cada país, el seu propi organisme de consum i tribunals.
+1597|La plataforma de resolució de litigis en línia de la UE es va tancar el 20 de juliol de 2025. Per a un conflicte de consum amb un venedor professional, encara pots recórrer a un organisme de resolució alternativa de litigis aprovat al teu país, o al Centre Europeu del Consumidor si el venedor és d'un altre país de la UE.
+1598|Una decisió a Econarca no et treu el dret d'anar als tribunals o a una autoritat de consum.
+1599|Durant el pilot, tots els diners són USDC de prova. Un advocat revisarà aquestes normes abans d'habilitar diners reals.
+1600|Obre l'expedient del cas
+1601|Escriu al venedor
+1602|Alguna cosa va malament: obre un cas
+1603|Què és Econarca?
+1604|Econarca és un mercat i una nació de ciutadans: a {country}, la gent ofereix serveis, feina a domicili, productes, cases i cotxes, i gestiona la seva pròpia tresoreria, ajuntament i centre de resolució.
+1605|Com trobo feina o clients a {country}?
+1606|Fes-te ciutadà, tria el teu ofici i ciutat, i publica el que ofereixes. Els compradors cerquen per mercat, ofici i ciutat; la pàgina de la teva empresa i el teu CV els ajuden a triar-te.
+1607|Com estan protegits els meus diners?
+1608|El comprador paga a un compte de garantia. Els diners arriben al venedor quan el comprador confirma, passat el temps d'alliberament, o després d'una decisió del centre de resolució.
+1609|Què costa?
+1610|Publicar és gratuït. Només es cobra una petita comissió de les vendes completades, i l'impost del país, fixat pel seu governador elegit, va a la seva tresoreria. Totes les taxes són públiques a la pàgina de transparència.
+1611|Són diners reals?
+1612|Encara no: el pilot funciona amb USDC de prova. L'USDC real s'activarà quan Econarca tingui prou ciutadans perquè tingui sentit. Si us trobeu en persona, també podeu acordar pagar en moneda local fora de la plataforma.
+1613|Qui governa {country} a Econarca?
+1614|Els seus ciutadans: cada mes trien un governador i quatre membres del consell, i voten com es gasta la tresoreria.
+1615|Preguntes sobre Econarca a {country}
+1616|USDC reals: encara no
+1617|Avui tots els saldos d'Econarca són USDC de prova: no tenen valor i no es poden retirar. Tot i això, amb ells pots publicar, comprar, vendre i fer servir tots els serveis. Si et trobes en persona amb un comprador o venedor, podeu acordar pagar en moneda local fora de la plataforma; Econarca no gestiona aquests diners.
+1618|L'USDC real s'activarà quan Econarca tingui prou ciutadans perquè tingui sentit. Llavors podràs rebre els pagaments a les teves pròpies carteres. Ara ja pots guardar aquí les teves adreces d'USDC, vàries si vols, i eliminar-les en qualsevol moment. Econarca mai et demana les claus privades ni les paraules de recuperació.
+1619|Afegeix una adreça d'USDC
+1620|Xarxa
+1621|Adreça
+1622|Nom (opcional)
+1623|Per exemple: la cartera del meu mòbil
+1624|Desa l'adreça
+1625|Dades legals
+1626|Les empreses i els autònoms registrats poden mostrar les seves dades oficials. Es comproven a l'instant al registre públic: ANAF a Romania, VIES per als números d'IVA de la UE.
+1627|Confirmat per
+1628|el
+1629|Nom legal
+1630|Número d'empresa (CUI, número de registre)
+1631|Número d'IVA
+1632|Desa i comprova
+1633|Empresa verificada
+1634|Núm. d'empresa
+1635|IVA
+1636|no comprovat
+1637|Ha obert el cas
+1638|Ha afegit proves
+1639|Ha retornat els diners
+1640|Ha ofert un reembossament parcial
+1641|Ha ofert solucionar-ho
+1642|Ha respost i no està d'acord
+1643|Ha acceptat l'oferta
+1644|Ha rebutjat l'oferta
+1645|Ha demanat una decisió
+1646|Revisors triats
+1647|Enviat al personal d'Econarca
+1648|Els revisors han decidit
+1649|Ha recorregut
+1650|El personal ha decidit
+1651|Decisió automàtica
+1652|Cas tancat
+1653|Cas obert
+1654|Comprador i venedor parlen
+1655|Decideixen els revisors
+1656|Temps per recórrer
+1657|Tancat
+1658|Retorna tots els diners
+1659|No hi estic d'acord: aquesta és la meva versió
+1660|Decideix el personal d'Econarca
+1661|Aquest cas ja està tancat.
+1662|Només el comprador i el venedor poden afegir coses a l'expedient del cas.
+1663|Només el venedor pot respondre aquest cas.
+1664|El cas ja és als revisors.
+1665|Ofereix una part del preu: més que res i menys que el total.
+1666|Digues què solucionaràs i abans de quan.
+1667|Explica la teva versió en una o dues frases.
+1668|Només el comprador pot respondre l'oferta del venedor.
+1669|No hi ha cap oferta esperant resposta.
+1670|Llegeix primer la guia del revisor i marca la casella.
+1671|Només el comprador i el venedor poden demanar una decisió.
+1672|El venedor té tres dies per respondre abans que es pugui demanar una decisió.
+1673|Tria una de les decisions.
+1674|Dona el teu motiu en una o dues frases.
+1675|Aquest cas no espera revisors.
+1676|No ets revisor d'aquest cas, o ja has votat.
+1677|Només el comprador i el venedor poden recórrer.
+1678|No hi ha cap decisió per recórrer.
+1679|Un recurs necessita fets nous: explica'ls en unes frases.
+1680|No hi ha cap empresa amb aquest CUI al registre de l'ANAF.
+1681|Contribuent inactiu al registre de l'ANAF.
+1682|El registre d'IVA d'aquest país no respon ara. Torna-ho a provar més tard.
+1683|No s'ha pogut accedir al registre. Torna-ho a provar més tard.
+1684|Encara no hi ha cap registre públic gratuït connectat per a aquest país. Els números es mostren tal com els has introduït.
+1685|Primer crea la pàgina de la teva empresa.
+1686|Introdueix el número d'empresa o el d'IVA.
+1687|Tria la xarxa de l'adreça.
+1688|Això no sembla una adreça d'aquesta xarxa. Copia-la de nou de l'aplicació de la teva cartera.
+1689|Deu adreces com a màxim. Elimina'n una primer.
+1690|Aquesta adreça ja és a la teva llista.
+1691|Aquesta adreça no és a la teva llista.
+1692|Publicat a la plaça del poble.
+1693|Compartit al grup.
+1694|No lliurat
+1695|No és com es descrivia
+1696|Feina no acabada
+1697|Mala qualitat
+1698|Una altra cosa
+1699|Reparteix els diners a parts iguals
+1700|El que va oferir el venedor, tal com era quan es va obrir el cas (l'anunci pot canviar més endavant).
+1701|Set mercats: feina en línia, feina a domicili, botigues, segona mà, menjar local, cases i cotxes.
+1702|Revisor
+1703|Les disputes entre comprador i venedor es resolen primer parlant i després amb tres revisors qualificats amb un llarg historial net. Mai per sorteig.
+1704|Si alguna cosa va malament, obre un cas. El venedor et pot reemborsar, o ho decideixen tres revisors qualificats.
+1705|Tres revisors qualificats amb un llarg historial net per a cada cas. Ni per sorteig, ni l'operador, ni el governador.
+1706|El pagament en disputa es queda al compte de garantia fins que es decideixi el cas. Els revisors encara no cobren.
+1707|Revisors qualificats resolen les disputes entre comprador i venedor, segons les proves.
+1708|Has oblidat la contrasenya?
+1709|Mira el teu correu.
+1710|Si algun compte utilitza aquesta adreça, t'hem enviat un enllaç per triar una contrasenya nova. Funciona durant una hora.
+1711|Si no arriba en uns minuts, mira la carpeta de correu brossa.
+1712|Escriu el correu del teu compte. T'enviarem un enllaç per triar una contrasenya nova.
+1713|Envia l'enllaç
+1714|Tria una contrasenya nova
+1715|Aquest enllaç ha caducat o ja s'ha fet servir. Demana'n un de nou.
+1716|Envia un enllaç nou
+1717|Els altres dispositius amb la sessió iniciada en aquest compte es tancaran.
+1718|Desa la contrasenya nova
+1719|Codi de l'autenticador
+1720|Codi de 6 dígits de la teva aplicació d'autenticació
+1721|Cinc codis incorrectes bloquegen aquest pas durant 15 minuts. Has perdut el telèfon? Escriu a support@econarca.com.
+1722|Contacte i informes d'errors
+1723|Gràcies. Hem rebut el teu missatge.
+1724|Número
+1725|Llegim tots els informes. Si necessitem més detalls, responem al teu correu; mira també la carpeta de correu brossa.
+1726|Has trobat alguna cosa que no funciona o que es veu malament? Explica'ns què has fet i què ha passat. Les captures de pantalla ajuden molt.
+1727|De què es tracta?
+1728|Alguna cosa no funciona (error)
+1729|Una pregunta
+1730|Una idea
+1731|El teu correu
+1732|Pàgina on ha passat (opcional)
+1733|Què ha passat?
+1734|Captures o fotos (fins a 4)
+1735|Només les pot veure el nostre equip. Amaga les contrasenyes i les dades privades abans d'enviar.
+1736|confirmat
+1737|Confirma el teu correu: hem enviat un enllaç a
+1738|Si no ha arribat, mira la carpeta de correu brossa.
+1739|Envia de nou
+1740|Codi de l'autenticador (opcional)
+1741|Activat
+1742|L'inici de sessió demana un codi de 6 dígits de la teva aplicació d'autenticació després de la contrasenya.
+1743|Desactiva l'autenticador
+1744|Codi actual de 6 dígits
+1745|Desactiva
+1746|Un segon pas protegeix el teu compte encara que algú descobreixi la contrasenya. Afegeix aquesta clau a una aplicació d'autenticació (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) i confirma amb un codi.
+1747|Clau
+1748|Obre en una aplicació d'autenticació d'aquest telèfon
+1749|Codi de 6 dígits que mostra l'aplicació
+1750|Guarda una còpia de la clau en un lloc segur. Si perds el telèfon, escriu a support@econarca.com i la restablirem després de comprovar que ets tu.
+1751|Activa
+1752|Informa d'un error
+1753|Ja hem enviat tres correus aquesta hora. Espera una mica i mira la carpeta de correu brossa.
+1754|Confirma primer el teu correu. T'hem enviat un enllaç; si no ha arribat, mira la carpeta de correu brossa o torna'l a enviar des del teu perfil.
+1755|Massa intents. Espera una hora i torna-ho a provar.
+1756|L'autenticador ja està activat.
+1757|L'autenticador ja està desactivat.
+1758|Descriu en poques paraules què ha passat.
+1759|Avui has enviat molts informes. Gràcies; els llegirem abans que n'arribin més.
+1760|Torna a iniciar la sessió: el pas del codi ha caducat als 10 minuts.
+1761|El teu correu està confirmat. Gràcies.
+1762|Hem tornat a enviar el correu. Si no arriba en uns minuts, mira la carpeta de correu brossa.
+1763|La teva contrasenya nova s'ha desat. Inicia la sessió amb ella.
+1764|L'autenticador està activat. A partir d'ara l'inici de sessió demanarà un codi.
+1765|L'autenticador està desactivat.
+1766|Escriu a Econarca o informa d'un error amb captures de pantalla.
+1767|T'hem enviat un correu per confirmar la teva adreça. Si no arriba en uns minuts, mira la carpeta de correu brossa.
+1768|Confirma el teu correu per a Econarca
+1769|Restableix la teva contrasenya d'Econarca
+1770|Escriu-nos o informa d'un error amb captures de pantalla perquè el puguem arreglar.
+1771|Hola {name},
+1772|Confirma la teva adreça de correu per a Econarca obrint aquest enllaç:
+1773|L'enllaç funciona durant 48 hores. Si no has creat cap compte, ignora aquest correu.
+1774|Algú ha demanat restablir la contrasenya del teu compte d'Econarca. Per triar una contrasenya nova, obre aquest enllaç:
+1775|L'enllaç funciona durant una hora i només es pot fer servir un cop. Si no has estat tu, ignora aquest correu; la teva contrasenya no canvia.
+1776|{country} a Econarca: serveis, feina a domicili, botigues, articles de segona mà i menjar local que ofereixen els ciutadans.
+1777|{country} a Econarca: una ciutat que construeixes treballant.
+1778|{country}: què publiquen a Econarca els ciutadans i les empreses.
+1779|{country}: serveis, feina i productes que s'ofereixen a Econarca.
+1780|{city}, {country}: ciutadans, empreses i anuncis a Econarca.
+1781|{country}: els diners públics a Econarca, d'on surten, com decideixen els ciutadans gastar-los i on han anat a parar.
+1782|Com resol Econarca els problemes entre compradors i venedors, i les lleis que protegeixen tots dos.
+1784|mercat en línia, serveis, feina freelance, feina local, comprar i vendre, segona mà, menjar local, botigues, joc d'economia, ciutadans, eleccions
+1785|{country}: serveis, feina i productes
+1786|La pàgina de la teva empresa ja està a punt. Afegeix el que ofereixes: cada anunci apareix aquí i es pot trobar a Google.
+1787|La pàgina de la teva empresa ara és una empresa amb equip. Convida les persones amb qui treballes.
+1788|Empresa tancada. La pàgina de la teva empresa continua.
+1789|Mostra-ho també al mercat, no només a la pàgina de la meva empresa
+1790|En tots dos casos és a la pàgina de la teva empresa i es pot trobar a Google.
+1791|Està publicat a la pàgina de la teva empresa
+1792|Equip
+1793|Encara no hi ha res en oferta. Afegeix el teu primer producte o servei: apareixerà aquí i es podrà trobar a Google.
+1794|Treballes amb altres persones sota aquest nom? Converteix aquesta pàgina en una empresa i convida-les. Cada persona continua cobrant pels seus propis anuncis.
+1795|Converteix-la en empresa
+1796|Una empresa és la pàgina de la teva empresa amb un equip. No en necessites una per vendre: amb la pàgina n'hi ha prou. Converteix-la en empresa quan treballis amb altres persones sota un sol nom.
+1797|La seva pàgina d'empresa es crea amb ella.
+1798|La teva pàgina per al que vens o ofereixes, que es pot trobar a Google. Afegeix un equip per convertir-la en empresa.
+1799|només a la pàgina de la teva empresa
+1800|Bloca
+1801|Desbloca
+1802|Ciutadans bloquejats
+1803|Missatge suprimit
+1804|Has bloquejat aquest ciutadà. No et pot escriure.
+1805|No hi ha ningú bloquejat.
+1806|Bloquejat. Ja no et pot escriure.
+1807|Desbloquejat.
+1808|Només qui ha enviat el missatge el pot canviar.
+1809|Aquest missatge s'ha suprimit.
+1810|{name} ha estat elegit governador.
+1811|L'elecció s'ha tancat sense vots. El càrrec queda com estava.
+1812|Cap candidat al consell no ha rebut vots. El consell queda com estava.
+1813|Elegits al consell: {names}.
+1814|{name} es presenta a governador.
+1815|{name} es presenta al consell.
+1816|{name} ha acceptat una proposta i es presenta a governador.
+1817|Aranzel fixat al {duty}% per als béns comprats a altres països. Només comandes noves.
+1818|Impostos fixats al {services}% sobre serveis i al {goods}% sobre béns. Només comandes noves.
+1819|L'operador ha fixat els impostos al {services}% sobre serveis i al {goods}% sobre béns. Només comandes noves.
+1820|{name} ha estat elegit alcalde de {city}.
+1821|{name} es presenta a l'alcaldia de {city}.
+1822|Cas {case} tancat: diners retornats al comprador.
+1823|Cas {case} tancat: venedor pagat.
+1824|Cas {case} tancat: diners repartits entre comprador i venedor.
+1825|{name} ha estat elegit governador (govern de demostració).
+1826|{name} ha deixat el consell.
+1827|Nova proposta a la ronda de pressupost {round}: «{title}», {amount} USDC per a {name}.
+1828|Ronda de pressupost {round}: el repartiment de {amount} USDC s'ha fixat automàticament segons el suport. Els ciutadans voten durant {days} dies.
+1829|Ronda de pressupost {round}: el repartiment de {amount} USDC l'han fixat el governador i el consell. Els ciutadans voten durant {days} dies.
+1830|La ronda de pressupost {round} s'ha tancat sense decisió: cap proposta no ha tingut suport. S'obre una nova ronda.
+1831|Ronda de pressupost {round}: {count} propostes tiren endavant. El governador i el consell fixen els imports dins de {amount} USDC.
+1832|La ronda de pressupost {round} ha caducat: han votat menys de {min} ciutadans. Els diners es queden al tresor.
+1833|La ronda de pressupost {round} ha estat rebutjada: {pct}% a favor. Els diners es queden al tresor.
+1834|La ronda de pressupost {round} s'ha aprovat amb un {pct}% a favor: {amount} USDC pagats del tresor.
+1835|Tota l'economia
+1836|Preus en el temps
+1837|Índex de preus: preu mitjà de cada mercat respecte a la seva primera setmana de comerç (= 100), darreres 12 setmanes.
+1838|Encara no hi ha prou comerç per mostrar els preus en el temps.
+1839|Aquesta pàgina no existeix
+1840|Potser l'adreça està mal escrita o el propietari ha eliminat la pàgina.
+1841|Alguna cosa ha anat malament per part nostra
+1842|No s'ha perdut res i no s'ha mogut cap diner. Torna enrere i prova-ho de nou; si enviaves una foto, prova'n una de més petita.
+1843|El fitxer és massa gran
+1844|Les fotos poden tenir fins a 20 MB. Tria'n una de més petita i torna-ho a provar.
+1845|El formulari ha caducat
+1846|Torna enrere, recarrega la pàgina i envia'l de nou. No s'ha canviat res.
+1847|Això no es pot fer
+1848|Torna enrere i prova-ho de nou.
+1849|Enrere
+1850|Si continua passant, escriu a {email} i explica què feies. Codi {code}.
+1851|Revisor substituït
+1852|El benefici es compta país per país: el que es guanya al teu país es reparteix només entre els seus ciutadans, i per a tu només compten els ciutadans que vas convidar al teu propi país.
+1853|t'ha proposat per al consell.
+1854|Número de ciutadà o nom complet
+1855|Cap ciutadà d'aquest país té aquest nom o número.
+1985|Massa sol·licituds
+1986|Espera un minut i torna-ho a provar.
+1856|Llibre blanc
+1857|Preguntes i respostes
+1858|Com s'utilitza Econarca
+1859|Comissió de la plataforma per mercat
+1860|Darrera actualització
+1861|Preguntes que la gent fa sobre Econarca: seguretat, comissions, la bonificació mensual, eleccions, disputes, xifratge i USDC real.
+1862|Pas a pas: fes-te ciutadà, ven, compra amb seguretat, obre una pàgina d'empresa, resol un problema, vota, fes servir el tresor, convida gent i protegeix el teu compte.
+1863|Què és Econarca, quins problemes resol, com funcionen la seva economia, el repartiment dels beneficis i el govern, la seva seguretat i el pla per a l'USDC real.
+1864|Què és Econarca
+1865|Econarca és un mercat i una nació de ciutadans a cada país del món.
+1866|La gent ofereix serveis, feina a domicili, productes de botiga, articles de segona mà, menjar local, habitatges i vehicles, i els compradors paguen a través d'un compte de garantia.
+1867|Cada país d'Econarca el governen els seus ciutadans: cada mes escullen un governador i un consell, voten com es gasta el seu tresor i resolen les disputes per mitjà de revisors qualificats.
+1868|L'ha construït i l'opera Qubitpage. Durant la prova pilot tots els saldos són USDC de prova: res no costa ni dona diners reals encara.
+1869|Els problemes que la gent té avui
+1870|És difícil trobar feina honesta i clients honestos. Els artesans locals, els pagesos i les botigues petites depenen de grans plataformes que cobren comissions altes, amaguen les normes i poden tancar un compte sense explicació.
+1871|Els compradors i venedors que no es coneixen no tenen una manera segura de pagar: una part sempre assumeix el risc d'enviar primer els diners o la mercaderia.
+1872|Pagar entre països és lent i car, i molta gent no té compte bancari ni targeta que funcioni a l'estranger.
+1873|Les ressenyes falses, els comptes falsos i les disputes poc clares fan que el comerç en línia sembli insegur.
+1874|Els ciutadans rarament veuen com es recapten i es gasten els diners públics, i hi tenen poc a dir.
+1875|Què resol Econarca
+1876|Garantia per a cada comanda: els diners del comprador esperen en un compte neutral i arriben al venedor només quan el comprador confirma, quan passa el termini d'alliberament o després d'una decisió en una disputa.
+1877|Comissions baixes i públiques: només es cobra una petita comissió de les vendes completades, i el percentatge de cada mercat es mostra abans de comprar o vendre.
+1878|Una moneda per a tothom: preus i pagaments en USDC, un dòlar digital, perquè un paleta a Romania i un client al Brasil puguin comerciar sense cases de canvi.
+1879|Disputes justes: primer parlen les dues parts; després decideixen revisors amb un historial llarg i net; els casos de gran valor i les apel·lacions van al personal. Mai per sorteig.
+1880|Diners públics transparents: el petit impost sobre vendes de cada país va al seu propi tresor, i els ciutadans decideixen com es gasta en rondes pressupostàries públiques que tothom pot seguir al registre comptable.
+1881|Una part del benefici per a la gent que el construeix: el 49% del benefici de la plataforma es reparteix cada mes amb els ciutadans que aporten comerç real, país per país.
+1882|Com funciona l'economia
+1883|Cada pagament s'escriu dues vegades en una comptabilitat de partida doble, de manera que el total de tots els comptes sempre quadra. Tothom ho pot comprovar a la pàgina de Transparència.
+1884|Quan una comanda es completa, el venedor rep el preu menys la comissió de la plataforma i l'impost del país.
+1885|La comissió de la plataforma paga els servidors, el desenvolupament i el suport. El que queda després dels costos és el benefici.
+1886|Els comptes es porten país per país. El 49% del benefici de cada país es reparteix només entre els ciutadans d'aquell país; l'operador es queda el 51%.
+1887|La teva part depèn de les comissions dels ciutadans que has portat al teu país (els seus primers 24 mesos) més el 70% de les comissions de les teves pròpies vendes, multiplicat per la fidelitat, que creix d'1,0 a 2,0 en 24 mesos.
+1888|Ningú no s'emporta més del 5% del fons d'un país quan hi ha molts col·laboradors; el que un ciutadà al límit no pot rebre va als altres. Els registres sols no donen res.
+1889|Com es governa un país
+1890|Cada mes els ciutadans escullen un governador i un consell de quatre. Tothom es pot presentar, i tothom pot proposar un altre ciutadà, que apareix a la llista només després d'acceptar.
+1891|Els vots compten un per persona: els comptes registrats des de la mateixa xarxa compten junts una sola vegada.
+1892|El governador fixa els impostos del país dins de límits fixos: serveis de l'1 al 5%, béns del 0,5 al 2%, aranzel d'importació del 0 al 5%. Els canvis s'apliquen només a comandes noves i es publiquen al butlletí.
+1893|El tresor es gasta en rondes pressupostàries: els ciutadans proposen usos, els cinc amb més suport avancen, el governador i el consell fixen els imports, i tots els ciutadans voten el repartiment sencer.
+1894|Els vots sobre el tresor es ponderen per reputació, d'1,0 a 3,0, de manera que els comptes falsos no valen res, i ningú no pot votar en benefici propi.
+1895|Seguretat i tecnologia
+1896|Econarca funciona als seus propis servidors dedicats, amb Python (FastAPI) i una base de dades PostgreSQL darrere del servidor web Caddy.
+1897|Totes les connexions fan servir TLS 1.3 amb intercanvi de claus híbrid postquàntic (X25519 amb ML-KEM-768), de manera que el trànsit enregistrat continua protegit fins i tot davant futurs ordinadors quàntics.
+1898|Als servidors només s'hi accedeix amb claus Ed25519 per SSH, que ofereix primer intercanvi de claus postquàntic; no s'hi pot entrar amb contrasenyes.
+1899|Les contrasenyes es desen amb scrypt a un cost alt i mai en forma llegible. L'inici de sessió es bloqueja després d'intents erronis repetits, i es pot activar un segon pas amb una aplicació d'autenticació; els administradors el fan servir.
+1900|Cada formulari està protegit contra la falsificació, les fotos pujades es tornen a codificar, i capçaleres de seguretat estrictes impedeixen que el lloc s'insereixi en un marc o carregui scripts aliens.
+1901|Els percentatges públics de comissions, la comprovació del registre comptable i les estadístiques són oberts a tothom.
+1902|USDC real: el pla
+1903|L'USDC real s'activarà quan Econarca tingui prou ciutadans perquè tingui sentit. Fins aleshores tot són diners de prova.
+1904|Llavors cada ciutadà tindrà un moneder personal a Econarca. El carregues enviant USDC des del teu propi moneder o d'una plataforma de canvi, en una de les xarxes compatibles.
+1905|El gastes a Econarca com avui: el preu va a la garantia i arriba al venedor quan la comanda es completa.
+1906|Pots retirar en qualsevol moment a les adreces USDC que has desat al moneder. Des d'allà el pots guardar, enviar-lo a qualsevol o canviar-lo per moneda local en una plataforma de canvi o amb una targeta que accepti USDC, on estigui permès.
+1907|Les garanties grans es guardaran en comptes dos-de-tres a la cadena de blocs, les comprovacions d'identitat seguiran la llei de cada país, i Econarca mai no et demanarà les claus privades ni les paraules de recuperació.
+1908|És segura Econarca?
+1909|Els pagaments esperen en garantia fins que la comanda està feta, cada saldo es comprova amb una comptabilitat de partida doble, les connexions fan servir xifratge postquàntic i les disputes les decideixen revisors qualificats o el personal. Durant la prova pilot només es fa servir USDC de prova, així que no hi ha diners reals en risc.
+1910|És gratuïta Econarca?
+1911|Afegir-se, publicar i navegar és gratuït. Només es cobra una petita comissió de les vendes completades; el percentatge de cada mercat és públic.
+1912|Què és l'USDC?
+1913|L'USDC és un dòlar digital: un USDC ha de valer un dòlar dels EUA. Econarca el fa servir perquè persones de països diferents puguin comerciar amb una sola moneda. A la prova pilot tot l'USDC són diners de prova.
+1914|Com guanyo diners a Econarca?
+1915|Ven serveis, feina, productes o objectes que ja no necessites; treballa per a una empresa a Econarca; guanya subvencions del tresor; i rep la bonificació mensual per contribució quan portes comerç real al teu país.
+1916|Com funciona la bonificació mensual?
+1917|Cada mes el 49% del benefici de la plataforma al teu país es reparteix entre els seus ciutadans segons la contribució: les comissions de les teves vendes compten al 70%, i les comissions dels ciutadans que has portat al teu país compten senceres durant els seus primers 24 mesos. La fidelitat augmenta la teva part fins al doble en dos anys.
+1918|Per què el benefici es reparteix país per país?
+1919|Perquè el que es guanya en un país es quedi amb la gent que l'ha creat. Un país amb molts membres no pot prendre la part d'un de més petit.
+1920|Quines comissions pagaré?
+1921|El comprador paga el preu indicat. El venedor el rep menys la comissió de la plataforma del mercat i l'impost del país. Tots dos imports es mostren a cada anunci abans de comprar.
+1922|Com es protegeixen els meus diners quan compro?
+1923|El teu pagament espera en garantia. El venedor el rep quan confirmes l'entrega, quan passa el termini d'alliberament sense queixa o després d'una decisió en una disputa.
+1924|Què passa si alguna cosa va malament amb una comanda?
+1925|Obre un cas des de la teva comanda. El venedor té tres dies per respondre; si no esteu d'acord, decideixen tres revisors qualificats; pots apel·lar al personal amb fets nous.
+1926|Qui governa el meu país a Econarca?
+1927|Els seus ciutadans. Cada mes escullen un governador i un consell de quatre, que fixen els impostos dins de límits fixos i decideixen els imports del tresor que després voten tots els ciutadans.
+1928|Puc proposar algú altre per a governador o per al consell?
+1929|Sí. A l'Assemblea, proposa un altre ciutadà pel número de passaport o el nom complet. Apareix a la llista només després d'acceptar.
+1930|Poden els comptes falsos guanyar eleccions o votacions?
+1931|No. Els vots compten un per persona, els comptes de la mateixa xarxa compten junts una vegada, i les votacions del tresor requereixen un compte d'almenys 14 dies amb reputació real.
+1932|Com puc iniciar sessió de manera més segura?
+1933|Activa el segon pas al teu compte: després de la contrasenya introdueixes un codi d'una aplicació d'autenticació.
+1934|Fa servir Econarca xifratge postquàntic?
+1935|Sí. El lloc web negocia un intercanvi de claus híbrid X25519 amb ML-KEM-768, i l'SSH dels servidors ofereix primer intercanvi de claus postquàntic.
+1936|Quina tecnologia fa funcionar Econarca?
+1937|Python amb FastAPI, una base de dades PostgreSQL amb comptabilitat de partida doble i el servidor web Caddy en servidors Ubuntu Linux.
+1938|Puc fer servir Econarca en la meva llengua?
+1939|Sí. Econarca està disponible en 77 llengües i s'obre en la llengua del teu país; la pots canviar a la part inferior de cada pàgina.
+1940|Puc comerciar amb gent d'altres països?
+1941|Sí. Els serveis es poden comprar des de qualsevol lloc. Els béns d'un altre país poden tenir l'aranzel d'importació fixat pel país del comprador, que es mostra abans de pagar.
+1942|Com funcionarà l'USDC real?
+1943|L'USDC real s'activarà quan Econarca tingui prou ciutadans perquè tingui sentit. carregaràs el teu moneder d'Econarca des del teu propi moneder USDC o d'una plataforma de canvi, pagaràs amb garantia com avui i retiraràs a les teves adreces desades quan vulguis.
+1944|Com puc gastar USDC real fora d'Econarca?
+1945|Retira'l al teu propi moneder i després envia'l a qualsevol, guarda'l o canvia'l per moneda local en una plataforma de canvi o amb una targeta que accepti USDC, on la llei ho permeti.
+1946|Econarca em demanarà mai les claus privades?
+1947|Mai. Econarca mai no demana les teves claus privades ni les paraules de recuperació.
+1948|Qui hi ha darrere d'Econarca?
+1949|Econarca l'ha construït i l'opera Qubitpage. Contacte: support@econarca.com.
+70|Fes-te ciutadà
+1950|Prem Fes-te ciutadà.
+1951|Introdueix el teu nom, el correu i una contrasenya, i tria el teu país i la teva ciutat, poble o llogaret.
+1952|Recull els teus USDC de prova gratuïts al Moneder.
+1953|Ven un servei o un producte
+1954|Obre Vendre.
+1955|Tria el mercat, escriu un títol i una descripció clars, afegeix fotos i fixa el preu.
+1956|Publica. El teu anunci apareix al mercat del teu país i a la teva pàgina d'empresa.
+1957|Compra amb seguretat
+1958|Troba el que necessites al Mercat o al Directori d'empreses.
+1959|Llegeix les comissions que es mostren a l'anunci i prem Comprar.
+1960|Els teus diners esperen en garantia. Confirma quan rebis el que has pagat.
+1961|Obre una pàgina d'empresa
+1962|Obre La meva pàgina d'empresa i afegeix el teu ofici, ciutat, serveis i fotos.
+1963|Afegeix el NIF de l'empresa perquè es comprovi i es mostri com a empresa verificada.
+1964|Convida el teu equip perquè esdevingui una empresa.
+1965|Resol un problema
+1966|Obre la comanda i tria Obrir un cas.
+1967|Explica què es va acordar i què ha anat malament, i afegeix fotos.
+1968|Espera la resposta del venedor; si no hi estàs d'acord, demana una decisió.
+1969|Vota i presenta't
+1970|Obre l'Assemblea del teu país.
+1971|Vota un governador i un membre del consell; pots canviar el vot fins que es tanquin les eleccions.
+1972|Presenta't com a candidat o proposa un altre ciutadà pel número de passaport o el nom.
+1973|Participa en el tresor
+1974|Obre el Tresor.
+1975|Proposa un ús: una subvenció per a una empresa, obres públiques, formació o premis, amb el destinatari i l'import.
+1976|Dona suport a les propostes que t'agradin i vota el repartiment final.
+1977|Convida gent i guanya la bonificació
+1978|Obre Convidar i copia el teu enllaç.
+1979|Comparteix-lo amb gent del teu país que ven coses reals.
+1980|Cada mes reps la teva part del fons del 49% del teu país, que es mostra al Moneder.
+1981|Protegeix el teu compte
+1982|Obre la configuració del compte.
+1983|Activa el segon pas i escaneja el codi amb una aplicació d'autenticació.
+1984|A partir d'aleshores, l'inici de sessió demana el codi de sis xifres després de la contrasenya.
+1987|Una plantilla afegeix els teus propis camps al formulari de l'anunci, per exemple les especificacions de telèfons o les dades de cotxes. El seu CSV té una columna per a cada camp, perquè puguis omplir molts productes en un full de càlcul i importar-los.
+1988|Compte
+1989|Afegeix USDC reals
+1990|Afegit en total
+1991|AliExpress i Alibaba: exportació de la llista de productes des del centre del venedor.
+1992|Totes les transaccions amb USDC reals a Econarca
+1993|Mostra també els productes nous al feed principal (dins del teu límit diari)
+1994|Amazon: Inventari, Informes d'inventari, informe Tots els anuncis o un fitxer d'inventari.
+1995|Import
+1996|Qualsevol estat
+1997|Qualsevol full de càlcul amb una columna de títol i una de preu.
+1998|Aplica
+1999|Enrere
+2000|Cadena de blocs
+2001|Botigues CarphaCom: Productes, Exporta a CSV i puja'l aquí.
+2002|Canvia en un percentatge, per exemple 10 o -15
+2003|Canvia la categoria principal
+2004|Canvia el preu un %
+2005|Revisa les columnes
+2006|Tria
+2007|Tria quants en vols afegir. Omples un formulari rere l'altre a la mateixa pàgina: fotos, títol, descripció, preu i on es mostra. Desa, i el següent s'obre amb el mateix mercat, categoria i localitat ja triats.
+2008|Triaré més tard
+2009|Tria què vols fer
+2010|Codi
+2011|Color / talla
+2012|Colors (separats per comes)
+2013|Estat
+2014|Crea'n diversos
+2015|Crea diversos anuncis
+2016|Vols suprimir aquesta plantilla?
+2017|Vols suprimir definitivament {n} anuncis?
+2018|Detalls
+2019|Baixa el seu CSV
+2020|Baixa el CSV d'exemple
+2021|Importacions anteriors
+2022|Adreça d'Econarca
+2023|Econarca ha aparellat les teves columnes amb els seus camps. Canvia les que siguin errònies; només el títol i el preu són obligatoris.
+2024|Edita un per un
+2025|Edita la plantilla
+2026|Cada transferència d'USDC reals entre Econarca i la cadena de blocs, amb un enllaç per comprovar-la a l'explorador públic.
+2027|Exemple per a la plantilla
+2028|Exporta a CSV
+2029|Camps, un per línia
+2030|Fitxer
+2031|Fitxer (CSV, TSV, Excel .xlsx, JSON o XML, fins a 5000 productes)
+2032|Acaba
+2033|De
+2034|També funcionen els feeds de productes de Google Merchant (XML).
+2035|Ja els tens en un full de càlcul?
+2036|Preu més alt
+2037|Quants anuncis
+2038|Faig servir per defecte
+2039|Importa des d'un fitxer
+2040|Importa anuncis
+2041|Importa anuncis des d'un fitxer
+2042|Importa {n} productes
+2043|Tornar a importar el mateix fitxer actualitza el preu, l'estoc i el text dels productes amb el mateix codi en lloc de fer còpies.
+2044|Plantilles d'anunci
+2045|Carrega'n més
+2046|Categoria principal d'aquests productes (per a la cerca i el feed principal)
+2047|Feed principal avui: {n} de {max} utilitzats. Els anuncis per sobre del límit es queden a la teva botiga i a la cerca.
+2048|Les meves adreces USDC
+2049|Les meves transferències a la cadena de blocs
+2050|Categories de la meva botiga
+2051|Nom
+2052|Nou
+2053|Categoria nova
+2054|Preu nou en USDC
+2055|Plantilla nova
+2056|Encara no hi ha transferències.
+2057|No hi ha coincidències. Prova altres paraules o una altra categoria.
+2058|Més antics
+2059|Només USDC en aquesta xarxa. Altres monedes o xarxes es perden. Les transferències a la cadena de blocs no es poden desfer.
+2060|Només a la meva botiga
+2061|Només els meus
+2062|Oberts
+2063|Pàgines
+2064|Ingressat
+2065|Telèfons
+2066|Imatges
+2067|Les imatges del fitxer es baixen en segon pla; apareixen als anuncis en pocs minuts.
+2068|PrestaShop i OpenCart: exportació del catàleg a CSV.
+2069|Previsualització
+2070|Anterior
+2071|Els preus del fitxer són en {c}. Quants USDC és 1 {c}?
+2072|Detalls del producte: codi, estoc, estat, colors, talles
+2073|Els productes sempre apareixen a la teva botiga i a la cerca. Les categories del fitxer es converteixen en les categories de la teva botiga.
+2074|Posa a la categoria de la botiga
+2075|Edició ràpida
+2076|Llegeix el fitxer
+2077|USDC reals
+2078|Els USDC reals encara no estan activats. De moment tot a Econarca és USDC de prova; aquesta pàgina s'omplirà quan comencin els USDC reals.
+2079|Normes del centre de resolució
+2080|Fila
+2081|Files
+2082|Files omeses
+2083|Files que s'ometran
+2084|Desa i acaba
+2085|Desa i següent
+2086|Desa primer a sota una de les teves adreces USDC.
+2087|Desa la plantilla
+2088|Cerca per nom o codi
+2089|Mostra els meus anuncis
+2090|Selecciona
+2091|Selecciona-ho tot en aquesta pàgina
+2092|Ven per USDC reals
+2093|Envia USDC a la xarxa {net} a aquesta adreça, des d'una de les adreces desades a sota. S'afegeix al teu saldo després d'unes quantes confirmacions.
+2094|Fixa el preu
+2095|Fixa l'estoc
+2096|Categoria de la botiga
+2097|Nom de la categoria de la botiga (buit = cap)
+2098|Shopify: Products, Export.
+2099|Mostra al feed principal
+2100|Talles (separades per comes)
+2101|Omeses
+2102|Exhaurit
+2103|Inici
+2104|Estoc
+2105|Estoc (buit = no es compta)
+2106|Atura't aquí
+2107|Ajuda
+2108|Plantilla (opcional)
+2109|Plantilles i categories
+2110|Plantilles i categories de la botiga
+2111|USDC de prova
+2112|El saldo de l'adreça d'Econarca a l'explorador ha de cobrir sempre els USDC reals de tots els ciutadans; la comprovació del llibre a la pàgina Transparència mostra l'interior dels comptes.
+2113|El segell es torna a dibuixar cada vegada que s'uneix un ciutadà.
+2114|Aquesta importació s'ha cancel·lat.
+2115|Marca primer almenys un anunci.
+2116|A la meva adreça
+2117|Transferències
+2118|Activa primer el segon pas (codi d'autenticació) al teu compte.
+2119|Explorador USDC
+2120|Actualitza la previsualització
+2121|Actualitzat
+2122|Puja el fitxer de productes de la teva altra botiga o una taula que hagis omplert. Econarca reconeix les columnes per si mateixa; tu les revises i veus una previsualització abans que es publiqui res.
+2123|Fes servir tots els {n} resultats
+2124|Fes servir una de les meves plantilles
+2125|Què
+2126|Quan
+2127|Quan (UTC)
+2128|D'on pot venir el fitxer
+2129|Amb colors o talles, el comprador en tria un abans de pagar. Amb estoc, l'anunci mostra Exhaurit quan arriba a zero.
+2130|Retirat en total
+2131|WooCommerce: Productes, Exporta (CSV).
+2132|Escriu un nom de camp a cada línia. Afegeix dos punts i opcions separades per comes per a una llista, (nombre) per a nombres i * al final si és obligatori. Exemple: Color: Negre, Blanc *
+2133|El teu codi (SKU)
+2134|El teu país es dedueix de la teva adreça d'internet perquè el lloc s'obri en la teva llengua; pots canviar tots dos en qualsevol moment.
+2135|Les teves pròpies categories, mostrades a la pàgina de la botiga. Les categories principals d'Econarca es mantenen per a la cerca i el feed principal.
+2136|eBay: Seller Hub, Informes, Baixades, anuncis actius (CSV) o un fitxer File Exchange.
+2137|camps
+2138|anuncis
+2139|creat per
+2140|no és al fitxer
+2141|encara no definit
+2142|pàgina {p} de {n}
+2143|proposat per
+2144|real
+2145|USDC reals
+2146|ronda
+2147|equip
+2148|estoc
+2149|USDC de prova
+2150|sí
+2151|{a} anuncis nous, {b} actualitzats, {c} omesos.
+2152|{a} productes a punt, s'ometran {b} files.
+2153|{n} anuncis
+2154|{n} files
+2155|Màrqueting i xarxes socials
+2156|Jurídic i tràmits
+2157|Música i àudio
+2158|Administració i atenció al client
+2159|Mudances i transport
+2160|Reparació d'aparells i telèfons
+2161|Perruqueria i bellesa
+2162|Cures i cangur
+2163|Esdeveniments i càtering
+2164|Ajuda informàtica
+2165|Reparació de cotxes
+2166|Telèfons i accessoris
+2167|Ordinadors i tauletes
+2168|Electrodomèstics
+2169|Jardí i bricolatge
+2170|Eines
+2171|Nadons i infants
+2172|Joguines i jocs
+2173|Calçat i bosses
+2174|Llibres, pel·lícules i música
+2175|Oficina i escola
+2176|Recanvis i accessoris de cotxe
+2177|Art i col·leccionisme
+2178|Indústria i empreses
+2179|Festes i regals
+2180|Casa i jardí
+2181|Begudes
+2182|Carn i peix
+2183|Artesania local
+2184|Nou, altre (caixa oberta)
+2185|Renovat
+2186|Usat
+2187|Per a peces o no funciona
+2188|La teva part
+2189|Tot el que compta per a la teva part del fons dels contribuents, i tot el que no, amb dates. Els pagaments arriben al teu saldo d'Econarca.
+2190|Com es calcula la teva part
+2191|Les teves vendes: quan els diners del comprador s'alliberen per a tu, Econarca es queda la seva comissió. El 70% d'aquesta comissió compta com a punts per a tu.
+2192|Les persones que has convidat: quan un ciutadà que has convidat, i que viu al teu país, fa una venda, tota la comissió compta com a punts per a tu durant els primers 24 mesos d'aquest ciutadà.
+2193|Fidelitat: els teus punts es multipliquen per 1,0 el teu primer mes com a ciutadà i pugen de manera uniforme fins a 2,0 després de 24 mesos.
+2194|El fons del país: cada mes, el {p}% del benefici fet al teu país es reparteix entre els seus ciutadans en proporció als seus punts. Amb 20 contribuents o més, ningú no rep més del 5% del fons.
+2195|Quan: una venda compta el mes en què els diners es van alliberar al venedor. Aquest mes es paga {d} dies després d'acabar, quan Econarca l'ha revisat. Les vendes reemborsades o cancel·lades no compten mai, i una venda que encara és en dipòsit o en disputa només compta quan s'alliberen els diners.
+2196|Exemple de principi a fi
+2197|Al març vens un producte per 200 USDC. La comissió a les botigues és del {r}%, així que Econarca es queda {f} USDC: reps {p} punts (70%).
+2198|L'Ana, que has convidat, ven per 500 USDC al març. Econarca es queda {f} USDC: reps {f} punts (100%, és el seu 3r mes).
+2199|Fa 12 mesos que ets ciutadà, així que la fidelitat és 1,5: ({a} + {b}) x 1,5 = {c} punts.
+2200|Tots els ciutadans del teu país junts tenen {t} punts al març i el fons del país per al març és de 1.000 USDC. La teva part: {c} / {t} = 1%, és a dir, 10,00 USDC.
+2201|El març acaba el 31 de març; després de l'espera de {d} dies, el mes es pot pagar a partir del 30 d'abril. Quan Econarca l'ha revisat, arriben 10,00 USDC al teu saldo. Si al comprador de l'Ana li haguessin retornat els diners, la seva venda no comptaria i rebries menys.
+2202|Econarca revisa cada pagament abans de fer-lo i pot retenir un pagament, per exemple quan veu vendes falses entre comptes vinculats. No es paga res només per registrar-se.
+2203|Mes a mes
+2204|Mes
+2205|Les teves vendes: comissió
+2206|Ciutadans convidats: comissió
+2207|Fidelitat
+2208|Punts
+2209|Pagament
+2210|res aquest mes
+2211|en revisió
+2212|des del
+2213|Encara no tens punts. Comencen amb la teva primera venda alliberada o amb la primera venda d'un ciutadà que has convidat.
+2214|Vendes que compten per a tu
+2215|Venda
+2216|Comissió
+2217|Estat
+2218|Compta al
+2219|tu
+2220|prova
+2221|en disputa
+2222|pagat des del
+2223|no compta
+2224|quan s'alliberin els diners
+2225|Encara res.
+2226|S'hi va unir
+2227|Compta per a tu fins al
+2228|Vendes completades
+2229|Comissió d'ells
+2230|viu en un altre país: no compta
+2231|Pagaments rebuts
+2232|Pagat el
+2233|Comissions de xarxa i comissions d'Econarca
+2234|Hi ha dos costos diferents i mai no es barregen.
+2235|La comissió d'Econarca
+2236|Un percentatge de cada venda que Econarca es queda quan els diners s'alliberen al venedor. Les tarifes són públiques a la pàgina Transparència. Una part del benefici de les comissions es comparteix amb els ciutadans que contribueixen.
+2237|La comissió de xarxa
+2238|L'USDC existeix en una cadena de blocs. Cada transferència a la cadena de blocs costa una petita comissió que es paga a la xarxa (no a Econarca). A la xarxa que fa servir Econarca sol ser una fracció de cèntim; Econarca mostra la comissió abans que confirmis.
+2239|Què passa
+2240|A la cadena de blocs?
+2241|Comissió de xarxa
+2242|Afegeixes USDC des de la teva cartera o un exchange a la teva adreça d'Econarca
+2243|La teva cartera o exchange paga la transferència a la teva adreça. Moure-la a la cartera de dipòsit d'Econarca costa una segona comissió petita, que es descompta de l'import rebut.
+2244|Compres alguna cosa: els diners van al dipòsit
+2245|no
+2246|cap: l'USDC ja és a la cartera de dipòsit d'Econarca; només canvien els registres
+2247|Els diners s'alliberen al venedor
+2248|cap
+2249|Al comprador se li retornen els diners
+2250|Reps la teva part del fons dels contribuents
+2251|cap: arriba al teu saldo d'Econarca
+2252|Envies USDC a fora: a la teva cartera, a una altra persona o a un exchange
+2253|la pagues tu, es mostra abans de confirmar i s'afegeix a l'import
+2254|Econarca guarda l'USDC de cada ciutadà a la seva pròpia cartera de dipòsit, així que les compres, vendes, reemborsaments i pagaments dins d'Econarca no mouen monedes a la cadena de blocs i no costen comissió de xarxa. La cadena de blocs només es fa servir quan l'USDC entra o surt. Cada transferència d'aquest tipus apareix a l'explorador públic.
+2255|Rebre USDC
+2256|La teva adreça USDC personal. Envia-hi USDC des de qualsevol cartera o exchange, només a la xarxa {net}.
+2257|Comissió de xarxa: la xarxa cobra al remitent la transferència a aquesta adreça. Després Econarca mou l'USDC a la seva cartera de dipòsit, cosa que ara costa uns {f} USDC; es descompta de l'import rebut. Econarca no se'n queda res.
+2258|Aconsegueix la teva pròpia adreça USDC per rebre diners de qualsevol cartera o exchange.
+2259|Crear la meva adreça USDC
+2260|Enviar USDC
+2261|A l'adreça: la teva cartera, la cartera d'una altra persona o un exchange
+2262|Comissió de xarxa ara: {f} USDC, s'afegeix a l'import i es paga a la xarxa, no a Econarca.
+2263|Total descomptat del teu saldo
+2264|comissió de xarxa
+2265|No es paga res només per registrar-se.
+2266|La teva part: com es calcula, amb un exemple
+2267|Comissions de xarxa
+2268|La teva adreça USDC personal és a punt.
+2269|Les adreces personals encara no estan a punt. Torna-ho a provar més tard.
+2270|Aquesta és una adreça dins d'Econarca. Per pagar un ciutadà, fes servir Econarca mateix: no costa comissió de xarxa.
+2271|L'adreça ha de ser 0x seguit de 40 lletres i xifres.
+2272|Mogut a la cartera de dipòsit
+2273|Comissió de xarxa pagada pel trasllat
+2274|El teu saldo ha de cobrir l'import i la comissió de xarxa.
+2275|Res de correus comercials.
+2276|Les ofertes no sol·licitades de serveis web, SEO, màrqueting i similars s'inclouen automàticament a la llista negra i es denuncien com a correu brossa al proveïdor de correu del remitent.
+2277|Econarca crea i gestiona aquests serveis per si mateixa. Si vols demostrar les teves habilitats de SEO o màrqueting, fes-te ciutadà i porta persones reals que comerciïn aquí: guanyes una comissió per les seves transaccions, i aquesta és l'única manera com es paguen els serveis a Econarca.
+2278|Econarca és una innovació que pots ajudar a construir per a una vida millor, o simplement pots seguir el teu camí.
+2279|Només els ciutadans amb compte a Econarca poden enviar missatges i informes. Inicia la sessió o fes-te ciutadà primer.
+2280|Control antibrossa: escriu el resultat de la suma
+2281|El missatge sembla automàtic i no s'ha enviat.
+2282|El control ha caducat. Resol la suma nova i torna a enviar.
+2283|El formulari s'ha enviat massa de pressa. Espera un moment i torna a enviar.
+2284|El resultat no és correcte. Prova la suma nova.
+2285|Només persones reals.
+2286|Cada compte pertany a una persona o empresa real amb identitat real. Els comptes creats per enviar brossa als nostres sistemes s'eliminen, es prohibeixen per sempre i es denuncien a les autoritats.
+2287|Fins que no verifiquis la teva identitat amb un document d'identitat o els papers de l'empresa, només pots publicar a les pàgines comunes com el feed un cop cada dos dies.
+2288|Em registro amb la meva identitat real i accepto aquestes normes.
+2289|Confirma que et registres amb la teva identitat real i acceptes les normes antibrossa.
+2290|Els correus brossa sobre serveis web, SEO o màrqueting s'inclouen a la llista negra i es denuncien automàticament. Vols demostrar el teu talent? Fes-te ciutadà, porta persones reals que comerciïn i guanya comissions.
+2291|Avisos
+2292|ID de cadena
+2293|Econarca només envia per la xarxa {net}. Comprova que el moneder o l'exchange on envies accepta USDC a {net}; si no, els diners es poden perdre.
+2294|L'adreça de destinació accepta USDC a {net}.
+2295|Confirma que l'adreça de destinació accepta USDC en aquesta xarxa.
+2296|L'aranzel del joc i la duana real són dues coses diferents.
+2297|Els aranzels d'importació i exportació d'Econarca formen part del joc: el governador de cada país, elegit pels seus ciutadans, fixa el tipus, i els diners van al tresor d'aquell país, que es reparteix entre els ciutadans pel bé de tothom.
+2298|Els aranzels reals, l'IVA i les normes per als béns físics enviats entre països reals són una altra cosa. Els fixen els països reals fora d'Econarca, i comprador i venedor els han de complir. Econarca no els cobra, i l'aranzel del joc no els substitueix.
+2299|L'aranzel d'importació és el del joc del país del comprador. Els aranzels i impostos reals per enviar béns físics són a part i segueixen les normes dels països reals.
+2300|Més
+2301|Aquest és l'aranzel del joc; va al tresor del teu país. La duana real dels béns físics la fixen els països reals, no aquí.
+2302|del joc, al tresor; la duana real és a part
+2303|Tipus de canvi
+2304|El que val 1 USDC en monedes reals. L'USDC és un dòlar digital: 1 USDC es pot canviar per 1 dòlar dels EUA. Els tipus canvien cada dia; el teu banc o exchange pot donar un tipus una mica diferent.
+2305|Moneda
+2306|el teu país
+2307|El que val 1 USDC en euros, dòlars, iens i totes les altres monedes, actualitzat diàriament.
+2308|Verifica la teva identitat
+2309|Econarca és per a persones reals i empreses reals. Els ciutadans verificats publiquen lliurement; fins aleshores pots publicar a les pàgines comunes com el feed i la plaça un cop cada dos dies.
+2310|La teva identitat està verificada.
+2311|Els teus documents estan pendents de revisió.
+2312|Rebràs un correu quan es revisin.
+2313|Els teus últims documents no es van acceptar.
+2314|Verifico
+2315|a mi mateix, amb un document d'identitat
+2316|la meva empresa, amb els seus documents de registre
+2317|Nom legal complet, o nom registrat de l'empresa
+2318|Document
+2319|Document d'identitat
+2320|Permís de conduir
+2321|Certificat de registre de l'empresa
+2322|Número de registre de l'empresa (només empreses)
+2323|Fotos del document: anvers, revers i una foto teva sostenint-lo (fins a 3)
+2324|Només l'equip de revisió d'Econarca veu aquestes fotos. S'esborren 30 dies després de la decisió; només es conserva el resultat.
+2325|Envia a revisió
+2326|Identitat verificada
+2327|Gràcies. Els teus documents estan pendents de revisió; rebràs un missatge quan es revisin.
+2328|Fins que no es verifiqui la teva identitat pots publicar aquí un cop cada dos dies. Verifica la teva identitat per publicar més.
+2329|La teva identitat ja està verificada.
+2330|Els teus documents ja estan pendents de revisió.
+2331|Escriu el teu nom legal complet, o el nom registrat de l'empresa.
+2332|Escriu el número de registre de l'empresa.
+2333|Afegeix una foto del document.
+2334|Les retirades del teu compte estan aturades mentre Econarca el revisa. Escriu al suport si necessites ajuda.
+2335|Disponible per retirar: {a} USDC. Retingut de vendes recents: {h} USDC, lliure el {d}.
+2336|Els diners d'una venda es poden retirar {n} dies després que se t'alliberin els diners del comprador. Els venedors nous esperen 14 dies; després de 90 dies i 10 vendes completades sense perdre cap disputa, l'espera és de 7 dies. Això protegeix compradors i venedors honrats del frau.
+2337|Part del teu saldo prové de vendes recents i encara està retingut. El podràs retirar quan acabi la retenció; la data és al teu moneder.
+2338|Pagat, esperant el venedor
+2339|Preparant la comanda
+2340|Enviat
+2341|Lliurat
+2342|Rebut
+2343|Estat al missatger
+2344|Estic preparant la comanda
+2345|Per als paquets, introdueix el número de seguiment del missatger o de correus. Econarca segueix el paquet i marca la comanda com a lliurada quan ho fa el missatger.
+2346|Lliurat en mà, sense missatger
+2347|Marca com a enviat
+2348|Aquesta comanda no es pot canviar ara.
+2349|Introdueix el número de seguiment del missatger o de correus, o tria lliurament en mà.
+2350|El comprador veu que estàs preparant la comanda.
+2351|Marcat com a enviat. El comprador pot seguir el paquet.
+2352|Factura
+2353|Factures
+2354|Quan una empresa ven a Econarca, s'emet automàticament una factura en completar-se la venda, amb les dades de les dues parts i l'import en USDC i en la moneda local de cada part en aquell moment. Venedor i comprador la troben aquí i la poden imprimir o desar com a PDF.
+2355|Les teves dades de facturació
+2356|NIF o número d'IVA (opcional)
+2357|Si ho deixes buit, Econarca fa servir la teva identitat verificada, les dades d'empresa de la teva pàgina de botiga i la teva ciutat i país.
+2358|Data
+2359|Prova
+2360|Encara no hi ha factures. Apareixen quan es completa una venda d'una empresa.
+2361|Per emetre factures de les teves vendes, obre una pàgina de botiga.
+2362|Pàgina de botiga
+2363|Imprimeix o desa com a PDF
+2364|USDC de prova: no s'han pagat diners reals. Això no és un document fiscal.
+2365|NIF o número d'IVA
+2366|Identitat verificada a Econarca
+2367|Quant.
+2368|Valor en moneda local en el moment de la venda
+2369|L'USDC és un dòlar digital (1 USDC = 1 dòlar dels EUA). Tipus registrats el {at}, font: {src}. La teva autoritat fiscal pot exigir el seu propi tipus oficial (per exemple, el del banc central d'aquell dia).
+2370|Emesa automàticament per Econarca amb les dades que venedor i comprador van donar als seus perfils. El venedor és responsable de complir les normes de facturació i fiscals del seu país, com els sistemes nacionals de factura electrònica.
+2371|Aranzel d'importació del joc (tresor del país a Econarca, no és un impost real)
+2372|Desat. Les noves factures fan servir aquestes dades.
+2373|Un import no pot superar el que va demanar la proposta.
+2374|Els imports junts superen el pressupost de la ronda.
+2375|Publicació canviada.
+2376|Comentari canviat.
+2377|Avís canviat.
+2378|Només l'autor pot canviar aquest avís.

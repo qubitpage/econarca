@@ -1,0 +1,16 @@
+{% extends layout %}{% block title %}{{ t("USDC explorer") }} - Econarca{% endblock %}{% block body %}
+<header class="chead"><div><h1>{{ t("USDC explorer") }}</h1><p class="soft">{{ t("Every real USDC transfer between Econarca and the blockchain, with a link to check it on the public explorer.") }}</p></div>
+{% if user %}<a class="btn switch" href="/explorer{% if not mine %}?mine=1{% endif %}">{{ t("All") if mine else t("Only mine") }}</a>{% endif %}</header>
+{% if not real %}<p class="plate">{{ t("Real USDC is not switched on yet. Everything on Econarca is test USDC for now; this page fills up when real USDC starts.") }}</p>{% endif %}
+<section class="plate"><dl class="facts">
+<div><dt>{{ t("Network") }}</dt><dd>{{ n.name }}</dd></div>
+<div><dt>{{ t("Econarca address") }}</dt><dd>{% if plat %}<a href="{{ n.explorer }}/address/{{ plat }}" target="_blank" rel="noopener"><code>{{ plat[:10] }}…{{ plat[-8:] }}</code></a>{% else %}-{% endif %}</dd></div>
+<div><dt>{{ t("Added in total") }}</dt><dd>{{ tot.dep|usdc }} USDC</dd></div><div><dt>{{ t("Withdrawn in total") }}</dt><dd>{{ tot.wd|usdc }} USDC</dd></div>
+<div><dt>{{ t("Transfers") }}</dt><dd>{{ tot.n }}</dd></div></dl>
+<p class="soft">{{ t("The balance of the Econarca address on the explorer must always cover every citizen's real USDC; the ledger check on the Transparency page shows the inside of the books.") }} <a href="/transparency">{{ t("Transparency") }}</a></p></section>
+<div class="tw plate"><table><tr><th>{{ t("When (UTC)") }}</th><th>{{ t("What") }}</th><th>{{ t("Amount") }}</th><th>{{ t("Citizen") }}</th><th>{{ t("Status") }}</th><th>{{ t("Blockchain") }}</th></tr>
+{% for r in rows %}<tr><td><small>{{ r.at.strftime("%Y-%m-%d %H:%M") }}</small></td><td>{{ t({"deposit": "Added", "withdrawal": "Withdrawn", "deposit_unknown": "Added from an unknown address", "fee_payout": "Platform fees moved to the commission wallet", "fee_send": "Paid out from the commission wallet", "sweep": "Moved into the escrow wallet", "sweep_gas": "Network fee paid for the move"}.get(r.kind, r.kind)) }}</td>
+<td class="num">{{ r.amount|usdc }}</td><td>{% if mine or (user and user.id == r.user_id) %}{{ r.display_name or "-" }}{% else %}#{{ (r.user_id or 0) % 997 }}…{% endif %}</td><td>{{ t(r.status) }}{% if r.status == "sent" %} ({{ r.confirmations }}){% endif %}</td>
+<td>{% if r.tx_hash %}<a href="{{ link(r.network, r.tx_hash) }}" target="_blank" rel="noopener"><code>{{ r.tx_hash[:10] }}…{{ r.tx_hash[-6:] }}</code></a>{% endif %}</td></tr>
+{% else %}<tr><td class="soft">{{ t("No transfers yet.") }}</td></tr>{% endfor %}</table></div>
+{% endblock %}

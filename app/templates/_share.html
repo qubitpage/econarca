@@ -1,0 +1,12 @@
+{# Share a page outside Econarca. Needs share_url and share_title. #}
+{% set u = share_url|urlencode %}{% set tt = share_title|urlencode %}
+<div class="share" aria-label="{{ t('Share') }}">
+  <a class="sh-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ u }}" target="_blank" rel="noopener">Facebook</a>
+  <a class="sh-wa" href="https://wa.me/?text={{ tt }}%20{{ u }}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="sh-tg" href="https://t.me/share/url?url={{ u }}&text={{ tt }}" target="_blank" rel="noopener">Telegram</a>
+  <a class="sh-x" href="https://x.com/intent/post?url={{ u }}&text={{ tt }}" target="_blank" rel="noopener">X</a>
+  <a class="sh-li" href="https://www.linkedin.com/sharing/share-offsite/?url={{ u }}" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="sh-mail" href="mailto:?subject={{ tt }}&body={{ u }}">{{ t("Email") }}</a>
+  <button type="button" class="sh-copy" data-share="{{ share_url|replace(SITE_URL, '') }}" data-title="{{ share_title }}">{{ t("Copy link") }}</button>
+</div>
+<script type="application/json" id="share-words">{{ {"copied": t("Link copied."), "share": t("Share")}|tojson }}</script>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="{{ lang }}"{% if rtl %} dir="rtl"{% endif %}>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{% block title %}{% if at %}{{ t(at.name) }} - {% endif %}Econarca{% endblock %}</title>
+<meta name="robots" content="{{ 'index,follow' if seo.index else 'noindex' }}"><meta name="theme-color" content="#0F1552">
+<link rel="canonical" href="{{ seo.canonical }}">
+{% for k, u in seo.alternates %}<link rel="alternate" hreflang="{{ k }}" href="{{ u }}">{% endfor %}
+{% if seo.desc %}<meta name="description" content="{{ seo.desc }}"><meta property="og:description" content="{{ seo.desc }}">{% endif %}
+<meta property="og:title" content="{{ self.title() }}"><meta property="og:type" content="website"><meta property="og:url" content="{{ seo.canonical }}"><meta property="og:site_name" content="Econarca">
+{% if seo.image %}<meta property="og:image" content="{{ seo.image }}">{% endif %}
+{% if gsv is defined and gsv and not gsv.endswith(".html") %}<meta name="google-site-verification" content="{{ gsv }}">{% endif %}
+{% if seo.ld %}<script type="application/ld+json">{{ seo.ld|safe }}</script>{% endif %}
+<link rel="icon" href="/static/icon.svg?v={{ VERSION }}" type="image/svg+xml">
+<link rel="preload" href="/static/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/static/style.css?v={{ VERSION }}">
+</head>
+{% set path = request.url.path %}
+<body class="{{ 'signed' if user else 'guest' }}{{ ' admin' if path.startswith('/admin') else '' }}">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-up" viewBox="0 0 24 24"><path d="M2 21h4V9H2v12zm20-11a2 2 0 0 0-2-2h-6.3l1-4.6v-.3a1.5 1.5 0 0 0-.5-1L13.2 1 6.6 7.6A2 2 0 0 0 6 9v10a2 2 0 0 0 2 2h9a2 2 0 0 0 1.8-1.2l3-7a2 2 0 0 0 .2-.8v-2z"/></symbol></svg>
+<div class="foil" aria-hidden="true"></div>
+<p class="pilot">{{ t("Pilot: test USDC only. No real money is involved.") }}</p>
+{% if maint and maint.on %}<p class="pilot" style="background:var(--gold);color:var(--deep);font-weight:600">{{ maint.note or t("Econarca is in maintenance for a short while. You can look around; changes are paused.") }}</p>{% endif %}
+<aside class="side" aria-label="{{ t('Menu') }}">
+  <a class="brand" href="/"><span class="brand-seal" data-seal="econarca" data-layers="3" data-w="5"></span>Econarca</a>
+  {% if here %}<a class="side-nation" href="/c/{{ here }}">{% if flag(here) %}<img src="{{ flag(here) }}" alt="" width="28" height="21">{% endif %}<span><b>{{ (user.nation_name if user else here) }}</b><small>{{ t("My country") }}</small></span></a>
+  {% else %}<a class="side-nation" href="/world"><span class="side-globe" data-seal="world" data-layers="3" data-w="3"></span><span><b>{{ t("World") }}</b><small>{{ t("Choose where you enter") }}</small></span></a>{% endif %}
+  <a class="side-home{% if path == '/' %} on{% endif %}" href="/"{% if path == "/" %} aria-current="page"{% endif %}>{{ t("Home page") }}</a>
+  <nav class="side-nav" data-t="menu">{% for title, rows in side %}<div class="side-group"><p>{{ t(title) }}</p>
+    {% for r in rows %}<a href="{{ r.url }}"{% if r.key in TOUR_KEYS %} data-t="{{ TOUR_KEYS[r.key] }}"{% endif %}{% if at and at.key == r.key %} aria-current="page"{% endif %}>{{ t(r.name) }}</a>{% endfor %}</div>{% endfor %}
+    <div class="side-group"><p>{{ t("Help") }}</p><a href="/guide"{% if path == "/guide" %} aria-current="page"{% endif %}>{{ t("How it works") }}</a></div></nav>
+</aside>
+<div class="frame">
+<header class="top">
+  <a class="brand" href="/"><span class="brand-seal" data-seal="econarca" data-layers="3" data-w="5"></span>Econarca</a>
+  <nav aria-label="Main">
+    <a href="/feed" data-t="buy"{% if path == "/feed" or path.startswith("/market") or path.startswith("/listing/") %} aria-current="page"{% endif %}>{{ t("Buy") }}</a>
+    <a href="/businesses"{% if path == "/businesses" or path.startswith("/shop/") %} aria-current="page"{% endif %}>{{ t("Businesses") }}</a>
+    {% if user %}<a href="/listings/new" data-t="sell"{% if path == "/listings/new" %} aria-current="page"{% endif %}>{{ t("Sell") }}</a>
+    <a href="/orders" data-t="orders"{% if path == "/orders" %} aria-current="page"{% endif %}>{{ t("Orders") }}</a>{% endif %}
+    {% if here %}<a href="/c/{{ here }}"{% if path.startswith("/c/") %} aria-current="page"{% endif %}>{{ t("My country") }}</a>{% else %}<a href="/world"{% if path == "/world" %} aria-current="page"{% endif %}>{{ t("World") }}</a>{% endif %}
+    <a href="/groups"{% if path.startswith("/group") %} aria-current="page"{% endif %}>{{ t("Groups") }}</a>
+    <a href="/guide"{% if path == "/guide" %} aria-current="page"{% endif %}>{{ t("How it works") }}</a>
+    <a href="/menu" data-t="menu"{% if path == "/menu" %} aria-current="page"{% endif %}>{{ t("Menu") }}</a>
+  </nav>
+  <div class="acct{% if not user %} guest{% endif %}">
+    {% if user %}<a class="chip msgs{% if unread %} new{% endif %}" href="/messages" aria-label="{{ t('Messages') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>{% if unread %}<b>{{ unread }}</b>{% endif %}</a><a class="chip" href="/wallet" data-t="wallet">{{ my_balance|usdc }} <small>USDC</small></a><a class="plain" href="/passport" data-t="passport">{{ user.display_name }}</a>
+    {% else %}<a class="plain" href="/login">{{ t("Sign in") }}</a><a class="btn" style="margin:0;padding:9px 16px" href="/register">{{ t("Become a citizen") }}</a>{% endif %}
+  </div>
+</header>
+<div class="bar">
+  <p class="crumb">{% if at %}<span>{{ t(at.group) }}</span> <b>{{ t(at.name) }}</b><small>{{ t(at.what) }}</small>{% elif path == "/" and user %}<b>{{ t("Home page") }}</b><small>{{ t("What needs you today, your money and your country.") }}</small>{% endif %}</p>
+  <div class="bar-acct">{% if user %}<a class="chip msgs{% if unread %} new{% endif %}" href="/messages" aria-label="{{ t('Messages') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg>{% if unread %}<b>{{ unread }}</b>{% endif %}</a>
+    <a class="chip" href="/wallet">{{ my_balance|usdc }} <small>USDC</small></a><a class="bar-me" href="/passport">{% if user.photo %}<img src="{{ photo(user.photo) }}" alt="" width="30" height="30">{% else %}<span data-seal="citizen-{{ user.id }}" data-layers="4" data-w="2"></span>{% endif %}{{ user.display_name }}</a>
+    {% else %}<a class="plain" href="/login">{{ t("Sign in") }}</a><a class="btn" href="/register">{{ t("Become a citizen") }}</a>{% endif %}</div>
+</div>
+<main>
+{% if flash %}<div class="flash{% if flash_bad %} bad{% endif %}" role="{{ 'alert' if flash_bad else 'status' }}" data-flash>{{ t(flash) }}</div>{% endif %}
+{% block body %}{% endblock %}
+{% if page_help and not about %}<details class="what"><summary>{{ t("What is this page?") }}</summary><p><b>{{ t(page_help[0]) }}.</b> {{ t(page_help[1]) }} <a href="/menu">{{ t("Menu") }}</a></p></details>{% endif %}
+</main>
+<nav class="dock" aria-label="Quick">
+  <a href="/feed" data-t="buy"{% if path == "/feed" or path.startswith("/market") or path.startswith("/listing/") %} aria-current="page"{% endif %}>{{ t("Buy") }}</a>
+  {% if user %}<a href="/listings/new" data-t="sell"{% if path == "/listings/new" %} aria-current="page"{% endif %}>{{ t("Sell") }}</a>
+  <a href="/orders" data-t="orders"{% if path == "/orders" %} aria-current="page"{% endif %}>{{ t("Orders") }}</a>
+  <a href="/passport" data-t="passport"{% if path in ("/me", "/passport") %} aria-current="page"{% endif %}>{{ t("Passport") }}</a>
+  {% else %}<a href="/guide"{% if path == "/guide" %} aria-current="page"{% endif %}>{{ t("How it works") }}</a>
+  <a href="/login"{% if path == "/login" %} aria-current="page"{% endif %}>{{ t("Sign in") }}</a>
+  <a href="/register"{% if path == "/register" %} aria-current="page"{% endif %}>{{ t("Join") }}</a>{% endif %}
+  <a href="/menu" data-t="menu"{% if path == "/menu" %} aria-current="page"{% endif %}>{{ t("Menu") }}</a>
+</nav>
+{% if tour %}<script type="application/json" id="tour-data">{{ {"steps": tour_steps, "next": t("Next"), "skip": t("Skip"), "done": t("Done"), "auth": (1 if user else 0)}|tojson }}</script>{% endif %}
+<footer>
+  <span>Econarca v{{ VERSION }}</span>
+  <a href="mailto:{{ SUPPORT_EMAIL }}">{{ SUPPORT_EMAIL }}</a>
+  <form method="post" action="/lang"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <select name="lang" aria-label="Language">{% for code, name in LANGS.items() %}<option value="{{ code }}"{% if code == lang %} selected{% endif %}>{{ name }}</option>{% endfor %}</select><button class="alt small">OK</button></form>
+  {% if user and user.is_admin %}<a href="/admin">Admin</a>{% endif %}
+  {% if user %}<form method="post" action="/logout"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Sign out") }}</button></form>{% endif %}
+</footer>
+</div>
+<script type="application/json" id="ui-words">{{ {"sending": t("Sending…"), "uploading": t("Uploading"), "big": t("The photo is larger than 20 MB. Choose a smaller one."), "failed": t("It was not sent. Check your connection and try again.")}|tojson }}</script>
+<script src="/static/seal.js?v={{ VERSION }}" defer></script>
+<script src="/static/ui.js?v={{ VERSION }}" defer></script>
+</body>
+</html>

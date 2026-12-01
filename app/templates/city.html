@@ -1,0 +1,36 @@
+{% extends layout %}{% block title %}{{ cname|place(n.code) }}, {{ n.name }} - Econarca{% endblock %}{% block body %}
+<header class="chead keep">
+  <span class="acc-seal" data-seal="city-{{ n.code }}-{{ cname|lower }}" data-layers="6" data-w="1.4"></span>
+  <div><h1>{{ cname|place(n.code) }}</h1><p class="soft" style="margin:4px 0 0"><a href="/c/{{ n.code }}">{{ n.name }}</a><br>{{ v.people|length }} {{ t("citizens live here") }}</p></div>
+</header>
+{% include "_about.html" %}
+<div class="acc" style="margin-top:22px">
+<section class="plate"><h2>{{ t("Mayor") }}</h2>
+  {% if v.mayor %}<div class="qrow"><div><b><a href="/profile/{{ v.mayor.id }}">{{ v.mayor.display_name }}</a></b><br><small>{{ t(PROFESSIONS.get(v.mayor.profession, PROFESSIONS["citizen"])[0]) }}</small></div></div>
+  {% else %}<p class="soft">{{ t("No mayor yet") }}.</p>{% endif %}
+  <p class="soft" style="font-size:14px">{{ t("The mayor speaks for the city. Elected every month by the citizens who live here.") }}</p>
+  {% if not v.open %}<p><b>{{ t("A mayor is elected once three citizens live here.") }}</b> ({{ v.real }}/{{ v.need }})</p>
+  {% else %}<h2>{{ t("Election") }}</h2>
+  <p class="soft" style="margin:0">{{ t("Closes on") }} <b>{{ v.election.closes_at.strftime("%Y-%m-%d") }}</b>, {{ v.voters }} {{ t("votes cast") }}</p>
+  {% for ca in v.candidates %}<div class="qrow"><div><b><a href="/profile/{{ ca.user_id }}">{{ ca.display_name }}</a></b> <span class="tag" title="{{ t("votes") }}" aria-label="{{ ca.votes }} {{ t("votes") }}">&#9745; {{ ca.votes }}</span>{% if ca.statement %}<br><small>{{ ca.statement }}</small>{% endif %}</div>
+    {% if v.resident %}{% if v.my_vote == ca.id %}<span class="stamp stamp-completed">{{ t("Your vote") }}</span>
+    {% else %}<form method="post" action="/c/{{ n.code }}/city/{{ cname|urlencode }}/vote"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="candidate" value="{{ ca.id }}"><button class="small">{{ t("Vote") }}</button></form>{% endif %}{% endif %}</div>
+  {% else %}<p class="soft">{{ t("No candidates yet. Be the first.") }}</p>{% endfor %}
+  {% if v.resident %}{% set mine = v.candidates|selectattr("user_id", "equalto", user.id)|list %}
+    {% if mine %}<form method="post" action="/c/{{ n.code }}/city/{{ cname|urlencode }}/withdraw"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Withdraw my candidacy") }}</button></form>
+    {% else %}<details><summary>{{ t("Stand as a candidate") }}</summary>
+    <form method="post" action="/c/{{ n.code }}/city/{{ cname|urlencode }}/stand"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="s-st">{{ t("What will you do as mayor?") }}</label><textarea id="s-st" name="statement" maxlength="600" style="min-height:90px"></textarea>
+    <button>{{ t("Stand as a candidate") }}</button></form></details>{% endif %}
+  {% elif user %}<p class="soft" style="margin:14px 0 0">{{ t("Set your city in your details to take part here.") }} <a href="/me">{{ t("Edit my details") }}</a></p>{% endif %}{% endif %}
+</section>
+<section class="plate"><h2>{{ t("Citizens") }}</h2>
+  {% for p in v.people %}<div class="qrow"><div><b><a href="/profile/{{ p.id }}">{{ p.display_name }}</a></b>{% if p.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}<br>
+  <small>{{ t(PROFESSIONS.get(p.profession, PROFESSIONS["citizen"])[0]) }}</small></div></div>
+  {% else %}<p class="soft">{{ t("Nobody lives here yet.") }}</p>{% endfor %}
+</section>
+</div>
+<p style="margin-top:18px"><a class="btn ghost" href="/businesses?c={{ n.code }}&city={{ cname|urlencode }}">{{ t("Businesses") }}: {{ cname|place(n.code) }}</a></p>
+<h2>{{ t("Listings from this city") }}</h2>
+{% if rows %}{% include "_cards.html" %}{% else %}<p class="empty">{{ t("Nothing on offer from this city yet.") }}</p>{% endif %}
+{% endblock %}

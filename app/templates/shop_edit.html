@@ -1,0 +1,29 @@
+{% extends layout %}{% from "_trade.html" import trade_select with context %}{% block body %}
+<h1>{{ t("Your business page") }}</h1>
+<p class="soft" style="margin:10px 0 0;max-width:40em">{{ t("A shop, a workshop, a practice, a farm stand: one page that gathers what you offer. Only the name is needed; add the rest when you want.") }}</p>
+<form class="narrow" style="margin-top:20px" method="post" action="/shop" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="s-n">{{ t("Business name") }}</label><input id="s-n" name="name" required maxlength="80" value="{{ shop.name if shop else '' }}">
+<label for="s-k">{{ t("What do you offer?") }}</label><select id="s-k" name="kind">{% for key, name in SHOP_KINDS.items() %}<option value="{{ key }}"{% if shop and shop.kind == key %} selected{% endif %}>{{ t(name) }}</option>{% endfor %}</select>
+<label for="s-t">{{ t("Trade or industry") }}</label>{{ trade_select("trade", "s-t", shop.trade if shop else "", "Choose the closest one") }}
+<label for="s-sv">{{ t("Services or products, separated by commas (optional)") }}</label><input id="s-sv" name="services" maxlength="300" value="{{ shop.services if shop else '' }}">
+<small>{{ t("With a trade your page appears in the directory of businesses under that trade and your city.") }}</small>
+{% if shop %}<label for="s-slug">{{ t("Address of my business page") }}</label><div class="addr"><span>econarca.com/{{ user.nation_code|lower }}/</span><input id="s-slug" name="slug" value="{{ shop.slug or '' }}" maxlength="40" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,39}" autocapitalize="none" spellcheck="false"></div>
+<small>{{ t("Letters, digits and hyphens. This is the link you share.") }}</small>{% endif %}
+<label class="chk"><input type="checkbox" name="indexable" value="1"{% if not shop or shop.indexable %} checked{% endif %}> {{ t("Show my business page in Google and other search engines") }}</label>
+<label for="s-a">{{ t("About the business (optional)") }}</label><textarea id="s-a" name="about" maxlength="2000">{{ shop.about if shop else '' }}</textarea>
+<label for="s-p">{{ t("Picture or logo (optional)") }}</label>{% if shop and shop.photo %}<img src="{{ photo(shop.photo) }}" alt="" width="96" height="96" style="border-radius:12px;display:block;margin-bottom:8px">{% endif %}
+<input id="s-p" name="photo" type="file" accept="image/jpeg,image/png,image/webp">
+<button>{{ t("Save") }}</button></form>
+{% if shop %}<p style="margin-top:16px"><a href="/shop/{{ shop.id }}">{{ t("See the public page") }}</a></p>
+<div class="rowact">{% if shop.photo %}<form method="post" action="/shop/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="what" value="photo"><button class="alt small">{{ t("Remove picture") }}</button></form>{% endif %}
+<form method="post" action="/shop/delete" data-confirm="{{ t('Delete the business page? Your listings stay.') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small danger">{{ t("Delete business page") }}</button></form></div>{% endif %}
+{% if shop %}<section class="plate legal" id="legal"><h2>{{ t("Legal data") }}</h2>
+<p class="soft">{{ t("Companies and registered sole traders can show their official data. It is checked at once against the public register: ANAF in Romania, VIES for EU VAT numbers.") }}</p>
+{% if shop.verified_at %}<p class="ok-badge">&#10003; {{ t("Confirmed by") }} {{ shop.verified_source }} {{ t("on") }} {{ shop.verified_at.strftime("%Y-%m-%d") }}{% if shop.verified_name %}: {{ shop.verified_name }}{% endif %}</p>
+{% elif shop.verify_note %}<p class="warn-badge">{{ t(shop.verify_note) }}</p>{% endif %}
+<form method="post" action="/shop/legal"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="lg-n">{{ t("Legal name") }}</label><input id="lg-n" name="legal_name" maxlength="200" value="{{ shop.legal_name }}">
+<div class="two" style="grid-template-columns:1fr 1fr"><div><label for="lg-c">{{ t("Company number (CUI, registration number)") }}</label><input id="lg-c" name="company_no" maxlength="40" value="{{ shop.company_no }}"></div>
+<div><label for="lg-v">{{ t("VAT number") }}</label><input id="lg-v" name="vat_no" maxlength="40" value="{{ shop.vat_no }}" placeholder="RO12345678"></div></div>
+<button>{{ t("Save and check") }}</button></form></section>{% endif %}
+{% endblock %}

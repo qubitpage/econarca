@@ -1,0 +1,1 @@
+<div class="inks">{% for x in earned %}<span class="ink ink-{{ x.key }}{% if not x.on %} off{% endif %}" title="{{ t(x.name) }}"><span data-seal="stamp-{{ x.key }}" data-layers="3" data-w="3"></span><b>{{ t(x.name) }}</b></span>{% endfor %}</div>

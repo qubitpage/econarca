@@ -1,0 +1,2378 @@
+0|Mercati
+1|Portafoglio
+2|Ordini
+3|Nazioni
+4|Trasparenza
+5|Accedi
+6|Registrati
+7|Esci
+8|Il mio profilo
+9|Vendi
+10|Pilota: solo USDC di prova. Non è coinvolto denaro reale.
+11|Servizi a distanza
+12|Lavori in loco
+13|Negozi
+14|Oggetti personali
+15|Locale
+16|Ultimi annunci
+17|Qui non c'è ancora nulla.
+18|Email
+19|Password
+20|Nome visualizzato
+21|Nazione
+22|Crea account
+23|Saldo
+24|Ricevi 1.000 USDC di prova
+25|Cronologia
+26|Nuovo annuncio
+27|Mercato
+28|Titolo
+29|Descrizione
+30|Prezzo (USDC)
+31|Pubblica
+32|Compra ora
+33|Venditore
+34|Prezzo
+35|Commissione della piattaforma
+36|Tassa nazionale
+37|Il venditore riceve
+38|Acquirente
+39|Stato
+40|Segna come consegnato
+41|Conferma ricezione
+42|Rimborsa l'acquirente
+43|Corriere
+44|Numero di tracciamento
+45|Cittadini
+46|Tesoro
+47|Produzione
+48|Tassa sui servizi
+49|Tassa sui beni
+50|Salva
+51|Chi sono
+52|Competenze e mestieri
+53|Qualifiche
+54|Aggiungi qualifica
+55|Ente
+56|Anno
+57|Link alla prova (https)
+58|dichiarata
+59|verificata
+60|Ordini completati
+61|Annunci
+62|Chiudi annuncio
+63|pagato
+64|consegnato
+65|completato
+66|rimborsato
+67|contestato
+68|Un paese che costruisci lavorando.
+69|Offri un servizio, vendi ciò che produci, ingaggia un artigiano. Il lavoro è reale, il pagamento è in USDC e i cittadini governano la nazione.
+71|Unisciti
+72|Io
+73|Paese
+74|Cittadino dal
+75|Design, codice, traduzioni, lezioni: lavoro consegnato online.
+76|Muratori, idraulici, elettricisti, pulizie: lavori al tuo indirizzo.
+77|Prodotti nuovi dai negozi dei cittadini.
+78|Cose usate, da cittadino a cittadino.
+79|Cibo, prodotti e servizi vicino a te.
+80|Ancora nessun annuncio qui. Il tuo può essere il primo.
+81|Ancora nessun movimento. Ricevi i tuoi USDC di prova per iniziare.
+82|Ancora nessun ordine. Compra o vendi qualcosa e apparirà qui.
+83|Nessuna qualifica aggiunta.
+84|Vedi la mia pagina pubblica
+85|Accedi per comprare
+86|prova
+87|Sportello di prova
+88|Ordine pagato
+89|Pagamento rilasciato
+90|Ordine rimborsato
+91|Verifica del registro
+92|USDC di prova emessi
+93|Detenuti in tutti i conti
+94|Nei portafogli dei cittadini
+95|In deposito a garanzia
+96|Nei tesori nazionali
+97|Commissioni incassate dalla piattaforma
+98|Ogni unità emessa è contabilizzata.
+99|Discrepanza nel registro. L'operatore è stato avvisato.
+100|Mondo
+101|Scegli da dove entrare
+102|paesi aperti
+103|apre più avanti
+104|Entra:
+105|Capitale
+106|Lingua
+107|Città
+108|Paesi
+109|Cambia paese
+110|Tutto il continente
+111|Tocca un paese sulla mappa o nell'elenco.
+112|Città o comune
+113|Di cosa ti occupi?
+114|Professione
+115|Istituzioni
+116|Assemblea
+117|Europa
+118|Nord America
+119|Sud America
+120|Africa
+121|Asia
+122|Oceania
+123|Mostra tutti i paesi
+124|Mostra solo il mio paese
+125|Qui i cittadini eleggeranno un governatore e voteranno le tasse del paese.
+126|Custodisce la tassa di ogni ordine completato. I cittadini decidono come spenderla.
+127|Ogni paese aperto ha i suoi cittadini, il suo tesoro e le sue tasse. Altri paesi apriranno man mano che il pilota cresce.
+128|Cittadino
+129|Agricoltore o coltivatore
+130|Edile
+131|Elettricista, idraulico o installatore
+132|Artigiano
+133|Designer, programmatore o professionista online
+134|Negoziante
+135|Fornaio, cuoco o ristoratore
+136|Corriere o autista
+137|Importatore o esportatore
+138|Venditore dell'usato
+139|Il mio account
+140|Dati del passaporto
+141|Sicurezza
+142|Password attuale
+143|Nuova password
+144|Cambia password
+145|Almeno 8 caratteri.
+146|Rimuovi
+147|Mostra
+148|Nascondi
+149|Sei già cittadino?
+150|Nuovo qui?
+151|Il paese non si può cambiare dopo l'iscrizione.
+152|Accesso effettuato come
+153|Numero di cittadino
+154|Aggiungi una qualifica
+155|Ti iscrivi come cittadino del paese scelto. Il pilota usa solo USDC di prova.
+156|Email o password errata.
+157|Profilo salvato.
+158|Password cambiata.
+159|La password attuale è errata.
+160|La password deve avere almeno 8 caratteri
+161|Troppi tentativi. Attendi 15 minuti e riprova.
+162|Benvenuto, cittadino. Ricevi i tuoi USDC di prova per iniziare.
+163|Questo paese non è ancora aperto.
+164|Scegli un paese aperto
+165|USDC insufficienti nel portafoglio.
+166|Qualifica aggiunta come dichiarata.
+167|Qualifica rimossa.
+168|Questa email è già registrata
+169|1.000 USDC di prova aggiunti al tuo portafoglio.
+170|Pagato in deposito a garanzia. Il venditore è stato avvisato di consegnare.
+171|Segnato come consegnato.
+172|Confermato. Il deposito è stato versato al venditore.
+173|Rimborsato all'acquirente.
+174|Le controversie sono giudicate da una giuria di tre cittadini estratti a sorte.
+175|Casi aperti
+176|Casi giudicati da giurie
+177|Voti dei giurati espressi
+178|Casi in attesa del tuo voto
+179|Caso
+180|Ordinato il
+181|L'acquirente dice
+182|Il venditore risponde
+183|Ancora nessuna risposta.
+184|La tua decisione
+185|Restituire il denaro all'acquirente
+186|Pagare il venditore
+187|La tua motivazione
+188|I nomi di acquirente e venditore sono nascosti alla giuria. Due voti decidono il caso.
+189|Esprimi il voto
+190|Nessun caso ti attende.
+191|Hai fatto il giurato in
+192|I tuoi casi
+193|Una giuria di tre cittadini sta decidendo.
+194|hanno votato.
+195|Non ci sono ancora abbastanza cittadini per una giuria: deciderà l'operatore.
+196|Come funziona il tribunale
+197|L'acquirente apre una controversia. Il denaro resta in deposito a garanzia.
+198|Tre cittadini dei due paesi vengono estratti a sorte. Le parti e i cittadini demo non possono essere giurati.
+199|Il venditore può rispondere. Ogni giurato legge entrambe le versioni e vota con una motivazione scritta.
+200|Due voti decidono: il denaro torna all'acquirente oppure va al venditore.
+201|Il venditore può ancora rimborsare, oppure l'acquirente può confermare.
+202|Rispondi alla controversia
+203|caso/i in attesa del tuo voto.
+204|Controversie giudicate da giurie di cittadini.
+205|Il tuo voto è registrato. Grazie per il servizio.
+206|La tua risposta è agli atti.
+207|Ufficio di statistica
+208|Statistiche
+209|Timbri
+210|massimo
+211|Dati pubblici di tutta l'economia, contati dal registro. Gli scambi dei cittadini demo sono inclusi e usano USDC di prova.
+212|Scambi in 30 giorni
+213|Velocità della moneta
+214|Distribuzione della ricchezza (Gini)
+215|Scambi al giorno
+216|Ordini completati al giorno
+217|Nuovi cittadini al giorno
+218|cittadini
+219|cittadini demo
+220|Prezzo medio per mercato
+221|Dove si trova il denaro
+222|Velocità della moneta: scambi in 30 giorni divisi per gli USDC in circolazione. Gini: 0 significa che tutti possiedono lo stesso, 1 che un solo cittadino possiede tutto.
+223|Dati pubblici di tutta l'economia.
+224|Prima vendita
+225|Primo acquisto
+226|Elettore
+227|Dieci ordini
+228|Qualificato
+229|In attività
+230|Carica ricoperta
+231|Giurato
+232|Titolare d'impresa
+233|I miei annunci
+234|Modifica pagina dell'attività
+235|ordini
+236|chiuso
+237|Chiudi
+238|Riapri
+239|Elimina
+240|Eliminare definitivamente questo annuncio?
+241|Non hai ancora annunci.
+242|Modifica annuncio
+243|Foto
+244|Copertina
+245|Aggiungi foto
+246|ancora consentite
+247|Per sostituire una foto, spunta Rimuovi su quella vecchia e aggiungi la nuova.
+248|Annullare l'ordine e riprendere il denaro?
+249|Annulla ordine
+250|Controversia
+251|Il denaro resta in deposito a garanzia. Il venditore può rimborsare o l'acquirente confermare; il resto lo deciderà un tribunale di cittadini.
+252|Qualcosa non va
+253|Che cosa è andato storto?
+254|Apri una controversia
+255|Rimuovi immagine
+256|Eliminare la pagina dell'attività? I tuoi annunci restano.
+257|Elimina pagina dell'attività
+258|Rimuovi foto
+259|annullato
+260|Ordine annullato. I tuoi USDC sono di nuovo nel portafoglio.
+261|Controversia aperta. Il denaro resta in deposito finché non è risolta.
+262|Recensione rimossa.
+263|Annuncio aggiornato.
+264|Annuncio riaperto.
+265|Annuncio chiuso. Puoi riaprirlo quando vuoi.
+266|Annuncio eliminato.
+267|Foto rimossa.
+268|Immagine rimossa.
+269|Pagina dell'attività eliminata. I tuoi annunci restano sul profilo.
+270|Ordine annullato
+271|Bacheca
+272|Classifiche
+273|Messaggi
+274|Messaggio
+275|Tutti i paesi
+276|Zona locale
+277|Tutto il paese
+278|Tutto
+279|Ordine
+280|Più recenti
+281|Più apprezzati
+282|Prezzo più basso
+283|Mi piace
+284|Non mi piace
+285|Recensioni
+286|Ancora nessuna recensione. Può scriverne una solo chi ha completato un ordine.
+287|Chiedi prima al venditore
+288|Foto (fino a 6)
+289|Le foto vengono ridimensionate automaticamente. La prima è la copertina.
+290|Crea la pagina della tua attività
+291|Corriere (rilevato automaticamente)
+292|La tua recensione
+293|Scrivi una recensione
+294|Stelle
+295|Com'è andata?
+296|Controlla cosa abbiamo letto dal tuo CV
+297|Nulla viene salvato finché non confermi. Correggi ciò che è sbagliato. Il file del CV non viene conservato.
+298|Titolo professionale
+299|Salva nel mio profilo
+300|Annulla
+301|Aggiungi
+302|La pagina della tua attività
+303|Nome dell'attività
+304|Che cosa offri?
+305|Un negozio, un laboratorio, uno studio, un banco agricolo: una pagina che raccoglie ciò che offri. Serve solo il nome; il resto lo aggiungi quando vuoi.
+306|Informazioni sull'attività (facoltativo)
+307|Immagine o logo (facoltativo)
+308|Vedi la pagina pubblica
+309|Prodotti
+310|Servizi
+311|Prodotti e servizi
+312|Cibo e prodotti locali
+313|Modifica
+314|In offerta
+315|Attività
+316|in attesa di risposta
+317|vuole contattarti
+318|Ancora nessuna conversazione. Usa Chiedi prima al venditore su un annuncio, oppure Messaggio su un profilo.
+319|Riguardo a
+320|Tutti i messaggi
+321|Questo è un cittadino demo e non può rispondere ai messaggi.
+322|Questa conversazione è chiusa.
+323|La tua richiesta è in attesa. Potrai scrivere di nuovo quando sarà accettata.
+324|Presentati. Il primo messaggio è una richiesta di contatto.
+325|Scrivi un messaggio
+326|Invia
+327|Classifiche e statistiche
+328|USDC in circolazione
+329|Reputazione
+330|Si guadagna con ordini completati, buone recensioni, qualifiche verificate, voto e cariche. I rimborsi la abbassano.
+331|Nessuno ha ancora punti.
+332|Contributo pubblico
+333|Tasse versate al tesoro nazionale con le vendite completate.
+334|Nessuna tassa versata finora.
+335|Lega dei paesi
+336|Scambi per mercato
+337|Nuovo arrivato
+338|Residente
+339|Cittadino fidato
+340|Maestro
+341|Pilastro della nazione
+342|La tua foto
+343|Carica foto
+344|Compila il profilo dal mio CV
+345|File del CV (PDF, Word .docx o testo)
+346|Leggi il mio CV
+347|Lo leggiamo, ti mostriamo cosa abbiamo trovato e tu confermi. Il file non viene conservato.
+348|Piastrellista esperto, 12 anni di esperienza
+349|Link alle tue altre pagine
+350|Una pagina per il tuo negozio, laboratorio o studio. Appare sul profilo e raccoglie ciò che offri.
+351|Foto salvata.
+352|La pagina della tua attività è stata salvata.
+353|Grazie. La tua recensione è pubblica.
+354|Profilo compilato dal tuo CV. Controllalo e correggi ciò che è sbagliato.
+355|Passaporto
+356|Apri il tuo passaporto
+357|Tocca per aprire
+358|Demo
+359|Benvenuto, cittadino. Questo è il tuo passaporto. Aprilo.
+360|Modifica i miei dati
+361|Governatore
+362|Ancora nessun governatore
+363|Hai votato.
+364|Vota o candidati.
+365|Il tuo paese, le sue tasse e ciò che possiede.
+366|Anagrafe
+367|I tuoi dati e le tue qualifiche.
+368|registrate
+369|Compra servizi, beni e prodotti locali.
+370|Laboratorio
+371|Offri un servizio o un prodotto.
+372|pubblicati
+373|Ufficio postale
+374|Ordini, consegne e numeri di tracciamento.
+375|I tuoi USDC, con ogni movimento.
+376|Tribunale
+377|Controversie giudicate da giurie di cittadini. Apre più avanti.
+378|Dogana
+379|Commercio tra paesi. Apre più avanti.
+380|I tuoi primi passi
+381|Ricevi i tuoi USDC di prova
+382|Di' dove vivi e di cosa ti occupi
+383|Offri un servizio o un prodotto
+384|Vota un governatore
+385|Compra o vendi una volta
+386|Un cittadino ti ha proposto come governatore.
+387|Rispondi in Assemblea
+388|I cittadini eleggono il governatore ogni mese. Il governatore fissa le tasse entro limiti stabiliti.
+389|Decide la prima elezione.
+390|Modifica le tasse
+391|Limiti: servizi dall'1 al 5%, beni dallo 0,5 al 2%. Vale solo per i nuovi ordini.
+392|Elezione
+393|Chiude il
+394|voti espressi
+395|voti
+396|Proposto da
+397|Il tuo voto
+398|Vota
+399|Ancora nessun candidato. Sii il primo.
+400|ti ha proposto come governatore.
+401|Accetta
+402|Rifiuta
+403|Ritira la candidatura
+404|Candidati
+405|Che cosa farai da governatore?
+406|Proponi un altro cittadino
+407|Il numero è su ogni passaporto. Il cittadino deve accettare prima di comparire nell'elenco.
+408|Proponi
+409|Qui possono votare solo i cittadini di questo paese.
+410|Gazzetta
+411|Ancora nulla di pubblicato.
+412|Sei candidato a governatore.
+413|Proposta inviata. Comparirà nell'elenco quando il cittadino avrà accettato.
+414|Proposta rifiutata.
+415|Non sei più candidato.
+416|Il tuo voto è registrato. Puoi cambiarlo fino alla chiusura dell'elezione.
+417|Tasse aggiornate e pubblicate in Gazzetta.
+418|sospeso
+419|Questo account è sospeso. Scrivi a support@econarca.com.
+420|Cerca
+421|Categoria
+422|Tutte le categorie
+423|Cerca annunci
+424|Design
+425|Programmazione
+426|Scrittura e traduzioni
+427|Lezioni
+428|Gestione e contabilità
+429|Foto e video
+430|Edilizia e riparazioni
+431|Idraulica
+432|Impianti elettrici
+433|Tinteggiatura
+434|Cucine e montaggio
+435|Giardino
+436|Pulizie
+437|Casa
+438|Abbigliamento
+439|Artigianato
+440|Cibo e bevande
+441|Elettronica
+442|Bellezza
+443|Bici e sport
+444|Musica
+445|Libri
+446|Mobili
+447|Panetteria
+448|Frutta e verdura
+449|Latticini e uova
+450|Pasti
+451|Miele e conserve
+452|Altro
+453|Invita
+454|Il tuo link di invito
+455|Condividi questo link. Chi si iscrive da qui è un cittadino portato da te.
+456|Cittadini portati da te
+457|Ancora nessuno.
+458|Ogni mese il 49% dell'utile della piattaforma viene diviso tra i cittadini in base al contributo: le commissioni dei cittadini portati da te (i loro primi 24 mesi) più il 70% delle commissioni sulle tue vendite, aumentate dalla fedeltà. Per le sole iscrizioni non si paga nulla.
+459|iscritto il
+460|Dazio d'importazione
+461|I beni comprati da un altro paese pagano un dazio d'importazione al paese dell'acquirente. Ogni governo fissa la propria aliquota, da 0 al 5%.
+462|Esportazioni
+463|Importazioni
+464|Commercio tra paesi
+465|Rilasciato automaticamente al venditore il
+466|se non apri una controversia.
+467|Elimina il mio account
+468|Profilo, annunci, messaggi e pagina dell'attività vengono rimossi. Ordini e recensioni restano senza il tuo nome. Non si può annullare.
+469|Prima completa o annulla gli ordini aperti.
+470|Account eliminato.
+471|Dazio d'importazione %
+472|vendite completate
+473|Copia
+474|Pagamento a fasi (facoltativo)
+475|Per lavori svolti a tappe. L'acquirente versa tutto in deposito a garanzia e sblocca ogni fase quando è conclusa.
+476|Fase
+477|Quota %
+478|Ogni fase ha bisogno di un nome e di una quota in percentuale.
+479|Le fasi valgono solo per servizi e lavori sul posto.
+480|Usa da due a quattro fasi di almeno il 5% ciascuna, per un totale del 100%.
+481|Questa fase non può essere sbloccata.
+482|Sblocca le fasi in ordine.
+483|Pagamento a fasi
+484|Sblocca questa fase
+485|sbloccata
+486|in deposito
+487|Fase sbloccata al venditore.
+488|Restituito all'acquirente
+489|Giornale
+490|Annunci e offerte di lavoro dei cittadini, accanto alla gazzetta ufficiale.
+491|Annuncio
+492|Offerta di lavoro
+493|Cercasi
+494|Evento
+495|Tutti
+496|Pubblica un annuncio
+497|Tipo
+498|Testo
+499|Solo i cittadini di questo paese possono pubblicare nel suo giornale.
+500|Dai un titolo all'annuncio.
+501|Scegli il tipo di annuncio.
+502|Il limite è di tre annunci al giorno.
+503|Il tuo annuncio è sul giornale.
+504|Annuncio rimosso.
+505|Ancora nessun annuncio. Pubblica il primo.
+506|Leggi il giornale
+507|Gazzetta ufficiale
+508|Impresa
+509|Un'impresa è un nome pubblico e una squadra. Ognuno continua a essere pagato per i propri annunci.
+510|Inviti
+511|ti invita a unirti
+512|Fonda un'impresa
+513|Nome dell'impresa
+514|Informazioni sull'impresa
+515|Fonda l'impresa
+516|Persone
+517|Fondatore
+518|Membro
+519|invitato
+520|Invita un cittadino
+521|Modifica l'impresa
+522|Chiudere questa impresa? Gli annunci restano ai loro venditori.
+523|Chiudi l'impresa
+524|Lascia l'impresa
+525|Ancora niente in offerta con questo nome.
+526|Offri con il nome dell'impresa
+527|Offerto da
+528|Lavora presso
+529|Invita nella mia impresa
+530|invito/i attendono la tua risposta.
+531|Lavora con altri sotto un unico nome.
+532|Impresa fondata. Invita le persone con cui lavori.
+533|Salvato.
+534|Invito inviato. Compare sul passaporto della persona.
+535|Benvenuto nell'impresa.
+536|Invito rifiutato.
+537|Hai lasciato l'impresa.
+538|Rimosso dall'impresa.
+539|Impresa chiusa.
+540|Dai un nome all'impresa.
+541|Fai già parte di un'impresa. Prima lasciala.
+542|Esiste già un'impresa con questo nome.
+543|Solo il fondatore può farlo.
+544|Nessun cittadino ha questo numero.
+545|Per ora un'impresa può avere fino a 50 persone.
+546|Questo invito non è più aperto.
+547|Il fondatore non può andarsene. Chiudi invece l'impresa.
+548|Sindaco
+549|Ancora nessun sindaco
+550|Il sindaco parla per la città. Eletto ogni mese dai cittadini che vivono qui.
+551|Un sindaco viene eletto quando qui vivono tre cittadini.
+552|cittadini vivono qui
+553|Che cosa farai da sindaco?
+554|Imposta la tua città nei tuoi dati per partecipare qui.
+555|Qui non vive ancora nessuno.
+556|Annunci da questa città
+557|Ancora niente in offerta da questa città.
+558|Solo i cittadini che vivono in questa città possono farlo.
+559|Sei nella lista dei candidati.
+560|Candidatura ritirata.
+561|Il tuo voto è registrato.
+562|Questo candidato non è nella lista.
+563|Modifica della commissione annunciata
+564|Le nuove aliquote valgono per gli ordini acquistati dal
+565|Oggi
+566|Città, comune o frazione
+567|Scrivi la tua città, il tuo comune o la tua frazione. Aggiungi il comune o la provincia per restringere l'elenco.
+568|Nomi dei luoghi: GeoNames, CC BY 4.0.
+569|Gruppi
+570|Riunitevi attorno a un mestiere, a un interesse o a un luogo. Pubblicate, commentate e conoscete gli altri membri.
+571|richiesta/e di adesione attendono la tua risposta.
+572|Cerca gruppi
+573|Tema
+574|Tutti i temi
+575|Solo il mio paese
+576|I miei gruppi
+577|In tutto il mondo
+578|gruppo chiuso
+579|membri
+580|richiesto
+581|Nessun gruppo corrisponde. Avvia il primo.
+582|Avvia un gruppo
+583|Nome del gruppo
+584|Di che cosa parla il gruppo?
+585|A chi è rivolto?
+586|Gruppo chiuso: si chiede di entrare e solo i membri leggono i post
+587|Avvia il gruppo
+588|Avviato da
+589|Accedi per unirti
+590|Chiedi di unirti
+591|Unisciti al gruppo
+592|Ritira la richiesta
+593|Lascia il gruppo
+594|Tutti i gruppi
+595|Condividi qualcosa con il gruppo
+596|Foto (facoltativa)
+597|Pubblica
+598|Questo è un gruppo chiuso. I post sono letti solo dai membri.
+599|Scrivi un commento
+600|Rimuovere questo post?
+601|Rimuovi il post
+602|Ancora nessun post. Scrivi il primo.
+603|Membri
+604|Proprietario
+605|Modifica il gruppo
+606|Eliminare questo gruppo e i suoi post?
+607|Elimina il gruppo
+608|gruppo/i di cui fai parte.
+609|Incontra persone con il tuo mestiere o i tuoi interessi.
+610|Mestieri e costruzioni
+611|Agricoltura e giardinaggio
+612|Cibo e cucina
+613|Tecnologia
+614|Artigianato
+615|Vita locale
+616|Cultura e arti
+617|Sport e aria aperta
+618|Studio e lingue
+619|Gruppo creato. Condividi la sua pagina per far entrare persone.
+620|Sei nel gruppo.
+621|Richiesta inviata. Decide il proprietario del gruppo.
+622|Hai lasciato il gruppo.
+623|Rimosso dal gruppo.
+624|Gruppo eliminato.
+625|Dai un nome al gruppo.
+626|Esiste già un gruppo con questo nome.
+627|Puoi gestire fino a cinque gruppi.
+628|Solo il proprietario del gruppo può farlo.
+629|Prima unisciti al gruppo.
+630|Questo gruppo non esiste più.
+631|Il proprietario non può andarsene. Elimina invece il gruppo.
+632|Scrivi qualcosa o aggiungi una foto.
+633|Il limite è di venti post al giorno.
+634|Questo post non esiste più.
+635|Scrivi prima un commento.
+636|Non puoi rimuovere questo post.
+637|Non puoi rimuovere questo commento.
+638|Compra e vendi
+639|Il mio paese
+640|Tutta l'economia
+641|Aiuto
+642|Compra
+643|La pagina della mia attività
+644|Pagina del paese
+645|La mia città
+646|Menu
+647|Come funziona
+648|Fammi fare un giro
+649|Tutto ciò che è in offerta: servizi, lavori sul posto, articoli di negozio, oggetti usati e cibo locale. Filtra per paese, città, mercato o categoria.
+650|Offri un servizio, un lavoro che sai fare, un prodotto o qualcosa che non ti serve più. Il prezzo lo decidi tu; gli acquirenti pagano in deposito a garanzia.
+651|Modifica, metti in pausa o elimina ciò che offri e sostituisci le foto.
+652|Ciò che hai comprato e ciò che hai venduto. Qui segni come consegnato, confermi, sblocchi una fase, annulli, rimborsi o apri una controversia.
+653|Il tuo saldo e ogni pagamento in entrata e in uscita. Nel pilota qui ritiri USDC di prova gratuiti.
+654|Conversazioni private. Un nuovo contatto chiede prima; tu accetti o rifiuti.
+655|Una pagina pubblica per il tuo negozio, laboratorio o servizio, con i tuoi annunci.
+656|Lavora con altri sotto un unico nome. Invita persone; ognuno continua a essere pagato per i propri annunci.
+657|I cinque mercati del tuo paese, il tesoro, il governatore e gli ultimi annunci.
+658|Eleggi il governatore ogni mese, candidati e guarda le tasse che il governatore stabilisce.
+659|Annunci, offerte di lavoro ed eventi pubblicati dai cittadini, accanto alla gazzetta ufficiale.
+660|Le persone e gli annunci della tua città o del tuo paese, e il sindaco eletto.
+661|Le controversie tra acquirente e venditore sono giudicate da tre cittadini estratti a sorte. Potresti essere chiamato anche tu.
+662|Il dazio che ogni paese applica ai beni comprati all'estero e il commercio tra paesi.
+663|I cittadini con la migliore reputazione, i maggiori contributori e il confronto tra paesi.
+664|Il tuo link di invito e il bonus mensile condiviso con i cittadini che portano commercio reale.
+665|La tua casa: identità, reputazione, i timbri guadagnati e le porte di ogni istituzione.
+666|Foto, località, professione, qualifiche, CV, link social e password.
+667|Come ti vedono gli altri cittadini.
+668|La mappa: continenti, paesi e città. Entra in qualsiasi paese aperto per guardarti intorno.
+669|Tutti i paesi con i loro cittadini, la produzione e le aliquote.
+670|La prova che ogni unità di denaro è contabilizzata e ogni modifica della commissione annunciata.
+671|Tutto ciò che c'è in Econarca e a cosa serve ogni parte.
+672|Che cos'è Econarca, i tuoi primi dieci minuti e come funziona un acquisto.
+673|Un breve giro del menu. Dura mezzo minuto.
+674|Scrivici quando qualcosa non è chiaro o non funziona.
+675|Come funziona Econarca
+676|Econarca è una nazione di persone che scambiano tra loro cose reali: servizi, lavori sul posto, articoli di negozio, oggetti usati e cibo locale.
+677|Sei cittadino del tuo paese. I cittadini eleggono un governatore, pagano una piccola tassa su ciò che vendono e risolvono le controversie nel proprio tribunale.
+678|Durante il pilota tutto il denaro è USDC di prova. Qui nulla costa o fa guadagnare ancora denaro reale.
+679|I tuoi primi dieci minuti
+680|Ottieni il passaporto
+681|Registrati, scegli il tuo paese e la tua città, il tuo comune o la tua frazione.
+682|Apri il Portafoglio e prendi il denaro di prova gratuito, così puoi provare a comprare.
+683|Di' che cosa fai
+684|Aggiungi professione, competenze, una foto e le tue qualifiche, oppure carica il CV.
+685|Offri qualcosa
+686|Apri Vendi e pubblica un servizio, un lavoro, un prodotto o un oggetto, con foto e prezzo.
+687|Compra qualcosa
+688|Trovalo in Compra e paga. Il denaro resta in deposito finché non ricevi ciò che hai pagato.
+689|Partecipa
+690|Vota il tuo governatore, unisciti a un gruppo, leggi il giornale.
+691|Come funziona un acquisto
+692|Paghi. Il denaro lascia il tuo portafoglio e resta in deposito a garanzia. Il venditore non può ancora toccarlo.
+693|Il venditore consegna e segna l'ordine come consegnato, con il numero di tracciamento per i pacchi.
+694|Confermi e il venditore viene pagato. Se non fai nulla per 7 giorni, l'ordine si sblocca da solo.
+695|Se qualcosa non va, apri una controversia. Il venditore può rimborsarti, oppure decide una giuria di tre cittadini.
+696|Dove va il denaro
+697|L'acquirente paga il prezzo indicato. Il venditore lo riceve meno la commissione della piattaforma e la tassa del paese; entrambe sono indicate su ogni annuncio prima dell'acquisto.
+698|La tassa va al tesoro del paese del venditore. Le aliquote sono pubbliche e il governatore può cambiarle solo entro limiti fissi.
+699|A cosa serve ogni menu
+700|Domande? Scrivi a
+701|Benvenuto in Econarca
+702|Tutto ciò che offrono i cittadini, vicino a te o ovunque.
+703|Offri il tuo lavoro, i tuoi prodotti o le cose che non ti servono più.
+704|Segui ciò che hai comprato e venduto. Conferma o apri una controversia.
+705|La tua identità e le porte delle istituzioni del tuo paese.
+706|Questo è il tuo saldo. Toccalo per aprire il portafoglio.
+707|Ogni parte di Econarca, con una riga su a cosa serve. Lì trovi anche la guida.
+708|Avanti
+709|Salta
+710|Fatto
+711|Che cos'è questa pagina?
+712|Attività
+713|Attività e professionisti
+714|Negozi, laboratori, aziende agricole e professionisti per paese, località e mestiere.
+715|Professionisti
+716|Settore
+717|Tutti i settori
+718|Mestiere
+719|Tutti i mestieri
+720|Nome o servizio
+721|offerte
+722|Ancora nessuno corrisponde. Cambia i filtri.
+723|Nessuna attività corrisponde. Cambia i filtri o crea la tua.
+724|Mestiere o settore
+725|Scegli il più vicino
+726|Servizi o prodotti, separati da virgole (facoltativo)
+727|Con un mestiere la tua pagina compare nell'elenco delle attività sotto quel mestiere e la tua località.
+728|Edilizia e ristrutturazioni
+729|Impresa edile
+730|Muratore
+731|Carpentiere e falegname
+732|Lattoniere e copritetto
+733|Piastrellista
+734|Intonacatore e cartongessista
+735|Imbianchino e decoratore
+736|Posatore di pavimenti
+737|Serramentista
+738|Isolamenti e facciate
+739|Calcestruzzo e fondazioni
+740|Ponteggiatore
+741|Demolizioni e scavi
+742|Pavimentazioni esterne e giardini
+743|Architetto
+744|Ingegnere strutturista
+745|Geometra
+746|Capocantiere
+747|Arredatore d'interni
+748|Impianti e riparazioni in casa
+749|Idraulico
+750|Elettricista
+751|Termoidraulico
+752|Installatore gas
+753|Climatizzazione e ventilazione
+754|Installatore di pannelli solari
+755|Fabbro serrature
+756|Riparazione elettrodomestici
+757|Tuttofare
+758|Spazzacamino
+759|Disinfestazione
+760|Installatore di allarmi e telecamere
+761|Trivellazione pozzi e impianti idrici
+762|Tecnico ascensorista
+763|Pulizie, giardino e casa
+764|Pulizie domestiche
+765|Pulizie di uffici e locali commerciali
+766|Pulizia vetri
+767|Pulizia tappeti e imbottiti
+768|Lavanderia e stiratura
+769|Giardiniere
+770|Potatore di alberi
+771|Governante
+772|Traslochi
+773|Sgombero rifiuti e macerie
+774|Sgombero neve
+775|Veicoli e trasporti
+776|Meccanico auto
+777|Elettrauto
+778|Carrozzeria e verniciatura
+779|Gommista
+780|Autolavaggio e detailing
+781|Revisione veicoli
+782|Riparazione moto
+783|Riparazione biciclette
+784|Taxi e autista privato
+785|Corriere e consegne
+786|Autotrasporto merci
+787|Autista di autobus e pullman
+788|Soccorso stradale e traino
+789|Istruttore di guida
+790|Noleggio auto e furgoni
+791|Riparazione macchine agricole
+792|Riparazione e servizi nautici
+793|Agricoltura, foreste e pesca
+794|Coltivatore di cereali
+795|Orticoltore
+796|Frutticoltore
+797|Allevatore
+798|Produttore di latte
+799|Pollame e uova
+800|Apicoltore
+801|Viticoltore
+802|Pastore
+803|Pescatore e itticoltore
+804|Boscaiolo e forestale
+805|Vivaio
+806|Contoterzista agricolo
+807|Coltivatore di funghi
+808|Coltivatore di erbe e fiori
+809|Agronomo
+810|Pasticceria
+811|Macellaio
+812|Casaro
+813|Ristorante
+814|Bar caffetteria
+815|Fast food e asporto
+816|Catering
+817|Cuoco
+818|Barman e barista
+819|Cameriere
+820|Conserve e prodotti fatti in casa
+821|Birrificio, cantina o distilleria
+822|Negozio di alimentari
+823|Banco al mercato
+824|Mugnaio
+825|Gelati e dolciumi
+826|Negozi e merci
+827|Abbigliamento e calzature
+828|Elettronica e telefoni
+829|Computer e accessori
+830|Casa e giardino
+831|Materiali edili
+832|Utensili e ferramenta
+833|Libri e cartoleria
+834|Giocattoli e articoli per bambini
+835|Articoli sportivi
+836|Cosmetici e profumi
+837|Gioielli e orologi
+838|Fiori e piante
+839|Articoli per animali
+840|Farmacia e prodotti per la salute
+841|Antiquariato e collezionismo
+842|Ricambi auto
+843|Negozio dell'usato
+844|Regali e souvenir
+845|Strumenti musicali
+846|Negozio online
+847|Artigianato e produzione
+848|Sarto e sarta
+849|Calzolaio
+850|Mobiliere
+851|Fabbro e carpentiere metallico
+852|Saldatore
+853|Vasaio e ceramista
+854|Vetraio
+855|Orafo e gioielliere
+856|Pellettiere
+857|Tappezziere
+858|Tipografia
+859|Scalpellino
+860|Maglieria e tessuti
+861|Produttore di candele e saponi
+862|Fabbricante di giocattoli
+863|Tornitore e operatore CNC
+864|Stampa 3D
+865|Produttore di imballaggi
+866|Operaio di fabbrica
+867|Riparazione orologi
+868|Riparazione telefoni ed elettronica
+869|Tecnologia e software
+870|Sviluppatore software
+871|Sviluppatore web
+872|Sviluppatore di app mobili
+873|Sviluppatore di videogiochi
+874|Analista di dati
+875|Ingegnere IA e machine learning
+876|Amministratore di sistema
+877|Specialista di sicurezza informatica
+878|Assistenza informatica e riparazione computer
+879|Installatore di reti
+880|Amministratore di database
+881|Tester software
+882|Designer UX e UI
+883|Ingegnere elettronico ed embedded
+884|Ingegnere robotico
+885|Servizi cloud e hosting
+886|Design, media e arti
+887|Grafico
+888|Illustratore
+889|Fotografo
+890|Videomaker e montatore
+891|Animatore e artista 3D
+892|Musicista
+893|Cantante
+894|DJ e tecnico del suono
+895|Attore e artista di scena
+896|Pittore e scultore
+897|Scrittore e copywriter
+898|Giornalista
+899|Traduttore e interprete
+900|Doppiatore e speaker
+901|Stilista
+902|Tatuatore
+903|Redattore e correttore di bozze
+904|Marketing e vendite
+905|Marketing digitale
+906|Social media manager
+907|Specialista SEO
+908|Pubblicità
+909|Relazioni pubbliche
+910|Agente di vendita
+911|Ricerche di mercato
+912|Promotore di eventi
+913|Consulente di marca
+914|Call center e assistenza clienti
+915|Affari, finanza e diritto
+916|Commercialista
+917|Contabile
+918|Consulente fiscale
+919|Revisore dei conti
+920|Avvocato
+921|Notaio
+922|Consulente finanziario
+923|Agente assicurativo
+924|Consulente aziendale
+925|Selezione e risorse umane
+926|Project manager
+927|Assistente virtuale
+928|Segreteria e amministrazione d'ufficio
+929|Agente immobiliare
+930|Amministratore di immobili
+931|Spedizioniere doganale
+932|Mediatore creditizio
+933|Fondatore o amministratore d'azienda
+934|Istruzione e formazione
+935|Insegnante
+936|Insegnante privato
+937|Insegnante di lingue
+938|Insegnante di musica
+939|Educatore d'infanzia
+940|Docente universitario
+941|Formatore professionale
+942|Allenatore sportivo
+943|Insegnante di danza
+944|Preparazione agli esami
+945|Insegnante di sostegno
+946|Bibliotecario
+947|Creatore di corsi online
+948|Salute e assistenza
+949|Medico
+950|Dentista
+951|Infermiere
+952|Farmacista
+953|Fisioterapista
+954|Psicologo e terapeuta
+955|Ottico
+956|Dietista
+957|Ostetrica
+958|Assistenza agli anziani
+959|Babysitter e tata
+960|Massaggiatore
+961|Veterinario
+962|Odontotecnico
+963|Soccorritore
+964|Logopedista
+965|Tecnico di laboratorio medico
+966|Bellezza e benessere
+967|Parrucchiere
+968|Barbiere
+969|Estetista
+970|Manicure e pedicure
+971|Truccatore
+972|Spa e sauna
+973|Personal trainer
+974|Istruttore di yoga e pilates
+975|Turismo, ospitalità ed eventi
+976|Hotel o pensione
+977|Agriturismo
+978|Guida turistica
+979|Agente di viaggio
+980|Organizzatore di eventi
+981|Servizi per matrimoni
+982|Animatore per bambini
+983|Affitto sale
+984|Campeggio
+985|Guida alpina e maestro di sci
+986|Receptionist
+987|Energia, industria e ambiente
+988|Ingegnere elettrico
+989|Ingegnere meccanico
+990|Ingegnere chimico
+991|Ingegnere civile
+992|Tecnico industriale
+993|Miniere e cave
+994|Petrolio e gas
+995|Energie rinnovabili
+996|Acqua e fognature
+997|Riciclo e gestione dei rifiuti
+998|Consulente ambientale
+999|Tecnico di laboratorio
+1000|Ispettore qualità
+1001|Responsabile della sicurezza sul lavoro
+1002|Logistica e commercio
+1003|Magazziniere
+1004|Spedizioniere
+1005|Grossista
+1006|Imballatore
+1007|Addetto alla logistica
+1008|Servizi postali
+1009|Servizi marittimi e portuali
+1010|Servizi aeronautici
+1011|Servizi ferroviari
+1012|Carrellista
+1013|Servizio pubblico e comunità
+1014|Dipendente pubblico
+1015|Assistente sociale
+1016|Guardia giurata
+1017|Vigile del fuoco e soccorso
+1018|Agente di polizia
+1019|Militare
+1020|Clero
+1021|Operatore di associazioni e ONG
+1022|Servizi funebri
+1023|Animatore di comunità
+1024|Animali e animali domestici
+1025|Addestratore cinofilo
+1026|Toelettatore
+1027|Pet sitter e dog walker
+1028|Allevatore di animali di razza
+1029|Maneggio e scuderie
+1030|Maniscalco
+1031|Scienza e ricerca
+1032|Ricercatore
+1033|Biologo
+1034|Chimico
+1035|Fisico
+1036|Matematico e statistico
+1037|Geologo
+1038|Economista
+1039|Storico e archeologo
+1040|Meteorologo
+1041|Studente
+1042|Pensionato
+1043|Casalinga o casalingo
+1044|In cerca di lavoro
+1045|Manovale
+1046|Lavoratore stagionale
+1047|Libero professionista
+1048|Altra occupazione
+1049|Mostra la pagina della mia attività su Google e sugli altri motori di ricerca
+1050|Mostra il mio profilo su Google e sugli altri motori di ricerca
+1051|Mostra i miei annunci su Google e sugli altri motori di ricerca
+1052|Decidi tu. Puoi disattivarli in qualsiasi momento; i motori di ricerca rimuovono la pagina alla visita successiva.
+1053|Invio…
+1054|Caricamento
+1055|La foto supera i 20 MB. Scegline una più piccola.
+1056|Non è stato inviato. Controlla la connessione e riprova.
+1057|che cos'è questa istituzione
+1058|A cosa serve
+1059|Chi la guida
+1060|Cosa puoi fare qui
+1061|Il denaro
+1062|La casa della tua nazione: i suoi mercati, le sue istituzioni e la sua gente.
+1063|I cittadini. Eleggono un governatore ogni mese; nessuno possiede un paese.
+1064|Sfoglia i cinque mercati, apri le istituzioni, scopri attività e gruppi, leggi il giornale.
+1065|Una piccola tassa su ogni vendita va al tesoro del paese. I cittadini decidono come spenderla.
+1066|Dove si governa il paese: elezioni, tasse e gazzetta ufficiale.
+1067|Il governatore, eletto per un mese dai cittadini, un voto ciascuno.
+1068|Vota, candidati, proponi un altro cittadino e leggi ogni decisione nella gazzetta.
+1069|Il governatore fissa la tassa sulle vendite (servizi 1-5%, beni 0,5-2%) e il dazio d'importazione (0-5%). Il denaro va al tesoro, mai al governatore.
+1070|Il denaro pubblico del paese: ogni unità incassata e ogni unità spesa, alla luce del sole.
+1071|Il governatore propone ogni pagamento; i cittadini lo approvano o lo respingono con il voto.
+1072|Guarda da dove viene il denaro, vota le proposte di spesa e controlla ogni pagamento.
+1073|Sono ammessi solo cinque scopi: contributi ai nuovi arrivati, promozione dei venditori locali, formazione, premi dei concorsi e opere pubbliche. Il governatore non può esserne pagato.
+1074|Dove si risolve un disaccordo tra un acquirente e un venditore.
+1075|Tre cittadini estratti a sorte per ogni caso. Non l'operatore, non il governatore.
+1076|Se vieni chiamato, leggi entrambe le parti e vota. Se sei in una controversia, esponi le tue ragioni sull'ordine.
+1077|Il pagamento contestato resta in deposito finché la giuria decide chi lo riceve. I giurati non sono ancora pagati.
+1078|Il confine tra i paesi: quanto ciascuno applica sui beni comprati all'estero.
+1079|Il governatore di ogni paese fissa il dazio d'importazione, tra 0 e 5%.
+1080|Confronta i dazi e guarda quanto ogni paese vende agli altri e compra da loro.
+1081|Il dazio lo paga l'acquirente in aggiunta al prezzo e va al tesoro del paese dell'acquirente. I servizi attraversano i confini senza dazio.
+1082|La bacheca del paese: annunci, offerte di lavoro, richieste ed eventi.
+1083|Ogni cittadino può pubblicare fino a tre annunci al giorno. La gazzetta accanto è il registro ufficiale.
+1084|Pubblica un annuncio, rispondi con un messaggio e segui ciò che il governo ha deciso.
+1085|Pubblicare è gratuito.
+1086|Le cifre pubbliche di tutta l'economia, uguali per tutti.
+1087|Nessuno le modifica: sono contate dal libro mastro e dagli ordini.
+1088|Guarda quanto si produce e si scambia, dove, e come si confrontano i paesi.
+1089|Tutti gli importi mostrati sono USDC di prova durante il pilota.
+1090|La tua città, il tuo comune o la tua frazione: persone, attività e annunci.
+1091|Un sindaco eletto ogni mese, quando qui vivono tre cittadini.
+1092|Trova attività locali e vicini, candidati a sindaco, vota.
+1093|Una città non ha ancora un bilancio proprio; il denaro pubblico è custodito dal tesoro del paese.
+1094|La prova che i conti tornano.
+1095|Il libro mastro stesso: ogni pagamento è scritto due volte e i totali devono coincidere.
+1096|Controlla che il denaro emesso sia pari a quello detenuto e vedi ogni modifica della commissione annunciata.
+1097|La commissione della piattaforma (dall'1,5 al 5% secondo il mercato) paga server, sviluppo e assistenza; il 49% dell'utile è condiviso con i cittadini tramite il bonus di contribuzione.
+1098|Ogni paese spende il proprio tesoro solo con voto pubblico: il governatore propone un pagamento e i cittadini lo approvano o lo respingono.
+1099|Il denaro pubblico del paese: da dove viene e le spese che i cittadini votano.
+1100|In attesa di un voto
+1101|Entrate per fonte
+1102|Tassa su
+1103|Totale incassato
+1104|Pagato
+1105|Proposte di spesa
+1106|Una proposta passa con più sì che no e almeno tre votanti. Poi il pagamento avviene automaticamente.
+1107|a
+1108|La votazione chiude il
+1109|Sì
+1110|No
+1111|Ritira la proposta
+1112|Ancora nessuna proposta.
+1113|Proponi un pagamento
+1114|Scopo
+1115|Importo (USDC)
+1116|Destinatario (numero di cittadino)
+1117|Perché questo pagamento?
+1118|Un pagamento può essere al massimo il 30% del tesoro.
+1119|Il governatore non può essere il destinatario.
+1120|Proposte decise
+1121|Non è ancora stato effettuato alcun pagamento.
+1122|Ultimi movimenti
+1123|Ancora nessun movimento.
+1124|Contributi ai nuovi arrivati
+1125|Promozione dei venditori locali
+1126|Formazione
+1127|Premi dei concorsi
+1128|Opere pubbliche
+1129|respinto
+1130|decaduto
+1131|ritirato
+1132|Solo il governatore può proporre un pagamento.
+1133|Scegli uno scopo.
+1134|Il destinatario deve essere cittadino di questo paese.
+1135|Spiega il pagamento in una o due frasi.
+1136|Inserisci un importo che il tesoro possa coprire.
+1137|Possono essere aperte al massimo tre proposte alla volta.
+1138|Questa proposta è chiusa.
+1139|Il destinatario non può votare su questo pagamento.
+1140|Proposta pubblicata. I cittadini possono votare per tre giorni.
+1141|Proposta ritirata.
+1142|Indirizzo della mia pagina pubblica
+1143|Indirizzo della pagina della mia attività
+1144|Lettere, cifre e trattini. È il link che condividi.
+1145|Link da condividere
+1146|Aggiungi un prodotto o un servizio
+1147|Usa da 3 a 30 lettere, cifre o trattini per il tuo indirizzo.
+1148|Questo indirizzo è già preso. Scegline un altro.
+1149|Usa da 3 a 40 lettere, cifre o trattini per l'indirizzo della tua attività.
+1150|America Centrale e Caraibi
+1151|Sono disponibile per lavorare
+1152|Quale lavoro, quando e dove
+1153|Piastrelle e tinteggiatura, nel fine settimana, entro 30 km da Cluj
+1154|Non ti serve una pagina aziendale. I cittadini che cercano lavoratori ti vedono in Aziende, Professionisti, Disponibili per lavorare.
+1155|Mostra il mio CV sulla mia pagina pubblica
+1156|Mostra il mio profilo e il mio CV su Google e sugli altri motori di ricerca
+1157|Il mio CV
+1158|Esperienza lavorativa, istruzione e lingue. Aggiungile a mano oppure leggile dal file del tuo CV, in Dati del passaporto.
+1159|Esperienza lavorativa
+1160|Istruzione
+1161|Lingue
+1162|Aggiungi esperienza lavorativa
+1163|Aggiungi istruzione
+1164|Aggiungi una lingua
+1165|Livello
+1166|madrelingua, fluente, B2
+1167|Qualifica
+1168|Corso o titolo di studio
+1169|Datore di lavoro
+1170|Scuola o università
+1171|Città e paese
+1172|Dall'anno
+1173|All'anno
+1174|vuoto = fino a oggi
+1175|Che cosa hai fatto
+1176|Che cosa hai studiato
+1177|Aggiungi al mio CV
+1178|oggi
+1179|Disponibile per lavorare
+1180|Solo tu vedi il tuo CV qui. Attivalo in I miei dati per mostrarlo a tutti.
+1181|Non abbiamo trovato in questo file righe datate di lavoro o istruzione. Puoi aggiungerle a mano in Il mio CV.
+1182|Scrivi almeno il titolo.
+1183|Il tuo CV ha già 60 righe. Rimuovine prima una.
+1184|Aggiunto al tuo CV.
+1185|Riga del CV salvata.
+1186|Rimosso dal tuo CV.
+1187|Nel tesoro
+1188|Ogni ordine completato paga una piccola tassa al paese, e chi compra dall'estero paga il dazio. Il denaro aspetta qui finché i cittadini decidono come spenderlo.
+1189|Da dove arriva
+1190|Pagato per decisione dei cittadini
+1191|Come si spende il denaro
+1192|Nessuno spende il tesoro da solo. Ogni turno passa per cinque fasi, ognuna con una scadenza, e ogni fase è pubblica.
+1193|Adesso, fino al
+1194|Turno
+1195|Leggi le proposte qui sotto e sostieni quelle che vuoi. Quando finiscono i giorni delle proposte, le cinque più sostenute vanno avanti.
+1196|Budget di questo turno
+1197|metà del tesoro
+1198|Il governatore e il consiglio decidono quanto del budget riceve ciascuna delle cinque. Gli importi vanno al voto dei cittadini quando li hanno firmati il governatore e la maggioranza del consiglio. Se non decidono in tempo, gli importi sono fissati in proporzione al sostegno ricevuto.
+1199|Fissato finora
+1200|chiesto
+1201|Salva e firma gli importi
+1202|Firma la ripartizione
+1203|Firmato da
+1204|su
+1205|Così il governatore e il consiglio propongono di dividere il denaro. Vota sì per pagarlo, no per tenerlo nel tesoro. Decide almeno il 51% dei voti ponderati; devono votare almeno cinque cittadini.
+1206|Il governatore non ha deciso in tempo, quindi gli importi sono stati fissati in proporzione al sostegno.
+1207|Totale
+1208|votanti
+1209|Sì, paga
+1210|No, tieni il denaro
+1211|Puoi cambiarlo finché la votazione è aperta.
+1212|La tua voce conta
+1213|Cresce con la tua reputazione, fino a tre volte.
+1214|Proposte
+1215|Le cinque finaliste
+1216|Il denaro va a
+1217|sostegno
+1218|Ritira
+1219|Sostenuta
+1220|Ancora nessuna proposta in questo turno. Qualsiasi cittadino con il grado di Residente può fare la prima.
+1221|Proponi come usare il denaro
+1222|A cosa serve il denaro?
+1223|Cosa pagherà il denaro e cosa ottengono i cittadini?
+1224|Chi riceve il denaro?
+1225|Un'attività di questo paese
+1226|Un cittadino
+1227|Importo chiesto (USDC)
+1228|Fino al budget del turno
+1229|Una proposta per cittadino per turno. Il governatore e il consiglio non possono ricevere denaro.
+1230|Pubblica la proposta
+1231|Per proporre ti servono il grado di Residente (20 punti di reputazione) e 14 giorni da cittadino. Fino ad allora puoi sostenere le proposte.
+1232|Governatore e consiglio
+1233|Il governatore eletto nomina fino a quattro consiglieri. Insieme fissano gli importi nella fase 3; nessuno di loro può ricevere denaro da un turno né votarlo.
+1234|vedi il profilo
+1235|Ancora nessun governatore: gli importi sono fissati in proporzione al sostegno.
+1236|consigliere
+1237|Nessun consigliere nominato.
+1238|Nomina un consigliere
+1239|Contro gli account falsi
+1240|Ogni voce conta secondo la reputazione del cittadino, da 1 a 3 volte. Un account nuovo, senza ordini completati, voti o servizio in giuria, conta 0.
+1241|Gli account contano dal 14° giorno.
+1242|Più account registrati dalla stessa rete contano una volta sola insieme.
+1243|Chi riceverebbe il denaro non può sostenerlo né votarlo, e nemmeno gli account della sua rete.
+1244|Il governatore e il consiglio non possono ricevere denaro dai turni che decidono.
+1245|Ogni pagamento è una voce pubblica nel registro, con il nome di chi l'ha ricevuto.
+1246|Cosa significa ogni scopo
+1247|Dove è andato il denaro
+1248|Turni precedenti
+1249|Ultimi movimenti del conto del tesoro
+1250|Nuovo forno per il panificio del paese
+1251|Numero di cittadino o indirizzo pubblico, per esempio EA00000012
+1252|Numero di cittadino o indirizzo pubblico
+1253|Contributi alle attività
+1254|Denaro per avviare o far crescere l'attività di un cittadino: attrezzi, merce, un laboratorio, un sito.
+1255|Aiuto ai nuovi arrivati
+1256|Una prima spinta per i cittadini appena arrivati: i primi attrezzi o il primo annuncio.
+1257|Un lavoro fatto per tutti in una città o un paese, pagato al cittadino che lo fa: pulizia, riparazioni, piantagioni.
+1258|Formazione e corsi
+1259|Un corso, una lezione o un certificato per i cittadini che vogliono imparare un mestiere.
+1260|Pubblicità che porta acquirenti ai venditori del paese.
+1261|Concorsi e premi
+1262|Un concorso con premi: il miglior negozio, la miglior foto, la miglior recensione del mese.
+1263|Comunità e cultura
+1264|Eventi, gruppi, giornali locali e altre cose che avvicinano i cittadini.
+1265|Qualsiasi cittadino propone come usare il denaro e chi lo riceve. I cittadini sostengono le proposte che preferiscono.
+1266|Le cinque finaliste
+1267|Le cinque proposte più sostenute vanno avanti.
+1268|Importi
+1269|Il governatore e il consiglio fissano quanto riceve ciascuna delle cinque.
+1270|Voto dei cittadini
+1271|Ogni cittadino vota la ripartizione. Decide almeno il 51% dei voti ponderati.
+1272|Pagamento
+1273|Il denaro va dal tesoro a ogni persona indicata, nel registro pubblico.
+1274|Solo il governatore nomina il consiglio.
+1275|Il governatore guida già il consiglio.
+1276|Il consiglio ha al massimo quattro consiglieri.
+1277|Un consigliere deve essere un cittadino di questo paese con reputazione.
+1278|Un consigliere non può essere registrato dalla rete del governatore.
+1279|Solo il governatore o il consigliere possono farlo.
+1280|Le proposte sono chiuse per questo turno. Il prossimo turno si apre dopo il voto.
+1281|Per proporre ti servono il grado di Residente (20 punti di reputazione) e 14 giorni da cittadino.
+1282|Scegli a cosa serve il denaro.
+1283|Dai un titolo alla proposta e spiega in poche frasi cosa paga il denaro e cosa ottengono i cittadini.
+1284|Hai già una proposta in questo turno.
+1285|Questa pagina aziendale non esiste.
+1286|Il denaro deve andare a un cittadino o a un'attività di questo paese.
+1287|Il governatore e il consiglio non possono ricevere denaro da un turno che decidono.
+1288|Il sostegno è chiuso per questa proposta.
+1289|Non puoi sostenere una proposta che paga te o la tua rete.
+1290|Solo l'autore può ritirarla, e solo mentre le proposte sono aperte.
+1291|Gli importi si fissano solo nella fase 3 di un turno.
+1292|Solo il governatore fissa gli importi.
+1293|Dai un importo ad almeno una proposta.
+1294|Non c'è ancora una ripartizione da firmare.
+1295|Solo i membri del consiglio firmano la ripartizione.
+1296|Adesso non c'è una ripartizione da votare.
+1297|Il governatore e il consiglio fissano gli importi; il voto spetta agli altri cittadini.
+1298|Riceveresti denaro da questa ripartizione, quindi non la voti.
+1299|Partecipano solo i cittadini di questo paese.
+1300|Questo account non partecipa.
+1301|La tua voce conta dal tuo 14° giorno da cittadino.
+1302|La tua voce conta quando hai reputazione: un ordine completato, un voto o un servizio in giuria.
+1303|Proposta pubblicata. I cittadini possono sostenerla fino alla fine dei giorni delle proposte.
+1304|Sostegno ritirato.
+1305|Importi salvati e firmati. Vanno al voto dei cittadini quando la maggioranza del consiglio ha firmato.
+1306|Hai firmato la ripartizione.
+1307|Il tuo voto è registrato. Puoi cambiarlo finché la votazione è aperta.
+1308|Consigliere nominato.
+1309|Tolto dal consiglio.
+1310|I cittadini. Chiunque propone un uso, le cinque proposte più sostenute vanno avanti, il governatore e il suo consiglio fissano gli importi, e tutti i cittadini votano la ripartizione.
+1311|Proponi un uso (un contributo a un'attività, lavori pubblici, formazione e altro), sostieni proposte, vota la ripartizione e controlla ogni pagamento.
+1312|Sette scopi, dai contributi alle attività alla comunità e cultura. Il governatore e il consiglio non possono ricevere denaro, e i voti sono ponderati per reputazione, quindi gli account falsi non contano.
+1313|Il denaro pubblico del paese: da dove arriva, come i cittadini decidono di spenderlo e dove è andato.
+1314|Cosa ti aspetta oggi, il tuo denaro e il tuo paese.
+1315|Ciao
+1316|Ti aspetta
+1317|fino al
+1318|Il tuo denaro
+1319|Le tue offerte
+1320|Ordini aperti
+1321|Non ti aspetta niente. Offri qualcosa o guarda cosa vendono i tuoi vicini.
+1322|Ordini da consegnare
+1323|Consegne da confermare
+1324|Casi che aspettano il tuo verdetto
+1325|Messaggi non letti
+1326|Vota la ripartizione del tesoro
+1327|Sostieni una proposta per il tesoro
+1328|Ancora nessuna foto. Gli annunci con foto vendono meglio.
+1329|Il venditore non ha aggiunto foto.
+1330|Come si vende
+1331|Pubblichi
+1332|La tua offerta appare nel mercato scelto, nel tuo paese e sulla pagina della tua attività.
+1333|L'acquirente paga in deposito
+1334|Il denaro resta al sicuro finché il lavoro o la merce non sono consegnati. Nessuno può spenderlo nel frattempo.
+1335|Consegni
+1336|Segna l'ordine come consegnato. Per i lavori grandi dividi il prezzo in fasi; ogni fase è pagata quando è finita.
+1337|Vieni pagato
+1338|Quando l'acquirente conferma, o automaticamente dopo 7 giorni senza reclami.
+1339|Commissioni per mercato
+1340|Il tuo paese prende anche una piccola tassa su ogni vendita completata, fissata dal governatore eletto. Va al tesoro.
+1341|Home
+1342|Econarca è in manutenzione per poco tempo. Puoi guardarti intorno; le modifiche sono sospese.
+1343|Città
+1344|Piazza
+1345|Design precedente
+1346|Invio in corso.
+1347|La città di
+1348|Tocca un edificio per entrare.
+1349|In piazza
+1350|Luoghi della città
+1351|Scegli il tuo paese
+1352|Cerca un paese
+1353|Mappa del mondo. Trascina per spostare, scorri o pizzica per ingrandire, tocca un paese.
+1354|Caricamento della mappa
+1355|Ingrandisci
+1356|Riduci
+1357|Tutto il mondo
+1358|Tutti i paesi in elenco
+1359|Che novità ci sono nel tuo lavoro o nella tua città?
+1360|Foto
+1361|Pubblica come
+1362|per pubblicare, mettere mi piace e commentare.
+1363|commenti
+1364|La piazza è tranquilla. Pubblica per primo.
+1365|Post precedenti
+1366|In città
+1367|Annuncialo anche in piazza
+1368|Qualche parola per la piazza (facoltativo)
+1369|Municipio
+1370|Elezione del governatore, il consiglio al lavoro e le tasse che stabilisce.
+1371|Il denaro del paese: cosa è entrato e come i cittadini hanno deciso di spenderlo.
+1372|Tribunale
+1373|Tre cittadini estratti a sorte risolvono le controversie tra acquirente e venditore.
+1374|Cinque banchi: lavoro online, lavoro al tuo indirizzo, negozi, usato, cibo locale.
+1375|Casa delle corporazioni
+1376|Ogni azienda e professionista del paese, per mestiere e città.
+1377|Piazza della città
+1378|Quello che cittadini e aziende pubblicano oggi. Di' qualcosa, metti mi piace, commenta.
+1379|I tuoi ordini: consegna, conferma, sblocca una fase, apri una controversia.
+1380|Banca
+1381|Il tuo portafoglio: saldo, ogni pagamento, denaro di prova gratuito nel pilota.
+1382|Annunci, lavori ed eventi, accanto alla gazzetta ufficiale.
+1383|Circoli
+1384|Gruppi intorno a un mestiere, un hobby o un luogo.
+1385|Porto
+1386|Il commercio con gli altri paesi e il dazio che ciascuno applica.
+1387|Osservatorio
+1388|I numeri di tutta l'economia, contati dal registro.
+1389|Questo account non può pubblicare.
+1390|Posto libero
+1391|Il governatore nomina fino a quattro consiglieri tra i cittadini in regola. Insieme stabiliscono quanto riceve ogni uso del bilancio; poi votano i cittadini.
+1392|Elezione del consiglio
+1393|Quattro seggi. Ogni cittadino ha un voto per il consiglio; sono eletti i quattro con più voti.
+1394|Candidati al consiglio
+1395|Per chi parlerai nel consiglio?
+1396|Puoi candidarti a una sola carica per elezione. Candidarti al consiglio ti toglie dalla lista per governatore.
+1397|Membro del consiglio
+1398|I cittadini eleggono i quattro membri del consiglio, un voto ciascuno, così il consiglio rappresenta più della maggioranza. Con il governatore stabiliscono quanto riceve ogni uso del bilancio; poi votano i cittadini.
+1399|Ogni mese i cittadini eleggono il governatore e i quattro membri del consiglio. Insieme stabiliscono gli importi al passo 3; nessuno di loro può ricevere denaro da un turno né votare su di esso.
+1400|Dimettiti
+1401|Nessun consiglio ancora eletto. La prossima elezione assegna i seggi.
+1402|Sei candidato al consiglio.
+1403|Ti sei dimesso dal consiglio.
+1404|I membri del consiglio sono eletti dai cittadini. Solo il membro può dimettersi.
+1405|Un altro paese
+1406|Stai pubblicando nella piazza di un altro paese. Puoi farlo tre volte al giorno.
+1407|Sii gentile e resta in tema. Parole offensive, post ripetuti e valanghe di link vengono bloccati automaticamente.
+1408|modificato
+1409|Opzioni
+1410|Reazioni
+1411|Condividi
+1412|Link copiato.
+1413|Sei qui
+1414|Foto precedente
+1415|Foto successiva
+1416|Schermo intero
+1417|mese
+1418|Pilota: i prezzi sono in USDC di prova. Qui non circola denaro vero; se vi incontrate di persona potete anche accordarvi per pagare in valuta locale.
+1419|per
+1420|dettagli
+1421|Condividi in uno dei tuoi gruppi
+1422|Gruppo
+1423|Qualche parola (facoltativo)
+1424|Condividi nel gruppo
+1425|Altro da questo venditore
+1426|Copia link
+1427|Dove si svolge il lavoro o dove si può vedere l'oggetto. Gli acquirenti cercano per città.
+1428|Scrivi quanto ti serve. Una riga vuota inizia un nuovo paragrafo; una riga che inizia con - diventa un punto elenco.
+1429|Foto (fino a 12)
+1430|Alcune parole non sono state accettate. Una versione più pacata è nel riquadro: controllala e pubblica di nuovo.
+1431|Troppi link in un post. Al massimo tre.
+1432|Per favore non scrivere tutto in maiuscolo.
+1433|Per favore non ripetere molte volte lo stesso carattere o la stessa parola.
+1434|Hai già pubblicato questo testo. Cambialo o pubblica qualcosa di nuovo.
+1435|Puoi pubblicare nella piazza di un altro paese tre volte al giorno.
+1436|Solo l'autore può modificare questo post.
+1437|Hai già scritto questo commento qui.
+1438|Troppi commenti in poco tempo. Aspetta un po' e riprova.
+1439|Solo l'autore può modificare questo commento.
+1440|Hai già pubblicato questo testo in questo gruppo.
+1441|Questa offerta è stata condivisa in questo gruppo negli ultimi sette giorni.
+1442|Inserisci un importo valido
+1443|L'importo deve essere tra 0,01 e 1.000.000
+1444|Inserisci un indirizzo email valido
+1445|Inserisci un nome visualizzato
+1446|Questo ordine non è in contestazione.
+1447|Lo sportello degli USDC di prova è chiuso per ora.
+1448|Gli USDC di prova sono già stati ricevuti per questo account
+1449|Un account amministratore non può essere eliminato dal sito.
+1450|Annuncio non trovato
+1451|Non puoi acquistare il tuo annuncio
+1452|Questo ordine non può essere segnato come consegnato
+1453|Questo ordine non può essere confermato
+1454|Questo ordine non può essere rimborsato
+1455|Si può annullare solo un ordine non ancora consegnato.
+1456|Di' cosa è andato storto, in una o due frasi.
+1457|Questo ordine non può essere contestato.
+1458|Scegli un mercato
+1459|Inserisci un titolo
+1460|Inserisci la città o il paese dove è offerto.
+1461|Alcune parole nel titolo o nella descrizione non sono state accettate. Riscrivile, per favore.
+1462|Questa offerta non è più disponibile.
+1463|Inserisci il numero di cittadino della persona proposta.
+1464|Azione sconosciuta.
+1465|Scegli prima il file del CV.
+1466|In questo CV non è stato trovato nulla di utile. Compila i campi a mano o prova un PDF con testo vero.
+1467|Password errata. Non è stato cambiato nulla.
+1468|Scrivi il motivo di questa modifica. Non è stato cambiato nulla.
+1469|Non sembra un codice di verifica Google.
+1470|Case e appartamenti
+1471|Auto e veicoli
+1472|Appartamenti, case, terreni e uffici, in vendita o in affitto, da proprietari e agenzie.
+1473|Auto, moto, furgoni e ricambi, da proprietari e concessionari.
+1474|Software e app
+1475|Licenze software
+1476|Appartamenti
+1477|Case
+1478|Terreni
+1479|Uffici e negozi
+1480|Stanze
+1481|Case vacanza
+1482|Auto
+1483|Moto
+1484|Furgoni e camion
+1485|Macchine agricole
+1486|Ricambi e accessori
+1487|Barche
+1488|Vendita o affitto
+1489|Superficie (m²)
+1490|Piano
+1491|Anno di costruzione
+1492|Riscaldamento
+1493|Marca
+1494|Modello
+1495|Chilometri
+1496|Carburante
+1497|Cambio
+1498|In vendita
+1499|In affitto, al mese
+1500|Benzina
+1501|Diesel
+1502|Ibrida
+1503|Elettrica
+1504|GPL
+1505|Manuale
+1506|Automatico
+1507|Mi piace
+1508|Adoro
+1509|Divertente
+1510|Sorprendente
+1511|Triste
+1512|Bravo
+1513|Centro di risoluzione
+1514|Dove si trova il caso
+1515|Staff
+1516|Prossimo passo il
+1517|Se il venditore non risponde entro allora, il denaro torna automaticamente all'acquirente.
+1518|Se nessuno fa ricorso entro allora, la decisione diventa effettiva.
+1519|Se i revisori non finiscono entro allora, decide lo staff di Econarca.
+1520|Apri un caso
+1521|Scrivi prima al venditore: la maggior parte dei problemi si risolve così. Apri un caso quando parlare non è servito. Il denaro resta in deposito vincolato finché il caso non è risolto.
+1522|Che tipo di problema?
+1523|Cosa era stato concordato
+1524|L'offerta, il prezzo, la data, cosa era incluso.
+1525|Cosa è stato chiesto o cambiato dopo
+1526|Cosa è andato storto
+1527|Prove: foto della merce o del lavoro, screenshot dei messaggi (fino a 8)
+1528|Apri il caso
+1529|L'offerta, com'era
+1530|Problema
+1531|Fascicolo del caso
+1532|Staff di Econarca
+1533|Prove
+1534|Ancora niente nel fascicolo.
+1535|La tua risposta
+1536|Importo da restituire (solo per un rimborso parziale)
+1537|Spiega
+1538|Prove (fino a 8 foto)
+1539|Invia la mia risposta
+1540|L'offerta del venditore
+1541|Restituisci parte del denaro
+1542|Risolvi il problema entro una data
+1543|Chiedi una decisione
+1544|Possibile dopo la risposta del venditore o dopo tre giorni.
+1545|Ricorri contro la decisione
+1546|Solo con fatti nuovi. Lo staff di Econarca riesaminerà l'intero caso.
+1547|Ricorso
+1548|Aggiungi prove
+1549|Aggiungi al fascicolo
+1550|Decidi in base alle prove e a ciò che era stato concordato. I nomi di acquirente e venditore ti sono nascosti.
+1551|Come si decidono i casi e le leggi che ti tutelano
+1552|Casi chiusi
+1553|Risolti tra le due parti
+1554|Revisori qualificati
+1555|Come si risolve un problema
+1556|Prima parlate
+1557|Scrivi all'altra parte dall'ordine. La maggior parte dei problemi finisce lì.
+1558|Apri un caso con prove
+1559|Di' cosa era stato concordato, cosa è stato chiesto dopo e cosa è andato storto; aggiungi foto. Il denaro resta in deposito vincolato.
+1560|Il venditore ha tre giorni
+1561|Rimborso, rimborso parziale, una correzione entro una data, o la sua versione con prove. Nessuna risposta significa rimborso automatico.
+1562|Decidono revisori qualificati
+1563|Se non siete ancora d'accordo, decidono tre revisori con una storia lunga e pulita: rimborso, pagamento al venditore o divisione. Mai a sorteggio.
+1564|Ricorso allo staff
+1565|Entro due giorni, con fatti nuovi. Gli ordini di valore elevato vanno sempre allo staff di Econarca.
+1566|I tuoi casi
+1567|Diventa revisore
+1568|I revisori sono cittadini con una storia lunga e pulita. Vengono scelti per ogni caso in base all'esperienza nello stesso mercato e a quanti pochi casi hanno avuto di recente, mai a sorteggio e mai se hanno commerciato con una delle parti.
+1569|Cittadino da almeno 90 giorni
+1570|Almeno 10 ordini completati
+1571|Nessun caso perso nell'ultimo anno
+1572|Sei nella lista dei revisori.
+1573|Esci dalla lista
+1574|Guida del revisore
+1575|Decidi solo in base a ciò che era stato concordato e alle prove nel fascicolo.
+1576|La mancanza della prova di consegna pesa contro il venditore; la mancanza della prova di un difetto pesa contro l'acquirente.
+1577|Scegli la divisione quando entrambe le parti hanno in parte ragione.
+1578|Non contattare mai le parti. Segnala ogni conflitto di interessi e non votare.
+1579|Ho letto la guida e la seguirò.
+1580|Unisciti ai revisori
+1581|Non puoi ancora esaminare casi: guarda cosa manca.
+1582|Econarca mette in contatto acquirenti e venditori. Il contratto di ogni ordine è tra acquirente e venditore; Econarca non ne è parte e non risponde della merce o del lavoro. Econarca custodisce il denaro in deposito vincolato e gestisce una procedura equa e documentata per decidere chi lo riceve.
+1583|Le fasi e le loro scadenze
+1584|L'acquirente apre un caso con prove. L'offerta com'era al pagamento dell'ordine resta nel fascicolo.
+1585|Il venditore ha 3 giorni per rispondere. Senza risposta l'acquirente viene rimborsato automaticamente.
+1586|Se non c'è accordo, tre revisori qualificati decidono entro 3 giorni: rimborso, pagamento al venditore o divisione.
+1587|La decisione diventa effettiva dopo 2 giorni, salvo ricorso di una parte con fatti nuovi; allora decide lo staff di Econarca.
+1588|Gli ordini da 500 USDC in su e i casi senza abbastanza revisori qualificati sono decisi dallo staff di Econarca.
+1589|Chi può esaminare
+1590|Un cittadino da almeno 90 giorni, con almeno 10 ordini completati e nessun caso perso nell'ultimo anno, che ha letto la guida del revisore. Mai qualcuno che ha commerciato con una delle parti o si è registrato dalla stessa rete. I revisori vedono il caso senza i nomi delle parti.
+1591|Leggi applicabili
+1592|Direttiva UE 2011/83/UE sui diritti dei consumatori: quando acquisti a distanza da un'impresa, di solito hai 14 giorni per recedere.
+1593|Direttiva UE (UE) 2019/771 sulla vendita di beni: i beni acquistati da un'impresa devono essere conformi al contratto, con una garanzia legale di almeno due anni.
+1594|Regolamento UE sui servizi digitali (UE) 2022/2065: i marketplace devono identificare i venditori professionali (art. 30), offrire un sistema di reclamo (art. 20) e l'accesso alla risoluzione extragiudiziale certificata delle controversie per le decisioni della piattaforma (art. 21).
+1595|Le vendite tra due privati di solito non rientrano nel diritto dei consumatori; decidono il loro accordo e le prove.
+1596|Si applica anche il diritto nazionale dei consumatori: in Romania l'autorità ANPC e il Codice civile; in ogni paese il proprio ente per i consumatori e i propri tribunali.
+1597|La piattaforma UE per la risoluzione online delle controversie ha chiuso il 20 luglio 2025. Per una controversia di consumo con un venditore professionale puoi ancora rivolgerti a un organismo ADR riconosciuto nel tuo paese, o al Centro europeo consumatori per un venditore di un altro paese UE.
+1598|Una decisione su Econarca non ti toglie il diritto di rivolgerti a un tribunale o a un'autorità per i consumatori.
+1599|Durante il pilota tutto il denaro è USDC di prova. Queste regole saranno riviste da un avvocato prima che il denaro reale venga attivato.
+1600|Apri il fascicolo
+1601|Scrivi al venditore
+1602|Qualcosa non va: apri un caso
+1603|Che cos'è Econarca?
+1604|Econarca è un mercato e una nazione di cittadini: le persone in {country} offrono servizi, lavori a domicilio, merci, case e auto, e gestiscono il proprio tesoro, municipio e centro di risoluzione.
+1605|Come trovo lavoro o clienti in {country}?
+1606|Diventa cittadino, scegli il tuo mestiere e la tua città e pubblica ciò che offri. Gli acquirenti cercano per mercato, mestiere e città; la tua pagina aziendale e il tuo CV li aiutano a sceglierti.
+1607|Come è protetto il mio denaro?
+1608|L'acquirente paga in deposito vincolato. Il denaro arriva al venditore quando l'acquirente conferma, dopo il tempo di rilascio o dopo una decisione del centro di risoluzione.
+1609|Quanto costa?
+1610|Pubblicare è gratuito. Si trattiene una piccola commissione solo sulle vendite completate, e la tassa del paese, fissata dal governatore eletto, va al suo tesoro. Tutte le aliquote sono pubbliche nella pagina della trasparenza.
+1611|Sono soldi veri?
+1612|Non ancora: il pilota usa USDC di prova. Gli USDC reali saranno attivati quando Econarca avrà abbastanza cittadini da renderlo sensato. Se vi incontrate di persona, potete anche accordarvi per pagare in valuta locale fuori dalla piattaforma.
+1613|Chi governa {country} su Econarca?
+1614|I suoi cittadini: ogni mese eleggono un governatore e quattro consiglieri e votano su come spendere il tesoro.
+1615|Domande su Econarca in {country}
+1616|USDC reali: non ancora
+1617|Oggi ogni saldo su Econarca è USDC di prova: non ha valore e non può essere prelevato. Puoi comunque pubblicare, comprare, vendere e usare ogni servizio. Se incontri di persona un acquirente o un venditore, potete accordarvi per pagare in valuta locale fuori dalla piattaforma; Econarca non gestisce quel denaro.
+1618|Gli USDC reali saranno attivati quando Econarca avrà abbastanza cittadini da renderlo sensato. Allora potrai ricevere pagamenti sui tuoi portafogli. Puoi già salvare qui i tuoi indirizzi USDC, anche più di uno, e rimuoverli in qualsiasi momento. Econarca non chiede mai le tue chiavi private o le parole di recupero.
+1619|Aggiungi un indirizzo USDC
+1620|Rete
+1621|Indirizzo
+1622|Nome (facoltativo)
+1623|Per esempio: il portafoglio sul telefono
+1624|Salva l'indirizzo
+1625|Dati legali
+1626|Le società e le ditte individuali registrate possono mostrare i propri dati ufficiali. Vengono verificati subito nel registro pubblico: ANAF in Romania, VIES per le partite IVA UE.
+1627|Confermato da
+1628|il
+1629|Ragione sociale
+1630|Numero d'impresa (CUI, numero di registrazione)
+1631|Partita IVA
+1632|Salva e verifica
+1633|Azienda verificata
+1634|N. impresa
+1635|IVA
+1636|non verificato
+1637|Ha aperto il caso
+1638|Ha aggiunto prove
+1639|Ha restituito il denaro
+1640|Ha offerto un rimborso parziale
+1641|Si è offerto di correggere
+1642|Ha risposto e non è d'accordo
+1643|Ha accettato l'offerta
+1644|Ha rifiutato l'offerta
+1645|Ha chiesto una decisione
+1646|Revisori scelti
+1647|Inviato allo staff di Econarca
+1648|I revisori hanno deciso
+1649|Ha fatto ricorso
+1650|Lo staff ha deciso
+1651|Decisione automatica
+1652|Caso chiuso
+1653|Caso aperto
+1654|Acquirente e venditore parlano
+1655|Decidono i revisori
+1656|Tempo per il ricorso
+1657|Chiuso
+1658|Restituisci tutto il denaro
+1659|Non sono d'accordo: ecco la mia versione
+1660|Decide lo staff di Econarca
+1661|Questo caso è già chiuso.
+1662|Solo l'acquirente e il venditore possono aggiungere al fascicolo.
+1663|Solo il venditore può rispondere a questo caso.
+1664|Il caso è già presso i revisori.
+1665|Offri una parte del prezzo: più di niente e meno del totale.
+1666|Di' cosa correggerai ed entro quando.
+1667|Spiega la tua versione in una o due frasi.
+1668|Solo l'acquirente può rispondere all'offerta del venditore.
+1669|Non c'è nessuna offerta in attesa di risposta.
+1670|Leggi prima la guida del revisore e spunta la casella.
+1671|Solo l'acquirente e il venditore possono chiedere una decisione.
+1672|Il venditore ha tre giorni per rispondere prima che si possa chiedere una decisione.
+1673|Scegli una delle decisioni.
+1674|Indica il motivo in una o due frasi.
+1675|Questo caso non è in attesa di revisori.
+1676|Non sei revisore di questo caso, oppure hai già votato.
+1677|Solo l'acquirente e il venditore possono fare ricorso.
+1678|Non c'è nessuna decisione da impugnare.
+1679|Un ricorso richiede fatti nuovi: spiegali in poche frasi.
+1680|Nessuna società con questo CUI nel registro ANAF.
+1681|Contribuente inattivo nel registro ANAF.
+1682|Il registro IVA di questo paese non risponde ora. Riprova più tardi.
+1683|Il registro non è raggiungibile. Riprova più tardi.
+1684|Per questo paese non è ancora collegato nessun registro pubblico gratuito. I numeri sono mostrati come li hai inseriti.
+1685|Crea prima la tua pagina aziendale.
+1686|Inserisci il numero d'impresa o la partita IVA.
+1687|Scegli la rete dell'indirizzo.
+1688|Questo non sembra un indirizzo di quella rete. Copialo di nuovo dall'app del portafoglio.
+1689|Al massimo dieci indirizzi. Rimuovine prima uno.
+1690|Questo indirizzo è già nella tua lista.
+1691|Questo indirizzo non è nella tua lista.
+1692|Pubblicato nella piazza.
+1693|Condiviso nel gruppo.
+1694|Non consegnato
+1695|Non come descritto
+1696|Lavoro non finito
+1697|Scarsa qualità
+1698|Altro
+1699|Dividi il denaro a metà
+1700|Cosa offriva il venditore quando è stato aperto il caso (l'annuncio può cambiare in seguito).
+1701|Sette mercati: lavoro online, lavoro a domicilio, negozi, usato, cibo locale, case e auto.
+1702|Revisore
+1703|Le controversie tra acquirente e venditore si risolvono prima parlando, poi con tre revisori qualificati dalla storia lunga e pulita. Mai a sorteggio.
+1704|Se qualcosa non va, apri un caso. Il venditore può rimborsarti, oppure decidono tre revisori qualificati.
+1705|Tre revisori qualificati dalla storia lunga e pulita per ogni caso. Non a sorteggio, non l'operatore, non il governatore.
+1706|Il pagamento contestato resta in deposito vincolato finché il caso non è deciso. I revisori non sono ancora pagati.
+1707|Revisori qualificati risolvono le controversie tra acquirente e venditore, in base alle prove.
+1708|Hai dimenticato la password?
+1709|Controlla la tua email.
+1710|Se un account usa questo indirizzo, ti abbiamo inviato un link per scegliere una nuova password. Vale un'ora.
+1711|Se non arriva entro pochi minuti, controlla la cartella spam.
+1712|Inserisci l'email del tuo account. Ti invieremo un link per scegliere una nuova password.
+1713|Invia il link
+1714|Scegli una nuova password
+1715|Questo link è scaduto o è già stato usato. Chiedine uno nuovo.
+1716|Invia un nuovo link
+1717|Gli altri dispositivi collegati a questo account vengono disconnessi.
+1718|Salva la nuova password
+1719|Codice authenticator
+1720|Codice di 6 cifre dalla tua app authenticator
+1721|Cinque codici sbagliati bloccano questo passaggio per 15 minuti. Hai perso il telefono? Scrivi a support@econarca.com.
+1722|Contatti e segnalazione di errori
+1723|Grazie. Il tuo messaggio è arrivato.
+1724|Numero
+1725|Leggiamo ogni segnalazione. Se servono più dettagli, rispondiamo alla tua email; controlla anche la cartella spam.
+1726|Hai trovato qualcosa che non funziona o che sembra sbagliato? Raccontaci cosa hai fatto e cosa è successo. Gli screenshot aiutano molto.
+1727|Di cosa si tratta?
+1728|Qualcosa non funziona (errore)
+1729|Una domanda
+1730|Un'idea
+1731|La tua email
+1732|Pagina in cui è successo (facoltativo)
+1733|Cosa è successo?
+1734|Screenshot o foto (fino a 4)
+1735|Solo il nostro team può vederli. Nascondi password e dati privati prima di inviare.
+1736|confermata
+1737|Conferma la tua email: abbiamo inviato un link a
+1738|Se non è arrivata, controlla la cartella spam.
+1739|Invia di nuovo
+1740|Codice authenticator (facoltativo)
+1741|Attivo
+1742|L'accesso chiede un codice di 6 cifre dalla tua app authenticator dopo la password.
+1743|Disattiva l'authenticator
+1744|Codice attuale di 6 cifre
+1745|Disattiva
+1746|Un secondo passaggio protegge il tuo account anche se qualcuno scopre la tua password. Aggiungi questa chiave a un'app authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), poi conferma con un codice.
+1747|Chiave
+1748|Apri in un'app authenticator su questo telefono
+1749|Codice di 6 cifre mostrato dall'app
+1750|Conserva una copia della chiave in un posto sicuro. Se perdi il telefono, scrivi a support@econarca.com e la reimposteremo dopo aver verificato che sei tu.
+1751|Attiva
+1752|Segnala un errore
+1753|Abbiamo già inviato tre email in quest'ora. Aspetta un po' e controlla la cartella spam.
+1754|Conferma prima la tua email. Ti abbiamo inviato un link; se non è arrivato, controlla la cartella spam o invialo di nuovo dal tuo profilo.
+1755|Troppi tentativi. Aspetta un'ora e riprova.
+1756|L'authenticator è già attivo.
+1757|L'authenticator è già disattivato.
+1758|Descrivi in poche parole cosa è successo.
+1759|Oggi hai inviato molte segnalazioni. Grazie; le leggeremo prima che ne arrivino altre.
+1760|Accedi di nuovo: il passaggio del codice è scaduto dopo 10 minuti.
+1761|La tua email è confermata. Grazie.
+1762|Abbiamo inviato di nuovo l'email. Se non arriva entro pochi minuti, controlla la cartella spam.
+1763|La tua nuova password è salvata. Accedi con quella.
+1764|L'authenticator è attivo. D'ora in poi l'accesso chiederà un codice.
+1765|L'authenticator è disattivato.
+1766|Scrivi a Econarca, o segnala un errore con degli screenshot.
+1767|Ti abbiamo inviato un'email per confermare il tuo indirizzo. Se non arriva entro pochi minuti, controlla la cartella spam.
+1768|Conferma la tua email per Econarca
+1769|Reimposta la tua password di Econarca
+1770|Scrivici, o segnala un errore con degli screenshot così possiamo risolverlo.
+1771|Ciao {name},
+1772|Conferma il tuo indirizzo email per Econarca aprendo questo link:
+1773|Il link vale 48 ore. Se non hai creato un account, ignora questa email.
+1774|Qualcuno ha chiesto di reimpostare la password del tuo account Econarca. Per scegliere una nuova password, apri questo link:
+1775|Il link vale un'ora e si può usare una sola volta. Se non eri tu, ignora questa email; la tua password resta invariata.
+1776|{country} su Econarca: servizi, lavori sul posto, negozi, oggetti usati e cibo locale offerti dai suoi cittadini.
+1777|{country} su Econarca: una città che costruisci lavorando.
+1778|Econarca, {country}: cosa pubblicano cittadini e aziende.
+1779|{country} su Econarca: servizi, lavoro e prodotti offerti.
+1780|{city}, {country}: cittadini, aziende e annunci su Econarca.
+1781|Il denaro pubblico, {country} su Econarca: da dove viene, come i cittadini decidono di spenderlo e dove è andato.
+1782|Come Econarca risolve i problemi tra acquirenti e venditori e le leggi che tutelano entrambi.
+1784|marketplace online, servizi, lavoro freelance, lavoro locale, compra e vendi, usato, cibo locale, negozi, gioco di economia, cittadini, elezioni
+1785|Servizi, lavoro e prodotti: {country}
+1786|La pagina della tua attività è pronta. Aggiungi ciò che offri: ogni annuncio compare qui e può essere trovato su Google.
+1787|La pagina della tua attività ora è un'impresa. Invita le persone con cui lavori.
+1788|Impresa chiusa. La pagina della tua attività resta.
+1789|Mostralo anche nel mercato, non solo nella pagina della mia attività
+1790|In ogni caso è nella pagina della tua attività e può essere trovato su Google.
+1791|È pubblicato nella pagina della tua attività
+1792|Team
+1793|Ancora niente in offerta. Aggiungi il tuo primo prodotto o servizio: compare qui e può essere trovato su Google.
+1794|Lavori con altri sotto questo nome? Trasforma questa pagina in un'impresa e invitali. Ognuno viene pagato comunque per i propri annunci.
+1795|Trasformala in impresa
+1796|Un'impresa è la pagina della tua attività con un team. Non ti serve per vendere: la pagina della tua attività basta. Trasformala in impresa quando lavori con altri sotto un unico nome.
+1797|La sua pagina dell'attività viene creata insieme a essa.
+1798|La tua pagina per ciò che vendi o offri, che si trova su Google. Aggiungi un team per farne un'impresa.
+1799|solo nella pagina della tua attività
+1800|Blocca
+1801|Sblocca
+1802|Cittadini bloccati
+1803|Messaggio eliminato
+1804|Hai bloccato questo cittadino. Non può scriverti.
+1805|Nessuno è bloccato.
+1806|Bloccato. Non può più scriverti.
+1807|Sbloccato.
+1808|Solo chi ha inviato il messaggio può modificarlo.
+1809|Questo messaggio è stato eliminato.
+1810|{name} è stato eletto governatore.
+1811|L'elezione si è chiusa senza voti. La carica resta com'era.
+1812|Nessun candidato al consiglio ha ricevuto voti. Il consiglio resta com'era.
+1813|Eletti al consiglio: {names}.
+1814|{name} si candida a governatore.
+1815|{name} si candida al consiglio.
+1816|{name} ha accettato una proposta e si candida a governatore.
+1817|Dazio fissato al {duty}% sui beni acquistati da altri paesi. Solo nuovi ordini.
+1818|Tasse fissate al {services}% sui servizi e al {goods}% sui beni. Solo nuovi ordini.
+1819|Tasse fissate dall'operatore al {services}% sui servizi e al {goods}% sui beni. Solo nuovi ordini.
+1820|{name} è stato eletto sindaco di {city}.
+1821|{name} si candida a sindaco di {city}.
+1822|Caso {case} chiuso: denaro restituito all'acquirente.
+1823|Caso {case} chiuso: venditore pagato.
+1824|Caso {case} chiuso: denaro diviso tra acquirente e venditore.
+1825|{name} è stato eletto governatore (governo dimostrativo).
+1826|{name} ha lasciato il consiglio.
+1827|Nuova proposta nel ciclo di bilancio {round}: «{title}», {amount} USDC a {name}.
+1828|Ciclo di bilancio {round}: la ripartizione di {amount} USDC è stata fissata automaticamente in base al sostegno. I cittadini votano per {days} giorni.
+1829|Ciclo di bilancio {round}: la ripartizione di {amount} USDC è stata fissata dal governatore e dal consiglio. I cittadini votano per {days} giorni.
+1830|Il ciclo di bilancio {round} si è chiuso senza decisione: nessuna proposta ha avuto sostegno. Si apre un nuovo ciclo.
+1831|Ciclo di bilancio {round}: {count} proposte vanno avanti. Il governatore e il consiglio fissano gli importi entro {amount} USDC.
+1832|Il ciclo di bilancio {round} è decaduto: hanno votato meno di {min} cittadini. Il denaro resta nella tesoreria.
+1833|Il ciclo di bilancio {round} è stato respinto: {pct}% di sì. Il denaro resta nella tesoreria.
+1834|Il ciclo di bilancio {round} è approvato con il {pct}% di sì: {amount} USDC pagati dalla tesoreria.
+1835|Tutta l'economia
+1836|Prezzi nel tempo
+1837|Indice dei prezzi: prezzo medio di ogni mercato rispetto alla sua prima settimana di scambi (= 100), ultime 12 settimane.
+1838|Non ci sono ancora abbastanza scambi per mostrare i prezzi nel tempo.
+1839|Questa pagina non esiste
+1840|L'indirizzo potrebbe essere sbagliato, oppure la pagina è stata rimossa dal proprietario.
+1841|Qualcosa è andato storto da parte nostra
+1842|Non si è perso nulla e non si è mosso denaro. Torna indietro e riprova; se stavi inviando una foto, provane una più piccola.
+1843|Il file è troppo grande
+1844|Le foto possono arrivare a 20 MB. Scegline una più piccola e riprova.
+1845|Il modulo è scaduto
+1846|Torna indietro, ricarica la pagina e invialo di nuovo. Non è cambiato nulla.
+1847|Non si può fare
+1848|Torna indietro e riprova.
+1849|Indietro
+1850|Se succede ancora, scrivi a {email} e racconta cosa stavi facendo. Codice {code}.
+1851|Revisore sostituito
+1852|Il profitto si conta paese per paese: ciò che si guadagna nel tuo paese è diviso solo tra i suoi cittadini, e per te contano solo i cittadini che hai invitato nel tuo stesso paese.
+1853|ti ha proposto per il consiglio.
+1854|Numero di cittadino o nome completo
+1855|Nessun cittadino di questo paese ha quel nome o numero.
+1856|Libro bianco
+1857|Domande e risposte
+1858|Come usare Econarca
+1859|Commissione della piattaforma per mercato
+1860|Ultimo aggiornamento
+1861|Le domande che le persone fanno su Econarca: sicurezza, commissioni, bonus mensile, elezioni, controversie, crittografia e USDC reali.
+1862|Passo dopo passo: diventa cittadino, vendi, compra in sicurezza, apri una pagina aziendale, risolvi un problema, vota, usa il tesoro, invita e proteggi il tuo account.
+1863|Che cos'è Econarca, quali problemi risolve, come funzionano la sua economia, la divisione degli utili e il governo, la sua sicurezza e il piano per gli USDC reali.
+1864|Che cos'è Econarca
+1865|Econarca è un mercato e una nazione di cittadini in ogni paese del mondo.
+1866|Le persone offrono servizi, lavori a domicilio, prodotti di negozio, oggetti usati, cibo locale, case e veicoli, e gli acquirenti pagano tramite deposito di garanzia.
+1867|Ogni paese su Econarca è guidato dai propri cittadini: ogni mese eleggono un governatore e un consiglio, votano come spendere il loro tesoro e risolvono le controversie tramite revisori qualificati.
+1868|È costruita e gestita da Qubitpage. Durante il pilota ogni saldo è in USDC di prova: niente costa né fa guadagnare ancora denaro reale.
+1869|I problemi che le persone affrontano oggi
+1870|Trovare un lavoro onesto e clienti onesti è difficile. Artigiani locali, agricoltori e piccoli negozi dipendono da grandi piattaforme che prendono commissioni alte, nascondono le regole e possono chiudere un account senza spiegazioni.
+1871|Acquirenti e venditori che non si conoscono non hanno un modo sicuro per pagare: una delle due parti si assume sempre il rischio di inviare per prima il denaro o la merce.
+1872|Pagare tra paesi è lento e costoso, e molte persone non hanno un conto in banca o una carta che funzioni all'estero.
+1873|Recensioni false, account falsi e controversie poco chiare rendono il commercio online poco sicuro.
+1874|I cittadini vedono raramente come viene raccolto e speso il denaro pubblico, e hanno poca voce in capitolo.
+1875|Che cosa risolve Econarca
+1876|Deposito di garanzia per ogni ordine: il denaro dell'acquirente attende su un conto neutrale e arriva al venditore solo quando l'acquirente conferma, quando scade il termine di rilascio o dopo la decisione di una controversia.
+1877|Commissioni basse e pubbliche: una piccola commissione si prende solo dalle vendite concluse, e la tariffa di ogni mercato è mostrata prima di comprare o vendere.
+1878|Una sola moneta per tutti: prezzi e pagamenti in USDC, un dollaro digitale, così un costruttore in Romania e un cliente in Brasile commerciano senza uffici di cambio.
+1879|Controversie eque: prima le due parti parlano; poi decidono revisori con una lunga storia pulita; i casi di valore elevato e gli appelli passano al personale. Mai per sorteggio.
+1880|Denaro pubblico trasparente: la piccola tassa sulle vendite di ogni paese va al suo tesoro, e i cittadini decidono come spenderla in tornate di bilancio pubbliche che chiunque può seguire nel registro.
+1881|Una parte degli utili per chi la costruisce: il 49% dell'utile della piattaforma è diviso ogni mese con i cittadini che portano commercio reale, paese per paese.
+1882|Come funziona l'economia
+1883|Ogni pagamento è scritto due volte in un registro a partita doppia, così il totale di tutti i conti torna sempre. Chiunque può verificarlo nella pagina Trasparenza.
+1884|Quando un ordine si conclude, il venditore riceve il prezzo meno la commissione della piattaforma e la tassa del paese.
+1885|La commissione della piattaforma paga i server, lo sviluppo e l'assistenza. Ciò che resta dopo i costi è l'utile.
+1886|I conti sono tenuti paese per paese. Il 49% dell'utile di ogni paese è diviso solo tra i cittadini di quel paese; il gestore tiene il 51%.
+1887|La tua parte dipende dalle commissioni dei cittadini che hai invitato nel tuo paese (nei loro primi 24 mesi) più il 70% delle commissioni sulle tue vendite, moltiplicate per la fedeltà, che cresce da 1,0 a 2,0 in 24 mesi.
+1888|Nessuno prende più del 5% del fondo di un paese quando ci sono molti contributori; ciò che un cittadino al tetto non può prendere va agli altri. La sola iscrizione non fa guadagnare nulla.
+1889|Come si governa un paese
+1890|Ogni mese i cittadini eleggono un governatore e un consiglio di quattro membri. Chiunque può candidarsi e chiunque può proporre un altro cittadino, che compare nella lista solo dopo aver accettato.
+1891|I voti contano uno per persona: gli account registrati dalla stessa rete contano insieme una sola volta.
+1892|Il governatore fissa le tasse del paese entro limiti fissi: servizi dall'1 al 5%, beni dallo 0,5 al 2%, dazio d'importazione dallo 0 al 5%. Le modifiche valgono solo per i nuovi ordini e sono pubblicate nella gazzetta.
+1893|Il tesoro si spende in tornate di bilancio: i cittadini propongono usi, i cinque più sostenuti vanno avanti, il governatore e il consiglio fissano gli importi e tutti i cittadini votano l'intera ripartizione.
+1894|I voti sul tesoro sono pesati in base alla reputazione, da 1,0 a 3,0, così gli account falsi non valgono nulla, e nessuno può votare a proprio vantaggio.
+1895|Sicurezza e tecnologia
+1896|Econarca funziona su propri server dedicati, con Python (FastAPI) e un database PostgreSQL dietro il server web Caddy.
+1897|Tutte le connessioni usano TLS 1.3 con scambio di chiavi ibrido post-quantistico (X25519 con ML-KEM-768), così il traffico registrato resta protetto anche dai futuri computer quantistici.
+1898|Ai server si accede solo con chiavi Ed25519 tramite SSH, che offre per primo lo scambio di chiavi post-quantistico; le password non possono essere usate per accedervi.
+1899|Le password sono conservate con scrypt a un costo elevato e mai in forma leggibile. L'accesso si blocca dopo tentativi errati ripetuti, e si può attivare un secondo passaggio con un'app di autenticazione; gli amministratori lo usano.
+1900|Ogni modulo è protetto dalla falsificazione, le foto caricate vengono ricodificate, e intestazioni di sicurezza rigorose impediscono che il sito venga incorporato altrove o carichi script estranei.
+1901|Le tariffe delle commissioni, la verifica del registro e le statistiche sono pubbliche.
+1902|USDC reali: il piano
+1903|Gli USDC reali saranno attivati quando Econarca avrà abbastanza cittadini da renderlo sensato. Fino ad allora tutto è denaro di prova.
+1904|Allora ogni cittadino avrà un portafoglio personale su Econarca. Lo ricarichi inviando USDC dal tuo portafoglio o da un exchange, su una delle reti supportate.
+1905|Li spendi su Econarca come oggi: il prezzo va nel deposito di garanzia e arriva al venditore quando l'ordine si conclude.
+1906|Puoi prelevare in qualsiasi momento verso gli indirizzi USDC salvati nel portafoglio. Da lì puoi tenerli, inviarli a chiunque o cambiarli in moneta locale su un exchange o con una carta che accetta USDC, dove è consentito.
+1907|I depositi di garanzia elevati saranno custoditi su conti on-chain con due firme su tre, la verifica dell'identità seguirà la legge di ogni paese, ed Econarca non ti chiederà mai le tue chiavi private o le parole di recupero.
+1908|Econarca è sicura?
+1909|I pagamenti attendono nel deposito di garanzia finché l'ordine non è concluso, ogni saldo è verificato da un registro a partita doppia, le connessioni usano crittografia post-quantistica e le controversie sono decise da revisori qualificati o dal personale. Durante il pilota si usano solo USDC di prova, quindi nessun denaro reale è a rischio.
+1910|Econarca è gratuita?
+1911|Iscriversi, pubblicare e navigare è gratuito. Una piccola commissione si prende solo dalle vendite concluse; la tariffa di ogni mercato è pubblica.
+1912|Che cosa sono gli USDC?
+1913|USDC è un dollaro digitale: un USDC dovrebbe valere un dollaro statunitense. Econarca lo usa perché persone di paesi diversi possano commerciare con una sola moneta. Durante il pilota tutti gli USDC sono denaro di prova.
+1914|Come guadagno su Econarca?
+1915|Vendi servizi, lavoro, prodotti o oggetti che non ti servono più; lavora per un'azienda su Econarca; ottieni contributi dal tesoro; e ricevi il bonus mensile di contribuzione quando porti commercio reale nel tuo paese.
+1916|Come funziona il bonus mensile?
+1917|Ogni mese il 49% dell'utile della piattaforma nel tuo paese è diviso tra i suoi cittadini in base al contributo: le commissioni sulle tue vendite contano al 70%, e quelle dei cittadini che hai invitato nel tuo paese contano per intero nei loro primi 24 mesi. La fedeltà aumenta la tua parte fino al doppio in due anni.
+1918|Perché gli utili sono divisi paese per paese?
+1919|Perché ciò che si guadagna in un paese resti alle persone che l'hanno creato. Un paese con molti membri non può prendere la parte di uno più piccolo.
+1920|Quali commissioni pagherò?
+1921|L'acquirente paga il prezzo indicato. Il venditore lo riceve meno la commissione della piattaforma per quel mercato e la tassa del paese. Entrambi gli importi sono mostrati su ogni annuncio prima dell'acquisto.
+1922|Come è protetto il mio denaro quando compro?
+1923|Il tuo pagamento attende nel deposito di garanzia. Il venditore lo riceve quando confermi la consegna, quando scade il termine di rilascio senza reclami o dopo la decisione di una controversia.
+1924|Che cosa succede se qualcosa va storto con un ordine?
+1925|Apri un caso dal tuo ordine. Il venditore ha tre giorni per rispondere; se non siete d'accordo, decidono tre revisori qualificati; puoi fare appello al personale con fatti nuovi.
+1926|Chi guida il mio paese su Econarca?
+1927|I suoi cittadini. Ogni mese eleggono un governatore e un consiglio di quattro membri, che fissano le tasse entro limiti fissi e decidono gli importi del tesoro, che poi tutti i cittadini votano.
+1928|Posso proporre un'altra persona come governatore o per il consiglio?
+1929|Sì. Nell'Assemblea, proponi un altro cittadino con il suo numero di passaporto o il nome completo. Compare nella lista solo dopo aver accettato.
+1930|Gli account falsi possono vincere elezioni o votazioni?
+1931|No. I voti contano uno per persona, gli account della stessa rete contano insieme una sola volta, e i voti sul tesoro richiedono un account di almeno 14 giorni con una vera reputazione.
+1932|Come accedo in modo più sicuro?
+1933|Attiva il secondo passaggio nel tuo account: dopo la password inserisci un codice da un'app di autenticazione.
+1934|Econarca usa la crittografia post-quantistica?
+1935|Sì. Il sito negozia uno scambio di chiavi ibrido X25519 con ML-KEM-768, e l'SSH dei server offre per primo lo scambio di chiavi post-quantistico.
+1936|Con quale tecnologia funziona Econarca?
+1937|Python con FastAPI, un database PostgreSQL con registro a partita doppia e il server web Caddy su server Ubuntu Linux.
+1938|Posso usare Econarca nella mia lingua?
+1939|Sì. Econarca è disponibile in 77 lingue e si apre nella lingua del tuo paese; puoi cambiarla in fondo a ogni pagina.
+1940|Posso commerciare con persone di altri paesi?
+1941|Sì. I servizi si possono comprare da ovunque. I beni di un altro paese possono avere il dazio d'importazione fissato dal paese dell'acquirente, mostrato prima di pagare.
+1942|Come funzioneranno gli USDC reali?
+1943|Gli USDC reali saranno attivati quando Econarca avrà abbastanza cittadini da renderlo sensato. ricaricherai il tuo portafoglio Econarca dal tuo portafoglio USDC o da un exchange, pagherai tramite deposito di garanzia come oggi e preleverai verso i tuoi indirizzi salvati quando vuoi.
+1944|Come posso spendere USDC reali fuori da Econarca?
+1945|Prelevali nel tuo portafoglio, poi inviali a chi vuoi, tienili o cambiali in moneta locale su un exchange o con una carta che accetta USDC, dove la legge lo consente.
+1946|Econarca mi chiederà mai le mie chiavi private?
+1947|Mai. Econarca non ti chiede mai le tue chiavi private né le parole di recupero.
+1948|Chi c'è dietro Econarca?
+1949|Econarca è costruita e gestita da Qubitpage. Contatto: support@econarca.com.
+70|Diventa cittadino
+1950|Premi Diventa cittadino.
+1951|Inserisci nome, email e una password, e scegli il tuo paese e la tua città, il tuo paese o villaggio.
+1952|Richiedi i tuoi USDC di prova gratuiti nel Portafoglio.
+1953|Vendi un servizio o un prodotto
+1954|Apri Vendi.
+1955|Scegli il mercato, scrivi un titolo e una descrizione chiari, aggiungi foto e fissa il prezzo.
+1956|Pubblica. Il tuo annuncio compare nel mercato del tuo paese e sulla tua pagina aziendale.
+1957|Compra in sicurezza
+1958|Trova ciò che ti serve nel Mercato o nell'elenco delle Aziende.
+1959|Leggi le commissioni mostrate nell'annuncio e premi Compra.
+1960|Il tuo denaro attende nel deposito di garanzia. Conferma quando ricevi ciò che hai pagato.
+1961|Apri una pagina aziendale
+1962|Apri La mia pagina aziendale e aggiungi il tuo mestiere, la città, i servizi e le foto.
+1963|Aggiungi il numero della tua impresa per essere verificato e mostrato come azienda verificata.
+1964|Invita la tua squadra per trasformarla in una società.
+1965|Risolvi un problema
+1966|Apri l'ordine e scegli Apri un caso.
+1967|Spiega che cosa era stato concordato e che cosa è andato storto, e aggiungi foto.
+1968|Attendi la risposta del venditore; se non sei d'accordo, chiedi una decisione.
+1969|Vota e candidati
+1970|Apri l'Assemblea del tuo paese.
+1971|Vota un governatore e un membro del consiglio; puoi cambiare il voto fino alla chiusura delle elezioni.
+1972|Candidati o proponi un altro cittadino con il numero di passaporto o il nome.
+1973|Partecipa al tesoro
+1974|Apri il Tesoro.
+1975|Proponi un uso: un contributo per un'azienda, lavori pubblici, formazione o premi, con il beneficiario e l'importo.
+1976|Sostieni le proposte che ti piacciono e vota la ripartizione finale.
+1977|Invita persone e guadagna il bonus
+1978|Apri Invita e copia il tuo link.
+1979|Condividilo con persone del tuo paese che vendono cose reali.
+1980|Ogni mese ricevi la tua parte del fondo del 49% del tuo paese, mostrata nel Portafoglio.
+1981|Proteggi il tuo account
+1982|Apri le impostazioni del tuo account.
+1983|Attiva il secondo passaggio e scansiona il codice con un'app di autenticazione.
+1984|Da allora, l'accesso ti chiede il codice di sei cifre dopo la password.
+1985|Troppe richieste
+1986|Attendi un minuto e riprova.
+1987|Un modello aggiunge i tuoi campi al modulo dell'annuncio, per esempio le specifiche dei telefoni o i dettagli delle auto. Il suo CSV ha una colonna per ogni campo, così puoi compilare molti prodotti in un foglio di calcolo e importarli.
+1988|Account
+1989|Aggiungi USDC reali
+1990|Aggiunto in totale
+1991|AliExpress e Alibaba: esportazione dell'elenco prodotti dal centro venditori.
+1992|Tutte le transazioni in USDC reali su Econarca
+1993|Mostra i nuovi prodotti anche nel feed principale (entro il tuo limite giornaliero)
+1994|Amazon: Inventario, Report inventario, report Tutte le offerte o un file di inventario.
+1995|Importo
+1996|Qualsiasi condizione
+1997|Qualsiasi foglio di calcolo con una colonna titolo e una colonna prezzo.
+1998|Applica
+1999|Indietro
+2000|Blockchain
+2001|Negozi CarphaCom: Prodotti, Esporta in CSV, poi caricalo qui.
+2002|Cambia di una percentuale, per esempio 10 o -15
+2003|Cambia categoria principale
+2004|Cambia prezzo di %
+2005|Controlla le colonne
+2006|Scegli
+2007|Scegli quanti vuoi aggiungerne. Compili un modulo dopo l'altro nella stessa pagina: foto, titolo, descrizione, prezzo e dove viene mostrato. Salva e si apre il successivo con lo stesso mercato, la stessa categoria e la stessa località già scelti.
+2008|Scelgo dopo
+2009|Scegli cosa fare
+2010|Codice
+2011|Colore / taglia
+2012|Colori (separati da virgole)
+2013|Condizione
+2014|Creane diversi
+2015|Crea diversi annunci
+2016|Eliminare questo modello?
+2017|Eliminare definitivamente {n} annunci?
+2018|Dettagli
+2019|Scarica il suo CSV
+2020|Scarica il CSV di esempio
+2021|Importazioni precedenti
+2022|Indirizzo Econarca
+2023|Econarca ha abbinato le tue colonne ai suoi campi. Correggi quelle sbagliate; solo titolo e prezzo sono obbligatori.
+2024|Modifica uno alla volta
+2025|Modifica modello
+2026|Ogni trasferimento di USDC reali tra Econarca e la blockchain, con un link per verificarlo nell'explorer pubblico.
+2027|Esempio per il modello
+2028|Esporta in CSV
+2029|Campi, uno per riga
+2030|File
+2031|File (CSV, TSV, Excel .xlsx, JSON o XML, fino a 5000 prodotti)
+2032|Fine
+2033|Da
+2034|Funzionano anche i feed prodotti di Google Merchant (XML).
+2035|Li hai già in un foglio di calcolo?
+2036|Prezzo più alto
+2037|Quanti annunci
+2038|Uso di default
+2039|Importa da un file
+2040|Importa annunci
+2041|Importa annunci da un file
+2042|Importa {n} prodotti
+2043|Importare di nuovo lo stesso file aggiorna prezzo, scorte e testo dei prodotti con lo stesso codice invece di creare copie.
+2044|Modelli di annuncio
+2045|Carica altri
+2046|Categoria principale per questi prodotti (per la ricerca e il feed principale)
+2047|Feed principale oggi: {n} su {max} usati. Gli annunci oltre il limite restano nel tuo negozio e nella ricerca.
+2048|I miei indirizzi USDC
+2049|I miei trasferimenti blockchain
+2050|Le categorie del mio negozio
+2051|Nome
+2052|Nuovo
+2053|Nuova categoria
+2054|Nuovo prezzo in USDC
+2055|Nuovo modello
+2056|Ancora nessun trasferimento.
+2057|Nessun risultato. Prova altre parole o un'altra categoria.
+2058|Più vecchi
+2059|Solo USDC su questa rete. Altre monete o reti vanno perse. I trasferimenti su blockchain non si possono annullare.
+2060|Solo nel mio negozio
+2061|Solo i miei
+2062|Aperti
+2063|Pagine
+2064|Versato
+2065|Telefoni
+2066|Foto
+2067|Le foto del file vengono scaricate in background; compaiono negli annunci in pochi minuti.
+2068|PrestaShop e OpenCart: esportazione del catalogo in CSV.
+2069|Anteprima
+2070|Precedente
+2071|I prezzi nel file sono in {c}. Quanti USDC vale 1 {c}?
+2072|Dettagli prodotto: codice, scorte, condizione, colori, taglie
+2073|I prodotti compaiono sempre nel tuo negozio e nella ricerca. Le categorie del file diventano le categorie del tuo negozio.
+2074|Metti nella categoria del negozio
+2075|Modifica rapida
+2076|Leggi il file
+2077|USDC reali
+2078|Gli USDC reali non sono ancora attivi. Per ora tutto su Econarca è USDC di prova; questa pagina si riempie quando partono gli USDC reali.
+2079|Regole del centro risoluzioni
+2080|Riga
+2081|Righe
+2082|Righe saltate
+2083|Righe che verranno saltate
+2084|Salva e termina
+2085|Salva e avanti
+2086|Prima salva qui sotto uno dei tuoi indirizzi USDC.
+2087|Salva modello
+2088|Cerca per nome o codice
+2089|Vedi i miei annunci
+2090|Seleziona
+2091|Seleziona tutto in questa pagina
+2092|Vendi in USDC reali
+2093|Invia USDC sulla rete {net} a questo indirizzo, da uno degli indirizzi salvati qui sotto. Viene aggiunto al tuo saldo dopo alcune conferme.
+2094|Imposta prezzo
+2095|Imposta scorte
+2096|Categoria del negozio
+2097|Nome della categoria del negozio (vuoto = nessuna)
+2098|Shopify: Products, Export.
+2099|Mostra nel feed principale
+2100|Taglie (separate da virgole)
+2101|Saltati
+2102|Esaurito
+2103|Inizio
+2104|Scorte
+2105|Scorte (vuoto = non conteggiate)
+2106|Fermati qui
+2107|Assistenza
+2108|Modello (facoltativo)
+2109|Modelli e categorie
+2110|Modelli e categorie del negozio
+2111|USDC di prova
+2112|Il saldo dell'indirizzo Econarca nell'explorer deve sempre coprire gli USDC reali di tutti i cittadini; il controllo del registro nella pagina Trasparenza mostra l'interno dei conti.
+2113|Il sigillo viene ridisegnato ogni volta che un cittadino si unisce.
+2114|Questa importazione è stata annullata.
+2115|Prima spunta almeno un annuncio.
+2116|Al mio indirizzo
+2117|Trasferimenti
+2118|Prima attiva il secondo passaggio (codice di autenticazione) nel tuo account.
+2119|Explorer USDC
+2120|Aggiorna l'anteprima
+2121|Aggiornato
+2122|Carica il file prodotti del tuo altro negozio o una tabella compilata da te. Econarca riconosce da solo le colonne; tu le controlli e vedi un'anteprima prima che venga pubblicato qualcosa.
+2123|Usa tutti i {n} risultati
+2124|Usa uno dei miei modelli
+2125|Cosa
+2126|Quando
+2127|Quando (UTC)
+2128|Da dove può arrivare il file
+2129|Con colori o taglie, l'acquirente ne sceglie una prima di pagare. Con le scorte, a zero l'annuncio mostra Esaurito.
+2130|Prelevato in totale
+2131|WooCommerce: Prodotti, Esporta (CSV).
+2132|Scrivi un nome di campo per riga. Aggiungi i due punti e scelte separate da virgole per un elenco, (numero) per i numeri e * alla fine se è obbligatorio. Esempio: Colore: Nero, Bianco *
+2133|Il tuo codice (SKU)
+2134|Il tuo paese viene stimato dal tuo indirizzo internet così il sito si apre nella tua lingua; puoi cambiarli entrambi in qualsiasi momento.
+2135|Le tue categorie, mostrate nella pagina del tuo negozio. Le categorie principali di Econarca restano le stesse per la ricerca e il feed principale.
+2136|eBay: Seller Hub, Report, Download, inserzioni attive (CSV) o un file File Exchange.
+2137|campi
+2138|annunci
+2139|creato da
+2140|non nel file
+2141|non ancora impostato
+2142|pagina {p} di {n}
+2143|proposto da
+2144|reale
+2145|USDC reali
+2146|turno
+2147|staff
+2148|scorte
+2149|USDC di prova
+2150|sì
+2151|{a} nuovi annunci, {b} aggiornati, {c} saltati.
+2152|{a} prodotti sono pronti, {b} righe verranno saltate.
+2153|{n} annunci
+2154|{n} righe
+2155|Marketing e social media
+2156|Legale e pratiche
+2157|Musica e audio
+2158|Amministrazione e assistenza clienti
+2159|Traslochi e trasporti
+2160|Riparazione elettrodomestici e telefoni
+2161|Capelli e bellezza
+2162|Assistenza e babysitting
+2163|Eventi e catering
+2164|Aiuto con il computer
+2165|Riparazione auto
+2166|Telefoni e accessori
+2167|Computer e tablet
+2168|Elettrodomestici
+2169|Giardino e fai da te
+2170|Attrezzi
+2171|Neonati e bambini
+2172|Giocattoli e giochi
+2173|Scarpe e borse
+2174|Libri, film e musica
+2175|Ufficio e scuola
+2176|Ricambi e accessori auto
+2177|Arte e collezionismo
+2178|Industria e aziende
+2179|Feste e regali
+2180|Casa e giardino
+2181|Bevande
+2182|Carne e pesce
+2183|Artigianato locale
+2184|Nuovo, altro (confezione aperta)
+2185|Ricondizionato
+2186|Usato
+2187|Per ricambi o non funzionante
+2188|La tua quota
+2189|Tutto ciò che conta per la tua quota del fondo dei contributori, e tutto ciò che non conta, con le date. I pagamenti arrivano sul tuo saldo Econarca.
+2190|Come si calcola la tua quota
+2191|Le tue vendite: quando il denaro dell'acquirente viene liberato a te, Econarca trattiene la sua commissione. Il 70% di quella commissione vale come punti per te.
+2192|Le persone che hai invitato: quando un cittadino che hai invitato, che vive nel tuo paese, fa una vendita, l'intera commissione vale come punti per te, nei primi 24 mesi di quel cittadino.
+2193|Fedeltà: i tuoi punti sono moltiplicati per 1,0 nel tuo primo mese da cittadino e salgono gradualmente fino a 2,0 dopo 24 mesi.
+2194|Il fondo del paese: ogni mese il {p}% del profitto fatto nel tuo paese viene diviso tra i suoi cittadini in proporzione ai loro punti. Con 20 o più contributori nessuno riceve più del 5% del fondo.
+2195|Quando: una vendita conta nel mese in cui il denaro è stato liberato al venditore. Quel mese viene pagato {d} giorni dopo la sua fine, dopo il controllo di Econarca. Le vendite rimborsate o annullate non contano mai, e una vendita ancora in deposito o in contestazione conta solo quando il denaro viene liberato.
+2196|Esempio dall'inizio alla fine
+2197|A marzo vendi un prodotto per 200 USDC. La commissione nei negozi è del {r}%, quindi Econarca trattiene {f} USDC: ricevi {p} punti (70%).
+2198|Ana, che hai invitato, vende a marzo per 500 USDC. Econarca trattiene {f} USDC: ricevi {f} punti (100%, è il suo 3° mese).
+2199|Sei cittadino da 12 mesi, quindi la fedeltà è 1,5: ({a} + {b}) x 1,5 = {c} punti.
+2200|Tutti i cittadini del tuo paese insieme hanno {t} punti a marzo e il fondo del paese per marzo è di 1.000 USDC. La tua parte: {c} / {t} = 1%, cioè 10,00 USDC.
+2201|Marzo finisce il 31 marzo; dopo l'attesa di {d} giorni il mese può essere pagato dal 30 aprile. Dopo il controllo di Econarca, 10,00 USDC arrivano sul tuo saldo Econarca. Se l'acquirente di Ana fosse stato rimborsato, la sua vendita non conterebbe e riceveresti meno.
+2202|Econarca controlla ogni pagamento prima di farlo e può trattenerne uno, per esempio quando vede vendite finte tra account collegati. Non si paga nulla per le sole iscrizioni.
+2203|Mese per mese
+2204|Mese
+2205|Le tue vendite: commissione
+2206|Cittadini invitati: commissione
+2207|Fedeltà
+2208|Punti
+2209|Pagamento
+2210|niente questo mese
+2211|in controllo
+2212|dal
+2213|Ancora nessun punto. Cominciano con la tua prima vendita liberata o con la prima vendita di un cittadino che hai invitato.
+2214|Vendite che contano per te
+2215|Vendita
+2216|Commissione
+2217|Stato
+2218|Conta in
+2219|tu
+2220|prova
+2221|in contestazione
+2222|pagato dal
+2223|non conta
+2224|quando il denaro viene liberato
+2225|Ancora niente.
+2226|Iscritto il
+2227|Conta per te fino al
+2228|Vendite concluse
+2229|Commissione da loro
+2230|vive in un altro paese: non conta
+2231|Pagamenti ricevuti
+2232|Pagato il
+2233|Commissioni di rete e commissioni di Econarca
+2234|Esistono due costi diversi e non si mescolano mai.
+2235|La commissione di Econarca
+2236|Una percentuale di ogni vendita, trattenuta da Econarca quando il denaro viene liberato al venditore. Le tariffe sono pubbliche nella pagina Trasparenza. Una parte del profitto delle commissioni viene condivisa con i cittadini che contribuiscono.
+2237|La commissione di rete
+2238|L'USDC esiste su una blockchain. Ogni trasferimento sulla blockchain costa una piccola commissione, pagata alla rete (non a Econarca). Sulla rete usata da Econarca di solito è una frazione di centesimo; Econarca mostra la commissione prima che tu confermi.
+2239|Cosa succede
+2240|Sulla blockchain?
+2241|Commissione di rete
+2242|Aggiungi USDC dal tuo wallet o da un exchange al tuo indirizzo Econarca
+2243|Il tuo wallet o exchange paga il trasferimento al tuo indirizzo. Lo spostamento nel wallet di deposito di Econarca costa una seconda piccola commissione, presa dall'importo ricevuto.
+2244|Compri qualcosa: il denaro va in deposito
+2245|no
+2246|nessuna: gli USDC sono già nel wallet di deposito di Econarca; cambiano solo i conti
+2247|Il denaro viene liberato al venditore
+2248|nessuna
+2249|L'acquirente viene rimborsato
+2250|Ricevi la tua quota del fondo dei contributori
+2251|nessuna: arriva sul tuo saldo Econarca
+2252|Invii USDC all'esterno: al tuo wallet, a un'altra persona o a un exchange
+2253|pagata da te, mostrata prima della conferma e aggiunta all'importo
+2254|Econarca tiene gli USDC di ogni cittadino nel proprio wallet di deposito, quindi acquisti, vendite, rimborsi e pagamenti dentro Econarca non spostano monete sulla blockchain e non costano commissioni di rete. La blockchain si usa solo quando gli USDC entrano o escono. Ogni trasferimento di questo tipo compare nell'esploratore pubblico.
+2255|Ricevi USDC
+2256|Il tuo indirizzo USDC personale. Invia USDC qui da qualsiasi wallet o exchange, solo sulla rete {net}.
+2257|Commissione di rete: la rete fa pagare al mittente il trasferimento a questo indirizzo. Poi Econarca sposta gli USDC nel suo wallet di deposito, cosa che ora costa circa {f} USDC; la somma viene presa dall'importo ricevuto. Econarca non ne tiene nulla.
+2258|Ottieni il tuo indirizzo USDC per ricevere denaro da qualsiasi wallet o exchange.
+2259|Crea il mio indirizzo USDC
+2260|Invia USDC
+2261|All'indirizzo: il tuo wallet, il wallet di un'altra persona o un exchange
+2262|Commissione di rete ora: {f} USDC, aggiunta all'importo e pagata alla rete, non a Econarca.
+2263|Totale preso dal tuo saldo
+2264|commissione di rete
+2265|Non si paga nulla per le sole iscrizioni.
+2266|La tua quota: come si calcola, con un esempio
+2267|Commissioni di rete
+2268|Il tuo indirizzo USDC personale è pronto.
+2269|Gli indirizzi personali non sono ancora pronti. Riprova più tardi.
+2270|Questo è un indirizzo dentro Econarca. Per pagare un cittadino usa Econarca stesso: non costa alcuna commissione di rete.
+2271|L'indirizzo deve essere 0x seguito da 40 lettere e cifre.
+2272|Spostato nel wallet di deposito
+2273|Commissione di rete pagata per lo spostamento
+2274|Il tuo saldo deve coprire l'importo e la commissione di rete.
+2275|Niente email commerciali.
+2276|Le offerte non richieste di servizi web, SEO, marketing e simili vengono automaticamente inserite nella lista nera e segnalate come spam al provider di posta del mittente.
+2277|Econarca realizza e gestisce questi servizi da sola. Se vuoi dimostrare le tue capacità di SEO o marketing, diventa cittadino e porta persone reali che fanno scambi qui: guadagni una commissione sulle loro transazioni, ed è l'unico modo in cui i servizi vengono pagati su Econarca.
+2278|Econarca è un'innovazione che puoi aiutare a costruire per una vita migliore, oppure puoi semplicemente andare oltre.
+2279|Solo i cittadini con un account Econarca possono inviare messaggi e segnalazioni. Accedi o diventa cittadino prima.
+2280|Controllo anti-spam: scrivi il risultato della somma
+2281|Il messaggio sembra automatico e non è stato inviato.
+2282|Il controllo è scaduto. Risolvi la nuova somma e invia di nuovo.
+2283|Il modulo è stato inviato troppo in fretta. Aspetta un momento e invia di nuovo.
+2284|Il risultato non è giusto. Prova la nuova somma.
+2285|Solo persone reali.
+2286|Ogni account appartiene a una persona o azienda reale con un'identità reale. Gli account creati per fare spam nei nostri sistemi vengono cancellati, banditi a vita e segnalati alle autorità.
+2287|Finché non verifichi la tua identità con un documento d'identità o i documenti dell'azienda, puoi pubblicare nelle pagine comuni come il feed solo una volta ogni due giorni.
+2288|Mi registro con la mia vera identità e accetto queste regole.
+2289|Conferma che ti registri con la tua vera identità e accetti le regole anti-spam.
+2290|Le email di spam su servizi web, SEO o marketing vengono inserite nella lista nera e segnalate automaticamente. Vuoi dimostrare le tue capacità? Diventa cittadino, porta persone reali che fanno scambi e guadagna commissioni.
+2291|Avvisi
+2292|ID della catena
+2293|Econarca invia solo sulla rete {net}. Controlla che il portafoglio o l'exchange a cui invii accetti USDC su {net}; altrimenti il denaro può andare perso.
+2294|L'indirizzo che riceve accetta USDC su {net}.
+2295|Conferma che l'indirizzo che riceve accetta USDC su questa rete.
+2296|Il dazio del gioco e la dogana reale sono due cose diverse.
+2297|I dazi di importazione ed esportazione di Econarca fanno parte del gioco: il governatore di ogni paese, eletto dai cittadini, fissa l'aliquota, e il denaro va nel tesoro di quel paese, che viene condiviso tra i cittadini per il bene di tutti.
+2298|I dazi doganali reali, l'IVA e le regole per i beni fisici spediti tra paesi reali sono un'altra cosa. Li fissano i paesi reali fuori da Econarca, e acquirente e venditore devono rispettarli. Econarca non li riscuote e il dazio del gioco non li sostituisce.
+2299|Il dazio d'importazione è quello del gioco del paese dell'acquirente. Dazi e tasse reali per la spedizione di beni fisici sono separati e seguono le regole dei paesi reali.
+2300|Altro
+2301|Questo è il dazio del gioco; va nel tesoro del tuo paese. La dogana reale sui beni fisici la fissano i paesi reali, non qui.
+2302|nel gioco, al tesoro; la dogana reale è separata
+2303|Tassi di cambio
+2304|Quanto vale 1 USDC nelle valute reali. USDC è un dollaro digitale: 1 USDC si può cambiare con 1 dollaro statunitense. I tassi cambiano ogni giorno; la tua banca o il tuo exchange può applicare un tasso leggermente diverso.
+2305|Valuta
+2306|il tuo paese
+2307|Quanto vale 1 USDC in euro, dollari, yen e tutte le altre valute, aggiornato ogni giorno.
+2308|Verifica la tua identità
+2309|Econarca è per persone reali e aziende reali. I cittadini verificati pubblicano liberamente; fino ad allora puoi pubblicare nelle pagine comuni come il feed e la piazza una volta ogni due giorni.
+2310|La tua identità è verificata.
+2311|I tuoi documenti sono in attesa di verifica.
+2312|Riceverai un'email quando saranno verificati.
+2313|I tuoi ultimi documenti non sono stati accettati.
+2314|Verifico
+2315|me stesso, con un documento d'identità
+2316|la mia azienda, con i documenti di registrazione
+2317|Nome legale completo, o ragione sociale registrata
+2318|Documento
+2319|Carta d'identità
+2320|Patente di guida
+2321|Visura camerale dell'azienda
+2322|Numero di registrazione dell'azienda (solo aziende)
+2323|Foto del documento: fronte, retro e una foto di te che lo tieni in mano (fino a 3)
+2324|Solo il team di verifica di Econarca vede queste foto. Vengono cancellate 30 giorni dopo la decisione; resta solo il risultato.
+2325|Invia per la verifica
+2326|Identità verificata
+2327|Grazie. I tuoi documenti sono in attesa di verifica; riceverai un messaggio quando saranno verificati.
+2328|Finché la tua identità non è verificata puoi pubblicare qui una volta ogni due giorni. Verifica la tua identità per pubblicare di più.
+2329|La tua identità è già verificata.
+2330|I tuoi documenti sono già in attesa di verifica.
+2331|Scrivi il tuo nome legale completo, o la ragione sociale registrata.
+2332|Scrivi il numero di registrazione dell'azienda.
+2333|Aggiungi una foto del documento.
+2334|I prelievi dal tuo account sono sospesi mentre Econarca lo controlla. Scrivi all'assistenza se hai bisogno di aiuto.
+2335|Disponibile per il prelievo: {a} USDC. Trattenuto da vendite recenti: {h} USDC, libero il {d}.
+2336|Il denaro di una vendita si può prelevare {n} giorni dopo che il denaro dell'acquirente ti è stato liberato. I nuovi venditori aspettano 14 giorni; dopo 90 giorni e 10 vendite completate senza controversie perse, l'attesa è di 7 giorni. Questo protegge acquirenti e venditori onesti dalle frodi.
+2337|Parte del tuo saldo viene da vendite recenti ed è ancora trattenuta. Potrai prelevarla quando finisce la trattenuta; la data è nel tuo portafoglio.
+2338|Pagato, in attesa del venditore
+2339|Ordine in preparazione
+2340|Spedito
+2341|Consegnato
+2342|Ricevuto
+2343|Stato del corriere
+2344|Sto preparando l'ordine
+2345|Per i pacchi, inserisci il numero di tracciamento del corriere o della posta. Econarca segue il pacco e segna l'ordine come consegnato quando lo fa il corriere.
+2346|Consegnato a mano, senza corriere
+2347|Segna come spedito
+2348|Questo ordine non può essere modificato ora.
+2349|Inserisci il numero di tracciamento del corriere o della posta, oppure scegli la consegna a mano.
+2350|L'acquirente vede che stai preparando l'ordine.
+2351|Segnato come spedito. L'acquirente può seguire il pacco.
+2352|Fattura
+2353|Fatture
+2354|Quando un'azienda vende su Econarca, al completamento della vendita viene emessa automaticamente una fattura, con i dati di entrambe le parti e l'importo in USDC e nella valuta locale di ciascuna parte in quel momento. Venditore e acquirente la trovano qui e possono stamparla o salvarla in PDF.
+2355|I tuoi dati di fatturazione
+2356|Codice fiscale o partita IVA (facoltativo)
+2357|Se lasci vuoto, Econarca usa la tua identità verificata, i dati aziendali della tua pagina negozio e la tua città e il tuo paese.
+2358|Data
+2359|Test
+2360|Ancora nessuna fattura. Compaiono quando si completa una vendita di un'azienda.
+2361|Per emettere fatture per le tue vendite, apri una pagina negozio.
+2362|Pagina negozio
+2363|Stampa o salva in PDF
+2364|USDC di test: non è stato pagato denaro reale. Questo non è un documento fiscale.
+2365|Codice fiscale o partita IVA
+2366|Identità verificata su Econarca
+2367|Qtà
+2368|Valore in valuta locale al momento della vendita
+2369|USDC è un dollaro digitale (1 USDC = 1 dollaro statunitense). Tassi registrati il {at}, fonte: {src}. La tua autorità fiscale può richiedere il proprio tasso ufficiale (per esempio quello della banca centrale di quel giorno).
+2370|Emessa automaticamente da Econarca con i dati che venditore e acquirente hanno fornito nei loro profili. Il venditore è responsabile del rispetto delle regole di fatturazione e fiscali del suo paese, come i sistemi nazionali di fatturazione elettronica.
+2371|Dazio d'importazione del gioco (tesoro del paese su Econarca, non una tassa reale)
+2372|Salvato. Le nuove fatture usano questi dati.
+2373|Un importo non può superare quanto richiesto dalla proposta.
+2374|Gli importi insieme superano il budget del turno.
+2375|Post modificato.
+2376|Commento modificato.
+2377|Annuncio modificato.
+2378|Solo l'autore può modificare questo annuncio.

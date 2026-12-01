@@ -1,0 +1,2378 @@
+0|Amasoko
+1|Ikotomoni
+2|Komande
+3|Ibihugu
+4|Gukorera mu mucyo
+5|Injira
+6|Iyandikishe
+7|Sohoka
+8|Umwirondoro wanjye
+9|Gurisha
+10|Igerageza: USDC y'ikizamini gusa
+11|Serivisi zo kure
+12|Imirimo ikorerwa aho uri
+13|Amaduka
+14|Ibintu byawe bwite
+15|Hafi yawe
+16|Amatangazo aheruka
+17|Nta kintu kirimo.
+18|Imeyili
+19|Ijambobanga
+20|Izina rigaragara
+21|Igihugu
+22|Fungura konti
+23|Amafaranga asigaye
+24|Fata USDC 1,000 y'ikizamini
+25|Amateka
+26|Itangazo rishya
+27|Isoko
+28|Umutwe
+29|Ibisobanuro
+30|Igiciro (USDC)
+31|Tangaza
+32|Gura ubu
+33|Umugurisha
+34|Igiciro
+35|Amafaranga ya platifomu
+36|Umusoro w'igihugu
+37|Umugurisha ahabwa
+38|Umuguzi
+39|Imiterere
+40|Menyesha ko byatanzwe
+41|Emeza ko wabyakiriye
+42|Subiza umuguzi amafaranga
+43|Utwara ibicuruzwa
+44|Nomero yo gukurikirana
+45|Abaturage
+46|Ikigega cy'igihugu
+47|Umusaruro
+48|Umusoro kuri serivisi
+49|Umusoro ku bicuruzwa
+50|Bika
+51|Ibinyerekeye
+52|Ubumenyi n'imyuga
+53|Impamyabumenyi
+54|Ongeraho impamyabumenyi
+55|Uwayitanze
+56|Umwaka
+57|Umurongo uhuza n'ibimenyetso (https)
+58|byatangajwe
+59|byagenzuwe
+60|Komande zarangiye
+61|Amatangazo
+62|Funga itangazo
+63|byishyuwe
+64|byatanzwe
+65|byarangiye
+66|amafaranga yasubijwe
+67|hari impaka
+68|Igihugu wubaka ukora.
+69|Tanga serivisi, gurisha ibyo ukora, haha akazi umwubatsi. Akazi ni ukuri, ubwishyu ni mu USDC, kandi abaturage ni bo bayobora igihugu.
+71|Winjire
+72|Njye
+73|Igihugu
+74|Umuturage guhera
+75|Igishushanyo, porogaramu, ubusemuzi, kwigisha: akazi gatangwa kuri interineti.
+76|Abubatsi, ababoshyi b'imiyoboro y'amazi, abatekinisiye b'amashanyarazi, abasukura: akazi gakorerwa aho uri.
+77|Ibicuruzwa bishya biturutse mu maduka y'abaturage ubwabo.
+78|Ibintu byakoreshejwe, bigurishwa hagati y'abaturage.
+79|Ibiribwa, umusaruro na serivisi biri hafi yawe.
+80|Nta matangazo arimo. Ayawe ashobora kuba aya mbere.
+81|Nta bikorwa birabaho. Fata USDC y'ikizamini utangire.
+82|Nta komande ziraboneka. Gura cyangwa gurisha ikintu maze kigaragare hano.
+83|Nta mpamyabumenyi ziraongerwaho.
+84|Reba paji yanjye igaragara kuri bose
+85|Injira kugira ngo ugure
+86|ibimenyetso
+87|Isoko ry'amafaranga y'ikizamini
+88|Komande yishyuwe
+89|Komande yarekuwe
+90|Komande yasubijwe amafaranga
+91|Igenzura ry'igitabo cy'imari
+92|USDC y'ikizamini yatanzwe
+93|Ibarirwa muri konti zose
+94|Mu bikotomoni by'abaturage
+95|Mu ngwate
+96|Mu bigega by'ibihugu
+97|Amafaranga ya platifomu yakusanyijwe
+98|Buri gice cyatanzwe kirabazwa.
+99|Igitabo cy'imari ntigihuye. Ukuriye sisitemu yamenyeshejwe.
+100|Isi
+101|Hitamo aho winjirira
+102|ibihugu bifunguye
+103|bizafungurwa nyuma
+104|Injira
+105|Umurwa mukuru
+106|Ururimi
+107|Imijyi
+108|Ibihugu
+109|Hindura igihugu
+110|Umugabane wose
+111|Kanda igihugu ku ikarita cyangwa mu rutonde.
+112|Umujyi cyangwa agace
+113|Ukora iki?
+114|Umwuga
+115|Ibigo
+116|Inteko
+117|Uburayi
+118|Amerika y'Amajyaruguru
+119|Amerika y'Amajyepfo
+120|Afurika
+121|Aziya
+122|Oseyaniya
+123|Erekana ibihugu byose
+124|Erekana igihugu cyanjye gusa
+125|Abaturage bazatora guverineri hano kandi batore imisoro y'igihugu.
+126|Gifite umusoro w'komande zose zarangiye. Abaturage bahitamo uko ukoreshwa.
+127|Buri gihugu gifunguye gifite abaturage, ikigega n'imisoro byacyo. Ibindi bihugu bizafungurwa uko igerageza ryaguka.
+128|Umuturage
+129|Umuhinzi cyangwa umworozi
+130|Umwubatsi
+131|Umutekinisiye w'amashanyarazi, w'amazi cyangwa ushyiraho ibikoresho
+132|Umunyabukorikori cyangwa ukora ibintu
+133|Umushushanyi, umuhanga muri porogaramu cyangwa ukorera kuri interineti
+134|Nyir'iduka
+135|Umutetsi, umutetsi w'imigati cyangwa nyir'ubuhahiro
+136|Umunyamaguru utwara ibintu cyangwa umushoferi
+137|Uvana cyangwa wohereza ibicuruzwa hanze
+138|Ugurisha ibintu byakoreshejwe
+139|Konti yanjye
+140|Amakuru ya pasiporo
+141|Umutekano
+142|Ijambobanga rya none
+143|Ijambobanga rishya
+144|Hindura ijambobanga
+145|Nibura inyuguti 8.
+146|Kuraho
+147|Erekana
+148|Hisha
+149|Usanzwe uri umuturage?
+150|Uri mushya hano?
+151|Igihugu cyawe ntigishobora guhinduka umaze kwinjira.
+152|Winjiye nka
+153|Nomero y'umuturage
+154|Ongeraho impamyabumenyi
+155|Winjira nk'umuturage w'igihugu uhisemo. Igerageza rikoresha USDC y'ikizamini gusa.
+156|Imeyili cyangwa ijambobanga si byo.
+157|Umwirondoro wabitswe.
+158|Ijambobanga ryahinduwe.
+159|Ijambobanga rya none si ryo.
+160|Ijambobanga rigomba kuba rifite nibura inyuguti 8
+161|Wagerageje inshuro nyinshi. Tegereza iminota 15 ongere ugerageze.
+162|Murakaza neza, muturage. Fata USDC y'ikizamini utangire.
+163|Iki gihugu ntikirafungurwa.
+164|Hitamo igihugu gifunguye
+165|Nta USDC ihagije mu kotomoni yawe.
+166|Impamyabumenyi yongeweho nk'iyatangajwe.
+167|Impamyabumenyi yakuweho.
+168|Iyi meyili isanzwe yanditswe
+169|USDC 1,000 y'ikizamini yongewe mu kotomoni yawe.
+170|Amafaranga yashyizwe mu ngwate. Umugurisha yasabwe gutanga ibyo yagurishije.
+171|Byamenyeshejwe ko byatanzwe.
+172|Byemejwe. Amafaranga yo mu ngwate yahawe umugurisha.
+173|Amafaranga yasubijwe umuguzi.
+174|Impaka zicibwa n'inteko y'abaturage batatu batoranijwe ku buryo bw'amahirwe.
+175|Ibibazo bifunguye
+176|Ibibazo byaciwe n'inteko
+177|Amajwi y'inteko yatanzwe
+178|Ibibazo bitegereje ijwi ryawe
+179|Ikibazo
+180|Byatumijwe
+181|Umuguzi avuga ko
+182|Umugurisha asubiza ati
+183|Nta gisubizo kirabaho.
+184|Icyemezo cyawe
+185|Subiza amafaranga umuguzi
+186|Ishyura umugurisha
+187|Impamvu yawe
+188|Amazina y'umuguzi n'umugurisha arahishwa inteko. Amajwi abiri ni yo yemeza ikibazo.
+189|Tanga ijwi ryanjye
+190|Nta kibazo kigutegereje.
+191|Wabaye mu nteko
+192|Ibibazo byawe bwite
+193|Inteko y'abaturage batatu iri kubifataho icyemezo.
+194|batoye.
+195|Nta baturage bahagije b'inteko baraboneka: ukuriye sisitemu azafata icyemezo.
+196|Uko urukiko rukora
+197|Umuguzi atangiza impaka. Amafaranga akomeza kuba mu ngwate.
+198|Abaturage batatu bo mu bihugu byombi baratoranywa ku buryo bw'amahirwe. Impande zombi n'abaturage b'ikitegererezo ntibashobora kuba mu nteko.
+199|Umugurisha ashobora gusubiza. Buri musuzumyi asoma impande zombi agatora yandika impamvu.
+200|Amajwi abiri arabyemeza: amafaranga asubira ku muguzi, cyangwa agahabwa umugurisha.
+201|Umugurisha aracyashobora gusubiza amafaranga, cyangwa umuguzi akemeza.
+202|Subiza impaka
+203|ikibazo/ibibazo bitegereje ijwi ryawe.
+204|Impaka zicibwa n'inteko z'abaturage.
+205|Ijwi ryawe ryanditswe. Urakoze kuba mu nteko.
+206|Igisubizo cyawe cyashyizwe muri dosiye y'ikibazo.
+207|Ibiro by'ibarurishamibare
+208|Ibarurishamibare
+209|Ibimenyetso
+210|hejuru cyane
+211|Imibare rusange y'ubukungu bwose, ibarwa mu gitabo cy'imari. Ubucuruzi bw'abaturage b'ikitegererezo burimo kandi bukoresha USDC y'ikizamini.
+212|Ubucuruzi mu minsi 30
+213|Umuvuduko w'amafaranga
+214|Ikinyuranyo cy'ubutunzi (Gini)
+215|Ubucuruzi ku munsi
+216|Komande zarangiye ku munsi
+217|Abaturage bashya ku munsi
+218|abaturage
+219|abaturage b'ikitegererezo
+220|Igiciro cyo hagati ku isoko
+221|Aho amafaranga ari
+222|Umuvuduko w'amafaranga: ubucuruzi bw'iminsi 30 bugabanyijwe na USDC iri mu mikoreshereze. Gini: 0 bivuga ko buri wese afite angana, 1 bivuga ko umuturage umwe afite byose.
+223|Imibare rusange y'ubukungu bwose.
+224|Igurisha rya mbere
+225|Igura rya mbere
+226|Utora
+227|Komande icumi
+228|Ufite impamyabumenyi
+229|Mu bucuruzi
+230|Wabaye ku butegetsi
+231|Umusuzumyi
+232|Nyir'ubucuruzi
+233|Amatangazo yanjye
+234|Hindura paji y'ubucuruzi
+235|komande
+236|byafunzwe
+237|Funga
+238|Ongera ufungure
+239|Siba
+240|Wasiba iri tangazo burundu?
+241|Nta matangazo ufite ubu.
+242|Hindura itangazo
+243|Amafoto
+244|Ifoto nkuru
+245|Ongeraho amafoto
+246|byemewe kongerwaho
+247|Kugira ngo usimbuze ifoto, tiki kuri Kuraho ku ya kera hanyuma wongereho nshya.
+248|Hagarika iyi komande wisubize amafaranga?
+249|Hagarika komande
+250|Impaka
+251|Amafaranga akomeza kuba mu ngwate. Umugurisha ashobora kuyasubiza, cyangwa umuguzi akemeza; urukiko rw'abaturage ruzafata icyemezo ku asigaye.
+252|Hari ikitagenda neza
+253|Ni iki cyagenze nabi?
+254|Tangiza impaka
+255|Kuraho ifoto
+256|Wasiba paji y'ubucuruzi? Amatangazo yawe arasigara.
+257|Siba paji y'ubucuruzi
+258|Kuraho ifoto
+259|byahagaritswe
+260|Komande yahagaritswe. USDC yawe yagarutse mu kotomoni yawe.
+261|Impaka zatangijwe. Amafaranga akomeza kuba mu ngwate kugeza zirangiye.
+262|Isuzuma ryakuweho.
+263|Itangazo ryahinduwe.
+264|Itangazo ryongeye gufungurwa.
+265|Itangazo ryafunzwe. Ushobora kurifungura igihe icyo ari cyo cyose.
+266|Itangazo ryasibwe.
+267|Ifoto yakuweho.
+268|Ifoto yakuweho.
+269|Paji y'ubucuruzi yasibwe. Amatangazo yawe asigara ku mwirondoro wawe.
+270|Komande yahagaritswe
+271|Ibigezweho
+272|Urutonde
+273|Ubutumwa
+274|Ubutumwa
+275|Ibihugu byose
+276|Agace
+277|Igihugu cyose
+278|Byose
+279|Komande
+280|Bishya
+281|Byakunzwe cyane
+282|Igiciro gito
+283|Gukunda
+284|Kutemera
+285|Isuzuma
+286|Nta suzuma riraboneka. Abaguzi barangije komande ni bo bonyine bashobora kwandika isuzuma.
+287|Banza ubaze umugurisha
+288|Amafoto (agera kuri 6)
+289|Amafoto ahindurirwa ingano mu buryo bwikora. Iya mbere ni yo nkuru.
+290|Tegura paji y'ubucuruzi bwawe
+291|Utwara ibicuruzwa (aboneka mu buryo bwikora)
+292|Isuzuma ryawe
+293|Andika isuzuma
+294|Inyenyeri
+295|Byari bimeze bite?
+296|Reba ibyo twasomye muri CV yawe
+297|Nta kintu kibikwa utarabyemeza. Kosora ikitari cyo cyose. Dosiye ya CV ubwayo ntibikwa.
+298|Umutwe w'inyandiko
+299|Bika mu mwirondoro wanjye
+300|Reka
+301|Ongeraho
+302|Paji y'ubucuruzi bwawe
+303|Izina ry'ubucuruzi
+304|Utanga iki?
+305|Iduka, akarere k'imirimo, ibiro, cyangwa aho ucururiza umusaruro: paji imwe ihuriza hamwe ibyo utanga. Izina ni ryo rikenewe gusa; ongeraho ibindi igihe ushaka.
+306|Ibyerekeye ubucuruzi (si ngombwa)
+307|Ifoto cyangwa ikirango (si ngombwa)
+308|Reba paji igaragara kuri bose
+309|Ibicuruzwa
+310|Serivisi
+311|Ibicuruzwa na serivisi
+312|Ibiribwa n'umusaruro wo mu gace
+313|Hindura
+314|Bitangwa
+315|Ubucuruzi
+316|bitegereje igisubizo
+317|arashaka kukuvugisha
+318|Nta biganiro biraboneka. Koresha Baza umugurisha ku itangazo, cyangwa Ubutumwa ku mwirondoro.
+319|Ibyerekeye
+320|Ubutumwa bwose
+321|Uyu ni umuturage w'ikitegererezo kandi ntashobora gusubiza ubutumwa.
+322|Iki kiganiro cyarafunzwe.
+323|Icyifuzo cyawe kiratengereje. Uzashobora kwandika ukimara kwemerwa.
+324|Wimenyekanishe. Ubutumwa bwa mbere ni icyifuzo cyo kuvugana.
+325|Andika ubutumwa
+326|Ohereza
+327|Urutonde n'ibarurishamibare
+328|USDC iri mu mikoreshereze
+329|Umwanya
+330|Bibonerwa mu komande zarangiye, isuzuma ryiza, impamyabumenyi zagenzuwe, gutora no kuba ku butegetsi. Gusubizwa amafaranga biragabanya.
+331|Nta wufite amanota kugeza ubu.
+332|Uruhare rusange
+333|Umusoro watanzwe mu kigega cy'igihugu binyuze mu igurisha ryarangiye.
+334|Nta misoro iratangwa.
+335|Urutonde rw'ibihugu
+336|Ubucuruzi ku isoko
+337|Mushya
+338|Utuye
+339|Umuturage wizewe
+340|Umuhanga
+341|Inkingi y'igihugu
+342|Ifoto yawe
+343|Shyiraho ifoto
+344|Uzuza umwirondoro wanjye muri CV
+345|Dosiye ya CV (PDF, Word .docx cyangwa inyandiko)
+346|Soma CV yanjye
+347|Turayisoma, tukakwereka ibyo twabonye, ukabyemeza. Dosiye ntibikwa.
+348|Umuhanga mu gushyira amakaro, uburambe bw'imyaka 12
+349|Imirongo ijya ku zindi paji zawe
+350|Paji y'iduka ryawe, ahakorerwa imirimo cyangwa ibiro. Igaragara ku mwirondoro wawe kandi ihuriza hamwe ibyo utanga.
+351|Ifoto yabitswe.
+352|Paji y'ubucuruzi bwawe yabitswe.
+353|Urakoze. Isuzuma ryawe rigaragara kuri bose.
+354|Umwirondoro wuzuye uvanye muri CV yawe. Wongere urebe ukosore ikitari cyo.
+355|Pasiporo
+356|Fungura pasiporo yawe
+357|Kanda kugira ngo ufungure
+358|Ikitegererezo
+359|Murakaza neza, muturage. Iyi ni pasiporo yawe. Yifungure.
+360|Hindura amakuru yanjye
+361|Guverineri
+362|Nta guverineri uraboneka
+363|Watoye.
+364|Tora cyangwa wiyamamaze.
+365|Igihugu cyawe, imisoro yacyo n'ibyo gifite.
+366|Ibitabo by'irangamimerere
+367|Amakuru yawe n'impamyabumenyi zawe.
+368|yabitswe
+369|Gura serivisi, ibicuruzwa n'umusaruro wo mu gace.
+370|Aho akazi gakorerwa
+371|Tanga serivisi cyangwa igicuruzwa.
+372|byatangajwe
+373|Iposita
+374|Komande, ibyoherejwe na nomero zo gukurikirana.
+375|USDC yawe, hamwe na buri gikorwa cyanditse.
+376|Urukiko
+377|Impaka zicibwa n'inteko z'abaturage. Bizafungurwa nyuma.
+378|Gasutamo
+379|Ubucuruzi hagati y'ibihugu. Bizafungurwa nyuma.
+380|Intambwe zawe za mbere
+381|Fata USDC yawe y'ikizamini
+382|Vuga aho utuye n'icyo ukora
+383|Tanga serivisi cyangwa igicuruzwa
+384|Tora guverineri
+385|Gura cyangwa gurisha rimwe
+386|Umuturage yagutanzeho umukandida kuba guverineri.
+387|Subiza mu Nteko
+388|Abaturage batora guverineri buri kwezi. Guverineri agena imisoro mu mipaka yashyizweho.
+389|Amatora ya mbere ni yo yemeza.
+390|Hindura imisoro
+391|Imipaka: serivisi 1 kugeza kuri 5%, ibicuruzwa 0.5 kugeza kuri 2%. Bikoreshwa kuri komande nshya gusa.
+392|Amatora
+393|Arangira ku wa
+394|amajwi yatanzwe
+395|amajwi
+396|Yatanzwe na
+397|Ijwi ryawe
+398|Tora
+399|Nta bakandida baraboneka. Ba uwa mbere.
+400|yagutanzeho umukandida kuba guverineri.
+401|Emera
+402|Ranga
+403|Kuramo kandidatire yanjye
+404|Iyamamaze
+405|Uzakora iki nka guverineri?
+406|Tanga undi muturage
+407|Nomero iri kuri buri pasiporo. Umuturage agomba kwemera mbere yo kugaragara ku rutonde.
+408|Tanga
+409|Abaturage b'iki gihugu gusa ni bo bashobora gutora hano.
+410|Igazeti
+411|Nta cyatangajwe.
+412|Uriyamamaza ku mwanya wa guverineri.
+413|Icyifuzo cyoherejwe. Kizagaragara ku rutonde umuturage yemeye.
+414|Icyifuzo cyanzwe.
+415|Ntukiri umukandida.
+416|Ijwi ryawe ryanditswe. Ushobora kurihindura kugeza amatora arangiye.
+417|Imisoro yavuguruwe kandi yatangajwe mu igazeti.
+418|yahagaritswe
+419|Iyi konti yahagaritswe. Andikira support@econarca.com.
+420|Shakisha
+421|Icyiciro
+422|Ibyiciro byose
+423|Shakisha amatangazo
+424|Igishushanyo
+425|Porogaramu
+426|Kwandika no gusemura
+427|Kwigisha
+428|Ubucuruzi n'ibaruramari
+429|Amafoto na videwo
+430|Ubwubatsi n'ibyo gusana
+431|Imiyoboro y'amazi
+432|Amashanyarazi
+433|Gusiga amarangi
+434|Igikoni n'ibikoresho byo mu nzu
+435|Ubusitani
+436|Isuku
+437|Urugo
+438|Imyambaro
+439|Ubukorikori
+440|Ibiryo n'ibinyobwa
+441|Ibikoresho bya elegitoronike
+442|Ubwiza
+443|Amagare na siporo
+444|Umuziki
+445|Ibitabo
+446|Ibikoresho byo mu nzu
+447|Imigati
+448|Imbuto n'imboga
+449|Amata n'amagi
+450|Amafunguro
+451|Ubuki n'ibibikwa
+452|Ibindi
+453|Tumira
+454|Umurongo wawe wo gutumira
+455|Sangiza uyu murongo. Abinjira bawunyuzeho ni abaturage wamenyekanishije.
+456|Abaturage wamenyekanishije
+457|Nta we uraboneka.
+458|Buri kwezi, 49% by'inyungu ya platifomu agabanywa abaturage hakurikijwe uruhare rwabo: komisiyo z'abaturage wamenyekanishije (mu mezi 24 ya mbere) hamwe na 70% ya komisiyo ku bicuruzwa byawe bwite, yongerwa n'ubudahemuka. Nta kintu cyishyurwa kubera kwiyandikisha gusa.
+459|yinjiye
+460|Umusoro w'ibicuruzwa bivuye hanze
+461|Ibicuruzwa bigurwa mu kindi gihugu byishyura umusoro w'ibivuye hanze mu gihugu cy'umuguzi. Buri leta igena igipimo cyayo, kuva kuri 0 kugeza kuri 5%.
+462|Ibyoherejwe hanze
+463|Ibyinjijwe
+464|Ubucuruzi hagati y'ibihugu
+465|Bihabwa umugurisha mu buryo bwikora ku wa
+466|keretse utangije impaka.
+467|Siba konti yanjye
+468|Umwirondoro wawe, amatangazo, ubutumwa na paji y'ubucuruzi bisibwa. Komande n'amasuzuma bisigara bidafite izina ryawe. Ntibishobora gusubizwa inyuma.
+469|Banza urangize cyangwa uhagarike komande zawe zifunguye.
+470|Konti yasibwe.
+471|Umusoro w'ibivuye hanze %
+472|ibyagurishijwe byarangiye
+473|Koporora
+474|Kwishyura mu byiciro (si ngombwa)
+475|Ku kazi gakorwa mu ntambwe. Umuguzi yishyura byose mu ngwate hanyuma agafungura buri cyiciro iyo kirangiye.
+476|Icyiciro
+477|Igice %
+478|Buri cyiciro gikeneye izina n'igice kiri mu ijanisha.
+479|Ibyiciro bikoreshwa kuri serivisi n'imirimo ikorerwa aho uri gusa.
+480|Koresha ibyiciro bibiri kugeza kuri bine, buri kimwe nibura 5%, byose hamwe bikaba 100%.
+481|Iki cyiciro ntigishobora gufungurwa.
+482|Fungura ibyiciro ukurikije uko bikurikirana.
+483|Byishyuwe mu byiciro
+484|Fungura iki cyiciro
+485|byafunguwe
+486|biri mu ngwate
+487|Icyiciro cyahawe umugurisha.
+488|Byasubijwe umuguzi
+489|Ikinyamakuru
+490|Ubutumwa n'imirimo itangwa n'abaturage, iruhande rw'igazeti ya leta.
+491|Itangazo
+492|Akazi gatangwa
+493|Birashakishwa
+494|Ibirori
+495|Byose
+496|Tangaza itangazo
+497|Ubwoko
+498|Inyandiko
+499|Abaturage b'iki gihugu gusa ni bo bashobora gutangaza mu kinyamakuru cyacyo.
+500|Tanga umutwe w'itangazo.
+501|Hitamo ubwoko bw'itangazo.
+502|Itangazo rigera kuri atatu ku munsi ni ryo ntarengwa.
+503|Itangazo ryawe riri mu kinyamakuru.
+504|Itangazo ryakuweho.
+505|Nta matangazo araboneka. Ba uwa mbere uritangaza.
+506|Soma ikinyamakuru
+507|Igazeti ya leta
+508|Ikigo
+509|Ikigo ni izina rusange n'itsinda. Buri muntu aracyishyurwa ku matangazo ye bwite.
+510|Ubutumire
+511|agutumiye kwinjira
+512|Shinga ikigo
+513|Izina ry'ikigo
+514|Ibyerekeye ikigo
+515|Shinga ikigo
+516|Abantu
+517|Uwashinze
+518|Umunyamuryango
+519|yatumiwe
+520|Tumira umuturage
+521|Hindura ikigo
+522|Wafunga iki kigo? Amatangazo yacyo asigara kuri ba nyirayo.
+523|Funga ikigo
+524|Va mu kigo
+525|Nta kintu kiratangwa kuri iri zina.
+526|Tanga ibi munsi y'izina ry'ikigo
+527|Gitangwa na
+528|Akorera
+529|Tumira mu kigo cyanjye
+530|ubutumire butegereje igisubizo cyawe.
+531|Korana n'abandi munsi y'izina rimwe.
+532|Ikigo cyashinzwe. Tumira abo mukorana.
+533|Byabitswe.
+534|Ubutumire bwoherejwe. Bugaragara kuri pasiporo yabo.
+535|Murakaza neza mu kigo.
+536|Ubutumire bwanzwe.
+537|Wavuye mu kigo.
+538|Wakuwe mu kigo.
+539|Ikigo cyafunzwe.
+540|Tanga izina ry'ikigo.
+541|Usanzwe uri mu kigo. Banza ukivemo.
+542|Ikigo gifite iri zina gisanzweho.
+543|Uwashinze wenyine ni we ubishobora.
+544|Nta muturage ufite iyo nomero.
+545|Ikigo gishobora kugira abantu bagera kuri 50 muri iki gihe.
+546|Ubu butumire ntibugifunguye.
+547|Uwashinze ntashobora kuva mu kigo. Ahubwo, funga ikigo.
+548|Umuyobozi w'umujyi
+549|Nta muyobozi w'umujyi uraboneka
+550|Umuyobozi w'umujyi avugira umujyi. Atorwa buri kwezi n'abaturage batuye hano.
+551|Umuyobozi w'umujyi atorwa iyo abaturage batatu batuye hano.
+552|abaturage batuye hano
+553|Uzakora iki nk'umuyobozi w'umujyi?
+554|Shyiraho umujyi wawe mu makuru yawe kugira ngo ugire uruhare hano.
+555|Nta muntu uratura hano.
+556|Amatangazo yo muri uyu mujyi
+557|Nta kintu kiratangwa muri uyu mujyi.
+558|Abaturage batuye muri uyu mujyi gusa ni bo bashobora kubikora.
+559|Uri ku rutonde rw'abakandida.
+560|Kandidatire yakuweho.
+561|Ijwi ryawe ryanditswe.
+562|Uyu mukandida ntari ku rutonde.
+563|Impinduka ya komisiyo yatangajwe
+564|Ibiciro bishya bikoreshwa kuri komande zaguzwe kuva
+565|Uyu munsi
+566|Umujyi, agace cyangwa umudugudu
+567|Andika umujyi, agace cyangwa umudugudu wawe. Ongeraho akarere cyangwa umurenge kugira ngo ugabanye urutonde.
+568|Amazina y'ahantu: GeoNames, CC BY 4.0.
+569|Amatsinda
+570|Huzwa n'umwuga, icyo ukunda cyangwa aho utuye. Tangaza, tanga ibitekerezo kandi umenyane n'abandi banyamuryango.
+571|ibyifuzo byo kwinjira bitegereje igisubizo cyawe.
+572|Shakisha amatsinda
+573|Insanganyamatsiko
+574|Insanganyamatsiko zose
+575|Igihugu cyanjye gusa
+576|Amatsinda yanjye
+577|Ku isi yose
+578|itsinda rifunze
+579|abanyamuryango
+580|byasabwe
+581|Nta matsinda ahuye. Tangiza irya mbere.
+582|Tangiza itsinda
+583|Izina ry'itsinda
+584|Itsinda ryerekeye iki?
+585|Ni iry'iki cyiciro cy'abantu?
+586|Itsinda rifunze: abantu basaba kwinjira kandi abanyamuryango gusa ni bo basoma ibyatangajwe
+587|Tangiza itsinda
+588|Ryatangijwe na
+589|Injira kugira ngo winjire
+590|Saba kwinjira
+591|Injira mu itsinda
+592|Kuramo icyifuzo
+593|Va mu itsinda
+594|Amatsinda yose
+595|Sangiza itsinda ikintu
+596|Ifoto (si ngombwa)
+597|Tangaza
+598|Iri ni itsinda rifunze. Ibyatangajwe bisomwa n'abanyamuryango gusa.
+599|Andika igitekerezo
+600|Wakuraho iyi nyandiko?
+601|Kuraho inyandiko
+602|Nta cyatangajwe. Ba uwa mbere.
+603|Abanyamuryango
+604|Nyiri itsinda
+605|Hindura itsinda
+606|Wasiba iri tsinda n'ibyatangajwe byose?
+607|Siba itsinda
+608|itsinda/amatsinda urimo.
+609|Menyana n'abantu bahuje umwuga cyangwa icyo bakunda.
+610|Imyuga n'ubwubatsi
+611|Ubuhinzi n'ubusitani
+612|Ibiryo no guteka
+613|Ikoranabuhanga
+614|Ubukorikori n'ubwubatsi bw'ibintu
+615|Ubuzima bwo mu gace
+616|Umuco n'ubugeni
+617|Siporo n'ibikorwa byo hanze
+618|Kwiga n'indimi
+619|Itsinda ryashinzwe. Sangiza paji yaryo kugira ngo abantu binjire.
+620|Uri mu itsinda.
+621|Icyifuzo cyoherejwe. Nyiri itsinda ni we uzafata icyemezo.
+622|Wavuye mu itsinda.
+623|Wakuwe mu itsinda.
+624|Itsinda ryasibwe.
+625|Tanga izina ry'itsinda.
+626|Itsinda rifite iri zina risanzweho.
+627|Ushobora gutegura amatsinda agera kuri atanu.
+628|Nyiri itsinda wenyine ni we ubishobora.
+629|Banza winjire mu itsinda.
+630|Iri tsinda ntirikibaho.
+631|Nyiri itsinda ntashobora kuva mu itsinda. Ahubwo, siba itsinda.
+632|Andika ikintu cyangwa wongereho ifoto.
+633|Inyandiko makumyabiri ku munsi ni zo ntarengwa.
+634|Iyi nyandiko ntikibaho.
+635|Banza wandike igitekerezo.
+636|Ntushobora gukuraho iyi nyandiko.
+637|Ntushobora gukuraho iki gitekerezo.
+638|Gura no gurisha
+639|Igihugu cyanjye
+640|Ubukungu bwose
+641|Ubufasha
+642|Gura
+643|Paji y'ubucuruzi bwanjye
+644|Ahabanza h'igihugu
+645|Umujyi wanjye
+646|Menyu
+647|Uko bikora
+648|Nyereka hirya no hino
+649|Ibyo bitangwa byose: serivisi, imirimo ikorerwa aho uri, ibicuruzwa byo mu maduka, ibyakoreshejwe n'ibiribwa byo mu gace. Tandukanya ukurikije igihugu, umujyi, isoko cyangwa icyiciro.
+650|Tanga serivisi, akazi ushoboye, igicuruzwa cyangwa ikintu udakeneye. Ni wowe ugena igiciro; abaguzi bishyura mu ngwate.
+651|Hindura, hagarika cyangwa usibe ibyo utanga, usimbuze amafoto yabyo.
+652|Ibyo waguze n'ibyo wagurishije. Hano ushobora kumenyesha ko byatanzwe, kwemeza, gufungura icyiciro, guhagarika, gusubiza amafaranga cyangwa gutangiza impaka.
+653|Amafaranga asigaye n'ibikorwa byose byinjira n'ibisohoka. Mu igerageza, hano ufata USDC y'ikizamini ku buntu.
+654|Ibiganiro byihariye. Uwo mutaganiriye mbere abanza gusaba; wowe wemera cyangwa ukanga.
+655|Paji igaragara kuri bose y'iduka ryawe, aho ukorera cyangwa serivisi yawe, hariho amatangazo yawe.
+656|Korana n'abandi munsi y'izina rimwe. Tumira abantu; buri wese aracyishyurwa ku matangazo ye bwite.
+657|Amasoko atanu y'igihugu cyawe, ikigega cyacyo, guverineri wacyo n'amatangazo aheruka.
+658|Tora guverineri buri kwezi, iyamamaze, kandi urebe imisoro guverineri agena.
+659|Ubutumwa, imirimo itangwa n'ibirori byatangajwe n'abaturage, iruhande rw'igazeti ya leta.
+660|Abantu n'amatangazo byo mu mujyi wawe cyangwa umudugudu wawe, n'umuyobozi wawo watowe.
+661|Impaka hagati y'umuguzi n'umugurisha zicibwa n'abaturage batatu batoranijwe ku buryo bw'amahirwe. Ushobora guhamagarwa.
+662|Umusoro w'ibivuye hanze buri gihugu gisaba ku bicuruzwa bigurwa hanze, n'ubucuruzi hagati y'ibihugu.
+663|Abaturage bafite izina ryiza, abatanga uruhare runini, n'uko ibihugu bigereranywa.
+664|Umurongo wawe wo gutumira, n'agahimbazamusyi ko buri kwezi gasangirwa abaturage bazana ubucuruzi nyabwo.
+665|Iwawe: umwirondoro, umwanya, ibimenyetso wabonye n'inzira zijya mu bigo byose.
+666|Ifoto, aho utuye, umwuga, impamyabumenyi, CV, imirongo y'imbuga nkoranyambaga n'ijambobanga.
+667|Uko abandi baturage bakubona.
+668|Ikarita: imigabane, ibihugu n'imijyi. Injira mu gihugu icyo ari cyo cyose gifunguye ushungure.
+669|Ibihugu byose hamwe n'abaturage, umusaruro n'ibipimo by'imisoro.
+670|Gihamya ko buri gice cy'amafaranga kibarwa, n'impinduka ya komisiyo yose yatangajwe.
+671|Ibiri byose muri Econarca, n'icyo buri gice kimaze.
+672|Econarca ni iki, iminota icumi yawe ya mbere, n'uko kugura bikorwa.
+673|Urugendo rugufi mu menyu. Rumara igice cy'umunota.
+674|Twandikire iyo hari ikitumvikana cyangwa kidakora.
+675|Uko Econarca ikora
+676|Econarca ni igihugu cy'abantu bacuruzanya ibintu nyabyo: serivisi, imirimo ikorerwa aho uri, ibicuruzwa byo mu maduka, ibyakoreshejwe n'ibiribwa byo mu gace.
+677|Uri umuturage w'igihugu cyawe. Abaturage batora guverineri, bakishyura umusoro muto ku byo bagurishije, kandi bakemura impaka binyuze mu rukiko rwabo.
+678|Mu igerageza amafaranga yose ni USDC y'ikizamini. Nta kintu hano gisaba cyangwa kigeza amafaranga nyayo ubu.
+679|Iminota icumi yawe ya mbere
+680|Fata pasiporo yawe
+681|Iyandikishe, uhitemo igihugu cyawe n'umujyi, agace cyangwa umudugudu.
+682|Fungura Ikotomoni ufate amafaranga y'ikizamini y'ubuntu, kugira ngo ugerageze kugura.
+683|Vuga icyo ukora
+684|Ongeraho umwuga, ubumenyi, ifoto n'impamyabumenyi zawe, cyangwa ushyireho CV yawe.
+685|Tanga ikintu
+686|Fungura Gurisha utangaze serivisi, akazi, igicuruzwa cyangwa ikintu, hamwe n'amafoto n'igiciro.
+687|Gura ikintu
+688|Kibone muri Gura maze wishyure. Amafaranga ategereza mu ngwate kugeza wakiriye ibyo wishyuriye.
+689|Fata uruhare
+690|Tora guverineri wawe, injira mu itsinda, soma ikinyamakuru.
+691|Uko kugura bikora
+692|Urishyura. Amafaranga ava mu kotomoni yawe agategerezwa mu ngwate. Umugurisha ntashobora kuyakoraho.
+693|Umugurisha atanga ibyo yagurishije maze akamenyesha ko byatanzwe, hamwe na nomero yo gukurikirana ku mapaki.
+694|Wemeza maze umugurisha akishyurwa. Nudakora ikintu mu minsi 7, komande irarekurwa yonyine.
+695|Iyo hari ikitagenda neza, tangiza impaka. Umugurisha ashobora kugusubiza amafaranga, cyangwa inteko y'abaturage batatu igafata icyemezo.
+696|Aho amafaranga ajya
+697|Umuguzi yishyura igiciro cyatangajwe. Umugurisha ahabwa icyo giciro avanyemo komisiyo ya platifomu n'umusoro w'igihugu; byombi bigaragara kuri buri tangazo mbere yo kugura.
+698|Umusoro ujya mu kigega cy'igihugu cy'umugurisha. Ibiciro birazwi kuri bose, kandi guverineri ashobora kubihindura mu mipaka yashyizweho gusa.
+699|Icyo buri menyu imaze
+700|Ufite ikibazo? Andika kuri
+701|Murakaza neza kuri Econarca
+702|Ibyo abaturage bose batanga, hafi yawe cyangwa ahandi hose.
+703|Tanga akazi kawe, ibicuruzwa byawe cyangwa ibintu udakeneye.
+704|Kurikirana ibyo waguze n'ibyo wagurishije. Emeza, cyangwa utangize impaka.
+705|Umwirondoro wawe n'inzira zijya mu bigo by'igihugu cyawe.
+706|Aya ni amafaranga yawe asigaye. Yakande kugira ngo ufungure ikotomoni.
+707|Buri gice cya Econarca, hamwe n'umurongo uvuga icyo kimaze. Ubuyobozi na bwo burimo.
+708|Komeza
+709|Simbuka
+710|Byarangiye
+711|Iyi paji ni iki?
+712|Ubucuruzi
+713|Ubucuruzi n'abanyamwuga
+714|Amaduka, aho bakorera, imirima n'abanyamwuga ukurikije igihugu, umujyi n'umwuga.
+715|Abanyamwuga
+716|Urwego
+717|Inzego zose
+718|Umwuga
+719|Imyuga yose
+720|Izina cyangwa serivisi
+721|batanga
+722|Nta bahuye ubu. Hindura ibyo washatse.
+723|Nta bucuruzi buhuye. Hindura ibyo washatse cyangwa ushinge ubwawe.
+724|Umwuga cyangwa urwego
+725|Hitamo ruhuye cyane
+726|Serivisi cyangwa ibicuruzwa, bitandukanyijwe n'akitso (si ngombwa)
+727|Iyo ufite umwuga, paji yawe igaragara mu rutonde rw'ubucuruzi munsi y'uwo mwuga n'umujyi wawe.
+728|Ubwubatsi n'ivugurura
+729|Umwubatsi rusange
+730|Umubaji w'amatafari n'amabuye
+731|Umubaji
+732|Uwubaka igisenge
+733|Ushyira amakaro
+734|Usiga ibyondo n'ushyira plaque
+735|Umusiga amarangi
+736|Ushyira ibyo hasi
+737|Ushyira amadirishya n'inzugi
+738|Ushyira ibikingira ubushyuhe n'imbere y'inzu
+739|Beto n'urufatiro
+740|Ushyiraho ibyuma by'ubwubatsi
+741|Usenya n'ucukura
+742|Uwubaka inzira n'ubusitani
+743|Umwubatsi w'ibishushanyo (arikiteki)
+744|Injeniyeri w'imiterere y'inyubako
+745|Umupima w'ubutaka
+746|Umuyobozi w'aho ubwubatsi bukorerwa
+747|Umushushanyi w'imbere mu nzu
+748|Ibyo gushyiraho no gusana mu rugo
+749|Umukanishi w'imiyoboro y'amazi
+750|Umutekinisiye w'amashanyarazi
+751|Injeniyeri w'ubushyuhe
+752|Ushyiraho gazi
+753|Ubukonje n'umwuka
+754|Ushyiraho imirasire y'izuba
+755|Umukanishi w'utubuto
+756|Usana ibikoresho byo mu rugo
+757|Usana ibintu byose byo mu rugo
+758|Usukura imiyoboro y'umwotsi
+759|Urwanya udukoko
+760|Ushyiraho impuruza na kamera
+761|Ucukura amariba n'imiyoboro y'amazi
+762|Umutekinisiye w'ibyuma bizamura abantu
+763|Isuku, ubusitani n'urugo
+764|Gusukura inzu
+765|Gusukura ibiro n'ubucuruzi
+766|Gusukura amadirishya
+767|Gusukura amatapi n'intebe
+768|Kumesa no gusiga ipasi
+769|Umurimyi
+770|Uca ibiti
+771|Umukozi wo mu rugo
+772|Guhindura aho utuye
+773|Gukuraho imyanda n'ibisigazwa
+774|Gukuraho urubura
+775|Ibinyabiziga no gutwara abantu
+776|Umukanishi w'imodoka
+777|Umutekinisiye w'amashanyarazi y'imodoka
+778|Gusana no gusiga amarangi imodoka
+779|Serivisi z'amapine
+780|Koza no gutunganya imodoka
+781|Isuzuma ry'ibinyabiziga
+782|Usana pikipiki
+783|Usana amagare
+784|Taxi n'umushoferi bwite
+785|Utwara ibintu no kubitanga
+786|Gutwara imizigo ya kamyo
+787|Umushoferi w'bisi
+788|Gukurura no gufasha ku muhanda
+789|Umwigisha wo gutwara imodoka
+790|Gukodesha imodoka na rukururana
+791|Gusana imashini z'ubuhinzi
+792|Gusana amato na serivisi zayo
+793|Ubuhinzi, amashyamba n'uburobyi
+794|Umuhinzi w'ibihingwa
+795|Umuhinzi w'imboga
+796|Umuhinzi w'imbuto
+797|Umworozi
+798|Umworozi w'inka z'amata
+799|Inkoko n'amagi
+800|Umworozi w'inzuki
+801|Umuhinzi w'imizabibu
+802|Umushumba
+803|Umurobyi n'umworozi w'amafi
+804|Umuntu wita ku mashyamba n'utema ibiti
+805|Ubuhunikiro bw'ingemwe
+806|Umukozi w'ubuhinzi ukodeshwa
+807|Umuhinzi w'ibihumyo
+808|Umuhinzi w'ibyatsi n'indabyo
+809|Umuhanga mu bumenyi bw'ubuhinzi
+810|Ibijumba n'amateke y'imigati
+811|Umubaji w'inyama
+812|Ukora foromaje
+813|Resitora
+814|Kafe
+815|Ibiryo byihuse no kujyana
+816|Gutegura amafunguro
+817|Umutetsi
+818|Ukora ibinyobwa na kawa
+819|Umusereberi
+820|Ibibikwa n'ibiribwa byo mu rugo
+821|Uruganda rw'inzoga
+822|Iduka ry'ibiribwa
+823|Aho ucururiza ku isoko
+824|Usya
+825|Ice cream n'ibiryohereye
+826|Amaduka n'ibicuruzwa
+827|Imyambaro n'inkweto
+828|Ibikoresho bya elegitoronike na telefoni
+829|Mudasobwa n'ibindi bikoresho
+830|Ibikoresho byo mu rugo no mu busitani
+831|Ibikoresho by'ubwubatsi
+832|Ibikoresho n'ibyuma
+833|Ibitabo n'ibikoresho by'ishuri
+834|Ibikinisho n'ibicuruzwa by'abana
+835|Ibikoresho bya siporo
+836|Ibirungo by'ubwiza n'impumuro
+837|Imitako n'amasaha
+838|Indabyo n'ibimera
+839|Ibikoresho by'amatungo
+840|Farumasi n'ibicuruzwa by'ubuzima
+841|Ibya kera n'ibikusanywa
+842|Ibyuma by'imodoka
+843|Iduka ry'ibyakoreshejwe
+844|Impano n'ibyibutso
+845|Ibikoresho by'umuziki
+846|Iduka kuri interineti
+847|Ubukorikori n'ibikorerwa mu ruganda
+848|Umudozi
+849|Ukora inkweto
+850|Ukora ibikoresho byo mu nzu
+851|Umucuzi
+852|Usudira
+853|Umubumbyi
+854|Ukora ibirahure
+855|Umucuzi w'izahabu n'imitako
+856|Ukora ibikozwe mu ruhu
+857|Ushyira imyenda ku ntebe
+858|Ahacapirwa
+859|Ucuza amabuye
+860|Ububoshyi n'imyenda
+861|Ukora buji n'isabune
+862|Ukora ibikinisho
+863|Ukoresha imashini za CNC
+864|Gucapa 3D
+865|Ukora ibipfunyika
+866|Ukora mu ruganda
+867|Gusana amasaha
+868|Gusana telefoni n'ibikoresho bya elegitoronike
+869|Ikoranabuhanga na porogaramu
+870|Uwandika porogaramu
+871|Uwubaka imbuga za interineti
+872|Uwubaka porogaramu za telefoni
+873|Uwubaka imikino
+874|Usesengura amakuru
+875|Injeniyeri w'ubwenge bw'ubukorano
+876|Umuyobozi wa sisitemu
+877|Inzobere mu mutekano wa interineti
+878|Ubufasha bwa mudasobwa no kuzisana
+879|Ushyiraho imiyoboro ya mudasobwa
+880|Umuyobozi w'ububiko bw'amakuru
+881|Ugerageza porogaramu
+882|Umushushanyi wa UX na UI
+883|Injeniyeri w'ibikoresho bya elegitoronike
+884|Injeniyeri w'amarobo
+885|Serivisi za interineti n'aho zibikwa
+886|Igishushanyo, itangazamakuru n'ubugeni
+887|Umushushanyi w'ibishushanyo
+888|Umushushanyi w'ibitabo
+889|Umufotozi
+890|Ukora no gutunganya videwo
+891|Ukora animasiyo na 3D
+892|Umuhanzi w'umuziki
+893|Umuririmbyi
+894|DJ n'umutekinisiye w'amajwi
+895|Umukinnyi w'amakinamico
+896|Umushushanyi n'umubaji w'ibishushanyo
+897|Umwanditsi
+898|Umunyamakuru
+899|Umusemuzi
+900|Usoma amajwi
+901|Umushushanyi w'imyambaro
+902|Ukora amashusho ku ruhu
+903|Umwanditsi ukosora
+904|Ubucuruzi bwo kwamamaza no kugurisha
+905|Kwamamaza kuri interineti
+906|Ucunga imbuga nkoranyambaga
+907|Inzobere muri SEO
+908|Kwamamaza
+909|Ubuvugizi n'itangazamakuru
+910|Intumwa y'igurisha
+911|Ubushakashatsi ku isoko
+912|Utegura ibirori
+913|Umujyanama w'ikirango
+914|Ikigo cyo guhamagara n'ubufasha bw'abakiriya
+915|Ubucuruzi, imari n'amategeko
+916|Umucungamari
+917|Ubwanditsi bw'imari
+918|Umujyanama mu misoro
+919|Umugenzuzi w'imari
+920|Umunyamategeko
+921|Noteri
+922|Umujyanama mu by'imari
+923|Intumwa y'ubwishingizi
+924|Umujyanama mu bucuruzi
+925|Gushaka abakozi n'abakozi
+926|Umuyobozi w'umushinga
+927|Umufasha wo kuri interineti
+928|Umunyamabanga n'ubuyobozi bw'ibiro
+929|Umunyamigabane w'inyubako n'ubutaka
+930|Umuyobozi w'inyubako
+931|Umukozi wa gasutamo
+932|Umuhuza w'inguzanyo
+933|Uwashinze cyangwa uyobora ikigo
+934|Uburezi n'amahugurwa
+935|Umwarimu w'ishuri
+936|Umwarimu wigisha ku giti cye
+937|Umwarimu w'indimi
+938|Umwarimu w'umuziki
+939|Umurezi w'abana bato
+940|Umwarimu wa kaminuza
+941|Umutoza w'imyuga
+942|Umutoza wa siporo
+943|Umwarimu w'imbyino
+944|Kwitegura ibizamini
+945|Umurezi w'abafite ubumuga
+946|Umubitsi w'ibitabo
+947|Ukora amasomo kuri interineti
+948|Ubuzima n'ubuvuzi
+949|Umuganga
+950|Umuganga w'amenyo
+951|Umuforomo
+952|Umufarumasiye
+953|Umuvuzi w'imikorere y'umubiri
+954|Umuhanga mu mitekerereze n'umuvuzi
+955|Umuhanga mu by'amaso
+956|Umuhanga mu mirire
+957|Umubyaza
+958|Kwita ku bakuze
+959|Uwita ku bana
+960|Umuhanga mu gukanda umubiri
+961|Umuganga w'amatungo
+962|Umutekinisiye w'amenyo
+963|Umutabazi w'ubuvuzi
+964|Umuvuzi w'imvugo
+965|Umutekinisiye wa laboratwari y'ubuvuzi
+966|Ubwiza n'imibereho myiza
+967|Umusokozi
+968|Umwogoshi
+969|Umukora ubwiza
+970|Gukora inzara
+971|Ukora ubwiza bw'isura
+972|Spa na sawuna
+973|Umutoza bwite
+974|Umwigisha wa yoga na pilates
+975|Ubukerarugendo, amahoteli n'ibirori
+976|Hoteli cyangwa inzu y'abashyitsi
+977|Ubukerarugendo bwo mu cyaro
+978|Umuyobozi w'ba mukerarugendo
+979|Umukozi w'ingendo
+980|Utegura ibirori
+981|Serivisi z'ubukwe
+982|Usetsa abana
+983|Gukodesha aho ibirori bikorerwa
+984|Gukambika
+985|Umuyobozi w'abazamuka imisozi
+986|Umwakirizi
+987|Ingufu, inganda n'ibidukikije
+988|Injeniyeri w'amashanyarazi
+989|Injeniyeri w'imashini
+990|Injeniyeri w'ubukimiya
+991|Injeniyeri w'ubwubatsi
+992|Umutekinisiye w'inganda
+993|Ubucukuzi bw'amabuye y'agaciro
+994|Peteroli na gazi
+995|Ingufu zisubira
+996|Amazi n'amazi mabi
+997|Gutunganya no gucunga imyanda
+998|Umujyanama mu bidukikije
+999|Umutekinisiye wa laboratwari
+1000|Umugenzuzi w'ubuziranenge
+1001|Ushinzwe ubuzima n'umutekano ku kazi
+1002|Ibikoresho n'ubucuruzi
+1003|Umukozi w'ububiko
+1004|Utwara imizigo hagati y'ibihugu
+1005|Umucuruzi w'ibyinshi
+1006|Upfunyika
+1007|Utegura ibyoherezwa
+1008|Serivisi za posita
+1009|Serivisi z'amato n'ibyambu
+1010|Serivisi z'indege
+1011|Serivisi za gari ya moshi
+1012|Utwara imashini zihagarika imitwaro
+1013|Serivisi rusange n'abaturage
+1014|Umukozi wa leta
+1015|Umukozi ushinzwe imibereho myiza
+1016|Umukozi urinda umutekano
+1017|Umuzimya umuriro n'umutabazi
+1018|Umupolisi
+1019|Umusirikare
+1020|Umupadiri cyangwa umuyobozi w'idini
+1021|Umukozi w'umuryango utari uwa leta
+1022|Serivisi zo gushyingura
+1023|Utegura abaturage
+1024|Amatungo n'inyamaswa zo mu rugo
+1025|Utoza imbwa
+1026|Usukura amatungo
+1027|Urinda amatungo n'ugenda n'imbwa
+1028|Uworora amatungo
+1029|Ishuri ry'amafarasi n'ikiraro
+1030|Uteragura inkweto z'amafarasi
+1031|Ubumenyi n'ubushakashatsi
+1032|Umushakashatsi
+1033|Umuhanga mu binyabuzima
+1034|Umuhanga mu bukimiya
+1035|Umuhanga mu bugenge
+1036|Umuhanga mu mibare n'ibarurishamibare
+1037|Umuhanga mu bumenyi bw'ubutaka
+1038|Umuhanga mu bukungu
+1039|Umuhanga mu mateka n'ubucukumbuzi
+1040|Umuhanga mu bumenyi bw'ikirere
+1041|Umunyeshuri
+1042|Umupenisiyoneri
+1043|Umukozi wo mu rugo
+1044|Ushaka akazi
+1045|Umukozi usanzwe
+1046|Umukozi w'igihe gito
+1047|Ukora ku giti cye
+1048|Undi mwuga
+1049|Erekana paji y'ubucuruzi bwanjye muri Google n'izindi moteri zishakisha
+1050|Erekana umwirondoro wanjye muri Google n'izindi moteri zishakisha
+1051|Erekana amatangazo yanjye muri Google n'izindi moteri zishakisha
+1052|Ni wowe wihitiramo. Zimya kimwe muri byo igihe icyo ari cyo cyose; moteri zishakisha zikuraho paji ubutaha zizayisura.
+1053|Birimo koherezwa…
+1054|Birimo gushyirwaho
+1055|Ifoto iruta MB 20. Hitamo nto.
+1056|Ntiyoherejwe. Genzura umurongo wawe ongere ugerageze.
+1057|icyo iki kigo ari cyo
+1058|Icyo kimaze
+1059|Ukiyobora
+1060|Icyo ushobora gukora hano
+1061|Amafaranga
+1062|Urugo rw'igihugu cyawe: amasoko yacyo, ibigo n'abaturage.
+1063|Abaturage. Batora guverineri buri kwezi; nta wufite igihugu.
+1064|Reba amasoko atanu, fungura ibigo, menyana n'ubucuruzi n'amatsinda, soma ikinyamakuru.
+1065|Umusoro muto kuri buri igurisha ujya mu kigega cy'igihugu. Abaturage bahitamo uko ukoreshwa.
+1066|Aho igihugu kiyoborwa: amatora, imisoro n'igazeti ya leta.
+1067|Guverineri, atorwa ukwezi kumwe n'abaturage, buri wese afite ijwi rimwe.
+1068|Tora, iyamamaze, tanga undi muturage, kandi usome buri cyemezo mu igazeti.
+1069|Guverineri agena umusoro ku igurisha (serivisi 1 kugeza kuri 5%, ibicuruzwa 0.5 kugeza kuri 2%) n'umusoro w'ibivuye hanze (0 kugeza kuri 5%). Amafaranga ajya mu kigega, ntajya kuri guverineri.
+1070|Amafaranga ya rubanda y'igihugu: buri gice cyakusanyijwe na buri gice cyakoreshejwe, ku mugaragaro.
+1071|Guverineri atanga buri bwishyu; abaturage bakabwemera cyangwa bakabwanga batora.
+1072|Reba aho amafaranga yaturutse, tora ku bisabwa gukoreshwa, kandi ugenzure buri bwishyu.
+1073|Intego eshanu zonyine zemewe: inkunga ku bashya, guteza imbere abagurisha bo mu gace, amahugurwa, ibihembo by'amarushanwa n'imirimo rusange. Guverineri ntashobora kuhembwa.
+1074|Aho kutumvikana hagati y'umuguzi n'umugurisha gukemurirwa.
+1075|Abaturage batatu batoranywa ku buryo bw'amahirwe kuri buri kibazo. Si ukuriye sisitemu, si guverineri.
+1076|Iyo uhamagawe, soma impande zombi utore. Niba uri mu mpaka, tanga ibisobanuro byawe kuri komande.
+1077|Amafaranga yo mu mpaka akomeza kuba mu ngwate kugeza inteko ifashe icyemezo ku uwo ahabwa. Abagize inteko ntibarahembwa.
+1078|Umupaka hagati y'ibihugu: icyo buri gihugu gisaba ku bicuruzwa bigurwa hanze.
+1079|Guverineri wa buri gihugu agena umusoro w'ibivuye hanze, hagati ya 0 na 5%.
+1080|Gereranya imisoro urebe icyo buri gihugu kigurisha n'icyo kigura ku bindi.
+1081|Umusoro wishyurwa n'umuguzi hejuru y'igiciro ukajya mu kigega cy'igihugu cy'umuguzi. Serivisi zirenga imipaka ku buntu.
+1082|Ikibaho cy'amatangazo cy'igihugu: amatangazo, imirimo itangwa, ibishakishwa n'ibirori.
+1083|Umuturage wese ashobora gutangaza, agera ku matangazo atatu ku munsi. Igazeti iri iruhande rwayo ni inyandiko ya leta.
+1084|Tangaza itangazo, usubize irindi ukoresheje ubutumwa, kandi ukurikire ibyo leta yemeje.
+1085|Gutangaza ni ubuntu.
+1086|Imibare rusange y'ubukungu bwose, ingana kuri bose.
+1087|Nta wuyihindura: ibarwa mu gitabo cy'imari no muri komande.
+1088|Reba ibikorwa n'ibicuruzwa bingana iki, aho biri, n'uko ibihugu bigereranywa.
+1089|Buri mubare werekanwe ni USDC y'ikizamini mu gihe cy'igerageza.
+1090|Umujyi wawe, agace cyangwa umudugudu: abantu bawo, ubucuruzi n'amatangazo.
+1091|Umuyobozi w'umujyi atorwa buri kwezi, iyo abaturage batatu batuye hano.
+1092|Shaka ubucuruzi bwo mu gace n'abaturanyi, iyamamarize kuba umuyobozi w'umujyi, tora.
+1093|Umujyi nta ngengo y'imari yawo bwite ufite ubu; amafaranga ya rubanda abitswe mu kigega cy'igihugu.
+1094|Gihamya ko amafaranga ahura.
+1095|Igitabo cy'imari ubwacyo: buri bwishyu cyandikwa kabiri, kandi igiteranyo kigomba guhura.
+1096|Genzura ko amafaranga yatanzwe angana n'ayabitswe, urebe impinduka ya komisiyo yatangajwe.
+1097|Komisiyo ya platifomu (1.5 kugeza kuri 5% ukurikije isoko) yishyura seriveri, iterambere n'ubufasha; 49% by'inyungu asangirwa abaturage mu gahimbazamusyi k'uruhare.
+1098|Buri gihugu gikoresha ikigega cyacyo gusa binyuze mu matora ya rubanda: guverineri atanga ubwishyu abaturage bakabwemera cyangwa bakabwanga.
+1099|Amafaranga ya rubanda y'igihugu: aho yaturutse, n'ibyakoreshejwe abaturage batoraho.
+1100|Bitegereje itora
+1101|Amafaranga yinjiye ukurikije inkomoko
+1102|Umusoro kuri
+1103|Yose hamwe yakusanyijwe
+1104|Yishyuwe
+1105|Ibisabwa gukoreshwa
+1106|Igisabwa kiremerwa iyo «yego» ziruta «oya» kandi abatora ari nibura batatu. Hanyuma ubwishyu bukorwa mu buryo bwikora.
+1107|kuri
+1108|Itora rirangira ku wa
+1109|Yego
+1110|Oya
+1111|Kuramo igisabwa
+1112|Nta bisabwa biraboneka.
+1113|Tanga ubwishyu
+1114|Intego
+1115|Amafaranga (USDC)
+1116|Uwakira (nomero y'umuturage)
+1117|Kuki ubu bwishyu?
+1118|Ubwishyu bumwe bugomba kuba bugera kuri 30% by'ikigega.
+1119|Guverineri ntashobora kuba uwakira.
+1120|Ibisabwa byafashweho icyemezo
+1121|Nta bwishyu burakorwa.
+1122|Ibikorwa bya vuba
+1123|Nta kintu kiragenda.
+1124|Inkunga ku bashya
+1125|Guteza imbere abagurisha bo mu gace
+1126|Amahugurwa
+1127|Ibihembo by'amarushanwa
+1128|Imirimo rusange
+1129|byanzwe
+1130|byarengeje igihe
+1131|byakuweho
+1132|Guverineri wenyine ni we ushobora gutanga ubwishyu.
+1133|Hitamo intego.
+1134|Uwakira agomba kuba umuturage w'iki gihugu.
+1135|Sobanura ubwishyu mu nteruro imwe cyangwa ebyiri.
+1136|Andika amafaranga ikigega gishobora kwishyura.
+1137|Ibisabwa bigera kuri bitatu bishobora gufungurwa icyarimwe.
+1138|Iki gisabwa cyarafunzwe.
+1139|Uwakira ntashobora gutora kuri ubu bwishyu.
+1140|Igisabwa cyatangajwe. Abaturage bashobora gutora mu minsi itatu.
+1141|Igisabwa cyakuweho.
+1142|Aderesi ya paji yanjye igaragara kuri bose
+1143|Aderesi ya paji y'ubucuruzi bwanjye
+1144|Inyuguti, imibare n'utuzingo. Uyu ni umurongo usangiza.
+1145|Umurongo wo gusangiza
+1146|Ongeraho igicuruzwa cyangwa serivisi
+1147|Koresha inyuguti, imibare cyangwa utuzingo biri hagati ya 3 na 30 kuri aderesi yawe.
+1148|Iyi aderesi yafashwe. Hitamo indi.
+1149|Koresha inyuguti, imibare cyangwa utuzingo biri hagati ya 3 na 40 kuri aderesi y'ubucuruzi bwawe.
+1150|Amerika yo Hagati na Karayibe
+1151|Ndahari ku kazi
+1152|Akazi ki, ryari kandi he
+1153|Gushyira amakaro no gusiga amarangi, ku mpera z'icyumweru, mu birometero 30 uvuye i Cluj
+1154|Nta paji y'ubucuruzi ukeneye. Abaturage bashaka abakozi bakubona muri Ubucuruzi, Abanyamwuga, Barahari ku kazi.
+1155|Erekana CV yanjye ku paji yanjye igaragara kuri bose
+1156|Erekana umwirondoro wanjye na CV yanjye muri Google n'izindi moteri zishakisha
+1157|CV yanjye
+1158|Uburambe mu kazi, amashuri n'indimi. Byongereho ubwawe cyangwa ubisome muri dosiye ya CV yawe mu Makuru ya pasiporo.
+1159|Uburambe mu kazi
+1160|Amashuri
+1161|Indimi
+1162|Ongeraho uburambe mu kazi
+1163|Ongeraho amashuri
+1164|Ongeraho ururimi
+1165|Urwego
+1166|kavukire, ruhagije, B2
+1167|Izina ry'akazi
+1168|Isomo cyangwa impamyabumenyi
+1169|Umukoresha
+1170|Ishuri cyangwa kaminuza
+1171|Umujyi n'igihugu
+1172|Guhera mu mwaka
+1173|Kugeza mu mwaka
+1174|ubusa = kugeza ubu
+1175|Ibyo wakoze
+1176|Ibyo wize
+1177|Ongeraho kuri CV yanjye
+1178|ubu
+1179|Ndahari ku kazi
+1180|Wowe wenyine ni wowe ubona CV yawe hano. Yifungure mu Makuru yanjye kugira ngo yereke bose.
+1181|Ntitwabonye imirongo y'akazi cyangwa amashuri ifite amatariki muri iyi dosiye. Ushobora kuyongeraho ubwawe muri CV yanjye.
+1182|Andika nibura umutwe.
+1183|CV yawe isanzwe ifite imirongo 60. Banza ukureho umwe.
+1184|Byongewe kuri CV yawe.
+1185|Umurongo wa CV wabitswe.
+1186|Byakuwe kuri CV yawe.
+1187|Mu kigega
+1188|Buri komande irangiye yishyura umusoro muto ku gihugu, kandi abaguzi bo hanze bishyura umusoro w'ibivuye hanze. Ayo mafaranga ategerezwa hano kugeza abaturage bahisemo uko akoreshwa.
+1189|Aho yaturutse
+1190|Yishyuwe ku cyemezo cy'abaturage
+1191|Uko amafaranga akoreshwa
+1192|Nta muntu ukoresha ikigega wenyine. Buri cyiciro kinyura mu ntambwe eshanu, buri imwe ifite igihe ntarengwa, kandi buri ntambwe ni iya rubanda.
+1193|Ubu, kugeza
+1194|Icyiciro
+1195|Soma ibisabwa biri hepfo ushyigikire ibyo ushaka. Iminsi yo gutanga ibisabwa irangiye, bitanu bifite ubuhamya bwinshi bikomeza.
+1196|Ingengo y'imari y'iki cyiciro
+1197|igice cy'ikigega
+1198|Guverineri n'inama bafata icyemezo ku gice cy'ingengo y'imari ya buri kimwe mu bitanu. Amafaranga ajya mu itora ry'abaturage iyo guverineri n'abenshi mu nama basinye. Nibadafata icyemezo mu gihe, amafaranga agenwa ku rugero rw'ubuhamya buri gisabwa cyabonye.
+1199|Byashyizweho kugeza ubu
+1200|byasabwe
+1201|Bika usinyire amafaranga
+1202|Sinya ugabanya
+1203|Byasinywe na
+1204|/
+1205|Uku ni ko guverineri n'inama basaba gusaranganya amafaranga. Tora yego kugira ngo yishyurwe, oya kugira ngo amafaranga agume mu kigega. Nibura 51% by'amajwi apimye ni yo yemeza; nibura abaturage batanu bagomba gutora.
+1206|Guverineri ntiyafashe icyemezo mu gihe, bityo amafaranga yagenwe ku rugero rw'ubuhamya.
+1207|Yose hamwe
+1208|abatora
+1209|Yego, yishyurwe
+1210|Oya, amafaranga agume
+1211|Ushobora kuyihindura kugeza itora rirangiye.
+1212|Ijwi ryawe rifite agaciro
+1213|Ryiyongera n'umwanya wawe, kugeza ku nshuro eshatu.
+1214|Ibisabwa
+1215|Bitanu byanyuma
+1216|Amafaranga ajya kuri
+1217|ubuhamya
+1218|Kuramo
+1219|Byashyigikiwe
+1220|Nta gisabwa kiraboneka muri iki cyiciro. Umuturage wese ufite urwego rw'Utuye ashobora gutanga icya mbere.
+1221|Tanga icyifuzo cy'uko amafaranga akoreshwa
+1222|Amafaranga ni ay'iki?
+1223|Amafaranga azishyura iki, kandi abaturage bazabona iki?
+1224|Ni nde uzakira amafaranga?
+1225|Ubucuruzi bw'iki gihugu
+1226|Umuturage
+1227|Amafaranga asabwa (USDC)
+1228|Agera ku ngengo y'imari y'icyiciro
+1229|Igisabwa kimwe kuri buri muturage kuri buri cyiciro. Guverineri n'inama ntibashobora kwakira amafaranga.
+1230|Tangaza igisabwa
+1231|Kugira ngo utange igisabwa, ukeneye urwego rw'Utuye (amanota 20 y'umwanya) n'iminsi 14 uri umuturage. Kugeza icyo gihe ushobora gushyigikira ibisabwa.
+1232|Guverineri n'inama
+1233|Guverineri watowe ashyiraho abajyanama bagera kuri bane. Hamwe bashyiraho amafaranga mu ntambwe ya 3; nta n'umwe muri bo ushobora kwakira amafaranga ava mu cyiciro cyangwa kuyatoraho.
+1234|reba umwirondoro
+1235|Nta guverineri uraboneka: amafaranga agenwa ku rugero rw'ubuhamya.
+1236|umujyanama
+1237|Nta bajyanama bashyizweho.
+1238|Shyiraho umujyanama
+1239|Kurwanya konti z'ibinyoma
+1240|Buri jwi rirabarwa hakurikijwe umwanya w'umuturage, kuva ku nshuro 1 kugeza kuri 3. Konti nshya idafite komande irangiye, itora cyangwa kuba mu nteko ibarwa 0.
+1241|Konti zibarwa guhera ku munsi wazo wa 14.
+1242|Konti nyinshi zanditswe zivuye ku murongo umwe w'urusobe zibarwa rimwe hamwe.
+1243|Uwakwakira amafaranga ntashobora kuyashyigikira cyangwa kuyatoraho, kimwe na konti zo ku rusobe rwe.
+1244|Guverineri n'inama ntibashobora kwakira amafaranga y'ibyiciro bafatiraho icyemezo.
+1245|Buri bwishyu ni inyandiko ya rubanda mu gitabo cy'imari, hamwe n'izina ry'uwabwakiriye.
+1246|Icyo buri ntego ivuga
+1247|Aho amafaranga yagiye
+1248|Ibyiciro byashize
+1249|Ibikorwa bya vuba bya konti y'ikigega
+1250|Itanura rishya ry'ububiko bw'imigati bw'umudugudu
+1251|Nomero y'umuturage cyangwa aderesi ya rubanda, urugero EA00000012
+1252|Nomero y'umuturage cyangwa aderesi ya rubanda
+1253|Inkunga ku bucuruzi
+1254|Amafaranga yo gutangiza cyangwa gukuza ubucuruzi bw'umuturage: ibikoresho, ibicuruzwa, aho akorera, urubuga.
+1255|Ubufasha ku bashya
+1256|Ubufasha bwa mbere ku baturage bakigera: ibikoresho byabo bya mbere cyangwa itangazo ryabo rya mbere.
+1257|Akazi gakorerwa bose mu mujyi cyangwa mu mudugudu, kishyurwa umuturage ugakora: isuku, gusana, gutera.
+1258|Amahugurwa n'amasomo
+1259|Isomo, ikiganiro cyangwa icyemezo ku baturage bashaka kwiga umwuga.
+1260|Kwamamaza bizanira abaguzi abagurisha b'igihugu.
+1261|Amarushanwa n'ibihembo
+1262|Irushanwa rifite ibihembo: iduka ryiza, ifoto nziza, isuzuma ryiza ry'ukwezi.
+1263|Abaturage n'umuco
+1264|Ibirori, amatsinda, ibinyamakuru byo mu gace n'ibindi bihuza abaturage.
+1265|Umuturage wese atanga uko amafaranga yakoreshwa n'uyahabwa. Abaturage bashyigikira ibisabwa bakunze.
+1266|Bitanu byanyuma
+1267|Ibisabwa bitanu bifite ubuhamya bwinshi birakomeza.
+1268|Amafaranga
+1269|Guverineri n'inama bagena ayo buri kimwe mu bitanu gihabwa.
+1270|Itora ry'abaturage
+1271|Buri muturage atora ku igabana. Nibura 51% by'amajwi apimye ni yo yemeza.
+1272|Ubwishyu
+1273|Amafaranga ava mu kigega akajya kuri buri muntu wavuzwe, mu gitabo cy'imari cya rubanda.
+1274|Guverineri wenyine ni we ushyiraho inama.
+1275|Guverineri asanzwe ayobora inama.
+1276|Inama ifite abajyanama bane ntarengwa.
+1277|Umujyanama agomba kuba umuturage w'iki gihugu ufite umwanya.
+1278|Umujyanama ntashobora kwandikishwa ku rusobe rwa guverineri.
+1279|Guverineri cyangwa umujyanama wenyine ni we ubishobora.
+1280|Ibisabwa byafunzwe kuri iki cyiciro. Icyiciro gikurikira gifungurwa nyuma y'itora.
+1281|Kugira ngo utange igisabwa, ukeneye urwego rw'Utuye (amanota 20 y'umwanya) n'iminsi 14 uri umuturage.
+1282|Hitamo icyo amafaranga agenewe.
+1283|Tanga umutwe w'igisabwa maze usobanure mu nteruro nke icyo amafaranga azishyura n'icyo abaturage bazabona.
+1284|Usanzwe ufite igisabwa muri iki cyiciro.
+1285|Iyo paji y'ubucuruzi ntibaho.
+1286|Amafaranga agomba kujya ku muturage cyangwa ubucuruzi bw'iki gihugu.
+1287|Guverineri n'inama ntibashobora kwakira amafaranga y'icyiciro bafatiraho icyemezo.
+1288|Gushyigikira byafunzwe kuri iki gisabwa.
+1289|Ntushobora gushyigikira igisabwa kikwishyura wowe cyangwa urusobe rwawe.
+1290|Uwagitanze wenyine ni we ushobora kugikuramo, kandi gusa mu gihe ibisabwa bifunguye.
+1291|Amafaranga agenwa gusa mu ntambwe ya 3 y'icyiciro.
+1292|Guverineri wenyine ni we ugena amafaranga.
+1293|Tanga amafaranga ku gisabwa kimwe nibura.
+1294|Nta igabana rigomba gusinywa kugeza ubu.
+1295|Abagize inama gusa ni bo basinya igabana.
+1296|Nta igabana ryo gutoraho ubu.
+1297|Guverineri n'inama bagena amafaranga; itora ni iry'abandi baturage.
+1298|Wakwakira amafaranga muri iri gabana, bityo ntutorera kuri ryo.
+1299|Abaturage b'iki gihugu gusa ni bo bagira uruhare.
+1300|Iyi konti ntigira uruhare.
+1301|Ijwi ryawe ribarwa guhera ku munsi wawe wa 14 uri umuturage.
+1302|Ijwi ryawe ribarwa umaze kugira umwanya: komande irangiye, itora cyangwa kuba mu nteko.
+1303|Igisabwa cyatangajwe. Abaturage bashobora kugishyigikira kugeza iminsi y'ibisabwa irangiye.
+1304|Ubushyigikire bwakuweho.
+1305|Amafaranga yabitswe kandi yasinywe. Ajya mu itora ry'abaturage iyo abenshi mu nama basinye.
+1306|Wasinye igabana.
+1307|Ijwi ryawe ryanditswe. Ushobora kurihindura kugeza itora rirangiye.
+1308|Umujyanama yashyizweho.
+1309|Yakuwe mu nama.
+1310|Abaturage. Umuntu wese atanga icyo amafaranga akoreshwa, bitanu bishyigikiwe cyane birakomeza, guverineri n'inama ye bagena amafaranga, kandi abaturage bose batora ku igabana.
+1311|Tanga icyo amafaranga akoreshwa (inkunga ku bucuruzi, imirimo rusange, amahugurwa n'ibindi), shyigikira ibisabwa, tora ku igabana, kandi ugenzure buri bwishyu.
+1312|Intego karindwi, kuva ku nkunga ku bucuruzi kugeza ku baturage n'umuco. Guverineri n'inama ntibashobora kwakira amafaranga, kandi amajwi apimwa n'umwanya, bityo konti z'ibinyoma ntizigira icyo zimara.
+1313|Amafaranga ya rubanda y'igihugu: aho yaturutse, uko abaturage bahitamo kuyakoresha, n'aho yagiye.
+1314|Ibigusaba uyu munsi, amafaranga yawe n'igihugu cyawe.
+1315|Muraho
+1316|Bigusaba
+1317|kugeza
+1318|Amafaranga yawe
+1319|Ibyo utanga
+1320|Komande zifunguye
+1321|Nta kintu kigutegereje. Tanga ikintu, cyangwa urebe ibyo abaturanyi bawe bagurisha.
+1322|Komande zo gutanga
+1323|Ibyo kwemeza byatanzwe
+1324|Ibibazo bitegereje icyemezo cyawe
+1325|Ubutumwa butarasomwa
+1326|Tora ku igabana ry'ikigega
+1327|Shyigikira igisabwa cy'ikigega
+1328|Nta mafoto ariho. Amatangazo afite amafoto agurishwa neza.
+1329|Umugurisha ntiyashyizeho amafoto.
+1330|Uko kugurisha bikora
+1331|Uratangaza
+1332|Itangazo ryawe rigaragara ku isoko wahisemo, mu gihugu cyawe no kuri paji y'ubucuruzi bwawe.
+1333|Umuguzi yishyura mu ngwate
+1334|Amafaranga abikwa neza kugeza akazi cyangwa ibicuruzwa bitanzwe. Nta wushobora kuyakoresha hagati aho.
+1335|Uratanga
+1336|Menyesha ko komande yatanzwe. Ku mirimo minini, gabanya igiciro mu byiciro; buri cyiciro cyishyurwa iyo kirangiye.
+1337|Urishyurwa
+1338|Iyo umuguzi yemeje, cyangwa mu buryo bwikora nyuma y'iminsi 7 nta kirego.
+1339|Amafaranga y'isoko
+1340|Igihugu cyawe kandi gifata umusoro muto kuri buri igurisha rirangiye, ushyirwaho na guverineri watowe. Ujya mu kigega.
+1341|Ahabanza
+1342|Econarca iri mu gusanwa igihe gito. Ushobora gutembera; impinduka zarahagaritswe.
+1343|Umujyi
+1344|Ikibuga
+1345|Isura ya kera
+1346|Birimo koherezwa.
+1347|Umujyi wa
+1348|Kanda inyubako kugira ngo winjire.
+1349|Ku kibuga cy'umujyi
+1350|Ahantu mu mujyi
+1351|Hitamo igihugu cyawe
+1352|Shaka igihugu
+1353|Ikarita y'isi. Kurura kugira ngo wimure, kanda cyangwa uzingure kugira ngo wongere ingano, kanda igihugu.
+1354|Ikarita iri gufunguka
+1355|Zamura
+1356|Manura
+1357|Isi yose
+1358|Ibihugu byose nk'urutonde
+1359|Ni iki gishya mu kazi kawe cyangwa mu mujyi wawe?
+1360|Ifoto
+1361|Tangaza nka
+1362|kugira ngo utangaze, ukunde kandi utange ibitekerezo.
+1363|ibitekerezo
+1364|Ikibuga kirituje. Ba uwa mbere utangaza.
+1365|Inyandiko za kera
+1366|Hirya no hino mu mujyi
+1367|Iyamamaze no ku kibuga cy'umujyi
+1368|Amagambo make ku kibuga (si ngombwa)
+1369|Ibiro by'umujyi
+1370|Tora guverineri, reba inama ikora n'imisoro ishyiraho.
+1371|Amafaranga y'igihugu: ayinjiye n'icyo abaturage bahisemo kuyakoresha.
+1372|Urukiko
+1373|Abaturage batatu batoranijwe ku buryo bw'amahirwe bakemura impaka hagati y'umuguzi n'umugurisha.
+1374|Amazu atanu y'ubucuruzi: akazi ko kuri interineti, akazi aho uri, amaduka, ibyakoreshejwe, ibiribwa byo mu gace.
+1375|Inzu y'abanyamwuga
+1376|Buri bucuruzi na buri munyamwuga w'igihugu, ukurikije umwuga n'umujyi.
+1377|Ikibuga cy'umujyi
+1378|Ibyo abaturage n'ubucuruzi batangaza uyu munsi. Vuga ikintu, ukunde, utange igitekerezo.
+1379|Komande zawe: tanga, emeza, fungura icyiciro, tangiza impaka.
+1380|Banki
+1381|Ikotomoni yawe: amafaranga asigaye, buri bwishyu, amafaranga y'ikizamini y'ubuntu mu igerageza.
+1382|Amatangazo, imirimo n'ibirori, iruhande rw'igazeti ya leta.
+1383|Amazu y'amatsinda
+1384|Amatsinda ahuzwa n'umwuga, icyo ukunda cyangwa aho utuye.
+1385|Icyambu
+1386|Ubucuruzi n'ibindi bihugu n'umusoro buri kimwe gisaba.
+1387|Aho ibarurishamibare ribarirwa
+1388|Imibare y'ubukungu bwose, ibarwa mu gitabo cy'imari.
+1389|Iyi konti ntishobora gutangaza.
+1390|Umwanya urimo ubusa
+1391|Guverineri ashyiraho abajyanama bagera kuri bane mu baturage bafite izina ryiza. Hamwe bagena ayo buri gice cy'ingengo y'imari gihabwa; hanyuma abaturage bagatora.
+1392|Amatora y'inama
+1393|Imyanya ine. Buri muturage afite ijwi rimwe ry'inama; bane babonye amajwi menshi baratorwa.
+1394|Iyamamarize inama
+1395|Uzavugira nde mu nama?
+1396|Ushobora kwiyamamariza umwanya umwe muri buri matora. Kwiyamamariza inama bigukura ku rutonde rwa guverineri.
+1397|Umunyamuryango w'inama
+1398|Abaturage batora abagize inama bane, buri wese afite ijwi rimwe, bityo inama ikavugira abarenze abenshi. Hamwe na guverineri bagena ayo buri gice cy'ingengo y'imari gihabwa; hanyuma abaturage bagatora.
+1399|Abaturage batora guverineri n'abagize inama bane buri kwezi. Hamwe bagena amafaranga mu ntambwe ya 3; nta n'umwe muri bo ushobora kwakira amafaranga y'icyiciro cyangwa kuyatoraho.
+1400|Weguka
+1401|Nta nama iratorwa. Amatora akurikira azuzuza imyanya.
+1402|Uriyamamaza ku nama.
+1403|Weguye ku nama.
+1404|Abagize inama batorwa n'abaturage. Umunyamuryango wenyine ni we ushobora kwegura.
+1405|Ikindi gihugu
+1406|Urimo gutangaza ku kibuga cy'ikindi gihugu. Ushobora kubikora gatatu ku munsi.
+1407|Ba umunyamuco kandi ugume ku ngingo. Amagambo mabi, inyandiko zisubiramo n'imirongo myinshi bihagarikwa mu buryo bwikora.
+1408|byahinduwe
+1409|Amahitamo
+1410|Ibyiyumvo
+1411|Sangiza
+1412|Umurongo wakoporowe.
+1413|Uri hano
+1414|Ifoto ibanza
+1415|Ifoto ikurikira
+1416|Ecran yose
+1417|ukwezi
+1418|Igerageza: ibiciro ni mu USDC y'ikizamini. Nta mafaranga nyayo ahererekanywa hano; nimubonana imbonankubone mushobora no kwemeranya kwishyura mu mafaranga yo mu gihugu.
+1419|ikigo:
+1420|ibisobanuro
+1421|Sangiza mu rimwe mu matsinda yawe
+1422|Itsinda
+1423|Amagambo make (si ngombwa)
+1424|Sangiza mu itsinda
+1425|Ibindi biturutse kuri uyu mugurisha
+1426|Koporora umurongo
+1427|Aho akazi gakorerwa cyangwa aho ikintu gishobora kurebwa. Abaguzi bashakisha ukurikije umujyi.
+1428|Andika ibyo ukeneye byose. Umurongo ubusa utangiza igika gishya; umurongo utangiranye - uba ikintu cyo ku rutonde.
+1429|Amafoto (agera kuri 12)
+1430|Amagambo amwe ntiyemewe. Verisiyo ituje iri mu gasanduku: yisuzume utangaze wongere.
+1431|Imirongo myinshi mu nyandiko imwe. Shyiramo itarenze itatu.
+1432|Nyamuneka ntukandike byose mu nyuguti nkuru.
+1433|Nyamuneka ntusubiremo inyuguti cyangwa ijambo kenshi.
+1434|Warangije gutangaza iyi nyandiko. Yihindure cyangwa utangaze indi nshya.
+1435|Ushobora gutangaza ku kibuga cy'ikindi gihugu gatatu ku munsi.
+1436|Uwanditse wenyine ni we ushobora guhindura iyi nyandiko.
+1437|Warangije kwandika iki gitekerezo hano.
+1438|Ibitekerezo byinshi mu gihe gito. Tegereza gato wongere ugerageze.
+1439|Uwanditse wenyine ni we ushobora guhindura iki gitekerezo.
+1440|Warangije gutangaza iyi nyandiko muri iri tsinda.
+1441|Iri tangazo ryasangijwe muri iri tsinda mu minsi irindwi ishize.
+1442|Andika amafaranga yemewe
+1443|Amafaranga agomba kuba hagati ya 0.01 na 1,000,000
+1444|Andika imeyili yemewe
+1445|Andika izina rigaragara
+1446|Iyi komande nta mpaka irimo.
+1447|Aho bafatira USDC y'ikizamini hafunzwe ubu.
+1448|USDC y'ikizamini yamaze gufatwa kuri iyi konti
+1449|Konti y'ubuyobozi ntishobora gusibwa ikoreshejwe urubuga.
+1450|Itangazo ntiribonetse
+1451|Ntushobora kugura itangazo ryawe
+1452|Iyi komande ntishobora kumenyeshwa ko yatanzwe
+1453|Iyi komande ntishobora kwemezwa
+1454|Iyi komande ntishobora gusubizwa amafaranga
+1455|Komande itaratangwa gusa ni yo ishobora guhagarikwa.
+1456|Vuga icyagenze nabi, mu nteruro imwe cyangwa ebyiri.
+1457|Iyi komande ntishobora kuba mu mpaka.
+1458|Hitamo isoko
+1459|Andika umutwe
+1460|Andika umujyi, agace cyangwa umudugudu aho ibi bitangirwa.
+1461|Amagambo amwe mu mutwe cyangwa mu bisobanuro ntiyemewe. Nyamuneka uyandike ukundi.
+1462|Iri tangazo ntiriboneka ukundi.
+1463|Andika nomero y'umuturage utanga.
+1464|Igikorwa kitazwi.
+1465|Banza uhitemo dosiye ya CV yawe.
+1466|Nta kintu gikoreshwa cyabonetse muri iyi CV. Uzuza ubwawe, cyangwa ugerageze PDF ifite inyandiko nyayo.
+1467|Ijambobanga si ryo. Nta kintu cyahindutse.
+1468|Andika impamvu y'iri hinduka. Nta kintu cyahindutse.
+1469|Ibi ntibisa n'inyandiko yo kwemeza ya Google.
+1470|Amazu n'inzu zo guturamo
+1471|Imodoka n'ibinyabiziga
+1472|Inzu zo guturamo, amazu, ubutaka n'ibiro, bigurishwa cyangwa bikodeshwa, biturutse kuri ba nyirabyo n'ibigo.
+1473|Imodoka, pikipiki, vani n'ibyuma, biturutse kuri ba nyirabyo n'abacuruzi.
+1474|Porogaramu n'apulikasiyo
+1475|Impushya za porogaramu
+1476|Inzu zo guturamo
+1477|Amazu
+1478|Ubutaka
+1479|Ibiro n'amaduka
+1480|Ibyumba
+1481|Amazu y'ikiruhuko
+1482|Imodoka
+1483|Pikipiki
+1484|Vani na kamyo
+1485|Imashini z'ubuhinzi
+1486|Ibyuma n'ibindi bikoresho
+1487|Amato
+1488|Igurishwa cyangwa ikodeshwa
+1489|Ubuso (m²)
+1490|Igorofa
+1491|Umwaka yubatswemo
+1492|Ubushyuhe
+1493|Uruganda
+1494|Moderi
+1495|Ibirometero
+1496|Lisansi
+1497|Garaboxi
+1498|Igurishwa
+1499|Ikodeshwa, ku kwezi
+1500|Lisansi
+1501|Mazutu
+1502|Ivangavanga
+1503|Amashanyarazi
+1504|LPG
+1505|Intoki
+1506|Yikoresha
+1507|Gukunda
+1508|Gukunda cyane
+1509|Gusetsa
+1510|Gutangaza
+1511|Agahinda
+1512|Warakoze
+1513|Ikigo gikemura impaka
+1514|Aho ikibazo kigeze
+1515|Abakozi
+1516|Intambwe ikurikira ku wa
+1517|Umugurisha nadasubiza icyo gihe, amafaranga asubira ku muguzi mu buryo bwikora.
+1518|Nta wujuririye icyo gihe, icyemezo gitangira gukurikizwa.
+1519|Abasuzumyi nibatarangiza icyo gihe, abakozi ba Econarca bafata icyemezo.
+1520|Tangiza ikibazo
+1521|Banza wandikire umugurisha: ibibazo byinshi birangirira aho. Tangiza ikibazo igihe kuganira kutafashije. Amafaranga akomeza kuba mu ngwate kugeza ikibazo gikemutse.
+1522|Ni ikihe kibazo?
+1523|Ibyo mwemeranyije
+1524|Itangazo, igiciro, itariki, ibyarimo.
+1525|Ibyasabwe cyangwa byahinduwe nyuma
+1526|Icyagenze nabi
+1527|Ibimenyetso: amafoto y'ibicuruzwa cyangwa y'akazi, amashusho y'ubutumwa (agera kuri 8)
+1528|Tangiza ikibazo
+1529|Itangazo uko ryari rimeze
+1530|Ikibazo
+1531|Dosiye y'ikibazo
+1532|Abakozi ba Econarca
+1533|Ibimenyetso
+1534|Nta kintu kiri muri dosiye.
+1535|Igisubizo cyawe
+1536|Amafaranga yo gusubiza (ku gusubiza igice gusa)
+1537|Sobanura
+1538|Ibimenyetso (amafoto agera kuri 8)
+1539|Ohereza igisubizo cyanjye
+1540|Icyo umugurisha yatanze
+1541|Subiza igice cy'amafaranga
+1542|Kosora ikibazo bitarenze itariki
+1543|Saba icyemezo
+1544|Bishoboka nyuma y'uko umugurisha asubije, cyangwa nyuma y'iminsi itatu.
+1545|Ujuririre icyemezo
+1546|Ni ukubera amakuru mashya gusa. Abakozi ba Econarca bazasuzuma ikibazo cyose.
+1547|Ubujurire
+1548|Ongeraho ibimenyetso
+1549|Ongeraho muri dosiye y'ikibazo
+1550|Fata icyemezo ku bimenyetso no ku byo mwemeranyije. Amazina y'umuguzi n'umugurisha arahishwa.
+1551|Uko ibibazo bifatwaho icyemezo, n'amategeko agukingira
+1552|Ibibazo byafunzwe
+1553|Byakemuwe hagati y'impande zombi
+1554|Abasuzumyi babishoboye
+1555|Uko ikibazo gikemurwa
+1556|Banza muganire
+1557|Andikira urundi ruhande uri kuri komande. Ibibazo byinshi birangirira aho.
+1558|Tangiza ikibazo ufite ibimenyetso
+1559|Vuga ibyo mwemeranyije, ibyasabwe nyuma n'icyagenze nabi; ongeraho amafoto. Amafaranga akomeza kuba mu ngwate.
+1560|Umugurisha afite iminsi itatu
+1561|Gusubiza amafaranga, gusubiza igice, gukosora bitarenze itariki, cyangwa uruhande rwe rufite ibimenyetso. Kudasubiza bivuze gusubizwa amafaranga mu buryo bwikora.
+1562|Abasuzumyi babishoboye bafata icyemezo
+1563|Nimukomeza kutumvikana, abasuzumyi batatu bafite amateka maremare kandi atagira inenge bafata icyemezo: gusubiza amafaranga, kwishyura umugurisha, cyangwa kugabana. Si ku buryo bw'amahirwe.
+1564|Ujuririra abakozi
+1565|Mu minsi ibiri, ufite amakuru mashya. Komande z'agaciro kenshi buri gihe zijya ku bakozi ba Econarca.
+1566|Ibibazo byawe
+1567|Ba umusuzumyi
+1568|Abasuzumyi ni abaturage bafite amateka maremare kandi atagira inenge. Batoranywa kuri buri kibazo ukurikije uburambe ku isoko rimwe n'ukuntu bafite ibibazo bike vuba aha, ntibatoranywa ku buryo bw'amahirwe, kandi ntibatoranywa iyo bacuruzanyije n'uruhande urwo ari rwo rwose.
+1569|Umuturage nibura iminsi 90
+1570|Komande 10 zarangiye nibura
+1571|Nta kibazo watsinzwe mu mwaka ushize
+1572|Uri ku rutonde rw'abasuzumyi.
+1573|Va ku rutonde
+1574|Ubuyobozi bw'umusuzumyi
+1575|Fata icyemezo gusa ku byo mwemeranyije no ku bimenyetso biri muri dosiye.
+1576|Kubura gihamya yo gutanga bibarwa ku mugurisha; kubura ibimenyetso by'inenge bibarwa ku muguzi.
+1577|Hitamo kugabana igihe impande zombi zifite ukuri ku gice.
+1578|Ntuzigere uvugana n'impande. Menyesha ikibazo cy'inyungu zivuguruzanya kandi ntutore.
+1579|Nasomye ubuyobozi kandi nzabukurikiza.
+1580|Injira mu basuzumyi
+1581|Ntushobora gusuzuma ibibazo ubu: reba ibikibura.
+1582|Econarca ihuza abaguzi n'abagurisha. Amasezerano ya buri komande ari hagati y'umuguzi n'umugurisha; Econarca ntiyinjira muri yo kandi ntiryozwa ibicuruzwa cyangwa akazi. Icyo Econarca ikora ni ugufata amafaranga mu ngwate no gukora uburyo buboneye, bwanditse, bwo gufata icyemezo ku uwo ahabwa.
+1583|Intambwe n'ibihe ntarengwa byazo
+1584|Umuguzi atangiza ikibazo afite ibimenyetso. Itangazo uko ryari rimeze igihe komande yishyuwe rirabikwa muri dosiye.
+1585|Umugurisha afite iminsi 3 yo gusubiza. Atabikoze, umuguzi asubizwa amafaranga mu buryo bwikora.
+1586|Nta kumvikana, abasuzumyi batatu babishoboye bafata icyemezo mu minsi 3: gusubiza amafaranga, kwishyura umugurisha, cyangwa kugabana.
+1587|Icyemezo gitangira gukurikizwa nyuma y'iminsi 2 keretse uruhande rumwe rujuririye rufite amakuru mashya; icyo gihe abakozi ba Econarca bafata icyemezo.
+1588|Komande za USDC 500 cyangwa zirenga, n'ibibazo bidafite abasuzumyi babishoboye bahagije, bifatwaho icyemezo n'abakozi ba Econarca.
+1589|Ushobora gusuzuma
+1590|Umuturage nibura iminsi 90, ufite komande 10 zarangiye nibura kandi nta kibazo yatsinzwe mu mwaka ushize, wasomye ubuyobozi bw'umusuzumyi. Ntabwo ari uwacuruzanyije n'uruhande urwo ari rwo rwose cyangwa wanditswe ku rusobe rumwe. Abasuzumyi babona ikibazo nta mazina y'impande.
+1591|Amategeko akurikizwa
+1592|Amabwiriza y'Uburayi ku burenganzira bw'abaguzi 2011/83/EU: iyo uguze kure ku bucuruzi, ubusanzwe ufite iminsi 14 yo kwisubiraho.
+1593|Amabwiriza y'Uburayi ku igurishwa ry'ibicuruzwa (EU) 2019/771: ibicuruzwa bigurwa ku bucuruzi bigomba guhura n'amasezerano, bifite nibura garanti y'amategeko y'imyaka ibiri.
+1594|Itegeko ry'Uburayi kuri Serivisi za Digitale (EU) 2022/2065: amasoko agomba kumenya abagurisha b'ubucuruzi (Ingingo ya 30) kandi agatanga uburyo bwo kurega (Ingingo ya 20) no kugera ku gukemura impaka hanze y'inkiko byemewe ku byemezo bya platifomu (Ingingo ya 21).
+1595|Igurisha hagati y'abantu babiri bwite ubusanzwe ntiririmo mu mategeko y'abaguzi; amasezerano hagati yabo n'ibimenyetso ni byo bifata icyemezo.
+1596|Amategeko y'abaguzi y'igihugu na yo arakurikizwa: muri Romaniya, ikigo cy'abaguzi ANPC n'Igitabo cy'Amategeko Mbonezamubano; muri buri gihugu, ikigo cyacyo bwite cy'abaguzi n'inkiko.
+1597|Urubuga rw'Uburayi rwo gukemura impaka kuri interineti rwafunzwe ku wa 20 Nyakanga 2025. Ku mpaka z'umuguzi n'umugurisha w'ubucuruzi ushobora gukoresha ikigo cyemewe cyo gukemura impaka mu gihugu cyawe, cyangwa Ikigo cy'Uburayi cy'Abaguzi ku mugurisha wo mu kindi gihugu cy'Uburayi.
+1598|Icyemezo kuri Econarca ntikikubuza uburenganzira bwo kujya mu rukiko cyangwa ku kigo cy'abaguzi.
+1599|Mu igerageza amafaranga yose ni USDC y'ikizamini. Aya mategeko azasuzumwa n'umunyamategeko mbere y'uko amafaranga nyayo yemerwa.
+1600|Fungura dosiye y'ikibazo
+1601|Andikira umugurisha
+1602|Hari ikitagenda neza: tangiza ikibazo
+1603|Econarca ni iki?
+1604|Econarca ni isoko n'igihugu cy'abaturage: abantu bo muri {country} batanga serivisi, akazi aho uri, ibicuruzwa, amazu n'imodoka, kandi bayobora ikigega cyabo, ibiro by'umujyi n'ikigo gikemura impaka.
+1605|Nabona nte akazi cyangwa abakiriya muri {country}?
+1606|Ba umuturage, hitamo umwuga wawe n'umujyi, utangaze ibyo utanga. Abaguzi bashakisha ukurikije isoko, umwuga n'umujyi; paji y'ubucuruzi bwawe na CV bibafasha kukwihitiramo.
+1607|Amafaranga yanjye arindwa ate?
+1608|Umuguzi yishyura mu ngwate. Amafaranga agera ku mugurisha iyo umuguzi yemeje, nyuma y'igihe cyo kurekura, cyangwa nyuma y'icyemezo cy'ikigo gikemura impaka.
+1609|Bitwara angahe?
+1610|Gutangaza ni ubuntu. Komisiyo nto ifatwa gusa ku igurisha rirangiye, kandi umusoro w'igihugu, washyizweho na guverineri watowe, ujya mu kigega cyacyo. Ibiciro byose bigaragara kuri paji yo gukorera mu mucyo.
+1611|Ni amafaranga nyayo?
+1612|Oya ubu: igerageza ryifashisha USDC y'ikizamini. USDC nyayo izafungurwa igihe Econarca izaba ifite abaturage bahagije kugira ngo bigire akamaro. Nimubonana imbonankubone, mushobora no kwemeranya kwishyura mu mafaranga yo mu gihugu hanze ya platifomu.
+1613|Ni nde uyobora {country} kuri Econarca?
+1614|Abaturage bayo: buri kwezi batora guverineri n'abagize inama bane, kandi batora uko ikigega gikoreshwa.
+1615|Ibibazo kuri Econarca muri {country}
+1616|USDC nyayo: ntiratangira
+1617|Uyu munsi buri mubare wose kuri Econarca ni USDC y'ikizamini: nta gaciro ifite kandi ntishobora gukurwamo. Ushobora gutangaza, kugura, kugurisha no gukoresha serivisi zose ukoresheje yo. Nubona umuguzi cyangwa umugurisha imbonankubone, mushobora kwemeranya kwishyura mu mafaranga yo mu gihugu hanze ya platifomu; Econarca ntitunga ayo mafaranga.
+1618|USDC nyayo izafungurwa igihe Econarca izaba ifite abaturage bahagije kugira ngo bigire akamaro. Hanyuma uzashobora kwakira ubwishyu mu bikotomoni byawe bwite. Ushobora kubika aderesi zawe za USDC hano ubu, nyinshi niba ubishaka, ukazikuraho igihe icyo ari cyo cyose. Econarca ntizigera ikubaza ibanga ryawe cyangwa amagambo yo gusubirana.
+1619|Ongeraho aderesi ya USDC
+1620|Urusobe
+1621|Aderesi
+1622|Izina (si ngombwa)
+1623|Urugero: ikotomoni ya telefoni yanjye
+1624|Bika aderesi
+1625|Amakuru y'amategeko
+1626|Ibigo n'abikorera banditswe bashobora kwerekana amakuru yabo ya leta. Agenzurwa ako kanya mu gitabo rusange: ANAF muri Romaniya, VIES ku nomero za VAT z'Uburayi.
+1627|Byemejwe na
+1628|ku wa
+1629|Izina ry'amategeko
+1630|Nomero y'ikigo (CUI, nomero yo kwandikisha)
+1631|Nomero ya VAT
+1632|Bika kandi ugenzure
+1633|Ikigo cyagenzuwe
+1634|Nomero y'ikigo
+1635|VAT
+1636|ntibyagenzuwe
+1637|Yatangije ikibazo
+1638|Yongeyeho ibimenyetso
+1639|Yasubije amafaranga
+1640|Yatanze gusubiza igice
+1641|Yatanze gukosora
+1642|Yasubije kandi ntiyemera
+1643|Yemeye icyo yatanze
+1644|Yanze icyo yatanze
+1645|Yasabye icyemezo
+1646|Abasuzumyi batoranyijwe
+1647|Byoherejwe ku bakozi ba Econarca
+1648|Abasuzumyi bafashe icyemezo
+1649|Yujuririye
+1650|Abakozi bafashe icyemezo
+1651|Icyemezo cyikora
+1652|Ikibazo cyafunzwe
+1653|Ikibazo cyatangijwe
+1654|Umuguzi n'umugurisha baraganira
+1655|Abasuzumyi bafata icyemezo
+1656|Igihe cyo kujurira
+1657|Cyafunzwe
+1658|Subiza amafaranga yose
+1659|Simbyemera: dore uruhande rwanjye
+1660|Abakozi ba Econarca bafata icyemezo
+1661|Iki kibazo cyarafunzwe.
+1662|Umuguzi n'umugurisha gusa ni bo bashobora kongera muri dosiye y'ikibazo.
+1663|Umugurisha wenyine ni we ushobora gusubiza iki kibazo.
+1664|Ikibazo kiri mu basuzumyi.
+1665|Tanga igice cy'igiciro: kirenze ubusa kandi kiri munsi y'igiciro cyose.
+1666|Vuga icyo uzakosora n'igihe.
+1667|Sobanura uruhande rwawe mu nteruro imwe cyangwa ebyiri.
+1668|Umuguzi wenyine ni we ushobora gusubiza icyo umugurisha yatanze.
+1669|Nta cyo yatanze gitegereje igisubizo.
+1670|Banza usome ubuyobozi bw'umusuzumyi utike mu gasanduku.
+1671|Umuguzi n'umugurisha gusa ni bo bashobora gusaba icyemezo.
+1672|Umugurisha afite iminsi itatu yo gusubiza mbere y'uko icyemezo gisabwa.
+1673|Hitamo kimwe mu byemezo.
+1674|Tanga impamvu yawe mu nteruro imwe cyangwa ebyiri.
+1675|Iki kibazo nticyiteze abasuzumyi.
+1676|Si wowe musuzumyi w'iki kibazo, cyangwa waramaze gutora.
+1677|Umuguzi n'umugurisha gusa ni bo bashobora kujurira.
+1678|Nta cyemezo cyo kujuririra.
+1679|Ubujurire bukeneye amakuru mashya: uyasobanure mu nteruro nke.
+1680|Nta kigo gifite iyi CUI mu gitabo cya ANAF.
+1681|Utanga umusoro udakora mu gitabo cya ANAF.
+1682|Igitabo cya VAT cy'iki gihugu ntigisubiza ubu. Ongera ugerageze nyuma.
+1683|Igitabo ntigishoboye kugerwaho. Ongera ugerageze nyuma.
+1684|Nta gitabo rusange cy'ubuntu kirahuzwa n'iki gihugu. Imibare igaragara uko wayanditse.
+1685|Banza utegure paji y'ubucuruzi bwawe.
+1686|Andika nomero y'ikigo cyangwa nomero ya VAT.
+1687|Hitamo urusobe rwa aderesi.
+1688|Ntibisa na aderesi y'urwo rusobe. Yikoporore ukoresheje porogaramu y'ikotomoni yawe.
+1689|Aderesi icumi ntarengwa. Banza ukureho imwe.
+1690|Iyi aderesi isanzwe ku rutonde rwawe.
+1691|Iyi aderesi ntiri ku rutonde rwawe.
+1692|Byatangajwe ku kibuga cy'umujyi.
+1693|Byasangijwe mu itsinda.
+1694|Ntibyatanzwe
+1695|Ntibimeze nk'uko byasobanuwe
+1696|Akazi ntikarangiye
+1697|Ubuziranenge buke
+1698|Ikindi kintu
+1699|Gabanya amafaranga mo kabiri
+1700|Icyo umugurisha yatanze, uko cyari kimeze ikibazo gitangijwe (itangazo rishobora guhinduka nyuma).
+1701|Amasoko arindwi: akazi ko kuri interineti, akazi aho uri, amaduka, ibyakoreshejwe, ibiribwa byo mu gace, amazu n'imodoka.
+1702|Umusuzumyi
+1703|Impaka hagati y'umuguzi n'umugurisha zikemurwa mbere no kuganira, hanyuma n'abasuzumyi batatu babishoboye bafite amateka maremare kandi atagira inenge. Si ku buryo bw'amahirwe.
+1704|Iyo hari ikitagenda neza, tangiza ikibazo. Umugurisha ashobora kugusubiza amafaranga, cyangwa abasuzumyi batatu babishoboye bagafata icyemezo.
+1705|Abasuzumyi batatu babishoboye bafite amateka maremare kandi atagira inenge kuri buri kibazo. Si ku buryo bw'amahirwe, si ukuriye sisitemu, si guverineri.
+1706|Amafaranga ari mu mpaka akomeza kuba mu ngwate kugeza ikibazo gifatiweho icyemezo. Abasuzumyi ntibarahembwa.
+1707|Abasuzumyi babishoboye bakemura impaka hagati y'umuguzi n'umugurisha, bashingiye ku bimenyetso.
+1708|Wibagiwe ijambobanga?
+1709|Reba imeyili yawe.
+1710|Niba konti ikoresha iyi aderesi, twohereje ihuza ryo guhitamo ijambobanga rishya. Rimara isaha imwe.
+1711|Niba ritaje mu minota mike, reba muri dosiye ya spam.
+1712|Andika imeyili ya konti yawe. Tuzaguhereza ihuza ryo guhitamo ijambobanga rishya.
+1713|Ohereza ihuza
+1714|Hitamo ijambobanga rishya
+1715|Iri huza ryararangiye cyangwa ryamaze gukoreshwa. Saba irindi rishya.
+1716|Ohereza ihuza rishya
+1717|Ibindi bikoresho byinjiye kuri iyi konti birasohorwa.
+1718|Bika ijambobanga rishya
+1719|Kode ya authenticator
+1720|Kode y'imibare 6 iva muri porogaramu yawe ya authenticator
+1721|Kode eshanu zitari zo zifunga iki cyiciro iminota 15. Wabuze telefoni? Andikira support@econarca.com.
+1722|Twandikire no gutanga raporo z'amakosa
+1723|Murakoze. Ubutumwa bwawe twabubonye.
+1724|Nimero
+1725|Dusoma buri raporo. Nitubona dukeneye ibisobanuro byinshi, tuzasubiza kuri imeyili yawe; reba no muri dosiye ya spam.
+1726|Hari icyo wabonye kidakora, cyangwa gisa nk'ikibi? Tubwire icyo wakoze n'ibyabaye. Amafoto y'ecran afasha cyane.
+1727|Bijyanye n'iki?
+1728|Hari ikidakora (ikosa)
+1729|Ikibazo
+1730|Igitekerezo
+1731|Imeyili yawe
+1732|Paji byabereyeho (si ngombwa)
+1733|Habaye iki?
+1734|Amafoto y'ecran cyangwa amafoto (agera kuri 4)
+1735|Ikipe yacu yonyine ni yo ishobora kuyabona. Hisha amajambobanga n'amakuru bwite mbere yo kohereza.
+1736|byemejwe
+1737|Emeza imeyili yawe: twohereje ihuza kuri
+1738|Niba ritaje, reba muri dosiye ya spam.
+1739|Ongera wohereze
+1740|Kode ya authenticator (si ngombwa)
+1741|Iriho
+1742|Kwinjira bisaba kode y'imibare 6 iva muri porogaramu yawe ya authenticator nyuma y'ijambobanga.
+1743|Zimya authenticator
+1744|Kode y'imibare 6 y'ubu
+1745|Zimya
+1746|Intambwe ya kabiri irinda konti yawe nubwo hari uwamenya ijambobanga ryawe. Ongeramo uru rufunguzo muri porogaramu ya authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), hanyuma wemeze ukoresheje kode.
+1747|Urufunguzo
+1748|Fungura muri porogaramu ya authenticator kuri iyi telefoni
+1749|Kode y'imibare 6 yerekanwa na porogaramu
+1750|Bika kopi y'urufunguzo ahantu hizewe. Nutakaza telefoni, andikira support@econarca.com kandi tuzarusubiramo nyuma yo kwemeza ko ari wowe.
+1751|Shyiraho
+1752|Menyesha ikosa
+1753|Twamaze kohereza imeyili eshatu muri iri saha. Tegereza gato, kandi urebe muri dosiye ya spam.
+1754|Banza wemeze imeyili yawe. Twaguhereje ihuza; niba ritaje, reba muri dosiye ya spam cyangwa ryongere kohereza ukoresheje umwirondoro wawe.
+1755|Wagerageje inshuro nyinshi. Tegereza isaha imwe ugerageze nanone.
+1756|Authenticator isanzwe iriho.
+1757|Authenticator isanzwe yazimye.
+1758|Sobanura mu magambo make icyabaye.
+1759|Wohereje raporo nyinshi uyu munsi. Murakoze; tuzazisoma mbere y'uko izindi zigera.
+1760|Ongera winjire: icyiciro cya kode cyarangiye nyuma y'iminota 10.
+1761|Imeyili yawe yemejwe. Murakoze.
+1762|Twongeye kohereza imeyili. Niba itaje mu minota mike, reba muri dosiye ya spam.
+1763|Ijambobanga ryawe rishya ryabitswe. Injirana na ryo.
+1764|Authenticator iriho. Guhera ubu kwinjira bizasaba kode.
+1765|Authenticator yazimye.
+1766|Andikira Econarca, cyangwa umenyeshe ikosa ufite amafoto y'ecran.
+1767|Twaguhereje imeyili yo kwemeza aderesi yawe. Niba itaje mu minota mike, reba muri dosiye ya spam.
+1768|Emeza imeyili yawe kuri Econarca
+1769|Hindura ijambobanga ryawe rya Econarca
+1770|Twandikire, cyangwa umenyeshe ikosa n'amafoto y'ecran kugira ngo tuzakosore.
+1771|Muraho {name},
+1772|Emeza aderesi ya imeyili yawe ya Econarca ukanze kuri iri huza:
+1773|Ihuza rimara amasaha 48. Niba utafunguye konti, ntukore kuri iyi meyili.
+1774|Hari umuntu usabye guhindura ijambobanga rya konti yawe ya Econarca. Kugira ngo uhitemo irishya, fungura iri huza:
+1775|Ihuza rimara isaha imwe kandi rikoreshwa rimwe gusa. Niba atari wowe, ntukore kuri iyi meyili; ijambobanga ryawe rirakomeza uko riri.
+1776|{country} kuri Econarca: serivisi, imirimo ikorerwa aho uri, amaduka, ibyakoreshejwe n'ibiribwa byo mu gace bitangwa n'abaturage.
+1777|{country} kuri Econarca: umujyi wubaka ukora.
+1778|{country}: ibyo abaturage n'ibigo bishyira kuri Econarca.
+1779|{country}: serivisi, akazi n'ibicuruzwa bitangwa kuri Econarca.
+1780|{city}, {country}: abaturage, ibigo n'amamenyesha kuri Econarca.
+1781|{country}: amafaranga ya leta kuri Econarca, aho aturuka, uko abaturage bafata icyemezo cyo kuyakoresha n'aho yagiye.
+1782|Uko Econarca ikemura amakimbirane hagati y'abaguzi n'abacuruzi, n'amategeko arengera bombi.
+1784|isoko ryo kuri interineti, serivisi, akazi k'ubwisanzure, akazi ko hafi, kugura no kugurisha, ibyakoreshejwe, ibiribwa byo mu gace, amaduka, umukino w'ubukungu, abaturage, amatora
+1785|{country}: serivisi, akazi n'ibicuruzwa
+1786|Paji y'ubucuruzi bwawe iriteguye. Ongeraho ibyo utanga: buri tangazo rigaragara hano kandi rishobora kuboneka kuri Google.
+1787|Paji y'ubucuruzi bwawe ubu ni ikigo. Tumira abantu mukorana.
+1788|Ikigo cyarafunzwe. Paji y'ubucuruzi bwawe irasigara.
+1789|Yerekane no ku isoko, ntibibe kuri paji y'ubucuruzi bwanjye gusa
+1790|Uko byagenda kose iri kuri paji y'ubucuruzi bwawe kandi rishobora kuboneka kuri Google.
+1791|Ryashyizwe kuri paji y'ubucuruzi bwawe
+1792|Ikipe
+1793|Nta kintu kiratangwa. Ongeraho igicuruzwa cyangwa serivisi yawe ya mbere: kizagaragara hano kandi gishobora kuboneka kuri Google.
+1794|Ukorana n'abandi muri iri zina? Hindura iyi paji ikigo maze ubatumire. Buri muntu aracyishyurwa ku matangazo ye bwite.
+1795|Gihindure ikigo
+1796|Ikigo ni paji y'ubucuruzi bwawe ifite ikipe. Ntukigomba kugira ngo ugurishe: paji y'ubucuruzi bwawe irahagije. Gihindure ikigo igihe mukorana n'abandi mu izina rimwe.
+1797|Paji y'ubucuruzi bwacyo ihita ikorwa.
+1798|Paji yawe y'ibyo ugurisha cyangwa utanga, ishobora kuboneka kuri Google. Ongeraho ikipe kugira ngo ibe ikigo.
+1799|kuri paji y'ubucuruzi bwawe gusa
+1800|Hagarika
+1801|Kuraho ihagarikwa
+1802|Abenegihugu bahagaritswe
+1803|Ubutumwa bwasibwe
+1804|Wahagaritse uyu muturage. Ntashobora kukwandikira.
+1805|Nta muntu wahagaritswe.
+1806|Yahagaritswe. Ntashobora kukwandikira ukundi.
+1807|Ihagarikwa ryakuweho.
+1808|Uwohereje wenyine ni we ushobora guhindura ubutumwa.
+1809|Ubu butumwa bwasibwe.
+1810|{name} yatorewe kuba guverineri.
+1811|Amatora yarangiye nta majwi. Umwanya ugumye uko wari uri.
+1812|Nta mukandida w'inama wabonye amajwi. Inama igumye uko yari iri.
+1813|Batorewe kujya mu nama: {names}.
+1814|{name} yiyamamariza kuba guverineri.
+1815|{name} yiyamamariza kujya mu nama.
+1816|{name} yemeye icyifuzo kandi yiyamamariza kuba guverineri.
+1817|Umusoro ku bitumizwa mu mahanga washyizwe kuri {duty}% ku bicuruzwa biguzwe mu bindi bihugu. Ibitumizwa bishya gusa.
+1818|Imisoro yashyizwe kuri {services}% kuri serivisi na {goods}% ku bicuruzwa. Ibitumizwa bishya gusa.
+1819|Ushinzwe sisitemu yashyize imisoro kuri {services}% kuri serivisi na {goods}% ku bicuruzwa. Ibitumizwa bishya gusa.
+1820|{name} yatorewe kuba umuyobozi wa {city}.
+1821|{name} yiyamamariza kuyobora {city}.
+1822|Urubanza {case} rwarangiye: amafaranga yasubijwe umuguzi.
+1823|Urubanza {case} rwarangiye: umugurisha yishyuwe.
+1824|Urubanza {case} rwarangiye: amafaranga yagabanyijwe umuguzi n'umugurisha.
+1825|{name} yatorewe kuba guverineri (guverinoma y'icyitegererezo).
+1826|{name} yavuye mu nama.
+1827|Icyifuzo gishya mu cyiciro cy'ingengo y'imari {round}: "{title}", {amount} USDC kuri {name}.
+1828|Icyiciro cy'ingengo y'imari {round}: igabanywa rya {amount} USDC ryashyizweho mu buryo bwikora hakurikijwe ubushyigikire. Abaturage batora mu minsi {days}.
+1829|Icyiciro cy'ingengo y'imari {round}: igabanywa rya {amount} USDC ryashyizweho na guverineri n'inama. Abaturage batora mu minsi {days}.
+1830|Icyiciro cy'ingengo y'imari {round} cyarangiye nta cyemezo: nta cyifuzo cyashyigikiwe. Icyiciro gishya cyafunguwe.
+1831|Icyiciro cy'ingengo y'imari {round}: ibyifuzo {count} birakomeza. Guverineri n'inama bagena amafaranga mu rugero rwa {amount} USDC.
+1832|Icyiciro cy'ingengo y'imari {round} cyataye agaciro: abatoye ntibageze kuri {min}. Amafaranga agumye mu isanduku ya Leta.
+1833|Icyiciro cy'ingengo y'imari {round} cyanzwe: {pct}% yego. Amafaranga agumye mu isanduku ya Leta.
+1834|Icyiciro cy'ingengo y'imari {round} cyemejwe na {pct}% yego: {amount} USDC yishyuwe avuye mu isanduku ya Leta.
+1835|Ubukungu bwose
+1836|Ibiciro uko igihe kigenda
+1837|Igipimo cy'ibiciro: igiciro mpuzandengo cya buri soko ugereranyije n'icyumweru cyaryo cya mbere cy'ubucuruzi (= 100), ibyumweru 12 bishize.
+1838|Nta bucuruzi buhagije buraboneka bwo kwerekana ibiciro uko igihe kigenda.
+1839|Uru rupapuro ntiruriho
+1840|Aderesi ishobora kuba yanditswe nabi, cyangwa nyirarwo yarukuyeho.
+1841|Hari ikitagenze neza ku ruhande rwacu
+1842|Nta kintu cyabuze kandi nta mafaranga yimutse. Subira inyuma wongere ugerageze; niba wohererezaga ifoto, gerageza into.
+1843|Dosiye ni nini cyane
+1844|Amafoto ashobora kugera kuri MB 20. Hitamo into wongere ugerageze.
+1845|Ifishi yarataye agaciro
+1846|Subira inyuma, ongera ufungure urupapuro maze wohereze. Nta cyahindutse.
+1847|Ibi ntibishoboka
+1848|Subira inyuma wongere ugerageze.
+1849|Subira inyuma
+1850|Niba bikomeje, andikira {email} uvuge icyo wakoraga. Kode {code}.
+1851|Umusuzumyi yasimbujwe
+1852|Inyungu ibarwa igihugu ku kindi: ibyinjiye mu gihugu cyawe bigabanywa abaturage bacyo gusa, kandi kuri wowe hibarwa gusa abaturage watumiye mu gihugu cyawe.
+1853|yagusabiye kujya mu nama.
+1854|Nimero y'umuturage cyangwa izina ryuzuye
+1855|Nta muturage w'iki gihugu ufite iryo zina cyangwa iyo nimero.
+1985|Ubusabe bwinshi cyane
+1986|Tegereza umunota umwe wongere ugerageze.
+1856|Igitabo cyera
+1857|Ibibazo n'ibisubizo
+1858|Uko wakoresha Econarca
+1859|Komisiyo y'urubuga kuri buri soko
+1860|Ivugururwa riheruka
+1861|Ibibazo abantu babaza kuri Econarca: umutekano, amafaranga ya serivisi, agahimbazamusyi ka buri kwezi, amatora, amakimbirane, ibanga ry'amakuru na USDC nyakuri.
+1862|Intambwe ku yindi: ba umuturage, gurisha, gura mu mutekano, fungura urupapuro rw'ubucuruzi, kemura ikibazo, tora, koresha isanduku ya leta, tumira abantu kandi urinde konti yawe.
+1863|Econarca ni iki, ikemura ibihe bibazo, uko ubukungu bwayo, isaranganya ry'inyungu n'imiyoborere byayo bikora, umutekano wayo n'umugambi wa USDC nyakuri.
+1864|Econarca ni iki
+1865|Econarca ni isoko n'igihugu cy'abaturage mu bihugu byose by'isi.
+1866|Abantu batanga serivisi, akazi gakorerwa kuri aderesi, ibicuruzwa by'iduka, ibintu byakoreshejwe, ibiribwa byo mu karere, amazu n'ibinyabiziga, abaguzi bakishyura binyuze kuri konti y'ingwate itabogamye.
+1867|Buri gihugu muri Econarca kiyoborwa n'abaturage bacyo: buri kwezi batora guverineri n'inama, batora uko isanduku ya leta izakoreshwa, kandi bakemura amakimbirane binyuze ku nzobere zibifitiye ubushobozi.
+1868|Yubatswe kandi icungwa na Qubitpage. Mu gihe cy'igerageza, buri asigaye ni USDC y'igerageza: ubu nta kintu gitwara amafaranga nyakuri cyangwa kizana amafaranga nyakuri.
+1869|Ibibazo abantu bahura nabyo uyu munsi
+1870|Biragoye kubona akazi k'ukuri n'abakiriya b'inyangamugayo. Abanyabukorikori, abahinzi n'amaduka mato yo mu karere bishingikiriza ku mbuga nini zifata amafaranga menshi, zihisha amategeko yazo kandi zishobora gufunga konti nta bisobanuro.
+1871|Abaguzi n'abagurisha batazi neza ntibafite uburyo bwizewe bwo kwishyura: uruhande rumwe ruhora rwishyira mu kaga rwohereza amafaranga cyangwa igicuruzwa mbere.
+1872|Kwishyura hagati y'ibihugu biratinda kandi birahenze, abantu benshi ntibafite konti ya banki cyangwa ikarita ikora mu mahanga.
+1873|Ibitekerezo by'ibinyoma, konti z'ibinyoma n'amakimbirane atumvikana bituma ubucuruzi bwo kuri interineti butagira umutekano.
+1874|Abaturage gake babona uko amafaranga ya rubanda akusanywa n'uko akoreshwa, kandi ntibagira uruhare runini kuri byo.
+1875|Ibyo Econarca ikemura
+1876|Ingwate kuri buri tegeko: amafaranga y'umuguzi ategereza kuri konti itabogamye kandi agera ku ugurisha gusa iyo umuguzi yemeje, iyo igihe cyo kurekura kirangiye cyangwa nyuma y'icyemezo cy'amakimbirane.
+1877|Amafaranga make kandi agaragara: komisiyo nto ifatwa gusa ku bicuruzwa byarangiye kugurishwa, kandi igipimo cya buri soko kigaragazwa mbere yo kugura cyangwa kugurisha.
+1878|Ifaranga rimwe kuri bose: ibiciro n'ubwishyu biri muri USDC, idolari ry'ikoranabuhanga, bityo umwubatsi wo muri Romaniya n'umukiriya wo muri Burezili bashobora gucuruza nta kuvunja amafaranga.
+1879|Amakimbirane aboneye: mbere impande zombi ziraganira; hanyuma inzobere zifite amateka maremare kandi asukuye zigafata icyemezo; imanza z'agaciro kanini n'ubujurire bijya ku bakozi. Ntibikorwa na rimwe ku bufindo.
+1880|Amafaranga ya rubanda agaragara: umusoro muto ku bicuruzwa wa buri gihugu ujya mu isanduku yacyo, abaturage bakemeza uko azakoreshwa mu byiciro by'ingengo y'imari bigaragara umuntu wese ashobora gukurikirana mu gitabo.
+1881|Umugabane w'inyungu ku bayubaka: 49% by'inyungu z'urubuga bisaranganywa buri kwezi n'abaturage bazana ubucuruzi nyakuri, hakurikijwe igihugu.
+1882|Uko ubukungu bukora
+1883|Buri bwishyu bwandikwa kabiri mu gitabo cy'inyandiko ebyiri, bityo igiteranyo cya konti zose gihora kingana. Umuntu wese ashobora kubigenzura ku rupapuro rw'Umucyo.
+1884|Iyo itegeko rirangiye, ugurisha ahabwa igiciro hakuweho komisiyo y'urubuga n'umusoro w'igihugu.
+1885|Komisiyo y'urubuga yishyura seriveri, iterambere n'ubufasha. Ibisigaye nyuma y'amafaranga yakoreshejwe ni inyungu.
+1886|Konti zibikwa hakurikijwe igihugu. 49% by'inyungu za buri gihugu bisaranganywa gusa hagati y'abaturage b'icyo gihugu; ucunga asigarana 51%.
+1887|Umugabane wawe uterwa na komisiyo z'abaturage wazanye mu gihugu cyawe (amezi yabo 24 ya mbere) na 70% bya komisiyo z'ibicuruzwa byawe, bigakubwa n'ubudahemuka bukura buva kuri 1,0 bukagera kuri 2,0 mu mezi 24.
+1888|Iyo abatanga umusanzu ari benshi nta muntu ubona ibirenze 5% by'ikigega cy'igihugu; ibyo umuturage wageze ku rugero adashobora gufata bijya ku bandi. Kwiyandikisha gusa nta cyo bitanga.
+1889|Uko igihugu kiyobora
+1890|Buri kwezi abaturage batora guverineri n'inama y'abantu bane. Umuntu wese ashobora kwiyamamaza, kandi umuntu wese ashobora gutanga undi muturage, ugaragara ku rutonde gusa nyuma yo kwemera.
+1891|Amajwi abarwa umuntu umwe ijwi rimwe: konti zanditswe ziturutse ku muyoboro umwe zibarirwa hamwe rimwe.
+1892|Guverineri ashyiraho imisoro y'igihugu mu mbibi zagenwe: serivisi kuva kuri 1 kugeza kuri 5%, ibicuruzwa kuva kuri 0,5 kugeza kuri 2%, umusoro wo kwinjiza ibicuruzwa kuva kuri 0 kugeza kuri 5%. Impinduka zireba amategeko mashya gusa kandi zitangazwa mu igazeti.
+1893|Isanduku ikoreshwa mu byiciro by'ingengo y'imari: abaturage batanga intego, eshanu zishyigikiwe cyane zirakomeza, guverineri n'inama bagena amafaranga, abaturage bose bagatora isaranganya ryose.
+1894|Amajwi y'isanduku apimwa hakurikijwe izina ryiza, kuva kuri 1,0 kugeza kuri 3,0, bityo konti z'ibinyoma nta gaciro zifite kandi nta muntu ushobora gutora mu nyungu ze.
+1895|Umutekano n'ikoranabuhanga
+1896|Econarca ikorera kuri seriveri zayo bwite ikoresheje Python (FastAPI) n'ububiko bw'amakuru bwa PostgreSQL inyuma ya seriveri y'urubuga Caddy.
+1897|Imiyoboro yose ikoresha TLS 1.3 hamwe no guhererekanya imfunguzo kuvanze nyuma ya kwantumu (X25519 na ML-KEM-768), bityo traffic yafashwe ikomeza kurindwa ndetse no ku mudasobwa za kwantumu z'ejo hazaza.
+1898|Seriveri zigerwaho gusa n'imfunguzo za Ed25519 binyuze kuri SSH, ibanza gutanga guhererekanya imfunguzo nyuma ya kwantumu; ntibishoboka kwinjira ukoresheje ijambo ry'ibanga.
+1899|Amagambo y'ibanga abikwa hakoreshejwe scrypt ihenze kandi ntabwo na rimwe aba mu buryo busomeka. Kwinjira bifungwa nyuma y'igerageza ry'amakosa risubiramo, kandi intambwe ya kabiri ishobora gufungurwa ukoresheje porogaramu yo kwemeza; abayobozi barayikoresha.
+1900|Buri fishi irinzwe ku buriganya, amafoto yashyizweho asubirwamo, kandi imitwe ikomeye y'umutekano ntiyemera ko urubuga rushyirwa mu kindi cyangwa ko hapakirwa inyandiko z'abandi.
+1901|Ibipimo by'amafaranga bigaragara, igenzura ry'igitabo n'imibare bifunguriye bose.
+1902|USDC nyakuri: umugambi
+1903|USDC nyakuri izafungurwa igihe Econarca izaba ifite abaturage bahagije ku buryo bigira igisobanuro. Kugeza icyo gihe byose ni amafaranga y'igerageza.
+1904|Icyo gihe buri muturage azagira ikofi bwite muri Econarca. Uzayuzuza wohereza USDC uvuye mu ikofi yawe cyangwa ku isoko ry'ivunjisha ku muyoboro umwe mu yashyigikiwe.
+1905|Uzayikoresha muri Econarca nk'uyu munsi: igiciro kijya mu ngwate kandi kigera ku ugurisha iyo itegeko rirangiye.
+1906|Ushobora kuyikuramo igihe icyo ari cyo cyose ukayohereza kuri aderesi za USDC zibitswe mu ikofi yawe. Uhereye aho ushobora kuyibika, kuyoherereza umuntu uwo ari we wese, cyangwa kuyivunja mu mafaranga y'aho ku isoko ry'ivunjisha cyangwa ukoresheje ikarita yemera USDC aho byemewe.
+1907|Amafaranga menshi y'ingwate azabikwa kuri konti ebyiri-kuri-eshatu kuri blockchain, igenzura ry'umwirondoro rizakurikiza amategeko ya buri gihugu, kandi Econarca ntizigera igusaba imfunguzo zawe bwite cyangwa amagambo yawe yo kugarura.
+1908|Ese Econarca ifite umutekano?
+1909|Ubwishyu butegereza mu ngwate kugeza itegeko rirangiye, buri asigaye agenzurwa n'igitabo cy'inyandiko ebyiri, imiyoboro ikoresha ibanga nyuma ya kwantumu, kandi amakimbirane akemurwa n'inzobere zibifitiye ubushobozi cyangwa abakozi. Mu gihe cy'igerageza hakoreshwa USDC y'igerageza gusa, bityo amafaranga nyakuri ntari mu kaga.
+1910|Ese Econarca ni ubuntu?
+1911|Kwinjira, gushyiraho amatangazo no kureba ni ubuntu. Komisiyo nto ifatwa gusa ku bicuruzwa byarangiye kugurishwa; igipimo cya buri soko kiragaragara.
+1912|USDC ni iki?
+1913|USDC ni idolari ry'ikoranabuhanga: USDC imwe igomba kungana n'idolari rimwe ry'Amerika. Econarca iyikoresha kugira ngo abantu bo mu bihugu bitandukanye bacuruze mu ifaranga rimwe. Mu igerageza USDC zose ni amafaranga y'igerageza.
+1914|Nabona amafaranga nte muri Econarca?
+1915|Gurisha serivisi, akazi, ibicuruzwa cyangwa ibintu utagikeneye; korera sosiyete iri muri Econarca; tsindira inkunga z'isanduku; kandi uhabwe agahimbazamusyi k'umusanzu ka buri kwezi iyo uzanye ubucuruzi nyakuri mu gihugu cyawe.
+1916|Agahimbazamusyi ka buri kwezi gakora gute?
+1917|Buri kwezi 49% by'inyungu z'urubuga mu gihugu cyawe bisaranganywa hagati y'abaturage bacyo hakurikijwe umusanzu: komisiyo z'ibicuruzwa byawe zibarwa kuri 70%, naho komisiyo z'abaturage wazanye mu gihugu cyawe zibarwa zose mu mezi yabo 24 ya mbere. Ubudahemuka bwongera umugabane wawe kugeza ku nshuro ebyiri mu myaka ibiri.
+1918|Kuki inyungu zisaranganywa hakurikijwe igihugu?
+1919|Kugira ngo ibyabonetse mu gihugu bisigare ku bantu babiremye. Igihugu gifite abanyamuryango benshi ntigishobora gufata umugabane w'igihugu gito.
+1920|Ni ayahe mafaranga nzishyura?
+1921|Umuguzi yishyura igiciro cyagaragajwe. Ugurisha akakira hakuweho komisiyo y'urubuga y'isoko n'umusoro w'igihugu. Amafaranga yombi agaragazwa kuri buri tangazo mbere yo kugura.
+1922|Amafaranga yanjye arindwa ate iyo nguze?
+1923|Ubwishyu bwawe butegereza mu ngwate. Ugurisha abwakira iyo wemeje ko wakiriye, iyo igihe cyo kurekura kirangiye nta kirego, cyangwa nyuma y'icyemezo cy'amakimbirane.
+1924|Bigenda bite iyo hari ikitagenze neza ku itegeko?
+1925|Fungura ikirego uhereye ku itegeko ryawe. Ugurisha afite iminsi itatu yo gusubiza; niba utabyemera, inzobere eshatu zibifitiye ubushobozi zifata icyemezo; ufite ibimenyetso bishya ushobora kujuririra abakozi.
+1926|Ni nde uyobora igihugu cyanjye muri Econarca?
+1927|Abaturage bacyo. Buri kwezi batora guverineri n'inama y'abantu bane, bashyiraho imisoro mu mbibi zagenwe kandi bakagena amafaranga y'isanduku abaturage bose bazatora.
+1928|Nshobora gutanga undi muntu kuba guverineri cyangwa mu nama?
+1929|Yego. Mu Nteko, tanga undi muturage ukoresheje nomero ya pasiporo ye cyangwa izina rye ryuzuye. Agaragara ku rutonde gusa nyuma yo kwemera.
+1930|Ese konti z'ibinyoma zishobora gutsinda amatora cyangwa itora?
+1931|Oya. Amajwi abarwa umuntu umwe ijwi rimwe, konti ziturutse ku muyoboro umwe zibarirwa hamwe rimwe, kandi amatora y'isanduku asaba konti nibura y'iminsi 14 ifite izina ryiza nyakuri.
+1932|Nakwinjira nte mu mutekano urushijeho?
+1933|Fungura intambwe ya kabiri muri konti yawe: nyuma y'ijambo ry'ibanga winjiza kode ivuye muri porogaramu yo kwemeza.
+1934|Ese Econarca ikoresha ibanga nyuma ya kwantumu?
+1935|Yego. Urubuga rwumvikana ku guhererekanya imfunguzo kuvanze kwa X25519 na ML-KEM-768, kandi SSH ya seriveri ibanza gutanga guhererekanya imfunguzo nyuma ya kwantumu.
+1936|Ni irihe koranabuhanga rikoresha Econarca?
+1937|Python na FastAPI, ububiko bw'amakuru bwa PostgreSQL bufite igitabo cy'inyandiko ebyiri, na seriveri y'urubuga Caddy kuri seriveri za Ubuntu Linux.
+1938|Nshobora gukoresha Econarca mu rurimi rwanjye?
+1939|Yego. Econarca iboneka mu ndimi 77 kandi ifunguka mu rurimi rw'igihugu cyawe; ushobora kuruhindura hasi kuri buri rupapuro.
+1940|Nshobora gucuruza n'abantu bo mu bindi bihugu?
+1941|Yego. Serivisi zishobora kugurwa aho ari ho hose. Ibicuruzwa biturutse mu kindi gihugu bishobora gusoreshwa umusoro wo kwinjiza wagenwe n'igihugu cy'umuguzi, ugaragazwa mbere yo kwishyura.
+1942|USDC nyakuri izakora ite?
+1943|USDC nyakuri izafungurwa igihe Econarca izaba ifite abaturage bahagije ku buryo bigira igisobanuro. Icyo gihe uzuzuza ikofi yawe ya Econarca uvuye mu ikofi yawe ya USDC cyangwa ku isoko ry'ivunjisha, wishyure binyuze mu ngwate nk'uyu munsi, kandi ukuremo ujyana kuri aderesi zibitswe igihe ushakiye.
+1944|Nakoresha nte USDC nyakuri hanze ya Econarca?
+1945|Yikuremo uyohereze mu ikofi yawe, hanyuma uyoherereze umuntu uwo ari we wese, uyibike, cyangwa uyivunje mu mafaranga y'aho ku isoko ry'ivunjisha cyangwa ukoresheje ikarita yemera USDC aho amategeko abyemera.
+1946|Ese Econarca izigera insaba imfunguzo zanjye bwite?
+1947|Nta na rimwe. Econarca ntizigera igusaba imfunguzo zawe bwite cyangwa amagambo yawe yo kugarura.
+1948|Ni nde uri inyuma ya Econarca?
+1949|Econarca yubatswe kandi icungwa na Qubitpage. Twandikire: support@econarca.com.
+70|Ba umuturage
+1950|Kanda kuri Ba umuturage.
+1951|Andika izina ryawe, imeri n'ijambo ry'ibanga, uhitemo igihugu cyawe n'umujyi wawe, akarere cyangwa umudugudu wawe.
+1952|Habwa USDC y'igerageza y'ubuntu mu Ikofi.
+1953|Gurisha serivisi cyangwa igicuruzwa
+1954|Fungura Gurisha.
+1955|Hitamo isoko, wandike umutwe n'ibisobanuro bisobanutse, ongeraho amafoto kandi ushyireho igiciro.
+1956|Shyiraho. Itangazo ryawe rigaragara ku isoko ry'igihugu cyawe no ku rupapuro rwawe rw'ubucuruzi.
+1957|Gura mu mutekano
+1958|Shaka icyo ukeneye ku Isoko cyangwa mu Rutonde rw'ubucuruzi.
+1959|Soma amafaranga yagaragajwe ku itangazo hanyuma ukande kuri Gura.
+1960|Amafaranga yawe ategereza mu ngwate. Emeza iyo wakiriye icyo wishyuriye.
+1961|Fungura urupapuro rw'ubucuruzi
+1962|Fungura Urupapuro rwanjye rw'ubucuruzi wongeremo umwuga wawe, umujyi, serivisi n'amafoto.
+1963|Ongeraho nomero yo kwandikwa kwa sosiyete kugira ngo igenzurwe kandi igaragazwe nka sosiyete yemejwe.
+1964|Tumira itsinda ryawe kugira ngo uyihindure sosiyete.
+1965|Kemura ikibazo
+1966|Fungura itegeko uhitemo Fungura ikirego.
+1967|Andika ibyo mwumvikanyeho n'ibitaragenze neza, wongeremo amafoto.
+1968|Tegereza igisubizo cy'ugurisha; niba utabyemera, saba icyemezo.
+1969|Tora kandi wiyamamaze
+1970|Fungura Inteko y'igihugu cyawe.
+1971|Tora guverineri umwe n'umwe mu bagize inama; ushobora guhindura ijwi ryawe kugeza amatora afunzwe.
+1972|Wiyamamaze ubwawe cyangwa utange undi muturage ukoresheje nomero ya pasiporo ye cyangwa izina rye.
+1973|Gira uruhare mu isanduku
+1974|Fungura Isanduku.
+1975|Tanga intego: inkunga y'ubucuruzi, imirimo rusange, amahugurwa cyangwa ibihembo, hamwe n'uwakira n'amafaranga.
+1976|Shyigikira ibitekerezo ukunda kandi utore isaranganya rya nyuma.
+1977|Tumira abantu kandi ubone agahimbazamusyi
+1978|Fungura Tumira wandukure ihuza ryawe.
+1979|Risangize abantu bo mu gihugu cyawe bagurisha ibintu nyakuri.
+1980|Buri kwezi uhabwa umugabane wawe uvuye mu kigega cya 49% cy'igihugu cyawe, ugaragara mu Ikofi yawe.
+1981|Rinda konti yawe
+1982|Fungura igenamiterere rya konti.
+1983|Fungura intambwe ya kabiri hanyuma usikane kode ukoresheje porogaramu yo kwemeza.
+1984|Kuva icyo gihe kwinjira bisaba kode y'imibare itandatu nyuma y'ijambo ry'ibanga.
+1987|Inyandikorugero yongera mu ifishi y'itangazo imyanya yawe bwite, urugero ibiranga telefoni cyangwa amakuru y'imodoka. CSV yayo ifite inkingi kuri buri mwanya, bityo ushobora kuzuza ibicuruzwa byinshi mu mbonerahamwe ukabyinjiza.
+1988|Konti
+1989|Shyiramo USDC nyakuri
+1990|Byose hamwe byashyizwemo
+1991|AliExpress na Alibaba: kohereza urutonde rw'ibicuruzwa bivuye ku kigo cy'ugurisha.
+1992|Ibikorwa byose bya USDC nyakuri kuri Econarca
+1993|Erekana ibicuruzwa bishya no ku rukurikirane nyamukuru (mu rugero rwa buri munsi)
+1994|Amazon: Ububiko, Raporo z'ububiko, raporo y'Amatangazo yose cyangwa dosiye y'ububiko.
+1995|Amafaranga
+1996|Imiterere iyo ari yo yose
+1997|Imbonerahamwe iyo ari yo yose ifite inkingi y'umutwe n'iy'igiciro.
+1998|Shyira mu bikorwa
+1999|Subira inyuma
+2000|Blockchain
+2001|Amaduka ya CarphaCom: Ibicuruzwa, Ohereza muri CSV, hanyuma uyishyire hano.
+2002|Hindura ku ijanisha, urugero 10 cyangwa -15
+2003|Hindura icyiciro nyamukuru
+2004|Hindura igiciro ku %
+2005|Genzura inkingi
+2006|Hitamo
+2007|Hitamo umubare ushaka kongeraho. Wuzuza ifishi imwe nyuma y'indi ku rupapuro rumwe: amafoto, umutwe, ibisobanuro, igiciro n'aho bigaragara. Bika, ikurikira ifunguke ifite isoko, icyiciro n'ahantu bimwe.
+2008|Nzahitamo nyuma
+2009|Hitamo icyo gukora
+2010|Kode
+2011|Ibara / ingano
+2012|Amabara (atandukanyijwe n'akitso)
+2013|Imiterere
+2014|Kora byinshi
+2015|Kora amatangazo menshi
+2016|Gusiba iyi nyandikorugero?
+2017|Gusiba burundu amatangazo {n}?
+2018|Ibisobanuro birambuye
+2019|Kuramo CSV yayo
+2020|Kuramo CSV y'urugero
+2021|Ibyinjijwe mbere
+2022|Aderesi ya Econarca
+2023|Econarca yahuje inkingi zawe n'imyanya yayo. Hindura izitari zo; umutwe n'igiciro ni byo byonyine bisabwa.
+2024|Hindura kimwe kimwe
+2025|Hindura inyandikorugero
+2026|Buri hererekanya rya USDC nyakuri hagati ya Econarca na blockchain, n'ihuza ryo kubigenzura ku mugenzuzi rusange.
+2027|Urugero rw'inyandikorugero
+2028|Ohereza muri CSV
+2029|Imyanya, umwe kuri buri murongo
+2030|Dosiye
+2031|Dosiye (CSV, TSV, Excel .xlsx, JSON cyangwa XML, kugeza ku bicuruzwa 5000)
+2032|Soza
+2033|Kuva
+2034|Imigezi y'ibicuruzwa ya Google Merchant (XML) na yo irakora.
+2035|Usanzwe ubifite mu mbonerahamwe?
+2036|Igiciro kinini
+2037|Amatangazo angahe
+2038|Nkoresha ku buryo busanzwe
+2039|Injiza uvuye muri dosiye
+2040|Injiza amatangazo
+2041|Injiza amatangazo uvuye muri dosiye
+2042|Injiza ibicuruzwa {n}
+2043|Kongera kwinjiza dosiye imwe bivugurura igiciro, ububiko n'inyandiko by'ibicuruzwa bifite kode imwe aho gukora kopi.
+2044|Inyandikorugero z'amatangazo
+2045|Fungura ibindi
+2046|Icyiciro nyamukuru cy'ibi bicuruzwa (cyo gushakisha n'urukurikirane nyamukuru)
+2047|Urukurikirane nyamukuru uyu munsi: {n} kuri {max} byakoreshejwe. Amatangazo arenze urugero aguma mu iduka ryawe no mu ishakisha.
+2048|Aderesi zanjye za USDC
+2049|Ihererekanya ryanjye kuri blockchain
+2050|Ibyiciro by'iduka ryanjye
+2051|Izina
+2052|Gishya
+2053|Icyiciro gishya
+2054|Igiciro gishya muri USDC
+2055|Inyandikorugero nshya
+2056|Nta hererekanya rirabaho.
+2057|Nta kibonetse. Gerageza andi magambo cyangwa ikindi cyiciro.
+2058|Ibya kera cyane
+2059|USDC gusa kuri uyu muyoboro. Andi mafaranga cyangwa imiyoboro birabura. Ihererekanya kuri blockchain ntirisubizwa inyuma.
+2060|Mu iduka ryanjye gusa
+2061|Ibyanjye gusa
+2062|Bifunguye
+2063|Impapuro
+2064|Byashyizwemo
+2065|Telefoni
+2066|Amashusho
+2067|Amashusho ari muri dosiye akururwa inyuma; azagaragara ku matangazo mu minota mike.
+2068|PrestaShop na OpenCart: kohereza kataloge muri CSV.
+2069|Ireba mbere
+2070|Ibibanziriza
+2071|Ibiciro biri muri dosiye biri muri {c}. 1 {c} ni USDC zingahe?
+2072|Amakuru y'igicuruzwa: kode, ububiko, imiterere, amabara, ingano
+2073|Ibicuruzwa bihora bigaragara mu iduka ryawe no mu ishakisha. Ibyiciro biri muri dosiye bihinduka ibyiciro by'iduka ryawe.
+2074|Shyira mu cyiciro cy'iduka
+2075|Guhindura vuba
+2076|Soma dosiye
+2077|USDC nyakuri
+2078|USDC nyakuri ntirarafungurwa. Kugeza ubu ibintu byose kuri Econarca ni USDC y'igerageza; uru rupapuro ruzuzura USDC nyakuri itangiye.
+2079|Amategeko y'ikigo gikemura amakimbirane
+2080|Umurongo
+2081|Imirongo
+2082|Imirongo yasimbutswe
+2083|Imirongo izasimbukwa
+2084|Bika usoze
+2085|Bika ukurikizeho
+2086|Banza ubike hasi aderesi yawe imwe ya USDC.
+2087|Bika inyandikorugero
+2088|Shakisha ukoresheje izina cyangwa kode
+2089|Reba amatangazo yanjye
+2090|Hitamo
+2091|Hitamo byose kuri uru rupapuro
+2092|Gurisha kuri USDC nyakuri
+2093|Ohereza USDC ku muyoboro wa {net} kuri iyi aderesi, uvuye kuri imwe muri aderesi zibitswe hasi. Yongerwa ku mafaranga yawe nyuma y'iyemeza rike.
+2094|Shyiraho igiciro
+2095|Shyiraho ububiko
+2096|Icyiciro cy'iduka
+2097|Izina ry'icyiciro cy'iduka (ubusa = nta na kimwe)
+2098|Shopify: Products, Export.
+2099|Erekana ku rukurikirane nyamukuru
+2100|Ingano (zitandukanyijwe n'akitso)
+2101|Byasimbutswe
+2102|Byashize
+2103|Intangiriro
+2104|Ububiko
+2105|Ububiko (ubusa = ntibubarwa)
+2106|Hagarara hano
+2107|Ubufasha
+2108|Inyandikorugero (si ngombwa)
+2109|Inyandikorugero n'ibyiciro
+2110|Inyandikorugero n'ibyiciro by'iduka
+2111|USDC y'igerageza
+2112|Amafaranga ari kuri aderesi ya Econarca ku mugenzuzi agomba buri gihe gupfuka USDC nyakuri y'abaturage bose; igenzura ry'igitabo ku rupapuro rw'Umucyo ryerekana imbere mu mibare.
+2113|Ikimenyetso gisubirwamo buri gihe umuturage yinjiye.
+2114|Iyi nyinjizwa yahagaritswe.
+2115|Banza uhitemo nibura itangazo rimwe.
+2116|Kuri aderesi yanjye
+2117|Ihererekanya
+2118|Banza ufungure intambwe ya kabiri (kode y'iyemeza) muri konti yawe.
+2119|Umugenzuzi wa USDC
+2120|Vugurura ireba mbere
+2121|Byavuguruwe
+2122|Shyiraho dosiye y'ibicuruzwa iturutse mu rindi duka ryawe cyangwa imbonerahamwe wujuje. Econarca imenya inkingi ubwayo; urazigenzura ukareba mbere y'uko hari igitangazwa.
+2123|Koresha ibisubizo byose {n}
+2124|Koresha imwe mu nyandikorugero zanjye
+2125|Iki
+2126|Ryari
+2127|Ryari (UTC)
+2128|Aho dosiye ishobora guturuka
+2129|Iyo hari amabara cyangwa ingano, umuguzi ahitamo kimwe mbere yo kwishyura. Iyo hari ububiko, itangazo ryerekana Byashize kuri zeru.
+2130|Byose hamwe byakuwemo
+2131|WooCommerce: Ibicuruzwa, Ohereza (CSV).
+2132|Andika izina ry'umwanya umwe kuri buri murongo. Ku rutonde ongeraho utudomo tubiri n'amahitamo atandukanyijwe n'akitso, ku mibare (umubare), na * ku iherezo niba ari ngombwa. Urugero: Ibara: Umukara, Umweru *
+2133|Kode yawe (SKU)
+2134|Igihugu cyawe kigereranywa uhereye kuri aderesi yawe ya interineti kugira ngo urubuga rufungukire mu rurimi rwawe; ushobora guhindura byombi igihe icyo ari cyo cyose.
+2135|Ibyiciro byawe bwite, bigaragara ku rupapuro rw'iduka ryawe. Ibyiciro nyamukuru bya Econarca ntibihinduka ku ishakisha n'urukurikirane nyamukuru.
+2136|eBay: Seller Hub, Raporo, Ibyakuruwe, amatangazo akora (CSV) cyangwa dosiye ya File Exchange.
+2137|imyanya
+2138|amatangazo
+2139|byakozwe na
+2140|ntibiri muri dosiye
+2141|ntibirashyirwaho
+2142|urupapuro {p} kuri {n}
+2143|byatanzwe na
+2144|nyakuri
+2145|USDC nyakuri
+2146|icyiciro
+2147|abakozi
+2148|ububiko
+2149|USDC y'igerageza
+2150|yego
+2151|Amatangazo mashya {a}, avuguruwe {b}, asimbutswe {c}.
+2152|Ibicuruzwa {a} biriteguye, imirongo {b} izasimbukwa.
+2153|Amatangazo {n}
+2154|Imirongo {n}
+2155|Kwamamaza n'imbuga nkoranyambaga
+2156|Amategeko n'impapuro
+2157|Umuziki n'amajwi
+2158|Ubuyobozi no gufasha abakiriya
+2159|Kwimuka no gutwara
+2160|Gusana ibikoresho na telefoni
+2161|Umusatsi n'ubwiza
+2162|Kwita no kurera abana
+2163|Ibirori no kugaburira
+2164|Ubufasha kuri mudasobwa
+2165|Gusana imodoka
+2166|Telefoni n'ibikoresho byazo
+2167|Mudasobwa na tableti
+2168|Ibikoresho byo mu rugo
+2169|Ubusitani no kwikorera
+2170|Ibikoresho
+2171|Impinja n'abana
+2172|Ibikinisho n'imikino
+2173|Inkweto n'imifuka
+2174|Ibitabo, filime n'umuziki
+2175|Ibiro n'ishuri
+2176|Ibyuma by'imodoka n'ibikoresho
+2177|Ubugeni n'ibyegeranywa
+2178|Inganda n'ubucuruzi
+2179|Ibirori n'impano
+2180|Inzu n'ubusitani
+2181|Ibinyobwa
+2182|Inyama n'amafi
+2183|Ubukorikori bwo mu karere
+2184|Gishya, ikindi (agasanduku kafunguwe)
+2185|Cyasanwe
+2186|Cyakoreshejwe
+2187|Ku byuma cyangwa cyapfuye
+2188|Umugabane wawe
+2189|Ibyo byose bibarirwa mu mugabane wawe w'ikigega cy'abatanga umusanzu, n'ibyo bitabarirwa, hamwe n'amatariki. Ubwishyu bujya kuri konti yawe ya Econarca.
+2190|Uko umugabane wawe ubarwa
+2191|Ibyo wagurishije ubwawe: iyo amafaranga y'umuguzi arekuriwe wowe, Econarca ifata komisiyo yayo. 70% by'iyo komisiyo bibarwa nk'amanota yawe.
+2192|Abo watumiye: iyo umuturage watumiye, utuye mu gihugu cyawe, agurishije ikintu, komisiyo yose ibarwa nk'amanota yawe mu mezi 24 ya mbere y'uwo muturage.
+2193|Ubudahemuka: amanota yawe akubwa na 1,0 mu kwezi kwawe kwa mbere uri umuturage, akazamuka buhoro buhoro kugeza kuri 2,0 nyuma y'amezi 24.
+2194|Ikigega cy'igihugu: buri kwezi, {p}% by'inyungu yabonetse mu gihugu cyawe bigabanywa abaturage bacyo hakurikijwe amanota yabo. Iyo abatanga umusanzu ari 20 cyangwa barenga, nta n'umwe ubona ibirenze 5% by'ikigega.
+2195|Ryari: igurishwa ribarwa mu kwezi amafaranga yarekuriwemo ugurisha. Uko kwezi kwishyurwa nyuma y'iminsi {d} kurangiye, Econarca imaze kugusuzuma. Igurishwa ryasubijwe amafaranga cyangwa ryahagaritswe ntiribarwa na rimwe, kandi igurishwa rikiri mu bubiko cyangwa mu mpaka ribarwa gusa iyo amafaranga arekuwe.
+2196|Urugero kuva mu ntangiriro kugeza ku iherezo
+2197|Muri Werurwe ugurisha igicuruzwa ku USDC 200. Komisiyo y'amaduka ni {r}%, bityo Econarca ifata USDC {f}: ubona amanota {p} (70%).
+2198|Ana, watumiye, agurisha ku USDC 500 muri Werurwe. Econarca ifata USDC {f}: ubona amanota {f} (100%, ni ukwezi kwe kwa 3).
+2199|Umaze amezi 12 uri umuturage, bityo ubudahemuka ni 1,5: ({a} + {b}) x 1,5 = amanota {c}.
+2200|Abaturage bose b'igihugu cyawe hamwe bafite amanota {t} muri Werurwe, kandi ikigega cy'igihugu cya Werurwe ni USDC 1 000. Igice cyawe: {c} / {t} = 1%, ni ukuvuga USDC 10,00.
+2201|Werurwe irangira ku ya 31 Werurwe; nyuma yo gutegereza iminsi {d}, uko kwezi gushobora kwishyurwa guhera ku ya 30 Mata. Econarca imaze kugusuzuma, USDC 10,00 zijya kuri konti yawe. Iyo umuguzi wa Ana asubizwa amafaranga, igurishwa rye ntiryari kubarwa kandi wari kubona bike.
+2202|Econarca isuzuma buri bwishyu mbere yo kubukora kandi ishobora guhagarika ubwishyu, urugero iyo ibonye ibicuruzwa by'ibinyoma hagati ya konti zifitanye isano. Nta kintu cyishyurwa ku kwiyandikisha gusa.
+2203|Ukwezi ku kwezi
+2204|Ukwezi
+2205|Ibyo wagurishije: komisiyo
+2206|Abaturage batumiwe: komisiyo
+2207|Ubudahemuka
+2208|Amanota
+2209|Ubwishyu
+2210|nta na kimwe uku kwezi
+2211|birimo gusuzumwa
+2212|guhera
+2213|Nta manota urabona. Atangirira ku igurishwa ryawe rya mbere ryarekuriwe cyangwa ku igurishwa rya mbere ry'umuturage watumiye.
+2214|Igurishwa ribarirwa wowe
+2215|Igurishwa
+2216|Komisiyo
+2217|Imimerere
+2218|Ribarwa muri
+2219|wowe
+2220|igerageza
+2221|mu mpaka
+2222|yishyurwa guhera
+2223|ntiribarwa
+2224|iyo amafaranga arekuwe
+2225|Nta na kimwe kugeza ubu.
+2226|Yinjiye
+2227|Ribarirwa wowe kugeza
+2228|Igurishwa ryarangiye
+2229|Komisiyo ivuye kuri bo
+2230|atuye mu kindi gihugu: ntibarwa
+2231|Ubwishyu wakiriye
+2232|Yishyuwe ku ya
+2233|Amafaranga y'urusobe na komisiyo za Econarca
+2234|Hari ibiguzi bibiri bitandukanye, kandi ntibivangwa na rimwe.
+2235|Komisiyo ya Econarca
+2236|Ijanisha rya buri gurisha Econarca ifata iyo amafaranga arekuriwe ugurisha. Ibiciro bigaragara ku rupapuro rw'Umucyo. Igice cy'inyungu ya komisiyo gisangirwa n'abaturage batanga umusanzu.
+2237|Amafaranga y'urusobe
+2238|USDC iba kuri blockchain. Buri yoherezwa kuri blockchain rigura amafaranga make yishyurwa urusobe (si Econarca). Ku rusobe Econarca ikoresha, akenshi ni igice gito cy'isenti; Econarca ikwereka ayo mafaranga mbere y'uko wemeza.
+2239|Ibibaho
+2240|Kuri blockchain?
+2241|Amafaranga y'urusobe
+2242|Ushyira USDC uvuye mu gikapu cyawe cyangwa ku isoko ry'ivunjisha kuri aderesi yawe ya Econarca
+2243|Igikapu cyawe cyangwa isoko ryawe bishyura iyoherezwa kuri aderesi yawe. Kuyimurira mu gikapu cy'ububiko cya Econarca bigura amafaranga make ya kabiri, akurwa ku mubare wakiriwe.
+2244|Uragura ikintu: amafaranga ajya mu bubiko
+2245|oya
+2246|nta na kimwe: USDC isanzwe iri mu gikapu cy'ububiko cya Econarca; inyandiko gusa ni zo zihinduka
+2247|Amafaranga arekurirwa ugurisha
+2248|nta na kimwe
+2249|Umuguzi asubizwa amafaranga
+2250|Wakira umugabane wawe w'ikigega cy'abatanga umusanzu
+2251|nta na kimwe: ujya kuri konti yawe ya Econarca
+2252|Wohereza USDC hanze: mu gikapu cyawe, ku wundi muntu cyangwa ku isoko ry'ivunjisha
+2253|uyishyura wowe, yerekanwa mbere yo kwemeza kandi yongerwa ku mubare
+2254|Econarca ibika USDC ya buri muturage mu gikapu cyayo cy'ububiko, bityo kugura, kugurisha, gusubiza amafaranga n'ubwishyu muri Econarca ntibyimura igiceri na kimwe kuri blockchain kandi nta mafaranga y'urusobe. Blockchain ikoreshwa gusa iyo USDC yinjiye cyangwa isohotse. Buri yoherezwa nk'iryo rigaragara mu mushakashatsi rusange.
+2255|Akira USDC
+2256|Aderesi yawe bwite ya USDC. Yoherezaho USDC uvuye mu gikapu cyangwa isoko iryo ari ryo ryose, ku rusobe rwa {net} gusa.
+2257|Amafaranga y'urusobe: urusobe rwishyuza uwohereza iyoherezwa kuri iyi aderesi. Hanyuma Econarca yimurira USDC mu gikapu cyayo cy'ububiko, ibintu ubu bigura hafi USDC {f}; bikurwa ku mubare wakiriwe. Econarca nta na kimwe ifataho.
+2258|Fata aderesi yawe ya USDC kugira ngo wakire amafaranga uvuye mu gikapu cyangwa isoko iryo ari ryo ryose.
+2259|Kora aderesi yanjye ya USDC
+2260|Ohereza USDC
+2261|Kuri aderesi: igikapu cyawe, igikapu cy'undi muntu cyangwa isoko ry'ivunjisha
+2262|Amafaranga y'urusobe ubu: USDC {f}, yongerwa ku mubare kandi yishyurwa urusobe, si Econarca.
+2263|Igiteranyo gikurwa kuri konti yawe
+2264|amafaranga y'urusobe
+2265|Nta kintu cyishyurwa ku kwiyandikisha gusa.
+2266|Umugabane wawe: uko ubarwa, hamwe n'urugero
+2267|Amafaranga y'urusobe
+2268|Aderesi yawe bwite ya USDC iriteguye.
+2269|Aderesi bwite ntiziriteguye. Ongera ugerageze nyuma.
+2270|Iyi ni aderesi iri muri Econarca. Kugira ngo wishyure umuturage, koresha Econarca ubwayo: nta mafaranga y'urusobe.
+2271|Aderesi igomba kuba 0x ikurikiwe n'inyuguti n'imibare 40.
+2272|Yimuriwe mu gikapu cy'ububiko
+2273|Hishyuwe amafaranga y'urusobe yo kwimura
+2274|Konti yawe igomba guhaza umubare n'amafaranga y'urusobe.
+2275|Nta butumwa bwa email bwo kwamamaza bwakirwa.
+2276|Ibitekerezo bitasabwe ku bijyanye na serivisi z'urubuga, SEO, kwamamaza n'ibindi nk'ibyo bishyirwa ku rutonde rw'abirabura mu buryo bwikora kandi bigatangwaho raporo nka spam ku mutanga serivisi za email w'uwohereje.
+2277|Econarca yubaka kandi igacunga izi serivisi ubwayo. Niba ushaka kwerekana ubuhanga bwawe muri SEO cyangwa kwamamaza, ba umuturage maze uzane abantu nyabo bacururiza hano: ubona komisiyo ku bucuruzi bwabo, kandi ubwo ni bwo buryo bwonyine serivisi zishyurwamo kuri Econarca.
+2278|Econarca ni udushya ushobora gufasha kubaka kugira ngo tubeho neza, cyangwa ushobora gukomeza urugendo rwawe gusa.
+2279|Abaturage bafite konti ya Econarca ni bo bonyine bashobora kohereza ubutumwa na raporo. Banza winjire cyangwa ube umuturage.
+2280|Igenzura rya spam: andika igisubizo cy'iteranya
+2281|Ubutumwa busa n'ubwikora ntibwoherejwe.
+2282|Igihe cy'igenzura cyarangiye. Kemura iteranya rishya hanyuma wongere wohereze.
+2283|Ifishi yoherejwe vuba cyane. Tegereza gato hanyuma wongere wohereze.
+2284|Igisubizo si cyo. Gerageza iteranya rishya.
+2285|Abantu nyabo gusa.
+2286|Buri konti ni iy'umuntu cyangwa ikigo nyacyo gifite umwirondoro nyawo. Konti zifungurwa kugira ngo zuzuze sisitemu zacu spam zirasibwa, zigahagarikwa burundu kandi zigatangwaho raporo ku nzego z'ubuyobozi.
+2287|Kugeza igihe uzemeza umwirondoro wawe ukoresheje indangamuntu cyangwa impapuro z'ikigo, ushobora gushyira ibintu ku mapaji rusange nk'amakuru inshuro imwe gusa mu minsi ibiri.
+2288|Niyandikishije nkoresheje umwirondoro wanjye nyawo kandi nemera aya mategeko.
+2289|Emeza ko wiyandikisha ukoresheje umwirondoro wawe nyawo kandi wemera amategeko arwanya spam.
+2290|Email za spam zerekeye serivisi z'urubuga, SEO cyangwa kwamamaza zishyirwa ku rutonde rw'abirabura kandi zigatangwaho raporo mu buryo bwikora. Urashaka kwerekana ubuhanga bwawe? Ba umuturage, uzane abantu nyabo bacuruza, maze ubone komisiyo.
+2291|Amatangazo
+2292|ID y'urunigi
+2293|Econarca yohereza gusa ku muyoboro wa {net}. Genzura ko ikotomoni cyangwa isoko ry'ivunjisha wohereza muri ryakira USDC kuri {net}; bitabaye ibyo amafaranga ashobora kubura.
+2294|Aderesi yakira yakira USDC kuri {net}.
+2295|Emeza ko aderesi yakira yakira USDC kuri uyu muyoboro.
+2296|Umusoro wo mu mukino n'ibya gasutamo nyabyo ni ibintu bibiri bitandukanye.
+2297|Imisoro yo gutumiza no kohereza mu mahanga ya Econarca ni igice cy'umukino: guverineri wa buri gihugu, watowe n'abaturage, ashyiraho igipimo, kandi amafaranga ajya mu isanduku ya leta y'icyo gihugu, igabanywa abaturage ku nyungu za bose.
+2298|Imisoro nyayo ya gasutamo, TVA n'amategeko agenga ibicuruzwa bifatika byoherezwa hagati y'ibihugu nyabyo ni ibindi bitandukanye. Ibihugu nyabyo ni byo bibishyiraho hanze ya Econarca, kandi umuguzi n'umucuruzi bagomba kubyubahiriza. Econarca ntibikusanya, kandi umusoro wo mu mukino ntubisimbura.
+2299|Umusoro wo gutumiza ni umusoro wo mu mukino w'igihugu cy'umuguzi. Imisoro nyayo ya gasutamo n'amahoro yo kohereza ibicuruzwa bifatika ni ibindi bitandukanye kandi bikurikiza amategeko y'ibihugu nyabyo.
+2300|Ibindi
+2301|Uyu ni umusoro wo mu mukino; ujya mu isanduku ya leta y'igihugu cyawe. Gasutamo nyayo ku bicuruzwa bifatika ishyirwaho n'ibihugu nyabyo, si hano.
+2302|mu mukino, mu isanduku ya leta; gasutamo nyayo iratandukanye
+2303|Igipimo cy'ivunjisha
+2304|Agaciro ka USDC 1 mu mafaranga nyayo. USDC ni idolari ry'ikoranabuhanga: USDC 1 ishobora kuvunjwamo idolari 1 ry'Amerika. Ibipimo bihinduka buri munsi; banki yawe cyangwa isoko ry'ivunjisha bishobora gutanga igipimo gitandukanye gato.
+2305|Ifaranga
+2306|igihugu cyawe
+2307|Agaciro ka USDC 1 mu mayero, amadolari, yeni n'andi mafaranga yose, kavugururwa buri munsi.
+2308|Emeza umwirondoro wawe
+2309|Econarca ni iy'abantu nyabo n'ibigo nyabyo. Abaturage bemejwe bashyiraho ibintu mu bwisanzure; kugeza icyo gihe ushobora gushyira ibintu ku mapaji rusange nk'amakuru n'ikibuga inshuro imwe mu minsi ibiri.
+2310|Umwirondoro wawe wemejwe.
+2311|Inyandiko zawe zitegereje gusuzumwa.
+2312|Uzabona email nizimara gusuzumwa.
+2313|Inyandiko zawe za nyuma ntizemewe.
+2314|Ndemeza
+2315|jyewe ubwanjye, nkoresheje indangamuntu
+2316|ikigo cyanjye, nkoresheje impapuro zacyo z'iyandikishwa
+2317|Amazina yuzuye yemewe n'amategeko, cyangwa izina ryanditswe ry'ikigo
+2318|Inyandiko
+2319|Indangamuntu
+2320|Uruhushya rwo gutwara ibinyabiziga
+2321|Icyemezo cy'iyandikishwa ry'ikigo
+2322|Nimero y'iyandikishwa ry'ikigo (ibigo gusa)
+2323|Amafoto y'inyandiko: imbere, inyuma n'ifoto yawe uyifashe (kugeza kuri 3)
+2324|Itsinda risuzuma rya Econarca ni ryo ryonyine ribona aya mafoto. Asibwa nyuma y'iminsi 30 icyemezo gifashwe; igisubizo ni cyo cyonyine kibikwa.
+2325|Ohereza ngo isuzumwe
+2326|Umwirondoro wemejwe
+2327|Murakoze. Inyandiko zawe zitegereje gusuzumwa; uzabona ubutumwa nizimara gusuzumwa.
+2328|Kugeza igihe umwirondoro wawe uzemezwa, ushobora gushyira ibintu hano inshuro imwe mu minsi ibiri. Emeza umwirondoro wawe kugira ngo ushyireho byinshi.
+2329|Umwirondoro wawe wamaze kwemezwa.
+2330|Inyandiko zawe zamaze gutegereza gusuzumwa.
+2331|Andika amazina yawe yuzuye yemewe n'amategeko, cyangwa izina ryanditswe ry'ikigo.
+2332|Andika nimero y'iyandikishwa ry'ikigo.
+2333|Ongeraho ifoto y'inyandiko.
+2334|Kubikuza amafaranga kuri konti yawe byahagaritswe mu gihe Econarca iyisuzuma. Andikira ubufasha niba ukeneye ubufasha.
+2335|Ashobora kubikuzwa: {a} USDC. Afashwe avuye mu igurisha rya vuba: {h} USDC, azarekurwa ku wa {d}.
+2336|Amafaranga y'igurisha ashobora kubikuzwa nyuma y'iminsi {n} amafaranga y'umuguzi akurekuriwe. Abacuruzi bashya bategereza iminsi 14; nyuma y'iminsi 90 n'igurisha 10 ryarangiye nta mpaka bazitsinzwe, gutegereza ni iminsi 7. Ibi birinda abaguzi n'abacuruzi b'inyangamugayo uburiganya.
+2337|Igice cy'amafaranga yawe kivuye mu igurisha rya vuba kandi kiracyafashwe. Uzagikuza igihe gufatwa kuzaba kurangiye; itariki iri mu ikotomoni yawe.
+2338|Byishyuwe, bitegereje umucuruzi
+2339|Komande irategurwa
+2340|Byoherejwe
+2341|Byagejejweyo
+2342|Byakiriwe
+2343|Uko bihagaze ku mutwara
+2344|Ndategura komande
+2345|Ku mapaki, andika nimero yo gukurikirana iturutse ku mutwara cyangwa ku iposita. Econarca ikurikirana ipaki kandi ikerekana ko komande yagejejweyo igihe umutwara abikoze.
+2346|Byatanzwe intoki, nta mutwara
+2347|Erekana ko byoherejwe
+2348|Iyi komande ntishobora guhindurwa ubu.
+2349|Andika nimero yo gukurikirana iturutse ku mutwara cyangwa ku iposita, cyangwa uhitemo gutanga intoki.
+2350|Umuguzi abona ko utegura komande.
+2351|Byerekanywe ko byoherejwe. Umuguzi ashobora gukurikirana ipaki.
+2352|Inyemezabuguzi
+2353|Inyemezabuguzi
+2354|Iyo ubucuruzi bugurishije kuri Econarca, inyemezabuguzi itangwa mu buryo bwikora igihe igurisha rirangiye, iriho amakuru y'impande zombi n'amafaranga muri USDC no mu ifaranga ry'imbere mu gihugu rya buri ruhande icyo gihe. Umucuruzi n'umuguzi bayisanga hano kandi bashobora kuyicapa cyangwa kuyibika nka PDF.
+2355|Amakuru yawe y'inyemezabuguzi
+2356|Nimero y'umusoro cyangwa TVA (si itegeko)
+2357|Nusiga ubusa, Econarca ikoresha umwirondoro wawe wemejwe, amakuru y'ikigo ari ku ipaji y'iduka ryawe, n'umujyi wawe n'igihugu cyawe.
+2358|Itariki
+2359|Igerageza
+2360|Nta nyemezabuguzi zirahari. Zigaragara iyo igurisha ry'ubucuruzi rirangiye.
+2361|Kugira ngo utange inyemezabuguzi z'igurisha ryawe, fungura ipaji y'iduka.
+2362|Ipaji y'iduka
+2363|Capa cyangwa ubike nka PDF
+2364|USDC y'igerageza: nta mafaranga nyayo yishyuwe. Iyi si inyandiko y'umusoro.
+2365|Nimero y'umusoro cyangwa TVA
+2366|Umwirondoro wemejwe kuri Econarca
+2367|Umubare
+2368|Agaciro mu ifaranga ry'imbere mu gihugu igihe cy'igurisha
+2369|USDC ni idolari ry'ikoranabuhanga (1 USDC = idolari 1 ry'Amerika). Ibipimo byanditswe ku wa {at}, isoko: {src}. Ikigo cy'imisoro gishobora gusaba igipimo cyacyo cyemewe (urugero igipimo cya banki nkuru cy'uwo munsi).
+2370|Yatanzwe mu buryo bwikora na Econarca ishingiye ku makuru umucuruzi n'umuguzi batanze ku mwirondoro wabo. Umucuruzi ni we ushinzwe kubahiriza amategeko y'inyemezabuguzi n'imisoro y'igihugu cye, nka sisitemu z'igihugu z'inyemezabuguzi z'ikoranabuhanga.
+2371|Umusoro wo gutumiza wo mu mukino (isanduku ya leta y'igihugu kuri Econarca, si umusoro nyawo)
+2372|Byabitswe. Inyemezabuguzi nshya zikoresha aya makuru.
+2373|Amafaranga ntashobora kurenza ayo icyifuzo cyasabye.
+2374|Amafaranga yose hamwe arenze ingengo y'imari y'iki cyiciro.
+2375|Ubutumwa bwahinduwe.
+2376|Igitekerezo cyahinduwe.
+2377|Itangazo ryahinduwe.
+2378|Uwanditse wenyine ni we ushobora guhindura iri tangazo.

@@ -1,0 +1,52 @@
+{% extends layout %}{% from "_pager.html" import pager %}{% block title %}{{ t("Your share") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Your share") }}</h1>
+<p class="soft">{{ t("Everything that counts for your share of the contributors' pool, and everything that does not, with dates. Payouts go to your Econarca balance.") }} <a href="/invite">{{ t("Your invitation link") }}</a></p>
+
+<section class="plate" style="max-width:760px"><h2>{{ t("How your share is worked out") }}</h2>
+<ol class="steps-plain">
+<li>{{ t("Your own sales: when a buyer's money is released to you, Econarca keeps its commission. 70% of that commission counts as points for you.") }}</li>
+<li>{{ t("People you invited: when a citizen you invited, who lives in your country, makes a sale, the whole commission counts as points for you, during that citizen's first 24 months.") }}</li>
+<li>{{ t("Loyalty: your points are multiplied by 1.0 in your first month as a citizen, rising evenly to 2.0 after 24 months.") }}</li>
+<li>{{ t("The country's pool: each month, {p}% of the profit made in your country is shared among its citizens in proportion to their points. With 20 or more contributors nobody takes more than 5% of the pool.").replace("{p}", d.pct|string) }}</li>
+<li>{{ t("When: a sale counts in the month the money was released to the seller. That month is paid {d} days after it ends, after Econarca has checked it. Refunded or cancelled sales never count, and a sale still in escrow or in dispute counts only once it is released.").replace("{d}", d.hold|string) }}</li>
+</ol>
+{% set f1 = 200 * shop_bp / 10000 %}{% set f2 = 500 * shop_bp / 10000 %}{% set pts = (f1 * 0.7 + f2) * 1.5 %}
+<details open><summary><b>{{ t("Example from start to end") }}</b></summary>
+<ul class="steps-plain">
+<li>{{ t("In March you sell a product for 200 USDC. The shop commission is {r}%, so Econarca keeps {f} USDC: you get {p} points (70%).").replace("{r}", "%.1f"|format(shop_bp / 100)).replace("{f}", "%.2f"|format(f1)).replace("{p}", "%.2f"|format(f1 * 0.7)) }}</li>
+<li>{{ t("Ana, whom you invited, sells for 500 USDC in March. Econarca keeps {f} USDC: you get {f} points (100%, it is her 3rd month).").replace("{f}", "%.2f"|format(f2)) }}</li>
+<li>{{ t("You have been a citizen for 12 months, so loyalty is 1.5: ({a} + {b}) x 1.5 = {c} points.").replace("{a}", "%.2f"|format(f1 * 0.7)).replace("{b}", "%.2f"|format(f2)).replace("{c}", "%.2f"|format(pts)) }}</li>
+<li>{{ t("All citizens of your country together have {t} points in March and the country's pool for March is 1,000 USDC. Your part: {c} / {t} = 1%, that is 10.00 USDC.").replace("{t}", "{:,.2f}".format(pts * 100)).replace("{c}", "%.2f"|format(pts)) }}</li>
+<li>{{ t("March ends on 31 March; after the {d}-day hold the month can be paid from 30 April. Once Econarca has checked it, 10.00 USDC arrive in your Econarca balance. If Ana's buyer had been refunded, her sale would not count and you would get less.").replace("{d}", d.hold|string) }}</li>
+</ul></details>
+<p class="soft">{{ t("Econarca checks every payout before it is made and may hold back a payout, for example when it sees fake sales between linked accounts. Nothing is paid for sign-ups alone.") }}</p></section>
+
+<h2>{{ t("Month by month") }}</h2>
+<table class="alist cards"><thead><tr><th>{{ t("Month") }}</th><th class="num">{{ t("Your sales: commission") }}</th><th class="num">{{ t("Invited citizens: commission") }}</th><th class="num">{{ t("Loyalty") }}</th><th class="num">{{ t("Points") }}</th><th>{{ t("Payout") }}</th></tr></thead><tbody>
+{% for r in d.months %}<tr><td data-l="{{ t('Month') }}"><b>{{ r.m.strftime("%Y-%m") }}</b> <small>{{ t("real USDC") if r.cur == "usdc" else t("test USDC") }}</small></td>
+<td data-l="{{ t('Your sales: commission') }}" class="num">{{ r.own|usdc }} &rarr; {{ r.own_pts|usdc }}</td><td data-l="{{ t('Invited citizens: commission') }}" class="num">{{ r.referred|usdc }}</td>
+<td data-l="{{ t('Loyalty') }}" class="num">{{ "%.2f"|format(r.loyalty) }}</td><td data-l="{{ t('Points') }}" class="num">{{ r.score|usdc }}</td>
+<td data-l="{{ t('Payout') }}">{% if r.run %}{% if r.paid %}<span class="stamp stamp-completed">{{ t("paid") }}</span> {{ r.paid|usdc }}{% else %}{{ t("nothing this month") }}{% endif %}{% elif r.ready %}{{ t("being checked") }}{% else %}{{ t("from") }} {{ r.payable_on.strftime("%d.%m.%Y") }}{% endif %}</td></tr>
+{% else %}<tr><td colspan="6"><p class="empty">{{ t("No points yet. They start with your first released sale or the first sale of a citizen you invited.") }}</p></td></tr>{% endfor %}</tbody></table>
+
+<h2>{{ t("Sales that count for you") }}</h2>
+<table class="alist cards"><thead><tr><th>{{ t("Sale") }}</th><th>{{ t("Seller") }}</th><th class="num">{{ t("Commission") }}</th><th>{{ t("State") }}</th><th class="num">{{ t("Points") }}</th><th>{{ t("Counts in") }}</th></tr></thead><tbody>
+{% for s in d.sales %}<tr><td data-l="{{ t('Sale') }}"><small>{{ "%06d"|format(s.id) }}</small> {{ s.title[:50] }}</td><td data-l="{{ t('Seller') }}">{{ t("you") if s.mine else s.seller }}</td>
+<td data-l="{{ t('Commission') }}" class="num">{{ s.platform_fee|usdc }} <small>{{ t("real") if s.currency == "usdc" else t("test") }}</small></td>
+<td data-l="{{ t('State') }}">{% if s.status == "completed" %}<span class="stamp stamp-completed">{{ t("released") }}</span>{% elif s.status in ("refunded", "cancelled") %}<span class="stamp stamp-refunded">{{ t("refunded") if s.status == "refunded" else t("cancelled") }}</span>{% elif s.status == "disputed" %}<span class="stamp stamp-disputed">{{ t("in dispute") }}</span>{% else %}<span class="stamp stamp-paid">{{ t("in escrow") }}</span>{% endif %}</td>
+<td data-l="{{ t('Points') }}" class="num">{% if s.points %}{{ s.points|usdc }}{% else %}0{% endif %}</td>
+<td data-l="{{ t('Counts in') }}">{% if s.status == "completed" %}{{ s.month.strftime("%Y-%m") }}, {{ t("paid from") }} {{ s.payable_on.strftime("%d.%m.%Y") }}{% elif s.status in ("refunded", "cancelled") %}{{ t("does not count") }}{% else %}{{ t("when the money is released") }}{% endif %}</td></tr>
+{% else %}<tr><td colspan="6"><p class="empty">{{ t("Nothing yet.") }}</p></td></tr>{% endfor %}</tbody></table>
+{{ pager(d.pg, d.pages, d.total, "/earnings?") }}
+
+<h2>{{ t("Citizens you introduced") }}</h2>
+<table class="alist cards"><thead><tr><th>{{ t("Citizen") }}</th><th>{{ t("Joined") }}</th><th>{{ t("Counts for you until") }}</th><th class="num">{{ t("Completed sales") }}</th><th class="num">{{ t("Commission from them") }}</th></tr></thead><tbody>
+{% for u in d.refs %}<tr><td data-l="{{ t('Citizen') }}"><a href="/profile/{{ u.id }}">{{ u.display_name }}</a></td><td data-l="{{ t('Joined') }}">{{ u.created_at.strftime("%d.%m.%Y") }}</td>
+<td data-l="{{ t('Counts for you until') }}">{% if not u.same %}{{ t("lives in another country: does not count") }}{% else %}{{ u.window_end.strftime("%d.%m.%Y") }}{% endif %}</td>
+<td data-l="{{ t('Completed sales') }}" class="num">{{ u.sales }}</td><td data-l="{{ t('Commission from them') }}" class="num">{{ u.fees|usdc }}</td></tr>
+{% else %}<tr><td colspan="5"><p class="empty">{{ t("Nobody yet.") }} <a href="/invite">{{ t("Your invitation link") }}</a></p></td></tr>{% endfor %}</tbody></table>
+
+{% if d.payouts %}<h2>{{ t("Payouts received") }}</h2>
+<table class="alist cards"><thead><tr><th>{{ t("Month") }}</th><th class="num">{{ t("Amount") }}</th><th>{{ t("Paid on") }}</th></tr></thead><tbody>
+{% for p in d.payouts %}<tr><td data-l="{{ t('Month') }}">{{ p.month.strftime("%Y-%m") }} <small>{{ t("real USDC") if p.currency == "usdc" else t("test USDC") }}</small></td><td data-l="{{ t('Amount') }}" class="num money">{{ p.amount|usdc }}</td><td data-l="{{ t('Paid on') }}">{{ p.created_at.strftime("%d.%m.%Y") }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+{% endblock %}

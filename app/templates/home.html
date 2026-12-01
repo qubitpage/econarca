@@ -1,0 +1,28 @@
+{% extends layout %}{% block body %}
+<section class="hero">
+  <div>
+    <h1>{{ t("A country you build by working.") }}</h1>
+    <p class="lede">{{ t("Offer a service, sell what you make, hire a builder. The work is real, the pay is in USDC, and the citizens run the nation.") }}</p>
+    {% if user %}<a class="btn" href="/listings/new">{{ t("New listing") }}</a>
+    {% else %}<a class="btn" href="/register">{{ t("Become a citizen") }}</a>{% endif %}
+  </div>
+  <figure>
+    <div class="hero-seal seal--draw" data-seal="econarca-{{ stats.citizens }}" data-layers="14" data-foil="1" data-w=".55"></div>
+    <figcaption>{{ t("The seal is redrawn each time a citizen joins.") }}</figcaption>
+  </figure>
+</section>
+{% if stats.citizens %}<dl class="census">
+  <div><dt>{{ t("Citizens") }}</dt><dd>{{ stats.citizens }}</dd></div>
+  <div><dt>{{ t("Listings") }}</dt><dd>{{ stats.listings }}</dd></div>
+  <div><dt>{{ t("Completed orders") }}</dt><dd>{{ stats.completed }}</dd></div>
+</dl>{% endif %}
+<h2 id="markets">{{ t("Markets") }}</h2>
+{% for key, name in MARKETS.items() %}
+<a class="sector m-{{ key }}" href="/market/{{ key }}">
+  <span class="sector-seal" data-seal="market-{{ key }}" data-layers="4" data-w="3.4"></span>
+  <span><b>{{ t(name) }}</b><small>{{ t(MARKET_INFO[key]) }}</small></span>
+  {% if counts.get(key) %}<span class="count" aria-label="{{ t('Listings') }}">{{ counts.get(key) }}</span>{% endif %}
+</a>{% endfor %}
+<h2>{{ t("Latest listings") }}</h2>
+{% with rows=latest %}{% include "_cards.html" %}{% endwith %}
+{% endblock %}

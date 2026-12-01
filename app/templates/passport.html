@@ -1,0 +1,51 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ t("Passport") }} - Econarca{% endblock %}{% block body %}
+{% if first %}<p class="welcome">{{ t("Welcome, citizen. This is your passport. Open it.") }}</p>{% endif %}
+<div class="book{% if first %} closed{% endif %}" data-book>
+  <button type="button" class="book-cover" aria-label="{{ t('Open your passport') }}">
+    <span class="bc-top">Econarca</span>
+    <span class="bc-seal" data-seal="nation-{{ n.code|lower }}" data-layers="9" data-w="1.1"></span>
+    <span class="bc-name">{{ k.native or n.name }}</span>
+    <span class="bc-word">{{ t("Passport") }}</span>
+    <span class="bc-hint">{{ t("Tap to open") }}</span>
+  </button>
+  <article class="plate passport book-page">
+    {{ pic(prof[1], "", "(min-width:800px) 760px, 100vw", "pp-vig") }}
+    {% if user.photo %}<div class="pp-photo"><img src="{{ photo(user.photo, 'l') }}" alt="{{ user.display_name }}" width="300" height="300"><span class="pp-stamp" data-seal="citizen-{{ user.id }}" data-layers="5" data-w="1"></span></div>
+    {% else %}<div class="pp-seal" data-seal="citizen-{{ user.id }}" data-layers="8" data-w=".9"></div>{% endif %}
+    <div>
+      <h1>{{ user.display_name }}</h1>
+      <dl class="facts">
+        <div><dt>{{ t("Citizen number") }}</dt><dd class="serial">EA{{ "%08d"|format(user.id) }}</dd></div>
+        <div><dt>{{ t("Country") }}</dt><dd>{% if flag(n.code) %}<img class="flagimg" src="{{ flag(n.code) }}" alt="" width="24" height="18" style="vertical-align:-2px;margin-right:6px">{% endif %}{{ n.name }}</dd></div>
+        <div><dt>{{ t("City or town") }}</dt><dd>{{ user.city or "-" }}</dd></div>
+        <div><dt>{{ t("Profession") }}</dt><dd>{{ t(prof[0]) }}</dd></div>
+        <div><dt>{{ t("Citizen since") }}</dt><dd>{{ user.created_at.strftime("%Y-%m-%d") }}</dd></div>
+        <div><dt>{{ t("Completed orders") }}</dt><dd>{{ did.done }}</dd></div>
+      </dl>
+      <p style="margin:10px 0 0"><a href="/me">{{ t("Edit my details") }}</a> · <a href="/invite">{{ t("Invite") }}</a> · <a href="/earnings">{{ t("Your share") }}</a> · <a href="/invoices">{{ t("Invoices") }}</a> · <a href="/identity">{% if user.kyc_status == "verified" %}{{ t("Identity verified") }}{% else %}{{ t("Verify your identity") }}{% endif %}</a> · <a href="/profile/{{ user.id }}">{{ t("See my public page") }}</a></p>
+    </div>
+    <div class="mrz" aria-hidden="true">{{ ("ECN<" ~ n.name ~ "<<" ~ user.display_name|replace(" ", "<") ~ "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<")|upper|truncate(40, True, "") }}<br>EA{{ "%08d"|format(user.id) }}{{ "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<" }}</div>
+  </article>
+</div>
+{% if invited %}<div class="flash" style="margin-top:18px">{{ t("A citizen proposed you for governor.") }} <a href="/c/{{ n.code }}/assembly">{{ t("Answer in the Assembly") }}</a></div>{% endif %}
+<h2>{{ t("Stamps") }}</h2>
+{% include "_stamps.html" %}
+<h2>{{ t("Institutions") }}</h2>
+<div class="stamps">
+  <a class="stamp-card" href="/c/{{ n.code }}/assembly">{{ pic("chamber", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Assembly") }}</b>
+    <small>{% if g.governor %}{{ t("Governor") }}: {{ g.governor.display_name }}{% else %}{{ t("No governor yet") }}{% endif %}. {% if g.my_vote %}{{ t("You voted.") }}{% else %}{{ t("Vote or stand as a candidate.") }}{% endif %}</small></a>
+  <a class="stamp-card" href="/c/{{ n.code }}">{{ pic("treasury", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Treasury") }}</b><small>{{ t("Your country, its taxes and what it holds.") }}</small></a>
+  <a class="stamp-card" href="/me">{{ pic("registry", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Registry") }}</b><small>{{ t("Your details and qualifications.") }} {{ did.quals }} {{ t("on file") }}.</small></a>
+  <a class="stamp-card" href="/#markets">{{ pic("street", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Markets") }}</b><small>{{ t("Buy services, goods and local produce.") }}</small></a>
+  <a class="stamp-card" href="/my/listings">{{ pic("workshop", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Workshop") }}</b><small>{{ t("Offer a service or a product.") }} {{ did.listings }} {{ t("listed") }}.</small></a>
+  <a class="stamp-card" href="/orders">{{ pic("depot", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Post office") }}</b><small>{{ t("Orders, deliveries and tracking numbers.") }}</small></a>
+  <a class="stamp-card" href="/wallet"><span class="sc-val">{{ my_balance|usdc }}</span><b>{{ t("Wallet") }}</b><small>{{ t("Your USDC, with every movement listed.") }}</small></a>
+  <a class="stamp-card" href="/firm">{{ pic("workshop", "", "(min-width:760px) 280px, 50vw") }}<b>{{ myfirm.name if myfirm else t("Company") }}</b><small>{% if firm_invites %}{{ firm_invites }} {{ t("invitation(s) wait for your answer.") }}{% else %}{{ t("Work with others under one name.") }}{% endif %}</small></a>
+<a class="stamp-card" href="/groups{% if my_groups %}?mine=1{% endif %}">{{ pic("trades", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Groups") }}</b><small>{% if group_wait %}{{ group_wait }} {{ t("request(s) to join wait for your answer.") }}{% elif my_groups %}{{ my_groups }} {{ t("group(s) you belong to.") }}{% else %}{{ t("Meet people who share your trade or interest.") }}{% endif %}</small></a>
+<a class="stamp-card" href="/court">{{ pic("court", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Court") }}</b><small>{% if cases %}{{ cases }} {{ t("case(s) wait for your vote.") }}{% else %}{{ t("Disputes judged by citizen juries.") }}{% endif %}</small></a>
+  <a class="stamp-card" href="/stats">{{ pic("registry", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Statistics office") }}</b><small>{{ t("Public figures of the whole economy.") }}</small></a>
+  <a class="stamp-card" href="/customs">{{ pic("port", "", "(min-width:760px) 280px, 50vw") }}<b>{{ t("Customs") }}</b><small>{{ t("Trade between countries") }}. {{ t("Import duty") }}: {{ "%.1f"|format(n.import_duty_bp / 100) }}%</small></a>
+</div>
+<h2>{{ t("Your first steps") }}</h2>
+<ol class="steps">{% for label, url, done in steps %}<li{% if done %} class="done"{% endif %}><a href="{{ url }}">{{ t(label) }}</a></li>{% endfor %}</ol>
+{% endblock %}

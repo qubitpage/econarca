@@ -1,0 +1,8 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Choose a new password") }}</h1>
+{% if bad %}<div class="plate narrow" style="margin-top:22px"><p style="margin:0">{{ t("This link has expired or was already used. Ask for a new one.") }}</p><p style="margin:12px 0 0"><a href="/forgot">{{ t("Send a new link") }}</a></p></div>
+{% else %}<form class="narrow" style="margin-top:22px" method="post" action="/reset"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="t" value="{{ token }}">
+<label for="r-pw">{{ t("New password") }}</label><div class="pwrow"><input id="r-pw" name="password" type="password" required minlength="8" autocomplete="new-password" autofocus><button type="button" class="alt small" data-pw data-show="{{ t('Show') }}" data-hide="{{ t('Hide') }}">{{ t("Show") }}</button></div>
+<small>{{ t("At least 8 characters.") }} {{ t("Other devices signed in to this account are signed out.") }}</small><br>
+<button>{{ t("Save the new password") }}</button></form>{% endif %}
+{% endblock %}

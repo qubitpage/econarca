@@ -1,0 +1,16 @@
+{% if rows %}<div class="notes">{% for l in rows %}
+<article class="note plate{% if l.photo %} has-pic{% endif %}">
+  {% if l.photo %}<a class="note-pic" href="/listing/{{ l.id }}" tabindex="-1"><img src="{{ photo(l.photo) }}" alt="" loading="lazy" width="480" height="360"></a>
+  {% else %}<span class="note-seal" data-seal="citizen-{{ l.seller_id }}" data-layers="4" data-w="1.5"></span>{% endif %}
+  <span class="note-market">{{ t(MARKETS[l.market]) }}{% if l.seller_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}</span>
+  <a class="note-title" href="/listing/{{ l.id }}">{{ l.title }}</a>
+  <span class="note-value">{{ l.price|usdc }}<small>USDC{% if l.currency == "usdc" %} <b class="real-tag">{{ t("real") }}</b>{% endif %}</small>{% if fx %}<small class="fxp">&asymp; {{ fxfmt(l.price, fx) }}</small>{% endif %}</span>
+  <span class="note-by">{% if l.shop_name %}<a href="/shop/{{ l.shop_id }}">{{ l.shop_name }}</a>{% else %}<a href="/profile/{{ l.seller_id }}">{{ l.seller_name }}</a>{% endif %}, {% if l.seller_city %}{{ l.seller_city }}, {% endif %}{{ l.nation_name }}</span>
+  {% if likes is defined and likes and user and l.seller_id == user.id %}<p class="thumbs own"><span class="th" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-up"/></svg></span><b>{{ l.score }}</b></p>
+  {% elif likes is defined and likes %}<form class="thumbs" method="post" action="/listing/{{ l.id }}/like"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ back }}">
+    <button class="th{% if mine.get(l.id) == 1 %} on{% endif %}" name="v" value="{{ 'none' if mine.get(l.id) == 1 else 'up' }}" aria-label="{{ t('Thumb up') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button>
+    <b>{{ l.score }}</b>
+    <button class="th dn{% if mine.get(l.id) == -1 %} on{% endif %}" name="v" value="{{ 'none' if mine.get(l.id) == -1 else 'down' }}" aria-label="{{ t('Thumb down') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button>
+  </form>{% endif %}
+</article>{% endfor %}</div>
+{% else %}<p class="empty">{{ t("No listings here yet. Yours can be the first.") }}</p>{% endif %}

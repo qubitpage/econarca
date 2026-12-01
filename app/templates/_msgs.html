@@ -1,0 +1,4 @@
+{% for m in rows %}<div class="msg{% if m.sender_id == user.id %} me{% endif %}{% if m.deleted %} gone{% endif %}" data-id="{{ m.id }}" id="m{{ m.id }}">{% if m.deleted %}<p><em>{{ t("Message deleted") }}</em></p>{% else %}<p>{{ m.body }}</p>{% endif %}<small>{{ m.created_at.strftime("%Y-%m-%d %H:%M") }}{% if m.edited_at and not m.deleted %} · {{ t("edited") }}{% endif %}</small>
+{% if m.sender_id == user.id and not m.deleted %}<details class="mtools"><summary>{{ t("Edit") }}</summary>
+<form method="post" action="/messages/m/{{ m.id }}/edit"><input type="hidden" name="csrf" value="{{ csrf }}"><textarea name="body" required maxlength="2000" aria-label="{{ t('Edit') }}">{{ m.body }}</textarea><button class="small">{{ t("Save") }}</button></form>
+<form method="post" action="/messages/m/{{ m.id }}/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Delete") }}</button></form></details>{% endif %}</div>{% endfor %}

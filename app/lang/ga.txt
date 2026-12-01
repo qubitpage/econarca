@@ -1,0 +1,2378 @@
+0|Margaí
+1|Sparán
+2|Orduithe
+3|Náisiúin
+4|Trédhearcacht
+5|Sínigh isteach
+6|Cláraigh
+7|Sínigh amach
+8|Mo phróifíl
+9|Díol
+10|Píolótach: USDC tástála amháin. Níl fíorairgead i gceist.
+11|Seirbhísí cianda
+12|Obair ar an láthair
+13|Siopaí
+14|Earraí athláimhe
+15|Áitiúil
+16|Fógraí is déanaí
+17|Níl aon rud anseo fós.
+18|Ríomhphost
+19|Pasfhocal
+20|Ainm taispeána
+21|Náisiún
+22|Cruthaigh cuntas
+23|Iarmhéid
+24|Faigh 1,000 USDC tástála
+25|Stair
+26|Fógra nua
+27|Margadh
+28|Teideal
+29|Cur síos
+30|Praghas (USDC)
+31|Foilsigh
+32|Ceannaigh anois
+33|Díoltóir
+34|Praghas
+35|Táille ardáin
+36|Cáin an náisiúin
+37|Faigheann an díoltóir
+38|Ceannaitheoir
+39|Stádas
+40|Marcáil mar seachadta
+41|Deimhnigh go bhfuarthas é
+42|Aisíoc an ceannaitheoir
+43|Iompróir
+44|Uimhir rianaithe
+45|Saoránaigh
+46|Státchiste
+47|Aschur
+48|Cáin ar sheirbhísí
+49|Cáin ar earraí
+50|Sábháil
+51|Fúmsa
+52|Scileanna agus ceirdeanna
+53|Cáilíochtaí
+54|Cuir cáilíocht leis
+55|Eisitheoir
+56|Bliain
+57|Nasc fianaise (https)
+58|dearbhaithe
+59|seiceáilte
+60|Orduithe críochnaithe
+61|Fógraí
+62|Dún an fógra
+63|íoctha
+64|seachadta
+65|críochnaithe
+66|aisíoctha
+67|faoi aighneas
+68|Tír a thógann tú le d'obair.
+69|Tairg seirbhís, díol a ndéanann tú, fostaigh tógálaí. Is obair fhíor í, íoctar in USDC í, agus is iad na saoránaigh a rialaíonn an náisiún.
+71|Glac páirt
+72|Mise
+73|Tír
+74|Saoránach ó
+75|Dearadh, cód, aistriúchán, teagasc: obair a sheachadtar ar líne.
+76|Tógálaithe, pluiméirí, leictreoirí, glantóirí: obair a dhéantar ag do sheoladh.
+77|Earraí nua ó shiopaí na saoránach féin.
+78|Earraí athláimhe, á ndíol ó shaoránach go saoránach.
+79|Bia, táirgí agus seirbhísí gar duit.
+80|Níl aon fhógra anseo fós. D'fhéadfadh do cheann féin a bheith ar an gcéad cheann.
+81|Níl aon ghluaiseacht fós. Faigh do chuid USDC tástála chun tosú.
+82|Níl aon ordú fós. Ceannaigh nó díol rud éigin agus beidh sé anseo.
+83|Níl aon cháilíocht curtha leis fós.
+84|Féach ar mo leathanach poiblí
+85|Sínigh isteach chun ceannach
+86|fianaise
+87|Dáileoir USDC tástála
+88|Ordú íoctha
+89|Ordú scaoilte
+90|Ordú aisíoctha
+91|Seiceáil an leabhair
+92|USDC tástála eisithe
+93|I ngach cuntas
+94|I sparáin na saoránach
+95|Sa chuntas urrúis
+96|I státchistí na náisiún
+97|Táillí ardáin bailithe
+98|Tá cuntas ar gach aonad a eisíodh.
+99|Neamhréir sa leabhar. Tá an t-oibreoir curtha ar an eolas.
+100|An domhan
+101|Roghnaigh cá dtiocfaidh tú isteach
+102|tíortha oscailte
+103|osclóidh níos déanaí
+104|Isteach
+105|Príomhchathair
+106|Teanga
+107|Cathracha
+108|Tíortha
+109|Athraigh tír
+110|An mhór-roinn ar fad
+111|Tapáil tír ar an léarscáil nó sa liosta.
+112|Cathair nó baile
+113|Cad a dhéanann tú?
+114|Gairm
+115|Institiúidí
+116|Tionól
+117|An Eoraip
+118|Meiriceá Thuaidh
+119|Meiriceá Theas
+120|An Afraic
+121|An Áise
+122|An Aigéine
+123|Taispeáin gach tír
+124|Taispeáin mo thír amháin
+125|Toghfaidh na saoránaigh gobharnóir anseo agus vótálfaidh siad ar cháin na tíre.
+126|Coinníonn sé an cháin ó gach ordú críochnaithe. Socraíonn na saoránaigh conas a chaitear í.
+127|Tá a saoránaigh, a státchiste agus a cánacha féin ag gach tír oscailte. Osclóidh tuilleadh tíortha de réir mar a fhásann an píolótach.
+128|Saoránach
+129|Feirmeoir nó saothraí
+130|Tógálaí
+131|Leictreoir, pluiméir nó suiteálaí
+132|Ceardaí nó déantóir
+133|Dearthóir, ríomhchláraitheoir nó gairmí ar líne
+134|Siopadóir
+135|Báicéir, cócaire nó úinéir bialainne
+136|Cúiréir nó tiománaí
+137|Allmhaireoir nó easpórtálaí
+138|Díoltóir earraí athláimhe
+139|Mo chuntas
+140|Sonraí an phas
+141|Slándáil
+142|Pasfhocal reatha
+143|Pasfhocal nua
+144|Athraigh an pasfhocal
+145|8 gcarachtar ar a laghad.
+146|Bain
+147|Taispeáin
+148|Folaigh
+149|Saoránach cheana féin?
+150|Nua anseo?
+151|Ní féidir do thír a athrú tar éis duit páirt a ghlacadh.
+152|Sínithe isteach mar
+153|Uimhir saoránaigh
+154|Cuir cáilíocht leis
+155|Glacann tú páirt mar shaoránach den tír a roghnaíonn tú. Ní úsáideann an píolótach ach USDC tástála.
+156|Ríomhphost nó pasfhocal mícheart.
+157|Próifíl sábháilte.
+158|Pasfhocal athraithe.
+159|Tá an pasfhocal reatha mícheart.
+160|Caithfidh 8 gcarachtar ar a laghad a bheith sa phasfhocal
+161|An iomarca iarrachtaí. Fan 15 nóiméad agus bain triail eile as.
+162|Fáilte, a shaoránaigh. Faigh do chuid USDC tástála chun tosú.
+163|Níl an tír seo oscailte fós.
+164|Roghnaigh tír atá oscailte
+165|Níl go leor USDC i do sparán.
+166|Cáilíocht curtha leis mar dhearbhaithe.
+167|Cáilíocht bainte.
+168|Tá an ríomhphost seo cláraithe cheana
+169|Cuireadh 1,000 USDC tástála le do sparán.
+170|Íoctha isteach sa chuntas urrúis. Dúradh leis an díoltóir é a sheachadadh.
+171|Marcáilte mar seachadta.
+172|Deimhnithe. Scaoileadh an t-airgead ón gcuntas urrúis chuig an díoltóir.
+173|Aisíoctha leis an gceannaitheoir.
+174|Déanann giúiré de thriúr saoránach a roghnaítear ar chrannchur breithiúnas ar aighnis.
+175|Cásanna oscailte
+176|Cásanna a d'éist giúiréithe
+177|Vótaí giúiré caite
+178|Cásanna ag fanacht le do vóta
+179|Cás
+180|Ordaithe
+181|Deir an ceannaitheoir
+182|Freagraíonn an díoltóir
+183|Gan freagra fós.
+184|Do chinneadh
+185|Tabhair an t-airgead ar ais don cheannaitheoir
+186|Íoc an díoltóir
+187|Do chúis
+188|Tá ainmneacha an cheannaitheora agus an díoltóra folaithe ón ngiúiré. Socraíonn dhá vóta an cás.
+189|Caith mo vóta
+190|Níl aon chás ag fanacht leat.
+191|Bhí tú ar ghiúiré i
+192|Do chásanna féin
+193|Tá giúiré de thriúr saoránach ag cinneadh.
+194|tar éis vótáil.
+195|Níl go leor saoránach ann do ghiúiré fós: socróidh an t-oibreoir.
+196|Conas a oibríonn an chúirt
+197|Osclaíonn an ceannaitheoir aighneas. Fanann an t-airgead sa chuntas urrúis.
+198|Roghnaítear triúr saoránach ón dá thír ar chrannchur. Ní féidir leis na páirtithe ná le saoránaigh taispeántais a bheith ina ngiúróirí.
+199|Is féidir leis an díoltóir freagra a thabhairt. Léann gach giúróir an dá thaobh agus vótálann le cúis scríofa.
+200|Socraíonn dhá vóta: téann an t-airgead ar ais chuig an gceannaitheoir, nó chuig an díoltóir.
+201|Is féidir leis an díoltóir aisíoc a dhéanamh fós, nó leis an gceannaitheoir deimhniú.
+202|Freagair an t-aighneas
+203|cás ag fanacht le do vóta.
+204|Aighnis á meas ag giúiréithe saoránach.
+205|Tá do vóta taifeadta. Go raibh maith agat as fónamh.
+206|Tá do fhreagra i gcomhad an cháis.
+207|Oifig staidrimh
+208|Staidreamh
+209|Stampaí
+210|is airde
+211|Figiúirí poiblí an gheilleagair ar fad, comhairthe ón leabhar. Áirítear trádáil saoránach taispeántais agus úsáideann sí USDC tástála.
+212|Trádáil i 30 lá
+213|Luas an airgid
+214|Scaipeadh an rachmais (Gini)
+215|Trádáil in aghaidh an lae
+216|Orduithe críochnaithe in aghaidh an lae
+217|Saoránaigh nua in aghaidh an lae
+218|saoránaigh
+219|saoránaigh taispeántais
+220|Meánphraghas de réir margaidh
+221|Cá bhfuil an t-airgead
+222|Luas an airgid: trádáil i 30 lá roinnte ar an USDC i gcúrsaíocht. Gini: ciallaíonn 0 go bhfuil an méid céanna ag gach duine, ciallaíonn 1 go bhfuil gach rud ag saoránach amháin.
+223|Figiúirí poiblí an gheilleagair ar fad.
+224|An chéad díol
+225|An chéad cheannach
+226|Vótálaí
+227|Deich n-ordú
+228|Cáilithe
+229|I mbun gnó
+230|Bhí oifig aige
+231|Giúróir
+232|Úinéir gnó
+233|Mo chuid fógraí
+234|Cuir leathanach an ghnó in eagar
+235|orduithe
+236|dúnta
+237|Dún
+238|Athoscail
+239|Scrios
+240|Scrios an fógra seo go buan?
+241|Níl aon fhógra agat fós.
+242|Cuir an fógra in eagar
+243|Grianghraif
+244|Clúdach
+245|Cuir grianghraif leis
+246|eile ceadaithe
+247|Chun grianghraf a athsholáthar, ticeáil Bain ar an seancheann agus cuir an ceann nua leis.
+248|Cealaigh an t-ordú seo agus faigh an t-airgead ar ais?
+249|Cealaigh an t-ordú
+250|Aighneas
+251|Fanann an t-airgead sa chuntas urrúis. Is féidir leis an díoltóir aisíoc a dhéanamh, nó leis an gceannaitheoir deimhniú; socróidh cúirt na saoránach an chuid eile.
+252|Tá rud éigin cearr
+253|Cad a chuaigh mícheart?
+254|Oscail aighneas
+255|Bain an pictiúr
+256|Scrios leathanach an ghnó? Fanfaidh do chuid fógraí.
+257|Scrios leathanach an ghnó
+258|Bain an grianghraf
+259|cealaithe
+260|Ordú cealaithe. Tá do chuid USDC ar ais i do sparán.
+261|Aighneas oscailte. Fanann an t-airgead sa chuntas urrúis go dtí go réitítear é.
+262|Léirmheas bainte.
+263|Fógra nuashonraithe.
+264|Fógra athoscailte.
+265|Fógra dúnta. Is féidir leat é a athoscailt am ar bith.
+266|Fógra scriosta.
+267|Grianghraf bainte.
+268|Pictiúr bainte.
+269|Leathanach an ghnó scriosta. Fanann do chuid fógraí ar do phróifíl.
+270|Ordú cealaithe
+271|Fotha
+272|Rangú
+273|Teachtaireachtaí
+274|Teachtaireacht
+275|Gach tír
+276|An ceantar áitiúil
+277|An tír ar fad
+278|Gach rud
+279|Ordaigh
+280|Is nuaí
+281|Is mó a thaitníonn
+282|Praghas is ísle
+283|Ordóg suas
+284|Ordóg síos
+285|Léirmheasanna
+286|Níl aon léirmheas fós. Ní féidir ach le ceannaitheoirí a chríochnaigh ordú ceann a scríobh.
+287|Fiafraigh den díoltóir ar dtús
+288|Grianghraif (suas le 6)
+289|Athraítear méid na ngrianghraf go huathoibríoch. Is é an chéad cheann an clúdach.
+290|Socraigh leathanach do ghnó
+291|Iompróir (aimsithe go huathoibríoch)
+292|Do léirmheas
+293|Scríobh léirmheas
+294|Réaltaí
+295|Conas a bhí sé?
+296|Seiceáil cad a léamar ó do CV
+297|Ní shábháiltear aon rud go dtí go ndeimhníonn tú. Ceartaigh aon rud atá mícheart. Ní choinnítear an comhad CV féin.
+298|Ceannteideal
+299|Sábháil ar mo phróifíl
+300|Cealaigh
+301|Cuir leis
+302|Leathanach do ghnó
+303|Ainm an ghnó
+304|Cad a thairgeann tú?
+305|Siopa, ceardlann, cleachtas, seastán feirme: leathanach amháin a bhailíonn a dtairgeann tú. Níl ach an t-ainm ag teastáil; cuir an chuid eile leis nuair is mian leat.
+306|Faoin ngnó (roghnach)
+307|Pictiúr nó lógó (roghnach)
+308|Féach ar an leathanach poiblí
+309|Táirgí
+310|Seirbhísí
+311|Táirgí agus seirbhísí
+312|Bia agus táirgí áitiúla
+313|Cuir in eagar
+314|Ar tairiscint
+315|Gnó
+316|ag fanacht le freagra
+317|ag iarraidh teagmháil a dhéanamh leat
+318|Níl aon chomhrá fós. Úsáid Fiafraigh den díoltóir ar fhógra, nó Teachtaireacht ar phróifíl.
+319|Faoi
+320|Gach teachtaireacht
+321|Saoránach taispeántais é seo agus ní féidir leis teachtaireachtaí a fhreagairt.
+322|Tá an comhrá seo dúnta.
+323|Tá d'iarratas ag fanacht. Is féidir leat scríobh arís nuair a ghlactar leis.
+324|Cuir tú féin in aithne. Iarratas teagmhála is ea an chéad teachtaireacht.
+325|Scríobh teachtaireacht
+326|Seol
+327|Rangú agus staidreamh
+328|USDC i gcúrsaíocht
+329|Seasamh
+330|Tuilltear é le horduithe críochnaithe, léirmheasanna maithe, cáilíochtaí seiceáilte, vótáil agus oifig a bheith agat. Laghdaíonn aisíocaíochtaí é.
+331|Níl pointí ag aon duine fós.
+332|Ranníocaíocht phoiblí
+333|Cáin a íocadh isteach sa státchiste náisiúnta trí dhíolacháin chríochnaithe.
+334|Níor íocadh aon cháin fós.
+335|Sraith na dtíortha
+336|Trádáil de réir margaidh
+337|Núíosach
+338|Cónaitheoir
+339|Saoránach iontaofa
+340|Máistir
+341|Colún an náisiúin
+342|Do ghrianghraf
+343|Uaslódáil grianghraf
+344|Líon mo phróifíl ó mo CV
+345|Comhad CV (PDF, Word .docx nó téacs)
+346|Léigh mo CV
+347|Léimid é, taispeánaimid duit a bhfuaireamar agus deimhníonn tú. Ní choinnítear an comhad.
+348|Máistir-tíleálaí, 12 bliana taithí
+349|Naisc chuig do leathanaigh eile
+350|Leathanach do do shiopa, do cheardlann nó do chleachtas. Taispeántar é ar do phróifíl agus bailíonn sé a dtairgeann tú.
+351|Grianghraf sábháilte.
+352|Tá leathanach do ghnó sábháilte.
+353|Go raibh maith agat. Tá do léirmheas poiblí.
+354|Líonadh an phróifíl ó do CV. Seiceáil í agus ceartaigh aon rud atá mícheart.
+355|Pas
+356|Oscail do phas
+357|Tapáil chun oscailt
+358|Taispeántas
+359|Fáilte, a shaoránaigh. Seo é do phas. Oscail é.
+360|Cuir mo shonraí in eagar
+361|Gobharnóir
+362|Níl gobharnóir ann fós
+363|Vótáil tú.
+364|Vótáil nó seas mar iarrthóir.
+365|Do thír, a cánacha agus a bhfuil aici.
+366|Clárlann
+367|Do shonraí agus do cháilíochtaí.
+368|ar comhad
+369|Ceannaigh seirbhísí, earraí agus táirgí áitiúla.
+370|Ceardlann
+371|Tairg seirbhís nó táirge.
+372|fógartha
+373|Oifig an phoist
+374|Orduithe, seachadtaí agus uimhreacha rianaithe.
+375|Do chuid USDC, le gach gluaiseacht liostaithe.
+376|Cúirt
+377|Aighnis á meas ag giúiréithe saoránach. Osclóidh níos déanaí.
+378|Custaim
+379|Trádáil idir tíortha. Osclóidh níos déanaí.
+380|Do chéad chéimeanna
+381|Faigh do chuid USDC tástála
+382|Abair cá bhfuil cónaí ort agus cad a dhéanann tú
+383|Tairg seirbhís nó táirge
+384|Vótáil ar son gobharnóra
+385|Ceannaigh nó díol uair amháin
+386|Mhol saoránach thú mar ghobharnóir.
+387|Freagair sa Tionól
+388|Toghann na saoránaigh an gobharnóir gach mí. Socraíonn an gobharnóir na cánacha laistigh de theorainneacha seasta.
+389|Socróidh an chéad toghchán.
+390|Athraigh na cánacha
+391|Teorainneacha: seirbhísí 1 go 5%, earraí 0.5 go 2%. Baineann sé le horduithe nua amháin.
+392|Toghchán
+393|Dúnann ar
+394|vótaí caite
+395|vótaí
+396|Molta ag
+397|Do vóta
+398|Vótáil
+399|Níl aon iarrthóir fós. Bí ar an gcéad duine.
+400|a mhol thú mar ghobharnóir.
+401|Glac leis
+402|Diúltaigh
+403|Tarraing siar m'iarrthóireacht
+404|Seas mar iarrthóir
+405|Cad a dhéanfaidh tú mar ghobharnóir?
+406|Mol saoránach eile
+407|Tá an uimhir ar gach pas. Caithfidh an saoránach glacadh leis sula dtaispeántar é ar an liosta.
+408|Mol
+409|Ní féidir ach le saoránaigh na tíre seo vótáil anseo.
+410|Iris Oifigiúil
+411|Níl aon rud foilsithe fós.
+412|Tá tú i do sheasamh mar ghobharnóir.
+413|Moladh seolta. Taispeántar ar an liosta é nuair a ghlacann an saoránach leis.
+414|Moladh diúltaithe.
+415|Níl tú i d'iarrthóir a thuilleadh.
+416|Tá do vóta taifeadta. Is féidir leat é a athrú go dtí go ndúnann an toghchán.
+417|Cánacha nuashonraithe agus foilsithe san iris oifigiúil.
+418|curtha ar fionraí
+419|Tá an cuntas seo ar fionraí. Scríobh chuig support@econarca.com.
+420|Cuardaigh
+421|Catagóir
+422|Gach catagóir
+423|Cuardaigh fógraí
+424|Dearadh
+425|Ríomhchlárú
+426|Scríbhneoireacht agus aistriúchán
+427|Teagasc
+428|Gnó agus cuntasaíocht
+429|Grianghraif agus físeáin
+430|Tógáil agus deisiúcháin
+431|Pluiméireacht
+432|Leictreachas
+433|Péinteáil
+434|Cistineacha agus feistiú
+435|Gairdín
+436|Glantóireacht
+437|Baile
+438|Éadaí
+439|Ceardaíocht
+440|Bia agus deoch
+441|Leictreonaic
+442|Áilleacht
+443|Rothair agus spórt
+444|Ceol
+445|Leabhair
+446|Troscán
+447|Bácús
+448|Torthaí agus glasraí
+449|Déiríocht agus uibheacha
+450|Béilí
+451|Mil agus leasuithe
+452|Eile
+453|Tabhair cuireadh
+454|Do nasc cuiridh
+455|Roinn an nasc seo. Is saoránaigh a chuir tú in aithne iad siúd a ghlacann páirt tríd.
+456|Saoránaigh a chuir tú in aithne
+457|Aon duine fós.
+458|Gach mí, roinntear 49% de bhrabús an ardáin i measc na saoránach de réir ranníocaíochta: coimisiúin ó shaoránaigh a chuir tú in aithne (a gcéad 24 mhí) móide 70% de choimisiúin ar do dhíolacháin féin, ardaithe de réir dílseachta. Ní íoctar aon rud as clárú amháin.
+459|páirteach ó
+460|Dleacht allmhairiúcháin
+461|Íoctar dleacht allmhairiúcháin le tír an cheannaitheora ar earraí a cheannaítear ó thír eile. Socraíonn gach rialtas a ráta féin, ó 0 go 5%.
+462|Easpórtálacha
+463|Allmhairí
+464|Trádáil idir tíortha
+465|Scaoilfear chuig an díoltóir go huathoibríoch ar
+466|mura n-osclaíonn tú aighneas.
+467|Scrios mo chuntas
+468|Baintear do phróifíl, d'fhógraí, do theachtaireachtaí agus leathanach do ghnó. Fanann orduithe agus léirmheasanna gan d'ainm. Ní féidir é seo a chealú.
+469|Críochnaigh nó cealaigh d'orduithe oscailte ar dtús.
+470|Cuntas scriosta.
+471|Dleacht allmhairiúcháin %
+472|díolacháin chríochnaithe
+473|Cóipeáil
+474|Íocaíocht i gcéimeanna (roghnach)
+475|Le haghaidh oibre a dhéantar i gcéimeanna. Íocann an ceannaitheoir gach rud isteach sa chuntas urrúis agus scaoileann sé gach céim nuair a bhíonn sí déanta.
+476|Céim
+477|Sciar %
+478|Teastaíonn ainm agus sciar faoin gcéad ó gach céim.
+479|Is le haghaidh seirbhísí agus obair ar an láthair amháin atá céimeanna.
+480|Úsáid dhá go ceithre chéim de 5% ar a laghad an ceann a shuimíonn go 100%.
+481|Ní féidir an chéim seo a scaoileadh.
+482|Scaoil na céimeanna in ord.
+483|Íoctha i gcéimeanna
+484|Scaoil an chéim seo
+485|scaoilte
+486|sa chuntas urrúis
+487|Céim scaoilte chuig an díoltóir.
+488|Tugtha ar ais don cheannaitheoir
+489|Nuachtán
+490|Fógraí agus tairiscintí poist ó shaoránaigh, taobh leis an iris oifigiúil.
+491|Fógra
+492|Tairiscint poist
+493|Ag lorg
+494|Imeacht
+495|Gach ceann
+496|Cuir fógra suas
+497|Cineál
+498|Téacs
+499|Ní féidir ach le saoránaigh na tíre seo postáil ina nuachtán.
+500|Tabhair teideal don fhógra.
+501|Roghnaigh cineál fógra.
+502|Is é trí fhógra in aghaidh an lae an teorainn.
+503|Tá d'fhógra sa nuachtán.
+504|Fógra bainte.
+505|Níl aon fhógra fós. Bí ar an gcéad duine a chuireann ceann suas.
+506|Léigh an nuachtán
+507|Iris Oifigiúil
+508|Comhlacht
+509|Is ainm poiblí agus foireann é comhlacht. Íoctar gach duine fós as a fhógraí féin.
+510|Cuirí
+511|ag tabhairt cuiridh duit páirt a ghlacadh i
+512|Bunaigh comhlacht
+513|Ainm an chomhlachta
+514|Faoin gcomhlacht
+515|Bunaigh an comhlacht
+516|Daoine
+517|Bunaitheoir
+518|Ball
+519|faoi chuireadh
+520|Tabhair cuireadh do shaoránach
+521|Cuir an comhlacht in eagar
+522|Dún an comhlacht seo? Fanann a fhógraí lena ndíoltóirí.
+523|Dún an comhlacht
+524|Fág an comhlacht
+525|Níl aon rud ar tairiscint faoin ainm seo fós.
+526|Tairg é seo faoi ainm an chomhlachta
+527|Tairgthe ag
+528|Ag obair i
+529|Tabhair cuireadh chuig mo chomhlacht
+530|cuireadh ag fanacht le do fhreagra.
+531|Oibrigh le daoine eile faoi ainm amháin.
+532|Comhlacht bunaithe. Tabhair cuireadh do na daoine a n-oibríonn tú leo.
+533|Sábháilte.
+534|Cuireadh seolta. Taispeántar ar a bpas é.
+535|Fáilte chuig an gcomhlacht.
+536|Cuireadh diúltaithe.
+537|D'fhág tú an comhlacht.
+538|Bainte as an gcomhlacht.
+539|Comhlacht dúnta.
+540|Tabhair ainm don chomhlacht.
+541|Is le comhlacht thú cheana. Fág é ar dtús.
+542|Tá comhlacht leis an ainm seo ann cheana.
+543|Ní féidir ach leis an mbunaitheoir é sin a dhéanamh.
+544|Níl an uimhir sin ag aon saoránach.
+545|Is féidir suas le 50 duine a bheith i gcomhlacht faoi láthair.
+546|Níl an cuireadh seo oscailte a thuilleadh.
+547|Ní féidir leis an mbunaitheoir imeacht. Dún an comhlacht ina ionad.
+548|Méara
+549|Níl méara ann fós
+550|Labhraíonn an méara ar son na cathrach. Toghtha gach mí ag na saoránaigh a bhfuil cónaí orthu anseo.
+551|Toghtar méara nuair a bhíonn triúr saoránach ina gcónaí anseo.
+552|saoránaigh ina gcónaí anseo
+553|Cad a dhéanfaidh tú mar mhéara?
+554|Socraigh do chathair i do shonraí chun páirt a ghlacadh anseo.
+555|Níl cónaí ar aon duine anseo fós.
+556|Fógraí ón gcathair seo
+557|Níl aon rud ar tairiscint ón gcathair seo fós.
+558|Ní féidir ach le saoránaigh a bhfuil cónaí orthu sa chathair seo é sin a dhéanamh.
+559|Tá tú ar liosta na n-iarrthóirí.
+560|Iarrthóireacht tarraingthe siar.
+561|Tá do vóta taifeadta.
+562|Níl an t-iarrthóir seo ar an liosta.
+563|Athrú coimisiúin fógartha
+564|Baineann rátaí nua le horduithe a cheannaítear ó
+565|Inniu
+566|Cathair, baile nó sráidbhaile
+567|Clóscríobh do chathair, do bhaile nó do shráidbhaile. Cuir an paróiste nó an contae leis chun an liosta a chúngú.
+568|Logainmneacha: GeoNames, CC BY 4.0.
+569|Grúpaí
+570|Bailigh le daoine eile timpeall ar cheird, ar spéis nó ar áit. Postáil, déan trácht agus buail leis na baill eile.
+571|iarratas ar bhallraíocht ag fanacht le do fhreagra.
+572|Cuardaigh grúpaí
+573|Ábhar
+574|Gach ábhar
+575|Mo thír amháin
+576|Mo ghrúpaí
+577|Ar fud an domhain
+578|grúpa dúnta
+579|baill
+580|iarrtha
+581|Níl aon ghrúpa oiriúnach. Tosaigh an chéad cheann.
+582|Tosaigh grúpa
+583|Ainm an ghrúpa
+584|Cad faoi a bhfuil an grúpa?
+585|Cé dó é?
+586|Grúpa dúnta: iarrann daoine ballraíocht agus ní léann ach baill na postálacha
+587|Tosaigh an grúpa
+588|Tosaithe ag
+589|Sínigh isteach chun páirt a ghlacadh
+590|Iarr ballraíocht
+591|Glac páirt sa ghrúpa
+592|Tarraing siar an t-iarratas
+593|Fág an grúpa
+594|Gach grúpa
+595|Roinn rud éigin leis an ngrúpa
+596|Grianghraf (roghnach)
+597|Postáil
+598|Is grúpa dúnta é seo. Ní léann ach baill a phostálacha.
+599|Scríobh trácht
+600|Bain an phostáil seo?
+601|Bain an phostáil
+602|Níl aon rud postáilte fós. Bí ar an gcéad duine.
+603|Baill
+604|Úinéir
+605|Cuir an grúpa in eagar
+606|Scrios an grúpa seo agus a phostálacha?
+607|Scrios an grúpa
+608|grúpa a bhfuil tú ina bhall de.
+609|Buail le daoine a bhfuil do cheird nó do spéis acu.
+610|Ceirdeanna agus tógáil
+611|Feirmeoireacht agus garraíodóireacht
+612|Bia agus cócaireacht
+613|Teicneolaíocht
+614|Ceardaíocht agus déantús
+615|Saol áitiúil
+616|Cultúr agus ealaíona
+617|Spórt agus an nádúr
+618|Foghlaim agus teangacha
+619|Grúpa cruthaithe. Roinn a leathanach chun daoine a mhealladh isteach.
+620|Tá tú sa ghrúpa.
+621|Iarratas seolta. Socraíonn úinéir an ghrúpa.
+622|D'fhág tú an grúpa.
+623|Bainte as an ngrúpa.
+624|Grúpa scriosta.
+625|Tabhair ainm don ghrúpa.
+626|Tá grúpa leis an ainm seo ann cheana.
+627|Is féidir leat suas le cúig ghrúpa a riar.
+628|Ní féidir ach le húinéir an ghrúpa é sin a dhéanamh.
+629|Glac páirt sa ghrúpa ar dtús.
+630|Níl an grúpa seo ann a thuilleadh.
+631|Ní féidir leis an úinéir imeacht. Scrios an grúpa ina ionad.
+632|Scríobh rud éigin nó cuir grianghraf leis.
+633|Is é fiche postáil in aghaidh an lae an teorainn.
+634|Níl an phostáil seo ann a thuilleadh.
+635|Scríobh trácht ar dtús.
+636|Ní féidir leat an phostáil seo a bhaint.
+637|Ní féidir leat an trácht seo a bhaint.
+638|Ceannaigh agus díol
+639|Mo thír
+640|An geilleagar ar fad
+641|Cabhair
+642|Ceannaigh
+643|Leathanach mo ghnó
+644|Baile na tíre
+645|Mo chathair
+646|Roghchlár
+647|Conas a oibríonn sé
+648|Taispeáin timpeall mé
+649|Gach rud ar tairiscint: seirbhísí, obair ar an láthair, earraí siopa, earraí athláimhe agus bia áitiúil. Scag de réir tíre, cathrach, margaidh nó catagóire.
+650|Tairg seirbhís, jab is féidir leat a dhéanamh, táirge nó rud nach dteastaíonn uait a thuilleadh. Socraíonn tú an praghas; íocann ceannaitheoirí isteach sa chuntas urrúis.
+651|Cuir in eagar, cuir ar sos nó scrios a dtairgeann tú, agus athsholáthair a ghrianghraif.
+652|A bhfuil ceannaithe agus díolta agat. Marcáil mar seachadta, deimhnigh, scaoil céim, cealaigh, aisíoc nó oscail aighneas anseo.
+653|D'iarmhéid agus gach íocaíocht isteach agus amach. Sa phíolótach faigheann tú USDC tástála saor in aisce anseo.
+654|Comhráite príobháideacha. Iarrann teagmháil nua ar dtús; glacann tú leis nó diúltaíonn tú.
+655|Leathanach poiblí do do shiopa, do cheardlann nó do sheirbhís, le d'fhógraí air.
+656|Oibrigh le daoine eile faoi ainm amháin. Tabhair cuireadh do dhaoine; íoctar gach duine fós as a fhógraí féin.
+657|Cúig mhargadh do thíre, a státchiste, a gobharnóir agus na fógraí is déanaí.
+658|Togh an gobharnóir gach mí, seas mar iarrthóir, agus féach ar na cánacha a shocraíonn an gobharnóir.
+659|Fógraí, tairiscintí poist agus imeachtaí ó shaoránaigh, taobh leis an iris oifigiúil.
+660|Daoine agus fógraí do chathrach nó do shráidbhaile, agus a méara tofa.
+661|Déanann triúr saoránach a roghnaítear ar chrannchur breithiúnas ar aighnis idir ceannaitheoir agus díoltóir. D'fhéadfaí glaoch ort chun fónamh.
+662|An dleacht allmhairiúcháin a ghearrann gach tír ar earraí a cheannaítear ón iasacht, agus an trádáil idir tíortha.
+663|Saoránaigh leis an seasamh is fearr, na ranníocóirí is mó, agus comparáid idir tíortha.
+664|Do nasc cuiridh, agus an bónas míosúil a roinntear le saoránaigh a thugann fíorthrádáil isteach.
+665|Do bhaile: féiniúlacht, seasamh, na stampaí a thuill tú agus na doirse chuig gach institiúid.
+666|Grianghraf, áit, gairm, cáilíochtaí, CV, naisc shóisialta agus pasfhocal.
+667|Conas a fheiceann saoránaigh eile thú.
+668|An léarscáil: mór-ranna, tíortha agus cathracha. Téigh isteach in aon tír oscailte chun breathnú timpeall.
+669|Gach tír lena saoránaigh, a haschur agus a rátaí cánach.
+670|Cruthúnas go bhfuil cuntas ar gach aonad airgid, agus aon athrú coimisiúin fógartha.
+671|Gach rud in Econarca, agus cad chuige gach cuid.
+672|Cad is Econarca ann, do chéad deich nóiméad, agus conas a oibríonn ceannach.
+673|Turas gearr ar an roghchlár. Tógann sé leathnóiméad.
+674|Scríobh chugainn nuair nach bhfuil rud éigin soiléir nó nuair nach n-oibríonn sé.
+675|Conas a oibríonn Econarca
+676|Is náisiún daoine é Econarca a thrádálann fíorrudaí le chéile: seirbhísí, obair ar an láthair, earraí siopa, earraí athláimhe agus bia áitiúil.
+677|Is saoránach de do thír thú. Toghann na saoránaigh gobharnóir, íocann siad cáin bheag ar a ndíolann siad, agus réitíonn siad aighnis trína gcúirt féin.
+678|Le linn an phíolótaigh is USDC tástála an t-airgead ar fad. Ní chosnaíonn ná ní thuilleann aon rud anseo fíorairgead fós.
+679|Do chéad deich nóiméad
+680|Faigh do phas
+681|Cláraigh, roghnaigh do thír agus do chathair, do bhaile nó do shráidbhaile.
+682|Oscail an Sparán agus tóg an t-airgead tástála saor in aisce, ionas gur féidir leat triail a bhaint as ceannach.
+683|Abair cad a dhéanann tú
+684|Cuir do ghairm, do scileanna, grianghraf agus do cháilíochtaí leis, nó uaslódáil do CV.
+685|Tairg rud éigin
+686|Oscail Díol agus fógair seirbhís, jab, táirge nó earra, le grianghraif agus praghas.
+687|Ceannaigh rud éigin
+688|Aimsigh é in Ceannaigh agus íoc. Fanann an t-airgead sa chuntas urrúis go dtí go bhfaigheann tú a ndearna tú íoc as.
+689|Glac páirt
+690|Vótáil ar son do ghobharnóra, glac páirt i ngrúpa, léigh an nuachtán.
+691|Conas a oibríonn ceannach
+692|Íocann tú. Fágann an t-airgead do sparán agus fanann sé sa chuntas urrúis. Ní féidir leis an díoltóir baint leis fós.
+693|Seachadann an díoltóir agus marcálann sé an t-ordú mar sheachadta, le huimhir rianaithe do bheartanna.
+694|Deimhníonn tú agus íoctar an díoltóir. Mura ndéanann tú faic ar feadh 7 lá, scaoiltear an t-ordú leis féin.
+695|Má tá rud éigin cearr, oscail aighneas. Is féidir leis an díoltóir aisíoc a thabhairt duit, nó socraíonn giúiré de thriúr saoránach.
+696|Cá dtéann an t-airgead
+697|Íocann an ceannaitheoir an praghas liostaithe. Faigheann an díoltóir é lúide coimisiún an ardáin agus cáin na tíre; taispeántar an dá cheann ar gach fógra sula gceannaíonn tú.
+698|Téann an cháin chuig státchiste thír an díoltóra. Tá na rátaí poiblí, agus ní féidir leis an ngobharnóir iad a athrú ach laistigh de theorainneacha seasta.
+699|Cad a dhéanann gach roghchlár
+700|Ceisteanna? Scríobh chuig
+701|Fáilte chuig Econarca
+702|Gach rud a thairgeann saoránaigh, gar duit nó áit ar bith.
+703|Tairg d'obair, do tháirgí nó rudaí nach dteastaíonn uait a thuilleadh.
+704|Lean a bhfuil ceannaithe agus díolta agat. Deimhnigh, nó oscail aighneas.
+705|D'fhéiniúlacht agus na doirse chuig institiúidí do thíre.
+706|Seo é d'iarmhéid. Tapáil é chun an sparán a oscailt.
+707|Gach cuid de Econarca, le líne faoi cad chuige í. Tá an treoir ann freisin.
+708|Ar aghaidh
+709|Scipeáil
+710|Déanta
+711|Cad é an leathanach seo?
+712|Gnólachtaí
+713|Gnólachtaí agus gairmithe
+714|Siopaí, ceardlanna, feirmeacha agus gairmithe de réir tíre, cathrach agus ceirde.
+715|Gairmithe
+716|Réimse
+717|Gach réimse
+718|Ceird
+719|Gach ceird
+720|Ainm nó seirbhís
+721|tairiscintí
+722|Níl aon duine oiriúnach fós. Athraigh na scagairí.
+723|Níl aon ghnó oiriúnach. Athraigh na scagairí nó cruthaigh do cheann féin.
+724|Ceird nó tionscal
+725|Roghnaigh an ceann is gaire
+726|Seirbhísí nó táirgí, scartha le camóga (roghnach)
+727|Le ceird, taispeántar do leathanach in eolaire na ngnólachtaí faoin gceird sin agus do chathair.
+728|Tógáil agus athchóiriú
+729|Tógálaí ginearálta
+730|Bríceadóir agus saor cloiche
+731|Siúinéir agus cearpantóir
+732|Díonadóir
+733|Tíleálaí
+734|Plástrálaí agus suiteálaí balla tirim
+735|Péintéir agus maisitheoir
+736|Suiteálaí urláir
+737|Feisteoir fuinneog agus doirse
+738|Suiteálaí insliúcháin agus aghaidheanna
+739|Coincréit agus bunsraitheanna
+740|Scafallóir
+741|Scartáil agus tochailt
+742|Conraitheoir pábhála agus tírdhreachaithe
+743|Ailtire
+744|Innealtóir struchtúrach
+745|Suirbhéir talún
+746|Bainisteoir láithreáin
+747|Dearthóir intí
+748|Suiteálacha agus deisiúcháin tí
+749|Pluiméir
+750|Leictreoir
+751|Innealtóir téimh
+752|Feisteoir gáis
+753|Aerchóiriú agus aeráil
+754|Suiteálaí painéal gréine
+755|Glasadóir
+756|Deisiú fearas
+757|Fear oibre gach ceirde
+758|Scuabadóir simléir
+759|Rialú lotnaidí
+760|Suiteálaí aláram agus ceamaraí
+761|Druileáil toibreacha agus córais uisce
+762|Teicneoir ardaitheoirí
+763|Glantóireacht, gairdín agus teaghlach
+764|Glanadh tí
+765|Glanadh oifigí agus áitreabh tráchtála
+766|Glanadh fuinneog
+767|Glanadh cairpéad agus cumhdaigh
+768|Níochán agus iarnáil
+769|Garraíodóir
+770|Máinlia crann
+771|Bean tí
+772|Aistriú tí
+773|Bailiú dramhaíola agus brablaigh
+774|Glanadh sneachta
+775|Feithiclí agus iompar
+776|Meicneoir gluaisteán
+777|Leictreoir gluaisteán
+778|Siopa cabhlach agus péinteáil gluaisteán
+779|Seirbhís bonn
+780|Níochán agus mionghlanadh gluaisteán
+781|Iniúchadh feithiclí
+782|Deisiú gluaisrothar
+783|Deisiú rothar
+784|Tacsaí agus tiománaí príobháideach
+785|Cúiréir agus seachadadh
+786|Iompar lastais
+787|Tiománaí bus agus cóiste
+788|Tarraingt agus cúnamh cois bóthair
+789|Teagascóir tiomána
+790|Cíos gluaisteán agus veaineanna
+791|Deisiú innealra feirme
+792|Deisiú agus seirbhísí bád
+793|Feirmeoireacht, foraoiseacht agus iascaireacht
+794|Feirmeoir barr
+795|Saothraí glasraí
+796|Saothraí torthaí
+797|Feirmeoir beostoic
+798|Feirmeoir déiríochta
+799|Éanlaith agus uibheacha
+800|Beachaire
+801|Saothraí fíonchaor
+802|Aoire
+803|Iascaire agus feirmeoir éisc
+804|Foraoiseoir agus leagthóir crann
+805|Plandlann
+806|Conraitheoir feirme
+807|Saothraí beacán
+808|Saothraí luibheanna agus bláthanna
+809|Agranamaí
+810|Taosráin agus cácaí
+811|Búistéir
+812|Déantóir cáise
+813|Bialann
+814|Caife
+815|Mearbhia agus beir leat
+816|Lónadóireacht
+817|Cócaire
+818|Freastalaí beáir agus barista
+819|Freastalaí
+820|Leasuithe agus bia baile
+821|Grúdlann, fíonlann nó drioglann
+822|Siopa grósaera
+823|Stalla margaidh
+824|Muilleoir
+825|Uachtar reoite agus milseáin
+826|Siopaí agus earraí
+827|Éadaí agus bróga
+828|Leictreonaic agus fóin
+829|Ríomhairí agus gabhálais
+830|Earraí tí agus gairdín
+831|Ábhair thógála
+832|Uirlisí agus crua-earraí
+833|Leabhair agus stáiseanóireacht
+834|Bréagáin agus earraí leanaí
+835|Earraí spóirt
+836|Cosmaidí agus cumhrán
+837|Seodra agus uaireadóirí
+838|Bláthanna agus plandaí
+839|Soláthairtí peataí
+840|Cógaslann agus táirgí sláinte
+841|Seandachtaí agus earraí inbhailithe
+842|Páirteanna gluaisteán
+843|Siopa athláimhe
+844|Bronntanais agus cuimhneacháin
+845|Uirlisí ceoil
+846|Siopa ar líne
+847|Ceardaíocht agus déantúsaíocht
+848|Táilliúir agus bean fuála
+849|Gréasaí
+850|Déantóir troscáin
+851|Gabha agus oibrí miotail
+852|Táthaire
+853|Potadóir agus criadóireacht
+854|Oibrí gloine
+855|Gabha óir agus seodóir
+856|Oibrí leathair
+857|Stuáilteoir
+858|Siopa priontála
+859|Saor cloiche snoite
+860|Cniotáil agus teicstílí
+861|Déantóir coinneal agus gallúnach
+862|Déantóir bréagán
+863|Meaisíneoir agus oibreoir CNC
+864|Priontáil 3T
+865|Déantóir pacáistíochta
+866|Oibreoir monarchan
+867|Deisiú uaireadóirí agus clog
+868|Deisiú fón agus leictreonaice
+869|Teicneolaíocht agus bogearraí
+870|Forbróir bogearraí
+871|Forbróir gréasáin
+872|Forbróir aipeanna móibíleacha
+873|Forbróir cluichí
+874|Anailísí sonraí
+875|Innealtóir IS agus meaisínfhoghlama
+876|Riarthóir córas
+877|Speisialtóir cibearshlándála
+878|Tacaíocht TF agus deisiú ríomhairí
+879|Suiteálaí líonraí
+880|Riarthóir bunachar sonraí
+881|Tástálaí bogearraí
+882|Dearthóir UX agus UI
+883|Innealtóir leictreonaice agus córas leabaithe
+884|Innealtóir róbataice
+885|Seirbhísí néil agus óstála
+886|Dearadh, meáin agus ealaíona
+887|Dearthóir grafach
+888|Maisitheoir
+889|Grianghrafadóir
+890|Físghrafadóir agus eagarthóir físe
+891|Beochantóir agus ealaíontóir 3T
+892|Ceoltóir
+893|Amhránaí
+894|DJ agus teicneoir fuaime
+895|Aisteoir agus taibheoir
+896|Péintéir ealaíne agus dealbhóir
+897|Scríbhneoir agus cóipscríbhneoir
+898|Iriseoir
+899|Aistritheoir agus ateangaire
+900|Ealaíontóir guthaithe
+901|Dearthóir faisin
+902|Ealaíontóir tatúnna
+903|Eagarthóir agus profléitheoir
+904|Margaíocht agus díolacháin
+905|Margaíocht dhigiteach
+906|Bainisteoir na meán sóisialta
+907|Speisialtóir SEO
+908|Fógraíocht
+909|Caidreamh poiblí
+910|Gníomhaire díolacháin
+911|Taighde margaidh
+912|Tionscnóir imeachtaí
+913|Comhairleoir branda
+914|Ionad glaonna agus tacaíocht do chustaiméirí
+915|Gnó, airgeadas agus dlí
+916|Cuntasóir
+917|Coimeádaí leabhar
+918|Comhairleoir cánach
+919|Iniúchóir
+920|Dlíodóir
+921|Nótaire
+922|Comhairleoir airgeadais
+923|Gníomhaire árachais
+924|Comhairleoir gnó
+925|Earcaíocht agus acmhainní daonna
+926|Bainisteoir tionscadail
+927|Cúntóir fíorúil
+928|Rúnaí agus riarachán oifige
+929|Gníomhaire eastáit
+930|Bainisteoir maoine
+931|Bróicéir custaim
+932|Bróicéir iasachtaí agus morgáistí
+933|Bunaitheoir nó bainisteoir comhlachta
+934|Oideachas agus oiliúint
+935|Múinteoir scoile
+936|Teagascóir príobháideach
+937|Múinteoir teanga
+938|Múinteoir ceoil
+939|Múinteoir naíolainne
+940|Léachtóir ollscoile
+941|Oiliúnóir gairmoideachais
+942|Cóitseálaí spóirt
+943|Múinteoir damhsa
+944|Ullmhúchán scrúduithe
+945|Oideoir riachtanas speisialta
+946|Leabharlannaí
+947|Cruthaitheoir cúrsaí ar líne
+948|Sláinte agus cúram
+949|Dochtúir
+950|Fiaclóir
+951|Altra
+952|Cógaiseoir
+953|Fisiteiripeoir
+954|Síceolaí agus teiripeoir
+955|Radharceolaí
+956|Diaitéiteach
+957|Cnáimhseach
+958|Cúram seanóirí
+959|Feighlí leanaí agus buime
+960|Teiripeoir suathaireachta
+961|Tréidlia
+962|Teicneoir fiaclóireachta
+963|Paraimhíochaineoir
+964|Teiripeoir urlabhra
+965|Teicneoir saotharlainne leighis
+966|Áilleacht agus folláine
+967|Gruagaire
+968|Bearbóir
+969|Ealaíontóir áilleachta
+970|Lámh-mhaisiú agus cos-mhaisiú
+971|Ealaíontóir smididh
+972|Spá agus sabhna
+973|Traenálaí pearsanta
+974|Teagascóir ióga agus pilates
+975|Turasóireacht, fáilteachas agus imeachtaí
+976|Óstán nó teach aíochta
+977|Turasóireacht tuaithe
+978|Treoraí turais
+979|Gníomhaire taistil
+980|Pleanálaí imeachtaí
+981|Seirbhísí bainise
+982|Siamsóir leanaí
+983|Cíos ionad
+984|Campáil
+985|Treoraí sléibhe agus sciála
+986|Fáilteoir
+987|Fuinneamh, tionscal agus comhshaol
+988|Innealtóir leictreach
+989|Innealtóir meicniúil
+990|Innealtóir ceimiceach
+991|Innealtóir sibhialta
+992|Teicneoir tionsclaíoch
+993|Mianadóireacht agus cairéalacht
+994|Ola agus gás
+995|Fuinneamh in-athnuaite
+996|Uisce agus séarachas
+997|Athchúrsáil agus bainistiú dramhaíola
+998|Comhairleoir comhshaoil
+999|Teicneoir saotharlainne
+1000|Cigire cáilíochta
+1001|Oifigeach sláinte agus sábháilteachta
+1002|Lóistíocht agus trádáil
+1003|Oibrí stórais
+1004|Seoltóir lastais
+1005|Mórdhíoltóir
+1006|Pacálaí
+1007|Seoltóir
+1008|Seirbhísí poist
+1009|Seirbhísí loingseoireachta agus calafoirt
+1010|Seirbhísí eitlíochta
+1011|Seirbhísí iarnróid
+1012|Oibreoir forc-ardaitheora
+1013|Seirbhís phoiblí agus pobal
+1014|Státseirbhíseach
+1015|Oibrí sóisialta
+1016|Garda slándála
+1017|Comhraiceoir dóiteáin agus tarrtháil
+1018|Garda síochána
+1019|Míleata
+1020|Cléir
+1021|Oibrí carthanachta agus ENR
+1022|Seirbhísí sochraide
+1023|Eagraí pobail
+1024|Ainmhithe agus peataí
+1025|Traenálaí madraí
+1026|Grúmálaí peataí
+1027|Feighlí peataí agus siúlóir madraí
+1028|Pórtheoir ainmhithe
+1029|Scoil mharcaíochta agus stáblaí
+1030|Crúdóir
+1031|Eolaíocht agus taighde
+1032|Taighdeoir
+1033|Bitheolaí
+1034|Ceimiceoir
+1035|Fisiceoir
+1036|Matamaiticeoir agus staitisteoir
+1037|Geolaí
+1038|Eacnamaí
+1039|Staraí agus seandálaí
+1040|Meitéareolaí
+1041|Mac léinn
+1042|Ar scor
+1043|Feighlí tí
+1044|Cuardaitheoir poist
+1045|Oibrí ginearálta
+1046|Oibrí séasúrach
+1047|Saoroibrí
+1048|Slí bheatha eile
+1049|Taispeáin leathanach mo ghnó in Google agus in innill chuardaigh eile
+1050|Taispeáin mo phróifíl in Google agus in innill chuardaigh eile
+1051|Taispeáin m'fhógraí in Google agus in innill chuardaigh eile
+1052|Is fútsa atá sé. Múch ceachtar acu am ar bith; baineann innill chuardaigh an leathanach ag a gcéad chuairt eile.
+1053|Á sheoladh…
+1054|Á uaslódáil
+1055|Tá an grianghraf níos mó ná 20 MB. Roghnaigh ceann níos lú.
+1056|Níor seoladh é. Seiceáil do cheangal agus bain triail eile as.
+1057|cad í an institiúid seo
+1058|Cad chuige í
+1059|Cé a reáchtálann í
+1060|Cad is féidir leat a dhéanamh anseo
+1061|An t-airgead
+1062|Baile do náisiúin: a mhargaí, a institiúidí agus a mhuintir.
+1063|Na saoránaigh. Toghann siad gobharnóir gach mí; ní le haon duine tír.
+1064|Brabhsáil na cúig mhargadh, oscail na hinstitiúidí, buail le gnólachtaí agus grúpaí, léigh an nuachtán.
+1065|Téann cáin bheag ar gach díol chuig státchiste na tíre. Socraíonn na saoránaigh conas a chaitear í.
+1066|An áit a rialaítear an tír: toghcháin, cánacha agus an iris oifigiúil.
+1067|An gobharnóir, tofa ar feadh míosa ag na saoránaigh, vóta amháin an duine.
+1068|Vótáil, seas mar iarrthóir, mol saoránach eile, agus léigh gach cinneadh san iris oifigiúil.
+1069|Socraíonn an gobharnóir an cháin ar dhíolacháin (seirbhísí 1 go 5%, earraí 0.5 go 2%) agus an dleacht allmhairiúcháin (0 go 5%). Téann an t-airgead chuig an státchiste, riamh chuig an ngobharnóir.
+1070|Airgead poiblí na tíre: gach aonad a bailíodh agus gach aonad a caitheadh, go hoscailte.
+1071|Molann an gobharnóir gach íocaíocht; ceadaíonn nó diúltaíonn na saoránaigh í trí vóta.
+1072|Féach cárb as a tháinig an t-airgead, vótáil ar thograí caiteachais, agus seiceáil gach íocaíocht.
+1073|Ní cheadaítear ach cúig chuspóir: deontais do núíosaigh, cur chun cinn díoltóirí áitiúla, oiliúint, duaiseanna comórtais agus oibreacha poiblí. Ní féidir an gobharnóir a íoc as.
+1074|An áit a réitítear easaontas idir ceannaitheoir agus díoltóir.
+1075|Triúr saoránach a roghnaítear ar chrannchur do gach cás. Ní hé an t-oibreoir, ní hé an gobharnóir.
+1076|Má ghlaotear ort, léigh an dá thaobh agus vótáil. Má tá tú in aighneas, cuir do chás i láthair ar an ordú.
+1077|Fanann an íocaíocht faoi aighneas sa chuntas urrúis go dtí go socraíonn an giúiré cé a fhaigheann í. Ní íoctar giúróirí fós.
+1078|An teorainn idir tíortha: an méid a ghearrann gach ceann acu ar earraí a cheannaítear thar lear.
+1079|Socraíonn gobharnóir gach tíre a dleacht allmhairiúcháin, idir 0 agus 5%.
+1080|Cuir dleachtanna i gcomparáid agus féach an méid a dhíolann gach tír leis na cinn eile agus a cheannaíonn sí uathu.
+1081|Íocann an ceannaitheoir an dleacht ar bharr an phraghais agus téann sí chuig státchiste thír an cheannaitheora. Trasnaíonn seirbhísí teorainneacha saor in aisce.
+1082|Clár fógraí na tíre: fógraí, tairiscintí poist, fógraí lorg agus imeachtaí.
+1083|Is féidir le haon saoránach postáil, suas le trí fhógra in aghaidh an lae. Is í an iris oifigiúil taobh leo an taifead oifigiúil.
+1084|Cuir fógra suas, freagair ceann le teachtaireacht, agus lean a bhfuil cinnte ag an rialtas.
+1085|Tá postáil saor in aisce.
+1086|Figiúirí poiblí an gheilleagair ar fad, mar an gcéanna do chách.
+1087|Ní chuireann aon duine in eagar iad: comhairtear iad ón leabhar agus ó na horduithe.
+1088|Féach an méid a tháirgtear agus a thrádáiltear, cén áit, agus conas a chuirtear na tíortha i gcomparáid.
+1089|Is USDC tástála gach suim a thaispeántar le linn an phíolótaigh.
+1090|Do chathair, do bhaile nó do shráidbhaile: a mhuintir, a ghnólachtaí agus a fhógraí.
+1091|Méara a thoghtar gach mí, nuair a bhíonn triúr saoránach ina gcónaí anseo.
+1092|Aimsigh gnólachtaí áitiúla agus comharsana, seas mar mhéara, vótáil.
+1093|Níl buiséad dá cuid féin ag cathair fós; coinnítear an t-airgead poiblí i státchiste na tíre.
+1094|An cruthúnas go dtagann an t-airgead le chéile.
+1095|An leabhar féin: scríobhtar gach íocaíocht faoi dhó, agus caithfidh na hiomláin a bheith cothrom.
+1096|Seiceáil gur ionann an t-airgead a eisíodh agus an t-airgead a choinnítear, agus féach ar aon athrú coimisiúin fógartha.
+1097|Íocann coimisiún an ardáin (1.5 go 5% de réir margaidh) as freastalaithe, forbairt agus tacaíocht; roinntear 49% den bhrabús le saoránaigh tríd an mbónas ranníocaíochta.
+1098|Ní chaitheann gach tír a státchiste ach trí vóta poiblí: molann an gobharnóir íocaíocht agus ceadaíonn nó diúltaíonn na saoránaigh í.
+1099|Airgead poiblí na tíre: cárb as a tháinig sé, agus an caiteachas ar a vótálann na saoránaigh.
+1100|Ag fanacht le vóta
+1101|Ioncam de réir foinse
+1102|Cáin ar:
+1103|Iomlán bailithe
+1104|Íoctha amach
+1105|Tograí caiteachais
+1106|Glactar le togra le níos mó vótaí ar son ná ina choinne agus triúr vótálaithe ar a laghad. Ansin déantar an íocaíocht go huathoibríoch.
+1107|chuig
+1108|Dúnann an vótáil ar
+1109|Ar son
+1110|Ina choinne
+1111|Tarraing siar an togra
+1112|Níl aon togra fós.
+1113|Mol íocaíocht
+1114|Cuspóir
+1115|Suim (USDC)
+1116|Faighteoir (uimhir saoránaigh)
+1117|Cén fáth an íocaíocht seo?
+1118|Ní féidir le híocaíocht amháin a bheith níos mó ná 30% den státchiste.
+1119|Ní féidir leis an ngobharnóir a bheith ina fhaighteoir.
+1120|Tograí cinnte
+1121|Níor rinneadh aon íocaíocht fós.
+1122|Gluaiseachtaí is déanaí
+1123|Níor bhog aon rud fós.
+1124|Deontais do núíosaigh
+1125|Cur chun cinn díoltóirí áitiúla
+1126|Oiliúint
+1127|Duaiseanna comórtais
+1128|Oibreacha poiblí
+1129|diúltaithe
+1130|imithe as feidhm
+1131|tarraingthe siar
+1132|Ní féidir ach leis an ngobharnóir íocaíocht a mholadh.
+1133|Roghnaigh cuspóir.
+1134|Caithfidh an faighteoir a bheith ina shaoránach den tír seo.
+1135|Mínigh an íocaíocht in abairt nó dhó.
+1136|Cuir isteach suim is féidir leis an státchiste a chlúdach.
+1137|Is féidir suas le trí thogra a bheith oscailte ag an am céanna.
+1138|Tá an togra seo dúnta.
+1139|Ní féidir leis an bhfaighteoir vótáil ar an íocaíocht seo.
+1140|Togra foilsithe. Is féidir le saoránaigh vótáil ar feadh trí lá.
+1141|Togra tarraingthe siar.
+1142|Seoladh mo leathanaigh phoiblí
+1143|Seoladh leathanach mo ghnó
+1144|Litreacha, digití agus fleiscíní. Seo é an nasc a roinneann tú.
+1145|Nasc le roinnt
+1146|Cuir táirge nó seirbhís leis
+1147|Úsáid 3 go 30 litir, digit nó fleiscín do do sheoladh.
+1148|Tá an seoladh seo tógtha. Roghnaigh ceann eile.
+1149|Úsáid 3 go 40 litir, digit nó fleiscín do sheoladh do ghnó.
+1150|Meiriceá Láir agus an Mhuir Chairib
+1151|Tá mé ar fáil le haghaidh oibre
+1152|Cén obair, cathain agus cén áit
+1153|Tíleáil agus péinteáil, ag an deireadh seachtaine, laistigh de 30 km ó Bhaile Átha Cliath
+1154|Ní theastaíonn leathanach gnó uait. Feiceann saoránaigh atá ag lorg oibrithe thú faoi Gnólachtaí, Gairmithe, Ar fáil le haghaidh oibre.
+1155|Taispeáin mo CV ar mo leathanach poiblí
+1156|Taispeáin mo phróifíl agus mo CV in Google agus in innill chuardaigh eile
+1157|Mo CV
+1158|Taithí oibre, oideachas agus teangacha. Cuir leis iad de láimh nó léigh iad ó do chomhad CV i Sonraí an phas.
+1159|Taithí oibre
+1160|Oideachas
+1161|Teangacha
+1162|Cuir taithí oibre leis
+1163|Cuir oideachas leis
+1164|Cuir teanga leis
+1165|Leibhéal
+1166|dúchais, líofa, B2
+1167|Teideal poist
+1168|Cúrsa nó céim
+1169|Fostóir
+1170|Scoil nó ollscoil
+1171|Cathair agus tír
+1172|Ón mbliain
+1173|Go dtí an bhliain
+1174|folamh = go dtí seo
+1175|Cad a rinne tú
+1176|Cad a rinne tú staidéar air
+1177|Cuir le mo CV
+1178|anois
+1179|Ar fáil le haghaidh oibre
+1180|Ní fheiceann ach tusa do CV anseo. Cas air é i Mo shonraí chun é a thaispeáint do chách.
+1181|Níor aimsíomar línte dátaithe oibre ná oideachais sa chomhad seo. Is féidir leat iad a chur leis de láimh faoi Mo CV.
+1182|Scríobh an teideal ar a laghad.
+1183|Tá 60 líne i do CV cheana. Bain ceann amháin ar dtús.
+1184|Curtha le do CV.
+1185|Líne CV sábháilte.
+1186|Bainte as do CV.
+1187|Sa státchiste
+1188|Íocann gach ordú críochnaithe cáin bheag leis an tír, agus íocann ceannaitheoirí ón iasacht dleacht allmhairiúcháin. Fanann an t-airgead sin anseo go dtí go socraíonn na saoránaigh conas é a chaitheamh.
+1189|Cárb as a dtagann sé
+1190|Íoctha amach de réir chinneadh na saoránach
+1191|Conas a chaitear an t-airgead
+1192|Ní chaitheann aon duine an státchiste leis féin. Téann gach babhta trí chúig chéim, gach ceann le spriocdháta, agus tá gach céim poiblí.
+1193|Anois, go dtí
+1194|Babhta
+1195|Léigh na tograí thíos agus tacaigh leis na cinn is mian leat. Nuair a chríochnaíonn laethanta na dtograí, téann an cúig cinn leis an tacaíocht is mó ar aghaidh.
+1196|Buiséad an bhabhta seo
+1197|leath an státchiste
+1198|Socraíonn an gobharnóir agus an chomhairle an méid de bhuiséad an bhabhta a fhaigheann gach ceann den chúig. Téann na suimeanna chuig vóta na saoránach nuair atá siad sínithe ag an ngobharnóir agus ag tromlach na comhairle. Mura socraíonn siad in am, socraítear na suimeanna i gcomhréir leis an tacaíocht a fuair gach togra.
+1199|Socraithe go dtí seo
+1200|iarrtha
+1201|Sábháil agus sínigh na suimeanna
+1202|Sínigh an dáileadh
+1203|Sínithe ag
+1204|/
+1205|Seo mar a mholann an gobharnóir agus an chomhairle an t-airgead a roinnt. Vótáil ar son chun é a íoc, ina choinne chun an t-airgead a choinneáil sa státchiste. Socraíonn 51% ar a laghad de na vótaí ualaithe; caithfidh cúigear saoránach ar a laghad vótáil.
+1206|Níor shocraigh an gobharnóir in am, mar sin socraíodh na suimeanna i gcomhréir leis an tacaíocht.
+1207|Iomlán
+1208|vótálaithe
+1209|Ar son, íoc é
+1210|Ina choinne, coinnigh an t-airgead
+1211|Is féidir leat é a athrú go dtí go ndúnann an vótáil.
+1212|Tá meáchan le do ghuth
+1213|Fásann sé le do sheasamh, suas le trí huaire.
+1214|Tograí
+1215|An cúig cinn deiridh
+1216|Téann an t-airgead chuig
+1217|tacaíocht
+1218|Tarraing siar
+1219|Tacaithe
+1220|Níl aon togra sa bhabhta seo fós. Is féidir le haon saoránach a bhfuil céim Cónaitheora aige an chéad cheann a dhéanamh.
+1221|Mol conas an t-airgead a úsáid
+1222|Cad chuige an t-airgead?
+1223|Cad a íocfaidh an t-airgead as, agus cad a fhaigheann na saoránaigh?
+1224|Cé a fhaigheann an t-airgead?
+1225|Gnó sa tír seo
+1226|Saoránach
+1227|Suim iarrtha (USDC)
+1228|Suas le buiséad an bhabhta
+1229|Togra amháin in aghaidh an tsaoránaigh in aghaidh an bhabhta. Ní féidir leis an ngobharnóir ná leis an gcomhairle airgead a fháil.
+1230|Foilsigh an togra
+1231|Chun togra a dhéanamh, teastaíonn céim Cónaitheora (20 pointe seasaimh) agus 14 lá mar shaoránach. Go dtí sin is féidir leat tacú le tograí.
+1232|Gobharnóir agus comhairle
+1233|Ceapann an gobharnóir tofa suas le ceathrar comhairleoirí. Le chéile socraíonn siad na suimeanna i gcéim 3; ní féidir le haon duine acu airgead a fháil ó bhabhta ná vótáil air.
+1234|féach ar an bpróifíl
+1235|Níl gobharnóir ann fós: socraítear na suimeanna i gcomhréir leis an tacaíocht.
+1236|comhairleoir
+1237|Níor ceapadh aon chomhairleoir.
+1238|Ceap comhairleoir
+1239|In aghaidh cuntas bréige
+1240|Comhairtear gach guth de réir sheasamh an tsaoránaigh, ó 1 go 3 huaire. Comhairtear 0 do chuntas nua gan ordú críochnaithe, vóta ná dualgas giúiré.
+1241|Comhairtear cuntais óna 14ú lá.
+1242|Comhairtear roinnt cuntas a cláraíodh ón líonra céanna mar cheann amháin le chéile.
+1243|Ní féidir leis an té a gheobhadh an t-airgead tacú leis ná vótáil air, ná le cuntais óna líonra.
+1244|Ní féidir leis an ngobharnóir ná leis an gcomhairle airgead a fháil ó na babhtaí a shocraíonn siad.
+1245|Is iontráil phoiblí sa leabhar gach íocaíocht, le hainm an té a fuair í.
+1246|Cad is ciall le gach cuspóir
+1247|Cá ndeachaigh an t-airgead
+1248|Babhtaí roimhe seo
+1249|Gluaiseachtaí is déanaí chuntas an státchiste
+1250|Oigheann nua do bhácús an tsráidbhaile
+1251|Uimhir saoránaigh nó seoladh poiblí, mar shampla EA00000012
+1252|Uimhir saoránaigh nó seoladh poiblí
+1253|Deontais do ghnólachtaí
+1254|Airgead chun gnó saoránaigh a thosú nó a fhás: uirlisí, stoc, ceardlann, suíomh gréasáin.
+1255|Cabhair do núíosaigh
+1256|An chéad bhrú do shaoránaigh atá díreach tagtha: a gcéad uirlisí nó a gcéad fhógra.
+1257|Jab a dhéantar do chách i mbaile nó i sráidbhaile, íoctha leis an saoránach a dhéanann é: glanadh, deisiúcháin, cur crann.
+1258|Oiliúint agus cúrsaí
+1259|Cúrsa, ceacht nó teastas do shaoránaigh ar mian leo ceird a fhoghlaim.
+1260|Fógraíocht a thugann ceannaitheoirí chuig díoltóirí na tíre.
+1261|Comórtais agus duaiseanna
+1262|Comórtas le duaiseanna: an siopa is fearr, an grianghraf is fearr, an léirmheas is fearr den mhí.
+1263|Pobal agus cultúr
+1264|Imeachtaí, grúpaí, nuachtáin áitiúla agus rudaí eile a thugann saoránaigh le chéile.
+1265|Molann aon saoránach conas an t-airgead a úsáid agus cé a fhaigheann é. Tacaíonn saoránaigh leis na tograí is maith leo.
+1266|An cúig cinn deiridh
+1267|Téann an cúig thogra leis an tacaíocht is mó ar aghaidh.
+1268|Suimeanna
+1269|Socraíonn an gobharnóir agus an chomhairle an méid a fhaigheann gach ceann den chúig.
+1270|Vóta na saoránach
+1271|Vótálann gach saoránach ar an dáileadh. Socraíonn 51% ar a laghad de na vótaí ualaithe.
+1272|Íocaíocht
+1273|Téann an t-airgead ón státchiste chuig gach duine ainmnithe, sa leabhar poiblí.
+1274|Ní cheapann ach an gobharnóir an chomhairle.
+1275|Is é an gobharnóir ceannaire na comhairle cheana.
+1276|Ceathrar comhairleoirí ar a mhéad atá sa chomhairle.
+1277|Caithfidh comhairleoir a bheith ina shaoránach den tír seo le seasamh.
+1278|Ní féidir comhairleoir a bheith cláraithe ó líonra an ghobharnóra féin.
+1279|Ní féidir ach leis an ngobharnóir nó leis an gcomhairleoir é seo a dhéanamh.
+1280|Tá tograí dúnta don bhabhta seo. Osclaíonn an chéad bhabhta eile tar éis an vóta.
+1281|Chun togra a dhéanamh, teastaíonn céim Cónaitheora (20 pointe seasaimh) agus 14 lá mar shaoránach.
+1282|Roghnaigh cad chuige an t-airgead.
+1283|Tabhair teideal don togra agus mínigh i gcúpla abairt cad a íocfaidh an t-airgead as agus cad a fhaigheann na saoránaigh.
+1284|Tá togra agat sa bhabhta seo cheana.
+1285|Níl an leathanach gnó sin ann.
+1286|Caithfidh an t-airgead dul chuig saoránach nó gnó den tír seo.
+1287|Ní féidir leis an ngobharnóir ná leis an gcomhairle airgead a fháil ó bhabhta a shocraíonn siad.
+1288|Tá tacaíocht dúnta don togra seo.
+1289|Ní féidir leat tacú le togra a íocann tusa nó do líonra féin.
+1290|Ní féidir ach leis an údar tarraingt siar, agus fad atá tograí oscailte amháin.
+1291|Ní shocraítear suimeanna ach i gcéim 3 de bhabhta.
+1292|Ní shocraíonn ach an gobharnóir na suimeanna.
+1293|Tabhair suim do thogra amháin ar a laghad.
+1294|Níl aon dáileadh le síniú fós.
+1295|Ní shíníonn ach baill na comhairle an dáileadh.
+1296|Níl aon dáileadh le vótáil air anois.
+1297|Socraíonn an gobharnóir agus an chomhairle na suimeanna; is leis na saoránaigh eile an vóta.
+1298|Gheofá airgead ón dáileadh seo, mar sin ní vótálann tú air.
+1299|Ní ghlacann ach saoránaigh na tíre seo páirt.
+1300|Ní ghlacann an cuntas seo páirt.
+1301|Comhairtear do ghuth ó do 14ú lá mar shaoránach.
+1302|Comhairtear do ghuth nuair a bhíonn seasamh agat: ordú críochnaithe, vóta nó dualgas giúiré.
+1303|Togra foilsithe. Is féidir le saoránaigh tacú leis go dtí go gcríochnaíonn laethanta na dtograí.
+1304|Tacaíocht tarraingthe siar.
+1305|Suimeanna sábháilte agus sínithe. Téann siad chuig vóta na saoránach nuair a shíníonn tromlach na comhairle iad.
+1306|Shínigh tú an dáileadh.
+1307|Tá do vóta taifeadta. Is féidir leat é a athrú go dtí go ndúnann an vótáil.
+1308|Comhairleoir ceaptha.
+1309|Bainte den chomhairle.
+1310|Na saoránaigh. Molann aon duine úsáid, téann an cúig cinn leis an tacaíocht is mó ar aghaidh, socraíonn an gobharnóir agus a chomhairle na suimeanna, agus vótálann na saoránaigh go léir ar an dáileadh.
+1311|Mol úsáid (deontas do ghnó, oibreacha poiblí, oiliúint agus tuilleadh), tacaigh le tograí, vótáil ar an dáileadh, agus seiceáil gach íocaíocht.
+1312|Seacht gcuspóir, ó dheontais do ghnólachtaí go pobal agus cultúr. Ní féidir leis an ngobharnóir ná leis an gcomhairle airgead a fháil, agus ualaítear vótaí de réir seasaimh ionas nach gcomhairtear cuntais bhréige ar chor ar bith.
+1313|Airgead poiblí na tíre: cárb as a dtagann sé, conas a shocraíonn na saoránaigh é a chaitheamh, agus cá ndeachaigh sé.
+1314|An méid atá ag fanacht leat inniu, d'airgead agus do thír.
+1315|Dia duit
+1316|Ag fanacht leat
+1317|go dtí
+1318|D'airgead
+1319|Do thairiscintí
+1320|Orduithe oscailte
+1321|Níl aon rud ag fanacht leat. Tairg rud éigin, nó féach cad a dhíolann do chomharsana.
+1322|Orduithe le seachadadh
+1323|Seachadtaí le deimhniú
+1324|Cásanna ag fanacht le do bhreithiúnas
+1325|Teachtaireachtaí gan léamh
+1326|Vótáil ar dháileadh an státchiste
+1327|Tacaigh le togra státchiste
+1328|Níl aon ghrianghraf fós. Díoltar fógraí le grianghraif níos fearr.
+1329|Níor chuir an díoltóir grianghraif leis.
+1330|Conas a oibríonn díol
+1331|Foilsíonn tú
+1332|Taispeántar do thairiscint sa mhargadh a roghnaíonn tú, i do thír agus ar leathanach do ghnó.
+1333|Íocann an ceannaitheoir isteach sa chuntas urrúis
+1334|Coinnítear an t-airgead go slán go dtí go seachadtar an obair nó na hearraí. Ní féidir le haon duine é a chaitheamh idir an dá linn.
+1335|Seachadann tú
+1336|Marcáil an t-ordú mar sheachadta. Do jabanna móra, roinn an praghas i gcéimeanna; íoctar gach céim nuair a bhíonn sí déanta.
+1337|Íoctar thú
+1338|Nuair a dheimhníonn an ceannaitheoir, nó go huathoibríoch tar éis 7 lá gan ghearán.
+1339|Táillí, de réir margaidh
+1340|Gearrann do thír cáin bheag freisin ar gach díol críochnaithe, socraithe ag an ngobharnóir tofa. Téann sí chuig an státchiste.
+1341|Leathanach baile
+1342|Tá Econarca faoi chothabháil ar feadh tamaill ghairid. Is féidir leat breathnú timpeall; tá athruithe ar sos.
+1343|Baile
+1344|Cearnóg
+1345|Seandearadh
+1346|Á sheoladh.
+1347|Baile:
+1348|Tapáil foirgneamh chun dul isteach.
+1349|Ar chearnóg an bhaile
+1350|Áiteanna sa bhaile
+1351|Roghnaigh do thír
+1352|Aimsigh tír
+1353|Léarscáil an domhain. Tarraing chun bogadh, scrollaigh nó fáisc chun zúmáil, tapáil tír.
+1354|An léarscáil á lódáil
+1355|Zúmáil isteach
+1356|Zúmáil amach
+1357|An domhan ar fad
+1358|Gach tír mar liosta
+1359|Cad atá nua i d'obair nó i do bhaile?
+1360|Grianghraf
+1361|Postáil mar
+1362|chun postáil, taitin le rud agus trácht a dhéanamh.
+1363|tráchtanna
+1364|Tá an chearnóg ciúin. Bí ar an gcéad duine a phostálann.
+1365|Postálacha níos sine
+1366|Timpeall an bhaile
+1367|Fógair é ar chearnóg an bhaile freisin
+1368|Cúpla focal don chearnóg (roghnach)
+1369|Halla an bhaile
+1370|Togh an gobharnóir, féach ar an gcomhairle i mbun oibre agus ar na cánacha a shocraíonn siad.
+1371|Airgead na tíre: cad a tháinig isteach, agus cad ar ar shocraigh na saoránaigh é a chaitheamh.
+1372|Teach na cúirte
+1373|Réitíonn triúr saoránach a roghnaítear ar chrannchur aighnis idir ceannaitheoir agus díoltóir.
+1374|Cúig stalla: obair ar líne, obair ag do sheoladh, siopaí, athláimhe, bia áitiúil.
+1375|Halla na gceardchumann
+1376|Gach gnó agus gairmí sa tír, de réir ceirde agus baile.
+1377|Cearnóg an bhaile
+1378|A bhfuil á phostáil ag saoránaigh agus gnólachtaí inniu. Abair rud éigin, taitin leis, déan trácht.
+1379|D'orduithe: seachaid, deimhnigh, scaoil céim, oscail aighneas.
+1380|Banc
+1381|Do sparán: iarmhéid, gach íocaíocht, airgead tástála saor in aisce sa phíolótach.
+1382|Fógraí, poist agus imeachtaí, taobh leis an iris oifigiúil.
+1383|Tithe club
+1384|Grúpaí timpeall ar cheird, caitheamh aimsire nó áit.
+1385|Cuan
+1386|Trádáil le tíortha eile agus an dleacht a ghearrann gach ceann acu.
+1387|Réadlann
+1388|Figiúirí an gheilleagair ar fad, comhairthe ón leabhar.
+1389|Ní féidir leis an gcuntas seo postáil.
+1390|Suíochán folamh
+1391|Ainmníonn an gobharnóir suas le ceathrar comhairleoirí ó shaoránaigh a bhfuil seasamh maith acu. Le chéile socraíonn siad an méid a fhaigheann gach úsáid den bhuiséad; ansin vótálann na saoránaigh.
+1392|Toghchán na comhairle
+1393|Ceithre shuíochán. Tá vóta comhairle amháin ag gach saoránach; toghtar an ceathrar leis an líon is mó vótaí.
+1394|Seas don chomhairle
+1395|Cé ar a son a labhróidh tú sa chomhairle?
+1396|Is féidir leat seasamh d'oifig amháin i ngach toghchán. Baineann seasamh don chomhairle thú de liosta an ghobharnóra.
+1397|Ball comhairle
+1398|Toghann na saoránaigh an ceathrar ball comhairle, vóta amháin an duine, ionas go labhraíonn an chomhairle ar son níos mó ná an tromlach. In éineacht leis an ngobharnóir socraíonn siad an méid a fhaigheann gach úsáid den bhuiséad; ansin vótálann na saoránaigh.
+1399|Toghann na saoránaigh an gobharnóir agus an ceathrar ball comhairle gach mí. Le chéile socraíonn siad na suimeanna i gcéim 3; ní féidir le haon duine acu airgead a fháil ó bhabhta ná vótáil air.
+1400|Éirigh as
+1401|Níl aon chomhairle tofa fós. Líonfaidh an chéad toghchán eile na suíocháin.
+1402|Tá tú i do sheasamh don chomhairle.
+1403|D'éirigh tú as an gcomhairle.
+1404|Toghann na saoránaigh baill na comhairle. Ní féidir ach leis an mball féin éirí as.
+1405|Tír eile
+1406|Tá tú ag postáil ar chearnóg tíre eile. Is féidir leat é seo a dhéanamh trí huaire sa lá.
+1407|Bí cineálta agus fan ar an ábhar. Cuirtear stop go huathoibríoch le focail gharbha, postálacha athráite agus tuilte nasc.
+1408|curtha in eagar
+1409|Roghanna
+1410|Frithghníomhartha
+1411|Roinn
+1412|Nasc cóipeáilte.
+1413|Tá tú anseo
+1414|An grianghraf roimhe seo
+1415|An chéad ghrianghraf eile
+1416|Lánscáileán
+1417|mí
+1418|Píolótach: tá praghsanna in USDC tástála. Ní athraíonn fíorairgead lámha anseo; má bhuaileann sibh le chéile go pearsanta is féidir libh aontú íoc in airgead áitiúil freisin.
+1419|thar ceann
+1420|sonraí
+1421|Roinn i gceann de do ghrúpaí
+1422|Grúpa
+1423|Cúpla focal (roghnach)
+1424|Roinn sa ghrúpa
+1425|Tuilleadh ón díoltóir seo
+1426|Cóipeáil an nasc
+1427|An áit a ndéantar an obair nó inar féidir an earra a fheiceáil. Cuardaíonn ceannaitheoirí de réir cathrach.
+1428|Scríobh a mhéad is gá. Tosaíonn líne fholamh alt nua; déantar mír liosta de líne a thosaíonn le -.
+1429|Grianghraif (suas le 12)
+1430|Níor glacadh le roinnt focal. Tá leagan níos ciúine sa bhosca: seiceáil é agus postáil arís.
+1431|An iomarca nasc i bpostáil amháin. Coinnigh trí cinn ar a mhéad.
+1432|Ná scríobh gach rud i gceannlitreacha, le do thoil.
+1433|Ná déan an carachtar nó an focal céanna a athrá go minic, le do thoil.
+1434|Phostáil tú an téacs seo cheana. Athraigh é nó postáil rud éigin nua.
+1435|Is féidir leat postáil ar chearnóg tíre eile trí huaire sa lá.
+1436|Ní féidir ach leis an údar an phostáil seo a athrú.
+1437|Scríobh tú an trácht seo anseo cheana.
+1438|An iomarca tráchtanna in achar gearr. Fan tamall beag agus bain triail eile as.
+1439|Ní féidir ach leis an údar an trácht seo a athrú.
+1440|Phostáil tú an téacs seo sa ghrúpa seo cheana.
+1441|Roinneadh an tairiscint seo sa ghrúpa seo le seacht lá anuas.
+1442|Cuir isteach suim bhailí
+1443|Caithfidh an tsuim a bheith idir 0.01 agus 1,000,000
+1444|Cuir isteach seoladh ríomhphoist bailí
+1445|Cuir isteach ainm taispeána
+1446|Níl an t-ordú seo faoi aighneas.
+1447|Tá deasc USDC tástála dúnta faoi láthair.
+1448|Fuarthas USDC tástála cheana don chuntas seo
+1449|Ní féidir cuntas riarthóra a scriosadh ón suíomh gréasáin.
+1450|Níor aimsíodh an fógra
+1451|Ní féidir leat d'fhógra féin a cheannach
+1452|Ní féidir an t-ordú seo a mharcáil mar sheachadta
+1453|Ní féidir an t-ordú seo a dheimhniú
+1454|Ní féidir an t-ordú seo a aisíoc
+1455|Ní féidir ach ordú nár seachadadh fós a chealú.
+1456|Abair cad a chuaigh mícheart, in abairt nó dhó.
+1457|Ní féidir aighneas a oscailt faoin ordú seo.
+1458|Roghnaigh margadh
+1459|Cuir isteach teideal
+1460|Cuir isteach an chathair, an baile nó an sráidbhaile ina bhfuil sé seo ar tairiscint.
+1461|Níor glacadh le roinnt focal sa teideal nó sa chur síos. Athscríobh iad, le do thoil.
+1462|Níl an tairiscint seo ar fáil a thuilleadh.
+1463|Cuir isteach uimhir saoránaigh an duine a mholann tú.
+1464|Gníomh anaithnid.
+1465|Roghnaigh do chomhad CV ar dtús.
+1466|Níor aimsíodh aon rud inúsáidte sa CV seo. Líon na réimsí de láimh, nó bain triail as PDF le fíorthéacs.
+1467|Pasfhocal mícheart. Níor athraíodh aon rud.
+1468|Scríobh an chúis leis an athrú seo. Níor athraíodh aon rud.
+1469|Ní cosúil gur cód fíoraithe Google é sin.
+1470|Tithe agus árasáin
+1471|Gluaisteáin agus feithiclí
+1472|Árasáin, tithe, talamh agus oifigí, le díol nó ar cíos, ó úinéirí agus gníomhaireachtaí.
+1473|Gluaisteáin, gluaisrothair, veaineanna agus páirteanna, ó úinéirí agus déileálaithe.
+1474|Bogearraí agus aipeanna
+1475|Ceadúnais bogearraí
+1476|Árasáin
+1477|Tithe
+1478|Talamh
+1479|Oifigí agus siopaí
+1480|Seomraí
+1481|Tithe saoire
+1482|Gluaisteáin
+1483|Gluaisrothair
+1484|Veaineanna agus trucailí
+1485|Innealra feirme
+1486|Páirteanna agus gabhálais
+1487|Báid
+1488|Le díol nó ar cíos
+1489|Achar (m²)
+1490|Urlár
+1491|Bliain tógála
+1492|Téamh
+1493|Déantús
+1494|Samhail
+1495|Ciliméadair
+1496|Breosla
+1497|Giarbhosca
+1498|Le díol
+1499|Ar cíos, in aghaidh na míosa
+1500|Peitreal
+1501|Díosal
+1502|Hibrideach
+1503|Leictreach
+1504|LPG
+1505|Láimhe
+1506|Uathoibríoch
+1507|Is maith liom
+1508|Grá
+1509|Greannmhar
+1510|Iontach
+1511|Brónach
+1512|Maith thú
+1513|Ionad réitigh aighneas
+1514|Cá bhfuil an cás
+1515|Foireann
+1516|An chéad chéim eile
+1517|Mura bhfreagraíonn an díoltóir faoin am sin, téann an t-airgead ar ais chuig an gceannaitheoir go huathoibríoch.
+1518|Mura ndéanann aon duine achomharc faoin am sin, tagann an cinneadh i bhfeidhm.
+1519|Mura gcríochnaíonn na measúnóirí faoin am sin, socraíonn foireann Econarca.
+1520|Oscail cás
+1521|Scríobh chuig an díoltóir ar dtús: críochnaíonn formhór na bhfadhbanna ansin. Oscail cás mura gcabhraigh an comhrá. Fanann an t-airgead sa chuntas urrúis go dtí go réitítear an cás.
+1522|Cén cineál fadhbe?
+1523|Cad a comhaontaíodh
+1524|An tairiscint, an praghas, an dáta, a raibh san áireamh sa phraghas.
+1525|Cad a iarradh nó a athraíodh ina dhiaidh sin
+1526|Cad a chuaigh mícheart
+1527|Fianaise: grianghraif den earra nó den obair, gabhálacha scáileáin de theachtaireachtaí (suas le 8)
+1528|Oscail an cás
+1529|An tairiscint mar a bhí sí
+1530|An fhadhb
+1531|Comhad an cháis
+1532|Foireann Econarca
+1533|Fianaise
+1534|Níl aon rud i gcomhad an cháis fós.
+1535|Do fhreagra
+1536|Suim le haisíoc (d'aisíoc páirteach amháin)
+1537|Mínigh
+1538|Fianaise (suas le 8 ngrianghraf)
+1539|Seol an freagra
+1540|Tairiscint an díoltóra
+1541|Aisíoc cuid den airgead
+1542|Réitigh an fhadhb faoi dháta
+1543|Iarr cinneadh
+1544|Is féidir tar éis fhreagra an díoltóra, nó tar éis trí lá.
+1545|Déan achomharc ar an gcinneadh
+1546|Le fíricí nua amháin. Athbhreithníonn foireann Econarca an cás ar fad.
+1547|Déan achomharc
+1548|Cuir fianaise leis
+1549|Cuir le comhad an cháis
+1550|Socraigh ar bhonn na fianaise agus a comhaontaíodh. Tá ainmneacha an cheannaitheora agus an díoltóra folaithe uait.
+1551|Conas a shocraítear cásanna, agus na dlíthe a chosnaíonn thú
+1552|Cásanna dúnta
+1553|Réitithe idir na páirtithe
+1554|Measúnóirí cáilithe
+1555|Conas a réitítear fadhb
+1556|Comhrá ar dtús
+1557|Scríobh chuig an bpáirtí eile ón ordú. Críochnaíonn formhór na bhfadhbanna ansin.
+1558|Oscail cás le fianaise
+1559|Abair cad a comhaontaíodh, cad a iarradh ina dhiaidh sin agus cad a chuaigh mícheart; cuir grianghraif leis. Fanann an t-airgead sa chuntas urrúis.
+1560|Tá trí lá ag an díoltóir
+1561|Aisíoc, aisíoc páirteach, réiteach faoi dháta, nó a sheasamh féin le fianaise. Ciallaíonn gan freagra aisíoc uathoibríoch.
+1562|Socraíonn measúnóirí cáilithe
+1563|Mura n-aontaíonn sibh fós, socraíonn triúr measúnóirí a bhfuil stair fhada ghlan acu: aisíoc, íocaíocht leis an díoltóir, nó roinnt. Ní ar chrannchur.
+1564|Achomharc chuig an bhfoireann
+1565|Laistigh de dhá lá, le fíricí nua. Téann orduithe ardluacha i gcónaí chuig foireann Econarca.
+1566|Do chásanna
+1567|Bí i do mheasúnóir
+1568|Is saoránaigh iad measúnóirí a bhfuil stair fhada ghlan acu. Roghnaítear iad do gach cás de réir taithí sa mhargadh céanna agus de réir chomh beag cásanna atá acu le déanaí; ní ar chrannchur riamh, agus ní roghnaítear iad má rinne siad trádáil le ceachtar páirtí.
+1569|Saoránach le 90 lá ar a laghad
+1570|10 n-ordú críochnaithe ar a laghad
+1571|Gan aon chás caillte le bliain anuas
+1572|Tá tú ar liosta na measúnóirí.
+1573|Fág an liosta
+1574|Treoir an mheasúnóra
+1575|Socraigh ar bhonn a comhaontaíodh agus na fianaise i gcomhad an cháis amháin.
+1576|Téann easpa cruthúnais seachadta i gcoinne an díoltóra; téann easpa cruthúnais lochta i gcoinne an cheannaitheora.
+1577|Roghnaigh roinnt nuair atá an ceart ag an dá pháirtí go páirteach.
+1578|Ná déan teagmháil leis na páirtithe riamh. Dearbhaigh aon choinbhleacht leasa agus ná vótáil.
+1579|Léigh mé an treoir agus leanfaidh mé í.
+1580|Bí ar na measúnóirí
+1581|Ní féidir leat cásanna a mheas fós: féach cad atá in easnamh.
+1582|Ceanglaíonn Econarca ceannaitheoirí agus díoltóirí. Is idir an ceannaitheoir agus an díoltóir atá an conradh do gach ordú; ní páirtí ann é Econarca agus níl sé freagrach as na hearraí ná as an obair. Coinníonn Econarca an t-airgead sa chuntas urrúis agus reáchtálann sé próiseas cothrom doiciméadaithe chun a shocrú cé a fhaigheann é.
+1583|Na céimeanna agus a spriocdhátaí
+1584|Osclaíonn an ceannaitheoir cás le fianaise. Caomhnaítear an tairiscint, mar a bhí sí nuair a íocadh as an ordú, i gcomhad an cháis.
+1585|Tá 3 lá ag an díoltóir le freagra a thabhairt. Mura dtugtar freagra, aisíoctar an ceannaitheoir go huathoibríoch.
+1586|Mura dtagtar ar chomhaontú, socraíonn triúr measúnóirí cáilithe laistigh de 3 lá: aisíoc, íocaíocht leis an díoltóir, nó roinnt.
+1587|Tagann an cinneadh i bhfeidhm tar éis 2 lá mura ndéanann ceachtar páirtí achomharc le fíricí nua; ansin socraíonn foireann Econarca.
+1588|Socraíonn foireann Econarca orduithe ó 500 USDC agus cásanna nach bhfuil go leor measúnóirí cáilithe acu.
+1589|Cé atá in ann measúnú a dhéanamh
+1590|Saoránach le 90 lá ar a laghad, le 10 n-ordú críochnaithe ar a laghad agus gan aon chás caillte le bliain anuas, a léigh treoir an mheasúnóra. Ní roghnaítear riamh duine a rinne trádáil le ceachtar páirtí nó a chláraigh ón líonra céanna. Feiceann measúnóirí an cás gan ainmneacha na bpáirtithe.
+1591|Na dlíthe atá i bhfeidhm
+1592|Treoir an AE maidir le cearta tomhaltóirí 2011/83/AE: nuair a cheannaíonn tú ó thrádálaí ó chian, bíonn 14 lá agat de ghnáth chun tarraingt siar ón gconradh.
+1593|Treoir an AE maidir le díol earraí (AE) 2019/771: caithfidh earraí a cheannaítear ó thrádálaí a bheith ag teacht leis an gconradh, le ráthaíocht dhlíthiúil dhá bhliain ar a laghad.
+1594|Gníomh an AE um Sheirbhísí Digiteacha (AE) 2022/2065: caithfidh margaí trádálaithe a aithint (Airteagal 30) agus córas gearán a sholáthar (Airteagal 20) agus rochtain ar réiteach deimhnithe aighneas lasmuigh den chúirt ar chinntí an ardáin (Airteagal 21).
+1595|De ghnáth ní thagann díolacháin idir beirt daoine príobháideacha faoi dhlí na dtomhaltóirí; socraíonn a gcomhaontú agus an fhianaise.
+1596|Tá dlí náisiúnta na dtomhaltóirí i bhfeidhm freisin: sa Rómáin, an t-údarás cosanta tomhaltóirí ANPC agus an Cód Sibhialta; i ngach tír, a húdarás cosanta tomhaltóirí agus a cúirteanna.
+1597|Dúnadh ardán ar líne an AE um réiteach díospóidí an 20 Iúil 2025. In aighneas tomhaltóra le trádálaí is féidir leat dul fós chuig comhlacht ceadaithe réitigh aighneas lasmuigh den chúirt i do thír, nó chuig an Lárionad Eorpach do Thomhaltóirí má tá an díoltóir i dtír eile den AE.
+1598|Ní bhaineann cinneadh Econarca uait an ceart dul chuig cúirt nó chuig údarás tomhaltóirí.
+1599|Le linn an phíolótaigh is USDC tástála an t-airgead ar fad. Athbhreithneoidh dlíodóir na rialacha seo sula gcastar air fíorairgead.
+1600|Oscail comhad an cháis
+1601|Scríobh chuig an díoltóir
+1602|Tá rud éigin cearr: oscail cás
+1603|Cad is Econarca ann?
+1604|Is margadh agus náisiún saoránach é Econarca: tairgeann daoine in {country} seirbhísí, obair ag seoladh, earraí, réadmhaoin agus gluaisteáin, agus reáchtálann siad a státchiste, a halla baile agus a n-ionad réitigh aighneas féin.
+1605|Conas obair nó cliaint a aimsiú in {country}?
+1606|Bí i do shaoránach, roghnaigh do ghairm agus do chathair agus foilsigh a dtairgeann tú. Cuardaíonn ceannaitheoirí de réir margaidh, gairme agus cathrach; cabhraíonn leathanach do ghnó agus do CV leo tú a roghnú.
+1607|Conas a chosnaítear m'airgead?
+1608|Íocann an ceannaitheoir isteach sa chuntas urrúis. Sroicheann an t-airgead an díoltóir nuair a dheimhníonn an ceannaitheoir, tar éis na tréimhse scaoilte, nó tar éis chinneadh an ionaid réitigh aighneas.
+1609|Cé mhéad a chosnaíonn sé?
+1610|Tá postáil saor in aisce. Ní ghearrtar coimisiún beag ach ar dhíolacháin chríochnaithe, agus téann cáin na tíre, a shocraíonn a gobharnóir tofa, chuig a státchiste. Tá na rátaí go léir poiblí ar an leathanach trédhearcachta.
+1611|An fíorairgead é?
+1612|Ní fós: úsáideann an píolótach USDC tástála. Cuirfear USDC fíor ar siúl nuair a bheidh dóthain saoránach ag Econarca chun go mbeadh ciall leis. Má bhuaileann sibh le chéile go pearsanta, is féidir libh aontú íoc in airgead áitiúil lasmuigh den ardán freisin.
+1613|Cé a rialaíonn {country} ar Econarca?
+1614|A saoránaigh: gach mí toghann siad gobharnóir agus ceathrar ball comhairle agus vótálann siad ar conas an státchiste a chaitheamh.
+1615|Ceisteanna faoi Econarca in {country}
+1616|Fíor-USDC: ní fós
+1617|Inniu is in USDC tástála atá gach iarmhéid Econarca: níl aon luach leis agus ní féidir é a tharraingt siar. Mar sin féin is féidir leat postáil, ceannach, díol agus gach seirbhís a úsáid leis. Má bhuaileann tú le ceannaitheoir nó díoltóir go pearsanta, is féidir libh aontú íoc in airgead áitiúil lasmuigh den ardán; ní láimhseálann Econarca an t-airgead sin.
+1618|Cuirfear USDC fíor ar siúl nuair a bheidh dóthain saoránach ag Econarca chun go mbeadh ciall leis. Ansin beidh tú in ann íocaíochtaí a fháil chuig do sparáin. Cheana féin is féidir leat do sheoltaí USDC a shábháil anseo, roinnt acu fiú, agus iad a bhaint am ar bith. Ní iarrfaidh Econarca riamh d'eochracha príobháideacha ná d'fhrásaí athshlánaithe.
+1619|Cuir seoladh USDC leis
+1620|Líonra
+1621|Seoladh
+1622|Ainm (roghnach)
+1623|Mar shampla: sparán an fhóin
+1624|Sábháil an seoladh
+1625|Sonraí dlíthiúla
+1626|Is féidir le comhlachtaí agus le daoine féinfhostaithe cláraithe a sonraí oifigiúla a thaispeáint. Seiceáiltear láithreach iad sa chlár poiblí: ANAF sa Rómáin, VIES d'uimhreacha CBL an AE.
+1627|Deimhnithe ag
+1628|ar
+1629|Ainm dlíthiúil
+1630|Uimhir chláraithe (CUI, uimhir chláraithe)
+1631|Uimhir CBL
+1632|Sábháil agus seiceáil
+1633|Comhlacht seiceáilte
+1634|Uimh. chláir
+1635|CBL
+1636|gan seiceáil
+1637|D'oscail an cás
+1638|Chuir fianaise leis
+1639|D'aisíoc an t-airgead
+1640|Thairg aisíoc páirteach
+1641|Thairg réiteach
+1642|D'fhreagair agus d'easaontaigh
+1643|Ghlac leis an tairiscint
+1644|Dhiúltaigh don tairiscint
+1645|D'iarr cinneadh
+1646|Measúnóirí roghnaithe
+1647|Seolta chuig foireann Econarca
+1648|Shocraigh na measúnóirí
+1649|Rinne achomharc
+1650|Shocraigh an fhoireann
+1651|Cinneadh uathoibríoch
+1652|Cás dúnta
+1653|Cás oscailte
+1654|Tá an ceannaitheoir agus an díoltóir ag caint
+1655|Socraíonn measúnóirí
+1656|Am achomhairc
+1657|Dúnta
+1658|Aisíoc an t-airgead ar fad
+1659|Ní aontaím: seo é mo sheasamh
+1660|Socraíonn foireann Econarca
+1661|Tá an cás seo dúnta cheana.
+1662|Ní féidir ach leis an gceannaitheoir agus leis an díoltóir cur le comhad an cháis.
+1663|Ní féidir ach leis an díoltóir an cás seo a fhreagairt.
+1664|Tá an cás leis na measúnóirí cheana.
+1665|Tairg cuid den phraghas: níos mó ná faic agus níos lú ná an praghas iomlán.
+1666|Abair cad a réiteoidh tú agus faoi cén dáta.
+1667|Mínigh do sheasamh in abairt nó dhó.
+1668|Ní féidir ach leis an gceannaitheoir tairiscint an díoltóra a fhreagairt.
+1669|Níl aon tairiscint ag fanacht le freagra.
+1670|Léigh treoir an mheasúnóra ar dtús agus ticeáil an bosca.
+1671|Ní féidir ach leis an gceannaitheoir agus leis an díoltóir cinneadh a iarraidh.
+1672|Tá trí lá ag an díoltóir freagra a thabhairt sula bhféadfar cinneadh a iarraidh.
+1673|Roghnaigh ceann de na cinntí.
+1674|Tabhair cúis in abairt nó dhó.
+1675|Níl an cás seo ag fanacht le measúnóirí.
+1676|Ní measúnóir den chás seo thú nó tá vótáilte agat cheana.
+1677|Ní féidir ach leis an gceannaitheoir agus leis an díoltóir achomharc a dhéanamh.
+1678|Níl aon chinneadh ann le hachomharc a dhéanamh air.
+1679|Teastaíonn fíricí nua ó achomharc: mínigh iad i gcúpla abairt.
+1680|Níl aon chomhlacht leis an CUI seo i gclár ANAF.
+1681|Íocóir cánach neamhghníomhach i gclár ANAF.
+1682|Níl clár CBL na tíre seo ag freagairt faoi láthair. Bain triail eile as níos déanaí.
+1683|Níorbh fhéidir an clár a shroicheadh. Bain triail eile as níos déanaí.
+1684|Níl aon chlár poiblí saor in aisce ceangailte don tír seo fós. Taispeántar na huimhreacha mar a chuir tú isteach iad.
+1685|Cruthaigh leathanach do ghnó ar dtús.
+1686|Cuir isteach uimhir chláraithe nó uimhir CBL.
+1687|Roghnaigh líonra an tseolta.
+1688|Ní cosúil gur seoladh den líonra sin é seo. Cóipeáil arís é ó d'aip sparáin.
+1689|Suas le deich seoladh. Bain ceann amháin ar dtús.
+1690|Tá an seoladh seo ar do liosta cheana.
+1691|Níl an seoladh seo ar do liosta.
+1692|Postáilte ar chearnóg an bhaile.
+1693|Roinnte sa ghrúpa.
+1694|Níor seachadadh
+1695|Níl sé mar a cuireadh síos air
+1696|Obair gan chríochnú
+1697|Droch-chaighdeán
+1698|Rud éigin eile
+1699|Roinn an t-airgead ina dhá leath
+1700|A raibh á thairiscint ag an díoltóir, mar a bhí sé nuair a osclaíodh an cás (féadfaidh an fógra athrú ina dhiaidh sin).
+1701|Seacht margadh: obair ar líne, obair ag do sheoladh, siopaí, athláimhe, bia áitiúil, réadmhaoin agus gluaisteáin.
+1702|Measúnóir
+1703|Réitítear aighnis idir ceannaitheoir agus díoltóir trí chomhrá ar dtús, ansin ag triúr measúnóirí cáilithe a bhfuil stair fhada ghlan acu. Ní ar chrannchur riamh.
+1704|Má tá rud éigin cearr, oscail cás. Is féidir leis an díoltóir an t-airgead a aisíoc, nó socraíonn triúr measúnóirí cáilithe.
+1705|Triúr measúnóirí cáilithe a bhfuil stair fhada ghlan acu do gach cás. Ní ar chrannchur, ní hé an t-oibreoir, ní hé an gobharnóir.
+1706|Fanann an íocaíocht faoi aighneas sa chuntas urrúis go dtí go socraítear an cás. Ní íoctar measúnóirí fós.
+1707|Réitíonn measúnóirí cáilithe aighnis idir ceannaitheoir agus díoltóir ar bhonn fianaise.
+1708|Ar rinne tú dearmad ar do phasfhocal?
+1709|Seiceáil do ríomhphost.
+1710|Má tá cuntas ag an seoladh seo, sheolamar nasc chugat chun pasfhocal nua a roghnú. Oibríonn sé ar feadh uair an chloig.
+1711|Mura dtagann sé laistigh de chúpla nóiméad, seiceáil do fhillteán turscair.
+1712|Cuir isteach ríomhphost do chuntais. Seolfaimid nasc chugat chun pasfhocal nua a roghnú.
+1713|Seol an nasc
+1714|Roghnaigh pasfhocal nua
+1715|Tá an nasc seo imithe as feidhm nó úsáideadh cheana é. Iarr nasc nua.
+1716|Seol nasc nua
+1717|Sínítear amach na feistí eile atá sínithe isteach sa chuntas seo.
+1718|Sábháil an pasfhocal nua
+1719|Cód fíordheimhnithe
+1720|Cód 6 dhigit ó d'aip fhíordheimhnithe (authenticator)
+1721|Má chuireann tú cúig chód mícheart isteach, cuirtear an chéim seo faoi ghlas ar feadh 15 nóiméad. Cailleadh do ghuthán? Scríobh chuig support@econarca.com.
+1722|Teagmháil agus tuairiscí ar fhabhtanna
+1723|Go raibh maith agat. Fuaireamar do theachtaireacht.
+1724|Uimhir
+1725|Léimid gach tuairisc. Má theastaíonn tuilleadh sonraí uainn, freagróimid ar do ríomhphost; seiceáil do fhillteán turscair freisin.
+1726|An bhfuair tú rud nach n-oibríonn, nó a bhfuil cuma mhícheart air? Inis dúinn cad a rinne tú agus cad a tharla. Cabhraíonn pictiúir scáileáin go mór.
+1727|Cad faoi?
+1728|Rud nach n-oibríonn (fabht)
+1729|Ceist
+1730|Smaoineamh
+1731|Do ríomhphost
+1732|An leathanach inar tharla sé (roghnach)
+1733|Cad a tharla?
+1734|Pictiúir scáileáin nó grianghraif (suas le 4)
+1735|Ní fheiceann ach ár bhfoireann iad. Folaigh pasfhocail agus sonraí príobháideacha sula seolann tú iad.
+1736|deimhnithe
+1737|Deimhnigh do ríomhphost: sheolamar nasc chuig
+1738|Mura bhfuil sé tagtha, seiceáil do fhillteán turscair.
+1739|Seol arís é
+1740|Cód fíordheimhnithe (roghnach)
+1741|Air
+1742|Iarrann an síniú isteach cód 6 dhigit ó d'aip fhíordheimhnithe tar éis an phasfhocail.
+1743|Múch an fíordheimhniú
+1744|An cód 6 dhigit reatha
+1745|Múch
+1746|Cuireann an dara céim do chuntas slán fiú má fhoghlaimíonn duine éigin do phasfhocal. Cuir an eochair seo le haip fhíordheimhnithe (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), ansin deimhnigh le cód.
+1747|Eochair
+1748|Oscail in aip fhíordheimhnithe ar an nguthán seo
+1749|An cód 6 dhigit a thaispeánann an aip
+1750|Coinnigh cóip den eochair in áit shábháilte. Má chailleann tú do ghuthán, scríobh chuig support@econarca.com agus athshocróimid é tar éis dúinn a sheiceáil gur tusa atá ann.
+1751|Cuir air
+1752|Tuairiscigh fabht
+1753|Sheolamar trí ríomhphost cheana féin an uair seo. Fan tamall, agus seiceáil do fhillteán turscair.
+1754|Deimhnigh do ríomhphost ar dtús. Sheolamar nasc chugat; mura bhfuil sé tagtha, seiceáil do fhillteán turscair nó seol arís é ó do phróifíl.
+1755|An iomarca iarrachtaí. Fan uair an chloig agus bain triail eile as.
+1756|Tá an fíordheimhniú air cheana féin.
+1757|Tá an fíordheimhniú as cheana féin.
+1758|Déan cur síos i bhfocail ghearra ar cad a tharla.
+1759|Sheol tú a lán tuairiscí inniu. Go raibh maith agat; léifimid iad sula dtagann tuilleadh.
+1760|Sínigh isteach arís: chuaigh an chéim chóid as feidhm tar éis 10 nóiméad.
+1761|Tá do ríomhphost deimhnithe. Go raibh maith agat.
+1762|Sheolamar an ríomhphost arís. Mura dtagann sé laistigh de chúpla nóiméad, seiceáil do fhillteán turscair.
+1763|Sábháladh do phasfhocal nua. Sínigh isteach leis.
+1764|Tá an fíordheimhniú air. Iarrfaidh an síniú isteach cód as seo amach.
+1765|Tá an fíordheimhniú as.
+1766|Scríobh chuig Econarca, nó tuairiscigh fabht le pictiúir scáileáin.
+1767|Sheolamar ríomhphost chugat chun do sheoladh a dheimhniú. Mura dtagann sé laistigh de chúpla nóiméad, seiceáil do fhillteán turscair.
+1768|Deimhnigh do ríomhphost le haghaidh Econarca
+1769|Athshocraigh do phasfhocal Econarca
+1770|Scríobh chugainn, nó tuairiscigh fabht le pictiúir scáileáin ionas gur féidir linn é a réiteach.
+1771|Dia duit {name},
+1772|Deimhnigh do sheoladh ríomhphoist le haghaidh Econarca tríd an nasc seo a oscailt:
+1773|Oibríonn an nasc ar feadh 48 uair an chloig. Mura ndearna tú cuntas, ná bac leis an ríomhphost seo.
+1774|D'iarr duine éigin pasfhocal do chuntais Econarca a athshocrú. Chun pasfhocal nua a roghnú, oscail an nasc seo:
+1775|Oibríonn an nasc ar feadh uair an chloig agus is féidir é a úsáid uair amháin. Mura tusa a bhí ann, ná bac leis an ríomhphost seo; fanann do phasfhocal mar atá.
+1776|{country} ar Econarca: seirbhísí, obair ar an láthair, siopaí, earraí athláimhe agus bia áitiúil a thairgeann a saoránaigh.
+1777|{country} ar Econarca: baile a thógann tú trí obair.
+1778|Econarca, {country}: an méid a phostálann saoránaigh agus gnólachtaí.
+1779|{country} ar Econarca: seirbhísí, obair agus earraí le fáil.
+1780|{city}, {country}: saoránaigh, gnólachtaí agus liostaí ar Econarca.
+1781|Airgead poiblí, {country} ar Econarca: cárb as a dtagann sé, conas a chinneann saoránaigh é a chaitheamh agus cá ndeachaigh sé.
+1782|Conas a réitíonn Econarca easaontais idir ceannaitheoirí agus díoltóirí, agus na dlíthe a chosnaíonn an dá thaobh.
+1784|margadh ar líne, seirbhísí, obair neamhspleách, jabanna áitiúla, ceannaigh agus díol, athláimhe, bia áitiúil, siopaí, cluiche geilleagair, saoránaigh, toghcháin
+1785|Seirbhísí, obair agus earraí: {country}
+1786|Tá leathanach do ghnó réidh. Cuir leis an méid a thairgeann tú: taispeánfar gach fógra anseo agus is féidir é a aimsiú ar Google.
+1787|Is comhlacht anois é leathanach do ghnó. Tabhair cuireadh do na daoine a n-oibríonn tú leo.
+1788|Dúnadh an comhlacht. Fanann leathanach do ghnó.
+1789|Taispeáin sa mhargadh freisin é, ní hamháin ar leathanach mo ghnó
+1790|Ar chuma ar bith, tá sé ar leathanach do ghnó agus is féidir é a aimsiú ar Google.
+1791|Tá sé foilsithe ar leathanach do ghnó
+1792|Foireann
+1793|Níl aon rud á thairiscint go fóill. Cuir do chéad tháirge nó do chéad seirbhís leis: taispeánfar anseo é agus is féidir é a aimsiú ar Google.
+1794|An n-oibríonn tú le daoine eile faoin ainm seo? Déan comhlacht den leathanach seo agus tabhair cuireadh dóibh. Íoctar gach duine fós as a bhfógraí féin.
+1795|Déan comhlacht de
+1796|Is éard is comhlacht ann ná leathanach do ghnó le foireann. Níl ceann uait chun díol: is leor leathanach do ghnó. Déan comhlacht de nuair a oibríonn tú le daoine eile faoi aon ainm amháin.
+1797|Cruthaítear a leathanach gnó leis.
+1798|Do leathanach don rud a dhíolann nó a thairgeann tú, le fáil ar Google. Cuir foireann leis chun comhlacht a dhéanamh de.
+1799|ar leathanach do ghnó amháin
+1800|Bac
+1801|Díbhac
+1802|Saoránaigh bhactha
+1803|Teachtaireacht scriosta
+1804|Chuir tú bac ar an saoránach seo. Ní féidir leo scríobh chugat.
+1805|Níl bac ar aon duine.
+1806|Bactha. Ní féidir leo scríobh chugat níos mó.
+1807|Díbhactha.
+1808|Ní féidir ach leis an seoltóir teachtaireacht a athrú.
+1809|Scriosadh an teachtaireacht seo.
+1810|Toghadh {name} ina ghobharnóir.
+1811|Dúnadh an toghchán gan vótaí. Fanann an oifig mar a bhí.
+1812|Ní bhfuair aon iarrthóir don chomhairle vótaí. Fanann an chomhairle mar a bhí.
+1813|Toghadh chun na comhairle: {names}.
+1814|Tá {name} ag seasamh don ghobharnóireacht.
+1815|Tá {name} ag seasamh don chomhairle.
+1816|Ghlac {name} le togra agus tá sé ag seasamh don ghobharnóireacht.
+1817|Socraíodh dleacht allmhairiúcháin ag {duty}% ar earraí a cheannaítear ó thíortha eile. Orduithe nua amháin.
+1818|Socraíodh cánacha ag {services}% ar sheirbhísí agus {goods}% ar earraí. Orduithe nua amháin.
+1819|Shocraigh an t-oibreoir cánacha ag {services}% ar sheirbhísí agus {goods}% ar earraí. Orduithe nua amháin.
+1820|Toghadh {name} ina mhéara ar {city}.
+1821|Tá {name} ag seasamh don mhéaracht in {city}.
+1822|Cás {case} dúnta: airgead ar ais chuig an gceannaitheoir.
+1823|Cás {case} dúnta: díoltóir íoctha.
+1824|Cás {case} dúnta: airgead roinnte idir ceannaitheoir agus díoltóir.
+1825|Toghadh {name} ina ghobharnóir (rialtas taispeána).
+1826|D'fhág {name} an chomhairle.
+1827|Togra nua i mbabhta buiséid {round}: "{title}", {amount} USDC do {name}.
+1828|Babhta buiséid {round}: socraíodh dáileadh {amount} USDC go huathoibríoch de réir tacaíochta. Vótálann saoránaigh ar feadh {days} lá.
+1829|Babhta buiséid {round}: shocraigh an gobharnóir agus an chomhairle dáileadh {amount} USDC. Vótálann saoránaigh ar feadh {days} lá.
+1830|Dúnadh babhta buiséid {round} gan chinneadh: ní raibh tacaíocht ag aon togra. Tá babhta nua oscailte.
+1831|Babhta buiséid {round}: téann {count} togra ar aghaidh. Socraíonn an gobharnóir agus an chomhairle na suimeanna laistigh de {amount} USDC.
+1832|Chuaigh babhta buiséid {round} as feidhm: vótáil níos lú ná {min} saoránach. Fanann an t-airgead sa státchiste.
+1833|Diúltaíodh do bhabhta buiséid {round}: {pct}% ar son. Fanann an t-airgead sa státchiste.
+1834|Ritheadh babhta buiséid {round} le {pct}% ar son: íocadh {amount} USDC ón státchiste.
+1835|An geilleagar ar fad
+1836|Praghsanna le himeacht ama
+1837|Innéacs praghsanna: meánphraghas gach margaidh i gcomparáid lena chéad seachtain trádála (= 100), na 12 seachtaine deiridh.
+1838|Níl dóthain trádála ann fós chun praghsanna le himeacht ama a thaispeáint.
+1839|Níl an leathanach seo ann
+1840|D'fhéadfadh an seoladh a bheith clóscríofa mícheart, nó bhain an t-úinéir an leathanach.
+1841|Chuaigh rud éigin mícheart ar ár dtaobh
+1842|Níor cailleadh aon rud agus níor bogadh aon airgead. Téigh ar ais agus bain triail eile as; má bhí grianghraf á sheoladh agat, bain triail as ceann níos lú.
+1843|Tá an comhad rómhór
+1844|Is féidir le grianghraif a bheith suas le 20 MB. Roghnaigh ceann níos lú agus bain triail eile as.
+1845|Tá an fhoirm imithe in éag
+1846|Téigh ar ais, athlódáil an leathanach agus seol arís é. Níor athraíodh aon rud.
+1847|Ní féidir é seo a dhéanamh
+1848|Téigh ar ais agus bain triail eile as.
+1849|Siar
+1850|Má leanann sé ar aghaidh, scríobh chuig {email} agus inis cad a bhí á dhéanamh agat. Cód {code}.
+1851|Athbhreithneoir curtha in ionad
+1852|Comhairtear an brabús tír ar thír: ní roinntear an méid a thuilltear i do thír ach idir a saoránaigh, agus ní chomhairtear duit ach na saoránaigh a thug tú cuireadh dóibh i do thír féin.
+1853|mhol tú don chomhairle.
+1854|Uimhir saoránaigh nó ainm iomlán
+1855|Níl an t-ainm nó an uimhir sin ag aon saoránach den tír seo.
+1985|An iomarca iarratas
+1986|Fan nóiméad agus bain triail eile as.
+1856|Páipéar bán
+1857|Ceisteanna agus freagraí
+1858|Conas Econarca a úsáid
+1859|Coimisiún an ardáin de réir margaidh
+1860|Nuashonraithe go deireanach
+1861|Ceisteanna a chuireann daoine faoi Econarca: sábháilteacht, táillí, an bónas míosúil, toghcháin, díospóidí, criptiú agus USDC fíor.
+1862|Céim ar chéim: bí i do shaoránach, díol, ceannaigh go sábháilte, oscail leathanach gnó, réitigh fadhb, vótáil, bain úsáid as an státchiste, tabhair cuireadh do dhaoine agus cosain do chuntas.
+1863|Cad is Econarca ann, cad iad na fadhbanna a réitíonn sé, conas a oibríonn a gheilleagar, roinnt an bhrabúis agus an rialtas, a shlándáil agus an plean do USDC fíor.
+1864|Cad is Econarca ann
+1865|Is margadh agus náisiún saoránach é Econarca i ngach tír ar domhan.
+1866|Tairgeann daoine seirbhísí, obair ag seoladh, earraí siopa, earraí athláimhe, bia áitiúil, tithe agus feithiclí, agus íocann ceannaitheoirí trí chuntas coimeádta.
+1867|Is iad a saoránaigh féin a rialaíonn gach tír ar Econarca: gach mí toghann siad gobharnóir agus comhairle, vótálann siad ar conas a chaitear a státchiste agus réitíonn siad díospóidí trí athbhreithneoirí cáilithe.
+1868|Is é Qubitpage a thóg agus a oibríonn é. Le linn an phíolóta is USDC tástála gach iarmhéid: níl aon rud ag costas ná ag tuilleamh airgid fhíor fós.
+1869|Na fadhbanna atá ag daoine inniu
+1870|Is deacair obair mhacánta agus custaiméirí macánta a aimsiú. Bíonn ceardaithe áitiúla, feirmeoirí agus siopaí beaga ag brath ar ardáin mhóra a ghearrann táillí arda, a cheileann na rialacha agus a fhéadann cuntas a dhúnadh gan míniú.
+1871|Níl aon bhealach sábháilte ag ceannaitheoirí agus díoltóirí nach n-aithníonn a chéile chun íoc: glacann taobh amháin an riosca i gcónaí airgead nó earraí a sheoladh ar dtús.
+1872|Bíonn íocaíochtaí trasteorann mall agus daor, agus níl cuntas bainc ná cárta a oibríonn thar lear ag go leor daoine.
+1873|Mar gheall ar léirmheasanna bréige, cuntais bhréige agus díospóidí doiléire, ní bhraitheann trádáil ar líne sábháilte.
+1874|Is annamh a fheiceann saoránaigh conas a bhailítear agus a chaitear airgead poiblí, agus is beag a bhfocal faoi.
+1875|Cad a réitíonn Econarca
+1876|Coimeád do gach ordú: fanann airgead an cheannaitheora i gcuntas neodrach agus ní shroicheann sé an díoltóir ach nuair a dhearbhaíonn an ceannaitheoir, nuair a théann an t-am scaoilte thart, nó tar éis cinneadh i ndíospóid.
+1877|Táillí ísle poiblí: ní ghlactar coimisiún beag ach ó dhíolacháin chríochnaithe, agus taispeántar ráta gach margaidh sula gceannaíonn nó sula ndíolann tú.
+1878|Airgeadra amháin do chách: praghsanna agus íocaíochtaí i USDC, dollar digiteach, ionas gur féidir le tógálaí sa Rómáin agus cliant sa Bhrasaíl trádáil gan oifigí malairte.
+1879|Díospóidí cothroma: ar dtús labhraíonn an dá thaobh; ansin cinneann athbhreithneoirí a bhfuil taifead fada glan acu; téann cásanna ardluacha agus achomhairc chuig an bhfoireann. Riamh trí chrannchur.
+1880|Airgead poiblí trédhearcach: téann cáin bheag díolacháin gach tíre chuig a státchiste féin, agus socraíonn na saoránaigh conas a chaitear é i mbabhtaí buiséid phoiblí ar féidir le duine ar bith iad a leanúint sa mhórleabhar.
+1881|Cuid den bhrabús do na daoine a thógann é: roinntear 49% de bhrabús an ardáin gach mí le saoránaigh a thugann trádáil fhíor, tír ar thír.
+1882|Conas a oibríonn an geilleagar
+1883|Scríobhtar gach íocaíocht faoi dhó i mórleabhar iontrála dúbailte, ionas go mbíonn iomlán na gcuntas go léir ceart i gcónaí. Is féidir le duine ar bith é a sheiceáil ar an leathanach Trédhearcacht.
+1884|Nuair a chríochnaíonn ordú, faigheann an díoltóir an praghas lúide coimisiún an ardáin agus cáin na tíre.
+1885|Íocann coimisiún an ardáin as freastalaithe, forbairt agus tacaíocht. Is é an brabús an méid a fhanann tar éis costas.
+1886|Coinnítear cuntais tír ar thír. Ní roinntear 49% de bhrabús gach tíre ach idir saoránaigh na tíre sin; coinníonn an t-oibreoir 51%.
+1887|Braitheann do sciar ar na coimisiúin ó shaoránaigh a thug tú isteach i do thír féin (a gcéad 24 mhí) móide 70% de na coimisiúin ar do dhíolacháin féin, iolraithe faoi dhílseacht, a fhásann ó 1.0 go 2.0 thar 24 mhí.
+1888|Ní fhaigheann aon duine níos mó ná 5% de chiste tíre nuair a bhíonn go leor rannpháirtithe ann; téann an méid nach féidir le saoránach ag an uasteorainn a fháil chuig na daoine eile. Ní thuilleann clárúcháin amháin faic.
+1889|Conas a rialaíonn tír í féin
+1890|Gach mí toghann na saoránaigh gobharnóir agus comhairle de cheathrar. Is féidir le duine ar bith seasamh, agus is féidir le duine ar bith saoránach eile a mholadh, a thagann ar an liosta ach amháin tar éis glacadh leis.
+1891|Comhairtear vótaí ceann in aghaidh an duine: comhairtear cuntais a cláraíodh ón líonra céanna le chéile uair amháin.
+1892|Socraíonn an gobharnóir cánacha na tíre laistigh de theorainneacha seasta: seirbhísí 1 go 5%, earraí 0.5 go 2%, dleacht allmhairíochta 0 go 5%. Ní bhaineann athruithe ach le horduithe nua agus foilsítear iad san iris oifigiúil.
+1893|Caitear an státchiste i mbabhtaí buiséid: molann saoránaigh úsáidí, téann an cúig cinn is mó tacaíochta ar aghaidh, socraíonn an gobharnóir agus an chomhairle na méideanna, agus vótálann na saoránaigh go léir ar an dáileadh iomlán.
+1894|Ualaítear vótaí an státchiste de réir seasaimh, ó 1.0 go 3.0, ionas nach fiú faic cuntais bhréige, agus ní féidir le duine ar bith vótáil chun a leasa féin.
+1895|Sábháilteacht agus teicneolaíocht
+1896|Ritheann Econarca ar a fhreastalaithe tiomnaithe féin, le Python (FastAPI) agus bunachar sonraí PostgreSQL taobh thiar den fhreastalaí gréasáin Caddy.
+1897|Úsáideann gach nasc TLS 1.3 le malartú eochracha hibrideach iar-chandamach (X25519 le ML-KEM-768), ionas go bhfanann trácht taifeadta cosanta fiú ar ríomhairí candamacha amach anseo.
+1898|Ní féidir na freastalaithe a shroicheadh ach le heochracha Ed25519 thar SSH a thairgeann malartú eochracha iar-chandamach ar dtús; ní féidir pasfhocail a úsáid chun logáil isteach iontu.
+1899|Stóráiltear pasfhocail le scrypt ag costas ard agus riamh i bhfoirm inléite. Glasáiltear síniú isteach tar éis iarrachtaí míchearta arís agus arís eile, agus is féidir an dara céim a chur ar siúl le haip fíordheimhnithe; úsáideann riarthóirí í.
+1900|Tá gach foirm cosanta ar bhrionnú, athchódaítear grianghraif a uaslódáiltear, agus cuireann ceanntásca slándála dochta cosc ar an suíomh a chur i bhfráma nó scripteanna eachtracha a lódáil.
+1901|Tá rátaí poiblí táillí, seiceáil an mhórleabhair agus na staitisticí oscailte do chách.
+1902|USDC fíor: an plean
+1903|Cuirfear USDC fíor ar siúl nuair a bheidh dóthain saoránach ag Econarca chun go mbeadh ciall leis. Go dtí sin is airgead tástála gach rud.
+1904|Ansin beidh sparán pearsanta ag gach saoránach ar Econarca. Cuireann tú airgead ann trí USDC a sheoladh ó do sparán féin nó ó mhalartán, ar cheann de na líonraí a dtacaítear leo.
+1905|Caitheann tú é ar Econarca mar a dhéantar inniu: téann an praghas i gcoimeád agus sroicheann sé an díoltóir nuair a chríochnaíonn an t-ordú.
+1906|Is féidir leat aistarraingt am ar bith chuig na seoltaí USDC a shábháil tú i do sparán. Ón áit sin is féidir leat é a choinneáil, é a sheoladh chuig duine ar bith nó é a mhalartú ar airgead áitiúil ag malartán nó le cárta a ghlacann le USDC, áit a bhfuil sé sin ceadaithe.
+1907|Coinneofar coimeádta móra i gcuntais dhá-as-trí ar an mblocshlabhra, leanfaidh seiceálacha aitheantais dlí gach tíre, agus ní iarrfaidh Econarca do chuid eochracha príobháideacha ná focail athshlánaithe go deo.
+1908|An bhfuil Econarca sábháilte?
+1909|Fanann íocaíochtaí i gcoimeád go dtí go mbíonn an t-ordú déanta, seiceáiltear gach iarmhéid le mórleabhar iontrála dúbailte, úsáideann naisc criptiú iar-chandamach, agus cinneann athbhreithneoirí cáilithe nó an fhoireann díospóidí. Le linn an phíolóta ní úsáidtear ach USDC tástála, mar sin níl aon airgead fíor i mbaol.
+1910|An bhfuil Econarca saor in aisce?
+1911|Tá clárú, foilsiú agus brabhsáil saor in aisce. Ní ghlactar coimisiún beag ach ó dhíolacháin chríochnaithe; tá ráta gach margaidh poiblí.
+1912|Cad is USDC ann?
+1913|Is dollar digiteach é USDC: tá USDC amháin le bheith ar fiú dollar SAM amháin. Úsáideann Econarca é ionas gur féidir le daoine i dtíortha éagsúla trádáil in airgeadra amháin. Sa phíolóta is airgead tástála gach USDC.
+1914|Conas a thuillim airgead ar Econarca?
+1915|Díol seirbhísí, obair, earraí nó rudaí nach bhfuil uait a thuilleadh; oibrigh do chomhlacht ar Econarca; buaigh deontais ón státchiste; agus faigh an bónas ranníocaíochta míosúil nuair a thugann tú trádáil fhíor chuig do thír.
+1916|Conas a oibríonn an bónas míosúil?
+1917|Gach mí roinntear 49% de bhrabús an ardáin i do thír idir a saoránaigh de réir ranníocaíochta: comhairtear coimisiúin ar do dhíolacháin féin ag 70%, agus comhairtear coimisiúin ó shaoránaigh a thug tú isteach i do thír go hiomlán ar feadh a gcéad 24 mhí. Ardaíonn dílseacht do sciar suas go faoi dhó thar dhá bhliain.
+1918|Cén fáth a roinntear an brabús tír ar thír?
+1919|Ionas go bhfanann an méid a thuilltear i dtír leis na daoine a chruthaigh é. Ní féidir le tír a bhfuil go leor ball inti sciar tíre níos lú a thógáil.
+1920|Cad iad na táillí a íocfaidh mé?
+1921|Íocann an ceannaitheoir an praghas liostaithe. Faigheann an díoltóir é lúide coimisiún ardáin an mhargaidh agus cáin na tíre. Taispeántar an dá mhéid ar gach fógra sula gceannaíonn tú.
+1922|Conas a chosnaítear m'airgead nuair a cheannaím?
+1923|Fanann d'íocaíocht i gcoimeád. Faigheann an díoltóir é nuair a dhearbhaíonn tú an seachadadh, nuair a théann an t-am scaoilte thart gan ghearán, nó tar éis cinneadh i ndíospóid.
+1924|Cad a tharlaíonn má théann rud éigin mícheart le hordú?
+1925|Oscail cás ó d'ordú. Tá trí lá ag an díoltóir freagra a thabhairt; mura n-aontaíonn sibh, cinneann triúr athbhreithneoirí cáilithe; is féidir leat achomharc a dhéanamh chuig an bhfoireann le fíricí nua.
+1926|Cé a rialaíonn mo thír ar Econarca?
+1927|A saoránaigh. Gach mí toghann siad gobharnóir agus comhairle de cheathrar, a shocraíonn cánacha laistigh de theorainneacha seasta agus a chinneann méideanna an státchiste a vótálann na saoránaigh go léir orthu ansin.
+1928|An féidir liom duine eile a mholadh mar ghobharnóir nó don chomhairle?
+1929|Is féidir. Sa Tionól, mol saoránach eile de réir uimhir phas nó ainm iomlán. Ní thagann sé ar an liosta ach tar éis glacadh leis.
+1930|An féidir le cuntais bhréige toghcháin nó vótaí a bhuachan?
+1931|Ní féidir. Comhairtear vótaí ceann in aghaidh an duine, comhairtear cuntais ón líonra céanna le chéile uair amháin, agus teastaíonn cuntas atá 14 lá d'aois ar a laghad le fíorsheasamh le haghaidh vótaí an státchiste.
+1932|Conas a shínim isteach níos sábháilte?
+1933|Cuir an dara céim ar siúl i do chuntas: tar éis do phasfhocail cuireann tú isteach cód ó aip fíordheimhnithe.
+1934|An úsáideann Econarca criptiú iar-chandamach?
+1935|Úsáideann. Socraíonn an suíomh malartú eochracha hibrideach X25519 le ML-KEM-768, agus tairgeann SSH na bhfreastalaithe malartú eochracha iar-chandamach ar dtús.
+1936|Cén teicneolaíocht a ritheann Econarca?
+1937|Python le FastAPI, bunachar sonraí PostgreSQL le mórleabhar iontrála dúbailte agus an freastalaí gréasáin Caddy ar fhreastalaithe Ubuntu Linux.
+1938|An féidir liom Econarca a úsáid i mo theanga féin?
+1939|Is féidir. Tá Econarca ar fáil i 77 teanga agus osclaíonn sé i dteanga do thíre; is féidir leat í a athrú ag bun gach leathanaigh.
+1940|An féidir liom trádáil le daoine i dtíortha eile?
+1941|Is féidir. Is féidir seirbhísí a cheannach ó áit ar bith. D'fhéadfadh an dleacht allmhairíochta a shocraíonn tír an cheannaitheora a bheith ar earraí ó thír eile, agus taispeántar é sula n-íocann tú.
+1942|Conas a oibreoidh USDC fíor?
+1943|Cuirfear USDC fíor ar siúl nuair a bheidh dóthain saoránach ag Econarca chun go mbeadh ciall leis. cuirfidh tú airgead i do sparán Econarca ó do sparán USDC féin nó ó mhalartán, íocfaidh tú trí choimeád mar a dhéantar inniu agus aistarraingeoidh tú chuig do sheoltaí sábháilte aon uair is mian leat.
+1944|Conas is féidir liom USDC fíor a chaitheamh lasmuigh de Econarca?
+1945|Aistarraing é chuig do sparán féin, ansin seol chuig duine ar bith é, coinnigh é nó malartaigh ar airgead áitiúil é ag malartán nó le cárta a ghlacann le USDC, áit a gceadaíonn an dlí.
+1946|An iarrfaidh Econarca mo chuid eochracha príobháideacha riamh?
+1947|Riamh. Ní iarrann Econarca do chuid eochracha príobháideacha ná focail athshlánaithe go deo.
+1948|Cé atá taobh thiar de Econarca?
+1949|Is é Qubitpage a thóg agus a oibríonn Econarca. Teagmháil: support@econarca.com.
+70|Bí i do shaoránach
+1950|Brúigh Bí i do shaoránach.
+1951|Cuir isteach d'ainm, do ríomhphost agus pasfhocal, agus roghnaigh do thír agus do chathair, baile nó sráidbhaile.
+1952|Éiligh do USDC tástála saor in aisce sa Sparán.
+1953|Díol seirbhís nó táirge
+1954|Oscail Díol.
+1955|Roghnaigh an margadh, scríobh teideal agus cur síos soiléir, cuir grianghraif leis agus socraigh do phraghas.
+1956|Foilsigh. Tagann d'fhógra ar mhargadh do thíre agus ar do leathanach gnó.
+1957|Ceannaigh go sábháilte
+1958|Aimsigh a bhfuil uait sa Mhargadh nó in Eolaire na nGnólachtaí.
+1959|Léigh na táillí a thaispeántar ar an bhfógra agus brúigh Ceannaigh.
+1960|Fanann d'airgead i gcoimeád. Dearbhaigh nuair a fhaigheann tú an rud ar íoc tú as.
+1961|Oscail leathanach gnó
+1962|Oscail Mo leathanach gnó agus cuir do cheird, do chathair, do sheirbhísí agus grianghraif leis.
+1963|Cuir uimhir chláraithe do chomhlachta leis ionas go seiceálfar é agus go dtaispeánfar é mar chomhlacht deimhnithe.
+1964|Tabhair cuireadh do d'fhoireann chun comhlacht a dhéanamh de.
+1965|Réitigh fadhb
+1966|Oscail an t-ordú agus roghnaigh Oscail cás.
+1967|Abair cad a comhaontaíodh agus cad a chuaigh mícheart, agus cuir grianghraif leis.
+1968|Fan le freagra an díoltóra; mura n-aontaíonn tú, iarr cinneadh.
+1969|Vótáil agus seas
+1970|Oscail Tionól do thíre.
+1971|Vótáil do ghobharnóir amháin agus do bhall comhairle amháin; is féidir leat do vóta a athrú go dtí go ndúntar an toghchán.
+1972|Seas mar iarrthóir, nó mol saoránach eile de réir uimhir phas nó ainm.
+1973|Glac páirt sa státchiste
+1974|Oscail an Státchiste.
+1975|Mol úsáid: deontas do ghnó, oibreacha poiblí, oiliúint nó duaiseanna, leis an bhfaighteoir agus an méid.
+1976|Tacaigh le moltaí a thaitníonn leat agus vótáil ar an dáileadh deiridh.
+1977|Tabhair cuireadh do dhaoine agus tuill an bónas
+1978|Oscail Tabhair cuireadh agus cóipeáil do nasc.
+1979|Roinn é le daoine i do thír a dhíolann rudaí fíora.
+1980|Gach mí faigheann tú do sciar de chiste 49% do thíre, a thaispeántar i do Sparán.
+1981|Cosain do chuntas
+1982|Oscail socruithe do chuntais.
+1983|Cuir an dara céim ar siúl agus scan an cód le haip fíordheimhnithe.
+1984|As sin amach iarrann an síniú isteach an cód sé dhigit tar éis do phasfhocail.
+1987|Cuireann teimpléad do réimsí féin leis an bhfoirm fógra, mar shampla sonraíocht fón nó sonraí carranna. Tá colún ag a CSV do gach réimse, ionas gur féidir leat go leor táirgí a líonadh i scarbhileog agus iad a iompórtáil.
+1988|Cuntas
+1989|Cuir USDC fíor isteach
+1990|Curtha isteach san iomlán
+1991|AliExpress agus Alibaba: easpórtáil liosta táirgí ó lárionad an díoltóra.
+1992|Gach idirbheart USDC fíor ar Econarca
+1993|Taispeáin táirgí nua sa phríomhfhotha freisin (laistigh de do theorainn laethúil)
+1994|Amazon: Fardal, Tuarascálacha fardail, tuarascáil Gach fógra, nó comhad fardail.
+1995|Méid
+1996|Aon riocht
+1997|Aon scarbhileog le colún teidil agus colún praghais.
+1998|Cuir i bhfeidhm
+1999|Siar
+2000|Blocshlabhra
+2001|Siopaí CarphaCom: Táirgí, Easpórtáil go CSV, ansin uaslódáil anseo é.
+2002|Athraigh de réir céatadáin, mar shampla 10 nó -15
+2003|Athraigh an phríomhchatagóir
+2004|Athraigh an praghas de %
+2005|Seiceáil na colúin
+2006|Roghnaigh
+2007|Roghnaigh cé mhéad atá uait. Líonann tú foirm i ndiaidh foirme ar an leathanach céanna: grianghraif, teideal, cur síos, praghas agus cá dtaispeántar é. Sábháil, agus osclaítear an chéad cheann eile leis an margadh, an chatagóir agus an áit chéanna.
+2008|Roghnóidh mé níos déanaí
+2009|Roghnaigh gníomh
+2010|Cód
+2011|Dath / méid
+2012|Dathanna (scartha le camóga)
+2013|Riocht
+2014|Cruthaigh roinnt
+2015|Cruthaigh roinnt fógraí
+2016|An teimpléad seo a scriosadh?
+2017|{n} fógra a scriosadh go buan?
+2018|Sonraí
+2019|Íoslódáil a CSV
+2020|Íoslódáil an CSV samplach
+2021|Iompórtálacha roimhe seo
+2022|Seoladh Econarca
+2023|Mheaitseáil Econarca do cholúin lena réimsí. Athraigh na cinn atá mícheart; níl ach an teideal agus an praghas riachtanach.
+2024|Cuir in eagar ceann ar cheann
+2025|Cuir an teimpléad in eagar
+2026|Gach aistriú USDC fíor idir Econarca agus an blocshlabhra, le nasc chun é a sheiceáil sa taiscéalaí poiblí.
+2027|Sampla don teimpléad
+2028|Easpórtáil go CSV
+2029|Réimsí, ceann ar gach líne
+2030|Comhad
+2031|Comhad (CSV, TSV, Excel .xlsx, JSON nó XML, suas le 5000 táirge)
+2032|Críochnaigh
+2033|Ó
+2034|Oibríonn fothaí táirgí Google Merchant (XML) freisin.
+2035|An bhfuil siad agat i scarbhileog cheana?
+2036|An praghas is airde
+2037|Cé mhéad fógra
+2038|Úsáidim de réir réamhshocraithe
+2039|Iompórtáil ó chomhad
+2040|Iompórtáil fógraí
+2041|Iompórtáil fógraí ó chomhad
+2042|Iompórtáil {n} táirge
+2043|Má iompórtálann tú an comhad céanna arís, nuashonraítear praghas, stoc agus téacs na dtáirgí leis an gcód céanna in ionad cóipeanna a dhéanamh.
+2044|Teimpléid fógraí
+2045|Lódáil tuilleadh
+2046|Príomhchatagóir na dtáirgí seo (don chuardach agus don phríomhfhotha)
+2047|Príomhfhotha inniu: {n} as {max} úsáidte. Fanann fógraí os cionn na teorann i do shiopa agus sa chuardach.
+2048|Mo sheoltaí USDC
+2049|Mo aistrithe blocshlabhra
+2050|Catagóirí mo shiopa
+2051|Ainm
+2052|Nua
+2053|Catagóir nua
+2054|Praghas nua in USDC
+2055|Teimpléad nua
+2056|Gan aistrithe fós.
+2057|Níl aon rud ag teacht leis. Bain triail as focail eile nó catagóir eile.
+2058|Is sine
+2059|USDC amháin ar an líonra seo. Cailltear boinn nó líonraí eile. Ní féidir aistrithe blocshlabhra a chealú.
+2060|I mo shiopa amháin
+2061|Mo chuid féin amháin
+2062|Oscailte
+2063|Leathanaigh
+2064|Íoctha isteach
+2065|Fóin
+2066|Pictiúir
+2067|Íoslódáiltear pictiúir an chomhaid sa chúlra; beidh siad ar na fógraí i gceann cúpla nóiméad.
+2068|PrestaShop agus OpenCart: easpórtáil an chatalóige go CSV.
+2069|Réamhamharc
+2070|Roimhe
+2071|Tá na praghsanna sa chomhad in {c}. Cé mhéad USDC atá in 1 {c}?
+2072|Sonraí táirge: cód, stoc, riocht, dathanna, méideanna
+2073|Bíonn táirgí le feiceáil i gcónaí i do shiopa agus sa chuardach. Éiríonn catagóirí an chomhaid ina gcatagóirí siopa agat.
+2074|Cuir i gcatagóir siopa
+2075|Eagarthóireacht thapa
+2076|Léigh an comhad
+2077|USDC fíor
+2078|Níl USDC fíor casta air fós. Faoi láthair is USDC tástála gach rud ar Econarca; líonfaidh an leathanach seo nuair a thosóidh USDC fíor.
+2079|Rialacha an ionaid réitigh
+2080|Ró
+2081|Rónna
+2082|Rónna a fágadh ar lár
+2083|Rónna a fhágfar ar lár
+2084|Sábháil agus críochnaigh
+2085|Sábháil agus an chéad cheann eile
+2086|Sábháil ceann de do sheoltaí USDC féin thíos ar dtús.
+2087|Sábháil an teimpléad
+2088|Cuardaigh de réir ainm nó cóid
+2089|Féach ar mo chuid fógraí
+2090|Roghnaigh
+2091|Roghnaigh gach rud ar an leathanach seo
+2092|Díol ar USDC fíor
+2093|Seol USDC ar an líonra {net} chuig an seoladh seo, ó cheann de na seoltaí atá sábháilte thíos. Cuirtear le d'iarmhéid é tar éis cúpla dearbhú.
+2094|Socraigh praghas
+2095|Socraigh stoc
+2096|Catagóir siopa
+2097|Ainm chatagóir an tsiopa (folamh = ceann ar bith)
+2098|Shopify: Products, Export.
+2099|Taispeáin sa phríomhfhotha
+2100|Méideanna (scartha le camóga)
+2101|Fágtha ar lár
+2102|Díolta amach
+2103|Tús
+2104|Stoc
+2105|Stoc (folamh = gan áireamh)
+2106|Stad anseo
+2107|Tacaíocht
+2108|Teimpléad (roghnach)
+2109|Teimpléid agus catagóirí
+2110|Teimpléid agus catagóirí siopa
+2111|USDC tástála
+2112|Caithfidh iarmhéid sheoladh Econarca sa taiscéalaí USDC fíor gach saoránaigh a chlúdach i gcónaí; taispeánann seiceáil na mórleabhar ar an leathanach Trédhearcacht an taobh istigh de na cuntais.
+2113|Tarraingítear an séala as an nua gach uair a thagann saoránach isteach.
+2114|Cealaíodh an iompórtáil seo.
+2115|Cuir tic le fógra amháin ar a laghad ar dtús.
+2116|Chuig mo sheoladh
+2117|Aistrithe
+2118|Cas air an dara céim (cód fíordheimhnitheora) i do chuntas ar dtús.
+2119|Taiscéalaí USDC
+2120|Nuashonraigh an réamhamharc
+2121|Nuashonraithe
+2122|Uaslódáil an comhad táirgí ó do shiopa eile nó tábla a líon tú féin. Aithníonn Econarca na colúin léi féin; seiceálann tú iad agus feiceann tú réamhamharc sula bhfoilsítear aon rud.
+2123|Úsáid na {n} toradh go léir
+2124|Úsáid ceann de mo theimpléid
+2125|Cad
+2126|Cathain
+2127|Cathain (UTC)
+2128|Cá as a dtiocfadh an comhad
+2129|Le dathanna nó méideanna, roghnaíonn an ceannaitheoir ceann sula n-íocann sé. Le stoc, taispeánann an fógra Díolta amach ag nialas.
+2130|Tarraingthe amach san iomlán
+2131|WooCommerce: Táirgí, Easpórtáil (CSV).
+2132|Scríobh ainm réimse ar gach líne. Cuir idirstad agus roghanna scartha le camóga le haghaidh liosta, (uimhir) le haghaidh uimhreacha, agus * ag an deireadh má tá sé riachtanach. Sampla: Dath: Dubh, Bán *
+2133|Do chód (SKU)
+2134|Déantar do thír a thomhas ó do sheoladh idirlín ionas go n-osclóidh an suíomh i do theanga; is féidir leat an dá cheann a athrú am ar bith.
+2135|Do chatagóirí féin, ar taispeáint ar leathanach do shiopa. Fanann príomhchatagóirí Econarca mar an gcéanna don chuardach agus don phríomhfhotha.
+2136|eBay: Seller Hub, Tuarascálacha, Íoslódálacha, fógraí gníomhacha (CSV) nó comhad File Exchange.
+2137|réimsí
+2138|fógraí
+2139|déanta ag
+2140|níl sa chomhad
+2141|gan socrú fós
+2142|leathanach {p} de {n}
+2143|molta ag
+2144|fíor
+2145|USDC fíor
+2146|babhta
+2147|foireann
+2148|stoc
+2149|USDC tástála
+2150|tá
+2151|{a} fógra nua, {b} nuashonraithe, {c} fágtha ar lár.
+2152|Tá {a} táirge réidh, fágfar {b} ró ar lár.
+2153|{n} fógra
+2154|{n} ró
+2155|Margaíocht agus meáin shóisialta
+2156|Dlí agus páipéarachas
+2157|Ceol agus fuaim
+2158|Riarachán agus tacaíocht do chustaiméirí
+2159|Aistriú tí agus iompar
+2160|Deisiú fearas agus fón
+2161|Gruaig agus áilleacht
+2162|Cúram agus feighlíocht leanaí
+2163|Imeachtaí agus lónadóireacht
+2164|Cabhair ríomhaireachta
+2165|Deisiú carranna
+2166|Fóin agus oiriúintí
+2167|Ríomhairí agus táibléid
+2168|Fearais tí
+2169|Gairdín agus déan féin é
+2170|Uirlisí
+2171|Leanaí agus páistí
+2172|Bréagáin agus cluichí
+2173|Bróga agus málaí
+2174|Leabhair, scannáin agus ceol
+2175|Oifig agus scoil
+2176|Páirteanna agus oiriúintí carranna
+2177|Ealaín agus earraí bailithe
+2178|Tionscal agus gnó
+2179|Cóisirí agus bronntanais
+2180|Teach agus gairdín
+2181|Deochanna
+2182|Feoil agus iasc
+2183|Ceardaíocht áitiúil
+2184|Nua, eile (bosca oscailte)
+2185|Athchóirithe
+2186|Úsáidte
+2187|Le haghaidh páirteanna nó briste
+2188|Do sciar
+2189|Gach rud a áirítear i do sciar den chiste rannpháirtithe, agus gach rud nach n-áirítear, le dátaí. Téann íocaíochtaí chuig d'iarmhéid Econarca.
+2190|Conas a ríomhtar do sciar
+2191|Do dhíolacháin féin: nuair a scaoiltear airgead an cheannaitheora chugat, coinníonn Econarca a choimisiún. Áirítear 70% den choimisiún sin mar phointí duit.
+2192|Daoine a thug tú cuireadh dóibh: nuair a dhíolann saoránach a thug tú cuireadh dó, agus atá ina chónaí i do thír, áirítear an coimisiún ar fad mar phointí duit le linn chéad 24 mhí an tsaoránaigh sin.
+2193|Dílseacht: iolraítear do phointí faoi 1,0 i do chéad mhí mar shaoránach agus ardaíonn siad go cothrom go 2,0 tar éis 24 mhí.
+2194|Ciste na tíre: gach mí, roinntear {p}% den bhrabús a rinneadh i do thír idir a saoránaigh de réir a bpointí. Nuair atá 20 rannpháirtí nó níos mó ann, ní fhaigheann aon duine níos mó ná 5% den chiste.
+2195|Cathain: áirítear díolachán sa mhí ar scaoileadh an t-airgead chuig an díoltóir. Íoctar an mhí sin {d} lá tar éis di críochnú, nuair atá sí seiceáilte ag Econarca. Ní áirítear riamh díolacháin a aisíocadh nó a cealaíodh, agus ní áirítear díolachán atá fós i gcoimeád nó faoi aighneas go dtí go scaoiltear an t-airgead.
+2196|Sampla ó thús go deireadh
+2197|I mí an Mhárta díolann tú táirge ar 200 USDC. Is é {r}% an coimisiún sna siopaí, mar sin coinníonn Econarca {f} USDC: faigheann tú {p} pointe (70%).
+2198|Díolann Ana, a thug tú cuireadh di, ar 500 USDC i mí an Mhárta. Coinníonn Econarca {f} USDC: faigheann tú {f} pointe (100%, is é seo a 3ú mí).
+2199|Tá tú i do shaoránach le 12 mhí, mar sin is é 1,5 an dílseacht: ({a} + {b}) x 1,5 = {c} pointe.
+2200|Tá {t} pointe ag saoránaigh uile do thíre le chéile i mí an Mhárta agus is é 1,000 USDC ciste na tíre don Mhárta. Do chuid: {c} / {t} = 1%, is é sin 10,00 USDC.
+2201|Críochnaíonn an Márta ar an 31 Márta; tar éis feitheamh {d} lá is féidir an mhí a íoc ón 30 Aibreán. Nuair a bheidh sí seiceáilte ag Econarca, tagann 10,00 USDC chuig d'iarmhéid. Dá n-aisíocfaí ceannaitheoir Ana, ní áireofaí a díolachán agus gheofá níos lú.
+2202|Seiceálann Econarca gach íocaíocht sula ndéantar í agus is féidir léi íocaíocht a choinneáil siar, mar shampla nuair a fheiceann sí díolacháin bhréige idir cuntais nasctha. Ní íoctar aon rud as clárú amháin.
+2203|Mí ar mhí
+2204|Mí
+2205|Do dhíolacháin: coimisiún
+2206|Saoránaigh ar tugadh cuireadh dóibh: coimisiún
+2207|Dílseacht
+2208|Pointí
+2209|Íocaíocht
+2210|dada an mhí seo
+2211|á seiceáil
+2212|ó
+2213|Níl aon phointí agat fós. Tosaíonn siad le do chéad díolachán scaoilte nó le chéad díolachán saoránaigh a thug tú cuireadh dó.
+2214|Díolacháin a áirítear duit
+2215|Díolachán
+2216|Coimisiún
+2217|Staid
+2218|Áirítear i
+2219|tusa
+2220|tástáil
+2221|faoi aighneas
+2222|íoctha ó
+2223|ní áirítear
+2224|nuair a scaoiltear an t-airgead
+2225|Dada fós.
+2226|Chláraigh
+2227|Áirítear duit go dtí
+2228|Díolacháin chríochnaithe
+2229|Coimisiún uathu
+2230|ina chónaí i dtír eile: ní áirítear
+2231|Íocaíochtaí faighte
+2232|Íoctha ar
+2233|Táillí líonra agus coimisiúin Econarca
+2234|Tá dhá chostas éagsúla ann, agus ní mheasctar riamh iad.
+2235|Coimisiún Econarca
+2236|Céatadán de gach díolachán a choinníonn Econarca nuair a scaoiltear an t-airgead chuig an díoltóir. Tá na rátaí poiblí ar an leathanach Trédhearcacht. Roinntear cuid den bhrabús ó choimisiúin leis na saoránaigh a chuireann leis.
+2237|An táille líonra
+2238|Tá USDC ar bhlocshlabhra. Cosnaíonn gach aistriú ar an mblocshlabhra táille bheag a íoctar leis an líonra (ní le Econarca). Ar an líonra a úsáideann Econarca is gnách gur codán de cheint é; taispeánann Econarca an táille sula ndeimhníonn tú.
+2239|Cad a tharlaíonn
+2240|Ar an mblocshlabhra?
+2241|Táille líonra
+2242|Cuireann tú USDC ó do sparán nó ó mhalartán chuig do sheoladh Econarca
+2243|Íocann do sparán nó do mhalartán as an aistriú chuig do sheoladh. Cosnaíonn é a bhogadh go sparán coimeádta Econarca an dara táille bheag, a bhaintear den mhéid a fhaightear.
+2244|Ceannaíonn tú rud éigin: téann an t-airgead i gcoimeád
+2245|ní hea
+2246|dada: tá an USDC i sparán coimeádta Econarca cheana; ní athraíonn ach na taifid
+2247|Scaoiltear an t-airgead chuig an díoltóir
+2248|dada
+2249|Aisíoctar an ceannaitheoir
+2250|Faigheann tú do sciar den chiste rannpháirtithe
+2251|dada: tagann sé chuig d'iarmhéid Econarca
+2252|Seolann tú USDC amach: chuig do sparán féin, chuig duine eile nó chuig malartán
+2253|íocann tusa í, taispeántar í sula ndeimhníonn tú agus cuirtear leis an méid í
+2254|Coinníonn Econarca USDC gach saoránaigh ina sparán coimeádta féin, mar sin ní bhogann ceannacháin, díolacháin, aisíocaíochtaí ná íocaíochtaí laistigh de Econarca aon bhoinn ar an mblocshlabhra agus ní chosnaíonn siad táille líonra. Ní úsáidtear an blocshlabhra ach nuair a thagann USDC isteach nó nuair a théann sé amach. Liostaítear gach aistriú dá leithéid sa taiscéalaí poiblí.
+2255|Faigh USDC
+2256|Do sheoladh pearsanta USDC. Seol USDC chuige ó aon sparán nó malartán, ar an líonra {net} amháin.
+2257|Táille líonra: gearrann an líonra ar an seoltóir as an aistriú chuig an seoladh seo. Ansin bogann Econarca an USDC chuig a sparán coimeádta, rud a chosnaíonn thart ar {f} USDC anois; baintear é sin den mhéid a fhaightear. Ní choinníonn Econarca aon chuid de.
+2258|Faigh do sheoladh USDC féin chun airgead a fháil ó aon sparán nó malartán.
+2259|Cruthaigh mo sheoladh USDC
+2260|Seol USDC
+2261|Chuig seoladh: do sparán féin, sparán duine eile nó malartán
+2262|Táille líonra anois: {f} USDC, curtha leis an méid agus íoctha leis an líonra, ní le Econarca.
+2263|Iomlán a bhaintear de d'iarmhéid
+2264|táille líonra
+2265|Ní íoctar aon rud as clárú amháin.
+2266|Do sciar: conas a ríomhtar é, le sampla
+2267|Táillí líonra
+2268|Tá do sheoladh pearsanta USDC réidh.
+2269|Níl na seoltaí pearsanta réidh fós. Bain triail eile as níos déanaí.
+2270|Is seoladh laistigh de Econarca é sin. Chun saoránach a íoc, úsáid Econarca féin: ní chosnaíonn sé táille líonra.
+2271|Caithfidh an seoladh a bheith 0x agus 40 litir agus digit ina dhiaidh.
+2272|Bogtha go dtí an sparán coimeádta
+2273|Táille líonra íoctha as an mbogadh
+2274|Caithfidh d'iarmhéid an méid agus an táille líonra a chlúdach.
+2275|Gan ríomhphost díolacháin.
+2276|Cuirtear tairiscintí gan iarraidh ar sheirbhísí gréasáin, SEO, margaíocht agus a leithéid ar an liosta dubh go huathoibríoch agus tuairiscítear iad mar thurscar do sholáthraí ríomhphoist an tseoltóra.
+2277|Tógann agus riarann Econarca na seirbhísí seo í féin. Más mian leat do scileanna SEO nó margaíochta a chruthú, bí i do shaoránach agus tabhair daoine fíora a dhéanann trádáil anseo: tuilleann tú coimisiún ar a gcuid idirbheart, agus sin an t-aon bhealach a íoctar as seirbhísí ar Econarca.
+2278|Is nuálaíocht í Econarca ar féidir leat cabhrú lena tógáil ar son saol níos fearr, nó is féidir leat bogadh ar aghaidh.
+2279|Ní féidir ach le saoránaigh a bhfuil cuntas Econarca acu teachtaireachtaí agus tuairiscí a sheoladh. Sínigh isteach nó bí i do shaoránach ar dtús.
+2280|Seiceáil turscair: scríobh toradh na suimeála
+2281|Is cosúil gur teachtaireacht uathoibríoch í agus níor seoladh í.
+2282|D'imigh an tseiceáil as feidhm. Réitigh an tsuim nua agus seol arís.
+2283|Seoladh an fhoirm ró-thapa. Fan nóiméad agus seol arís.
+2284|Níl an toradh ceart. Bain triail as an tsuim nua.
+2285|Daoine fíora amháin.
+2286|Baineann gach cuntas le duine nó le comhlacht fíor a bhfuil fíor-chéannacht aige. Scriostar cuntais a cruthaíodh chun turscar a chur inár gcórais, cuirtear cosc saoil orthu agus tuairiscítear do na húdaráis iad.
+2287|Go dtí go bhfíoraíonn tú do chéannacht le doiciméad aitheantais nó le páipéir an chomhlachta, ní féidir leat postáil ar leathanaigh choiteanna ar nós an fhotha ach uair amháin gach dhá lá.
+2288|Cláraím le m'fhíor-chéannacht agus glacaim leis na rialacha seo.
+2289|Deimhnigh go bhfuil tú ag clárú le d'fhíor-chéannacht agus go nglacann tú leis na rialacha friththurscair.
+2290|Cuirtear ríomhphoist turscair faoi sheirbhísí gréasáin, SEO nó margaíocht ar an liosta dubh agus tuairiscítear iad go huathoibríoch. Ag iarraidh do scileanna a chruthú? Bí i do shaoránach, tabhair daoine fíora a dhéanann trádáil, agus tuill coimisiúin.
+2291|Fógraí
+2292|Aitheantas an tslabhra
+2293|Ní sheolann Econarca ach ar an líonra {net}. Seiceáil go nglacann an sparán nó an malartán chuig a bhfuil tú ag seoladh le USDC ar {net}; mura nglacann, d'fhéadfaí an t-airgead a chailleadh.
+2294|Glacann an seoladh glactha le USDC ar {net}.
+2295|Deimhnigh go nglacann an seoladh glactha le USDC ar an líonra seo.
+2296|Is dhá rud éagsúla iad dleacht sa chluiche agus fíorchustaim.
+2297|Is cuid den chluiche iad dleachtanna allmhairíochta agus onnmhairíochta Econarca: socraíonn gobharnóir gach tíre, a thoghann a saoránaigh, an ráta, agus téann an t-airgead isteach i státchiste na tíre sin, a roinntear ar na saoránaigh ar mhaithe le cách.
+2298|Is ábhar ar leith iad fíordhleachtanna custaim, CBL agus rialacha d'earraí fisiciúla a sheoltar idir fíortíortha. Socraíonn na fíortíortha iad lasmuigh de Econarca, agus caithfidh an ceannaitheoir agus an díoltóir cloí leo. Ní bhailíonn Econarca iad, agus ní thagann dleacht an chluiche ina n-áit.
+2299|Is í an dleacht allmhairíochta dleacht chluiche thír an cheannaitheora. Tá fíordhleachtanna custaim agus cánacha ar sheoladh earraí fisiciúla ar leith agus leanann siad rialacha na bhfíortíortha.
+2300|Tuilleadh
+2301|Seo í dleacht an chluiche; téann sí i státchiste do thíre. Socraíonn na fíortíortha fíorchustaim ar earraí fisiciúla, ní anseo.
+2302|sa chluiche, chuig an státchiste; tá fíorchustaim ar leith
+2303|Rátaí malairte
+2304|Cé mhéad is fiú 1 USDC in airgeadraí fíora. Is dollar digiteach é USDC: is féidir 1 USDC a mhalartú ar 1 dollar SAM. Athraíonn na rátaí gach lá; d'fhéadfadh do bhanc nó do mhalartán ráta beagán difriúil a thabhairt.
+2305|Airgeadra
+2306|do thír
+2307|Cé mhéad is fiú 1 USDC in euro, dollair, yen agus gach airgeadra eile, nuashonraithe go laethúil.
+2308|Fíoraigh do chéannacht
+2309|Is do dhaoine fíora agus do chomhlachtaí fíora Econarca. Postálann saoránaigh fhíoraithe go saor; go dtí sin is féidir leat postáil ar leathanaigh choiteanna ar nós an fhotha agus na cearnóige uair amháin gach dhá lá.
+2310|Tá do chéannacht fíoraithe.
+2311|Tá do dhoiciméid ag fanacht le hathbhreithniú.
+2312|Gheobhaidh tú ríomhphost nuair a bheidh siad seiceáilte.
+2313|Níor glacadh le do dhoiciméid is déanaí.
+2314|Fíoraím
+2315|mé féin, le doiciméad aitheantais
+2316|mo chomhlacht, lena pháipéir chláraithe
+2317|Ainm iomlán dlíthiúil, nó ainm cláraithe an chomhlachta
+2318|Doiciméad
+2319|Cárta aitheantais
+2320|Ceadúnas tiomána
+2321|Teastas cláraithe comhlachta
+2322|Uimhir chláraithe an chomhlachta (comhlachtaí amháin)
+2323|Grianghraif den doiciméad: tosach, cúl agus grianghraf díot agus é i do lámh (suas le 3)
+2324|Ní fheiceann ach foireann athbhreithnithe Econarca na grianghraif seo. Scriostar iad 30 lá tar éis an chinnidh; ní choinnítear ach an toradh.
+2325|Seol le haghaidh athbhreithnithe
+2326|Céannacht fíoraithe
+2327|Go raibh maith agat. Tá do dhoiciméid ag fanacht le hathbhreithniú; gheobhaidh tú teachtaireacht nuair a bheidh siad seiceáilte.
+2328|Go dtí go bhfíorófar do chéannacht, is féidir leat postáil anseo uair amháin gach dhá lá. Fíoraigh do chéannacht chun níos mó a phostáil.
+2329|Tá do chéannacht fíoraithe cheana.
+2330|Tá do dhoiciméid ag fanacht le hathbhreithniú cheana.
+2331|Scríobh d'ainm iomlán dlíthiúil, nó ainm cláraithe an chomhlachta.
+2332|Scríobh uimhir chláraithe an chomhlachta.
+2333|Cuir grianghraf den doiciméad leis.
+2334|Tá aistarraingtí ó do chuntas curtha ar fionraí fad is atá Econarca á sheiceáil. Scríobh chuig an tacaíocht má theastaíonn cabhair uait.
+2335|Ar fáil le haistarraingt: {a} USDC. Coinnithe ó dhíolacháin le déanaí: {h} USDC, saor ar {d}.
+2336|Is féidir airgead ó dhíolachán a aistarraingt {n} lá tar éis airgead an cheannaitheora a scaoileadh chugat. Fanann díoltóirí nua 14 lá; tar éis 90 lá agus 10 ndíolachán críochnaithe gan aighneas a chailleadh, is é 7 lá an feitheamh. Cosnaíonn sé seo ceannaitheoirí agus díoltóirí macánta ar chalaois.
+2337|Tagann cuid de d'iarmhéid ó dhíolacháin le déanaí agus tá sé coinnithe fós. Is féidir leat é a aistarraingt nuair a chríochnaíonn an coinneáil; tá an dáta i do sparán.
+2338|Íoctha, ag fanacht leis an díoltóir
+2339|An t-ordú á ullmhú
+2340|Seolta
+2341|Seachadta
+2342|Faighte
+2343|Stádas ag an gcúiréir
+2344|Tá an t-ordú á ullmhú agam
+2345|Do bheartanna, cuir isteach an uimhir rianaithe ón gcúiréir nó ón bposta. Leanann Econarca an beart agus marcálann sé an t-ordú seachadta nuair a dhéanann an cúiréir amhlaidh.
+2346|Tugtha go pearsanta, gan chúiréir
+2347|Marcáil seolta
+2348|Ní féidir an t-ordú seo a athrú anois.
+2349|Cuir isteach an uimhir rianaithe ón gcúiréir nó ón bposta, nó roghnaigh seachadadh pearsanta.
+2350|Feiceann an ceannaitheoir go bhfuil an t-ordú á ullmhú agat.
+2351|Marcáilte seolta. Is féidir leis an gceannaitheoir an beart a leanúint.
+2352|Sonrasc
+2353|Sonraisc
+2354|Nuair a dhíolann gnó ar Econarca, eisítear sonrasc go huathoibríoch nuair a chríochnaíonn an díolachán, le sonraí an dá pháirtí agus an méid in USDC agus in airgeadra áitiúil gach páirtí ag an nóiméad sin. Aimsíonn an díoltóir agus an ceannaitheoir anseo é agus is féidir leo é a phriontáil nó a shábháil mar PDF.
+2355|Do shonraí sonraisc
+2356|Uimhir chánach nó CBL (roghnach)
+2357|Má fhágann tú folamh é, úsáideann Econarca d'aitheantas fíoraithe, sonraí an chomhlachta ó leathanach do shiopa agus do chathair agus do thír.
+2358|Dáta
+2359|Tástáil
+2360|Níl aon sonraisc fós. Taispeántar iad nuair a chríochnaíonn díolachán gnó.
+2361|Chun sonraisc a eisiúint do do dhíolacháin, oscail leathanach siopa.
+2362|Leathanach siopa
+2363|Priontáil nó sábháil mar PDF
+2364|USDC tástála: níor íocadh aon airgead fíor. Ní doiciméad cánach é seo.
+2365|Uimhir chánach nó CBL
+2366|Aitheantas fíoraithe ar Econarca
+2367|Líon
+2368|Luach in airgeadra áitiúil tráth an díolacháin
+2369|Is dollar digiteach é USDC (1 USDC = 1 dollar SAM). Rátaí taifeadta ag {at}, foinse: {src}. D'fhéadfadh d'údarás cánach a ráta oifigiúil féin a éileamh (mar shampla ráta an bhainc ceannais an lá sin).
+2370|Eisithe go huathoibríoch ag Econarca ó na sonraí a thug an díoltóir agus an ceannaitheoir ina bpróifílí. Tá an díoltóir freagrach as rialacha sonraisc agus cánach a thíre a chomhlíonadh, mar chórais náisiúnta r-shonraisc.
+2371|Dleacht allmhairíochta sa chluiche (státchiste na tíre ar Econarca, ní fíorcháin)
+2372|Sábháilte. Úsáideann sonraisc nua na sonraí seo.
+2373|Ní féidir le suim a bheith níos mó ná an méid a d'iarr an togra.
+2374|Tá na suimeanna le chéile níos mó ná buiséad an bhabhta.
+2375|Athraíodh an post.
+2376|Athraíodh an trácht.
+2377|Athraíodh an fógra.
+2378|Ní féidir ach leis an údar an fógra seo a athrú.

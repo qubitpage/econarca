@@ -1,0 +1,13 @@
+{# Questions people ask about Econarca in a country; shown on the country page and given to search engines as FAQPage data. #}
+{% set cn = n.name %}
+{% set faq = [
+  (t("What is Econarca?"), t("Econarca is a marketplace and a citizens' nation: people in {country} offer services, work at an address, goods, homes and cars, and run their own treasury, town hall and resolution centre.")),
+  (t("How do I find work or customers in {country}?"), t("Become a citizen, choose your trade and city, and publish what you offer. Buyers search by market, trade and city; your business page and CV help them choose you.")),
+  (t("How is my money protected?"), t("The buyer pays into escrow. The money reaches the seller when the buyer confirms, after the release time, or after a decision of the resolution centre.")),
+  (t("What does it cost?"), t("Publishing is free. A small commission is taken only from completed sales, and the country's tax, set by its elected governor, goes to its treasury. All rates are public on the transparency page.")),
+  (t("Is it real money?"), t("Not yet: the pilot runs with test USDC. Real USDC will be switched on once Econarca has enough citizens for it to make sense. If you meet in person, you may also agree to pay in local money outside the platform.")),
+  (t("Who runs {country} on Econarca?"), t("Its citizens: every month they elect a governor and four council members, and they vote on how the treasury is spent."))] %}
+<section class="faq" id="faq"><h2>{{ t("Questions about Econarca in {country}")|replace("{country}", cn) }}</h2>
+{% for q, a in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q|replace("{country}", cn) }}</summary><p>{{ a|replace("{country}", cn) }}</p></details>{% endfor %}
+</section>
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": faq_items(faq, cn)}|tojson }}</script>

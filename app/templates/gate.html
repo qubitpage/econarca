@@ -1,0 +1,38 @@
+{% extends layout %}{% block title %}Econarca: {{ t("A country you build by working.") }}{% endblock %}{% block body %}
+<section class="gate" data-gate data-cont="{{ cont }}" data-sel="{{ sel or '' }}">
+  <div class="gate-head">
+    <h1>{{ t("A country you build by working.") }}</h1>
+    <p class="lede">{{ t("Offer a service, sell what you make, hire a builder. The work is real, the pay is in USDC, and the citizens run the nation.") }}</p>
+    <p style="margin:14px 0 0"><a class="btn ghost" href="/guide">{{ t("How it works") }}</a></p>
+  </div>
+  <h2 class="gate-q">{{ t("Choose where you enter") }}</h2>
+  <div class="arc">
+    <div class="arc-track">
+      <svg class="arc-line" viewBox="0 0 1000 170" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="arcfoil" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#54F0DC"/><stop offset=".35" stop-color="#9A85FF"/><stop offset=".65" stop-color="#FF86D8"/><stop offset="1" stop-color="#FFCF5C"/></linearGradient></defs>
+        {% for o in [0, 8, 16, 24, 32] %}<path d="M0,{{ 130 + o }} Q500,{{ o - 30 }} 1000,{{ 130 + o }}"/>{% endfor %}
+      </svg>
+      {% for k in conts %}{% set p = (loop.index0 + 0.5) / (conts|length) %}
+      <button type="button" class="station" style="--p:{{ '%.4f'|format(p) }};--y:{{ '%.1f'|format((1 - p) * (1 - p) * 130 - 60 * p * (1 - p) + p * p * 130) }}px" data-cont="{{ k.key }}" aria-pressed="{{ 'true' if k.key == cont else 'false' }}"{% if not k.open %} disabled{% endif %}>
+        <span class="station-seal" data-seal="continent-{{ k.key }}" data-layers="5" data-w="2.4"></span>
+        <b>{{ t(k.name) }}</b><small>{% if k.open %}{{ k.open }} {{ t("countries open") }}{% else %}{{ t("opens later") }}{% endif %}</small>
+      </button>{% endfor %}
+    </div>
+  </div>
+  <div class="gate-body">
+    <div class="gate-mapwrap">
+      <div class="gate-map">{% if m %}{% include "_map.html" %}{% endif %}</div>
+      <button type="button" class="alt small gate-back" hidden>{{ t("Whole continent") }}</button>
+    </div>
+    <aside class="gate-side">
+      <article class="plate gate-doc" hidden></article>
+      <p class="soft gate-hint">{{ t("Tap a country on the map or in the list.") }}</p>
+      <nav class="gate-list" aria-label="{{ t('Countries') }}">
+        {% for code, d in data.items() %}<a class="cchip" href="/enter/{{ code|lower }}" data-c="{{ code }}" data-k="{{ d.k }}"{% if d.k != cont %} hidden{% endif %}>{% if d.f %}<img src="{{ d.f }}" alt="" width="28" height="21" loading="lazy">{% endif %}{{ d.n }}</a>{% endfor %}
+      </nav>
+    </aside>
+  </div>
+</section>
+<script type="application/json" id="gate-data">{{ {"c": data, "t": {"enter": t("Enter"), "capital": t("Capital"), "language": t("Language"), "citizens": t("Citizens"), "taxs": t("Tax on services"), "taxg": t("Tax on goods")}}|tojson }}</script>
+<script src="/static/gate.js?v={{ VERSION }}" defer></script>
+{% endblock %}

@@ -1,0 +1,88 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ t("Assembly") }}, {{ n.name }} - Econarca{% endblock %}{% block body %}
+<header class="plate mhead">{{ pic("chamber", "", "(min-width:900px) 620px, 100vw") }}
+  <div><h1>{{ t("Assembly") }}</h1><p><a href="/c/{{ n.code }}">{{ n.name }}</a></p></div>
+</header>
+{% include "_about.html" %}
+<section class="t-bench" aria-label="{{ t('Governor and council') }}">
+  <h2>{{ t("Governor and council") }}</h2>
+  <div class="t-seats">
+  {% for k in council[:(seats // 2)] %}<a class="t-seat" href="/profile/{{ k.user_id }}">{% if k.photo %}<img src="{{ photo(k.photo) }}" alt="" width="84" height="84">{% else %}<span data-seal="citizen-{{ k.user_id }}" data-layers="4" data-w="3"></span>{% endif %}<b>{{ k.display_name }}</b><small>{{ t("Council member") }}</small></a>{% endfor %}
+  {% for i in range([seats // 2 - council|length, 0]|max) %}<span class="t-seat empty"><span></span><b>{{ t("Empty seat") }}</b><small>{{ t("Council member") }}</small></span>{% endfor %}
+  {% if g.governor %}<a class="t-seat gov" href="/profile/{{ g.governor.id }}">{% if g.governor.photo %}<img src="{{ photo(g.governor.photo) }}" alt="" width="110" height="110">{% else %}<span data-seal="citizen-{{ g.governor.id }}" data-layers="5" data-w="3"></span>{% endif %}<b>{{ g.governor.display_name }}</b><small>{{ t("Governor") }}</small></a>
+  {% else %}<span class="t-seat gov empty"><span></span><b>{{ t("No governor yet") }}</b><small>{{ t("The first election decides.") }}</small></span>{% endif %}
+  {% for k in council[(seats // 2):] %}<a class="t-seat" href="/profile/{{ k.user_id }}">{% if k.photo %}<img src="{{ photo(k.photo) }}" alt="" width="84" height="84">{% else %}<span data-seal="citizen-{{ k.user_id }}" data-layers="4" data-w="3"></span>{% endif %}<b>{{ k.display_name }}</b><small>{{ t("Council member") }}</small></a>{% endfor %}
+  {% for i in range([seats - [council|length, seats // 2]|max, 0]|max) %}<span class="t-seat empty"><span></span><b>{{ t("Empty seat") }}</b><small>{{ t("Council member") }}</small></span>{% endfor %}
+  </div>
+  <p class="t-bench-note">{{ t("Citizens elect the four council members, one vote each, so the council speaks for more than the majority. With the governor they set how much each budget use gets; citizens then vote.") }} <a href="/c/{{ n.code }}/treasury">{{ t("Treasury") }}</a></p>
+</section>
+<div class="acc">
+<section class="plate"><h2>{{ t("Governor") }}</h2>
+  {% if g.governor %}<div class="qrow"><div><b><a href="/profile/{{ g.governor.id }}">{{ g.governor.display_name }}</a></b>{% if g.governor.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}<br>
+    <small>{{ t(PROFESSIONS.get(g.governor.profession, PROFESSIONS["citizen"])[0]) }}{% if g.governor.city %}, {{ g.governor.city }}{% endif %}</small></div></div>
+  {% else %}<p class="soft">{{ t("No governor yet") }}. {{ t("The first election decides.") }}</p>{% endif %}
+  <dl class="facts"><div><dt>{{ t("Tax on services") }}</dt><dd>{{ "%.1f"|format(n.tax_services_bp / 100) }}%</dd></div>
+  <div><dt>{{ t("Tax on goods") }}</dt><dd>{{ "%.1f"|format(n.tax_goods_bp / 100) }}%</dd></div>
+  <div><dt>{{ t("Import duty") }}</dt><dd>{{ "%.1f"|format(n.import_duty_bp / 100) }}%</dd></div></dl>
+  {% if user and g.governor and g.governor.id == user.id %}
+  <details open><summary>{{ t("Change the taxes") }}</summary>
+  <form method="post" action="/c/{{ n.code }}/assembly/taxes"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <div class="two" style="grid-template-columns:1fr 1fr"><div><label for="t-s">{{ t("Tax on services") }} %</label><input id="t-s" name="services" inputmode="decimal" value="{{ '%.1f'|format(n.tax_services_bp / 100) }}"></div>
+  <div><label for="t-g">{{ t("Tax on goods") }} %</label><input id="t-g" name="goods" inputmode="decimal" value="{{ '%.1f'|format(n.tax_goods_bp / 100) }}"></div></div>
+  <label for="t-d">{{ t("Import duty %") }} (0-5)</label><input id="t-d" name="duty" inputmode="decimal" value="{{ '%.1f'|format(n.import_duty_bp / 100) }}">
+<small>{{ t("This is the in-game duty; it goes to your country's treasury. Real customs on physical goods are set by the real countries, not here.") }}</small>
+  <small>{{ t("Limits: services 1 to 5%, goods 0.5 to 2%. Applies to new orders only.") }}</small><br><button>{{ t("Publish") }}</button></form></details>{% endif %}
+  <p class="soft" style="margin:14px 0 0;font-size:14px">{{ t("Citizens elect the governor every month. The governor sets the taxes inside fixed limits.") }}</p>
+</section>
+<section class="plate"><h2>{{ t("Election") }}</h2>
+  <p class="soft" style="margin:0">{{ t("Closes on") }} <b>{{ g.election.closes_at.strftime("%Y-%m-%d") }}</b> · {{ g.voters }} {{ t("votes cast") }}</p>
+  {% for ca in g.candidates %}<div class="qrow"><div><b><a href="/profile/{{ ca.user_id }}">{{ ca.display_name }}</a></b>{% if ca.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}
+    <span class="tag" title="{{ t("votes") }}" aria-label="{{ ca.votes }} {{ t("votes") }}">&#9745; {{ ca.votes }}</span>{% if ca.statement %}<br><small>{{ ca.statement }}</small>{% endif %}{% if ca.proposer %}<br><small>{{ t("Proposed by") }} {{ ca.proposer }}</small>{% endif %}</div>
+    {% if citizen %}{% if g.my_vote == ca.id %}<span class="stamp stamp-completed">{{ t("Your vote") }}</span>
+    {% else %}<form method="post" action="/c/{{ n.code }}/assembly/vote"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="candidate" value="{{ ca.id }}"><button class="small">{{ t("Vote") }}</button></form>{% endif %}{% endif %}</div>
+  {% else %}<p class="soft">{{ t("No candidates yet. Be the first.") }}</p>{% endfor %}
+  {% if citizen %}
+    {% for ca in g.pending if ca.user_id == user.id and ca.office != "council" %}<div class="flash" style="margin:14px 0 0">{{ ca.proposer }} {{ t("proposed you for governor.") }}
+      <form class="inline" method="post" action="/c/{{ n.code }}/assembly/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="small">{{ t("Accept") }}</button></form>
+      <form class="inline" method="post" action="/c/{{ n.code }}/assembly/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Decline") }}</button></form></div>{% endfor %}
+    {% set mine = g.candidates|selectattr("user_id", "equalto", user.id)|list %}
+    {% if mine %}<form method="post" action="/c/{{ n.code }}/assembly/withdraw"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Withdraw my candidacy") }}</button></form>
+    {% else %}<details><summary>{{ t("Stand as a candidate") }}</summary>
+    <form method="post" action="/c/{{ n.code }}/assembly/stand"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="s-st">{{ t("What will you do as governor?") }}</label><textarea id="s-st" name="statement" maxlength="600" style="min-height:90px"></textarea>
+    <button>{{ t("Stand as a candidate") }}</button></form></details>{% endif %}
+    <details><summary>{{ t("Propose another citizen") }}</summary>
+    <form method="post" action="/c/{{ n.code }}/assembly/propose"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="p-c">{{ t("Citizen number or full name") }}</label><input id="p-c" name="citizen" placeholder="EA00000012" required>
+    <small>{{ t("The number is on every passport. The citizen must accept before appearing on the list.") }}</small><br><button>{{ t("Propose") }}</button></form></details>
+  {% elif not user %}<p style="margin:14px 0 0"><a class="btn" style="margin:0" href="/register">{{ t("Become a citizen") }}</a></p>
+  {% else %}<p class="soft" style="margin:14px 0 0">{{ t("Only citizens of this country can vote here.") }}</p>{% endif %}
+</section>
+<section class="plate" id="council"><h2>{{ t("Council election") }}</h2>
+  <p class="soft" style="margin:0">{{ t("Four seats. Every citizen has one council vote; the four with the most votes are elected.") }} {{ g.council_voters }} {{ t("votes cast") }}</p>
+  {% for ca in g.council_candidates %}<div class="qrow"><div><b><a href="/profile/{{ ca.user_id }}">{{ ca.display_name }}</a></b>{% if ca.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}
+    <span class="tag" title="{{ t("votes") }}" aria-label="{{ ca.votes }} {{ t("votes") }}">&#9745; {{ ca.votes }}</span>{% if ca.statement %}<br><small>{{ ca.statement }}</small>{% endif %}{% if ca.proposer %}<br><small>{{ t("Proposed by") }} {{ ca.proposer }}</small>{% endif %}</div>
+    {% if citizen %}{% if g.my_council_vote == ca.id %}<span class="stamp stamp-completed">{{ t("Your vote") }}</span>
+    {% else %}<form method="post" action="/c/{{ n.code }}/assembly/vote"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="candidate" value="{{ ca.id }}"><button class="small">{{ t("Vote") }}</button></form>{% endif %}{% endif %}</div>
+  {% else %}<p class="soft">{{ t("No candidates yet. Be the first.") }}</p>{% endfor %}
+  {% if citizen %}{% set mine_k = g.council_candidates|selectattr("user_id", "equalto", user.id)|list %}
+    {% if mine_k %}<form method="post" action="/c/{{ n.code }}/assembly/withdraw"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Withdraw my candidacy") }}</button></form>
+    {% else %}<details><summary>{{ t("Stand for the council") }}</summary>
+    <form method="post" action="/c/{{ n.code }}/assembly/standcouncil"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <label for="k-st">{{ t("Whom will you speak for in the council?") }}</label><textarea id="k-st" name="statement" maxlength="600" style="min-height:90px"></textarea>
+    <small>{{ t("You can stand for one office in each election. Standing for the council takes you off the governor's list.") }}</small><br>
+    <button>{{ t("Stand for the council") }}</button></form></details>{% endif %}
+    {% for ca in g.pending if ca.user_id == user.id and ca.office == "council" %}<div class="flash" style="margin:14px 0 0">{{ ca.proposer }} {{ t("proposed you for the council.") }}
+      <form class="inline" method="post" action="/c/{{ n.code }}/assembly/accept"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="small">{{ t("Accept") }}</button></form>
+      <form class="inline" method="post" action="/c/{{ n.code }}/assembly/decline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Decline") }}</button></form></div>{% endfor %}
+    <details><summary>{{ t("Propose another citizen") }}</summary>
+    <form method="post" action="/c/{{ n.code }}/assembly/propose"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="office" value="council">
+    <label for="pk-c">{{ t("Citizen number or full name") }}</label><input id="pk-c" name="citizen" placeholder="EA00000012" required>
+    <small>{{ t("The number is on every passport. The citizen must accept before appearing on the list.") }}</small><br><button>{{ t("Propose") }}</button></form></details>
+  {% elif not user %}<p style="margin:14px 0 0"><a class="btn" style="margin:0" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+</section>
+</div>
+<p style="margin-top:18px"><a class="btn ghost" href="/c/{{ n.code }}/treasury">{{ t("Treasury") }}</a></p>
+<h2>{{ t("Gazette") }}</h2>
+{% if g.gazette %}<table>{% for x in g.gazette %}<tr><td class="hide-s" style="white-space:nowrap"><small>{{ x.created_at.strftime("%Y-%m-%d") }}</small></td><td>{{ gzline(x, t) }}</td></tr>{% endfor %}</table>
+{% else %}<p class="empty">{{ t("Nothing published yet.") }}</p>{% endif %}
+{% endblock %}

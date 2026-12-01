@@ -1,0 +1,2378 @@
+0|Àwọn ọjà
+1|Àpò owó
+2|Àwọn àṣẹ
+3|Àwọn orílẹ̀-èdè
+4|Ìfojúhàn
+5|Wọlé
+6|Forúkọsílẹ̀
+7|Jáde
+8|Àkọsílẹ̀ mi
+9|Tà
+10|Ìdánwò: USDC àyẹ̀wò nìkan, kò sí owó gidi.
+11|Iṣẹ́ latọ̀nà
+12|Iṣẹ́ ní ibi
+13|Àwọn ṣọ́ọ̀bù
+14|Àwọn ohun ìní
+15|Agbègbè
+16|Àwọn ìpolówó tuntun
+17|Kò sí nǹkan níbí síbẹ̀.
+18|Ímeèlì
+19|Ọ̀rọ̀ìpamọ́
+20|Orúkọ ìfihàn
+21|Orílẹ̀-èdè
+22|Ṣí àkáǹtì
+23|Ìyókù owó
+24|Gba 1,000 USDC àyẹ̀wò
+25|Ìtàn
+26|Ìpolówó tuntun
+27|Ọjà
+28|Àkọlé
+29|Àpèjúwe
+30|Iye owó (USDC)
+31|Tẹ̀jáde
+32|Ra báyìí
+33|Olùtà
+34|Iye owó
+35|Owó ẹ̀rọ
+36|Owó orílẹ̀-èdè
+37|Olùtà rí gbà
+38|Olùrà
+39|Ipò
+40|Samisi pé a ti fi ránṣẹ́
+41|Jẹ́rìí pé mo ti gbà
+42|Dá owó olùrà padà
+43|Olùgbé ẹrù
+44|Nọ́ńbà ìtọpinpin
+45|Àwọn ọmọ ìlú
+46|Ilé ìṣúra
+47|Èrè iṣẹ́
+48|Owó orí lórí iṣẹ́
+49|Owó orí lórí ọjà
+50|Ṣàfipamọ́
+51|Nípa mi
+52|Ọgbọ́n àti iṣẹ́ ọwọ́
+53|Àwọn ìwé ẹ̀rí
+54|Fi ìwé ẹ̀rí kún un
+55|Olùfúnni
+56|Ọdún
+57|Ìjápọ̀ ẹ̀rí (https)
+58|a polongo
+59|a ti yẹ̀ wò
+60|Àwọn àṣẹ tí a parí
+61|Àwọn ìpolówó
+62|Ti ìpolówó pa
+63|a ti sanwó
+64|a ti fi ránṣẹ́
+65|a ti parí
+66|a ti dá owó padà
+67|ní àríyànjiyàn
+68|Orílẹ̀-èdè tí o kọ́ nípa iṣẹ́.
+69|Pèsè iṣẹ́, tà ohun tí o ṣe, gba oníṣẹ́ ọwọ́ síṣẹ́. Iṣẹ́ náà jẹ́ gidi, owó rẹ̀ jẹ́ USDC, àwọn ọmọ ìlú sì ni wọ́n ń darí orílẹ̀-èdè náà.
+71|Darapọ̀
+72|Èmi
+73|Orílẹ̀-èdè
+74|Ọmọ ìlú láti
+75|Àwòrán, kóòdù, ìtumọ̀, ẹ̀kọ́: iṣẹ́ tí a fi ránṣẹ́ lórí ayélujára.
+76|Akọ́lé, plọ́ńbà, iná mọ̀nàmọ́ná, afọmọ́: iṣẹ́ tí a ṣe ní ilé rẹ.
+77|Ọjà tuntun láti ṣọ́ọ̀bù àwọn ọmọ ìlú fúnra wọn.
+78|Àwọn ohun ọwọ́ kejì, tí ọmọ ìlú ń tà fún ọmọ ìlú.
+79|Oúnjẹ, ọjà oko àti iṣẹ́ nítòsí rẹ.
+80|Kò sí ìpolówó níbí síbẹ̀. Tìrẹ lè jẹ́ èyí àkọ́kọ́.
+81|Kò sí ìrìn owó síbẹ̀. Gba USDC àyẹ̀wò rẹ láti bẹ̀rẹ̀.
+82|Kò sí àṣẹ síbẹ̀. Ra tàbí tà nǹkan, yóò sì hàn níbí.
+83|A kò tíì fi ìwé ẹ̀rí kankan kún un.
+84|Wo ojú-ìwé gbogbo ènìyàn mi
+85|Wọlé kí o tó ra
+86|ẹ̀rí
+87|Orísun owó
+88|A ti san àṣẹ
+89|A ti tú àṣẹ sílẹ̀
+90|A ti dá owó àṣẹ padà
+91|Àyẹ̀wò ìwé ìṣirò
+92|USDC àyẹ̀wò tí a tú jáde
+93|Lápapọ̀ nínú gbogbo àkáǹtì
+94|Nínú àpò owó àwọn ọmọ ìlú
+95|Nínú àkáǹtì ìdánilójú
+96|Nínú ilé ìṣúra àwọn orílẹ̀-èdè
+97|Owó ẹ̀rọ tí a gbà
+98|A mọ ibi gbogbo owó tí a tú jáde sí.
+99|Ìwé ìṣirò kò báramu. A ti ṣe ìkìlọ̀ fún olùdarí.
+100|Ayé
+101|Yan ibi tí o fẹ́ wọ̀
+102|orílẹ̀-èdè ṣí sílẹ̀
+103|yóò ṣí lẹ́yìn
+104|Wọlé
+105|Olú ìlú
+106|Èdè
+107|Àwọn ìlú ńlá
+108|Àwọn orílẹ̀-èdè
+109|Yí orílẹ̀-èdè padà
+110|Gbogbo ilẹ̀ ńlá
+111|Tẹ orílẹ̀-èdè lórí àwòrán ilẹ̀ tàbí nínú àtòjọ.
+112|Ìlú tàbí ìlú kékeré
+113|Iṣẹ́ wo ni ò ń ṣe?
+114|Iṣẹ́ àmọ̀jáde
+115|Àwọn ilé iṣẹ́ ìjọba
+116|Àpéjọ
+117|Yúróòpù
+118|Àríwá Amẹ́ríkà
+119|Gúúsù Amẹ́ríkà
+120|Áfíríkà
+121|Éṣíà
+122|Òṣèníà
+123|Fi gbogbo orílẹ̀-èdè hàn
+124|Fi orílẹ̀-èdè mi nìkan hàn
+125|Àwọn ọmọ ìlú yóò yan gómìnà níbí, wọn yóò sì dìbò lórí owó orí orílẹ̀-èdè.
+126|Ó ń kó owó orí gbogbo àṣẹ tí a parí. Àwọn ọmọ ìlú ni wọ́n pinnu bí a ṣe ń lò ó.
+127|Orílẹ̀-èdè kọ̀ọ̀kan tí ó ṣí sílẹ̀ ní àwọn ọmọ ìlú, ilé ìṣúra àti owó orí tirẹ̀. Àwọn orílẹ̀-èdè míì yóò ṣí bí ìdánwò ṣe ń dàgbà.
+128|Ọmọ ìlú
+129|Àgbẹ̀ tàbí olùgbìn
+130|Akọ́lé
+131|Onímọ̀ iná, plọ́ńbà tàbí olùfi ẹ̀rọ sí
+132|Oníṣẹ́ ọwọ́ tàbí aṣẹ̀dá
+133|Apẹ̀rẹ̀, pírógírámà tàbí amòye orí ayélujára
+134|Olùtajà ṣọ́ọ̀bù
+135|Alásè, alásèpọ̀ tàbí olówó ilé oúnjẹ
+136|Oníṣẹ́ ìránṣẹ́ tàbí awakọ̀
+137|Olùgbé ọjà wọlé tàbí jáde
+138|Olùtà ohun ọwọ́ kejì
+139|Àkáǹtì mi
+140|Àlàyé ìwé ìrìnnà
+141|Ààbò
+142|Ọ̀rọ̀ìpamọ́ àtijọ́
+143|Ọ̀rọ̀ìpamọ́ tuntun
+144|Yí ọ̀rọ̀ìpamọ́ padà
+145|Kò gbọdọ̀ dín ní ọ̀rọ̀ 8.
+146|Yọ kúrò
+147|Fi hàn
+148|Fi pamọ́
+149|Ṣé ọmọ ìlú ni ọ́ tẹ́lẹ̀?
+150|Tuntun níbí?
+151|A kò lè yí orílẹ̀-èdè rẹ padà lẹ́yìn tí o bá darapọ̀.
+152|Wọlé gẹ́gẹ́ bí
+153|Nọ́ńbà ọmọ ìlú
+154|Fi ìwé ẹ̀rí kún un
+155|O darapọ̀ gẹ́gẹ́ bí ọmọ ìlú orílẹ̀-èdè tí o yàn. Ìdánwò yìí ń lo USDC àyẹ̀wò nìkan.
+156|Ímeèlì tàbí ọ̀rọ̀ìpamọ́ kò tọ́.
+157|A ti fi àkọsílẹ̀ pamọ́.
+158|A ti yí ọ̀rọ̀ìpamọ́ padà.
+159|Ọ̀rọ̀ìpamọ́ àtijọ́ kò tọ́.
+160|Ọ̀rọ̀ìpamọ́ gbọdọ̀ ní ó kéré tán àmì 8
+161|Ìgbìdánwò pọ̀ jù. Dúró ìṣẹ́jú 15, kí o tún gbìyànjú.
+162|Káàbọ̀, ọmọ ìlú. Gba USDC àyẹ̀wò rẹ láti bẹ̀rẹ̀.
+163|Orílẹ̀-èdè yìí kò tíì ṣí.
+164|Yan orílẹ̀-èdè tí ó ti ṣí
+165|USDC inú àpò owó rẹ kò tó.
+166|A fi ìwé ẹ̀rí kún un gẹ́gẹ́ bí èyí tí a polongo.
+167|A ti yọ ìwé ẹ̀rí kúrò.
+168|A ti fi ímeèlì yìí forúkọsílẹ̀ tẹ́lẹ̀
+169|A ti fi 1,000 USDC àyẹ̀wò kún àpò owó rẹ.
+170|A ti san owó sínú àkáǹtì ìdánilójú. A ti sọ fún olùtà pé kí ó fi ọjà ránṣẹ́.
+171|A ti samisi pé a ti fi ránṣẹ́.
+172|A ti jẹ́rìí. A ti tú owó àkáǹtì ìdánilójú sílẹ̀ fún olùtà.
+173|A ti dá owó padà fún olùrà.
+174|Àwọn olùyẹ̀wò mẹ́ta tí a dìbò yàn nínú àwọn ọmọ ìlú ni wọ́n ń dá ẹjọ́.
+175|Àwọn ẹjọ́ tí ó ṣí
+176|Àwọn ẹjọ́ tí àwọn olùyẹ̀wò gbọ́
+177|Ìbò àwọn olùyẹ̀wò tí a dì
+178|Àwọn ẹjọ́ tí ń dúró de ìbò rẹ
+179|Ẹjọ́
+180|A ti pàṣẹ
+181|Olùrà sọ pé
+182|Olùtà fèsì pé
+183|Kò sí èsì síbẹ̀.
+184|Ìpinnu rẹ
+185|Dá owó padà fún olùrà
+186|San owó fún olùtà
+187|Ìdí rẹ
+188|A fi orúkọ olùrà àti olùtà pamọ́ fún àwọn olùyẹ̀wò. Ìbò méjì ló ń pinnu ẹjọ́.
+189|Dì ìbò mi
+190|Kò sí ẹjọ́ tí ń dúró dè ọ́.
+191|O ti ṣiṣẹ́ lórí
+192|Àwọn ẹjọ́ tìrẹ
+193|Àwọn olùyẹ̀wò mẹ́ta ń pinnu.
+194|ti dìbò.
+195|Àwọn ọmọ ìlú kò tíì tó fún àwọn olùyẹ̀wò: olùdarí ni yóò pinnu.
+196|Bí ilé ìdájọ́ ṣe ń ṣiṣẹ́
+197|Olùrà ṣí àríyànjiyàn. Owó náà dúró nínú àkáǹtì ìdánilójú.
+198|A dìbò yan àwọn ọmọ ìlú mẹ́ta láti orílẹ̀-èdè méjèèjì. Àwọn olùdíje àti àwọn ọmọ ìlú àfihàn kò lè jẹ́ olùyẹ̀wò.
+199|Olùtà lè fèsì. Olùyẹ̀wò kọ̀ọ̀kan á ka ẹ̀gbẹ́ méjèèjì, á sì dìbò pẹ̀lú ìdí tí ó kọ sílẹ̀.
+200|Ìbò méjì ló ń pinnu: owó náà padà sọ́dọ̀ olùrà, tàbí kí ó lọ sọ́dọ̀ olùtà.
+201|Olùtà ṣì lè dá owó padà, tàbí olùrà lè jẹ́rìí pé òun ti gbà.
+202|Fèsì sí àríyànjiyàn
+203|ẹjọ́ ń dúró de ìbò rẹ.
+204|Àwọn ẹjọ́ tí àwọn olùyẹ̀wò ọmọ ìlú ń dá.
+205|A ti kọ ìbò rẹ sílẹ̀. A dúpẹ́ fún iṣẹ́ rẹ.
+206|Èsì rẹ wà nínú ìwé ẹjọ́.
+207|Ọ́fíìsì ìṣirò
+208|Ìṣirò
+209|Àmì ẹ̀yẹ
+210|tó ga jù
+211|Àwọn nọ́ńbà gbogbo ènìyàn nípa gbogbo ọrọ̀ ajé, tí a ka láti inú ìwé ìṣirò. Ìṣòwò àwọn ọmọ ìlú àfihàn wà nínú rẹ̀, ó sì ń lo USDC àyẹ̀wò.
+212|Ìṣòwò ní ọjọ́ 30
+213|Ìyára owó
+214|Ìpín ọrọ̀ (Gini)
+215|Ìṣòwò lójoojúmọ́
+216|Àwọn àṣẹ tí a parí lójoojúmọ́
+217|Àwọn ọmọ ìlú tuntun lójoojúmọ́
+218|àwọn ọmọ ìlú
+219|àwọn ọmọ ìlú àfihàn
+220|Iye owó àárín gẹ́gẹ́ bí ọjà
+221|Ibi tí owó wà
+222|Ìyára owó: ìṣòwò ọjọ́ 30 pín sí USDC tí ń yípo. Gini: 0 túmọ̀ sí pé gbogbo ènìyàn ní iye kan náà, 1 túmọ̀ sí pé ọmọ ìlú kan ló ni gbogbo rẹ̀.
+223|Àwọn nọ́ńbà gbogbo ènìyàn nípa gbogbo ọrọ̀ ajé.
+224|Títà àkọ́kọ́
+225|Ríra àkọ́kọ́
+226|Olùdìbò
+227|Àṣẹ mẹ́wàá
+228|Ó kẹ́kọ̀ọ́
+229|Nínú iṣẹ́ ajé
+230|Ó di ipò mú
+231|Olùyẹ̀wò
+232|Olówó iṣẹ́ ajé
+233|Àwọn ìpolówó mi
+234|Ṣàtúnṣe ojú-ìwé iṣẹ́ ajé
+235|àwọn àṣẹ
+236|a ti pa
+237|Pa
+238|Tún ṣí
+239|Parẹ́
+240|Parẹ́ ìpolówó yìí pátápátá?
+241|O kò tíì ní ìpolówó kankan.
+242|Ṣàtúnṣe ìpolówó
+243|Àwọn fọ́tò
+244|Fọ́tò àkọ́kọ́
+245|Fi àwọn fọ́tò kún un
+246|sí i ló ṣeé fi kún un
+247|Láti rọ fọ́tò padà, yan Yọ kúrò lára èyí àtijọ́, kí o sì fi tuntun kún un.
+248|Fagilé àṣẹ yìí kí o sì gba owó rẹ padà?
+249|Fagilé àṣẹ
+250|Àríyànjiyàn
+251|Owó náà dúró nínú àkáǹtì ìdánilójú. Olùtà lè dá owó padà, tàbí olùrà lè jẹ́rìí pé òun ti gbà; ilé ìdájọ́ àwọn ọmọ ìlú yóò pinnu ìyókù.
+252|Nǹkan kò tọ́
+253|Kí ni ó burú?
+254|Ṣí àríyànjiyàn
+255|Yọ àwòrán kúrò
+256|Parẹ́ ojú-ìwé iṣẹ́ ajé? Àwọn ìpolówó rẹ yóò wà.
+257|Parẹ́ ojú-ìwé iṣẹ́ ajé
+258|Yọ fọ́tò kúrò
+259|a ti fagilé
+260|A ti fagilé àṣẹ. USDC rẹ ti padà sínú àpò owó rẹ.
+261|A ti ṣí àríyànjiyàn. Owó náà dúró nínú àkáǹtì ìdánilójú títí a ó fi yanjú rẹ̀.
+262|A ti yọ àtúnyẹ̀wò kúrò.
+263|A ti ṣe àtúnṣe ìpolówó.
+264|A ti tún ìpolówó ṣí.
+265|A ti pa ìpolówó. O lè tún un ṣí nígbàkigbà.
+266|A ti parẹ́ ìpolówó.
+267|A ti yọ fọ́tò kúrò.
+268|A ti yọ àwòrán kúrò.
+269|A ti parẹ́ ojú-ìwé iṣẹ́ ajé. Àwọn ìpolówó rẹ wà lórí àkọsílẹ̀ rẹ.
+270|A ti fagilé àṣẹ
+271|Ìròyìn
+272|Ipò
+273|Àwọn ìfọ̀rọ̀jẹ́ẹ́
+274|Ìfiránṣẹ́
+275|Gbogbo orílẹ̀-èdè
+276|Agbègbè
+277|Gbogbo orílẹ̀-èdè
+278|Gbogbo nǹkan
+279|Àṣẹ
+280|Tuntun jù
+281|Tí a fẹ́ràn jù
+282|Iye owó tó kéré jù
+283|Àtẹ́lẹwọ́ sókè
+284|Àtẹ́lẹwọ́ sí ìsàlẹ̀
+285|Àwọn àtúnyẹ̀wò
+286|Kò sí àtúnyẹ̀wò síbẹ̀. Àwọn olùrà tí wọ́n parí àṣẹ nìkan ló lè kọ ọ́.
+287|Béèrè lọ́wọ́ olùtà ná
+288|Àwọn fọ́tò (títí dé 6)
+289|A ń ṣe àtúnṣe ìwọ̀n àwọn fọ́tò fúnra rẹ̀. Èyí àkọ́kọ́ ni fọ́tò àkọ́kọ́.
+290|Ṣètò ojú-ìwé iṣẹ́ ajé rẹ
+291|Olùgbé ẹrù (a rí i fúnra rẹ̀)
+292|Àtúnyẹ̀wò rẹ
+293|Kọ àtúnyẹ̀wò
+294|Ìràwọ̀
+295|Báwo ló ṣe rí?
+296|Ṣàyẹ̀wò ohun tí a kà láti inú CV rẹ
+297|A kò fi nǹkan kan pamọ́ títí o fi jẹ́rìí. Ṣàtúnṣe ohunkóhun tí kò tọ́. A kò tọ́jú fáìlì CV fúnra rẹ̀.
+298|Àkọlé orí
+299|Fi pamọ́ sí àkọsílẹ̀ mi
+300|Fagilé
+301|Fi kún un
+302|Ojú-ìwé iṣẹ́ ajé rẹ
+303|Orúkọ iṣẹ́ ajé
+304|Kí ni ò ń pèsè?
+305|Ṣọ́ọ̀bù, ilé iṣẹ́, ilé ìṣègùn, tàbí ibi tí a ti ń ta ọjà oko: ojú-ìwé kan tí ó kó ohun tí ò ń pèsè jọ. Orúkọ nìkan ni a nílò; fi ìyókù kún un nígbà tí o bá fẹ́.
+306|Nípa iṣẹ́ ajé (kò pọn dandan)
+307|Àwòrán tàbí àmì (kò pọn dandan)
+308|Wo ojú-ìwé gbogbo ènìyàn
+309|Àwọn ọjà
+310|Àwọn iṣẹ́
+311|Àwọn ọjà àti iṣẹ́
+312|Oúnjẹ àti ọjà oko àdúgbò
+313|Ṣàtúnṣe
+314|Tí a ń pèsè
+315|Iṣẹ́ ajé
+316|ń dúró de èsì
+317|fẹ́ kàn sí ọ
+318|Kò sí ìfọ̀rọ̀jẹ́ẹ́ síbẹ̀. Lo Béèrè lọ́wọ́ olùtà lórí ìpolówó, tàbí Ìfiránṣẹ́ lórí àkọsílẹ̀.
+319|Nípa
+320|Gbogbo ìfiránṣẹ́
+321|Ọmọ ìlú àfihàn ni èyí, kò sì lè fèsì ìfiránṣẹ́.
+322|A ti pa ìfọ̀rọ̀jẹ́ẹ́ yìí.
+323|Ìbéèrè rẹ ń dúró. O lè kọ̀wé padà lẹ́yìn tí a bá gbà á.
+324|Ṣe àfihàn ara rẹ. Ìfiránṣẹ́ àkọ́kọ́ jẹ́ ìbéèrè láti kàn sí.
+325|Kọ ìfiránṣẹ́
+326|Fi ránṣẹ́
+327|Ipò àti ìṣirò
+328|USDC tí ń yípo
+329|Ìdúró
+330|A ń gbà á nípasẹ̀ àwọn àṣẹ tí a parí, àwọn àtúnyẹ̀wò rere, àwọn ìwé ẹ̀rí tí a yẹ̀ wò, ìdìbò àti ìdìmúpò. Ìdápadà owó ń dín in kù.
+331|Kò sí ẹni tó ní àmì ẹ̀yẹ síbẹ̀.
+332|Ìtọrẹ sí gbogbo ènìyàn
+333|Owó orí tí a san sí ilé ìṣúra orílẹ̀-èdè nípasẹ̀ títà tí a parí.
+334|A kò tíì san owó orí kankan.
+335|Ìdíje àwọn orílẹ̀-èdè
+336|Ìṣòwò gẹ́gẹ́ bí ọjà
+337|Tuntun
+338|Olùgbé
+339|Ọmọ ìlú tí a gbẹ́kẹ̀lé
+340|Ọ̀gá àgbà
+341|Òpó orílẹ̀-èdè
+342|Fọ́tò rẹ
+343|Gbé fọ́tò sókè
+344|Fi CV mi kún àkọsílẹ̀ mi
+345|Fáìlì CV (PDF, Word .docx tàbí ọ̀rọ̀)
+346|Ka CV mi
+347|A óò kà á, a óò fi ohun tí a rí hàn ọ́, ìwọ ni o óò jẹ́rìí. A kò tọ́jú fáìlì náà.
+348|Oníṣẹ́ tàìlì àgbà, ìrírí ọdún 12
+349|Àwọn ìjápọ̀ sí àwọn ojú-ìwé rẹ míì
+350|Ojú-ìwé fún ṣọ́ọ̀bù, ilé iṣẹ́ tàbí ibi iṣẹ́ rẹ. Ó ń hàn lórí àkọsílẹ̀ rẹ, ó sì kó ohun tí ò ń pèsè jọ.
+351|A ti fi fọ́tò pamọ́.
+352|A ti fi ojú-ìwé iṣẹ́ ajé rẹ pamọ́.
+353|A dúpẹ́. Àtúnyẹ̀wò rẹ ti hàn sí gbogbo ènìyàn.
+354|A ti fi CV rẹ kún àkọsílẹ̀. Ṣàyẹ̀wò rẹ̀, kí o sì ṣàtúnṣe ohunkóhun tí kò tọ́.
+355|Ìwé ìrìnnà
+356|Ṣí ìwé ìrìnnà rẹ
+357|Tẹ̀ láti ṣí
+358|Àfihàn
+359|Káàbọ̀, ọmọ ìlú. Èyí ni ìwé ìrìnnà rẹ. Ṣí i.
+360|Ṣàtúnṣe àlàyé mi
+361|Gómìnà
+362|Kò sí gómìnà síbẹ̀
+363|O ti dìbò.
+364|Dìbò tàbí díje.
+365|Orílẹ̀-èdè rẹ, owó orí rẹ̀ àti ohun tí ó ní.
+366|Ìforúkọsílẹ̀
+367|Àlàyé rẹ àti àwọn ìwé ẹ̀rí rẹ.
+368|wà lákọsílẹ̀
+369|Ra iṣẹ́, ọjà àti ọjà oko àdúgbò.
+370|Ilé iṣẹ́
+371|Pèsè iṣẹ́ tàbí ọjà.
+372|a ti polówó
+373|Ọ́fíìsì ìfiránṣẹ́
+374|Àwọn àṣẹ, ìfiránṣẹ́ ẹrù àti nọ́ńbà ìtọpinpin.
+375|USDC rẹ, pẹ̀lú gbogbo ìrìn owó tí a kọ sílẹ̀.
+376|Ilé ìdájọ́
+377|Àwọn olùyẹ̀wò ọmọ ìlú ń dá ẹjọ́. Yóò ṣí lẹ́yìn.
+378|Ibùdó ìgbẹ́rù
+379|Ìṣòwò láàrín orílẹ̀-èdè. Yóò ṣí lẹ́yìn.
+380|Àwọn ìgbésẹ̀ àkọ́kọ́ rẹ
+381|Gba USDC àyẹ̀wò rẹ
+382|Sọ ibi tí o ń gbé àti iṣẹ́ tí ò ń ṣe
+383|Pèsè iṣẹ́ tàbí ọjà
+384|Dìbò fún gómìnà
+385|Ra tàbí tà lẹ́ẹ̀kan
+386|Ọmọ ìlú kan dábàá rẹ fún gómìnà.
+387|Fèsì ní Àpéjọ
+388|Àwọn ọmọ ìlú ń yan gómìnà lóṣooṣù. Gómìnà ń ṣètò owó orí láàrín ààlà tí a fi lélẹ̀.
+389|Ìdìbò àkọ́kọ́ ló ń pinnu.
+390|Yí owó orí padà
+391|Ààlà: iṣẹ́ 1 sí 5%, ọjà 0.5 sí 2%. Ó kan àwọn àṣẹ tuntun nìkan.
+392|Ìdìbò
+393|Ó parí ní
+394|ìbò tí a dì
+395|ìbò
+396|Ẹni tí ó dábàá
+397|Ìbò rẹ
+398|Dìbò
+399|Kò sí olùdíje síbẹ̀. Jẹ́ ẹni àkọ́kọ́.
+400|dábàá rẹ fún gómìnà.
+401|Gbà
+402|Kọ̀
+403|Yọ orúkọ mi kúrò nínú ìdíje
+404|Díje
+405|Kí ni wàá ṣe gẹ́gẹ́ bí gómìnà?
+406|Dábàá ọmọ ìlú míì
+407|Nọ́ńbà náà wà lórí ìwé ìrìnnà kọ̀ọ̀kan. Ọmọ ìlú náà gbọdọ̀ gbà kí orúkọ rẹ̀ tó hàn nínú àtòjọ.
+408|Dábàá
+409|Àwọn ọmọ ìlú orílẹ̀-èdè yìí nìkan ló lè dìbò níbí.
+410|Ìwé ìjọba
+411|A kò tíì tẹ̀ nǹkan kan jáde.
+412|O ń díje fún ipò gómìnà.
+413|A ti fi àbá ránṣẹ́. Yóò hàn nínú àtòjọ nígbà tí ọmọ ìlú náà bá gbà.
+414|A ti kọ àbá náà.
+415|Kì í ṣe olùdíje mọ́.
+416|A ti kọ ìbò rẹ sílẹ̀. O lè yí i padà títí ìdìbò yóò fi parí.
+417|A ti ṣe àtúnṣe owó orí, a sì ti tẹ̀ ẹ́ jáde nínú ìwé ìjọba.
+418|a ti dádúró
+419|A ti dá àkáǹtì yìí dúró. Kọ̀wé sí support@econarca.com.
+420|Wá
+421|Ẹ̀ka
+422|Gbogbo ẹ̀ka
+423|Wá àwọn ìpolówó
+424|Àwòrán ṣíṣe
+425|Pírógírámù kíkọ
+426|Kíkọ àti ìtumọ̀
+427|Ẹ̀kọ́ kíkọ́
+428|Iṣẹ́ ajé àti ìṣirò owó
+429|Fọ́tò àti fídíò
+430|Ilé kíkọ́ àti àtúnṣe
+431|Iṣẹ́ plọ́ńbà
+432|Iṣẹ́ iná mọ̀nàmọ́ná
+433|Kíkùn
+434|Ibi ìdáná àti fífi nǹkan sí
+435|Ọgbà
+436|Ìfọmọ́
+437|Ilé
+438|Aṣọ
+439|Iṣẹ́ ọwọ́
+440|Oúnjẹ àti ohun mímu
+441|Ẹ̀rọ iná
+442|Ẹwà
+443|Kẹ̀kẹ́ àti eré ìdárayá
+444|Orin
+445|Àwọn ìwé
+446|Ohun èlò ilé
+447|Búrẹ́dì
+448|Èso àti ewébẹ̀
+449|Wàrà àti ẹyin
+450|Oúnjẹ
+451|Oyin àti oúnjẹ tí a tọ́jú
+452|Òmíràn
+453|Pè
+454|Ìjápọ̀ ìpè rẹ
+455|Pín ìjápọ̀ yìí. Àwọn tí ó bá darapọ̀ nípasẹ̀ rẹ̀ ni àwọn ọmọ ìlú tí o mú wá.
+456|Àwọn ọmọ ìlú tí o mú wá
+457|Kò tíì sí ẹnì kan.
+458|Lóṣooṣù, 49% èrè ẹ̀rọ náà ni a pín láàrín àwọn ọmọ ìlú gẹ́gẹ́ bí ìtọrẹ wọn: owó ìdá tí àwọn ọmọ ìlú tí o mú wá mú wá (oṣù 24 àkọ́kọ́ wọn) àti 70% owó ìdá lórí ìtajà tìrẹ, tí a mú pọ̀ sí i nípasẹ̀ ìṣòtítọ́. A kì í san nǹkan kan fún ìforúkọsílẹ̀ nìkan.
+459|darapọ̀
+460|Owó orí ìgbewọlé
+461|Àwọn ọjà tí a rà láti orílẹ̀-èdè míì ń san owó orí ìgbewọlé sí orílẹ̀-èdè olùrà. Ìjọba kọ̀ọ̀kan ló ń yan ìwọ̀n tirẹ̀, láti 0 sí 5%.
+462|Ọjà ìkọjáde
+463|Ọjà ìgbewọlé
+464|Ìṣòwò láàrín orílẹ̀-èdè
+465|A óò tú u sílẹ̀ fún olùtà fúnra rẹ̀ ní
+466|àfi tí o bá ṣí àríyànjiyàn.
+467|Pa àkáǹtì mi rẹ́
+468|A óò yọ àkọsílẹ̀ rẹ, àwọn ìpolówó, ìfiránṣẹ́ àti ojú-ìwé iṣẹ́ ajé rẹ kúrò. Àwọn àṣẹ àti àtúnyẹ̀wò yóò wà láìsí orúkọ rẹ. A kò lè yí èyí padà.
+469|Parí tàbí fagilé àwọn àṣẹ rẹ tí ó ṣí ná.
+470|A ti pa àkáǹtì rẹ́.
+471|Owó orí ìgbewọlé %
+472|àwọn títà tí a parí
+473|Daakọ
+474|Sísan owó ní ìpele (kò pọn dandan)
+475|Fún iṣẹ́ tí a ń ṣe ní ìpele. Olùrà ń san gbogbo owó sínú àkáǹtì ìdánilójú, ó sì ń tú ìpele kọ̀ọ̀kan sílẹ̀ nígbà tí a bá parí rẹ̀.
+476|Ìpele
+477|Ìpín %
+478|Ìpele kọ̀ọ̀kan nílò orúkọ àti ìpín ní ọgọ́rùn-ún.
+479|Ìpele wà fún iṣẹ́ àti iṣẹ́ ní ibi nìkan.
+480|Lo ìpele méjì sí mẹ́rin, kọ̀ọ̀kan kò gbọdọ̀ dín ní 5%, kí wọ́n sì pé 100%.
+481|A kò lè tú ìpele yìí sílẹ̀.
+482|Tú àwọn ìpele sílẹ̀ ní ìtẹ̀léra.
+483|A san án ní ìpele
+484|Tú ìpele yìí sílẹ̀
+485|a ti tú sílẹ̀
+486|nínú àkáǹtì ìdánilójú
+487|A ti tú ìpele náà sílẹ̀ fún olùtà.
+488|A dá a padà fún olùrà
+489|Ìwé ìròyìn
+490|Àwọn ìkéde àti iṣẹ́ tí àwọn ọmọ ìlú ń polówó, lẹ́gbẹ̀ẹ́ ìwé ìjọba.
+491|Ìkéde
+492|Iṣẹ́ tí ó wà
+493|Ìwákiri
+494|Ayẹyẹ
+495|Gbogbo rẹ̀
+496|Fi ìkéde sí
+497|Irú
+498|Ọ̀rọ̀
+499|Àwọn ọmọ ìlú orílẹ̀-èdè yìí nìkan ló lè fi nǹkan sínú ìwé ìròyìn rẹ̀.
+500|Fi àkọlé fún ìkéde náà.
+501|Yan irú ìkéde.
+502|Ìkéde mẹ́ta lójúmọ́ ni ààlà.
+503|Ìkéde rẹ ti wà nínú ìwé ìròyìn.
+504|A ti yọ ìkéde kúrò.
+505|Kò sí ìkéde síbẹ̀. Jẹ́ ẹni àkọ́kọ́ láti fi ọ̀kan sí.
+506|Ka ìwé ìròyìn
+507|Ìwé ìjọba àṣẹ
+508|Ilé iṣẹ́
+509|Ilé iṣẹ́ jẹ́ orúkọ gbogbo ènìyàn àti ẹgbẹ́ kan. Ẹnì kọ̀ọ̀kan ṣì ń gba owó fún àwọn ìpolówó tirẹ̀.
+510|Àwọn ìpè
+511|pè ọ́ láti darapọ̀ mọ́
+512|Dá ilé iṣẹ́ sílẹ̀
+513|Orúkọ ilé iṣẹ́
+514|Nípa ilé iṣẹ́
+515|Dá ilé iṣẹ́ sílẹ̀
+516|Àwọn ènìyàn
+517|Olùdásílẹ̀
+518|Ọmọ ẹgbẹ́
+519|a ti pè é
+520|Pe ọmọ ìlú kan
+521|Ṣàtúnṣe ilé iṣẹ́
+522|Pa ilé iṣẹ́ yìí? Àwọn ìpolówó rẹ̀ yóò wà lọ́dọ̀ àwọn olùtà wọn.
+523|Pa ilé iṣẹ́ náà
+524|Fi ilé iṣẹ́ sílẹ̀
+525|Kò sí nǹkan tí a ń pèsè lábẹ́ orúkọ yìí síbẹ̀.
+526|Pèsè èyí lábẹ́ orúkọ ilé iṣẹ́
+527|Ẹni tí ó pèsè
+528|Ó ń ṣiṣẹ́ ní
+529|Pè sí ilé iṣẹ́ mi
+530|ìpè ń dúró de èsì rẹ.
+531|Ṣiṣẹ́ pẹ̀lú àwọn ẹlòmíràn lábẹ́ orúkọ kan.
+532|A ti dá ilé iṣẹ́ sílẹ̀. Pe àwọn tí ẹ jọ ń ṣiṣẹ́.
+533|A ti fi pamọ́.
+534|A ti fi ìpè ránṣẹ́. Ó hàn lórí ìwé ìrìnnà wọn.
+535|Káàbọ̀ sí ilé iṣẹ́.
+536|A ti kọ ìpè náà.
+537|O ti fi ilé iṣẹ́ sílẹ̀.
+538|A ti yọ ọ́ kúrò nínú ilé iṣẹ́.
+539|A ti pa ilé iṣẹ́.
+540|Fi orúkọ fún ilé iṣẹ́ náà.
+541|O ti wà nínú ilé iṣẹ́ kan. Fi í sílẹ̀ ná.
+542|Ilé iṣẹ́ tí ó ní orúkọ yìí ti wà.
+543|Olùdásílẹ̀ nìkan ló lè ṣe bẹ́ẹ̀.
+544|Kò sí ọmọ ìlú tí ó ní nọ́ńbà yẹn.
+545|Ilé iṣẹ́ lè ní ènìyàn tó 50 fún ìgbà yìí.
+546|Ìpè yìí ti parí.
+547|Olùdásílẹ̀ kò lè fi sílẹ̀. Pa ilé iṣẹ́ náà dípò.
+548|Olórí ìlú
+549|Kò sí olórí ìlú síbẹ̀
+550|Olórí ìlú ni agbẹnusọ ìlú. Àwọn ọmọ ìlú tí ń gbé níbí ń yàn án lóṣooṣù.
+551|A ń yan olórí ìlú nígbà tí ọmọ ìlú mẹ́ta bá ń gbé níbí.
+552|àwọn ọmọ ìlú ń gbé níbí
+553|Kí ni wàá ṣe gẹ́gẹ́ bí olórí ìlú?
+554|Kọ ìlú rẹ sínú àlàyé rẹ kí o lè kópa níbí.
+555|Kò sí ẹni tí ń gbé níbí síbẹ̀.
+556|Àwọn ìpolówó láti ìlú yìí
+557|Kò sí nǹkan tí a ń pèsè láti ìlú yìí síbẹ̀.
+558|Àwọn ọmọ ìlú tí ń gbé ní ìlú yìí nìkan ló lè ṣe bẹ́ẹ̀.
+559|O wà nínú àtòjọ àwọn olùdíje.
+560|A ti yọ orúkọ rẹ kúrò nínú ìdíje.
+561|A ti kọ ìbò rẹ sílẹ̀.
+562|Olùdíje yìí kò sí nínú àtòjọ.
+563|Ìyípadà owó ìdá tí a kéde
+564|Ìwọ̀n tuntun kan àwọn àṣẹ tí a rà láti
+565|Òní
+566|Ìlú, ìlú kékeré tàbí abúlé
+567|Kọ ìlú, ìlú kékeré tàbí abúlé rẹ. Fi ìjọba ìbílẹ̀ tàbí ẹkùn kún un láti dín àtòjọ kù.
+568|Orúkọ ibi: GeoNames, CC BY 4.0.
+569|Àwọn ẹgbẹ́
+570|Péjọ yí iṣẹ́, ìfẹ́ tàbí ibì kan ká. Fi nǹkan sí i, sọ̀rọ̀, kí o sì pàdé àwọn ọmọ ẹgbẹ́ yòókù.
+571|ìbéèrè láti darapọ̀ ń dúró de èsì rẹ.
+572|Wá àwọn ẹgbẹ́
+573|Kókó
+574|Gbogbo kókó
+575|Orílẹ̀-èdè mi nìkan
+576|Àwọn ẹgbẹ́ mi
+577|Káàkiri ayé
+578|ẹgbẹ́ àdáni
+579|àwọn ọmọ ẹgbẹ́
+580|a ti béèrè
+581|Kò sí ẹgbẹ́ tí ó báramu. Dá èyí àkọ́kọ́ sílẹ̀.
+582|Dá ẹgbẹ́ sílẹ̀
+583|Orúkọ ẹgbẹ́
+584|Kí ni ẹgbẹ́ náà dálé?
+585|Fún ta ni?
+586|Ẹgbẹ́ àdáni: àwọn ènìyàn ń béèrè láti darapọ̀, àwọn ọmọ ẹgbẹ́ nìkan ló sì ń ka àwọn ìfiránṣẹ́
+587|Dá ẹgbẹ́ sílẹ̀
+588|Ẹni tí ó dá a sílẹ̀
+589|Wọlé láti darapọ̀
+590|Béèrè láti darapọ̀
+591|Darapọ̀ mọ́ ẹgbẹ́
+592|Yọ ìbéèrè kúrò
+593|Fi ẹgbẹ́ sílẹ̀
+594|Gbogbo ẹgbẹ́
+595|Pín nǹkan pẹ̀lú ẹgbẹ́
+596|Fọ́tò (kò pọn dandan)
+597|Fi sí i
+598|Ẹgbẹ́ àdáni ni èyí. Àwọn ọmọ ẹgbẹ́ nìkan ló ń ka àwọn ìfiránṣẹ́ rẹ̀.
+599|Kọ àbá
+600|Yọ ìfiránṣẹ́ yìí kúrò?
+601|Yọ ìfiránṣẹ́ kúrò
+602|A kò tíì fi nǹkan kan sí i. Jẹ́ ẹni àkọ́kọ́.
+603|Àwọn ọmọ ẹgbẹ́
+604|Olóhun
+605|Ṣàtúnṣe ẹgbẹ́
+606|Parẹ́ ẹgbẹ́ yìí àti àwọn ìfiránṣẹ́ rẹ̀?
+607|Parẹ́ ẹgbẹ́
+608|ẹgbẹ́ tí o wà nínú rẹ̀.
+609|Pàdé àwọn tí wọ́n ní iṣẹ́ tàbí ìfẹ́ kan náà pẹ̀lú rẹ.
+610|Iṣẹ́ ọwọ́ àti ilé kíkọ́
+611|Iṣẹ́ àgbẹ̀ àti ọgbà
+612|Oúnjẹ àti ìdáná
+613|Ìmọ̀ ẹ̀rọ
+614|Iṣẹ́ ọnà àti ṣíṣe nǹkan
+615|Ìgbé ayé àdúgbò
+616|Àṣà àti iṣẹ́ ọnà
+617|Eré ìdárayá àti ìta gbangba
+618|Ìkẹ́kọ̀ọ́ àti èdè
+619|A ti dá ẹgbẹ́ sílẹ̀. Pín ojú-ìwé rẹ̀ láti mú àwọn ènìyàn wá.
+620|O wà nínú ẹgbẹ́ náà.
+621|A ti fi ìbéèrè ránṣẹ́. Olóhun ẹgbẹ́ ni yóò pinnu.
+622|O ti fi ẹgbẹ́ náà sílẹ̀.
+623|A ti yọ ọ́ kúrò nínú ẹgbẹ́.
+624|A ti parẹ́ ẹgbẹ́.
+625|Fi orúkọ fún ẹgbẹ́ náà.
+626|Ẹgbẹ́ tí ó ní orúkọ yìí ti wà.
+627|O lè ṣàkóso ẹgbẹ́ títí dé márùn-ún.
+628|Olóhun ẹgbẹ́ nìkan ló lè ṣe bẹ́ẹ̀.
+629|Darapọ̀ mọ́ ẹgbẹ́ ná.
+630|Ẹgbẹ́ yìí kò sí mọ́.
+631|Olóhun kò lè fi sílẹ̀. Parẹ́ ẹgbẹ́ náà dípò.
+632|Kọ nǹkan kan tàbí fi fọ́tò kún un.
+633|Ìfiránṣẹ́ ogún lójúmọ́ ni ààlà.
+634|Ìfiránṣẹ́ yìí kò sí mọ́.
+635|Kọ àbá ná.
+636|O kò lè yọ ìfiránṣẹ́ yìí kúrò.
+637|O kò lè yọ àbá yìí kúrò.
+638|Rà àti tà
+639|Orílẹ̀-èdè mi
+640|Gbogbo ọrọ̀ ajé
+641|Ìrànlọ́wọ́
+642|Ra
+643|Ojú-ìwé iṣẹ́ ajé mi
+644|Ilé orílẹ̀-èdè
+645|Ìlú mi
+646|Àtòjọ
+647|Bí ó ṣe ń ṣiṣẹ́
+648|Fi mí hàn yíká
+649|Gbogbo ohun tí a ń pèsè: iṣẹ́, iṣẹ́ ní ibi, ọjà ṣọ́ọ̀bù, ohun ọwọ́ kejì àti oúnjẹ àdúgbò. Ṣe àlẹ̀mọ́ nípa orílẹ̀-èdè, ìlú, ọjà tàbí ẹ̀ka.
+650|Pèsè iṣẹ́, iṣẹ́ tí o lè ṣe, ọjà tàbí ohun tí o kò nílò mọ́. Ìwọ ni o ń ṣètò iye owó; àwọn olùrà ń san owó sínú àkáǹtì ìdánilójú.
+651|Ṣàtúnṣe, dádúró tàbí parẹ́ ohun tí ò ń pèsè, kí o sì yí àwọn fọ́tò rẹ̀ padà.
+652|Ohun tí o rà àti ohun tí o tà. Samisi pé a ti fi ránṣẹ́, jẹ́rìí, tú ìpele sílẹ̀, fagilé, dá owó padà tàbí ṣí àríyànjiyàn níbí.
+653|Ìyókù owó rẹ àti gbogbo ìsanwó tí ó wọlé àti èyí tí ó jáde. Nínú ìdánwò, níbí ni o ti ń gba USDC àyẹ̀wò ọ̀fẹ́.
+654|Àwọn ìfọ̀rọ̀jẹ́ẹ́ àdáni. Ẹni tuntun ń béèrè ná; ìwọ ni o ń gbà tàbí kọ̀.
+655|Ojú-ìwé gbogbo ènìyàn fún ṣọ́ọ̀bù, ilé iṣẹ́ tàbí iṣẹ́ rẹ, pẹ̀lú àwọn ìpolówó rẹ lórí rẹ̀.
+656|Ṣiṣẹ́ pẹ̀lú àwọn ẹlòmíràn lábẹ́ orúkọ kan. Pe àwọn ènìyàn; ẹnì kọ̀ọ̀kan ṣì ń gba owó fún àwọn ìpolówó tirẹ̀.
+657|Àwọn ọjà márùn-ún orílẹ̀-èdè rẹ, ilé ìṣúra rẹ̀, gómìnà rẹ̀ àti àwọn ìpolówó tuntun.
+658|Yan gómìnà lóṣooṣù, díje, kí o sì wo owó orí tí gómìnà ń ṣètò.
+659|Àwọn ìkéde, iṣẹ́ àti ayẹyẹ tí àwọn ọmọ ìlú ń fi sí i, lẹ́gbẹ̀ẹ́ ìwé ìjọba.
+660|Àwọn ènìyàn àti ìpolówó ìlú tàbí abúlé rẹ, àti olórí ìlú tí a yàn.
+661|Àwọn ọmọ ìlú mẹ́ta tí a dìbò yàn ló ń dá àríyànjiyàn láàrín olùrà àti olùtà. A lè pè ọ́ láti ṣiṣẹ́.
+662|Owó orí ìgbewọlé tí orílẹ̀-èdè kọ̀ọ̀kan ń gbà lórí ọjà tí a rà láti òkèèrè, àti ìṣòwò láàrín orílẹ̀-èdè.
+663|Àwọn ọmọ ìlú tí ipò wọn ga jù, àwọn olùtọrẹ tó tóbi jù, àti bí àwọn orílẹ̀-èdè ṣe dọ́gba.
+664|Ìjápọ̀ ìpè rẹ, àti ẹ̀bùn oṣooṣù tí a pín fún àwọn ọmọ ìlú tí wọ́n mú ìṣòwò gidi wá.
+665|Ilé rẹ: ìdánimọ̀, ipò, àwọn àmì ẹ̀yẹ tí o gbà àti ẹnu ọ̀nà sí gbogbo ilé iṣẹ́ ìjọba.
+666|Fọ́tò, ibùgbé, iṣẹ́, ìwé ẹ̀rí, CV, ìjápọ̀ ìkànnì àjọlò àti ọ̀rọ̀ìpamọ́.
+667|Bí àwọn ọmọ ìlú míì ṣe ń rí ọ.
+668|Àwòrán ilẹ̀: àwọn ilẹ̀ ńlá, orílẹ̀-èdè àti ìlú. Wọ orílẹ̀-èdè èyíkéyìí tí ó ṣí láti wò ó yíká.
+669|Gbogbo orílẹ̀-èdè pẹ̀lú àwọn ọmọ ìlú wọn, èrè iṣẹ́ àti ìwọ̀n owó orí.
+670|Ẹ̀rí pé a mọ ibi gbogbo owó lọ, àti ìyípadà owó ìdá èyíkéyìí tí a kéde.
+671|Gbogbo nǹkan tí ó wà ní Econarca, àti ohun tí apá kọ̀ọ̀kan wà fún.
+672|Ohun tí Econarca jẹ́, ìṣẹ́jú mẹ́wàá àkọ́kọ́ rẹ, àti bí ríra ṣe ń lọ.
+673|Ìrìn kúkúrú yí àtòjọ ká. Ó gba ìṣẹ́jú àáyá ọgbọ̀n.
+674|Kọ̀wé sí wa nígbà tí nǹkan kò bá yé ọ tàbí tí kò ṣiṣẹ́.
+675|Bí Econarca ṣe ń ṣiṣẹ́
+676|Econarca jẹ́ orílẹ̀-èdè àwọn ènìyàn tí wọ́n ń ṣòwò àwọn nǹkan gidi láàrín ara wọn: iṣẹ́, iṣẹ́ ní ibi, ọjà ṣọ́ọ̀bù, ohun ọwọ́ kejì àti oúnjẹ àdúgbò.
+677|Ọmọ ìlú orílẹ̀-èdè rẹ ni ọ́. Àwọn ọmọ ìlú ń yan gómìnà, ń san owó orí kékeré lórí ohun tí wọ́n tà, wọ́n sì ń yanjú àríyànjiyàn nípasẹ̀ ilé ìdájọ́ tiwọn.
+678|Ní àkókò ìdánwò, USDC àyẹ̀wò ni gbogbo owó. Kò sí nǹkan níbí tí ó ń ná tàbí tí ó ń mú owó gidi wọlé síbẹ̀.
+679|Ìṣẹ́jú mẹ́wàá àkọ́kọ́ rẹ
+680|Gba ìwé ìrìnnà rẹ
+681|Forúkọsílẹ̀, yan orílẹ̀-èdè rẹ àti ìlú, ìlú kékeré tàbí abúlé rẹ.
+682|Ṣí Àpò owó kí o sì gba owó àyẹ̀wò ọ̀fẹ́, kí o lè gbìyànjú ríra.
+683|Sọ iṣẹ́ tí ò ń ṣe
+684|Fi iṣẹ́ rẹ, ọgbọ́n, fọ́tò àti ìwé ẹ̀rí rẹ kún un, tàbí gbé CV rẹ sókè.
+685|Pèsè nǹkan kan
+686|Ṣí Tà kí o sì polówó iṣẹ́, iṣẹ́ ọwọ́, ọjà tàbí ohun kan, pẹ̀lú fọ́tò àti iye owó.
+687|Ra nǹkan kan
+688|Wá a ní Ra kí o sì san owó. Owó náà dúró nínú àkáǹtì ìdánilójú títí o fi gba ohun tí o san fún.
+689|Kópa
+690|Dìbò fún gómìnà rẹ, darapọ̀ mọ́ ẹgbẹ́ kan, ka ìwé ìròyìn.
+691|Bí ríra ṣe ń lọ
+692|O san owó. Owó náà kúrò nínú àpò owó rẹ, ó sì dúró nínú àkáǹtì ìdánilójú. Olùtà kò lè fọwọ́ kàn án síbẹ̀.
+693|Olùtà fi ọjà ránṣẹ́, ó sì samisi àṣẹ náà pé a ti fi ránṣẹ́, pẹ̀lú nọ́ńbà ìtọpinpin fún àwọn àpò ẹrù.
+694|O jẹ́rìí, a sì sanwó fún olùtà. Tí o kò bá ṣe nǹkan kan fún ọjọ́ 7, a óò tú àṣẹ náà sílẹ̀ fúnra rẹ̀.
+695|Tí nǹkan bá burú, ṣí àríyànjiyàn. Olùtà lè dá owó rẹ padà, tàbí àwọn olùyẹ̀wò mẹ́ta ni yóò pinnu.
+696|Ibi tí owó ń lọ
+697|Olùrà ń san iye owó tí a kọ. Olùtà ń gbà á láìní owó ìdá ẹ̀rọ àti owó orí orílẹ̀-èdè; a fi méjèèjì hàn lórí ìpolówó kọ̀ọ̀kan kí o tó ra.
+698|Owó orí náà ń lọ sí ilé ìṣúra orílẹ̀-èdè olùtà. Ìwọ̀n rẹ̀ wà fún gbogbo ènìyàn, gómìnà sì lè yí i padà láàrín ààlà tí a fi lélẹ̀ nìkan.
+699|Ohun tí àtòjọ kọ̀ọ̀kan wà fún
+700|Ìbéèrè? Kọ̀wé sí
+701|Káàbọ̀ sí Econarca
+702|Gbogbo ohun tí àwọn ọmọ ìlú ń pèsè, nítòsí rẹ tàbí níbikíbi.
+703|Pèsè iṣẹ́ rẹ, ọjà rẹ tàbí àwọn nǹkan tí o kò nílò mọ́.
+704|Tẹ̀lé ohun tí o rà àti tí o tà. Jẹ́rìí, tàbí ṣí àríyànjiyàn.
+705|Ìdánimọ̀ rẹ àti ẹnu ọ̀nà sí àwọn ilé iṣẹ́ ìjọba orílẹ̀-èdè rẹ.
+706|Èyí ni ìyókù owó rẹ. Tẹ̀ ẹ́ láti ṣí àpò owó.
+707|Gbogbo apá Econarca, pẹ̀lú ìlà kan lórí ohun tí ó wà fún. Ìtọ́sọ́nà náà wà níbẹ̀ pẹ̀lú.
+708|Tó kàn
+709|Fò ó
+710|Parí
+711|Kí ni ojú-ìwé yìí?
+712|Àwọn iṣẹ́ ajé
+713|Àwọn iṣẹ́ ajé àti àwọn amòye
+714|Àwọn ṣọ́ọ̀bù, ilé iṣẹ́, oko àti àwọn amòye gẹ́gẹ́ bí orílẹ̀-èdè, ìlú àti iṣẹ́.
+715|Àwọn amòye
+716|Ẹ̀ka iṣẹ́
+717|Gbogbo ẹ̀ka iṣẹ́
+718|Iṣẹ́
+719|Gbogbo iṣẹ́
+720|Orúkọ tàbí iṣẹ́
+721|ń pèsè
+722|Kò sí ẹni tí ó báramu síbẹ̀. Yí àlẹ̀mọ́ padà.
+723|Kò sí iṣẹ́ ajé tí ó báramu. Yí àlẹ̀mọ́ padà tàbí dá tìrẹ sílẹ̀.
+724|Iṣẹ́ tàbí ilé iṣẹ́
+725|Yan èyí tí ó súnmọ́ jù
+726|Àwọn iṣẹ́ tàbí ọjà, yà wọ́n sọ́tọ̀ pẹ̀lú kọ́mà (kò pọn dandan)
+727|Pẹ̀lú iṣẹ́, ojú-ìwé rẹ yóò hàn nínú àtòjọ àwọn iṣẹ́ ajé lábẹ́ iṣẹ́ náà àti ìlú rẹ.
+728|Ilé kíkọ́ àti àtúnṣe
+729|Akọ́lé gbogbogbò
+730|Olùkọ́ bíríkì àti òkúta
+731|Káfíńtà
+732|Olùbo òrùlé
+733|Olùfi tàìlì lélẹ̀
+734|Olùrán ògiri
+735|Olùkùn àti olùṣọ̀ṣọ́ ilé
+736|Olùfi ilẹ̀ lélẹ̀
+737|Olùfi fèrèsé àti ilẹ̀kùn sí
+738|Olùfi ìdábòbò àti ojú ilé sí
+739|Kọnkéréètì àti ìpìlẹ̀
+740|Olùgbé àkàbà ilé kíkọ́
+741|Ìwólulẹ̀ àti ìwalẹ̀
+742|Agbaṣẹ́ ìfi òkúta tẹ́ ilẹ̀ àti ọgbà ṣíṣe
+743|Ayàwòrán ilé
+744|Onímọ̀ ẹ̀rọ ìkọ́lé
+745|Olùwọn ilẹ̀
+746|Alábòójútó ibi iṣẹ́
+747|Apẹ̀rẹ̀ inú ilé
+748|Fífi ẹ̀rọ sí àti àtúnṣe ilé
+749|Plọ́ńbà
+750|Onímọ̀ iná mọ̀nàmọ́ná
+751|Onímọ̀ ẹ̀rọ ìgbóná
+752|Olùfi gáàsì sí
+753|Afẹ́fẹ́ tútù àti ìfẹ́fẹ́
+754|Olùfi pánẹ́ẹ̀lì oòrùn sí
+755|Alágbàtọ́ kọ́kọ́rọ́
+756|Àtúnṣe ẹ̀rọ ilé
+757|Oníṣẹ́ àtúnṣe oríṣiríṣi
+758|Olùfọ ẹ̀fúùfù iná
+759|Ìpa kòkòrò
+760|Olùfi aago ìkìlọ̀ àti kámẹ́rà sí
+761|Ìwa kànga àti ètò omi
+762|Onímọ̀ ẹ̀rọ àgbéga
+763|Ìfọmọ́, ọgbà àti iṣẹ́ ilé
+764|Ìfọ ilé
+765|Ìfọ ọ́fíìsì àti ibi ìṣòwò
+766|Ìfọ fèrèsé
+767|Ìfọ kápẹ́ẹ̀tì àti ohun èlò ìjókòó
+768|Ìfọṣọ àti ìrọ aṣọ
+769|Olùtọ́jú ọgbà
+770|Olùgé igi
+771|Olùtọ́jú ilé
+772|Ìkólọ
+773|Ìkó ìdọ̀tí àti àlàpà lọ
+774|Ìkó yìnyín kúrò
+775|Ọkọ̀ àti ìrìnnà
+776|Mẹ́káníìkì ọkọ̀
+777|Onímọ̀ iná ọkọ̀
+778|Ìtúnṣe ara ọkọ̀ àti kíkùn ọkọ̀
+779|Iṣẹ́ táyà
+780|Ìfọ ọkọ̀ àti ìṣọ̀ṣọ́ rẹ̀
+781|Àyẹ̀wò ọkọ̀
+782|Àtúnṣe alùpùpù
+783|Àtúnṣe kẹ̀kẹ́
+784|Takisí àti awakọ̀ àdáni
+785|Oníṣẹ́ ìránṣẹ́ àti ìfiránṣẹ́
+786|Ìgbé ẹrù àti ọkọ̀ akẹ́rù
+787|Awakọ̀ bọ́ọ̀sì
+788|Ìfà ọkọ̀ àti ìrànlọ́wọ́ ojú ọ̀nà
+789|Olùkọ́ awakọ̀
+790|Ọkọ̀ àti ọkọ̀ akẹ́rù fún ìyálò
+791|Àtúnṣe ẹ̀rọ oko
+792|Àtúnṣe ọkọ̀ ojú omi àti iṣẹ́ rẹ̀
+793|Iṣẹ́ àgbẹ̀, igbó àti ẹja pípa
+794|Àgbẹ̀ oko
+795|Olùgbìn ewébẹ̀
+796|Olùgbìn èso
+797|Olùtọ́jú ẹran ọ̀sìn
+798|Àgbẹ̀ ọlọ́wàrà
+799|Adìyẹ àti ẹyin
+800|Olùtọ́jú oyin
+801|Olùgbìn àjàrà
+802|Olùṣọ́ àgùntàn
+803|Apẹja àti olùtọ́jú ẹja
+804|Olùtọ́jú igbó àti agégi
+805|Ibi ìtọ́jú irúgbìn
+806|Agbaṣẹ́ iṣẹ́ oko
+807|Olùgbìn olú
+808|Olùgbìn ewé àti òdòdó
+809|Onímọ̀ ọ̀gbìn
+810|Àkàrà àti kéèkì
+811|Alápatà
+812|Olùṣe wàràkàṣì
+813|Ilé oúnjẹ
+814|Ilé kọfí
+815|Oúnjẹ yíyára àti oúnjẹ gbígbé lọ
+816|Ìpèsè oúnjẹ ayẹyẹ
+817|Alásè
+818|Olùpèsè ohun mímu àti kọfí
+819|Olùgbáwo oúnjẹ
+820|Oúnjẹ tí a tọ́jú àti oúnjẹ ilé
+821|Ilé ọtí, ọgbà àjàrà tàbí ilé ìfọ́ ọtí
+822|Ṣọ́ọ̀bù oúnjẹ
+823|Ìdúró ọjà
+824|Olùlọ ọkà
+825|Yìnyín àti adùn
+826|Àwọn ṣọ́ọ̀bù àti ọjà
+827|Aṣọ àti bàtà
+828|Ẹ̀rọ iná àti fóònù
+829|Kọ̀ǹpútà àti ohun èlò rẹ̀
+830|Ọjà ilé àti ọgbà
+831|Ohun èlò ilé kíkọ́
+832|Irinṣẹ́ àti ohun èlò irin
+833|Ìwé àti ohun èlò ìkọ̀wé
+834|Ohun ìṣeré àti ọjà ọmọdé
+835|Ọjà eré ìdárayá
+836|Ohun ìṣaralóge àti òórùn dídùn
+837|Ohun ọ̀ṣọ́ àti aago
+838|Òdòdó àti ewéko
+839|Ohun èlò ẹran ọ̀sìn
+840|Ilé oògùn àti ọjà ìlera
+841|Ohun àtijọ́ àti ohun ìkójọ
+842|Ẹ̀yà ọkọ̀
+843|Ṣọ́ọ̀bù ohun ọwọ́ kejì
+844|Ẹ̀bùn àti ohun ìrántí
+845|Ohun èlò orin
+846|Ṣọ́ọ̀bù orí ayélujára
+847|Iṣẹ́ ọwọ́ àti iṣẹ́ ṣíṣe
+848|Aránṣọ
+849|Aláṣọ bàtà
+850|Olùṣe ohun èlò ilé
+851|Alágbẹ̀dẹ àti oníṣẹ́ irin
+852|Olùsọpọ̀ irin
+853|Amọ̀kòkò
+854|Oníṣẹ́ dígí
+855|Alágbẹ̀dẹ wúrà àti onísọ̀ṣọ́
+856|Oníṣẹ́ awọ
+857|Olùṣe ohun èlò ìjókòó
+858|Ilé ìtẹ̀wé
+859|Agbẹ́ òkúta
+860|Híhun àti aṣọ híhun
+861|Olùṣe òǹtẹ̀ àti ọṣẹ
+862|Olùṣe ohun ìṣeré
+863|Oníṣẹ́ ẹ̀rọ àti CNC
+864|Ìtẹ̀ 3D
+865|Olùṣe ìdìpọ̀
+866|Oníṣẹ́ ilé iṣẹ́ ẹ̀rọ
+867|Àtúnṣe aago
+868|Àtúnṣe fóònù àti ẹ̀rọ iná
+869|Ìmọ̀ ẹ̀rọ àti sọ́fítíwé
+870|Olùdásílẹ̀ sọ́fítíwé
+871|Olùdásílẹ̀ ojú-ìwé ayélujára
+872|Olùdásílẹ̀ àpù alágbèéká
+873|Olùdásílẹ̀ eré
+874|Atúpalẹ̀ dátà
+875|Onímọ̀ ẹ̀rọ AI àti ẹ̀kọ́ ẹ̀rọ
+876|Alábòójútó ètò
+877|Amòye ààbò orí ayélujára
+878|Ìrànlọ́wọ́ IT àti àtúnṣe kọ̀ǹpútà
+879|Olùfi nẹ́tíwọ́ọ̀kì sí
+880|Alábòójútó ibi ìpamọ́ dátà
+881|Olùdánwò sọ́fítíwé
+882|Apẹ̀rẹ̀ UX àti UI
+883|Onímọ̀ ẹ̀rọ iná àti ẹ̀rọ àfisínú
+884|Onímọ̀ ẹ̀rọ rọ́bọ́ọ̀tì
+885|Iṣẹ́ àwọsánmọ̀ àti ìgbàlejò
+886|Àwòrán, ìròyìn àti iṣẹ́ ọnà
+887|Apẹ̀rẹ̀ àwòrán
+888|Olùyà àwòrán
+889|Aṣàfọ́tò
+890|Aṣàfídíò àti olùtúnṣe fídíò
+891|Olùṣe àwòrán alágbèéká àti 3D
+892|Akọrin
+893|Olórin
+894|DJ àti onímọ̀ ohùn
+895|Òṣèré àti oníṣe
+896|Oluyàwòrán àti agbẹ́ ère
+897|Òǹkọ̀wé àti akọ̀wé ìpolówó
+898|Oníròyìn
+899|Atúmọ̀ èdè àti atúmọ̀ ọ̀rọ̀ ẹnu
+900|Olùkọ ohùn
+901|Apẹ̀rẹ̀ aṣọ
+902|Oníṣẹ́ àmì ara
+903|Olùtúnṣe ọ̀rọ̀ àti olùṣàyẹ̀wò ìkọ̀wé
+904|Ìpolówó àti títà
+905|Ìpolówó orí ayélujára
+906|Alábòójútó ìkànnì àjọlò
+907|Amòye SEO
+908|Ìpolówó
+909|Àjọṣe pẹ̀lú gbogbo ènìyàn
+910|Aṣojú títà
+911|Ìwádìí ọjà
+912|Olùgbélárugẹ ayẹyẹ
+913|Olùdámọ̀ràn àmì ọjà
+914|Ilé ìpè àti ìrànlọ́wọ́ oníbàárà
+915|Iṣẹ́ ajé, ìṣúná àti òfin
+916|Oníṣirò owó
+917|Olùtọ́jú ìwé owó
+918|Olùdámọ̀ràn owó orí
+919|Olùṣàyẹ̀wò ìwé owó
+920|Agbẹjọ́rò
+921|Nọ́tárì
+922|Olùdámọ̀ràn ìṣúná
+923|Aṣojú ìdánilójú
+924|Olùdámọ̀ràn iṣẹ́ ajé
+925|Gbígba òṣìṣẹ́ àti ọ̀rọ̀ òṣìṣẹ́
+926|Alábòójútó iṣẹ́ àkànṣe
+927|Olùrànlọ́wọ́ orí ayélujára
+928|Akọ̀wé àti iṣẹ́ ọ́fíìsì
+929|Aṣojú ilé àti ilẹ̀
+930|Alábòójútó ohun ìní
+931|Aṣojú ibùdó ìgbẹ́rù
+932|Aṣojú awin àti mọ́gèjì
+933|Olùdásílẹ̀ tàbí alábòójútó ilé iṣẹ́
+934|Ẹ̀kọ́ àti ìdánilẹ́kọ̀ọ́
+935|Olùkọ́ ilé ẹ̀kọ́
+936|Olùkọ́ aládàáni
+937|Olùkọ́ èdè
+938|Olùkọ́ orin
+939|Olùkọ́ ilé ẹ̀kọ́ ọmọdé
+940|Olùkọ́ ilé ẹ̀kọ́ gíga
+941|Olùkọ́ iṣẹ́ ọwọ́
+942|Olùkọ́ eré ìdárayá
+943|Olùkọ́ ijó
+944|Ìmúrasílẹ̀ ìdánwò
+945|Olùkọ́ àwọn ọmọ aláìní àkànṣe
+946|Òṣìṣẹ́ ibi ìkówèé
+947|Olùdásílẹ̀ ẹ̀kọ́ orí ayélujára
+948|Ìlera àti ìtọ́jú
+949|Dókítà
+950|Dókítà eyín
+951|Nọ́ọ̀sì
+952|Oníṣègùn òyìnbó
+953|Onímọ̀ ìtọ́jú ara
+954|Onímọ̀ ọpọlọ àti oníwòsàn
+955|Onímọ̀ ojú
+956|Onímọ̀ oúnjẹ ara
+957|Agbẹ̀bí
+958|Ìtọ́jú àgbà
+959|Olùtọ́jú ọmọdé
+960|Olùfọwọ́pa ara
+961|Dókítà ẹranko
+962|Onímọ̀ ẹ̀rọ eyín
+963|Olùrànlọ́wọ́ pàjáwìrì
+964|Onímọ̀ ìtọ́jú ọ̀rọ̀ sísọ
+965|Onímọ̀ ẹ̀rọ yàrá ìṣègùn
+966|Ẹwà àti àlàáfíà
+967|Aláwòrán irun
+968|Agbẹ́ irun ọkùnrin
+969|Onímọ̀ ẹwà
+970|Ìtọ́jú èékánná ọwọ́ àti ẹsẹ̀
+971|Olùṣe ojú
+972|Spa àti sọ́nà
+973|Olùkọ́ ara fún ẹnìkan
+974|Olùkọ́ yoga àti pílátì
+975|Ìrìn àjò, ìgbàlejò àti ayẹyẹ
+976|Hòtẹ́ẹ̀lì tàbí ilé àlejò
+977|Ìrìn àjò ìgbèríko
+978|Atọ́nà arìnrìn àjò
+979|Aṣojú ìrìn àjò
+980|Olùṣètò ayẹyẹ
+981|Iṣẹ́ ìgbéyàwó
+982|Olùgbádùn ọmọdé
+983|Ìyálò gbọ̀ngàn
+984|Ìpàgọ́
+985|Atọ́nà òkè àti ìsáré orí yìnyín
+986|Olùkíni àlejò
+987|Agbára, ilé iṣẹ́ ẹ̀rọ àti àyíká
+988|Onímọ̀ ẹ̀rọ iná
+989|Onímọ̀ ẹ̀rọ ẹ̀rọ
+990|Onímọ̀ ẹ̀rọ kẹ́místrì
+991|Onímọ̀ ẹ̀rọ ìkọ́lé ìlú
+992|Onímọ̀ ẹ̀rọ ilé iṣẹ́
+993|Ìwakùsà àti ìgé òkúta
+994|Epo àti gáàsì
+995|Agbára tí ń tún ara ṣe
+996|Omi àti ìdọ̀tí omi
+997|Àtúnlò àti ìṣàkóso ìdọ̀tí
+998|Olùdámọ̀ràn àyíká
+999|Onímọ̀ ẹ̀rọ yàrá
+1000|Olùṣàyẹ̀wò dídára
+1001|Òṣìṣẹ́ ìlera àti ààbò
+1002|Ìkólọ ẹrù àti ìṣòwò
+1003|Òṣìṣẹ́ ilé ìkó ẹrù
+1004|Aṣojú ìfiránṣẹ́ ẹrù
+1005|Olùtajà lọ́pọ̀lọpọ̀
+1006|Olùdìpọ̀
+1007|Olùdarí ìfiránṣẹ́
+1008|Iṣẹ́ ìfìwéránṣẹ́
+1009|Iṣẹ́ ọkọ̀ ojú omi àti èbúté
+1010|Iṣẹ́ ọkọ̀ òfúrufú
+1011|Iṣẹ́ ọkọ̀ ojú irin
+1012|Awakọ̀ fọ́kìlíftì
+1013|Iṣẹ́ ìjọba àti àdúgbò
+1014|Òṣìṣẹ́ ìjọba
+1015|Òṣìṣẹ́ àwùjọ
+1016|Aṣọ́nà
+1017|Panápaná àti olùgbàlà
+1018|Ọlọ́pàá
+1019|Ológun
+1020|Àlùfáà
+1021|Òṣìṣẹ́ àánú àti àjọ aláìlérè
+1022|Iṣẹ́ ìsìnkú
+1023|Olùṣètò àdúgbò
+1024|Àwọn ẹranko àti ẹran ọ̀sìn
+1025|Olùkọ́ ajá
+1026|Olùtọ́jú irun ẹran ọ̀sìn
+1027|Olùtọ́jú ẹran ọ̀sìn àti olùrìn ajá
+1028|Olùsin ẹranko
+1029|Ilé ẹ̀kọ́ ẹṣin gígùn àti ilé ẹṣin
+1030|Olùfi ṣẹ́ẹ̀jì sí ẹṣin
+1031|Sáyẹ́ǹsì àti ìwádìí
+1032|Olùwádìí
+1033|Onímọ̀ ẹ̀dá ààyè
+1034|Onímọ̀ kẹ́místrì
+1035|Onímọ̀ físíìkì
+1036|Onímọ̀ ìṣirò àti ìṣirò ìwádìí
+1037|Onímọ̀ ilẹ̀
+1038|Onímọ̀ ọrọ̀ ajé
+1039|Òpìtàn àti onímọ̀ ohun àtijọ́
+1040|Onímọ̀ ojú ọjọ́
+1041|Akẹ́kọ̀ọ́
+1042|Ti fẹ̀yìntì
+1043|Alágbàtọ́ ilé
+1044|Olùwá iṣẹ́
+1045|Òṣìṣẹ́ gbogbogbò
+1046|Òṣìṣẹ́ àkókò
+1047|Òṣìṣẹ́ aládàáni
+1048|Iṣẹ́ míì
+1049|Fi ojú-ìwé iṣẹ́ ajé mi hàn lórí Google àti àwọn ẹ̀rọ ìwádìí míì
+1050|Fi àkọsílẹ̀ mi hàn lórí Google àti àwọn ẹ̀rọ ìwádìí míì
+1051|Fi àwọn ìpolówó mi hàn lórí Google àti àwọn ẹ̀rọ ìwádìí míì
+1052|Ìwọ ni o pinnu. Pa èyíkéyìí nígbàkigbà; àwọn ẹ̀rọ ìwádìí yóò yọ ojú-ìwé náà kúrò ní ìbẹ̀wò wọn tó kàn.
+1053|Ń fi ránṣẹ́…
+1054|Ń gbé sókè
+1055|Fọ́tò náà tóbi ju 20 MB lọ. Yan èyí tí ó kéré.
+1056|A kò fi ránṣẹ́. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o tún gbìyànjú.
+1057|ohun tí ilé iṣẹ́ yìí jẹ́
+1058|Ohun tí ó wà fún
+1059|Ẹni tí ó ń darí rẹ̀
+1060|Ohun tí o lè ṣe níbí
+1061|Owó
+1062|Ilé orílẹ̀-èdè rẹ: àwọn ọjà rẹ̀, àwọn ilé iṣẹ́ rẹ̀ àti àwọn ènìyàn rẹ̀.
+1063|Àwọn ọmọ ìlú. Wọ́n ń yan gómìnà lóṣooṣù; kò sí ẹni tí ó ni orílẹ̀-èdè.
+1064|Wo àwọn ọjà márùn-ún, ṣí àwọn ilé iṣẹ́ ìjọba, pàdé àwọn iṣẹ́ ajé àti ẹgbẹ́, ka ìwé ìròyìn.
+1065|Owó orí kékeré lórí títà kọ̀ọ̀kan ń lọ sí ilé ìṣúra orílẹ̀-èdè. Àwọn ọmọ ìlú ni wọ́n pinnu bí a ṣe ń lò ó.
+1066|Ibi tí a ti ń darí orílẹ̀-èdè: ìdìbò, owó orí àti ìwé ìjọba àṣẹ.
+1067|Gómìnà, tí àwọn ọmọ ìlú yàn fún oṣù kan, ìbò kan fún ẹnì kọ̀ọ̀kan.
+1068|Dìbò, díje, dábàá ọmọ ìlú míì, kí o sì ka gbogbo ìpinnu nínú ìwé ìjọba.
+1069|Gómìnà ń ṣètò owó orí lórí títà (iṣẹ́ 1 sí 5%, ọjà 0.5 sí 2%) àti owó orí ìgbewọlé (0 sí 5%). Owó náà ń lọ sí ilé ìṣúra, kì í lọ sọ́dọ̀ gómìnà láéláé.
+1070|Owó gbogbo ènìyàn orílẹ̀-èdè: gbogbo owó tí a kójọ àti tí a ná, ní gbangba.
+1071|Gómìnà ń dábàá ìsanwó kọ̀ọ̀kan; àwọn ọmọ ìlú ni wọ́n ń fọwọ́ sí i tàbí kọ̀ ọ́ nípasẹ̀ ìbò.
+1072|Wo ibi tí owó ti wá, dìbò lórí àbá ìnáwó, kí o sì ṣàyẹ̀wò gbogbo ìsanwó.
+1073|Ète márùn-ún nìkan ni a gbà láàyè: ìrànwọ́ fún àwọn tuntun, ìgbéga àwọn olùtà àdúgbò, ìdánilẹ́kọ̀ọ́, ẹ̀bùn ìdíje àti iṣẹ́ gbogbo ènìyàn. A kò lè san owó fún gómìnà láti inú rẹ̀.
+1074|Ibi tí a ti ń yanjú àìgbọ́ra-ẹni-yé láàrín olùrà àti olùtà.
+1075|Àwọn ọmọ ìlú mẹ́ta tí a dìbò yàn fún ẹjọ́ kọ̀ọ̀kan. Kì í ṣe olùdarí, kì í ṣe gómìnà.
+1076|Tí a bá pè ọ́, ka ẹ̀gbẹ́ méjèèjì kí o sì dìbò. Tí o bá wà nínú àríyànjiyàn, ṣàlàyé ẹjọ́ rẹ lórí àṣẹ náà.
+1077|Owó tí a ń jà lé lórí dúró nínú àkáǹtì ìdánilójú títí àwọn olùyẹ̀wò yóò fi pinnu ẹni tí yóò gbà á. A kò tíì san owó fún àwọn olùyẹ̀wò.
+1078|Ààlà láàrín àwọn orílẹ̀-èdè: ohun tí ọ̀kọ̀ọ̀kan ń gbà lórí ọjà tí a rà láti òkèèrè.
+1079|Gómìnà orílẹ̀-èdè kọ̀ọ̀kan ló ń ṣètò owó orí ìgbewọlé rẹ̀, láàrín 0 àti 5%.
+1080|Fi owó orí wé ara wọn, kí o sì wo iye tí orílẹ̀-èdè kọ̀ọ̀kan tà fún àwọn yòókù àti iye tí ó rà lọ́dọ̀ wọn.
+1081|Olùrà ló ń san owó orí náà lórí iye owó ọjà, ó sì ń lọ sí ilé ìṣúra orílẹ̀-èdè olùrà. Iṣẹ́ ń kọjá ààlà lọ́fẹ̀ẹ́.
+1082|Pátákó ìkéde orílẹ̀-èdè: ìkéde, iṣẹ́ tí ó wà, ìwákiri àti ayẹyẹ.
+1083|Ọmọ ìlú èyíkéyìí lè fi nǹkan sí i, ìkéde mẹ́ta lójúmọ́ ni ó pọ̀ jù. Ìwé ìjọba tí ó wà lẹ́gbẹ̀ẹ́ wọn ni àkọsílẹ̀ àṣẹ.
+1084|Fi ìkéde sí i, dáhùn ọ̀kan nípasẹ̀ ìfiránṣẹ́, kí o sì tẹ̀lé ohun tí ìjọba pinnu.
+1085|Fífi nǹkan sí i jẹ́ ọ̀fẹ́.
+1086|Àwọn nọ́ńbà gbogbo ènìyàn nípa gbogbo ọrọ̀ ajé, kan náà fún gbogbo ènìyàn.
+1087|Kò sí ẹni tí ó ń ṣàtúnṣe wọn: a ń kà wọ́n láti inú ìwé ìṣirò àti àwọn àṣẹ.
+1088|Wo iye tí a ṣe àti tí a tà, níbo, àti bí àwọn orílẹ̀-èdè ṣe dọ́gba.
+1089|Gbogbo iye tí a fi hàn jẹ́ USDC àyẹ̀wò ní àkókò ìdánwò.
+1090|Ìlú rẹ, ìlú kékeré tàbí abúlé rẹ: àwọn ènìyàn rẹ̀, àwọn iṣẹ́ ajé àti ìpolówó rẹ̀.
+1091|Olórí ìlú tí a yàn lóṣooṣù, nígbà tí ọmọ ìlú mẹ́ta bá ń gbé níbí.
+1092|Wá àwọn iṣẹ́ ajé àti aládùúgbò àdúgbò, díje fún olórí ìlú, dìbò.
+1093|Ìlú kò tíì ní ìnáwó tirẹ̀; ilé ìṣúra orílẹ̀-èdè ló ń mú owó gbogbo ènìyàn mú.
+1094|Ẹ̀rí pé owó náà dọ́gba.
+1095|Ìwé ìṣirò fúnra rẹ̀: a ń kọ ìsanwó kọ̀ọ̀kan lẹ́ẹ̀mejì, àwọn àròpọ̀ sì gbọ́dọ̀ báramu.
+1096|Ṣàyẹ̀wò pé owó tí a tú jáde dọ́gba pẹ̀lú owó tí a ní, kí o sì wo ìyípadà owó ìdá tí a kéde.
+1097|Owó ìdá ẹ̀rọ (1.5 sí 5% gẹ́gẹ́ bí ọjà) ń san owó fún àwọn sáfà, ìdàgbàsókè àti ìrànlọ́wọ́; 49% èrè ni a pín fún àwọn ọmọ ìlú nípasẹ̀ ẹ̀bùn ìtọrẹ.
+1098|Orílẹ̀-èdè kọ̀ọ̀kan ń ná ilé ìṣúra rẹ̀ nípasẹ̀ ìbò gbogbo ènìyàn nìkan: gómìnà ń dábàá ìsanwó, àwọn ọmọ ìlú sì ń fọwọ́ sí i tàbí kọ̀ ọ́.
+1099|Owó gbogbo ènìyàn orílẹ̀-èdè: ibi tí ó ti wá, àti ìnáwó tí àwọn ọmọ ìlú ń dìbò lé lórí.
+1100|Ń dúró de ìbò
+1101|Owó tí ń wọlé gẹ́gẹ́ bí orísun
+1102|Owó orí lórí
+1103|Àpapọ̀ tí a kójọ
+1104|A ti san jáde
+1105|Àwọn àbá ìnáwó
+1106|Àbá kan kọjá nígbà tí “bẹ́ẹ̀ni” bá pọ̀ ju “bẹ́ẹ̀kọ́” lọ àti pé olùdìbò tó kéré tán mẹ́ta wà. Lẹ́yìn náà a óò san owó náà fúnra rẹ̀.
+1107|sí
+1108|Ìdìbò parí ní
+1109|Bẹ́ẹ̀ni
+1110|Bẹ́ẹ̀kọ́
+1111|Yọ àbá náà kúrò
+1112|Kò sí àbá síbẹ̀.
+1113|Dábàá ìsanwó
+1114|Ète
+1115|Iye (USDC)
+1116|Olùgbà (nọ́ńbà ọmọ ìlú)
+1117|Kí ló dé tí a fi ń san owó yìí?
+1118|Ìsanwó kan lè jẹ́ 30% ilé ìṣúra jù lọ.
+1119|Gómìnà kò lè jẹ́ olùgbà.
+1120|Àwọn àbá tí a ti pinnu
+1121|A kò tíì san owó kankan.
+1122|Àwọn ìrìn owó tuntun
+1123|Kò sí nǹkan tí ó tíì rìn síbẹ̀.
+1124|Ìrànwọ́ fún àwọn tuntun
+1125|Ìgbéga àwọn olùtà àdúgbò
+1126|Ìdánilẹ́kọ̀ọ́
+1127|Ẹ̀bùn ìdíje
+1128|Iṣẹ́ gbogbo ènìyàn
+1129|a ti kọ̀
+1130|ó ti kọjá àkókò
+1131|a ti yọ kúrò
+1132|Gómìnà nìkan ló lè dábàá ìsanwó.
+1133|Yan ète kan.
+1134|Olùgbà gbọdọ̀ jẹ́ ọmọ ìlú orílẹ̀-èdè yìí.
+1135|Ṣàlàyé ìsanwó náà ní gbólóhùn kan tàbí méjì.
+1136|Tẹ iye tí ilé ìṣúra lè san.
+1137|Àbá mẹ́ta ló lè ṣí lẹ́ẹ̀kan náà.
+1138|Àbá yìí ti parí.
+1139|Olùgbà kò lè dìbò lórí ìsanwó yìí.
+1140|A ti tẹ àbá náà jáde. Àwọn ọmọ ìlú lè dìbò fún ọjọ́ mẹ́ta.
+1141|A ti yọ àbá náà kúrò.
+1142|Àdírẹ́sì ojú-ìwé gbogbo ènìyàn mi
+1143|Àdírẹ́sì ojú-ìwé iṣẹ́ ajé mi
+1144|Lẹ́tà, nọ́ńbà àti àmì ìsopọ̀. Èyí ni ìjápọ̀ tí o óò pín.
+1145|Ìjápọ̀ láti pín
+1146|Fi ọjà tàbí iṣẹ́ kún un
+1147|Lo lẹ́tà, nọ́ńbà tàbí àmì ìsopọ̀ 3 sí 30 fún àdírẹ́sì rẹ.
+1148|Àdírẹ́sì yìí ti wà ní lílò. Yan òmíràn.
+1149|Lo lẹ́tà, nọ́ńbà tàbí àmì ìsopọ̀ 3 sí 40 fún àdírẹ́sì iṣẹ́ ajé rẹ.
+1150|Àárín Amẹ́ríkà àti Karíbíànì
+1151|Mo wà fún iṣẹ́
+1152|Iṣẹ́ wo, ìgbà wo àti níbo
+1153|Fífi tàìlì lélẹ̀ àti kíkùn, òpin ọ̀sẹ̀, láàrín 30 km sí Cluj
+1154|O kò nílò ojú-ìwé iṣẹ́ ajé. Àwọn ọmọ ìlú tí ń wá òṣìṣẹ́ yóò rí ọ lábẹ́ Àwọn iṣẹ́ ajé, Àwọn amòye, Wà fún iṣẹ́.
+1155|Fi CV mi hàn lórí ojú-ìwé gbogbo ènìyàn mi
+1156|Fi àkọsílẹ̀ mi àti CV mi hàn lórí Google àti àwọn ẹ̀rọ ìwádìí míì
+1157|CV mi
+1158|Ìrírí iṣẹ́, ẹ̀kọ́ àti èdè. Fi wọ́n kún un pẹ̀lú ọwọ́ tàbí kà wọ́n láti fáìlì CV rẹ nínú Àlàyé ìwé ìrìnnà.
+1159|Ìrírí iṣẹ́
+1160|Ẹ̀kọ́
+1161|Àwọn èdè
+1162|Fi ìrírí iṣẹ́ kún un
+1163|Fi ẹ̀kọ́ kún un
+1164|Fi èdè kún un
+1165|Ìpele
+1166|abínibí, ní àsọ̀tárá, B2
+1167|Orúkọ iṣẹ́
+1168|Ẹ̀kọ́ tàbí oyè
+1169|Agbanisíṣẹ́
+1170|Ilé ẹ̀kọ́ tàbí yunifásítì
+1171|Ìlú àti orílẹ̀-èdè
+1172|Láti ọdún
+1173|Dé ọdún
+1174|òfo = títí di báyìí
+1175|Ohun tí o ṣe
+1176|Ohun tí o kọ́
+1177|Fi kún CV mi
+1178|báyìí
+1179|Wà fún iṣẹ́
+1180|Ìwọ nìkan ló ń rí CV rẹ níbí. Tan án nínú Àlàyé mi láti fi hàn gbogbo ènìyàn.
+1181|A kò rí ìlà iṣẹ́ tàbí ẹ̀kọ́ tí ó ní ọjọ́ nínú fáìlì yìí. O lè fi wọ́n kún un pẹ̀lú ọwọ́ lábẹ́ CV mi.
+1182|Kọ orúkọ iṣẹ́ o kéré jù.
+1183|CV rẹ ti ní ìlà 60 tẹ́lẹ̀. Yọ ọ̀kan kúrò ná.
+1184|A ti fi kún CV rẹ.
+1185|A ti fi ìlà CV pamọ́.
+1186|A ti yọ kúrò nínú CV rẹ.
+1187|Nínú ilé ìṣúra
+1188|Gbogbo àṣẹ tí a parí ń san owó orí kékeré sí orílẹ̀-èdè, àwọn olùrà láti òkèèrè sì ń san owó orí ìgbewọlé. Owó náà dúró níbí títí àwọn ọmọ ìlú yóò fi pinnu bí a ṣe ń ná an.
+1189|Ibi tí ó ti wá
+1190|A san jáde nípasẹ̀ ìpinnu àwọn ọmọ ìlú
+1191|Bí a ṣe ń ná owó náà
+1192|Kò sí ẹni tí ó ń ná ilé ìṣúra nìkan. Ìyípo kọ̀ọ̀kan gba ìgbésẹ̀ márùn-ún, kọ̀ọ̀kan ní ọjọ́ ìparí, gbogbo ìgbésẹ̀ sì wà ní gbangba.
+1193|Báyìí, títí di
+1194|Ìyípo
+1195|Ka àwọn àbá tí ó wà nísàlẹ̀ kí o sì ṣètìlẹ́yìn fún àwọn tí o fẹ́. Nígbà tí ọjọ́ àbá bá parí, àwọn márùn-ún tí ó ní ìtìlẹ́yìn jù lọ ń tẹ̀síwájú.
+1196|Ìnáwó ìyípo yìí
+1197|ìdajì ilé ìṣúra
+1198|Gómìnà àti ìgbìmọ̀ ló ń pinnu iye tí ọ̀kọ̀ọ̀kan àwọn márùn-ún yóò gbà nínú ìnáwó ìyípo. Àwọn iye náà ń lọ sí ìbò àwọn ọmọ ìlú nígbà tí gómìnà àti ọ̀pọ̀ ìgbìmọ̀ bá ti buwọ́lù. Tí wọn kò bá pinnu ní àkókò, a óò ṣètò àwọn iye náà gẹ́gẹ́ bí ìtìlẹ́yìn tí àbá kọ̀ọ̀kan gbà.
+1199|A ti ṣètò títí di báyìí
+1200|a béèrè
+1201|Fi àwọn iye pamọ́ kí o sì buwọ́lù wọ́n
+1202|Buwọ́lù ìpín náà
+1203|Tí ó buwọ́lù
+1204|/
+1205|Bí gómìnà àti ìgbìmọ̀ ṣe dábàá láti pín owó náà nìyí. Dìbò bẹ́ẹ̀ni láti san án, bẹ́ẹ̀kọ́ láti fi owó náà sílẹ̀ nínú ilé ìṣúra. O kéré tán 51% àwọn ìbò tí a wọn ló ń pinnu; o kéré tán ọmọ ìlú márùn-ún gbọ́dọ̀ dìbò.
+1206|Gómìnà kò pinnu ní àkókò, nítorí náà a ṣètò àwọn iye gẹ́gẹ́ bí ìtìlẹ́yìn.
+1207|Àpapọ̀
+1208|àwọn olùdìbò
+1209|Bẹ́ẹ̀ni, san án
+1210|Bẹ́ẹ̀kọ́, fi owó náà sílẹ̀
+1211|O lè yí i padà títí ìdìbò yóò fi parí.
+1212|Ohùn rẹ ṣe pàtàkì
+1213|Ó ń pọ̀ sí i pẹ̀lú ipò rẹ, títí dé ìlọ́po mẹ́ta.
+1214|Àwọn àbá
+1215|Àwọn márùn-ún ìkẹyìn
+1216|Owó náà ń lọ sọ́dọ̀
+1217|ìtìlẹ́yìn
+1218|Yọ kúrò
+1219|A ti ṣètìlẹ́yìn
+1220|Kò sí àbá síbẹ̀ nínú ìyípo yìí. Ọmọ ìlú èyíkéyìí tí ó ní ipò Olùgbé lè ṣe èyí àkọ́kọ́.
+1221|Dábàá bí a ṣe lè lo owó náà
+1222|Kí ni owó náà wà fún?
+1223|Kí ni owó náà yóò san fún, kí ni àwọn ọmọ ìlú yóò rí gbà?
+1224|Ta ni yóò gba owó náà?
+1225|Iṣẹ́ ajé orílẹ̀-èdè yìí
+1226|Ọmọ ìlú kan
+1227|Iye tí a béèrè (USDC)
+1228|Títí dé ìnáwó ìyípo
+1229|Àbá kan fún ọmọ ìlú kan ní ìyípo kọ̀ọ̀kan. Gómìnà àti ìgbìmọ̀ kò lè gba owó.
+1230|Tẹ àbá náà jáde
+1231|Láti dábàá, o nílò ipò Olùgbé (àmì ìdúró 20) àti ọjọ́ 14 gẹ́gẹ́ bí ọmọ ìlú. Títí di ìgbà náà o lè ṣètìlẹ́yìn fún àwọn àbá.
+1232|Gómìnà àti ìgbìmọ̀
+1233|Gómìnà tí a yàn ń yan olùdámọ̀ràn tó mẹ́rin. Papọ̀ wọ́n ń ṣètò àwọn iye ní ìgbésẹ̀ 3; kò sí ẹni nínú wọn tí ó lè gba owó láti ìyípo tàbí dìbò lé e.
+1234|wo àkọsílẹ̀
+1235|Kò sí gómìnà síbẹ̀: a ṣètò àwọn iye gẹ́gẹ́ bí ìtìlẹ́yìn.
+1236|olùdámọ̀ràn
+1237|A kò yan olùdámọ̀ràn kankan.
+1238|Yan olùdámọ̀ràn
+1239|Lòdì sí àwọn àkáǹtì èké
+1240|Ohùn kọ̀ọ̀kan ń ní ìwọ̀n pẹ̀lú ipò ọmọ ìlú, láti ìgbà 1 sí 3. Àkáǹtì tuntun tí kò ní àṣẹ tí a parí, ìbò tàbí iṣẹ́ olùyẹ̀wò ń ní ìwọ̀n 0.
+1241|Àwọn àkáǹtì ń ní ìwọ̀n láti ọjọ́ kẹrìnlá wọn.
+1242|Àwọn àkáǹtì púpọ̀ tí a forúkọsílẹ̀ láti nẹ́tíwọ́ọ̀kì kan náà ń ní ìwọ̀n lẹ́ẹ̀kan papọ̀.
+1243|Ẹni tí yóò gba owó kò lè ṣètìlẹ́yìn tàbí dìbò fún un, bẹ́ẹ̀ ni àwọn àkáǹtì láti nẹ́tíwọ́ọ̀kì rẹ̀.
+1244|Gómìnà àti ìgbìmọ̀ kò lè gba owó láti inú àwọn ìyípo tí wọ́n pinnu.
+1245|Ìsanwó kọ̀ọ̀kan jẹ́ àkọsílẹ̀ gbangba nínú ìwé ìṣirò, pẹ̀lú orúkọ ẹni tí ó gbà á.
+1246|Ohun tí ète kọ̀ọ̀kan túmọ̀ sí
+1247|Ibi tí owó lọ
+1248|Àwọn ìyípo tí ó ti kọjá
+1249|Àwọn ìrìn owó tuntun ti àkáǹtì ilé ìṣúra
+1250|Ààrò tuntun fún ilé búrẹ́dì abúlé
+1251|Nọ́ńbà ọmọ ìlú tàbí àdírẹ́sì gbangba, fún àpẹẹrẹ EA00000012
+1252|Nọ́ńbà ọmọ ìlú tàbí àdírẹ́sì gbangba
+1253|Ìrànwọ́ fún àwọn iṣẹ́ ajé
+1254|Owó láti bẹ̀rẹ̀ tàbí mú iṣẹ́ ajé ọmọ ìlú dàgbà: irinṣẹ́, ọjà, ilé iṣẹ́, ojú-ìwé ayélujára.
+1255|Ìrànlọ́wọ́ fún àwọn tuntun
+1256|Ìgbéjáde àkọ́kọ́ fún àwọn ọmọ ìlú tí wọ́n ṣẹ̀ṣẹ̀ dé: irinṣẹ́ àkọ́kọ́ wọn tàbí ìpolówó àkọ́kọ́ wọn.
+1257|Iṣẹ́ tí a ṣe fún gbogbo ènìyàn ní ìlú tàbí abúlé, tí a san fún ọmọ ìlú tí ó ṣe é: ìfọmọ́, àtúnṣe, gbígbìn.
+1258|Ìdánilẹ́kọ̀ọ́ àti àwọn ẹ̀kọ́
+1259|Ẹ̀kọ́, ìdánilẹ́kọ̀ọ́ tàbí ìwé ẹ̀rí fún àwọn ọmọ ìlú tí wọ́n fẹ́ kọ́ iṣẹ́.
+1260|Ìpolówó tí ń mú àwọn olùrà wá sọ́dọ̀ àwọn olùtà orílẹ̀-èdè.
+1261|Àwọn ìdíje àti ẹ̀bùn
+1262|Ìdíje pẹ̀lú ẹ̀bùn: ṣọ́ọ̀bù tó dára jù, fọ́tò tó dára jù, àtúnyẹ̀wò tó dára jù ní oṣù.
+1263|Àdúgbò àti àṣà
+1264|Àwọn ayẹyẹ, ẹgbẹ́, ìwé ìròyìn àdúgbò àti àwọn nǹkan míì tí ń mú àwọn ọmọ ìlú pàdé.
+1265|Ọmọ ìlú èyíkéyìí ń dábàá bí a ṣe ń lo owó náà àti ẹni tí ó ń gbà á. Àwọn ọmọ ìlú ń ṣètìlẹ́yìn fún àwọn àbá tí wọ́n fẹ́ràn.
+1266|Àwọn márùn-ún ìkẹyìn
+1267|Àwọn àbá márùn-ún tí ó ní ìtìlẹ́yìn jù lọ ń tẹ̀síwájú.
+1268|Àwọn iye
+1269|Gómìnà àti ìgbìmọ̀ ń pinnu iye tí ọ̀kọ̀ọ̀kan àwọn márùn-ún yóò gbà.
+1270|Ìbò àwọn ọmọ ìlú
+1271|Gbogbo ọmọ ìlú ń dìbò lórí ìpín náà. O kéré tán 51% àwọn ìbò tí a wọn ló ń pinnu.
+1272|Ìsanwó
+1273|Owó náà ń kúrò ní ilé ìṣúra sọ́dọ̀ ẹnì kọ̀ọ̀kan tí a dárúkọ, nínú ìwé ìṣirò gbangba.
+1274|Gómìnà nìkan ló ń yan ìgbìmọ̀.
+1275|Gómìnà ti ń darí ìgbìmọ̀ náà.
+1276|Ìgbìmọ̀ ní olùdámọ̀ràn mẹ́rin jù lọ.
+1277|Olùdámọ̀ràn gbọdọ̀ jẹ́ ọmọ ìlú orílẹ̀-èdè yìí tí ó ní ipò.
+1278|A kò lè forúkọ olùdámọ̀ràn sílẹ̀ láti nẹ́tíwọ́ọ̀kì gómìnà fúnra rẹ̀.
+1279|Gómìnà tàbí olùdámọ̀ràn nìkan ló lè ṣe èyí.
+1280|A ti ti àwọn àbá fún ìyípo yìí. Ìyípo tó kàn yóò ṣí lẹ́yìn ìdìbò.
+1281|Láti dábàá, o nílò ipò Olùgbé (àmì ìdúró 20) àti ọjọ́ 14 gẹ́gẹ́ bí ọmọ ìlú.
+1282|Yan ohun tí owó náà wà fún.
+1283|Fi àkọlé fún àbá náà kí o sì ṣàlàyé ní gbólóhùn díẹ̀ ohun tí owó náà yóò san fún àti ohun tí àwọn ọmọ ìlú yóò rí gbà.
+1284|O ti ní àbá kan nínú ìyípo yìí.
+1285|Ojú-ìwé iṣẹ́ ajé yẹn kò sí.
+1286|Owó náà gbọdọ̀ lọ sọ́dọ̀ ọmọ ìlú tàbí iṣẹ́ ajé orílẹ̀-èdè yìí.
+1287|Gómìnà àti ìgbìmọ̀ kò lè gba owó láti ìyípo tí wọ́n pinnu.
+1288|A ti ti ìtìlẹ́yìn fún àbá yìí.
+1289|O kò lè ṣètìlẹ́yìn fún àbá tí ó ń san owó fún ọ tàbí nẹ́tíwọ́ọ̀kì rẹ.
+1290|Òǹkọ̀wé nìkan ló lè yọ ọ́ kúrò, àti nígbà tí àwọn àbá bá ṣí nìkan.
+1291|A ń ṣètò àwọn iye ní ìgbésẹ̀ 3 ìyípo nìkan.
+1292|Gómìnà nìkan ló ń ṣètò àwọn iye.
+1293|Fún àbá kan ní iye o kéré tán.
+1294|Kò sí ìpín tí a óò buwọ́lù síbẹ̀.
+1295|Àwọn ọmọ ìgbìmọ̀ nìkan ló ń buwọ́lù ìpín.
+1296|Kò sí ìpín tí a óò dìbò lé báyìí.
+1297|Gómìnà àti ìgbìmọ̀ ń ṣètò àwọn iye; ìbò jẹ́ ti àwọn ọmọ ìlú yòókù.
+1298|Ìwọ yóò gba owó láti inú ìpín yìí, nítorí náà o kò dìbò lé e.
+1299|Àwọn ọmọ ìlú orílẹ̀-èdè yìí nìkan ló ń kópa.
+1300|Àkáǹtì yìí kò kópa.
+1301|Ohùn rẹ ń ní ìwọ̀n láti ọjọ́ kẹrìnlá rẹ gẹ́gẹ́ bí ọmọ ìlú.
+1302|Ohùn rẹ ń ní ìwọ̀n nígbà tí o bá ní ipò: àṣẹ tí a parí, ìbò tàbí iṣẹ́ olùyẹ̀wò.
+1303|A ti tẹ àbá náà jáde. Àwọn ọmọ ìlú lè ṣètìlẹ́yìn fún un títí ọjọ́ àbá yóò fi parí.
+1304|A ti gba ìtìlẹ́yìn padà.
+1305|A ti fi àwọn iye pamọ́, a sì ti buwọ́lù wọ́n. Wọ́n ń lọ sí ìbò àwọn ọmọ ìlú nígbà tí ọ̀pọ̀ ìgbìmọ̀ bá ti buwọ́lù.
+1306|O ti buwọ́lù ìpín náà.
+1307|A ti kọ ìbò rẹ sílẹ̀. O lè yí i padà títí ìdìbò yóò fi parí.
+1308|A ti yan olùdámọ̀ràn.
+1309|A ti yọ ọ́ kúrò nínú ìgbìmọ̀.
+1310|Àwọn ọmọ ìlú. Ẹnikẹ́ni ń dábàá lílò kan, àwọn márùn-ún tí ó ní ìtìlẹ́yìn jù ń tẹ̀síwájú, gómìnà àti ìgbìmọ̀ rẹ̀ ń ṣètò àwọn iye, gbogbo ọmọ ìlú sì ń dìbò lórí ìpín.
+1311|Dábàá lílò kan (ìrànwọ́ fún iṣẹ́ ajé, iṣẹ́ gbogbo ènìyàn, ìdánilẹ́kọ̀ọ́ àti bẹ́ẹ̀ bẹ́ẹ̀ lọ), ṣètìlẹ́yìn fún àwọn àbá, dìbò lórí ìpín, kí o sì ṣàyẹ̀wò gbogbo ìsanwó.
+1312|Ète méje, láti ìrànwọ́ fún iṣẹ́ ajé dé àdúgbò àti àṣà. Gómìnà àti ìgbìmọ̀ kò lè gba owó, a sì ń wọn ìbò gẹ́gẹ́ bí ipò, nítorí náà àwọn àkáǹtì èké kò ní ìwọ̀n kankan.
+1313|Owó gbogbo ènìyàn orílẹ̀-èdè: ibi tí ó ti wá, bí àwọn ọmọ ìlú ṣe pinnu láti ná an, àti ibi tí ó lọ.
+1314|Ohun tí ó nílò rẹ lónìí, owó rẹ àti orílẹ̀-èdè rẹ.
+1315|Ẹ n lẹ́
+1316|Ó nílò rẹ:
+1317|títí di
+1318|Owó rẹ
+1319|Àwọn ohun tí ò ń pèsè
+1320|Àwọn àṣẹ tí ó ṣí
+1321|Kò sí ohun tí ó ń dúró dè ọ́. Pèsè nǹkan kan, tàbí wo ohun tí àwọn aládùúgbò rẹ ń tà.
+1322|Àwọn àṣẹ láti fi ránṣẹ́
+1323|Àwọn ìfiránṣẹ́ láti jẹ́rìí
+1324|Àwọn ẹjọ́ tí ń dúró de ìdájọ́ rẹ
+1325|Àwọn ìfiránṣẹ́ tí a kò kà
+1326|Dìbò lórí ìpín ilé ìṣúra
+1327|Ṣètìlẹ́yìn fún àbá ilé ìṣúra
+1328|Kò sí fọ́tò síbẹ̀. Àwọn ìpolówó tí ó ní fọ́tò ń tà dáadáa.
+1329|Olùtà kò tíì fi fọ́tò kún un.
+1330|Bí títà ṣe ń ṣiṣẹ́
+1331|O polówó
+1332|Ìpèsè rẹ yóò hàn nínú ọjà tí o yàn, ní orílẹ̀-èdè rẹ àti lórí ojú-ìwé iṣẹ́ ajé rẹ.
+1333|Olùrà ń san owó sínú àkáǹtì ìdánilójú
+1334|A ń pa owó náà mọ́ láìléwu títí iṣẹ́ tàbí ọjà yóò fi dé. Kò sí ẹni tí ó lè ná an láàrín àkókò náà.
+1335|O fi ránṣẹ́
+1336|Samisi àṣẹ náà pé a ti fi ránṣẹ́. Fún iṣẹ́ ńlá, pín iye owó sí ìpele; a ń san ìpele kọ̀ọ̀kan nígbà tí a bá parí rẹ̀.
+1337|A sanwó fún ọ
+1338|Nígbà tí olùrà bá jẹ́rìí, tàbí fúnra rẹ̀ lẹ́yìn ọjọ́ 7 láìsí ẹ̀dùn ọkàn.
+1339|Owó ìdá, gẹ́gẹ́ bí ọjà
+1340|Orílẹ̀-èdè rẹ tún ń gba owó orí kékeré lórí títà kọ̀ọ̀kan tí a parí, tí gómìnà tí a yàn ń ṣètò. Ó ń lọ sí ilé ìṣúra.
+1341|Ojú-ìwé ilé
+1342|Econarca wà nínú àtúnṣe fún ìgbà díẹ̀. O lè wo yíká; a ti dá àwọn ìyípadà dúró.
+1343|Ìlú
+1344|Gbàgede
+1345|Àwòrán àtijọ́
+1346|Ń fi ránṣẹ́.
+1347|Ìlú
+1348|Tẹ ilé kan láti wọlé.
+1349|Ní gbàgede ìlú
+1350|Àwọn ibi ní ìlú
+1351|Yan orílẹ̀-èdè rẹ
+1352|Wá orílẹ̀-èdè kan
+1353|Àwòrán ilẹ̀ ayé. Fà láti gbé, yípo tàbí fún pọ̀ láti sún mọ́ ojú, tẹ orílẹ̀-èdè kan.
+1354|Ń gbé àwòrán ilẹ̀ jáde
+1355|Sún mọ́ ojú
+1356|Sún kúrò
+1357|Gbogbo ayé
+1358|Gbogbo orílẹ̀-èdè gẹ́gẹ́ bí àtòjọ
+1359|Kí ni tuntun nínú iṣẹ́ rẹ tàbí ìlú rẹ?
+1360|Fọ́tò
+1361|Fi sí i gẹ́gẹ́ bí
+1362|láti fi sí i, fẹ́ràn àti sọ̀rọ̀.
+1363|àwọn àbá
+1364|Gbàgede náà dákẹ́ rọ́rọ́. Jẹ́ ẹni àkọ́kọ́ láti fi nǹkan sí i.
+1365|Àwọn ìfiránṣẹ́ àtijọ́
+1366|Káàkiri ìlú
+1367|Kéde rẹ̀ pẹ̀lú lórí gbàgede ìlú
+1368|Ọ̀rọ̀ díẹ̀ fún gbàgede (kò pọn dandan)
+1369|Gbọ̀ngàn ìlú
+1370|Yan gómìnà, wo ìgbìmọ̀ ní iṣẹ́ àti owó orí tí wọ́n ṣètò.
+1371|Owó orílẹ̀-èdè: ohun tí ó wọlé, àti ohun tí àwọn ọmọ ìlú pinnu láti ná an lé.
+1372|Ilé ẹjọ́
+1373|Àwọn ọmọ ìlú mẹ́ta tí a dìbò yàn ń yanjú àìgbọ́ra-ẹni-yé láàrín olùrà àti olùtà.
+1374|Ìdúró márùn-ún: iṣẹ́ orí ayélujára, iṣẹ́ ní ilé rẹ, ṣọ́ọ̀bù, ohun ọwọ́ kejì, oúnjẹ àdúgbò.
+1375|Gbọ̀ngàn ẹgbẹ́ oníṣẹ́
+1376|Gbogbo iṣẹ́ ajé àti amòye orílẹ̀-èdè, gẹ́gẹ́ bí iṣẹ́ àti ìlú.
+1377|Gbàgede ìlú
+1378|Ohun tí àwọn ọmọ ìlú àti àwọn iṣẹ́ ajé fi sí i lónìí. Sọ nǹkan kan, fẹ́ràn, sọ̀rọ̀.
+1379|Àwọn àṣẹ rẹ: fi ránṣẹ́, jẹ́rìí, tú ìpele sílẹ̀, ṣí àríyànjiyàn.
+1380|Báńkì
+1381|Àpò owó rẹ: ìyókù owó, gbogbo ìsanwó, owó àyẹ̀wò ọ̀fẹ́ nínú ìdánwò.
+1382|Àwọn ìkéde, iṣẹ́ àti ayẹyẹ, lẹ́gbẹ̀ẹ́ ìwé ìjọba àṣẹ.
+1383|Àwọn ilé ẹgbẹ́
+1384|Àwọn ẹgbẹ́ yí iṣẹ́, eré ìdárayá tàbí ibì kan ká.
+1385|Èbúté
+1386|Ìṣòwò pẹ̀lú àwọn orílẹ̀-èdè míì àti owó orí tí ọ̀kọ̀ọ̀kan ń gbà.
+1387|Ilé ìwòye
+1388|Àwọn nọ́ńbà gbogbo ọrọ̀ ajé, tí a ka láti inú ìwé ìṣirò.
+1389|Àkáǹtì yìí kò lè fi nǹkan sí i.
+1390|Ìjókòó òfo
+1391|Gómìnà ń yan olùdámọ̀ràn tó mẹ́rin láti inú àwọn ọmọ ìlú tí ipò wọn dára. Papọ̀ wọ́n ń ṣètò iye tí ìlò ìnáwó kọ̀ọ̀kan gbà; lẹ́yìn náà àwọn ọmọ ìlú dìbò.
+1392|Ìdìbò ìgbìmọ̀
+1393|Ìjókòó mẹ́rin. Ọmọ ìlú kọ̀ọ̀kan ní ìbò kan fún ìgbìmọ̀; àwọn mẹ́rin tí ó ní ìbò jù ni a yàn.
+1394|Díje fún ìgbìmọ̀
+1395|Ta ni ìwọ yóò sọ̀rọ̀ fún nínú ìgbìmọ̀?
+1396|O lè díje fún ipò kan nínú ìdìbò kọ̀ọ̀kan. Díje fún ìgbìmọ̀ ń yọ ọ́ kúrò nínú àtòjọ gómìnà.
+1397|Ọmọ ìgbìmọ̀
+1398|Àwọn ọmọ ìlú ń yan àwọn ọmọ ìgbìmọ̀ mẹ́rin, ìbò kan fún ẹnì kọ̀ọ̀kan, kí ìgbìmọ̀ lè sọ̀rọ̀ fún ju ọ̀pọ̀lọpọ̀ lọ. Pẹ̀lú gómìnà wọ́n ń ṣètò iye tí ìlò ìnáwó kọ̀ọ̀kan gbà; lẹ́yìn náà àwọn ọmọ ìlú dìbò.
+1399|Àwọn ọmọ ìlú ń yan gómìnà àti àwọn ọmọ ìgbìmọ̀ mẹ́rin lóṣooṣù. Papọ̀ wọ́n ń ṣètò àwọn iye ní ìgbésẹ̀ 3; kò sí ẹni nínú wọn tí ó lè gba owó láti ìyípo tàbí dìbò lé e.
+1400|Fi ipò sílẹ̀
+1401|A kò tíì yan ìgbìmọ̀. Ìdìbò tó kàn yóò kún àwọn ìjókòó.
+1402|O ń díje fún ìgbìmọ̀.
+1403|O ti fi ipò ìgbìmọ̀ sílẹ̀.
+1404|Àwọn ọmọ ìlú ló ń yan àwọn ọmọ ìgbìmọ̀. Ọmọ ìgbìmọ̀ nìkan ló lè fi ipò sílẹ̀.
+1405|Orílẹ̀-èdè míì
+1406|O ń fi nǹkan sí gbàgede orílẹ̀-èdè míì. O lè ṣe èyí ní ìgbà mẹ́ta lójúmọ́.
+1407|Jẹ́ onínúure kí o sì dúró lórí kókó. A ń dá àwọn ọ̀rọ̀ àìlọ́wọ̀, àwọn ìfiránṣẹ́ tí a tún ṣe àti ọ̀pọ̀lọpọ̀ ìjápọ̀ dúró fúnra rẹ̀.
+1408|a ti ṣàtúnṣe
+1409|Àwọn àṣàyàn
+1410|Àwọn ìhùwàsí
+1411|Pín
+1412|A ti daakọ ìjápọ̀.
+1413|O wà níbí
+1414|Fọ́tò tó ṣáájú
+1415|Fọ́tò tó kàn
+1416|Ojú ìwé kíkún
+1417|oṣù
+1418|Ìdánwò: iye owó jẹ́ USDC àyẹ̀wò. Kò sí owó gidi tí ó ń yí ọwọ́ níbí; tí ẹ bá pàdé ní ojúkojú, ẹ tún lè gbà láti sanwó ní owó àdúgbò.
+1419|ilé iṣẹ́:
+1420|àlàyé
+1421|Pín ní ọ̀kan nínú àwọn ẹgbẹ́ rẹ
+1422|Ẹgbẹ́
+1423|Ọ̀rọ̀ díẹ̀ (kò pọn dandan)
+1424|Pín nínú ẹgbẹ́
+1425|Síwájú sí i láti ọ̀dọ̀ olùtà yìí
+1426|Daakọ ìjápọ̀
+1427|Ibi tí a ti ṣe iṣẹ́ náà tàbí ibi tí a ti lè rí ohun náà. Àwọn olùrà ń wá nípasẹ̀ ìlú.
+1428|Kọ bí ó ti pọ̀ tó tí o nílò. Ìlà òfo ń bẹ̀rẹ̀ ìpínrọ̀ tuntun; ìlà tí ó bẹ̀rẹ̀ pẹ̀lú - di ohun inú àtòjọ.
+1429|Àwọn fọ́tò (títí dé 12)
+1430|A kò gba àwọn ọ̀rọ̀ kan. Ẹ̀dà tí ó dákẹ́ jẹ́ẹ́ wà nínú àpótí: ṣàyẹ̀wò rẹ̀ kí o sì tún fi sí i.
+1431|Ìjápọ̀ pọ̀ jù nínú ìfiránṣẹ́ kan. Fi mẹ́ta jù lọ.
+1432|Jọ̀wọ́ má ṣe kọ gbogbo rẹ̀ ní lẹ́tà ńlá.
+1433|Jọ̀wọ́ má ṣe tún àmì tàbí ọ̀rọ̀ kan náà kọ ní ọ̀pọ̀ ìgbà.
+1434|O ti fi ọ̀rọ̀ yìí sí i tẹ́lẹ̀. Yí i padà tàbí fi nǹkan tuntun sí i.
+1435|O lè fi nǹkan sí gbàgede orílẹ̀-èdè míì ní ìgbà mẹ́ta lójúmọ́.
+1436|Òǹkọ̀wé nìkan ló lè yí ìfiránṣẹ́ yìí padà.
+1437|O ti kọ àbá yìí síbí tẹ́lẹ̀.
+1438|Àbá pọ̀ jù ní àkókò kúkúrú. Dúró díẹ̀ kí o tún gbìyànjú.
+1439|Òǹkọ̀wé nìkan ló lè yí àbá yìí padà.
+1440|O ti fi ọ̀rọ̀ yìí sínú ẹgbẹ́ yìí tẹ́lẹ̀.
+1441|A ti pín ìpèsè yìí nínú ẹgbẹ́ yìí láàrín ọjọ́ méje tó kọjá.
+1442|Tẹ iye tí ó tọ́
+1443|Iye gbọdọ̀ wà láàrín 0.01 àti 1,000,000
+1444|Tẹ àdírẹ́sì ímeèlì tí ó tọ́
+1445|Tẹ orúkọ ìfihàn
+1446|Àṣẹ yìí kò sí nínú àríyànjiyàn.
+1447|Ibùdó USDC àyẹ̀wò ti ti fún ìgbà díẹ̀.
+1448|A ti gba USDC àyẹ̀wò fún àkáǹtì yìí tẹ́lẹ̀
+1449|A kò lè pa àkáǹtì alábòójútó rẹ́ láti ojú-ìwé ayélujára.
+1450|A kò rí ìpolówó náà
+1451|O kò lè ra ìpolówó tìrẹ
+1452|A kò lè samisi àṣẹ yìí pé a ti fi ránṣẹ́
+1453|A kò lè jẹ́rìí àṣẹ yìí
+1454|A kò lè dá owó àṣẹ yìí padà
+1455|Àṣẹ tí a kò tíì fi ránṣẹ́ nìkan ni a lè fagilé.
+1456|Sọ ohun tí ó burú ní gbólóhùn kan tàbí méjì.
+1457|A kò lè ṣí àríyànjiyàn lórí àṣẹ yìí.
+1458|Yan ọjà
+1459|Tẹ àkọlé
+1460|Tẹ ìlú, ìlú kékeré tàbí abúlé tí a ti ń pèsè èyí.
+1461|A kò gba àwọn ọ̀rọ̀ kan nínú àkọlé tàbí àpèjúwe. Jọ̀wọ́ tún wọn kọ.
+1462|Ìpèsè yìí kò sí mọ́.
+1463|Tẹ nọ́ńbà ọmọ ìlú ẹni tí o dábàá.
+1464|Ìgbésẹ̀ tí a kò mọ̀.
+1465|Yan fáìlì CV rẹ ná.
+1466|A kò rí nǹkan tí ó wúlò nínú CV yìí. Kún àwọn àyè pẹ̀lú ọwọ́, tàbí gbìyànjú PDF tí ó ní ọ̀rọ̀ gidi.
+1467|Ọ̀rọ̀ìpamọ́ kò tọ́. A kò yí nǹkan kan padà.
+1468|Kọ ìdí fún àtúnṣe yìí. A kò yí nǹkan kan padà.
+1469|Èyí kò dàbí kóòdù ìfẹ̀rílàdí Google.
+1470|Ilé àti àwọn àjà ilé
+1471|Ọkọ̀ àti àwọn ọkọ̀ míì
+1472|Àwọn àjà ilé, ilé, ilẹ̀ àti ọ́fíìsì, fún títà tàbí fún ìyálò, láti ọ̀dọ̀ àwọn onílé àti àwọn àjọ.
+1473|Ọkọ̀, alùpùpù, ọkọ̀ akẹ́rù kékeré àti ẹ̀yà, láti ọ̀dọ̀ àwọn onílé àti àwọn olùtajà.
+1474|Sọ́fítíwé àti àwọn àpù
+1475|Àwọn ìwé àṣẹ sọ́fítíwé
+1476|Àwọn àjà ilé
+1477|Àwọn ilé
+1478|Ilẹ̀
+1479|Àwọn ọ́fíìsì àti ṣọ́ọ̀bù
+1480|Àwọn yàrá
+1481|Àwọn ilé ìsinmi
+1482|Àwọn ọkọ̀
+1483|Àwọn alùpùpù
+1484|Àwọn ọkọ̀ akẹ́rù
+1485|Àwọn ẹ̀rọ oko
+1486|Àwọn ẹ̀yà àti ohun èlò
+1487|Àwọn ọkọ̀ ojú omi
+1488|Fún títà tàbí ìyálò
+1489|Ààyè (m²)
+1490|Àjà
+1491|Ọdún tí a kọ́ ọ
+1492|Ìgbóná
+1493|Ilé iṣẹ́ aṣelọ́pọ̀
+1494|Àwòṣe
+1495|Kìlómítà
+1496|Epo
+1497|Àpótí ẹ̀rọ
+1498|Fún títà
+1499|Fún ìyálò, lóṣooṣù
+1500|Epo pẹtiróòlù
+1501|Epo dísẹ́lì
+1502|Àdàlú
+1503|Iná mọ̀nàmọ́ná
+1504|LPG
+1505|Ọwọ́
+1506|Àdáṣiṣẹ́
+1507|Fẹ́ràn
+1508|Nífẹ̀ẹ́
+1509|Alárìíyá
+1510|Yà lẹ́nu
+1511|Ìbànújẹ́
+1512|Ó dára gan-an
+1513|Ibùdó ìyanjú ẹjọ́
+1514|Ibi tí ẹjọ́ náà dé
+1515|Òṣìṣẹ́
+1516|Ìgbésẹ̀ tó kàn ní:
+1517|Tí olùtà kò bá fèsì ní àkókò yẹn, owó náà yóò padà sọ́dọ̀ olùrà fúnra rẹ̀.
+1518|Tí ẹnikẹ́ni kò bá pè ẹjọ́ ní àkókò yẹn, ìpinnu náà yóò ní ipa.
+1519|Tí àwọn olùyẹ̀wò kò bá parí ní àkókò yẹn, àwọn òṣìṣẹ́ Econarca yóò pinnu.
+1520|Ṣí ẹjọ́
+1521|Kọ̀wé sí olùtà ná: ọ̀pọ̀ ìṣòro ń parí níbẹ̀. Ṣí ẹjọ́ nígbà tí ọ̀rọ̀ sísọ kò ràn. Owó náà dúró nínú àkáǹtì ìdánilójú títí a ó fi yanjú ẹjọ́.
+1522|Irú ìṣòro wo?
+1523|Ohun tí a gbà láti ṣe
+1524|Ìpèsè náà, iye owó, ọjọ́, ohun tí ó wà nínú rẹ̀.
+1525|Ohun tí a béèrè tàbí yí padà lẹ́yìn náà
+1526|Ohun tí ó burú
+1527|Ẹ̀rí: fọ́tò ọjà tàbí iṣẹ́ náà, àwòrán ojú ìbòjú ti àwọn ìfiránṣẹ́ (títí dé 8)
+1528|Ṣí ẹjọ́ náà
+1529|Ìpèsè náà, bí ó ṣe wà
+1530|Ìṣòro
+1531|Ìwé ẹjọ́
+1532|Àwọn òṣìṣẹ́ Econarca
+1533|Ẹ̀rí
+1534|Kò sí nǹkan lórí ìwé síbẹ̀.
+1535|Èsì rẹ
+1536|Iye tí a ó dá padà (fún ìdápadà apá kan nìkan)
+1537|Ṣàlàyé
+1538|Ẹ̀rí (títí dé fọ́tò 8)
+1539|Fi èsì mi ránṣẹ́
+1540|Ìpèsè olùtà
+1541|Dá apá kan owó padà
+1542|Ṣe àtúnṣe ìṣòro náà ní ọjọ́ kan
+1543|Béèrè fún ìpinnu
+1544|Ó ṣeé ṣe lẹ́yìn tí olùtà bá fèsì, tàbí lẹ́yìn ọjọ́ mẹ́ta.
+1545|Pe ìpinnu náà ní ẹjọ́ kejì
+1546|Pẹ̀lú òtítọ́ tuntun nìkan. Àwọn òṣìṣẹ́ Econarca yóò yẹ gbogbo ẹjọ́ náà wò.
+1547|Pe ẹjọ́ kejì
+1548|Fi ẹ̀rí kún un
+1549|Fi kún ìwé ẹjọ́
+1550|Pinnu gẹ́gẹ́ bí ẹ̀rí àti ohun tí a gbà láti ṣe. A fi orúkọ olùrà àti olùtà pamọ́ fún ọ.
+1551|Bí a ṣe ń pinnu ẹjọ́, àti àwọn òfin tí ń dáàbò bò ọ́
+1552|Àwọn ẹjọ́ tí a ti parí
+1553|A yanjú láàrín ẹ̀gbẹ́ méjèèjì
+1554|Àwọn olùyẹ̀wò tí ó kún ojú òṣùwọ̀n
+1555|Bí a ṣe ń yanjú ìṣòro
+1556|Sọ̀rọ̀ ná
+1557|Kọ̀wé sí ẹ̀gbẹ́ kejì láti inú àṣẹ náà. Ọ̀pọ̀ ìṣòro ń parí níbẹ̀.
+1558|Ṣí ẹjọ́ pẹ̀lú ẹ̀rí
+1559|Sọ ohun tí a gbà láti ṣe, ohun tí a béèrè lẹ́yìn náà àti ohun tí ó burú; fi fọ́tò kún un. Owó náà dúró nínú àkáǹtì ìdánilójú.
+1560|Olùtà ní ọjọ́ mẹ́ta
+1561|Ìdápadà owó, ìdápadà apá kan, àtúnṣe ní ọjọ́ kan, tàbí ẹ̀gbẹ́ rẹ̀ pẹ̀lú ẹ̀rí. Àìfèsì túmọ̀ sí ìdápadà owó fúnra rẹ̀.
+1562|Àwọn olùyẹ̀wò tí ó kún ojú òṣùwọ̀n ló ń pinnu
+1563|Tí ẹ kò bá ṣì fohùn ṣọ̀kan, àwọn olùyẹ̀wò mẹ́ta tí wọ́n ní àkọsílẹ̀ gígùn tí ó mọ́ ló ń pinnu: dá owó padà, san fún olùtà, tàbí pín in. Kì í ṣe nípa ìdìbò yíyàn.
+1564|Pe àwọn òṣìṣẹ́ ní ẹjọ́ kejì
+1565|Láàrín ọjọ́ méjì, pẹ̀lú òtítọ́ tuntun. Àwọn àṣẹ oníye ńlá máa ń lọ sọ́dọ̀ àwọn òṣìṣẹ́ Econarca.
+1566|Àwọn ẹjọ́ rẹ
+1567|Di olùyẹ̀wò
+1568|Àwọn olùyẹ̀wò jẹ́ ọmọ ìlú tí wọ́n ní àkọsílẹ̀ gígùn tí ó mọ́. A yàn wọ́n fún ẹjọ́ kọ̀ọ̀kan gẹ́gẹ́ bí ìrírí wọn nínú ọjà kan náà àti bí ẹjọ́ tí wọ́n ti ní láìpẹ́ ṣe kéré tó, láéláé kì í ṣe nípa ìdìbò yíyàn, kì í sì í ṣe ẹni tí ó ti ṣòwò pẹ̀lú èyíkéyìí ẹ̀gbẹ́.
+1569|Ọmọ ìlú fún ọjọ́ 90 o kéré tán
+1570|Àwọn àṣẹ tí a parí 10 o kéré tán
+1571|Kò sí ẹjọ́ tí a sọnù ní ọdún tó kọjá
+1572|O wà nínú àtòjọ àwọn olùyẹ̀wò.
+1573|Fi àtòjọ náà sílẹ̀
+1574|Ìtọ́sọ́nà olùyẹ̀wò
+1575|Pinnu lórí ohun tí a gbà láti ṣe àti ẹ̀rí tí ó wà nínú ìwé ẹjọ́ nìkan.
+1576|Àìsí ẹ̀rí ìfiránṣẹ́ ń ṣe ìpalára fún olùtà; àìsí ẹ̀rí àbùkù ń ṣe ìpalára fún olùrà.
+1577|Yan pípín nígbà tí ẹ̀gbẹ́ méjèèjì bá tọ́ lápá kan.
+1578|Má ṣe kàn sí àwọn ẹ̀gbẹ́ láéláé. Ròyìn èyíkéyìí ìforígbárí ànfàní kí o má sì dìbò.
+1579|Mo ti ka ìtọ́sọ́nà náà, èmi yóò sì tẹ̀lé e.
+1580|Darapọ̀ mọ́ àwọn olùyẹ̀wò
+1581|O kò tíì lè yẹ ẹjọ́ wò: wo ohun tí ó ṣì kù.
+1582|Econarca ń so àwọn olùrà àti olùtà pọ̀. Àdéhùn àṣẹ kọ̀ọ̀kan wà láàrín olùrà àti olùtà; Econarca kì í ṣe ẹ̀gbẹ́ nínú rẹ̀, kò sì ní ẹrù iṣẹ́ lórí ọjà tàbí iṣẹ́ náà. Ohun tí Econarca ń ṣe ni pípa owó mọ́ nínú àkáǹtì ìdánilójú àti ṣíṣe ìlànà tí ó tọ́, tí a kọ sílẹ̀, láti pinnu ẹni tí yóò gbà á.
+1583|Àwọn ìgbésẹ̀ àti ọjọ́ ìparí wọn
+1584|Olùrà ṣí ẹjọ́ pẹ̀lú ẹ̀rí. A pa ìpèsè náà mọ́ lórí ìwé bí ó ṣe wà nígbà tí a san àṣẹ náà.
+1585|Olùtà ní ọjọ́ 3 láti fèsì. Láìsí èsì, a dá owó padà fún olùrà fúnra rẹ̀.
+1586|Tí kò bá sí ìfohùnṣọ̀kan, àwọn olùyẹ̀wò mẹ́ta tí ó kún ojú òṣùwọ̀n ló ń pinnu láàrín ọjọ́ 3: dá owó padà, san fún olùtà, tàbí pín in.
+1587|Ìpinnu náà ní ipa lẹ́yìn ọjọ́ 2 àfi tí ẹ̀gbẹ́ kan bá pe ẹjọ́ kejì pẹ̀lú òtítọ́ tuntun; nígbà náà àwọn òṣìṣẹ́ Econarca ló ń pinnu.
+1588|Àwọn àṣẹ 500 USDC tàbí jù bẹ́ẹ̀ lọ, àti àwọn ẹjọ́ tí kò ní olùyẹ̀wò tó kún ojú òṣùwọ̀n tó, ni àwọn òṣìṣẹ́ Econarca ń pinnu.
+1589|Ẹni tí ó lè yẹ̀wò
+1590|Ọmọ ìlú fún ọjọ́ 90 o kéré tán, tí ó ní àṣẹ tí a parí 10 o kéré tán àti tí kò sọ ẹjọ́ nù ní ọdún tó kọjá, tí ó ka ìtọ́sọ́nà olùyẹ̀wò. Láéláé kì í ṣe ẹni tí ó ti ṣòwò pẹ̀lú èyíkéyìí ẹ̀gbẹ́ tàbí tí ó forúkọsílẹ̀ láti nẹ́tíwọ́ọ̀kì kan náà. Àwọn olùyẹ̀wò ń rí ẹjọ́ náà láìsí orúkọ àwọn ẹ̀gbẹ́.
+1591|Àwọn òfin tí ó kan ọ̀rọ̀ yìí
+1592|Òfin Ẹ̀tọ́ Oníbàárà EU 2011/83/EU: nígbà tí o bá rà láti ọ̀dọ̀ iṣẹ́ ajé lọ́nà jíjìn, o sábà ní ọjọ́ 14 láti yọ ara kúrò.
+1593|Òfin Títà Ọjà EU (EU) 2019/771: ọjà tí a rà láti ọ̀dọ̀ iṣẹ́ ajé gbọ́dọ̀ bá àdéhùn mu, pẹ̀lú ìdánilójú òfin ọdún méjì o kéré tán.
+1594|Òfin Àwọn Iṣẹ́ Ayélujára EU (EU) 2022/2065: àwọn ọjà gbọ́dọ̀ dá àwọn olùtà iṣẹ́ ajé mọ̀ (Àkọ́lé 30) kí wọ́n sì pèsè ètò ẹ̀dùn ọkàn (Àkọ́lé 20) àti ìgbàláàyè sí ìyanjú àríyànjiyàn lẹ́yìn ilé ẹjọ́ tí a fọwọ́ sí fún àwọn ìpinnu pẹpẹ (Àkọ́lé 21).
+1595|Àwọn títà láàrín ènìyàn àdáni méjì kì í sábà wà lábẹ́ òfin oníbàárà; àdéhùn láàrín wọn àti ẹ̀rí ni ó ń pinnu.
+1596|Òfin oníbàárà orílẹ̀-èdè kan náà kan ọ̀rọ̀ yìí: ní Romania, àjọ oníbàárà ANPC àti Òfin Aráàlú; ní orílẹ̀-èdè kọ̀ọ̀kan, àjọ oníbàárà àti àwọn ilé ẹjọ́ tirẹ̀.
+1597|Pẹpẹ ìyanjú àríyànjiyàn orí ayélujára ti EU ti ti ní 20 Oṣù Keje 2025. Fún àríyànjiyàn oníbàárà pẹ̀lú olùtà iṣẹ́ ajé, o ṣì lè lo àjọ ìyanjú àríyànjiyàn mìíràn tí a fọwọ́ sí ní orílẹ̀-èdè rẹ, tàbí Ibùdó Oníbàárà Yúróòpù fún olùtà ní orílẹ̀-èdè EU míì.
+1598|Ìpinnu lórí Econarca kò gba ẹ̀tọ́ rẹ láti lọ sí ilé ẹjọ́ tàbí sọ́dọ̀ àjọ oníbàárà.
+1599|Ní àkókò ìdánwò, USDC àyẹ̀wò ni gbogbo owó. Agbẹjọ́rò yóò yẹ àwọn ìlànà wọ̀nyí wò kí a tó mú owó gidi ṣiṣẹ́.
+1600|Ṣí ìwé ẹjọ́
+1601|Kọ̀wé sí olùtà
+1602|Nǹkan kò tọ́: ṣí ẹjọ́
+1603|Kí ni Econarca?
+1604|Econarca jẹ́ ọjà àti orílẹ̀-èdè àwọn ọmọ ìlú: àwọn ènìyàn ní {country} ń pèsè iṣẹ́, iṣẹ́ ní àdírẹ́sì, ọjà, ilé àti ọkọ̀, wọ́n sì ń ṣàkóso ilé ìṣúra, gbọ̀ngàn ìlú àti ibùdó ìyanjú ẹjọ́ tiwọn.
+1605|Báwo ni mo ṣe lè rí iṣẹ́ tàbí oníbàárà ní {country}?
+1606|Di ọmọ ìlú, yan iṣẹ́ àti ìlú rẹ, kí o sì polówó ohun tí ò ń pèsè. Àwọn olùrà ń wá nípasẹ̀ ọjà, iṣẹ́ àti ìlú; ojú-ìwé iṣẹ́ ajé rẹ àti CV rẹ ń ràn wọ́n lọ́wọ́ láti yàn ọ́.
+1607|Báwo ni a ṣe ń dáàbò bo owó mi?
+1608|Olùrà ń san owó sínú àkáǹtì ìdánilójú. Owó náà ń dé ọ̀dọ̀ olùtà nígbà tí olùrà bá jẹ́rìí, lẹ́yìn àkókò ìtúsílẹ̀, tàbí lẹ́yìn ìpinnu ibùdó ìyanjú ẹjọ́.
+1609|Èló ni ó ń gbà?
+1610|Fífi ìpolówó sí i jẹ́ ọ̀fẹ́. A ń gba owó ìdá kékeré láti inú àwọn títà tí a parí nìkan, owó orí orílẹ̀-èdè, tí gómìnà tí a yàn ṣètò, sì ń lọ sí ilé ìṣúra rẹ̀. Gbogbo ìwọ̀n wà ní gbangba lórí ojú-ìwé ìfojúhàn.
+1611|Ṣé owó gidi ni?
+1612|Rárá, síbẹ̀: ìdánwò ń lo USDC àyẹ̀wò. A ó tan USDC gidi nígbà tí Econarca bá ní àwọn ará ìlú tó pọ̀ tó láti jẹ́ kí ó nítumọ̀. Tí ẹ bá pàdé ní ojúkojú, ẹ tún lè gbà láti sanwó ní owó àdúgbò ní òde ẹ̀rọ náà.
+1613|Ta ni ń darí {country} lórí Econarca?
+1614|Àwọn ọmọ ìlú rẹ̀: lóṣooṣù wọ́n ń yan gómìnà àti àwọn ọmọ ìgbìmọ̀ mẹ́rin, wọ́n sì ń dìbò lórí bí a ṣe ń ná ilé ìṣúra.
+1615|Àwọn ìbéèrè nípa Econarca ní {country}
+1616|USDC gidi: kò tíì sí
+1617|Lónìí gbogbo ìyókù owó lórí Econarca jẹ́ USDC àyẹ̀wò: kò ní iye, a kò sì lè yọ ọ́ jáde. O ṣì lè polówó, rà, tà àti lo gbogbo iṣẹ́ pẹ̀lú rẹ̀. Tí o bá pàdé olùrà tàbí olùtà ní ojúkojú, ẹ lè gbà láti sanwó ní owó àdúgbò ní òde ẹ̀rọ náà; Econarca kì í mójú tó owó yẹn.
+1618|A ó tan USDC gidi nígbà tí Econarca bá ní àwọn ará ìlú tó pọ̀ tó láti jẹ́ kí ó nítumọ̀. Nígbà náà o óò lè gba ìsanwó sínú àwọn àpò owó tìrẹ. O lè fi àwọn àdírẹ́sì USDC rẹ pamọ́ níbí báyìí, ọ̀pọ̀ bí o bá fẹ́, kí o sì yọ wọ́n kúrò nígbàkigbà. Econarca kì í béèrè àwọn kọ́kọ́rọ́ àdáni tàbí ọ̀rọ̀ ìgbàpadà rẹ láéláé.
+1619|Fi àdírẹ́sì USDC kún un
+1620|Nẹ́tíwọ́ọ̀kì
+1621|Àdírẹ́sì
+1622|Orúkọ (kò pọn dandan)
+1623|Fún àpẹẹrẹ: àpò owó fóònù mi
+1624|Fi àdírẹ́sì pamọ́
+1625|Dátà òfin
+1626|Àwọn ilé iṣẹ́ àti àwọn oníṣòwò aládàáni tí a forúkọ sílẹ̀ lè fi dátà àṣẹ wọn hàn. A ń ṣàyẹ̀wò rẹ̀ lẹ́sẹ̀kẹsẹ̀ pẹ̀lú ìforúkọsílẹ̀ gbangba: ANAF ní Romania, VIES fún àwọn nọ́ńbà VAT ti EU.
+1627|Ẹni tí ó jẹ́rìí:
+1628|ní
+1629|Orúkọ òfin
+1630|Nọ́ńbà ilé iṣẹ́ (CUI, nọ́ńbà ìforúkọsílẹ̀)
+1631|Nọ́ńbà VAT
+1632|Fi pamọ́ kí o sì ṣàyẹ̀wò
+1633|Ilé iṣẹ́ tí a ti ṣàyẹ̀wò
+1634|Nọ́ńbà ilé iṣẹ́
+1635|VAT
+1636|a kò tíì ṣàyẹ̀wò
+1637|Ó ṣí ẹjọ́
+1638|Ó fi ẹ̀rí kún un
+1639|Ó dá owó padà
+1640|Ó pèsè ìdápadà apá kan
+1641|Ó pèsè láti ṣe àtúnṣe rẹ̀
+1642|Ó fèsì, ó sì ta kò
+1643|Ó gba ìpèsè náà
+1644|Ó kọ ìpèsè náà
+1645|Ó béèrè fún ìpinnu
+1646|A ti yan àwọn olùyẹ̀wò
+1647|A fi ránṣẹ́ sí àwọn òṣìṣẹ́ Econarca
+1648|Àwọn olùyẹ̀wò ti pinnu
+1649|Ó pe ẹjọ́ kejì
+1650|Àwọn òṣìṣẹ́ ti pinnu
+1651|Ìpinnu fúnra rẹ̀
+1652|A ti ti ẹjọ́
+1653|A ti ṣí ẹjọ́
+1654|Olùrà àti olùtà ń sọ̀rọ̀
+1655|Àwọn olùyẹ̀wò ń pinnu
+1656|Àkókò láti pe ẹjọ́ kejì
+1657|A ti ti
+1658|Dá gbogbo owó padà
+1659|Mi ò gbà: èyí ni ẹ̀gbẹ́ mi
+1660|Àwọn òṣìṣẹ́ Econarca ń pinnu
+1661|A ti ti ẹjọ́ yìí tẹ́lẹ̀.
+1662|Olùrà àti olùtà nìkan ló lè fi kún ìwé ẹjọ́.
+1663|Olùtà nìkan ló lè fèsì sí ẹjọ́ yìí.
+1664|Ẹjọ́ náà ti wà lọ́dọ̀ àwọn olùyẹ̀wò.
+1665|Pèsè apá kan iye owó: ju òfo lọ àti kéré ju gbogbo rẹ̀ lọ.
+1666|Sọ ohun tí o óò tún ṣe àti ní ọjọ́ wo.
+1667|Ṣàlàyé ẹ̀gbẹ́ rẹ ní gbólóhùn kan tàbí méjì.
+1668|Olùrà nìkan ló lè fèsì sí ìpèsè olùtà.
+1669|Kò sí ìpèsè tí ń dúró de èsì.
+1670|Ka ìtọ́sọ́nà olùyẹ̀wò kí o sì tẹ àpótí náà ná.
+1671|Olùrà àti olùtà nìkan ló lè béèrè fún ìpinnu.
+1672|Olùtà ní ọjọ́ mẹ́ta láti fèsì kí a tó lè béèrè fún ìpinnu.
+1673|Yan ọ̀kan nínú àwọn ìpinnu.
+1674|Fún ìdí rẹ ní gbólóhùn kan tàbí méjì.
+1675|Ẹjọ́ yìí kò dúró de àwọn olùyẹ̀wò.
+1676|Ìwọ kì í ṣe olùyẹ̀wò ẹjọ́ yìí, tàbí o ti dìbò tẹ́lẹ̀.
+1677|Olùrà àti olùtà nìkan ló lè pe ẹjọ́ kejì.
+1678|Kò sí ìpinnu láti pè ní ẹjọ́ kejì.
+1679|Ẹjọ́ kejì nílò òtítọ́ tuntun: ṣàlàyé wọn ní gbólóhùn díẹ̀.
+1680|Kò sí ilé iṣẹ́ tí ó ní CUI yìí nínú ìforúkọsílẹ̀ ANAF.
+1681|Olùsan owó orí tí kò ṣiṣẹ́ nínú ìforúkọsílẹ̀ ANAF.
+1682|Ìforúkọsílẹ̀ VAT orílẹ̀-èdè yìí kò dáhùn báyìí. Tún gbìyànjú lẹ́yìn.
+1683|A kò lè dé ìforúkọsílẹ̀ náà. Tún gbìyànjú lẹ́yìn.
+1684|A kò tíì so ìforúkọsílẹ̀ gbangba ọ̀fẹ́ kankan fún orílẹ̀-èdè yìí. A fi àwọn nọ́ńbà hàn bí o ṣe tẹ̀ wọ́n.
+1685|Ṣètò ojú-ìwé iṣẹ́ ajé rẹ ná.
+1686|Tẹ nọ́ńbà ilé iṣẹ́ tàbí nọ́ńbà VAT.
+1687|Yan nẹ́tíwọ́ọ̀kì àdírẹ́sì náà.
+1688|Èyí kò dàbí àdírẹ́sì lórí nẹ́tíwọ́ọ̀kì yẹn. Tún daakọ rẹ̀ láti inú àpù àpò owó rẹ.
+1689|Àdírẹ́sì mẹ́wàá ló pọ̀ jù. Yọ ọ̀kan kúrò ná.
+1690|Àdírẹ́sì yìí ti wà nínú àtòjọ rẹ tẹ́lẹ̀.
+1691|Àdírẹ́sì yìí kò sí nínú àtòjọ rẹ.
+1692|A ti fi sí gbàgede ìlú.
+1693|A ti pín in nínú ẹgbẹ́.
+1694|A kò fi ránṣẹ́
+1695|Kò rí bí a ṣe ṣàpèjúwe rẹ̀
+1696|Iṣẹ́ kò parí
+1697|Dídára kò tó
+1698|Nǹkan mìíràn
+1699|Pín owó náà sí ìdajì
+1700|Ohun tí olùtà pèsè, bí ó ṣe wà nígbà tí a ṣí ẹjọ́ (ìpolówó lè yí padà lẹ́yìn náà).
+1701|Àwọn ọjà méje: iṣẹ́ orí ayélujára, iṣẹ́ ní àdírẹ́sì rẹ, ṣọ́ọ̀bù, ohun ọwọ́ kejì, oúnjẹ àdúgbò, ilé àti ọkọ̀.
+1702|Olùyẹ̀wò
+1703|A kọ́kọ́ ń yanjú àríyànjiyàn láàrín olùrà àti olùtà nípa sísọ̀rọ̀, lẹ́yìn náà àwọn olùyẹ̀wò mẹ́ta tí ó kún ojú òṣùwọ̀n tí wọ́n ní àkọsílẹ̀ gígùn tí ó mọ́. Kì í ṣe nípa ìdìbò yíyàn.
+1704|Tí nǹkan bá burú, ṣí ẹjọ́. Olùtà lè dá owó rẹ padà, tàbí àwọn olùyẹ̀wò mẹ́ta tí ó kún ojú òṣùwọ̀n ló ń pinnu.
+1705|Àwọn olùyẹ̀wò mẹ́ta tí ó kún ojú òṣùwọ̀n tí wọ́n ní àkọsílẹ̀ gígùn tí ó mọ́ fún ẹjọ́ kọ̀ọ̀kan. Kì í ṣe nípa ìdìbò yíyàn, kì í ṣe olùdarí, kì í ṣe gómìnà.
+1706|Owó tí a ń jà lé lórí dúró nínú àkáǹtì ìdánilójú títí a ó fi pinnu ẹjọ́. A kò tíì san owó fún àwọn olùyẹ̀wò.
+1707|Àwọn olùyẹ̀wò tí ó kún ojú òṣùwọ̀n ń yanjú àríyànjiyàn láàrín olùrà àti olùtà, lórí ẹ̀rí.
+1708|Ṣé o gbàgbé ọ̀rọ̀ìpamọ́ rẹ?
+1709|Ṣàyẹ̀wò ímeèlì rẹ.
+1710|Tí àkọọ́lẹ̀ bá wà tó ń lo àdírẹ́sì yìí, a ti fi ọ̀nà àsopọ̀ ránṣẹ́ láti yan ọ̀rọ̀ìpamọ́ tuntun. Ó ń ṣiṣẹ́ fún wákàtí kan.
+1711|Tí kò bá dé láàrín ìṣẹ́jú díẹ̀, ṣàyẹ̀wò fóldà spam rẹ.
+1712|Tẹ ímeèlì àkọọ́lẹ̀ rẹ sí. A ó fi ọ̀nà àsopọ̀ ránṣẹ́ sí ọ láti yan ọ̀rọ̀ìpamọ́ tuntun.
+1713|Fi ọ̀nà àsopọ̀ ránṣẹ́
+1714|Yan ọ̀rọ̀ìpamọ́ tuntun
+1715|Ọ̀nà àsopọ̀ yìí ti parí tàbí a ti lò ó tẹ́lẹ̀. Béèrè fún tuntun.
+1716|Fi ọ̀nà àsopọ̀ tuntun ránṣẹ́
+1717|A ó yọ àwọn ẹ̀rọ mìíràn tí ó wọlé sínú àkọọ́lẹ̀ yìí jáde.
+1718|Fi ọ̀rọ̀ìpamọ́ tuntun pamọ́
+1719|Kóòdù authenticator
+1720|Kóòdù oní-nọ́ńbà 6 láti inú àpù authenticator rẹ
+1721|Kóòdù àìtọ́ márùn-ún yóò tì ìgbésẹ̀ yìí fún ìṣẹ́jú 15. Ṣé o pàdánù fóònù rẹ? Kọ ìwé sí support@econarca.com.
+1722|Kàn sí wa àti ìròyìn àṣìṣe
+1723|O ṣé. A ti gba ìfiránṣẹ́ rẹ.
+1724|Nọ́ńbà
+1725|À ń ka gbogbo ìròyìn. Tí a bá nílò àlàyé sí i, a ó dá ímeèlì rẹ lóhùn; ṣàyẹ̀wò fóldà spam pẹ̀lú.
+1726|Ṣé o rí nǹkan tí kò ṣiṣẹ́, tàbí tó dà bí èyí tí kò tọ́? Sọ ohun tí o ṣe àti ohun tó ṣẹlẹ̀ fún wa. Àwòrán ojú ìbòjú ń ranni lọ́wọ́ gan-an.
+1727|Kí ni ó jẹ mọ́?
+1728|Nǹkan kan kò ṣiṣẹ́ (àṣìṣe)
+1729|Ìbéèrè
+1730|Èrò
+1731|Ímeèlì rẹ
+1732|Ojú ìwé tí ó ti ṣẹlẹ̀ (àṣàyàn)
+1733|Kí ló ṣẹlẹ̀?
+1734|Àwòrán ojú ìbòjú tàbí fọ́tò (títí dé 4)
+1735|Ẹgbẹ́ wa nìkan ló lè rí wọn. Fi ọ̀rọ̀ìpamọ́ àti àlàyé àdáni pamọ́ kí o tó fi ránṣẹ́.
+1736|ti jẹ́rìí sí
+1737|Jẹ́rìí sí ímeèlì rẹ: a ti fi ọ̀nà àsopọ̀ ránṣẹ́ sí
+1738|Tí kò bá dé, ṣàyẹ̀wò fóldà spam.
+1739|Tún fi ránṣẹ́
+1740|Kóòdù authenticator (àṣàyàn)
+1741|Ó wà ní títàn
+1742|Ìwọlé yóò béèrè kóòdù oní-nọ́ńbà 6 láti inú àpù authenticator rẹ lẹ́yìn ọ̀rọ̀ìpamọ́.
+1743|Pa authenticator
+1744|Kóòdù oní-nọ́ńbà 6 lọ́wọ́lọ́wọ́
+1745|Pa á
+1746|Ìgbésẹ̀ kejì ń dáàbò bo àkọọ́lẹ̀ rẹ bí ẹnìkan bá mọ ọ̀rọ̀ìpamọ́ rẹ pàápàá. Fi kọ́kọ́rọ́ yìí kún àpù authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), lẹ́yìn náà jẹ́rìí sí i pẹ̀lú kóòdù.
+1747|Kọ́kọ́rọ́
+1748|Ṣí i nínú àpù authenticator lórí fóònù yìí
+1749|Kóòdù oní-nọ́ńbà 6 tí àpù náà fi hàn
+1750|Fi ẹ̀dà kọ́kọ́rọ́ náà pamọ́ sí ibi ààbò. Tí o bá pàdánù fóònù rẹ, kọ ìwé sí support@econarca.com, a ó sì tún un ṣe lẹ́yìn tí a bá ti rí i dájú pé ìwọ ni.
+1751|Tàn án
+1752|Ròyìn àṣìṣe
+1753|A ti fi ímeèlì mẹ́ta ránṣẹ́ ní wákàtí yìí. Dúró díẹ̀, kí o sì ṣàyẹ̀wò fóldà spam.
+1754|Jẹ́rìí sí ímeèlì rẹ ná. A ti fi ọ̀nà àsopọ̀ ránṣẹ́ sí ọ; tí kò bá dé, ṣàyẹ̀wò fóldà spam tàbí tún fi ránṣẹ́ láti inú àkọsílẹ̀ rẹ.
+1755|Ìgbìyànjú pọ̀ jù. Dúró fún wákàtí kan kí o tún gbìyànjú.
+1756|Authenticator ti wà ní títàn tẹ́lẹ̀.
+1757|Authenticator ti wà ní pípa tẹ́lẹ̀.
+1758|Ṣàlàyé ohun tó ṣẹlẹ̀ ní ọ̀rọ̀ díẹ̀.
+1759|O ti fi ìròyìn púpọ̀ ránṣẹ́ lónìí. O ṣé; a ó ka wọ́n kí àwọn mìíràn tó dé.
+1760|Tún wọlé: ìgbésẹ̀ kóòdù ti parí lẹ́yìn ìṣẹ́jú 10.
+1761|A ti jẹ́rìí sí ímeèlì rẹ. O ṣé.
+1762|A ti tún fi ímeèlì náà ránṣẹ́. Tí kò bá dé láàrín ìṣẹ́jú díẹ̀, ṣàyẹ̀wò fóldà spam.
+1763|A ti fi ọ̀rọ̀ìpamọ́ tuntun rẹ pamọ́. Wọlé pẹ̀lú rẹ̀.
+1764|Authenticator ti wà ní títàn. Láti ìsinsìnyí lọ ìwọlé yóò béèrè kóòdù.
+1765|Authenticator ti wà ní pípa.
+1766|Kọ ìwé sí Econarca, tàbí ròyìn àṣìṣe pẹ̀lú àwòrán ojú ìbòjú.
+1767|A ti fi ímeèlì ránṣẹ́ sí ọ láti jẹ́rìí sí àdírẹ́sì rẹ. Tí kò bá dé láàrín ìṣẹ́jú díẹ̀, ṣàyẹ̀wò fóldà spam.
+1768|Jẹ́rìí sí ímeèlì rẹ fún Econarca
+1769|Tún ọ̀rọ̀ìpamọ́ Econarca rẹ ṣe
+1770|Kọ ìwé sí wa, tàbí ròyìn àṣìṣe pẹ̀lú àwòrán ojú ìbòjú kí a lè tún un ṣe.
+1771|Báwo {name},
+1772|Jẹ́rìí sí àdírẹ́sì ímeèlì Econarca rẹ nípa ṣíṣí ọ̀nà àsopọ̀ yìí:
+1773|Ọ̀nà àsopọ̀ náà ń ṣiṣẹ́ fún wákàtí 48. Tí o kò bá ṣí àkọọ́lẹ̀, ṣàìkàsí ímeèlì yìí.
+1774|Ẹnìkan béèrè láti tún ọ̀rọ̀ìpamọ́ àkọọ́lẹ̀ Econarca rẹ ṣe. Láti yan ọ̀rọ̀ìpamọ́ tuntun, ṣí ọ̀nà àsopọ̀ yìí:
+1775|Ọ̀nà àsopọ̀ náà ń ṣiṣẹ́ fún wákàtí kan, a sì lè lò ó lẹ́ẹ̀kan péré. Tí kì í ṣe ìwọ, ṣàìkàsí ímeèlì yìí; ọ̀rọ̀ìpamọ́ rẹ kò ní yípadà.
+1776|{country} lórí Econarca: àwọn iṣẹ́, iṣẹ́ ní ibi, àwọn ṣọ́ọ̀bù, ohun ọwọ́ kejì àti oúnjẹ àdúgbò tí àwọn ọmọ ìlú ń pèsè.
+1777|{country} lórí Econarca: ìlú tí o ń kọ́ nípa iṣẹ́ ṣíṣe.
+1778|{country}: ohun tí àwọn ọmọ ìlú àti àwọn iṣẹ́ ajé ń fi sórí Econarca.
+1779|{country}: àwọn iṣẹ́, iṣẹ́ àti ọjà tí a ń pèsè lórí Econarca.
+1780|{city}, {country}: àwọn ọmọ ìlú, iṣẹ́ ajé àti àtòjọ ìpolówó lórí Econarca.
+1781|{country}: owó gbogbo ènìyàn lórí Econarca, ibi tó ti wá, bí àwọn ọmọ ìlú ṣe ń pinnu bí wọ́n ṣe máa ná an àti ibi tó lọ.
+1782|Bí Econarca ṣe ń yanjú ìṣòro láàrín olùrà àti olùtà, àti àwọn òfin tó ń dáàbò bo àwọn méjèèjì.
+1784|ọjà orí ayélujára, àwọn iṣẹ́, iṣẹ́ àdáni, iṣẹ́ àdúgbò, rà àti tà, ohun ọwọ́ kejì, oúnjẹ àdúgbò, àwọn ṣọ́ọ̀bù, eré ọrọ̀ ajé, àwọn ọmọ ìlú, ìdìbò
+1785|{country}: àwọn iṣẹ́, iṣẹ́ àti ọjà
+1786|Ojú-ìwé iṣẹ́ ajé rẹ ti ṣetán. Fi ohun tí o ń pèsè kún un: ìpolówó kọ̀ọ̀kan yóò hàn níbí, a sì lè rí i lórí Google.
+1787|Ojú-ìwé iṣẹ́ ajé rẹ ti di ilé iṣẹ́ báyìí. Pe àwọn ènìyàn tí ẹ jọ ń ṣiṣẹ́.
+1788|Ilé iṣẹ́ ti wà ní títì. Ojú-ìwé iṣẹ́ ajé rẹ wà bẹ́ẹ̀.
+1789|Fi hàn ní ọjà náà pẹ̀lú, kì í ṣe lórí ojú-ìwé iṣẹ́ ajé mi nìkan
+1790|Ní ọ̀nà méjèèjì, ó wà lórí ojú-ìwé iṣẹ́ ajé rẹ, a sì lè rí i lórí Google.
+1791|A ti tẹ̀ ẹ́ jáde lórí ojú-ìwé iṣẹ́ ajé rẹ
+1792|Ẹgbẹ́
+1793|Kò sí ohun tí a ń pèsè síbẹ̀. Fi ọjà tàbí iṣẹ́ àkọ́kọ́ rẹ kún un: yóò hàn níbí, a sì lè rí i lórí Google.
+1794|Ṣé ẹ jọ ń ṣiṣẹ́ pẹ̀lú àwọn ẹlòmíì lábẹ́ orúkọ yìí? Sọ ojú-ìwé yìí di ilé iṣẹ́, kí o sì pè wọ́n. A ṣì ń san owó fún ẹnì kọ̀ọ̀kan fún àwọn ìpolówó rẹ̀.
+1795|Sọ ọ́ di ilé iṣẹ́
+1796|Ilé iṣẹ́ ni ojú-ìwé iṣẹ́ ajé rẹ pẹ̀lú ẹgbẹ́ kan. O kò nílò rẹ̀ láti tà: ojú-ìwé iṣẹ́ ajé rẹ tó. Sọ ọ́ di ilé iṣẹ́ nígbà tí ẹ bá jọ ń ṣiṣẹ́ pẹ̀lú àwọn ẹlòmíì lábẹ́ orúkọ kan.
+1797|A ṣẹ̀dá ojú-ìwé iṣẹ́ ajé rẹ̀ pẹ̀lú rẹ̀.
+1798|Ojú-ìwé rẹ fún ohun tí o ń tà tàbí tí o ń pèsè, tí a lè rí lórí Google. Fi ẹgbẹ́ kún un láti sọ ọ́ di ilé iṣẹ́.
+1799|lórí ojú-ìwé iṣẹ́ ajé rẹ nìkan
+1800|Dènà
+1801|Yọ ìdènà kúrò
+1802|Àwọn ọmọ ìlú tí a dènà
+1803|A ti pa ìfiránṣẹ́ rẹ́
+1804|O ti dènà ọmọ ìlú yìí. Kò lè kọ̀wé sí ọ.
+1805|Kò sí ẹni tí a dènà.
+1806|A ti dènà rẹ̀. Kò lè kọ̀wé sí ọ mọ́.
+1807|A ti yọ ìdènà kúrò.
+1808|Ẹni tó fi ránṣẹ́ nìkan ló lè yí ìfiránṣẹ́ padà.
+1809|A ti pa ìfiránṣẹ́ yìí rẹ́.
+1810|Wọ́n yan {name} gẹ́gẹ́ bí gómìnà.
+1811|Ìdìbò parí láìsí ìbò. Ipò náà wà bí ó ti wà.
+1812|Kò sí olùdíje ìgbìmọ̀ kan tí ó rí ìbò. Ìgbìmọ̀ wà bí ó ti wà.
+1813|Àwọn tí wọ́n yàn sí ìgbìmọ̀: {names}.
+1814|{name} ń díje fún ipò gómìnà.
+1815|{name} ń díje fún ìgbìmọ̀.
+1816|{name} gba àbá kan ó sì ń díje fún ipò gómìnà.
+1817|Owó orí ọjà ilẹ̀ òkèèrè jẹ́ {duty}% lórí ọjà tí a rà láti orílẹ̀-èdè mìíràn. Àṣẹ tuntun nìkan.
+1818|Owó orí jẹ́ {services}% lórí iṣẹ́ ìsìn àti {goods}% lórí ọjà. Àṣẹ tuntun nìkan.
+1819|Alákòóso fi owó orí sí {services}% lórí iṣẹ́ ìsìn àti {goods}% lórí ọjà. Àṣẹ tuntun nìkan.
+1820|Wọ́n yan {name} gẹ́gẹ́ bí alága {city}.
+1821|{name} ń díje fún ipò alága {city}.
+1822|Ẹjọ́ {case} ti parí: a dá owó padà fún olùrà.
+1823|Ẹjọ́ {case} ti parí: a ti san owó fún olùtà.
+1824|Ẹjọ́ {case} ti parí: a pín owó láàrin olùrà àti olùtà.
+1825|Wọ́n yan {name} gẹ́gẹ́ bí gómìnà (ìjọba àpẹẹrẹ).
+1826|{name} kúrò nínú ìgbìmọ̀.
+1827|Àbá tuntun nínú ìpele ìnáwó {round}: "{title}", {amount} USDC fún {name}.
+1828|Ìpele ìnáwó {round}: a pín {amount} USDC láìfọwọ́yí gẹ́gẹ́ bí àtìlẹ́yìn. Àwọn ọmọ ìlú ń dìbò fún ọjọ́ {days}.
+1829|Ìpele ìnáwó {round}: gómìnà àti ìgbìmọ̀ ló pín {amount} USDC. Àwọn ọmọ ìlú ń dìbò fún ọjọ́ {days}.
+1830|Ìpele ìnáwó {round} parí láìsí ìpinnu: kò sí àbá tí ó rí àtìlẹ́yìn. Ìpele tuntun ti ṣí.
+1831|Ìpele ìnáwó {round}: àbá {count} ń tẹ̀síwájú. Gómìnà àti ìgbìmọ̀ ń pinnu iye owó láàrin {amount} USDC.
+1832|Ìpele ìnáwó {round} ti dópin: àwọn ọmọ ìlú tí ó dìbò kò tó {min}. Owó wà nínú àpò ìṣúra.
+1833|A kọ ìpele ìnáwó {round}: {pct}% bẹ́ẹ̀ni. Owó wà nínú àpò ìṣúra.
+1834|Ìpele ìnáwó {round} kọjá pẹ̀lú {pct}% bẹ́ẹ̀ni: a san {amount} USDC láti inú àpò ìṣúra.
+1835|Gbogbo ọrọ̀-ajé
+1836|Iye owó bí àkókò ti ń lọ
+1837|Atọ́ka iye owó: iye owó àròpín ọjà kọ̀ọ̀kan ní ìfiwéra pẹ̀lú ọ̀sẹ̀ ìṣòwò àkọ́kọ́ rẹ̀ (= 100), ọ̀sẹ̀ 12 tó kọjá.
+1838|Kò tíì sí ìṣòwò tó tó láti fi iye owó hàn bí àkókò ti ń lọ.
+1839|Ojú-ìwé yìí kò sí
+1840|Àdírẹ́sì náà lè jẹ́ èyí tí a tẹ̀ ní àṣìṣe, tàbí oníwun ti yọ ojú-ìwé náà kúrò.
+1841|Nǹkan kan bàjẹ́ ní ọ̀dọ̀ wa
+1842|Kò sí ohun tó sọnù, kò sì sí owó tó gbé. Padà sẹ́yìn kí o tún gbìyànjú; bí o bá ń fi àwòrán ránṣẹ́, gbìyànjú èyí tó kéré jù.
+1843|Fáìlì náà tóbi jù
+1844|Àwọn àwòrán lè tó 20 MB. Yan èyí tó kéré jù kí o tún gbìyànjú.
+1845|Fọ́ọ̀mù náà ti parí àkókò
+1846|Padà sẹ́yìn, tún ojú-ìwé náà gbé, kí o sì tún fi ránṣẹ́. Kò sí ohun tó yí padà.
+1847|A kò lè ṣe èyí
+1848|Padà sẹ́yìn kí o tún gbìyànjú.
+1849|Padà
+1850|Bí ó bá ń ṣẹlẹ̀ lọ, kọ̀wé sí {email} kí o sọ ohun tí o ń ṣe. Kóòdù {code}.
+1851|A ti pààrọ̀ olùyẹ̀wò
+1852|A ń ka èrè ní orílẹ̀-èdè kọ̀ọ̀kan: ohun tí a jèrè ní orílẹ̀-èdè rẹ ni a ń pín fún àwọn ọmọ orílẹ̀-èdè náà nìkan, àwọn ọmọ ìlú tí o pè ní orílẹ̀-èdè rẹ nìkan ni a sì ń kà fún ọ.
+1853|ti dábàá rẹ fún ìgbìmọ̀.
+1854|Nọ́mbà ọmọ ìlú tàbí orúkọ kíkún
+1855|Kò sí ọmọ orílẹ̀-èdè yìí tó ní orúkọ tàbí nọ́mbà náà.
+1985|Ìbéèrè ti pọ̀ jù
+1986|Dúró fún ìṣẹ́jú kan kí o tún gbìyànjú.
+1856|Ìwé funfun
+1857|Àwọn ìbéèrè àti ìdáhùn
+1858|Bí a ṣe ń lo Econarca
+1859|Kọ́míṣọ̀n pèpéle fún ọjà kọ̀ọ̀kan
+1860|Àtúnṣe tó kẹ́yìn
+1861|Àwọn ìbéèrè tí àwọn ènìyàn ń béèrè nípa Econarca: ààbò, owó iṣẹ́, ẹ̀bùn oṣooṣù, ìdìbò, àríyànjiyàn, ìpàrokò àti USDC gidi.
+1862|Ní ìgbésẹ̀ kọ̀ọ̀kan: di ọmọ orílẹ̀-èdè, tà, rà láìléwu, ṣí ojú-ìwé iṣòwò, yanjú ìṣòro, dìbò, lo àpò ìṣúra, pe àwọn ènìyàn kí o sì dáàbò bo àkáǹtì rẹ.
+1863|Kí ni Econarca, àwọn ìṣòro wo ló ń yanjú, bí ọrọ̀-ajé rẹ̀, pípín èrè àti ìjọba rẹ̀ ṣe ń ṣiṣẹ́, ààbò rẹ̀ àti ètò USDC gidi.
+1864|Kí ni Econarca
+1865|Econarca jẹ́ ọjà àti orílẹ̀-èdè àwọn aráàlú ní gbogbo orílẹ̀-èdè àgbáyé.
+1866|Àwọn ènìyàn ń pèsè iṣẹ́ ìsìn, iṣẹ́ ní àdírẹ́sì, ọjà ṣọ́ọ̀bù, ohun tí a ti lò, oúnjẹ àdúgbò, ilé àti ọkọ̀, àwọn olùrà sì ń sanwó nípasẹ̀ àkáǹtì ìdánilójú tí kò ṣègbè.
+1867|Àwọn aráàlú ló ń ṣàkóso orílẹ̀-èdè kọ̀ọ̀kan ní Econarca: lóṣooṣù wọ́n ń yan gómìnà àti ìgbìmọ̀, wọ́n ń dìbò lórí bí a ṣe máa ná àpò ìṣúra, wọ́n sì ń yanjú àríyànjiyàn nípasẹ̀ àwọn amòye tó péye.
+1868|Qubitpage ló kọ́ ọ tí ó sì ń ṣàkóso rẹ̀. Nígbà ìdánwò, gbogbo ìyókù owó jẹ́ USDC ìdánwò: lọ́wọ́lọ́wọ́ kò sí ohun tó ń ná owó gidi tàbí mú owó gidi wá.
+1869|Àwọn ìṣòro tí àwọn ènìyàn ń dojú kọ lónìí
+1870|Ó ṣòro láti rí iṣẹ́ olóòótọ́ àti oníbàárà olóòótọ́. Àwọn oníṣẹ́ ọwọ́, àgbẹ̀ àti ṣọ́ọ̀bù kékeré àdúgbò gbára lé àwọn pèpéle ńlá tí ń gba owó gíga, tí ń fi òfin wọn pamọ́, tí wọ́n sì lè ti àkáǹtì láìsí àlàyé.
+1871|Àwọn olùrà àti olùtà tí kò mọ ara wọn kò ní ọ̀nà ìsanwó tó láàbò: ẹ̀gbẹ́ kan máa ń fi ara rẹ̀ wewu nígbà gbogbo nípa fífi owó tàbí ọjà ránṣẹ́ ṣáájú.
+1872|Ìsanwó láàárín orílẹ̀-èdè lọ́ra ó sì gbówó lórí, ọ̀pọ̀ ènìyàn kò sì ní àkáǹtì báńkì tàbí káàdì tó ń ṣiṣẹ́ ní òkè òkun.
+1873|Àwọn àtúnyẹ̀wò èké, àkáǹtì èké àti àríyànjiyàn tí kò ṣe kedere ń jẹ́ kí ìṣòwò orí ayélujára léwu.
+1874|Àwọn aráàlú kì í sábà rí bí a ṣe ń kó owó gbogbo ènìyàn jọ àti bí a ṣe ń ná a, wọn kò sì ní ipa púpọ̀ lórí rẹ̀.
+1875|Ohun tí Econarca ń yanjú
+1876|Ìdánilójú fún gbogbo àṣẹ: owó olùrà ń dúró ní àkáǹtì tí kò ṣègbè, ó sì ń dé ọ̀dọ̀ olùtà nìkan nígbà tí olùrà bá fìdí rẹ̀ múlẹ̀, nígbà tí àkókò ìtúsílẹ̀ bá kọjá tàbí lẹ́yìn ìpinnu àríyànjiyàn.
+1877|Owó iṣẹ́ kékeré tó ṣe kedere: kọ́míṣọ̀n kékeré ni a ń gbà nìkan láti inú títà tó parí, a sì ń fi ìwọ̀n ọjà kọ̀ọ̀kan hàn kí o tó rà tàbí tà.
+1878|Owó kan fún gbogbo ènìyàn: iye owó àti ìsanwó wà ní USDC, dọ́là oní-nọ́ńbà, nítorí náà akọ́lé ní Romania àti oníbàárà ní Brazil lè ṣòwò láìsí pàṣípààrọ̀ owó.
+1879|Àríyànjiyàn tó tọ́: ní àkọ́kọ́ ẹ̀gbẹ́ méjèèjì ń sọ̀rọ̀; lẹ́yìn náà àwọn amòye tó ní ìtàn gígùn àti mímọ́ ń pinnu; àwọn ẹjọ́ olówó ńlá àti ẹ̀bẹ̀ ń lọ sọ́dọ̀ òṣìṣẹ́. Kì í ṣe nípa tẹ́tẹ́ rárá.
+1880|Owó gbogbo ènìyàn tó ṣe kedere: owó-orí títà kékeré ti orílẹ̀-èdè kọ̀ọ̀kan ń lọ sínú àpò ìṣúra rẹ̀, àwọn aráàlú sì ń pinnu bí a ṣe máa ná a ní àwọn ìpele ìsúná tó ṣí sílẹ̀ tí ẹnikẹ́ni lè tẹ̀lé nínú ìwé àkọsílẹ̀.
+1881|Ìpín èrè fún àwọn tó ń kọ́ ọ: 49% èrè pèpéle ni a ń pín lóṣooṣù pẹ̀lú àwọn aráàlú tó ń mú ìṣòwò gidi wá, ní orílẹ̀-èdè kọ̀ọ̀kan.
+1882|Bí ọrọ̀-ajé ṣe ń ṣiṣẹ́
+1883|A ń kọ ìsanwó kọ̀ọ̀kan lẹ́ẹ̀mejì sínú ìwé àkọsílẹ̀ ìlọ́po méjì, nítorí náà àpapọ̀ gbogbo àkáǹtì máa ń dọ́gba nígbà gbogbo. Ẹnikẹ́ni lè ṣàyẹ̀wò èyí ní ojú-ìwé Ìṣípayá.
+1884|Nígbà tí àṣẹ bá parí, olùtà ń gba iye owó náà láìsí kọ́míṣọ̀n pèpéle àti owó-orí orílẹ̀-èdè.
+1885|Kọ́míṣọ̀n pèpéle ń sanwó fún àwọn sáfà, ìdàgbàsókè àti àtìlẹ́yìn. Ohun tó kù lẹ́yìn ìnáwó ni èrè.
+1886|A ń tọ́jú àkáǹtì ní orílẹ̀-èdè kọ̀ọ̀kan. 49% èrè orílẹ̀-èdè kọ̀ọ̀kan ni a ń pín nìkan láàárín àwọn aráàlú orílẹ̀-èdè náà; olùṣiṣẹ́ ń pa 51% mọ́.
+1887|Ìpín rẹ dá lórí kọ́míṣọ̀n àwọn aráàlú tí o mú wá ní orílẹ̀-èdè rẹ (oṣù 24 àkọ́kọ́ wọn) àti 70% kọ́míṣọ̀n títà tìrẹ, tí a fi ìdúróṣinṣin tí ń pọ̀ sí láti 1.0 sí 2.0 ní oṣù 24 sọ di púpọ̀.
+1888|Nígbà tí àwọn olùkópa bá pọ̀, kò sí ẹni tó ń gba ju 5% owó orílẹ̀-èdè lọ; ohun tí aráàlú tó dé òpin kò lè gbà ń lọ sọ́dọ̀ àwọn mìíràn. Ìforúkọsílẹ̀ nìkan kò fúnni ní nǹkan kan.
+1889|Bí orílẹ̀-èdè ṣe ń ṣàkóso ara rẹ̀
+1890|Lóṣooṣù àwọn aráàlú ń yan gómìnà àti ìgbìmọ̀ ẹlẹ́ni mẹ́rin. Ẹnikẹ́ni lè díje, ẹnikẹ́ni sì lè dábàá aráàlú mìíràn, tí ó ń fara hàn nínú àkójọ nìkan lẹ́yìn tí ó bá gbà.
+1891|A ń ka ìbò ní ẹnì kan ìbò kan: àwọn àkáǹtì tí a forúkọ sílẹ̀ láti nẹ́tíwọ̀ọ̀kì kan ni a ń kà pọ̀ lẹ́ẹ̀kan.
+1892|Gómìnà ń ṣètò owó-orí orílẹ̀-èdè láàárín ààlà tí a fi lélẹ̀: iṣẹ́ ìsìn láti 1 sí 5%, ọjà láti 0.5 sí 2%, owó-orí ìkówọlé láti 0 sí 5%. Àwọn àyípadà kan àwọn àṣẹ tuntun nìkan, a sì ń tẹ̀ wọ́n jáde nínú ìwé ìròyìn.
+1893|A ń ná àpò ìṣúra ní àwọn ìpele ìsúná: àwọn aráàlú ń dábàá àwọn àfojúsùn, márùn-ún tí wọ́n ní àtìlẹ́yìn jù ń tẹ̀síwájú, gómìnà àti ìgbìmọ̀ ń ṣètò iye, gbogbo aráàlú sì ń dìbò lórí gbogbo ìpín náà.
+1894|A ń wọn ìbò àpò ìṣúra pẹ̀lú orúkọ rere, láti 1.0 sí 3.0, nítorí náà àkáǹtì èké kò níye lórí, kò sì sí ẹni tó lè dìbò fún àǹfààní ara rẹ̀.
+1895|Ààbò àti ìmọ̀-ẹ̀rọ
+1896|Econarca ń ṣiṣẹ́ lórí àwọn sáfà tirẹ̀ pẹ̀lú Python (FastAPI) àti ibi ìpamọ́ dátà PostgreSQL lẹ́yìn sáfà wẹ́ẹ̀bù Caddy.
+1897|Gbogbo ìsopọ̀ ń lo TLS 1.3 pẹ̀lú pàṣípààrọ̀ kọ́kọ́rọ́ àdàpọ̀ lẹ́yìn-kúántọ̀mù (X25519 pẹ̀lú ML-KEM-768), nítorí náà ìrìnnà tí a gbà sílẹ̀ wà ní ààbò kódà lọ́wọ́ kọ̀ǹpútà kúántọ̀mù ọjọ́ iwájú.
+1898|A lè dé àwọn sáfà nìkan pẹ̀lú kọ́kọ́rọ́ Ed25519 nípasẹ̀ SSH, tí ó kọ́kọ́ ń pèsè pàṣípààrọ̀ kọ́kọ́rọ́ lẹ́yìn-kúántọ̀mù; kò ṣeé ṣe láti wọlé pẹ̀lú ọ̀rọ̀ aṣínà.
+1899|A ń tọ́jú ọ̀rọ̀ aṣínà pẹ̀lú scrypt olówó gíga, kì í ṣe ní ọ̀nà tí a lè kà rárá. A ń ti ìwọlé lẹ́yìn ìgbìyànjú àṣìṣe léraléra, a sì lè tan ìgbésẹ̀ kejì pẹ̀lú áàpù ìjẹ́rìísí; àwọn alábòójútó ń lò ó.
+1900|Gbogbo fọ́ọ̀mù ni a dáàbò bò lọ́wọ́ ayédèrú, a ń tún àwọn fọ́tò tí a gbé sókè ṣe, àwọn àkọlé ààbò líle kò sì jẹ́ kí a fi ojú-òpó sínú férémù tàbí gbé ìwé àfọwọ́kọ àjèjì wọlé.
+1901|Ìwọ̀n owó iṣẹ́ tó ṣí sílẹ̀, àyẹ̀wò ìwé àkọsílẹ̀ àti ìṣirò wà ní ṣíṣí fún gbogbo ènìyàn.
+1902|USDC gidi: ètò náà
+1903|A máa tan USDC gidi nígbà tí Econarca bá ní àwọn aráàlú tó tó kí ó lè ní ìtumọ̀. Títí di ìgbà náà, gbogbo nǹkan jẹ́ owó ìdánwò.
+1904|Nígbà náà aráàlú kọ̀ọ̀kan yóò ní àpamọ́wọ́ ti ara ẹni ní Econarca. Ìwọ yóò kún un nípa fífi USDC ránṣẹ́ láti àpamọ́wọ́ rẹ tàbí ilé pàṣípààrọ̀ lórí ọ̀kan nínú àwọn nẹ́tíwọ̀ọ̀kì tí a ṣe àtìlẹ́yìn fún.
+1905|Ìwọ yóò ná an ní Econarca bí ti òní: iye owó ń lọ sínú ìdánilójú, ó sì ń dé ọ̀dọ̀ olùtà nígbà tí àṣẹ bá parí.
+1906|O lè yọ owó jáde nígbàkígbà sí àwọn àdírẹ́sì USDC tí a fi pamọ́ sínú àpamọ́wọ́ rẹ. Láti ibẹ̀ o lè pa á mọ́, fi ránṣẹ́ sí ẹnikẹ́ni, tàbí pààrọ̀ rẹ̀ sí owó àdúgbò ní ilé pàṣípààrọ̀ tàbí pẹ̀lú káàdì tó gba USDC níbi tí a ti gbà á láàyè.
+1907|A ó tọ́jú iye ìdánilójú ńlá sínú àkáǹtì méjì-nínú-mẹ́ta lórí blockchain, àyẹ̀wò ìdánimọ̀ yóò tẹ̀lé òfin orílẹ̀-èdè kọ̀ọ̀kan, Econarca kò sì ní béèrè kọ́kọ́rọ́ àdáni rẹ tàbí ọ̀rọ̀ ìmúpadàbọ̀sípò rẹ láé.
+1908|Ṣé Econarca láàbò?
+1909|Àwọn ìsanwó ń dúró nínú ìdánilójú títí àṣẹ yóò fi parí, a ń ṣàyẹ̀wò ìyókù owó kọ̀ọ̀kan pẹ̀lú ìwé àkọsílẹ̀ ìlọ́po méjì, àwọn ìsopọ̀ ń lo ìpàrokò lẹ́yìn-kúántọ̀mù, àwọn amòye tó péye tàbí òṣìṣẹ́ sì ń yanjú àríyànjiyàn. Nígbà ìdánwò USDC ìdánwò nìkan ni a ń lò, nítorí náà owó gidi kò sí nínú ewu.
+1910|Ṣé Econarca jẹ́ ọ̀fẹ́?
+1911|Dídarapọ̀, fífi ìpolówó sí àti wíwò jẹ́ ọ̀fẹ́. Kọ́míṣọ̀n kékeré ni a ń gbà nìkan láti inú títà tó parí; ìwọ̀n ọjà kọ̀ọ̀kan ṣe kedere.
+1912|Kí ni USDC?
+1913|USDC jẹ́ dọ́là oní-nọ́ńbà: USDC kan yẹ kí ó dọ́gba pẹ̀lú dọ́là Amẹ́ríkà kan. Econarca ń lò ó kí àwọn ènìyàn ní orílẹ̀-èdè ọ̀tọ̀ọ̀tọ̀ lè ṣòwò ní owó kan. Nínú ìdánwò gbogbo USDC jẹ́ owó ìdánwò.
+1914|Báwo ni mo ṣe lè jèrè ní Econarca?
+1915|Ta iṣẹ́ ìsìn, iṣẹ́, ọjà tàbí ohun tí o kò nílò mọ́; ṣiṣẹ́ fún ilé-iṣẹ́ kan ní Econarca; jèrè ẹ̀bùn àpò ìṣúra; kí o sì gba ẹ̀bùn ìkópa oṣooṣù nígbà tí o bá mú ìṣòwò gidi wá sí orílẹ̀-èdè rẹ.
+1916|Báwo ni ẹ̀bùn oṣooṣù ṣe ń ṣiṣẹ́?
+1917|Lóṣooṣù 49% èrè pèpéle ní orílẹ̀-èdè rẹ ni a ń pín láàárín àwọn aráàlú rẹ̀ gẹ́gẹ́ bí ìkópa wọn: kọ́míṣọ̀n títà tìrẹ ni a ń kà ní 70%, kọ́míṣọ̀n àwọn aráàlú tí o mú wá ní orílẹ̀-èdè rẹ sì ni a ń kà ní kíkún ní oṣù 24 àkọ́kọ́ wọn. Ìdúróṣinṣin ń mú ìpín rẹ pọ̀ sí títí dé ìlọ́po méjì ní ọdún méjì.
+1918|Kí ló dé tí a fi ń pín èrè ní orílẹ̀-èdè kọ̀ọ̀kan?
+1919|Kí ohun tí a jèrè ní orílẹ̀-èdè kan lè wà lọ́dọ̀ àwọn ènìyàn tó dá a sílẹ̀. Orílẹ̀-èdè tó ní ọmọ ẹgbẹ́ púpọ̀ kò lè gba ìpín orílẹ̀-èdè kékeré.
+1920|Owó iṣẹ́ wo ni màá san?
+1921|Olùrà ń san iye owó tí a fi hàn. Olùtà ń gbà á láìsí kọ́míṣọ̀n pèpéle ọjà àti owó-orí orílẹ̀-èdè. A ń fi iye méjèèjì hàn nínú ìpolówó kọ̀ọ̀kan kí o tó rà.
+1922|Báwo ni a ṣe ń dáàbò bo owó mi nígbà tí mo bá rà?
+1923|Ìsanwó rẹ ń dúró nínú ìdánilójú. Olùtà ń gbà á nígbà tí o bá fìdí ìfijíṣẹ́ múlẹ̀, nígbà tí àkókò ìtúsílẹ̀ bá kọjá láìsí ẹ̀sùn, tàbí lẹ́yìn ìpinnu àríyànjiyàn.
+1924|Kí ló ń ṣẹlẹ̀ tí nǹkan kan bá ṣàṣìṣe pẹ̀lú àṣẹ?
+1925|Ṣí ẹjọ́ láti inú àṣẹ rẹ. Olùtà ní ọjọ́ mẹ́ta láti fèsì; tí o kò bá gbà, àwọn amòye mẹ́ta tó péye ló ń pinnu; pẹ̀lú òtítọ́ tuntun o lè pe ẹ̀bẹ̀ sọ́dọ̀ òṣìṣẹ́.
+1926|Ta ló ń ṣàkóso orílẹ̀-èdè mi ní Econarca?
+1927|Àwọn aráàlú rẹ̀. Lóṣooṣù wọ́n ń yan gómìnà àti ìgbìmọ̀ ẹlẹ́ni mẹ́rin, tí wọ́n ń ṣètò owó-orí láàárín ààlà tí a fi lélẹ̀, tí wọ́n sì ń pinnu iye àpò ìṣúra tí gbogbo aráàlú yóò dìbò lé lórí.
+1928|Ṣé mo lè dábàá ẹlòmíràn fún gómìnà tàbí ìgbìmọ̀?
+1929|Bẹ́ẹ̀ni. Nínú Àpéjọ, dábàá aráàlú mìíràn pẹ̀lú nọ́ńbà ìwé ìrìnnà rẹ̀ tàbí orúkọ rẹ̀ kíkún. Ó ń fara hàn nínú àkójọ nìkan lẹ́yìn tí ó bá gbà.
+1930|Ṣé àkáǹtì èké lè borí ìdìbò tàbí ìbò?
+1931|Rárá. A ń ka ìbò ní ẹnì kan ìbò kan, àwọn àkáǹtì láti nẹ́tíwọ̀ọ̀kì kan ni a ń kà pọ̀ lẹ́ẹ̀kan, ìbò àpò ìṣúra sì nílò àkáǹtì tí ó ti tó ọjọ́ 14 ó kéré tán pẹ̀lú orúkọ rere gidi.
+1932|Báwo ni mo ṣe lè wọlé láàbò jù?
+1933|Tan ìgbésẹ̀ kejì nínú àkáǹtì rẹ: lẹ́yìn ọ̀rọ̀ aṣínà ìwọ yóò tẹ kóòdù láti inú áàpù ìjẹ́rìísí.
+1934|Ṣé Econarca ń lo ìpàrokò lẹ́yìn-kúántọ̀mù?
+1935|Bẹ́ẹ̀ni. Ojú-òpó náà ń ṣe àdéhùn pàṣípààrọ̀ kọ́kọ́rọ́ àdàpọ̀ X25519 pẹ̀lú ML-KEM-768, SSH àwọn sáfà sì kọ́kọ́ ń pèsè pàṣípààrọ̀ kọ́kọ́rọ́ lẹ́yìn-kúántọ̀mù.
+1936|Ìmọ̀-ẹ̀rọ wo ló ń mú Econarca ṣiṣẹ́?
+1937|Python pẹ̀lú FastAPI, ibi ìpamọ́ dátà PostgreSQL pẹ̀lú ìwé àkọsílẹ̀ ìlọ́po méjì, àti sáfà wẹ́ẹ̀bù Caddy lórí àwọn sáfà Ubuntu Linux.
+1938|Ṣé mo lè lo Econarca ní èdè mi?
+1939|Bẹ́ẹ̀ni. Econarca wà ní èdè 77, ó sì ń ṣí ní èdè orílẹ̀-èdè rẹ; o lè yí i padà ní ìsàlẹ̀ ojú-ìwé kọ̀ọ̀kan.
+1940|Ṣé mo lè ṣòwò pẹ̀lú àwọn ènìyàn ní orílẹ̀-èdè mìíràn?
+1941|Bẹ́ẹ̀ni. A lè ra iṣẹ́ ìsìn láti ibikíbi. Ọjà láti orílẹ̀-èdè mìíràn lè ní owó-orí ìkówọlé tí orílẹ̀-èdè olùrà ṣètò, èyí tí a ń fi hàn ṣáájú ìsanwó.
+1942|Báwo ni USDC gidi yóò ṣe ṣiṣẹ́?
+1943|A máa tan USDC gidi nígbà tí Econarca bá ní àwọn aráàlú tó tó kí ó lè ní ìtumọ̀. Nígbà náà ìwọ yóò kún àpamọ́wọ́ Econarca rẹ láti àpamọ́wọ́ USDC rẹ tàbí ilé pàṣípààrọ̀, sanwó nípasẹ̀ ìdánilójú bí ti òní, kí o sì yọ owó jáde sí àwọn àdírẹ́sì tí a fi pamọ́ nígbàkígbà tí o bá fẹ́.
+1944|Báwo ni mo ṣe lè ná USDC gidi ní òde Econarca?
+1945|Yọ ọ́ jáde sí àpamọ́wọ́ rẹ, lẹ́yìn náà fi ránṣẹ́ sí ẹnikẹ́ni, pa á mọ́, tàbí pààrọ̀ rẹ̀ sí owó àdúgbò ní ilé pàṣípààrọ̀ tàbí pẹ̀lú káàdì tó gba USDC níbi tí òfin bá gbà á láàyè.
+1946|Ṣé Econarca yóò béèrè kọ́kọ́rọ́ àdáni mi láé?
+1947|Láé. Econarca kì í béèrè kọ́kọ́rọ́ àdáni rẹ tàbí ọ̀rọ̀ ìmúpadàbọ̀sípò rẹ.
+1948|Ta ló wà lẹ́yìn Econarca?
+1949|Qubitpage ló kọ́ Econarca tí ó sì ń ṣàkóso rẹ̀. Ìbánisọ̀rọ̀: support@econarca.com.
+70|Di ọmọ orílẹ̀-èdè
+1950|Tẹ Di ọmọ orílẹ̀-èdè.
+1951|Tẹ orúkọ rẹ, ímeèlì àti ọ̀rọ̀ aṣínà, yan orílẹ̀-èdè rẹ àti ìlú rẹ, ìlú kékeré tàbí abúlé rẹ.
+1952|Gba USDC ìdánwò ọ̀fẹ́ nínú Àpamọ́wọ́.
+1953|Ta iṣẹ́ ìsìn tàbí ọjà
+1954|Ṣí Tà.
+1955|Yan ọjà, kọ àkọlé àti àpèjúwe tó ṣe kedere, fi fọ́tò kún un kí o sì ṣètò iye owó.
+1956|Fi sí i. Ìpolówó rẹ ń fara hàn nínú ọjà orílẹ̀-èdè rẹ àti lórí ojú-ìwé iṣòwò rẹ.
+1957|Rà láìléwu
+1958|Wá ohun tí o nílò nínú Ọjà tàbí nínú Àkójọ iṣòwò.
+1959|Ka owó iṣẹ́ tí a fi hàn nínú ìpolówó kí o sì tẹ Rà.
+1960|Owó rẹ ń dúró nínú ìdánilójú. Fìdí rẹ̀ múlẹ̀ nígbà tí o bá gba ohun tí o sanwó fún.
+1961|Ṣí ojú-ìwé iṣòwò
+1962|Ṣí Ojú-ìwé iṣòwò mi kí o sì fi iṣẹ́ ọwọ́ rẹ, ìlú rẹ, iṣẹ́ ìsìn rẹ àti fọ́tò kún un.
+1963|Fi nọ́ńbà ìforúkọsílẹ̀ ilé-iṣẹ́ kún un kí a lè ṣàyẹ̀wò rẹ̀ kí a sì fi hàn gẹ́gẹ́ bí ilé-iṣẹ́ tí a ti fìdí rẹ̀ múlẹ̀.
+1964|Pe ẹgbẹ́ rẹ láti sọ ọ́ di ilé-iṣẹ́.
+1965|Yanjú ìṣòro
+1966|Ṣí àṣẹ náà kí o sì yan Ṣí ẹjọ́.
+1967|Kọ ohun tí ẹ fohùn ṣọ̀kan lé lórí àti ohun tó ṣàṣìṣe, kí o sì fi fọ́tò kún un.
+1968|Dúró de ìdáhùn olùtà; tí o kò bá gbà, béèrè fún ìpinnu.
+1969|Dìbò kí o sì díje
+1970|Ṣí Àpéjọ orílẹ̀-èdè rẹ.
+1971|Dìbò fún gómìnà kan àti ọmọ ìgbìmọ̀ kan; o lè yí ìbò rẹ padà títí ìdìbò yóò fi parí.
+1972|Díje fúnra rẹ tàbí dábàá aráàlú mìíràn pẹ̀lú nọ́ńbà ìwé ìrìnnà rẹ̀ tàbí orúkọ rẹ̀.
+1973|Kópa nínú àpò ìṣúra
+1974|Ṣí Àpò ìṣúra.
+1975|Dábàá àfojúsùn kan: ẹ̀bùn iṣòwò, iṣẹ́ gbogbo ènìyàn, ìdálẹ́kọ̀ọ́ tàbí ẹ̀bùn, pẹ̀lú olùgbà àti iye.
+1976|Ṣe àtìlẹ́yìn fún àwọn àbá tí o fẹ́ràn kí o sì dìbò lórí ìpín ìkẹyìn.
+1977|Pe àwọn ènìyàn kí o sì jèrè ẹ̀bùn
+1978|Ṣí Pè kí o sì da ìjápọ̀ rẹ kọ.
+1979|Pín in pẹ̀lú àwọn ènìyàn ní orílẹ̀-èdè rẹ tí ń ta ohun gidi.
+1980|Lóṣooṣù o ń gba ìpín rẹ láti inú owó 49% orílẹ̀-èdè rẹ, èyí tí a ń fi hàn nínú Àpamọ́wọ́ rẹ.
+1981|Dáàbò bo àkáǹtì rẹ
+1982|Ṣí ètò àkáǹtì.
+1983|Tan ìgbésẹ̀ kejì kí o sì ṣe àyẹ̀wò kóòdù náà pẹ̀lú áàpù ìjẹ́rìísí.
+1984|Láti ìgbà náà ìwọlé ń béèrè kóòdù oní-nọ́ńbà mẹ́fà lẹ́yìn ọ̀rọ̀ aṣínà.
+1987|Àwòṣe ń fi àwọn àyè tìrẹ kún fọ́ọ̀mù ìpolówó, fún àpẹẹrẹ àlàyé fóònù tàbí àlàyé ọkọ̀. CSV rẹ̀ ní ọ̀wọ̀n kan fún àyè kọ̀ọ̀kan, nítorí náà o lè kún ọ̀pọ̀ ọjà sínú ìwé ìṣirò kí o sì kó wọn wọlé.
+1988|Àkọọ́lẹ̀
+1989|Fi USDC gidi sílẹ̀
+1990|Àpapọ̀ tí a fi sílẹ̀
+1991|AliExpress àti Alibaba: kíkó àkójọ ọjà jáde láti ibùdó olùtajà.
+1992|Gbogbo ìṣípòpadà USDC gidi lórí Econarca
+1993|Fi àwọn ọjà tuntun hàn nínú ìfúnni àkọ́kọ́ pẹ̀lú (láàrin òpin ojoojúmọ́)
+1994|Amazon: Ọjà ìpamọ́, Ìjábọ̀ ọjà ìpamọ́, ìjábọ̀ Gbogbo ìpolówó tàbí fáìlì ọjà ìpamọ́.
+1995|Iye
+1996|Ipò èyíkéyìí
+1997|Ìwé ìṣirò èyíkéyìí tí ó ní ọ̀wọ̀n àkọlé àti ti iye owó.
+1998|Lò ó
+1999|Padà
+2000|Blockchain
+2001|Àwọn ṣọ́ọ̀bù CarphaCom: Ọjà, Kó jáde sí CSV, lẹ́yìn náà gbé e sókè níbí.
+2002|Yí padà ní ìdá-ọgọ́rùn-ún, fún àpẹẹrẹ 10 tàbí -15
+2003|Yí ẹ̀ka àkọ́kọ́ padà
+2004|Yí iye owó padà ní %
+2005|Ṣàyẹ̀wò àwọn ọ̀wọ̀n
+2006|Yàn
+2007|Yan iye tí o fẹ́ fi kún. O máa kún fọ́ọ̀mù kan lẹ́yìn òmíràn ní ojú-ìwé kan náà: àwòrán, àkọlé, àpèjúwe, iye owó àti ibi tí ó ti hàn. Fi pamọ́, èyí tí ó kàn yóò ṣí pẹ̀lú ọjà, ẹ̀ka àti ibì kan náà.
+2008|Màá yàn lẹ́yìn
+2009|Yan ohun tí a ó ṣe
+2010|Kóòdù
+2011|Àwọ̀ / ìwọ̀n
+2012|Àwọn àwọ̀ (yà wọ́n sọ́tọ̀ pẹ̀lú kọ́mà)
+2013|Ipò
+2014|Ṣẹ̀dá púpọ̀
+2015|Ṣẹ̀dá ọ̀pọ̀ ìpolówó
+2016|Pa àwòṣe yìí rẹ́?
+2017|Pa ìpolówó {n} rẹ́ títí láé?
+2018|Àlàyé
+2019|Gba CSV rẹ̀ sílẹ̀
+2020|Gba CSV àpẹẹrẹ sílẹ̀
+2021|Àwọn ìkówọlé tẹ́lẹ̀
+2022|Àdírẹ́sì Econarca
+2023|Econarca ti so àwọn ọ̀wọ̀n rẹ pọ̀ mọ́ àwọn àyè rẹ̀. Yí àwọn tí kò tọ́ padà; àkọlé àti iye owó nìkan ni dandan.
+2024|Ṣàtúnṣe ní ọ̀kọ̀ọ̀kan
+2025|Ṣàtúnṣe àwòṣe
+2026|Gbogbo gbígbé USDC gidi láàrin Econarca àti blockchain, pẹ̀lú ìjápọ̀ láti ṣàyẹ̀wò rẹ̀ lórí olùwádìí gbogbogbò.
+2027|Àpẹẹrẹ fún àwòṣe náà
+2028|Kó jáde sí CSV
+2029|Àwọn àyè, ọ̀kan ní ìlà kọ̀ọ̀kan
+2030|Fáìlì
+2031|Fáìlì (CSV, TSV, Excel .xlsx, JSON tàbí XML, títí dé ọjà 5000)
+2032|Parí
+2033|Láti
+2034|Àwọn ìfúnni ọjà Google Merchant (XML) náà ń ṣiṣẹ́.
+2035|Ṣé o ti ní wọn nínú ìwé ìṣirò tẹ́lẹ̀?
+2036|Iye owó tó ga jùlọ
+2037|Ìpolówó mélòó
+2038|Mo ń lò ó gẹ́gẹ́ bí àyànfẹ́
+2039|Kó wọlé láti fáìlì
+2040|Kó ìpolówó wọlé
+2041|Kó ìpolówó wọlé láti fáìlì
+2042|Kó ọjà {n} wọlé
+2043|Kíkó fáìlì kan náà wọlé lẹ́ẹ̀kan sí i ń ṣe àtúnṣe iye owó, ọjà ìpamọ́ àti ọ̀rọ̀ àwọn ọjà tí ó ní kóòdù kan náà dípò ṣíṣẹ̀dá ẹ̀dà.
+2044|Àwọn àwòṣe ìpolówó
+2045|Gbé púpọ̀ sí i
+2046|Ẹ̀ka àkọ́kọ́ àwọn ọjà wọ̀nyí (fún ìwádìí àti ìfúnni àkọ́kọ́)
+2047|Ìfúnni àkọ́kọ́ lónìí: a ti lo {n} nínú {max}. Ìpolówó tí ó kọjá òpin ń dúró ní ṣọ́ọ̀bù rẹ àti nínú ìwádìí.
+2048|Àwọn àdírẹ́sì USDC mi
+2049|Àwọn gbígbé blockchain mi
+2050|Àwọn ẹ̀ka ṣọ́ọ̀bù mi
+2051|Orúkọ
+2052|Tuntun
+2053|Ẹ̀ka tuntun
+2054|Iye owó tuntun ní USDC
+2055|Àwòṣe tuntun
+2056|Kò sí gbígbé kankan síbẹ̀.
+2057|Kò sí ohun tí ó bá a mu. Gbìyànjú àwọn ọ̀rọ̀ mìíràn tàbí ẹ̀ka mìíràn.
+2058|Èyí tó pẹ́ jùlọ
+2059|USDC nìkan lórí nẹ́tíwọ́ọ̀kì yìí. Àwọn owó tàbí nẹ́tíwọ́ọ̀kì mìíràn yóò sọnù. Gbígbé blockchain kò ṣeé yí padà.
+2060|Nínú ṣọ́ọ̀bù mi nìkan
+2061|Tèmi nìkan
+2062|Ṣí sílẹ̀
+2063|Àwọn ojú-ìwé
+2064|Ti fi sílẹ̀
+2065|Fóònù
+2066|Àwòrán
+2067|Àwọn àwòrán fáìlì ń wọlé ní abẹ́lẹ̀; wọn yóò hàn lórí ìpolówó láàrin ìṣẹ́jú díẹ̀.
+2068|PrestaShop àti OpenCart: kíkó kátálọ́ọ̀gì jáde sí CSV.
+2069|Àwòtẹ́lẹ̀
+2070|Ti tẹ́lẹ̀
+2071|Iye owó inú fáìlì wà ní {c}. 1 {c} jẹ́ USDC mélòó?
+2072|Àlàyé ọjà: kóòdù, ọjà ìpamọ́, ipò, àwọn àwọ̀, àwọn ìwọ̀n
+2073|Àwọn ọjà máa ń hàn nígbà gbogbo ní ṣọ́ọ̀bù rẹ àti nínú ìwádìí. Àwọn ẹ̀ka fáìlì di ẹ̀ka ṣọ́ọ̀bù rẹ.
+2074|Fi sínú ẹ̀ka ṣọ́ọ̀bù
+2075|Àtúnṣe kíákíá
+2076|Ka fáìlì náà
+2077|USDC gidi
+2078|A kò tíì tan USDC gidi. Fún báyìí gbogbo nǹkan lórí Econarca jẹ́ USDC ìdánwò; ojú-ìwé yìí yóò kún nígbà tí USDC gidi bá bẹ̀rẹ̀.
+2079|Òfin ibùdó ìyanjú àríyànjiyàn
+2080|Ìlà
+2081|Àwọn ìlà
+2082|Àwọn ìlà tí a fò
+2083|Àwọn ìlà tí a ó fò
+2084|Fi pamọ́ kí o parí
+2085|Fi pamọ́ kí o lọ sí èyí tí ó kàn
+2086|Kọ́kọ́ fi ọ̀kan nínú àwọn àdírẹ́sì USDC rẹ pamọ́ nísàlẹ̀.
+2087|Fi àwòṣe pamọ́
+2088|Wá pẹ̀lú orúkọ tàbí kóòdù
+2089|Wo àwọn ìpolówó mi
+2090|Yàn
+2091|Yan gbogbo rẹ̀ lójú-ìwé yìí
+2092|Tà pẹ̀lú USDC gidi
+2093|Fi USDC ránṣẹ́ lórí nẹ́tíwọ́ọ̀kì {net} sí àdírẹ́sì yìí, láti ọ̀kan nínú àwọn àdírẹ́sì tí a fi pamọ́ nísàlẹ̀. A ó fi kún ìyókù owó rẹ lẹ́yìn ìfìdímúlẹ̀ díẹ̀.
+2094|Ṣètò iye owó
+2095|Ṣètò ọjà ìpamọ́
+2096|Ẹ̀ka ṣọ́ọ̀bù
+2097|Orúkọ ẹ̀ka ṣọ́ọ̀bù (òfo = kò sí)
+2098|Shopify: Products, Export.
+2099|Fi hàn nínú ìfúnni àkọ́kọ́
+2100|Àwọn ìwọ̀n (yà wọ́n sọ́tọ̀ pẹ̀lú kọ́mà)
+2101|Ti fò ó
+2102|Ti tà tán
+2103|Ìbẹ̀rẹ̀
+2104|Ọjà ìpamọ́
+2105|Ọjà ìpamọ́ (òfo = a kò kà á)
+2106|Dúró níbí
+2107|Ìrànlọ́wọ́
+2108|Àwòṣe (àṣàyàn)
+2109|Àwọn àwòṣe àti ẹ̀ka
+2110|Àwọn àwòṣe àti ẹ̀ka ṣọ́ọ̀bù
+2111|USDC ìdánwò
+2112|Ìyókù owó àdírẹ́sì Econarca lórí olùwádìí gbọ́dọ̀ máa bo USDC gidi gbogbo ọmọ orílẹ̀-èdè nígbà gbogbo; àyẹ̀wò ìwé àkọsílẹ̀ ní ojú-ìwé Àfihàn ń fi inú àwọn àkọọ́lẹ̀ hàn.
+2113|A ń tún èdìdì náà yà ní gbogbo ìgbà tí ọmọ orílẹ̀-èdè bá darapọ̀.
+2114|A ti fagi lé ìkówọlé yìí.
+2115|Kọ́kọ́ sàmì sí ó kéré tán ìpolówó kan.
+2116|Sí àdírẹ́sì mi
+2117|Àwọn gbígbé
+2118|Kọ́kọ́ tan ìgbésẹ̀ kejì (kóòdù ìjẹ́rìísí) nínú àkọọ́lẹ̀ rẹ.
+2119|Olùwádìí USDC
+2120|Ṣe àtúnṣe àwòtẹ́lẹ̀
+2121|Ti ṣe àtúnṣe
+2122|Gbé fáìlì ọjà láti ṣọ́ọ̀bù rẹ mìíràn sókè tàbí tábìlì tí o kún. Econarca ń dá àwọn ọ̀wọ̀n mọ̀ fúnra rẹ̀; ìwọ yóò ṣàyẹ̀wò wọn kí o sì rí àwòtẹ́lẹ̀ kí a tó tẹ ohunkóhun jáde.
+2123|Lo gbogbo èsì {n}
+2124|Lo ọ̀kan nínú àwọn àwòṣe mi
+2125|Kí ni
+2126|Nígbà wo
+2127|Nígbà wo (UTC)
+2128|Ibi tí fáìlì náà ti lè wá
+2129|Bí àwọn àwọ̀ tàbí ìwọ̀n bá wà, olùrà ń yan ọ̀kan kí ó tó sanwó. Bí ọjà ìpamọ́ bá wà, ìpolówó náà ń fi Ti tà tán hàn nígbà tí ó bá dé òdo.
+2130|Àpapọ̀ tí a yọ
+2131|WooCommerce: Ọjà, Kó jáde (CSV).
+2132|Kọ orúkọ àyè kan ní ìlà kọ̀ọ̀kan. Fún àkójọ fi àmì kólọ́ọ̀nì àti àwọn àṣàyàn tí a yà sọ́tọ̀ pẹ̀lú kọ́mà kún un, fún nọ́ńbà (nọ́ńbà), kí o sì fi * sí ìparí bí ó bá jẹ́ dandan. Àpẹẹrẹ: Àwọ̀: Dúdú, Funfun *
+2133|Kóòdù rẹ (SKU)
+2134|A ń fojú díwọ̀n orílẹ̀-èdè rẹ láti àdírẹ́sì ayélujára rẹ kí ààyè náà lè ṣí ní èdè rẹ; o lè yí méjèèjì padà nígbàkúùgbà.
+2135|Àwọn ẹ̀ka tìrẹ, tí a rí lójú-ìwé ṣọ́ọ̀bù rẹ. Àwọn ẹ̀ka àkọ́kọ́ Econarca ń wà bí wọ́n ṣe wà fún ìwádìí àti ìfúnni àkọ́kọ́.
+2136|eBay: Seller Hub, Ìjábọ̀, Àwọn ìgbàsílẹ̀, ìpolówó tí ń ṣiṣẹ́ (CSV) tàbí fáìlì File Exchange.
+2137|àwọn àyè
+2138|ìpolówó
+2139|tí a ṣẹ̀dá láti ọwọ́
+2140|kò sí nínú fáìlì
+2141|a kò tíì ṣètò rẹ̀
+2142|ojú-ìwé {p} nínú {n}
+2143|tí a dábàá láti ọwọ́
+2144|gidi
+2145|USDC gidi
+2146|yíká
+2147|òṣìṣẹ́
+2148|ọjà ìpamọ́
+2149|USDC ìdánwò
+2150|bẹ́ẹ̀ni
+2151|Ìpolówó tuntun {a}, ti ṣe àtúnṣe {b}, ti fò {c}.
+2152|Ọjà {a} ti ṣetán, a ó fo ìlà {b}.
+2153|Ìpolówó {n}
+2154|Ìlà {n}
+2155|Ìtajà àti ẹ̀rọ ayélujára alásopọ̀
+2156|Òfin àti ìwé
+2157|Orin àti ohùn
+2158|Ìṣàkóso àti ìrànlọ́wọ́ oníbàárà
+2159|Ìkólọ àti ìrìnnà
+2160|Àtúnṣe ẹ̀rọ àti fóònù
+2161|Irun àti ẹwà
+2162|Ìtọ́jú àti títọ́jú ọmọ
+2163|Ayẹyẹ àti ìpèsè oúnjẹ
+2164|Ìrànlọ́wọ́ kọ̀ǹpútà
+2165|Àtúnṣe ọkọ̀
+2166|Fóònù àti ohun èlò àfikún
+2167|Kọ̀ǹpútà àti tábúlẹ́ẹ̀tì
+2168|Ohun èlò iná mànàmáná ilé
+2169|Ọgbà àti ṣe-é-fúnra-rẹ
+2170|Irinṣẹ́
+2171|Ọmọ ọwọ́ àti ọmọdé
+2172|Ohun ìṣeré àti eré
+2173|Bàtà àti àpò
+2174|Ìwé, fíìmù àti orin
+2175|Ọ́fíìsì àti ilé-ìwé
+2176|Ẹ̀yà ara ọkọ̀
+2177|Iṣẹ́ ọnà àti ohun ìkójọ
+2178|Ilé-iṣẹ́ àti òwò
+2179|Ayẹyẹ àti ẹ̀bùn
+2180|Ilé àti ọgbà
+2181|Ohun mímu
+2182|Ẹran àti ẹja
+2183|Iṣẹ́ ọwọ́ àdúgbò
+2184|Tuntun, òmíràn (àpótí tí a ti ṣí)
+2185|Tí a tún ṣe
+2186|Ti lò ó
+2187|Fún ẹ̀yà ara tàbí tí ó bàjẹ́
+2188|Ìpín rẹ
+2189|Gbogbo ohun tí a kà sí ìpín rẹ láti inú owó àwọn olùkópa, àti gbogbo ohun tí a kò kà, pẹ̀lú ọjọ́. Àwọn ìsanwó ń wọ inú ìyókù owó rẹ ní Econarca.
+2190|Bí a ṣe ń ṣírò ìpín rẹ
+2191|Àwọn títà tìrẹ: nígbà tí a bá tú owó olùrà sílẹ̀ fún ọ, Econarca ń mú owó iṣẹ́ rẹ̀. Ìdá 70 nínú owó iṣẹ́ yẹn ni a kà sí àmì fún ọ.
+2192|Àwọn tí o pè: nígbà tí ọmọ orílẹ̀-èdè tí o pè, tí ó ń gbé ní orílẹ̀-èdè rẹ, bá tà nǹkan, gbogbo owó iṣẹ́ náà ni a kà sí àmì fún ọ ní oṣù 24 àkọ́kọ́ ọmọ orílẹ̀-èdè yẹn.
+2193|Ìdúróṣinṣin: a ń fi 1.0 sọ àwọn àmì rẹ di púpọ̀ ní oṣù àkọ́kọ́ rẹ gẹ́gẹ́ bí ọmọ orílẹ̀-èdè, ó sì ń pọ̀ sí i lọ́gbọọgba títí dé 2.0 lẹ́yìn oṣù 24.
+2194|Owó orílẹ̀-èdè: ní oṣù kọ̀ọ̀kan, ìdá {p} nínú èrè tí a rí ní orílẹ̀-èdè rẹ ni a ń pín fún àwọn ọmọ orílẹ̀-èdè rẹ̀ gẹ́gẹ́ bí àmì wọn. Bí àwọn olùkópa bá jẹ́ 20 tàbí jù bẹ́ẹ̀ lọ, kò sí ẹni tí yóò gba ju ìdá 5 owó náà.
+2195|Nígbà wo: a ń ka títà ní oṣù tí a tú owó sílẹ̀ fún olùtà. A ń san oṣù yẹn ní ọjọ́ {d} lẹ́yìn tí ó parí, lẹ́yìn tí Econarca ti ṣàyẹ̀wò rẹ̀. A kì í ka títà tí a dá owó rẹ̀ padà tàbí tí a fagi lé, títà tí ó ṣì wà ní ìpamọ́ tàbí nínú àríyànjiyàn sì máa ń kà nígbà tí a bá tú owó sílẹ̀ nìkan.
+2196|Àpẹẹrẹ láti ìbẹ̀rẹ̀ dé òpin
+2197|Ní oṣù Kẹta o ta ọjà kan ní USDC 200. Owó iṣẹ́ ṣọ́ọ̀bù jẹ́ ìdá {r}, nítorí náà Econarca mú USDC {f}: o gba àmì {p} (70%).
+2198|Ana, tí o pè, ta ní USDC 500 ní oṣù Kẹta. Econarca mú USDC {f}: o gba àmì {f} (100%, oṣù kẹta rẹ̀ ni).
+2199|O ti jẹ́ ọmọ orílẹ̀-èdè fún oṣù 12, nítorí náà ìdúróṣinṣin jẹ́ 1.5: ({a} + {b}) x 1.5 = àmì {c}.
+2200|Gbogbo ọmọ orílẹ̀-èdè rẹ papọ̀ ní àmì {t} ní oṣù Kẹta, owó orílẹ̀-èdè fún oṣù Kẹta sì jẹ́ USDC 1,000. Ìpín rẹ: {c} / {t} = 1%, ìyẹn USDC 10.00.
+2201|Oṣù Kẹta parí ní ọjọ́ 31; lẹ́yìn ìdúró ọjọ́ {d}, a lè san oṣù náà láti ọjọ́ 30 oṣù Kẹrin. Lẹ́yìn tí Econarca ti ṣàyẹ̀wò rẹ̀, USDC 10.00 wọ inú ìyókù owó rẹ. Bí wọ́n bá ti dá owó olùrà Ana padà, a kì bá tí ka títà rẹ̀, ìwọ ì bá sì gba díẹ̀.
+2202|Econarca ń ṣàyẹ̀wò gbogbo ìsanwó kí ó tó ṣe é, ó sì lè dá ìsanwó dúró, fún àpẹẹrẹ nígbà tí ó bá rí títà èké láàrin àwọn àkọọ́lẹ̀ tí ó so pọ̀. A kì í san nǹkankan fún ìforúkọsílẹ̀ nìkan.
+2203|Oṣù dé oṣù
+2204|Oṣù
+2205|Àwọn títà rẹ: owó iṣẹ́
+2206|Àwọn ọmọ orílẹ̀-èdè tí a pè: owó iṣẹ́
+2207|Ìdúróṣinṣin
+2208|Àmì
+2209|Ìsanwó
+2210|kò sí nǹkankan lóṣù yìí
+2211|à ń ṣàyẹ̀wò
+2212|láti
+2213|Kò sí àmì síbẹ̀. Wọ́n ń bẹ̀rẹ̀ pẹ̀lú títà rẹ àkọ́kọ́ tí a tú owó rẹ̀ sílẹ̀ tàbí títà àkọ́kọ́ ọmọ orílẹ̀-èdè tí o pè.
+2214|Àwọn títà tí a kà fún ọ
+2215|Títà
+2216|Owó iṣẹ́
+2217|Ipò
+2218|A kà á ní
+2219|ìwọ
+2220|ìdánwò
+2221|nínú àríyànjiyàn
+2222|ìsanwó láti
+2223|kò kà
+2224|nígbà tí a bá tú owó sílẹ̀
+2225|Kò sí nǹkankan síbẹ̀.
+2226|Darapọ̀
+2227|A kà á fún ọ títí dé
+2228|Àwọn títà tí ó parí
+2229|Owó iṣẹ́ láti ọ̀dọ̀ wọn
+2230|ó ń gbé ní orílẹ̀-èdè mìíràn: kò kà
+2231|Àwọn ìsanwó tí o gbà
+2232|A san án ní
+2233|Owó nẹ́tíwọ́ọ̀kì àti owó iṣẹ́ Econarca
+2234|Ìnáwó méjì tí ó yàtọ̀ ló wà, a kì í sì da wọ́n pọ̀ láéláé.
+2235|Owó iṣẹ́ Econarca
+2236|Ìdá kan nínú títà kọ̀ọ̀kan tí Econarca ń mú nígbà tí a bá tú owó sílẹ̀ fún olùtà. Iye rẹ̀ wà ní gbangba ní ojú-ìwé Àfihàn. A ń pín apá kan èrè owó iṣẹ́ fún àwọn ọmọ orílẹ̀-èdè tí ń kópa.
+2237|Owó nẹ́tíwọ́ọ̀kì
+2238|USDC wà lórí blockchain. Gbígbé kọ̀ọ̀kan lórí blockchain ń ná owó kékeré tí a ń san fún nẹ́tíwọ́ọ̀kì (kì í ṣe Econarca). Lórí nẹ́tíwọ́ọ̀kì tí Econarca ń lò, ó sábà máa ń jẹ́ apá kékeré kan nínú sẹ́ǹtì; Econarca ń fi owó náà hàn kí o tó fìdí múlẹ̀.
+2239|Ohun tí ó ń ṣẹlẹ̀
+2240|Lórí blockchain?
+2241|Owó nẹ́tíwọ́ọ̀kì
+2242|O fi USDC láti inú àpò owó rẹ tàbí ọjà pàṣípààrọ̀ sí àdírẹ́sì Econarca rẹ
+2243|Àpò owó rẹ tàbí ọjà pàṣípààrọ̀ rẹ ń san fún gbígbé sí àdírẹ́sì rẹ. Gbígbé e lọ sí àpò ìpamọ́ Econarca ń ná owó kékeré kejì, tí a ń yọ kúrò nínú iye tí a gbà.
+2244|O ra nǹkan: owó lọ sí ìpamọ́
+2245|rárá
+2246|kò sí: USDC ti wà nínú àpò ìpamọ́ Econarca tẹ́lẹ̀; àkọsílẹ̀ nìkan ló ń yí padà
+2247|A tú owó sílẹ̀ fún olùtà
+2248|kò sí
+2249|A dá owó olùrà padà
+2250|O gba ìpín rẹ láti inú owó àwọn olùkópa
+2251|kò sí: ó ń wọ inú ìyókù owó rẹ ní Econarca
+2252|O fi USDC ránṣẹ́ síta: sí àpò owó rẹ, sí ẹlòmíràn tàbí sí ọjà pàṣípààrọ̀
+2253|ìwọ ni o ń san án, a ń fi hàn kí o tó fìdí múlẹ̀, a sì ń fi kún iye náà
+2254|Econarca ń tọ́jú USDC ọmọ orílẹ̀-èdè kọ̀ọ̀kan nínú àpò ìpamọ́ tirẹ̀, nítorí náà rírà, títà, dídá owó padà àti ìsanwó nínú Econarca kì í gbé owó kankan lórí blockchain, kò sì sí owó nẹ́tíwọ́ọ̀kì. A ń lo blockchain nígbà tí USDC bá ń wọlé tàbí ń jáde nìkan. Gbogbo irú gbígbé bẹ́ẹ̀ ni a kọ sínú olùwádìí gbogbogbò.
+2255|Gba USDC
+2256|Àdírẹ́sì USDC àdáni rẹ. Fi USDC ránṣẹ́ sí i láti inú àpò owó tàbí ọjà pàṣípààrọ̀ èyíkéyìí, lórí nẹ́tíwọ́ọ̀kì {net} nìkan.
+2257|Owó nẹ́tíwọ́ọ̀kì: nẹ́tíwọ́ọ̀kì ń gba owó lọ́wọ́ ẹni tí ó fi ránṣẹ́ fún gbígbé sí àdírẹ́sì yìí. Lẹ́yìn náà Econarca ń gbé USDC lọ sí àpò ìpamọ́ rẹ̀, èyí tí ó ń ná nǹkan bí USDC {f} báyìí; a ń yọ ọ́ kúrò nínú iye tí a gbà. Econarca kò mú nǹkankan nínú rẹ̀.
+2258|Gba àdírẹ́sì USDC tìrẹ láti gba owó láti inú àpò owó tàbí ọjà pàṣípààrọ̀ èyíkéyìí.
+2259|Ṣẹ̀dá àdírẹ́sì USDC mi
+2260|Fi USDC ránṣẹ́
+2261|Sí àdírẹ́sì: àpò owó rẹ, àpò owó ẹlòmíràn tàbí ọjà pàṣípààrọ̀
+2262|Owó nẹ́tíwọ́ọ̀kì báyìí: USDC {f}, a ń fi kún iye náà, a sì ń san án fún nẹ́tíwọ́ọ̀kì, kì í ṣe Econarca.
+2263|Àpapọ̀ tí a yọ kúrò nínú ìyókù owó rẹ
+2264|owó nẹ́tíwọ́ọ̀kì
+2265|A kì í san nǹkankan fún ìforúkọsílẹ̀ nìkan.
+2266|Ìpín rẹ: bí a ṣe ń ṣírò rẹ̀, pẹ̀lú àpẹẹrẹ
+2267|Owó nẹ́tíwọ́ọ̀kì
+2268|Àdírẹ́sì USDC àdáni rẹ ti ṣetán.
+2269|Àwọn àdírẹ́sì àdáni kò tíì ṣetán. Gbìyànjú lẹ́yìn náà.
+2270|Àdírẹ́sì inú Econarca nìyí. Láti san owó fún ọmọ orílẹ̀-èdè, lo Econarca fúnra rẹ̀: kò sí owó nẹ́tíwọ́ọ̀kì.
+2271|Àdírẹ́sì gbọ́dọ̀ jẹ́ 0x àti lẹ́tà àti nọ́ńbà 40 lẹ́yìn rẹ̀.
+2272|A ti gbé e lọ sí àpò ìpamọ́
+2273|A ti san owó nẹ́tíwọ́ọ̀kì fún gbígbé
+2274|Ìyókù owó rẹ gbọ́dọ̀ tó fún iye náà àti owó nẹ́tíwọ́ọ̀kì.
+2275|A kò gba ímeèlì títà.
+2276|Àwọn ìfilọ̀ tí a kò béèrè fún nípa iṣẹ́ wẹ́ẹ̀bù, SEO, ìpolówó ọjà àti irú wọn ni a ń fi sínú àkójọ dúdú láìfọwọ́yí, a sì ń jábọ̀ wọn bí spam fún olùpèsè ímeèlì ẹni tí ó fi ránṣẹ́.
+2277|Econarca fúnra rẹ̀ ló ń kọ́ àti ń ṣàkóso àwọn iṣẹ́ wọ̀nyí. Tí o bá fẹ́ fi ọgbọ́n SEO tàbí ìpolówó ọjà rẹ hàn, di aráàlú kí o sì mú àwọn ènìyàn gidi tí ń ṣòwò níbí wá: o ń gba kọ́míṣọ̀n láti inú ìdúnàádúrà wọn, èyí sì ni ọ̀nà kan ṣoṣo tí a fi ń sanwó fún iṣẹ́ lórí Econarca.
+2278|Econarca jẹ́ ìmọ̀tuntun tí o lè ṣe ìrànlọ́wọ́ láti kọ́ fún ìgbésí ayé tó dára jù, tàbí kí o kàn máa bá ọ̀nà rẹ lọ.
+2279|Àwọn aráàlú tí wọ́n ní àkọọ́lẹ̀ Econarca nìkan ló lè fi ìfiránṣẹ́ àti ìròyìn ránṣẹ́. Kọ́kọ́ wọlé tàbí di aráàlú.
+2280|Àyẹ̀wò spam: kọ èsì àròpọ̀ náà
+2281|Ìfiránṣẹ́ náà dàbí èyí tí ẹ̀rọ fi ránṣẹ́, a kò sì fi ránṣẹ́.
+2282|Àyẹ̀wò náà ti parí àkókò. Yanjú àròpọ̀ tuntun kí o sì tún fi ránṣẹ́.
+2283|Fọ́ọ̀mù náà ti yára jù. Dúró díẹ̀ kí o sì tún fi ránṣẹ́.
+2284|Èsì náà kò tọ́. Gbìyànjú àròpọ̀ tuntun.
+2285|Ènìyàn gidi nìkan.
+2286|Gbogbo àkọọ́lẹ̀ jẹ́ ti ènìyàn tàbí ilé-iṣẹ́ gidi tí ó ní ìdánimọ̀ gidi. Àwọn àkọọ́lẹ̀ tí a ṣí láti fi spam kún àwọn ètò wa ni a ń pa rẹ́, a ń fòfin dè wọ́n títí láé, a sì ń jábọ̀ wọn fún àwọn aláṣẹ.
+2287|Títí tí o fi jẹ́rìí ìdánimọ̀ rẹ pẹ̀lú ìwé ìdánimọ̀ tàbí ìwé ilé-iṣẹ́, o lè fi nǹkan sí àwọn ojú-ewé gbogbogbò bíi àtẹ̀jáde ní ẹ̀ẹ̀kan ṣoṣo ní ọjọ́ méjì-méjì.
+2288|Mo forúkọ sílẹ̀ pẹ̀lú ìdánimọ̀ gidi mi, mo sì gba àwọn òfin wọ̀nyí.
+2289|Jẹ́rìí pé o forúkọ sílẹ̀ pẹ̀lú ìdánimọ̀ gidi rẹ, o sì gba àwọn òfin ìdènà spam.
+2290|Àwọn ímeèlì spam nípa iṣẹ́ wẹ́ẹ̀bù, SEO tàbí ìpolówó ọjà ni a ń fi sínú àkójọ dúdú, a sì ń jábọ̀ wọn láìfọwọ́yí. Ṣé o fẹ́ fi ọgbọ́n rẹ hàn? Di aráàlú, mú àwọn ènìyàn gidi tí ń ṣòwò wá, kí o sì jèrè kọ́míṣọ̀n.
+2291|Ìkéde
+2292|ID ẹ̀wọ̀n
+2293|Econarca ń fi ránṣẹ́ lórí nẹ́tíwọ́ọ̀kì {net} nìkan. Ríi dájú pé àpamọ́wọ́ tàbí pàṣípààrọ̀ tí o ń fi ránṣẹ́ sí ń gba USDC lórí {net}; bí bẹ́ẹ̀ kọ́, owó náà lè sọnù.
+2294|Àdírẹ́sì olùgbà ń gba USDC lórí {net}.
+2295|Jẹ́rìí pé àdírẹ́sì olùgbà ń gba USDC lórí nẹ́tíwọ́ọ̀kì yìí.
+2296|Owó-ibodè inú eré àti kọ́sítọ́mù gidi jẹ́ nǹkan méjì tó yàtọ̀.
+2297|Owó-ibodè ìkówọlé àti ìkójáde Econarca jẹ́ apá kan eré náà: gómìnà orílẹ̀-èdè kọ̀ọ̀kan, tí àwọn aráàlú dìbò yàn, ló ń pinnu ìwọ̀n, owó náà sì ń lọ sínú àpò ìṣúra orílẹ̀-èdè náà, tí a ń pín láàrin àwọn aráàlú fún ire gbogbo ènìyàn.
+2298|Owó kọ́sítọ́mù gidi, VAT àti òfin fún ẹrù gidi tí a ń fi ránṣẹ́ láàrin àwọn orílẹ̀-èdè gidi yàtọ̀. Àwọn orílẹ̀-èdè gidi ló ń pinnu wọn lẹ́yìn Econarca, olùrà àti olùtà sì gbọ́dọ̀ tẹ̀lé wọn. Econarca kì í gbà wọ́n, owó-ibodè inú eré kò sì rọ́pò wọn.
+2299|Owó-ibodè ìkówọlé ni owó-ibodè inú eré ti orílẹ̀-èdè olùrà. Owó kọ́sítọ́mù àti owó-orí gidi fún fífi ẹrù gidi ránṣẹ́ yàtọ̀, wọ́n sì ń tẹ̀lé òfin àwọn orílẹ̀-èdè gidi.
+2300|Síwájú sí i
+2301|Èyí ni owó-ibodè inú eré; ó ń lọ sínú àpò ìṣúra orílẹ̀-èdè rẹ. Àwọn orílẹ̀-èdè gidi ló ń pinnu kọ́sítọ́mù gidi fún ẹrù gidi, kì í ṣe níbí.
+2302|nínú eré, sí àpò ìṣúra; kọ́sítọ́mù gidi yàtọ̀
+2303|Iye pàṣípààrọ̀ owó
+2304|Iye tí USDC 1 jẹ́ nínú owó gidi. USDC jẹ́ dọ́là oní-nọ́ńbà: a lè pàrọ̀ USDC 1 sí dọ́là Amẹ́ríkà 1. Iye náà ń yí padà lójoojúmọ́; báńkì tàbí pàṣípààrọ̀ rẹ lè fún ọ ní iye tó yàtọ̀ díẹ̀.
+2305|Owó
+2306|orílẹ̀-èdè rẹ
+2307|Iye tí USDC 1 jẹ́ nínú yúrò, dọ́là, yẹ́ẹ̀nì àti gbogbo owó mìíràn, a ń ṣe ìmúdójúìwọ̀n rẹ̀ lójoojúmọ́.
+2308|Jẹ́rìí ìdánimọ̀ rẹ
+2309|Econarca wà fún ènìyàn gidi àti ilé-iṣẹ́ gidi. Àwọn aráàlú tí a ti jẹ́rìí ń fi nǹkan síta lómìnira; títí di ìgbà náà o lè fi nǹkan sí àwọn ojú-ewé gbogbogbò bíi àtẹ̀jáde àti gbàgede ní ẹ̀ẹ̀kan ní ọjọ́ méjì-méjì.
+2310|A ti jẹ́rìí ìdánimọ̀ rẹ.
+2311|Àwọn ìwé rẹ ń dúró de àyẹ̀wò.
+2312|Ìwọ yóò gba ímeèlì nígbà tí a bá yẹ̀ wọ́n wò.
+2313|A kò gba àwọn ìwé rẹ tó kẹ́yìn.
+2314|Mo ń jẹ́rìí
+2315|ara mi, pẹ̀lú ìwé ìdánimọ̀
+2316|ilé-iṣẹ́ mi, pẹ̀lú àwọn ìwé ìforúkọsílẹ̀ rẹ̀
+2317|Orúkọ òfin ní kíkún, tàbí orúkọ ilé-iṣẹ́ tí a forúkọ rẹ̀ sílẹ̀
+2318|Ìwé
+2319|Káàdì ìdánimọ̀
+2320|Ìwé àṣẹ ìwakọ̀
+2321|Ìwé ẹ̀rí ìforúkọsílẹ̀ ilé-iṣẹ́
+2322|Nọ́ńbà ìforúkọsílẹ̀ ilé-iṣẹ́ (fún ilé-iṣẹ́ nìkan)
+2323|Àwọn fọ́tò ìwé náà: iwájú, ẹ̀yìn àti fọ́tò rẹ tí o di í mú (títí dé 3)
+2324|Ẹgbẹ́ àyẹ̀wò Econarca nìkan ló ń rí àwọn fọ́tò wọ̀nyí. A ń pa wọ́n rẹ́ ní ọjọ́ 30 lẹ́yìn ìpinnu; èsì nìkan ni a ń tọ́jú.
+2325|Fi ránṣẹ́ fún àyẹ̀wò
+2326|Ìdánimọ̀ tí a ti jẹ́rìí
+2327|O ṣeun. Àwọn ìwé rẹ ń dúró de àyẹ̀wò; ìwọ yóò gba ìfiránṣẹ́ nígbà tí a bá yẹ̀ wọ́n wò.
+2328|Títí tí a ó fi jẹ́rìí ìdánimọ̀ rẹ, o lè fi nǹkan síbí ní ẹ̀ẹ̀kan ní ọjọ́ méjì-méjì. Jẹ́rìí ìdánimọ̀ rẹ láti fi púpọ̀ sí i síta.
+2329|A ti jẹ́rìí ìdánimọ̀ rẹ tẹ́lẹ̀.
+2330|Àwọn ìwé rẹ ti ń dúró de àyẹ̀wò tẹ́lẹ̀.
+2331|Kọ orúkọ òfin rẹ ní kíkún, tàbí orúkọ ilé-iṣẹ́ tí a forúkọ rẹ̀ sílẹ̀.
+2332|Kọ nọ́ńbà ìforúkọsílẹ̀ ilé-iṣẹ́.
+2333|Fi fọ́tò ìwé náà kún un.
+2334|A ti dá yíyọ owó dúró lórí àkọọ́lẹ̀ rẹ nígbà tí Econarca ń yẹ̀ ẹ́ wò. Kọ̀wé sí àtìlẹ́yìn tí o bá nílò ìrànlọ́wọ́.
+2335|Ó ṣeé yọ: {a} USDC. A dá dúró láti inú títà àìpẹ́: {h} USDC, yóò di òmìnira ní {d}.
+2336|Owó títà ṣeé yọ ní ọjọ́ {n} lẹ́yìn tí a tú owó olùrà sílẹ̀ fún ọ. Àwọn olùtà tuntun ń dúró fún ọjọ́ 14; lẹ́yìn ọjọ́ 90 àti títà 10 tí a parí láìsí pé o pàdánù àríyànjiyàn, ìdúró jẹ́ ọjọ́ 7. Èyí ń dáàbò bo àwọn olùrà àti àwọn olùtà olóòótọ́ lọ́wọ́ jìbìtì.
+2337|Apá kan nínú owó rẹ wá láti inú títà àìpẹ́, a sì tún ń dá a dúró. O lè yọ ọ́ nígbà tí ìdádúró bá parí; ọjọ́ náà wà nínú àpamọ́wọ́ rẹ.
+2338|A ti sanwó, ó ń dúró de olùtà
+2339|À ń pèsè àṣẹ náà
+2340|A ti fi ránṣẹ́
+2341|Ó ti dé
+2342|A ti gbà á
+2343|Ipò lọ́dọ̀ olùfiránṣẹ́
+2344|Mo ń pèsè àṣẹ náà
+2345|Fún àwọn ẹrù, tẹ nọ́ńbà ìtọpinpin láti ọ̀dọ̀ ilé-iṣẹ́ ìfiránṣẹ́ tàbí ọ́fíìsì ìfìwéránṣẹ́. Econarca ń tọpinpin ẹrù náà, ó sì ń sàmì sí àṣẹ náà pé ó ti dé nígbà tí olùfiránṣẹ́ bá ṣe bẹ́ẹ̀.
+2346|A fi lé lọ́wọ́ fúnra wa, láìsí olùfiránṣẹ́
+2347|Sàmì sí i pé a ti fi ránṣẹ́
+2348|A kò lè yí àṣẹ yìí padà báyìí.
+2349|Tẹ nọ́ńbà ìtọpinpin láti ọ̀dọ̀ ilé-iṣẹ́ ìfiránṣẹ́ tàbí ọ́fíìsì ìfìwéránṣẹ́, tàbí yan fífi lé lọ́wọ́.
+2350|Olùrà ń rí i pé o ń pèsè àṣẹ náà.
+2351|A ti sàmì sí i pé a ti fi ránṣẹ́. Olùrà lè tọpinpin ẹrù náà.
+2352|Ìwé owó
+2353|Àwọn ìwé owó
+2354|Nígbà tí iṣẹ́ òwò kan bá tà lórí Econarca, ìwé owó máa ń jáde láìfọwọ́yí nígbà tí títà bá parí, pẹ̀lú àlàyé àwọn ẹgbẹ́ méjèèjì àti iye owó ní USDC àti ní owó ìbílẹ̀ ẹgbẹ́ kọ̀ọ̀kan ní àkókò náà. Olùtà àti olùrà rí i níbí, wọ́n sì lè tẹ̀ ẹ́ jáde tàbí fi pamọ́ bí PDF.
+2355|Àlàyé ìwé owó rẹ
+2356|Nọ́ńbà owó-orí tàbí VAT (àṣàyàn)
+2357|Tí o bá fi sílẹ̀ ní òfo, Econarca yóò lo ìdánimọ̀ rẹ tí a ti jẹ́rìí, àlàyé ilé-iṣẹ́ láti ojú-ewé ilé ìtajà rẹ àti ìlú àti orílẹ̀-èdè rẹ.
+2358|Ọjọ́
+2359|Ìdánwò
+2360|Kò sí ìwé owó síbẹ̀. Wọ́n máa ń hàn nígbà tí títà iṣẹ́ òwò kan bá parí.
+2361|Láti fi ìwé owó jáde fún títà rẹ, ṣí ojú-ewé ilé ìtajà.
+2362|Ojú-ewé ilé ìtajà
+2363|Tẹ̀ jáde tàbí fi pamọ́ bí PDF
+2364|USDC ìdánwò: a kò san owó gidi kankan. Èyí kì í ṣe ìwé owó-orí.
+2365|Nọ́ńbà owó-orí tàbí VAT
+2366|Ìdánimọ̀ tí a ti jẹ́rìí lórí Econarca
+2367|Iye
+2368|Iye ní owó ìbílẹ̀ ní àkókò títà
+2369|USDC jẹ́ dọ́là oní-nọ́ńbà (1 USDC = dọ́là Amẹ́ríkà 1). A kọ iye pàṣípààrọ̀ sílẹ̀ ní {at}, orísun: {src}. Àjọ owó-orí rẹ lè béèrè iye tirẹ̀ tí ó jẹ́ ti ìjọba (fún àpẹẹrẹ iye báńkì àpapọ̀ ọjọ́ náà).
+2370|Econarca ló fi jáde láìfọwọ́yí láti inú àlàyé tí olùtà àti olùrà fún ní àkọsílẹ̀ wọn. Olùtà ló ní ojúṣe láti tẹ̀lé òfin ìwé owó àti owó-orí orílẹ̀-èdè rẹ̀, bíi ètò ìwé owó orí ẹ̀rọ ti orílẹ̀-èdè.
+2371|Owó-ibodè ìkówọlé inú eré (àpò ìṣúra orílẹ̀-èdè lórí Econarca, kì í ṣe owó-orí gidi)
+2372|A ti fi pamọ́. Àwọn ìwé owó tuntun yóò lo àlàyé yìí.
+2373|Iye owo kan ko le ju ohun ti aba naa beere lọ.
+2374|Apapọ iye owo naa ju isuna ipele yii lọ.
+2375|A ti yí ifiranṣẹ naa pada.
+2376|A ti yí asọye naa pada.
+2377|A ti yí ikede naa pada.
+2378|Onkọwe nikan lo le yí ikede yii pada.

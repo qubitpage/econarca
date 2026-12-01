@@ -1,0 +1,326 @@
+#construction|site|Construction and renovation
+General builder
+Bricklayer and mason
+Carpenter and joiner
+Roofer
+Tiler
+Plasterer and drywall installer
+Painter and decorator
+Flooring installer
+Window and door fitter
+Insulation and facade installer
+Concrete and foundations
+Scaffolder
+Demolition and excavation
+Paving and landscaping contractor
+Architect
+Structural engineer
+Land surveyor
+Site manager
+Interior designer
+#installations|trades|Installations and home repairs
+Plumber
+Electrician
+Heating engineer
+Gas fitter
+Air conditioning and ventilation
+Solar panel installer
+Locksmith
+Appliance repair
+Handyman
+Chimney sweep
+Pest control
+Alarm and camera installer
+Well drilling and water systems
+Lift and elevator technician
+#cleaning|trades|Cleaning, garden and household
+House cleaning
+Office and commercial cleaning
+Window cleaning
+Carpet and upholstery cleaning
+Laundry and ironing
+Gardener
+Tree surgeon
+Housekeeper
+Removals
+Waste and rubble removal
+Snow clearing
+#vehicles|depot|Vehicles and transport
+Car mechanic
+Auto electrician
+Body shop and car painting
+Tyre service
+Car wash and detailing
+Vehicle inspection
+Motorcycle repair
+Bicycle repair
+Taxi and private driver
+Courier and delivery
+Haulage and trucking
+Bus and coach driver
+Towing and roadside help
+Driving instructor
+Car and van rental
+Farm machinery repair
+Boat repair and services
+#farming|farm|Farming, forestry and fishing
+Crop farmer
+Vegetable grower
+Fruit grower
+Livestock farmer
+Dairy farmer
+Poultry and eggs
+Beekeeper
+Winegrower
+Shepherd
+Fisherman and fish farmer
+Forester and logger
+Plant nursery
+Farm contractor
+Mushroom grower
+Herb and flower grower
+Agronomist
+#food|foodmarket|Food and drink
+Bakery
+Pastry and cakes
+Butcher
+Cheese maker
+Restaurant
+Cafe
+Fast food and takeaway
+Catering
+Cook
+Bartender and barista
+Waiter
+Preserves and home-made food
+Brewery, winery or distillery
+Grocery shop
+Market stall
+Miller
+Ice cream and sweets
+#retail|street|Shops and goods
+Clothing and shoes
+Electronics and phones
+Computers and accessories
+Furniture
+Home and garden goods
+Building materials
+Tools and hardware
+Books and stationery
+Toys and children's goods
+Sports goods
+Cosmetics and perfume
+Jewellery and watches
+Flowers and plants
+Pet supplies
+Pharmacy and health products
+Antiques and collectibles
+Auto parts
+Second-hand shop
+Gifts and souvenirs
+Musical instruments
+Online shop
+#crafts|workshop|Crafts and manufacturing
+Tailor and seamstress
+Shoemaker
+Furniture maker
+Blacksmith and metalworker
+Welder
+Potter and ceramics
+Glassworker
+Goldsmith and jeweller
+Leatherworker
+Upholsterer
+Print shop
+Stonemason
+Knitting and textiles
+Candle and soap maker
+Toy maker
+Machinist and CNC operator
+3D printing
+Packaging maker
+Factory operator
+Watch and clock repair
+Phone and electronics repair
+#it|studio|Technology and software
+Software developer
+Web developer
+Mobile app developer
+Game developer
+Data analyst
+AI and machine learning engineer
+System administrator
+Cybersecurity specialist
+IT support and computer repair
+Network installer
+Database administrator
+Software tester
+UX and UI designer
+Electronics and embedded engineer
+Robotics engineer
+Cloud and hosting services
+#design|studio|Design, media and arts
+Graphic designer
+Illustrator
+Photographer
+Videographer and video editor
+Animator and 3D artist
+Musician
+Singer
+DJ and sound technician
+Actor and performer
+Painter and sculptor
+Writer and copywriter
+Journalist
+Translator and interpreter
+Voice-over artist
+Fashion designer
+Tattoo artist
+Editor and proofreader
+#marketing|studio|Marketing and sales
+Digital marketing
+Social media manager
+SEO specialist
+Advertising
+Public relations
+Sales agent
+Market research
+Event promoter
+Brand consultant
+Call centre and customer support
+#business|registry|Business, finance and law
+Accountant
+Bookkeeper
+Tax adviser
+Auditor
+Lawyer
+Notary
+Financial consultant
+Insurance agent
+Business consultant
+Recruitment and human resources
+Project manager
+Virtual assistant
+Secretary and office administration
+Real estate agent
+Property manager
+Customs broker
+Loan and mortgage broker
+Company founder or manager
+#education|registry|Education and training
+School teacher
+Private tutor
+Language teacher
+Music teacher
+Kindergarten teacher
+University lecturer
+Vocational trainer
+Sports coach
+Dance teacher
+Exam preparation
+Special needs educator
+Librarian
+Online course creator
+#health|registry|Health and care
+Doctor
+Dentist
+Nurse
+Pharmacist
+Physiotherapist
+Psychologist and therapist
+Optician
+Dietitian
+Midwife
+Elderly care
+Babysitter and nanny
+Massage therapist
+Veterinarian
+Dental technician
+Paramedic
+Speech therapist
+Medical laboratory technician
+#beauty|street|Beauty and wellbeing
+Hairdresser
+Barber
+Beautician
+Manicure and pedicure
+Make-up artist
+Spa and sauna
+Personal trainer
+Yoga and pilates instructor
+#tourism|street|Tourism, hospitality and events
+Hotel or guesthouse
+Rural tourism
+Tour guide
+Travel agent
+Event planner
+Wedding services
+Children's entertainer
+Venue rental
+Camping
+Mountain and ski guide
+Receptionist
+#energy|workshop|Energy, industry and environment
+Electrical engineer
+Mechanical engineer
+Chemical engineer
+Civil engineer
+Industrial technician
+Mining and quarrying
+Oil and gas
+Renewable energy
+Water and sewage
+Recycling and waste management
+Environmental consultant
+Laboratory technician
+Quality inspector
+Health and safety officer
+#logistics|port|Logistics and trade
+Warehouse worker
+Freight forwarder
+Importer or exporter
+Wholesaler
+Packer
+Dispatcher
+Postal services
+Shipping and port services
+Aviation services
+Railway services
+Forklift operator
+#public|chamber|Public service and community
+Civil servant
+Social worker
+Security guard
+Firefighter and rescue
+Police officer
+Military
+Clergy
+Charity and NGO worker
+Funeral services
+Community organiser
+#animals|farm|Animals and pets
+Dog trainer
+Pet groomer
+Pet sitter and dog walker
+Animal breeder
+Riding school and stables
+Farrier
+#science|registry|Science and research
+Researcher
+Biologist
+Chemist
+Physicist
+Mathematician and statistician
+Geologist
+Economist
+Historian and archaeologist
+Meteorologist
+#other|registry|Other
+Student
+Retired
+Homemaker
+Job seeker
+General labourer
+Seasonal worker
+Freelancer
+Other occupation

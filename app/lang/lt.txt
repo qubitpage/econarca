@@ -1,0 +1,2378 @@
+0|Turgūs
+1|Piniginė
+2|Užsakymai
+3|Valstybės
+4|Skaidrumas
+5|Prisijungti
+6|Registruotis
+7|Atsijungti
+8|Mano profilis
+9|Parduoti
+10|Bandomasis projektas: tik bandomieji USDC, ne tikri pinigai.
+11|Nuotolinės paslaugos
+12|Darbai vietoje
+13|Parduotuvės
+14|Naudoti daiktai
+15|Vietiniai
+16|Naujausi skelbimai
+17|Čia dar nieko nėra.
+18|El. paštas
+19|Slaptažodis
+20|Rodomas vardas
+21|Valstybė
+22|Sukurti paskyrą
+23|Likutis
+24|Gauti 1 000 bandomųjų USDC
+25|Istorija
+26|Naujas skelbimas
+27|Turgus
+28|Pavadinimas
+29|Aprašymas
+30|Kaina (USDC)
+31|Paskelbti
+32|Pirkti dabar
+33|Pardavėjas
+34|Kaina
+35|Platformos mokestis
+36|Valstybės mokestis
+37|Pardavėjas gauna
+38|Pirkėjas
+39|Būsena
+40|Pažymėti kaip pristatytą
+41|Patvirtinti gavimą
+42|Grąžinti pinigus pirkėjui
+43|Vežėjas
+44|Siuntos sekimo numeris
+45|Piliečiai
+46|Valstybės iždas
+47|Apyvarta
+48|Paslaugų mokestis
+49|Prekių mokestis
+50|Išsaugoti
+51|Apie mane
+52|Įgūdžiai ir amatai
+53|Kvalifikacijos
+54|Pridėti kvalifikaciją
+55|Išdavėjas
+56|Metai
+57|Įrodymo nuoroda (https)
+58|deklaruota
+59|patikrinta
+60|Įvykdyti užsakymai
+61|Skelbimai
+62|Uždaryti skelbimą
+63|apmokėta
+64|pristatyta
+65|įvykdyta
+66|grąžinta
+67|ginčijama
+68|Šalis, kurią kuri savo darbu.
+69|Siūlyk paslaugą, parduok tai, ką sukuri, pasamdyk statybininką. Darbas tikras, atlygis USDC, o valstybę valdo jos piliečiai.
+71|Prisijungti
+72|Aš
+73|Šalis
+74|Pilietis nuo
+75|Dizainas, kodas, vertimai, mokymas: darbas, atliekamas internetu.
+76|Statybininkai, santechnikai, elektrikai, valytojai: darbai tavo adresu.
+77|Naujos prekės iš pačių piliečių parduotuvių.
+78|Naudoti daiktai, kuriuos piliečiai parduoda vieni kitiems.
+79|Maistas, produktai ir paslaugos šalia tavęs.
+80|Čia dar nėra skelbimų. Tavasis gali būti pirmas.
+81|Dar nėra operacijų. Gauk bandomuosius USDC ir pradėk.
+82|Dar nėra užsakymų. Pirk ar parduok ką nors, ir tai atsiras čia.
+83|Dar nepridėta kvalifikacijų.
+84|Žiūrėti mano viešą puslapį
+85|Prisijunk, kad pirktum
+86|įrodymas
+87|Bandomųjų USDC išdavimas
+88|Užsakymas apmokėtas
+89|Užsakymo pinigai išmokėti
+90|Užsakymo pinigai grąžinti
+91|Didžiosios knygos patikra
+92|Išduota bandomųjų USDC
+93|Visose sąskaitose
+94|Piliečių piniginėse
+95|Garantinėje sąskaitoje
+96|Valstybių iždų sąskaitose
+97|Surinkti platformos mokesčiai
+98|Kiekvienas išduotas vienetas yra apskaitytas.
+99|Didžiosios knygos neatitikimas. Operatorius įspėtas.
+100|Pasaulis
+101|Pasirink, kur įeiti
+102|šalys atidarytos
+103|atsidarys vėliau
+104|Įeiti
+105|Sostinė
+106|Kalba
+107|Miestai
+108|Šalys
+109|Keisti šalį
+110|Visas žemynas
+111|Paliesk šalį žemėlapyje arba sąraše.
+112|Miestas ar kaimas
+113|Kuo užsiimi?
+114|Profesija
+115|Institucijos
+116|Asamblėja
+117|Europa
+118|Šiaurės Amerika
+119|Pietų Amerika
+120|Afrika
+121|Azija
+122|Okeanija
+123|Rodyti visas šalis
+124|Rodyti tik mano šalį
+125|Čia piliečiai rinks gubernatorių ir balsuos dėl šalies mokesčių.
+126|Kaupia mokestį nuo kiekvieno įvykdyto užsakymo. Piliečiai sprendžia, kaip jį leisti.
+127|Kiekviena atidaryta šalis turi savo piliečius, iždą ir mokesčius. Augant bandomajam projektui, atsidaro daugiau šalių.
+128|Pilietis
+129|Ūkininkas ar augintojas
+130|Statybininkas
+131|Elektrikas, santechnikas ar montuotojas
+132|Amatininkas ar meistras
+133|Dizaineris, programuotojas ar internetinis specialistas
+134|Parduotuvės savininkas
+135|Kepėjas, virėjas ar restorano savininkas
+136|Kurjeris ar vairuotojas
+137|Importuotojas ar eksportuotojas
+138|Naudotų daiktų pardavėjas
+139|Mano paskyra
+140|Paso duomenys
+141|Saugumas
+142|Dabartinis slaptažodis
+143|Naujas slaptažodis
+144|Keisti slaptažodį
+145|Bent 8 simboliai.
+146|Pašalinti
+147|Rodyti
+148|Slėpti
+149|Jau esi pilietis?
+150|Esi čia naujas?
+151|Prisijungus šalies pakeisti negalima.
+152|Prisijungta kaip
+153|Piliečio numeris
+154|Pridėti kvalifikaciją
+155|Prisijungi kaip pasirinktos šalies pilietis. Bandomajame projekte naudojami tik bandomieji USDC.
+156|Neteisingas el. paštas arba slaptažodis.
+157|Profilis išsaugotas.
+158|Slaptažodis pakeistas.
+159|Dabartinis slaptažodis neteisingas.
+160|Slaptažodį turi sudaryti bent 8 simboliai
+161|Per daug bandymų. Palauk 15 minučių ir bandyk dar kartą.
+162|Sveikas atvykęs, pilieti. Gauk bandomuosius USDC ir pradėk.
+163|Ši šalis dar neatidaryta.
+164|Pasirink atidarytą šalį
+165|Tavo piniginėje nepakanka USDC.
+166|Kvalifikacija pridėta kaip deklaruota.
+167|Kvalifikacija pašalinta.
+168|Šis el. paštas jau užregistruotas
+169|Į tavo piniginę įskaityta 1 000 bandomųjų USDC.
+170|Sumokėta į garantinę sąskaitą. Pardavėjui pranešta, kad reikia pristatyti.
+171|Pažymėta kaip pristatyta.
+172|Patvirtinta. Pinigai iš garantinės sąskaitos išmokėti pardavėjui.
+173|Pinigai grąžinti pirkėjui.
+174|Ginčus sprendžia trijų burtų keliu išrinktų piliečių prisiekusieji.
+175|Atviros bylos
+176|Prisiekusiųjų išnagrinėtos bylos
+177|Prisiekusiųjų balsai
+178|Bylos, laukiančios tavo balso
+179|Byla
+180|Užsakyta
+181|Pirkėjas sako
+182|Pardavėjas atsako
+183|Atsakymo dar nėra.
+184|Tavo sprendimas
+185|Grąžinti pinigus pirkėjui
+186|Sumokėti pardavėjui
+187|Tavo motyvai
+188|Pirkėjo ir pardavėjo vardai nuo prisiekusiųjų paslėpti. Bylą lemia du balsai.
+189|Atiduoti mano balsą
+190|Tavęs nelaukia jokia byla.
+191|Prisiekusiuoju buvai
+192|Tavo bylos
+193|Sprendžia trijų piliečių prisiekusieji.
+194|balsavo.
+195|Kol kas nepakanka piliečių prisiekusiesiems: spręs operatorius.
+196|Kaip veikia teismas
+197|Pirkėjas pradeda ginčą. Pinigai lieka garantinėje sąskaitoje.
+198|Iš abiejų šalių burtų keliu išrenkami trys piliečiai. Šalys ir demonstraciniai piliečiai negali būti prisiekusiaisiais.
+199|Pardavėjas gali atsakyti. Kiekvienas prisiekusysis perskaito abi puses ir balsuoja nurodydamas raštiškus motyvus.
+200|Lemia du balsai: pinigai grįžta pirkėjui arba atitenka pardavėjui.
+201|Pardavėjas vis dar gali grąžinti pinigus, o pirkėjas gali patvirtinti.
+202|Atsakyti į ginčą
+203|byla(-os) laukia tavo balso.
+204|Ginčus sprendžia piliečių prisiekusieji.
+205|Tavo balsas užregistruotas. Ačiū už dalyvavimą.
+206|Tavo atsakymas įtrauktas į bylą.
+207|Statistikos tarnyba
+208|Statistika
+209|Antspaudai
+210|didžiausias
+211|Viešieji visos ekonomikos rodikliai, apskaičiuoti pagal didžiąją knygą. Demonstracinių piliečių sandoriai įtraukti ir naudoja bandomuosius USDC.
+212|Prekyba per 30 dienų
+213|Pinigų apyvartos greitis
+214|Turto pasiskirstymas (Gini)
+215|Prekyba per dieną
+216|Įvykdyti užsakymai per dieną
+217|Nauji piliečiai per dieną
+218|piliečiai
+219|demonstraciniai piliečiai
+220|Vidutinė kaina pagal turgų
+221|Kur yra pinigai
+222|Pinigų apyvartos greitis: prekyba per 30 dienų, padalyta iš apyvartoje esančių USDC. Gini: 0 reiškia, kad visi turi po lygiai, 1 reiškia, kad vienas pilietis turi viską.
+223|Viešieji visos ekonomikos rodikliai.
+224|Pirmasis pardavimas
+225|Pirmasis pirkinys
+226|Rinkėjas
+227|Dešimt užsakymų
+228|Kvalifikuotas
+229|Verslininkas
+230|Ėjo pareigas
+231|Prisiekusysis
+232|Įmonės savininkas
+233|Mano skelbimai
+234|Redaguoti įmonės puslapį
+235|užsakymai
+236|uždaryta
+237|Uždaryti
+238|Atidaryti iš naujo
+239|Ištrinti
+240|Ištrinti šį skelbimą visam laikui?
+241|Dar neturi skelbimų.
+242|Redaguoti skelbimą
+243|Nuotraukos
+244|Viršelis
+245|Pridėti nuotraukų
+246|dar galima
+247|Norėdamas pakeisti nuotrauką, pažymėk Pašalinti prie senosios ir pridėk naują.
+248|Atšaukti šį užsakymą ir atsiimti pinigus?
+249|Atšaukti užsakymą
+250|Ginčas
+251|Pinigai lieka garantinėje sąskaitoje. Pardavėjas gali grąžinti pinigus arba pirkėjas gali patvirtinti; dėl kitko spręs piliečių teismas.
+252|Kažkas negerai
+253|Kas nutiko?
+254|Pradėti ginčą
+255|Pašalinti paveikslėlį
+256|Ištrinti įmonės puslapį? Tavo skelbimai liks.
+257|Ištrinti įmonės puslapį
+258|Pašalinti nuotrauką
+259|atšaukta
+260|Užsakymas atšauktas. Tavo USDC grįžo į piniginę.
+261|Ginčas pradėtas. Pinigai lieka garantinėje sąskaitoje, kol jis bus išspręstas.
+262|Atsiliepimas pašalintas.
+263|Skelbimas atnaujintas.
+264|Skelbimas vėl atidarytas.
+265|Skelbimas uždarytas. Jį gali vėl atidaryti bet kada.
+266|Skelbimas ištrintas.
+267|Nuotrauka pašalinta.
+268|Paveikslėlis pašalintas.
+269|Įmonės puslapis ištrintas. Tavo skelbimai lieka tavo profilyje.
+270|Užsakymas atšauktas
+271|Srautas
+272|Reitingai
+273|Žinutės
+274|Žinutė
+275|Visos šalys
+276|Apylinkės
+277|Visa šalis
+278|Viskas
+279|Užsakyti
+280|Naujausi
+281|Labiausiai patinkantys
+282|Mažiausia kaina
+283|Patinka
+284|Nepatinka
+285|Atsiliepimai
+286|Dar nėra atsiliepimų. Rašyti gali tik užsakymą įvykdę pirkėjai.
+287|Pirmiausia paklausk pardavėjo
+288|Nuotraukos (iki 6)
+289|Nuotraukų dydis keičiamas automatiškai. Pirmoji yra viršelis.
+290|Susikurk įmonės puslapį
+291|Vežėjas (nustatomas automatiškai)
+292|Tavo atsiliepimas
+293|Parašyti atsiliepimą
+294|Žvaigždutės
+295|Kaip sekėsi?
+296|Patikrink, ką perskaitėme iš tavo CV
+297|Niekas neišsaugoma, kol nepatvirtinsi. Pataisyk viską, kas neteisinga. Pats CV failas nesaugomas.
+298|Antraštė
+299|Išsaugoti mano profilyje
+300|Atšaukti
+301|Pridėti
+302|Tavo įmonės puslapis
+303|Įmonės pavadinimas
+304|Ką siūlai?
+305|Parduotuvė, dirbtuvės, praktika, ūkio prekystalis: vienas puslapis, kuriame surinkta viskas, ką siūlai. Reikia tik pavadinimo; kitką pridėk, kai norėsi.
+306|Apie įmonę (neprivaloma)
+307|Paveikslėlis ar logotipas (neprivaloma)
+308|Žiūrėti viešą puslapį
+309|Produktai
+310|Paslaugos
+311|Produktai ir paslaugos
+312|Maistas ir vietiniai produktai
+313|Redaguoti
+314|Siūloma
+315|Įmonė
+316|laukia atsakymo
+317|nori su tavimi susisiekti
+318|Dar nėra pokalbių. Skelbime naudok Paklausti pardavėjo arba profilyje Žinutė.
+319|Apie
+320|Visos žinutės
+321|Tai demonstracinis pilietis ir jis negali atsakyti į žinutes.
+322|Šis pokalbis uždarytas.
+323|Tavo užklausa laukia. Galėsi rašyti vėl, kai ji bus priimta.
+324|Prisistatyk. Pirmoji žinutė yra kontakto užklausa.
+325|Rašyti žinutę
+326|Siųsti
+327|Reitingai ir statistika
+328|USDC apyvartoje
+329|Reputacija
+330|Įgyjama už įvykdytus užsakymus, gerus atsiliepimus, patikrintas kvalifikacijas, balsavimą ir einamas pareigas. Grąžinimai ją mažina.
+331|Dar niekas neturi taškų.
+332|Indėlis į bendruomenę
+333|Mokestis, sumokėtas į valstybės iždą už įvykdytus pardavimus.
+334|Dar nesumokėta mokesčių.
+335|Šalių lyga
+336|Prekyba pagal turgų
+337|Naujokas
+338|Gyventojas
+339|Patikimas pilietis
+340|Meistras
+341|Tautos ramstis
+342|Tavo nuotrauka
+343|Įkelti nuotrauką
+344|Užpildyti profilį iš mano CV
+345|CV failas (PDF, Word .docx arba tekstas)
+346|Perskaityti mano CV
+347|Perskaitome jį, parodome, ką radome, o tu patvirtini. Failas nesaugomas.
+348|Plytelių klojėjas meistras, 12 metų patirtis
+349|Nuorodos į kitus tavo puslapius
+350|Puslapis tavo parduotuvei, dirbtuvėms ar praktikai. Jis rodomas tavo profilyje ir surenka viską, ką siūlai.
+351|Nuotrauka išsaugota.
+352|Tavo įmonės puslapis išsaugotas.
+353|Ačiū. Tavo atsiliepimas viešas.
+354|Profilis užpildytas iš tavo CV. Patikrink jį ir pataisyk viską, kas neteisinga.
+355|Pasas
+356|Atversti savo pasą
+357|Paliesk, kad atverstum
+358|Demo
+359|Sveikas atvykęs, pilieti. Tai tavo pasas. Atversk jį.
+360|Redaguoti mano duomenis
+361|Gubernatorius
+362|Gubernatoriaus dar nėra
+363|Tu balsavai.
+364|Balsuok arba kandidatuok.
+365|Tavo šalis, jos mokesčiai ir tai, ką ji turi.
+366|Registras
+367|Tavo duomenys ir kvalifikacijos.
+368|registre
+369|Pirk paslaugas, prekes ir vietinius produktus.
+370|Dirbtuvės
+371|Siūlyk paslaugą ar produktą.
+372|skelbimuose
+373|Paštas
+374|Užsakymai, pristatymai ir siuntų sekimo numeriai.
+375|Tavo USDC su kiekviena operacija sąraše.
+376|Teismas
+377|Ginčus sprendžia piliečių prisiekusieji. Atsidarys vėliau.
+378|Muitinė
+379|Prekyba tarp šalių. Atsidarys vėliau.
+380|Tavo pirmieji žingsniai
+381|Gauk bandomuosius USDC
+382|Nurodyk, kur gyveni ir kuo užsiimi
+383|Pasiūlyk paslaugą ar produktą
+384|Balsuok už gubernatorių
+385|Nusipirk ar parduok vieną kartą
+386|Pilietis tave pasiūlė gubernatoriaus pareigoms.
+387|Atsakyti Asamblėjoje
+388|Piliečiai kas mėnesį renka gubernatorių. Gubernatorius nustato mokesčius nustatytose ribose.
+389|Lems pirmieji rinkimai.
+390|Keisti mokesčius
+391|Ribos: paslaugos nuo 1 iki 5 %, prekės nuo 0,5 iki 2 %. Taikoma tik naujiems užsakymams.
+392|Rinkimai
+393|Baigiasi
+394|atiduoti balsai
+395|balsai
+396|Pasiūlė
+397|Tavo balsas
+398|Balsuoti
+399|Kandidatų dar nėra. Būk pirmas.
+400|pasiūlė tave gubernatoriaus pareigoms.
+401|Priimti
+402|Atmesti
+403|Atsiimti savo kandidatūrą
+404|Kandidatuoti
+405|Ką darysi būdamas gubernatoriumi?
+406|Pasiūlyti kitą pilietį
+407|Numeris yra kiekviename pase. Pilietis turi sutikti, kad atsirastų sąraše.
+408|Pasiūlyti
+409|Čia balsuoti gali tik šios šalies piliečiai.
+410|Žinios
+411|Dar niekas nepaskelbta.
+412|Tu kandidatuoji į gubernatorius.
+413|Pasiūlymas išsiųstas. Jis atsiras sąraše, kai pilietis sutiks.
+414|Pasiūlymas atmestas.
+415|Tu nebe kandidatas.
+416|Tavo balsas užregistruotas. Jį gali pakeisti, kol rinkimai nesibaigė.
+417|Mokesčiai atnaujinti ir paskelbti žiniose.
+418|sustabdyta
+419|Ši paskyra sustabdyta. Rašyk support@econarca.com.
+420|Paieška
+421|Kategorija
+422|Visos kategorijos
+423|Ieškoti skelbimų
+424|Dizainas
+425|Programavimas
+426|Rašymas ir vertimai
+427|Mokymas
+428|Verslas ir apskaita
+429|Foto ir vaizdo įrašai
+430|Statybos ir remontas
+431|Santechnika
+432|Elektra
+433|Dažymas
+434|Virtuvės ir montavimas
+435|Sodas
+436|Valymas
+437|Namai
+438|Drabužiai
+439|Rankdarbiai
+440|Maistas ir gėrimai
+441|Elektronika
+442|Grožis
+443|Dviračiai ir sportas
+444|Muzika
+445|Knygos
+446|Baldai
+447|Kepykla
+448|Vaisiai ir daržovės
+449|Pieno produktai ir kiaušiniai
+450|Patiekalai
+451|Medus ir konservai
+452|Kita
+453|Pakviesti
+454|Tavo kvietimo nuoroda
+455|Pasidalyk šia nuoroda. Per ją prisijungę žmonės yra tavo pristatyti piliečiai.
+456|Tavo pristatyti piliečiai
+457|Dar nieko.
+458|Kas mėnesį 49 % platformos pelno paskirstoma piliečiams pagal indėlį: komisiniai iš tavo pristatytų piliečių (jų pirmuosius 24 mėnesius) plius 70 % komisinių nuo tavo pardavimų, didinami už lojalumą. Vien už registracijas nemokama.
+459|prisijungė
+460|Importo muitas
+461|Už prekes, pirktas iš kitos šalies, mokamas importo muitas pirkėjo šaliai. Kiekviena vyriausybė nustato savo tarifą nuo 0 iki 5 %.
+462|Eksportas
+463|Importas
+464|Prekyba tarp šalių
+465|Pardavėjui bus išmokėta automatiškai
+466|nebent pradėsi ginčą.
+467|Ištrinti mano paskyrą
+468|Tavo profilis, skelbimai, žinutės ir įmonės puslapis pašalinami. Užsakymai ir atsiliepimai lieka be tavo vardo. To atšaukti negalima.
+469|Pirmiausia užbaik arba atšauk atvirus užsakymus.
+470|Paskyra ištrinta.
+471|Importo muitas %
+472|įvykdyti pardavimai
+473|Kopijuoti
+474|Mokėjimas etapais (neprivaloma)
+475|Darbams, atliekamiems etapais. Pirkėjas sumoka viską į garantinę sąskaitą ir išmoka kiekvieną etapą, kai jis baigtas.
+476|Etapas
+477|Dalis %
+478|Kiekvienam etapui reikia pavadinimo ir dalies procentais.
+479|Etapai skirti tik paslaugoms ir darbams vietoje.
+480|Naudok nuo dviejų iki keturių etapų, kurių kiekvienas bent 5 %, iš viso 100 %.
+481|Šio etapo išmokėti negalima.
+482|Išmokėk etapus iš eilės.
+483|Apmokėta etapais
+484|Išmokėti šį etapą
+485|išmokėta
+486|garantinėje sąskaitoje
+487|Etapas išmokėtas pardavėjui.
+488|Grąžinta pirkėjui
+489|Laikraštis
+490|Piliečių skelbimai ir darbo pasiūlymai šalia oficialiųjų žinių.
+491|Skelbimas
+492|Darbo pasiūlymas
+493|Ieško
+494|Renginys
+495|Visi
+496|Paskelbti skelbimą
+497|Rūšis
+498|Tekstas
+499|Šios šalies laikraštyje skelbti gali tik jos piliečiai.
+500|Suteik skelbimui antraštę.
+501|Pasirink skelbimo rūšį.
+502|Riba yra trys skelbimai per dieną.
+503|Tavo skelbimas laikraštyje.
+504|Skelbimas pašalintas.
+505|Dar nėra skelbimų. Būk pirmas.
+506|Skaityti laikraštį
+507|Oficialiosios žinios
+508|Įmonė
+509|Įmonė yra viešas pavadinimas ir komanda. Kiekvienas vis tiek gauna atlygį už savo skelbimus.
+510|Kvietimai
+511|kviečia tave prisijungti
+512|Įkurti įmonę
+513|Įmonės pavadinimas
+514|Apie įmonę
+515|Įkurti įmonę
+516|Žmonės
+517|Steigėjas
+518|Narys
+519|pakviestas
+520|Pakviesti pilietį
+521|Redaguoti įmonę
+522|Uždaryti šią įmonę? Jos skelbimai lieka pardavėjams.
+523|Uždaryti įmonę
+524|Palikti įmonę
+525|Šiuo pavadinimu dar nieko nesiūloma.
+526|Siūlyti tai įmonės vardu
+527|Siūlo
+528|Dirba
+529|Pakviesti į mano įmonę
+530|kvietimas(-ai) laukia tavo atsakymo.
+531|Dirbk su kitais vienu pavadinimu.
+532|Įmonė įkurta. Pakviesk žmones, su kuriais dirbi.
+533|Išsaugota.
+534|Kvietimas išsiųstas. Jis atsiras jų pase.
+535|Sveikas atvykęs į įmonę.
+536|Kvietimas atmestas.
+537|Palikai įmonę.
+538|Pašalinta iš įmonės.
+539|Įmonė uždaryta.
+540|Suteik įmonei pavadinimą.
+541|Jau priklausai įmonei. Pirmiausia ją palik.
+542|Įmonė tokiu pavadinimu jau yra.
+543|Tai gali padaryti tik steigėjas.
+544|Nė vienas pilietis neturi tokio numerio.
+545|Kol kas įmonėje gali būti iki 50 žmonių.
+546|Šis kvietimas nebegalioja.
+547|Steigėjas negali išeiti. Vietoj to uždaryk įmonę.
+548|Meras
+549|Mero dar nėra
+550|Meras kalba miesto vardu. Jį kas mėnesį renka čia gyvenantys piliečiai.
+551|Meras renkamas, kai čia gyvena trys piliečiai.
+552|piliečiai čia gyvena
+553|Ką darysi būdamas meru?
+554|Nurodyk savo miestą duomenyse, kad galėtum čia dalyvauti.
+555|Čia dar niekas negyvena.
+556|Skelbimai iš šio miesto
+557|Iš šio miesto dar nieko nesiūloma.
+558|Tai gali padaryti tik šiame mieste gyvenantys piliečiai.
+559|Esi kandidatų sąraše.
+560|Kandidatūra atsiimta.
+561|Tavo balsas užregistruotas.
+562|Šio kandidato nėra sąraše.
+563|Paskelbtas komisinių pakeitimas
+564|Nauji tarifai taikomi užsakymams, pirktiems nuo
+565|Šiandien
+566|Miestas ar kaimas
+567|Įrašyk savo miestą ar kaimą. Pridėk savivaldybę ar seniūniją, kad susiaurintum sąrašą.
+568|Vietovardžiai: GeoNames, CC BY 4.0.
+569|Grupės
+570|Susiburk apie amatą, pomėgį ar vietą. Skelbk, komentuok ir susipažink su kitais nariais.
+571|prašymas(-ai) prisijungti laukia tavo atsakymo.
+572|Ieškoti grupių
+573|Tema
+574|Visos temos
+575|Tik mano šalis
+576|Mano grupės
+577|Visame pasaulyje
+578|uždara grupė
+579|nariai
+580|paprašyta
+581|Neatitinka jokia grupė. Sukurk pirmąją.
+582|Sukurti grupę
+583|Grupės pavadinimas
+584|Apie ką ši grupė?
+585|Kam ji skirta?
+586|Uždara grupė: žmonės prašo prisijungti, o įrašus skaito tik nariai
+587|Sukurti grupę
+588|Sukūrė
+589|Prisijunk, kad prisijungtum prie grupės
+590|Prašyti prisijungti
+591|Prisijungti prie grupės
+592|Atsiimti prašymą
+593|Palikti grupę
+594|Visos grupės
+595|Pasidalyk kuo nors su grupe
+596|Nuotrauka (neprivaloma)
+597|Skelbti
+598|Tai uždara grupė. Jos įrašus skaito tik nariai.
+599|Rašyti komentarą
+600|Pašalinti šį įrašą?
+601|Pašalinti įrašą
+602|Dar nieko nepaskelbta. Būk pirmas.
+603|Nariai
+604|Savininkas
+605|Redaguoti grupę
+606|Ištrinti šią grupę ir jos įrašus?
+607|Ištrinti grupę
+608|grupė(-ės), kurioms priklausai.
+609|Susipažink su žmonėmis, turinčiais tavo amatą ar pomėgį.
+610|Amatai ir statybos
+611|Ūkininkavimas ir sodininkystė
+612|Maistas ir maisto gaminimas
+613|Technologijos
+614|Rankdarbiai ir meistravimas
+615|Vietos gyvenimas
+616|Kultūra ir menas
+617|Sportas ir gamta
+618|Mokymasis ir kalbos
+619|Grupė sukurta. Pasidalyk jos puslapiu, kad pritrauktum žmonių.
+620|Esi grupėje.
+621|Prašymas išsiųstas. Sprendžia grupės savininkas.
+622|Palikai grupę.
+623|Pašalinta iš grupės.
+624|Grupė ištrinta.
+625|Suteik grupei pavadinimą.
+626|Grupė tokiu pavadinimu jau yra.
+627|Gali administruoti iki penkių grupių.
+628|Tai gali padaryti tik grupės savininkas.
+629|Pirmiausia prisijunk prie grupės.
+630|Šios grupės nebėra.
+631|Savininkas negali išeiti. Vietoj to ištrink grupę.
+632|Parašyk ką nors arba pridėk nuotrauką.
+633|Riba yra dvidešimt įrašų per dieną.
+634|Šio įrašo nebėra.
+635|Pirmiausia parašyk komentarą.
+636|Negali pašalinti šio įrašo.
+637|Negali pašalinti šio komentaro.
+638|Pirkti ir parduoti
+639|Mano šalis
+640|Visa ekonomika
+641|Pagalba
+642|Pirkti
+643|Mano įmonės puslapis
+644|Šalies pradžia
+645|Mano miestas
+646|Meniu
+647|Kaip tai veikia
+648|Aprodyk man
+649|Viskas, kas siūloma: paslaugos, darbai vietoje, parduotuvių prekės, naudoti daiktai ir vietinis maistas. Filtruok pagal šalį, miestą, turgų ar kategoriją.
+650|Siūlyk paslaugą, darbą, kurį gali atlikti, produktą ar daiktą, kurio tau nebereikia. Kainą nustatai tu; pirkėjai moka į garantinę sąskaitą.
+651|Redaguok, sustabdyk ar ištrink tai, ką siūlai, ir pakeisk nuotraukas.
+652|Ką nusipirkai ir ką pardavei. Čia pažymėk pristatymą, patvirtink, išmokėk etapą, atšauk, grąžink pinigus ar pradėk ginčą.
+653|Tavo likutis ir kiekvienas gautas ir išsiųstas mokėjimas. Bandomajame projekte čia gauni nemokamus bandomuosius USDC.
+654|Privatūs pokalbiai. Naujas kontaktas pirmiausia paklausia; tu priimi arba atmeti.
+655|Viešas puslapis tavo parduotuvei, dirbtuvėms ar paslaugai su tavo skelbimais.
+656|Dirbk su kitais vienu pavadinimu. Pakviesk žmones; kiekvienas vis tiek gauna atlygį už savo skelbimus.
+657|Penki tavo šalies turgūs, jos iždas, gubernatorius ir naujausi skelbimai.
+658|Kas mėnesį rink gubernatorių, kandidatuok ir žiūrėk, kokius mokesčius nustato gubernatorius.
+659|Piliečių skelbimai, darbo pasiūlymai ir renginiai šalia oficialiųjų žinių.
+660|Tavo miesto ar kaimo žmonės ir skelbimai bei išrinktas meras.
+661|Pirkėjo ir pardavėjo ginčus sprendžia trys burtų keliu išrinkti piliečiai. Tave gali pakviesti dalyvauti.
+662|Importo muitas, kurį kiekviena šalis taiko prekėms iš užsienio, ir prekyba tarp šalių.
+663|Geriausią reputaciją turintys piliečiai, didžiausią indėlį įnešę ir šalių palyginimas.
+664|Tavo kvietimo nuoroda ir mėnesio premija, dalijama piliečiams, kurie atveda tikrą prekybą.
+665|Tavo namai: tapatybė, reputacija, uždirbti antspaudai ir durys į kiekvieną instituciją.
+666|Nuotrauka, vieta, profesija, kvalifikacijos, CV, socialinės nuorodos ir slaptažodis.
+667|Kaip tave mato kiti piliečiai.
+668|Žemėlapis: žemynai, šalys ir miestai. Įeik į bet kurią atidarytą šalį ir apsižvalgyk.
+669|Visos šalys su jų piliečiais, apyvarta ir mokesčių tarifais.
+670|Įrodymas, kad kiekvienas pinigų vienetas apskaitytas, ir bet koks paskelbtas komisinių pakeitimas.
+671|Viskas, kas yra Econarca, ir kam skirta kiekviena dalis.
+672|Kas yra Econarca, tavo pirmosios dešimt minučių ir kaip vyksta pirkimas.
+673|Trumpa meniu apžvalga. Ji užtrunka pusę minutės.
+674|Rašyk mums, jei kas nors neaišku ar neveikia.
+675|Kaip veikia Econarca
+676|Econarca yra žmonių tauta, kurie prekiauja tikrais dalykais: paslaugomis, darbais vietoje, parduotuvių prekėmis, naudotais daiktais ir vietiniu maistu.
+677|Esi savo šalies pilietis. Piliečiai renka gubernatorių, moka nedidelį mokestį nuo to, ką parduoda, ir sprendžia ginčus savo teisme.
+678|Bandomojo projekto metu visi pinigai yra bandomieji USDC. Čia dar niekas nekainuoja ir neduoda tikrų pinigų.
+679|Tavo pirmosios dešimt minučių
+680|Gauk savo pasą
+681|Užsiregistruok, pasirink savo šalį ir miestą ar kaimą.
+682|Atidaryk Piniginę ir pasiimk nemokamus bandomuosius pinigus, kad galėtum išbandyti pirkimą.
+683|Papasakok, kuo užsiimi
+684|Pridėk savo profesiją, įgūdžius, nuotrauką ir kvalifikacijas arba įkelk CV.
+685|Pasiūlyk ką nors
+686|Atidaryk Parduoti ir paskelbk paslaugą, darbą, produktą ar daiktą su nuotraukomis ir kaina.
+687|Nusipirk ką nors
+688|Rask tai skiltyje Pirkti ir sumokėk. Pinigai laukia garantinėje sąskaitoje, kol gausi tai, už ką sumokėjai.
+689|Dalyvauk
+690|Balsuok už gubernatorių, prisijunk prie grupės, skaityk laikraštį.
+691|Kaip vyksta pirkimas
+692|Tu sumoki. Pinigai palieka tavo piniginę ir laukia garantinėje sąskaitoje. Pardavėjas jų dar negali paliesti.
+693|Pardavėjas pristato ir pažymi užsakymą kaip pristatytą, siuntoms su sekimo numeriu.
+694|Tu patvirtini, ir pardavėjas gauna atlygį. Jei 7 dienas nieko nedarai, užsakymo pinigai išmokami automatiškai.
+695|Jei kas nors negerai, pradėk ginčą. Pardavėjas gali grąžinti pinigus arba sprendžia trijų piliečių prisiekusieji.
+696|Kur keliauja pinigai
+697|Pirkėjas sumoka nurodytą kainą. Pardavėjas ją gauna atskaičius platformos komisinius ir šalies mokestį; abu rodomi kiekviename skelbime prieš perkant.
+698|Mokestis patenka į pardavėjo šalies iždą. Tarifai vieši, o gubernatorius gali juos keisti tik nustatytose ribose.
+699|Ką daro kiekvienas meniu
+700|Klausimų? Rašyk adresu
+701|Sveiki atvykę į Econarca
+702|Viskas, ką siūlo piliečiai, šalia tavęs ar bet kur.
+703|Siūlyk savo darbą, produktus ar daiktus, kurių tau nebereikia.
+704|Sek, ką nusipirkai ir pardavei. Patvirtink arba pradėk ginčą.
+705|Tavo tapatybė ir durys į tavo šalies institucijas.
+706|Tai tavo likutis. Paliesk jį, kad atidarytum piniginę.
+707|Kiekviena Econarca dalis su eilute apie tai, kam ji skirta. Ten yra ir vadovas.
+708|Toliau
+709|Praleisti
+710|Baigta
+711|Kas yra šis puslapis?
+712|Įmonės
+713|Įmonės ir specialistai
+714|Parduotuvės, dirbtuvės, ūkiai ir specialistai pagal šalį, miestą ir sritį.
+715|Specialistai
+716|Sritis
+717|Visos sritys
+718|Veikla
+719|Visos veiklos
+720|Vardas ar paslauga
+721|siūlo
+722|Kol kas niekas neatitinka. Pakeisk filtrus.
+723|Neatitinka jokia įmonė. Pakeisk filtrus arba sukurk savo.
+724|Veikla ar sektorius
+725|Pasirink artimiausią
+726|Paslaugos ar produktai, atskirti kableliais (neprivaloma)
+727|Nurodžius veiklą, tavo puslapis atsiras įmonių kataloge pagal tą veiklą ir tavo miestą.
+728|Statybos ir renovacija
+729|Bendrųjų statybų rangovas
+730|Mūrininkas
+731|Dailidė ir stalius
+732|Stogdengys
+733|Plytelių klojėjas
+734|Tinkuotojas ir gipso kartono montuotojas
+735|Dažytojas ir apdailininkas
+736|Grindų klojėjas
+737|Langų ir durų montuotojas
+738|Šiltinimo ir fasadų montuotojas
+739|Betonas ir pamatai
+740|Pastolių montuotojas
+741|Griovimas ir žemės darbai
+742|Grindinio ir aplinkos tvarkymo rangovas
+743|Architektas
+744|Konstrukcijų inžinierius
+745|Matininkas
+746|Statybos vadovas
+747|Interjero dizaineris
+748|Inžinerinės sistemos ir namų remontas
+749|Santechnikas
+750|Elektrikas
+751|Šildymo inžinierius
+752|Dujų įrenginių montuotojas
+753|Oro kondicionavimas ir vėdinimas
+754|Saulės elektrinių montuotojas
+755|Šaltkalvis
+756|Buitinės technikos remontas
+757|Meistras visiems darbams
+758|Kaminų valytojas
+759|Kenkėjų kontrolė
+760|Signalizacijų ir kamerų montuotojas
+761|Gręžiniai ir vandens sistemos
+762|Liftų technikas
+763|Valymas, sodas ir namų ūkis
+764|Namų valymas
+765|Biurų ir komercinių patalpų valymas
+766|Langų valymas
+767|Kilimų ir minkštų baldų valymas
+768|Skalbimas ir lyginimas
+769|Sodininkas
+770|Medžių priežiūros specialistas
+771|Namų tvarkytojas
+772|Perkraustymas
+773|Atliekų ir statybinio laužo išvežimas
+774|Sniego valymas
+775|Transporto priemonės ir transportas
+776|Automechanikas
+777|Autoelektrikas
+778|Kėbulų remontas ir dažymas
+779|Padangų servisas
+780|Automobilių plovimas ir valymas
+781|Techninė apžiūra
+782|Motociklų remontas
+783|Dviračių remontas
+784|Taksi ir asmeninis vairuotojas
+785|Kurjeris ir pristatymas
+786|Krovinių pervežimas
+787|Autobuso vairuotojas
+788|Evakuacija ir pagalba kelyje
+789|Vairavimo instruktorius
+790|Automobilių ir mikroautobusų nuoma
+791|Žemės ūkio technikos remontas
+792|Valčių remontas ir paslaugos
+793|Žemės ūkis, miškininkystė ir žvejyba
+794|Augalininkas
+795|Daržovių augintojas
+796|Vaisių augintojas
+797|Gyvulių augintojas
+798|Pieno ūkininkas
+799|Paukščiai ir kiaušiniai
+800|Bitininkas
+801|Vynuogių augintojas
+802|Piemuo
+803|Žvejys ir žuvų augintojas
+804|Miškininkas ir medkirtys
+805|Medelynas
+806|Žemės ūkio paslaugos
+807|Grybų augintojas
+808|Žolelių ir gėlių augintojas
+809|Agronomas
+810|Konditerija ir tortai
+811|Mėsininkas
+812|Sūrininkas
+813|Restoranas
+814|Kavinė
+815|Greitas maistas ir išsinešimui
+816|Maitinimo paslaugos
+817|Virėjas
+818|Barmenas ir barista
+819|Padavėjas
+820|Konservai ir naminis maistas
+821|Alaus darykla, vyno darykla ar spirito varykla
+822|Maisto prekių parduotuvė
+823|Turgaus prekystalis
+824|Malūnininkas
+825|Ledai ir saldumynai
+826|Parduotuvės ir prekės
+827|Drabužiai ir avalynė
+828|Elektronika ir telefonai
+829|Kompiuteriai ir priedai
+830|Namų ir sodo prekės
+831|Statybinės medžiagos
+832|Įrankiai ir ūkinės prekės
+833|Knygos ir kanceliarinės prekės
+834|Žaislai ir vaikų prekės
+835|Sporto prekės
+836|Kosmetika ir kvepalai
+837|Papuošalai ir laikrodžiai
+838|Gėlės ir augalai
+839|Prekės gyvūnams
+840|Vaistinė ir sveikatos prekės
+841|Antikvariatas ir kolekciniai daiktai
+842|Automobilių dalys
+843|Dėvėtų prekių parduotuvė
+844|Dovanos ir suvenyrai
+845|Muzikos instrumentai
+846|Internetinė parduotuvė
+847|Amatai ir gamyba
+848|Siuvėjas ir siuvėja
+849|Batsiuvys
+850|Baldžius
+851|Kalvis ir metalo apdirbėjas
+852|Suvirintojas
+853|Puodžius ir keramika
+854|Stiklo meistras
+855|Auksakalys ir juvelyras
+856|Odininkas
+857|Baldų apmušėjas
+858|Spaustuvė
+859|Akmentašys
+860|Mezgimas ir tekstilė
+861|Žvakių ir muilo gamintojas
+862|Žaislų meistras
+863|Tekintojas ir CNC operatorius
+864|3D spausdinimas
+865|Pakuočių gamintojas
+866|Gamyklos operatorius
+867|Laikrodžių taisymas
+868|Telefonų ir elektronikos remontas
+869|Technologijos ir programinė įranga
+870|Programinės įrangos kūrėjas
+871|Svetainių kūrėjas
+872|Mobiliųjų programėlių kūrėjas
+873|Žaidimų kūrėjas
+874|Duomenų analitikas
+875|DI ir mašininio mokymosi inžinierius
+876|Sistemų administratorius
+877|Kibernetinio saugumo specialistas
+878|IT pagalba ir kompiuterių remontas
+879|Tinklų montuotojas
+880|Duomenų bazių administratorius
+881|Programinės įrangos testuotojas
+882|UX ir UI dizaineris
+883|Elektronikos ir įterptinių sistemų inžinierius
+884|Robotikos inžinierius
+885|Debesijos ir talpinimo paslaugos
+886|Dizainas, medijos ir menai
+887|Grafikos dizaineris
+888|Iliustratorius
+889|Fotografas
+890|Vaizdo operatorius ir montuotojas
+891|Animatorius ir 3D menininkas
+892|Muzikantas
+893|Dainininkas
+894|DJ ir garso technikas
+895|Aktorius ir atlikėjas
+896|Dailininkas ir skulptorius
+897|Rašytojas ir tekstų kūrėjas
+898|Žurnalistas
+899|Vertėjas raštu ir žodžiu
+900|Įgarsinimo aktorius
+901|Mados dizaineris
+902|Tatuiruočių meistras
+903|Redaktorius ir korektorius
+904|Rinkodara ir pardavimai
+905|Skaitmeninė rinkodara
+906|Socialinių tinklų vadybininkas
+907|SEO specialistas
+908|Reklama
+909|Ryšiai su visuomene
+910|Prekybos agentas
+911|Rinkos tyrimai
+912|Renginių organizatorius
+913|Prekės ženklo konsultantas
+914|Skambučių centras ir klientų aptarnavimas
+915|Verslas, finansai ir teisė
+916|Apskaitininkas
+917|Buhalteris
+918|Mokesčių konsultantas
+919|Auditorius
+920|Teisininkas
+921|Notaras
+922|Finansų konsultantas
+923|Draudimo agentas
+924|Verslo konsultantas
+925|Atranka ir personalo valdymas
+926|Projektų vadovas
+927|Virtualus asistentas
+928|Sekretorius ir biuro administravimas
+929|Nekilnojamojo turto agentas
+930|Turto valdytojas
+931|Muitinės tarpininkas
+932|Paskolų ir būsto kreditų tarpininkas
+933|Įmonės steigėjas ar vadovas
+934|Švietimas ir mokymai
+935|Mokytojas
+936|Korepetitorius
+937|Kalbų mokytojas
+938|Muzikos mokytojas
+939|Darželio auklėtojas
+940|Universiteto dėstytojas
+941|Profesinio mokymo instruktorius
+942|Sporto treneris
+943|Šokių mokytojas
+944|Pasiruošimas egzaminams
+945|Specialusis pedagogas
+946|Bibliotekininkas
+947|Internetinių kursų kūrėjas
+948|Sveikata ir priežiūra
+949|Gydytojas
+950|Odontologas
+951|Slaugytojas
+952|Vaistininkas
+953|Kineziterapeutas
+954|Psichologas ir terapeutas
+955|Optometristas
+956|Dietologas
+957|Akušeris
+958|Senjorų priežiūra
+959|Auklė
+960|Masažuotojas
+961|Veterinarijos gydytojas
+962|Dantų technikas
+963|Greitosios pagalbos medikas
+964|Logopedas
+965|Medicinos laboratorijos technikas
+966|Grožis ir gera savijauta
+967|Kirpėjas
+968|Barzdaskutys
+969|Kosmetologas
+970|Manikiūras ir pedikiūras
+971|Vizažistas
+972|SPA ir pirtis
+973|Asmeninis treneris
+974|Jogos ir pilateso instruktorius
+975|Turizmas, svetingumas ir renginiai
+976|Viešbutis ar svečių namai
+977|Kaimo turizmas
+978|Gidas
+979|Kelionių agentas
+980|Renginių planuotojas
+981|Vestuvių paslaugos
+982|Vaikų pramogų organizatorius
+983|Patalpų nuoma
+984|Kempingas
+985|Kalnų ir slidinėjimo gidas
+986|Registratorius
+987|Energetika, pramonė ir aplinka
+988|Elektros inžinierius
+989|Mechanikos inžinierius
+990|Chemijos inžinierius
+991|Statybos inžinierius
+992|Pramonės technikas
+993|Kasyba ir karjerai
+994|Nafta ir dujos
+995|Atsinaujinanti energija
+996|Vandentiekis ir nuotekos
+997|Perdirbimas ir atliekų tvarkymas
+998|Aplinkosaugos konsultantas
+999|Laborantas
+1000|Kokybės inspektorius
+1001|Darbuotojų saugos specialistas
+1002|Logistika ir prekyba
+1003|Sandėlio darbuotojas
+1004|Krovinių ekspeditorius
+1005|Didmenininkas
+1006|Pakuotojas
+1007|Dispečeris
+1008|Pašto paslaugos
+1009|Laivybos ir uosto paslaugos
+1010|Aviacijos paslaugos
+1011|Geležinkelio paslaugos
+1012|Krautuvo vairuotojas
+1013|Viešoji tarnyba ir bendruomenė
+1014|Valstybės tarnautojas
+1015|Socialinis darbuotojas
+1016|Apsaugos darbuotojas
+1017|Ugniagesys gelbėtojas
+1018|Policininkas
+1019|Kariškis
+1020|Dvasininkas
+1021|Labdaros ir NVO darbuotojas
+1022|Laidojimo paslaugos
+1023|Bendruomenės organizatorius
+1024|Gyvūnai ir augintiniai
+1025|Šunų dresuotojas
+1026|Gyvūnų kirpėjas
+1027|Augintinių prižiūrėtojas ir šunų vedžiotojas
+1028|Gyvūnų veisėjas
+1029|Jojimo mokykla ir arklidės
+1030|Kalvis kaustytojas
+1031|Mokslas ir tyrimai
+1032|Tyrėjas
+1033|Biologas
+1034|Chemikas
+1035|Fizikas
+1036|Matematikas ir statistikas
+1037|Geologas
+1038|Ekonomistas
+1039|Istorikas ir archeologas
+1040|Meteorologas
+1041|Studentas
+1042|Pensininkas
+1043|Namų šeimininkas
+1044|Darbo ieškantis asmuo
+1045|Pagalbinis darbininkas
+1046|Sezoninis darbuotojas
+1047|Laisvai samdomas darbuotojas
+1048|Kita veikla
+1049|Rodyti mano įmonės puslapį Google ir kitose paieškos sistemose
+1050|Rodyti mano profilį Google ir kitose paieškos sistemose
+1051|Rodyti mano skelbimus Google ir kitose paieškos sistemose
+1052|Sprendi tu. Bet kurį išjunk bet kada; paieškos sistemos pašalina puslapį kito apsilankymo metu.
+1053|Siunčiama…
+1054|Įkeliama
+1055|Nuotrauka didesnė nei 20 MB. Pasirink mažesnę.
+1056|Neišsiųsta. Patikrink ryšį ir bandyk dar kartą.
+1057|kas yra ši institucija
+1058|Kam ji skirta
+1059|Kas jai vadovauja
+1060|Ką čia gali daryti
+1061|Pinigai
+1062|Tavo tautos namai: jos turgūs, institucijos ir žmonės.
+1063|Piliečiai. Jie kas mėnesį renka gubernatorių; niekam nepriklauso šalis.
+1064|Naršyk penkis turgus, atidaryk institucijas, susipažink su įmonėmis ir grupėmis, skaityk laikraštį.
+1065|Nedidelis mokestis nuo kiekvieno pardavimo patenka į šalies iždą. Piliečiai sprendžia, kaip jį leisti.
+1066|Vieta, kur šalis valdoma: rinkimai, mokesčiai ir oficialiosios žinios.
+1067|Gubernatorius, piliečių renkamas vienam mėnesiui, kiekvienam po vieną balsą.
+1068|Balsuok, kandidatuok, pasiūlyk kitą pilietį ir skaityk kiekvieną sprendimą žiniose.
+1069|Gubernatorius nustato pardavimo mokestį (paslaugos nuo 1 iki 5 %, prekės nuo 0,5 iki 2 %) ir importo muitą (nuo 0 iki 5 %). Pinigai patenka į iždą, niekada ne gubernatoriui.
+1070|Šalies vieši pinigai: kiekvienas surinktas ir kiekvienas išleistas vienetas, atvirai.
+1071|Gubernatorius siūlo kiekvieną mokėjimą; piliečiai jį patvirtina arba atmeta balsuodami.
+1072|Žiūrėk, iš kur atėjo pinigai, balsuok dėl išlaidų pasiūlymų ir tikrink kiekvieną mokėjimą.
+1073|Leidžiami tik penki tikslai: parama naujokams, vietinių pardavėjų populiarinimas, mokymai, konkursų prizai ir viešieji darbai. Gubernatoriui iš jo mokėti negalima.
+1074|Vieta, kur sprendžiami pirkėjo ir pardavėjo nesutarimai.
+1075|Kiekvienai bylai trys burtų keliu išrinkti piliečiai. Ne operatorius, ne gubernatorius.
+1076|Jei tave pakvies, perskaityk abi puses ir balsuok. Jei esi ginče, išdėstyk savo poziciją prie užsakymo.
+1077|Ginčijamas mokėjimas lieka garantinėje sąskaitoje, kol prisiekusieji nusprendžia, kas jį gauna. Prisiekusiesiems kol kas nemokama.
+1078|Siena tarp šalių: ką kiekviena taiko prekėms, pirktoms užsienyje.
+1079|Kiekvienos šalies gubernatorius nustato jos importo muitą nuo 0 iki 5 %.
+1080|Palygink muitus ir žiūrėk, kiek kiekviena šalis parduoda kitoms ir kiek iš jų perka.
+1081|Muitą moka pirkėjas virš kainos, ir jis patenka į pirkėjo šalies iždą. Paslaugos sienas kerta nemokamai.
+1082|Šalies skelbimų lenta: skelbimai, darbo pasiūlymai, paieškos ir renginiai.
+1083|Bet kuris pilietis gali skelbti iki trijų skelbimų per dieną. Šalia esančios žinios yra oficialus įrašas.
+1084|Paskelbk skelbimą, atsakyk į kurį nors žinute ir sek, ką nusprendė vyriausybė.
+1085|Skelbti nemokama.
+1086|Viešieji visos ekonomikos rodikliai, vienodi visiems.
+1087|Niekas jų neredaguoja: jie apskaičiuojami pagal didžiąją knygą ir užsakymus.
+1088|Žiūrėk, kiek pagaminama ir parduodama, kur, ir kaip šalys atrodo palyginus.
+1089|Bandomojo projekto metu kiekviena rodoma suma yra bandomieji USDC.
+1090|Tavo miestas ar kaimas: jo žmonės, įmonės ir skelbimai.
+1091|Meras, renkamas kas mėnesį, kai čia gyvena trys piliečiai.
+1092|Rask vietos įmones ir kaimynus, kandidatuok į merus, balsuok.
+1093|Miestas dar neturi savo biudžeto; vieši pinigai laikomi šalies ižde.
+1094|Įrodymas, kad pinigai sutampa.
+1095|Pati didžioji knyga: kiekvienas mokėjimas įrašomas du kartus, o sumos turi sutapti.
+1096|Patikrink, ar išduoti pinigai lygūs laikomiems, ir žiūrėk bet kokį paskelbtą komisinių pakeitimą.
+1097|Platformos komisiniai (nuo 1,5 iki 5 % pagal turgų) apmoka serverius, kūrimą ir pagalbą; 49 % pelno dalijama su piliečiais per indėlio premiją.
+1098|Kiekviena šalis leidžia savo iždą tik viešu balsavimu: gubernatorius siūlo mokėjimą, o piliečiai jį patvirtina arba atmeta.
+1099|Šalies vieši pinigai: iš kur jie atėjo ir išlaidos, dėl kurių balsuoja piliečiai.
+1100|Laukia balsavimo
+1101|Pajamos pagal šaltinį
+1102|Mokestis:
+1103|Iš viso surinkta
+1104|Išmokėta
+1105|Išlaidų pasiūlymai
+1106|Pasiūlymas priimamas, jei „už“ daugiau nei „prieš“ ir balsavo bent trys. Tada mokėjimas atliekamas automatiškai.
+1107|gavėjui
+1108|Balsavimas baigiasi
+1109|Už
+1110|Prieš
+1111|Atsiimti pasiūlymą
+1112|Pasiūlymų dar nėra.
+1113|Pasiūlyti mokėjimą
+1114|Tikslas
+1115|Suma (USDC)
+1116|Gavėjas (piliečio numeris)
+1117|Kodėl šis mokėjimas?
+1118|Vienas mokėjimas gali sudaryti ne daugiau kaip 30 % iždo.
+1119|Gubernatorius negali būti gavėjas.
+1120|Išspręsti pasiūlymai
+1121|Dar neatliktas nė vienas mokėjimas.
+1122|Naujausios operacijos
+1123|Dar niekas nejudėjo.
+1124|Parama naujokams
+1125|Vietinių pardavėjų populiarinimas
+1126|Mokymai
+1127|Konkursų prizai
+1128|Viešieji darbai
+1129|atmesta
+1130|pasibaigė terminas
+1131|atsiimta
+1132|Mokėjimą siūlyti gali tik gubernatorius.
+1133|Pasirink tikslą.
+1134|Gavėjas turi būti šios šalies pilietis.
+1135|Paaiškink mokėjimą vienu ar dviem sakiniais.
+1136|Įvesk sumą, kurią iždas gali padengti.
+1137|Vienu metu gali būti atviri iki trijų pasiūlymų.
+1138|Šis pasiūlymas uždarytas.
+1139|Gavėjas negali balsuoti dėl šio mokėjimo.
+1140|Pasiūlymas paskelbtas. Piliečiai gali balsuoti tris dienas.
+1141|Pasiūlymas atsiimtas.
+1142|Mano viešo puslapio adresas
+1143|Mano įmonės puslapio adresas
+1144|Raidės, skaitmenys ir brūkšneliai. Tai nuoroda, kuria dalijiesi.
+1145|Nuoroda dalijimuisi
+1146|Pridėti produktą ar paslaugą
+1147|Adresui naudok nuo 3 iki 30 raidžių, skaitmenų ar brūkšnelių.
+1148|Šis adresas užimtas. Pasirink kitą.
+1149|Įmonės adresui naudok nuo 3 iki 40 raidžių, skaitmenų ar brūkšnelių.
+1150|Centrinė Amerika ir Karibai
+1151|Esu pasiruošęs dirbti
+1152|Koks darbas, kada ir kur
+1153|Plytelių klojimas ir dažymas, savaitgaliais, iki 30 km nuo Vilniaus
+1154|Įmonės puslapio tau nereikia. Darbuotojų ieškantys piliečiai mato tave skiltyje Įmonės, Specialistai, Pasiruošę dirbti.
+1155|Rodyti mano CV mano viešame puslapyje
+1156|Rodyti mano profilį ir CV Google ir kitose paieškos sistemose
+1157|Mano CV
+1158|Darbo patirtis, išsilavinimas ir kalbos. Pridėk juos rankiniu būdu arba nuskaityk iš savo CV failo skiltyje Paso duomenys.
+1159|Darbo patirtis
+1160|Išsilavinimas
+1161|Kalbos
+1162|Pridėti darbo patirtį
+1163|Pridėti išsilavinimą
+1164|Pridėti kalbą
+1165|Lygis
+1166|gimtoji, laisvai, B2
+1167|Pareigos
+1168|Kursas ar laipsnis
+1169|Darbdavys
+1170|Mokykla ar universitetas
+1171|Miestas ir šalis
+1172|Nuo metų
+1173|Iki metų
+1174|tuščia = iki dabar
+1175|Ką darei
+1176|Ką studijavai
+1177|Pridėti prie mano CV
+1178|dabar
+1179|Pasiruošę dirbti
+1180|Čia tavo CV matai tik tu. Įjunk jį skiltyje Mano duomenys, kad jį matytų visi.
+1181|Šiame faile neradome datuotų darbo ar išsilavinimo eilučių. Gali jas pridėti rankiniu būdu skiltyje Mano CV.
+1182|Parašyk bent pavadinimą.
+1183|Tavo CV jau turi 60 eilučių. Pirmiausia pašalink vieną.
+1184|Pridėta prie tavo CV.
+1185|CV eilutė išsaugota.
+1186|Pašalinta iš tavo CV.
+1187|Ižde
+1188|Kiekvienas įvykdytas užsakymas šaliai sumoka nedidelį mokestį, o pirkėjai iš užsienio moka importo muitą. Šie pinigai laukia čia, kol piliečiai nuspręs, kaip juos leisti.
+1189|Iš kur jie ateina
+1190|Išmokėta piliečių sprendimu
+1191|Kaip leidžiami pinigai
+1192|Niekas neleidžia iždo vienas. Kiekvienas ratas eina per penkis žingsnius, kiekvienas su terminu, ir kiekvienas žingsnis viešas.
+1193|Dabar, iki
+1194|Ratas
+1195|Perskaityk toliau esančius pasiūlymus ir paremk tuos, kurių nori. Pasibaigus pasiūlymų dienoms, penki labiausiai paremti eina toliau.
+1196|Šio rato biudžetas
+1197|pusė iždo
+1198|Gubernatorius ir taryba sprendžia, kiek rato biudžeto gauna kiekvienas iš penkių. Sumos teikiamos piliečių balsavimui, kai jas pasirašo gubernatorius ir tarybos dauguma. Jei jie nespėja nuspręsti laiku, sumos nustatomos proporcingai kiekvieno pasiūlymo gautai paramai.
+1199|Kol kas nustatyta
+1200|prašoma
+1201|Išsaugoti ir pasirašyti sumas
+1202|Pasirašyti paskirstymą
+1203|Pasirašė
+1204|/
+1205|Taip gubernatorius ir taryba siūlo padalyti pinigus. Balsuok „už“, kad jie būtų išmokėti, „prieš“, kad pinigai liktų ižde. Lemia bent 51 % svertinių balsų; balsuoti turi bent penki piliečiai.
+1206|Gubernatorius nespėjo nuspręsti laiku, todėl sumos nustatytos proporcingai paramai.
+1207|Iš viso
+1208|balsuotojai
+1209|Taip, išmokėti
+1210|Ne, palikti pinigus
+1211|Gali pakeisti, kol balsavimas nesibaigė.
+1212|Tavo balsas svarbus
+1213|Jis auga kartu su tavo reputacija, iki trijų kartų.
+1214|Pasiūlymai
+1215|Paskutinis penketas
+1216|Pinigai atitenka
+1217|parama
+1218|Atsiimti
+1219|Paremta
+1220|Šiame rate dar nėra pasiūlymų. Pirmąjį gali pateikti bet kuris pilietis, turintis Gyventojo rangą.
+1221|Pasiūlyk, kaip panaudoti pinigus
+1222|Kam skirti pinigai?
+1223|Už ką bus mokama ir ką gaus piliečiai?
+1224|Kas gauna pinigus?
+1225|Šios šalies įmonė
+1226|Pilietis
+1227|Prašoma suma (USDC)
+1228|Iki rato biudžeto
+1229|Vienas pasiūlymas vienam piliečiui per ratą. Gubernatorius ir taryba negali gauti pinigų.
+1230|Paskelbti pasiūlymą
+1231|Norėdamas siūlyti, turi turėti Gyventojo rangą (20 reputacijos taškų) ir 14 dienų pilietybės. Iki tol gali remti pasiūlymus.
+1232|Gubernatorius ir taryba
+1233|Išrinktas gubernatorius skiria iki keturių patarėjų. Kartu jie nustato sumas 3 žingsnyje; nė vienas jų negali gauti pinigų iš rato ar dėl jo balsuoti.
+1234|žiūrėti profilį
+1235|Gubernatoriaus dar nėra: sumos nustatomos proporcingai paramai.
+1236|patarėjas
+1237|Patarėjų nepaskirta.
+1238|Paskirti patarėją
+1239|Prieš netikras paskyras
+1240|Kiekvienas balsas skaičiuojamas pagal piliečio reputaciją, nuo 1 iki 3 kartų. Nauja paskyra be įvykdyto užsakymo, balsavimo ar prisiekusiojo pareigos skaičiuojama kaip 0.
+1241|Paskyros skaičiuojamos nuo jų 14-osios dienos.
+1242|Kelios iš to paties tinklo užregistruotos paskyros kartu skaičiuojamos kaip viena.
+1243|Tas, kas gautų pinigus, negali jų remti ar už juos balsuoti, kaip ir paskyros iš jo tinklo.
+1244|Gubernatorius ir taryba negali gauti pinigų iš ratų, dėl kurių jie sprendžia.
+1245|Kiekvienas mokėjimas yra viešas įrašas didžiojoje knygoje su gavėjo vardu.
+1246|Ką reiškia kiekvienas tikslas
+1247|Kur nukeliavo pinigai
+1248|Ankstesni ratai
+1249|Naujausios iždo sąskaitos operacijos
+1250|Nauja krosnis kaimo kepyklai
+1251|Piliečio numeris ar viešas adresas, pavyzdžiui, EA00000012
+1252|Piliečio numeris ar viešas adresas
+1253|Parama įmonėms
+1254|Pinigai piliečio verslui pradėti ar plėsti: įrankiai, atsargos, dirbtuvės, svetainė.
+1255|Pagalba naujokams
+1256|Pirmas postūmis ką tik atvykusiems piliečiams: jų pirmieji įrankiai ar pirmasis skelbimas.
+1257|Darbas, atliktas visiems mieste ar kaime, apmokamas jį atliekančiam piliečiui: valymas, remontas, sodinimas.
+1258|Mokymai ir kursai
+1259|Kursas, pamoka ar sertifikatas piliečiams, norintiems išmokti amato.
+1260|Reklama, atvedanti pirkėjus pas šalies pardavėjus.
+1261|Konkursai ir prizai
+1262|Konkursas su prizais: geriausia parduotuvė, geriausia nuotrauka, geriausias mėnesio atsiliepimas.
+1263|Bendruomenė ir kultūra
+1264|Renginiai, grupės, vietos laikraščiai ir kiti dalykai, suburiantys piliečius.
+1265|Bet kuris pilietis siūlo, kaip panaudoti pinigus ir kas juos gauna. Piliečiai remia jiems patinkančius pasiūlymus.
+1266|Paskutinis penketas
+1267|Penki labiausiai paremti pasiūlymai eina toliau.
+1268|Sumos
+1269|Gubernatorius ir taryba nustato, kiek gauna kiekvienas iš penkių.
+1270|Piliečių balsavimas
+1271|Kiekvienas pilietis balsuoja dėl paskirstymo. Lemia bent 51 % svertinių balsų.
+1272|Mokėjimas
+1273|Pinigai iš iždo keliauja kiekvienam įvardytam asmeniui, viešoje didžiojoje knygoje.
+1274|Tarybą skiria tik gubernatorius.
+1275|Gubernatorius jau vadovauja tarybai.
+1276|Taryboje gali būti ne daugiau kaip keturi patarėjai.
+1277|Patarėjas turi būti šios šalies pilietis su reputacija.
+1278|Patarėjas negali būti užregistruotas iš paties gubernatoriaus tinklo.
+1279|Tai gali padaryti tik gubernatorius arba patarėjas.
+1280|Šio rato pasiūlymai uždaryti. Kitas ratas prasidės po balsavimo.
+1281|Norėdamas siūlyti, turi turėti Gyventojo rangą (20 reputacijos taškų) ir 14 dienų pilietybės.
+1282|Pasirink, kam skirti pinigai.
+1283|Suteik pasiūlymui pavadinimą ir keliais sakiniais paaiškink, už ką bus mokama ir ką gaus piliečiai.
+1284|Šiame rate jau turi pasiūlymą.
+1285|Tokio įmonės puslapio nėra.
+1286|Pinigai turi atitekti šios šalies piliečiui ar įmonei.
+1287|Gubernatorius ir taryba negali gauti pinigų iš rato, dėl kurio sprendžia.
+1288|Šio pasiūlymo parama uždaryta.
+1289|Negali remti pasiūlymo, kuris moka tau ar tavo tinklui.
+1290|Atsiimti gali tik autorius ir tik kol pasiūlymai atviri.
+1291|Sumos nustatomos tik rato 3 žingsnyje.
+1292|Sumas nustato tik gubernatorius.
+1293|Bent vienam pasiūlymui priskirk sumą.
+1294|Dar nėra paskirstymo, kurį reikėtų pasirašyti.
+1295|Paskirstymą pasirašo tik tarybos nariai.
+1296|Šiuo metu nėra paskirstymo, dėl kurio balsuoti.
+1297|Gubernatorius ir taryba nustato sumas; balsavimas priklauso kitiems piliečiams.
+1298|Iš šio paskirstymo gautum pinigų, todėl dėl jo nebalsuoji.
+1299|Dalyvauja tik šios šalies piliečiai.
+1300|Ši paskyra nedalyvauja.
+1301|Tavo balsas skaičiuojamas nuo 14-osios pilietybės dienos.
+1302|Tavo balsas skaičiuojamas, kai turi reputaciją: įvykdytą užsakymą, balsavimą ar prisiekusiojo pareigą.
+1303|Pasiūlymas paskelbtas. Piliečiai gali jį remti, kol baigsis pasiūlymų dienos.
+1304|Parama atsiimta.
+1305|Sumos išsaugotos ir pasirašytos. Jos teikiamos piliečių balsavimui, kai jas pasirašo tarybos dauguma.
+1306|Pasirašei paskirstymą.
+1307|Tavo balsas užregistruotas. Gali jį pakeisti, kol balsavimas nesibaigė.
+1308|Patarėjas paskirtas.
+1309|Pašalinta iš tarybos.
+1310|Piliečiai. Bet kas siūlo panaudojimą, penki labiausiai paremti eina toliau, gubernatorius ir jo taryba nustato sumas, o visi piliečiai balsuoja dėl paskirstymo.
+1311|Pasiūlyk panaudojimą (parama įmonei, viešieji darbai, mokymai ir kt.), remk pasiūlymus, balsuok dėl paskirstymo ir tikrink kiekvieną mokėjimą.
+1312|Septyni tikslai, nuo paramos įmonėms iki bendruomenės ir kultūros. Gubernatorius ir taryba negali gauti pinigų, o balsai sveriami pagal reputaciją, todėl netikros paskyros nieko nereiškia.
+1313|Šalies vieši pinigai: iš kur jie ateina, kaip piliečiai nusprendžia juos leisti ir kur jie nukeliavo.
+1314|Kas tavęs laukia šiandien, tavo pinigai ir tavo šalis.
+1315|Labas
+1316|Laukia tavęs
+1317|iki
+1318|Tavo pinigai
+1319|Tavo pasiūlymai
+1320|Atviri užsakymai
+1321|Tavęs niekas nelaukia. Pasiūlyk ką nors arba pažiūrėk, ką parduoda kaimynai.
+1322|Užsakymai pristatymui
+1323|Pristatymai patvirtinimui
+1324|Bylos, laukiančios tavo sprendimo
+1325|Neperskaitytos žinutės
+1326|Balsuok dėl iždo paskirstymo
+1327|Paremk iždo pasiūlymą
+1328|Dar nėra nuotraukų. Skelbimai su nuotraukomis parduodami geriau.
+1329|Pardavėjas nepridėjo nuotraukų.
+1330|Kaip vyksta pardavimas
+1331|Tu paskelbi
+1332|Tavo pasiūlymas atsiranda pasirinktame turguje, tavo šalyje ir tavo įmonės puslapyje.
+1333|Pirkėjas sumoka į garantinę sąskaitą
+1334|Pinigai saugiai laikomi, kol darbas ar prekės pristatomi. Tuo metu niekas jų negali išleisti.
+1335|Tu pristatai
+1336|Pažymėk užsakymą kaip pristatytą. Dideliems darbams padalyk kainą į etapus; kiekvienas etapas apmokamas, kai jis baigtas.
+1337|Tau sumokama
+1338|Kai pirkėjas patvirtina arba automatiškai po 7 dienų be skundo.
+1339|Mokesčiai pagal turgų
+1340|Tavo šalis taip pat ima nedidelį mokestį nuo kiekvieno įvykdyto pardavimo, kurį nustato išrinktas gubernatorius. Jis patenka į iždą.
+1341|Pradžia
+1342|Econarca trumpam vykdomi priežiūros darbai. Gali apsižvalgyti; pakeitimai sustabdyti.
+1343|Miestas
+1344|Aikštė
+1345|Senasis dizainas
+1346|Siunčiama.
+1347|Miestas:
+1348|Paliesk pastatą, kad įeitum.
+1349|Miesto aikštėje
+1350|Vietos mieste
+1351|Pasirink savo šalį
+1352|Rask šalį
+1353|Pasaulio žemėlapis. Vilk, kad judintum, slink ar suspausk, kad keistum mastelį, paliesk šalį.
+1354|Įkeliamas žemėlapis
+1355|Priartinti
+1356|Nutolinti
+1357|Visas pasaulis
+1358|Visos šalys sąraše
+1359|Kas naujo tavo darbe ar tavo mieste?
+1360|Nuotrauka
+1361|Skelbti kaip
+1362|kad galėtum skelbti, žymėti „patinka“ ir komentuoti.
+1363|komentarai
+1364|Aikštėje tylu. Būk pirmas, kuris ką nors paskelbs.
+1365|Senesni įrašai
+1366|Po miestą
+1367|Paskelbti tai ir miesto aikštėje
+1368|Keli žodžiai aikštei (neprivaloma)
+1369|Rotušė
+1370|Rink gubernatorių, žiūrėk, kaip dirba taryba ir kokius mokesčius nustato.
+1371|Šalies pinigai: kas atėjo ir kam piliečiai nusprendė juos išleisti.
+1372|Teismo rūmai
+1373|Trys burtų keliu išrinkti piliečiai sprendžia pirkėjo ir pardavėjo ginčus.
+1374|Penki prekystaliai: darbas internetu, darbai tavo adresu, parduotuvės, naudoti daiktai, vietinis maistas.
+1375|Gildijos namai
+1376|Kiekviena šalies įmonė ir specialistas pagal veiklą ir miestą.
+1377|Miesto aikštė
+1378|Ką šiandien skelbia piliečiai ir įmonės. Pasakyk ką nors, pažymėk „patinka“, komentuok.
+1379|Tavo užsakymai: pristatyk, patvirtink, išmokėk etapą, pradėk ginčą.
+1380|Bankas
+1381|Tavo piniginė: likutis, kiekvienas mokėjimas, nemokami bandomieji pinigai bandomajame projekte.
+1382|Skelbimai, darbai ir renginiai šalia oficialiųjų žinių.
+1383|Klubų namai
+1384|Grupės apie amatą, pomėgį ar vietą.
+1385|Uostas
+1386|Prekyba su kitomis šalimis ir muitas, kurį taiko kiekviena.
+1387|Observatorija
+1388|Visos ekonomikos rodikliai, apskaičiuoti pagal didžiąją knygą.
+1389|Ši paskyra negali skelbti.
+1390|Laisva vieta
+1391|Gubernatorius iš gerą reputaciją turinčių piliečių skiria iki keturių patarėjų. Kartu jie nustato, kiek gauna kiekvienas biudžeto panaudojimas; tada balsuoja piliečiai.
+1392|Tarybos rinkimai
+1393|Keturios vietos. Kiekvienas pilietis turi vieną balsą tarybos rinkimuose; išrenkami keturi daugiausia balsų surinkę.
+1394|Kandidatuoti į tarybą
+1395|Kieno vardu kalbėsi taryboje?
+1396|Kiekviename rinkime gali kandidatuoti į vienas pareigas. Kandidatuojant į tarybą, esi išbraukiamas iš gubernatoriaus kandidatų sąrašo.
+1397|Tarybos narys
+1398|Piliečiai renka keturis tarybos narius, kiekvienas po vieną balsą, kad taryba kalbėtų ne tik daugumos vardu. Kartu su gubernatoriumi jie nustato, kiek gauna kiekvienas biudžeto panaudojimas; tada balsuoja piliečiai.
+1399|Piliečiai kas mėnesį renka gubernatorių ir keturis tarybos narius. Kartu jie nustato sumas 3 žingsnyje; nė vienas jų negali gauti pinigų iš rato ar dėl jo balsuoti.
+1400|Atsistatydinti
+1401|Taryba dar neišrinkta. Kiti rinkimai užpildys vietas.
+1402|Kandidatuoji į tarybą.
+1403|Atsistatydinai iš tarybos.
+1404|Tarybos narius renka piliečiai. Atsistatydinti gali tik pats narys.
+1405|Kita šalis
+1406|Skelbi kitos šalies aikštėje. Tai gali daryti tris kartus per dieną.
+1407|Būk malonus ir kalbėk tema. Šiurkštūs žodžiai, pasikartojantys įrašai ir nuorodų srautai sustabdomi automatiškai.
+1408|redaguota
+1409|Parinktys
+1410|Reakcijos
+1411|Dalintis
+1412|Nuoroda nukopijuota.
+1413|Tu esi čia
+1414|Ankstesnė nuotrauka
+1415|Kita nuotrauka
+1416|Visas ekranas
+1417|per mėnesį
+1418|Bandomasis projektas: kainos nurodytos bandomaisiais USDC. Čia tikri pinigai nekeičia savininko; jei susitinkate gyvai, galite susitarti atsiskaityti ir vietine valiuta.
+1419|įmonė:
+1420|daugiau
+1421|Dalintis vienoje iš tavo grupių
+1422|Grupė
+1423|Keli žodžiai (neprivaloma)
+1424|Dalintis grupėje
+1425|Daugiau iš šio pardavėjo
+1426|Kopijuoti nuorodą
+1427|Kur atliekamas darbas arba kur galima apžiūrėti daiktą. Pirkėjai ieško pagal miestą.
+1428|Rašyk tiek, kiek reikia. Tuščia eilutė pradeda naują pastraipą; eilutė, prasidedanti -, tampa sąrašo punktu.
+1429|Nuotraukos (iki 12)
+1430|Kai kurie žodžiai nepriimti. Ramesnė versija yra laukelyje: patikrink ją ir paskelbk dar kartą.
+1431|Per daug nuorodų viename įraše. Palik ne daugiau kaip tris.
+1432|Prašome nerašyti visko didžiosiomis raidėmis.
+1433|Prašome nekartoti to paties simbolio ar žodžio daug kartų.
+1434|Šį tekstą jau paskelbei. Pakeisk jį arba paskelbk ką nors nauja.
+1435|Kitos šalies aikštėje gali skelbti tris kartus per dieną.
+1436|Šį įrašą gali keisti tik autorius.
+1437|Šį komentarą čia jau parašei.
+1438|Per daug komentarų per trumpą laiką. Šiek tiek palauk ir bandyk dar kartą.
+1439|Šį komentarą gali keisti tik autorius.
+1440|Šį tekstą šioje grupėje jau paskelbei.
+1441|Šiuo pasiūlymu šioje grupėje dalintasi per pastarąsias septynias dienas.
+1442|Įvesk tinkamą sumą
+1443|Suma turi būti nuo 0,01 iki 1 000 000
+1444|Įvesk tinkamą el. pašto adresą
+1445|Įvesk rodomą vardą
+1446|Šis užsakymas nėra ginčijamas.
+1447|Bandomųjų USDC išdavimas kol kas uždarytas.
+1448|Šiai paskyrai bandomieji USDC jau gauti
+1449|Administratoriaus paskyros negalima ištrinti per svetainę.
+1450|Skelbimas nerastas
+1451|Negali pirkti savo paties skelbimo
+1452|Šio užsakymo negalima pažymėti kaip pristatyto
+1453|Šio užsakymo negalima patvirtinti
+1454|Už šį užsakymą pinigų grąžinti negalima
+1455|Atšaukti galima tik dar nepristatytą užsakymą.
+1456|Pasakyk, kas nutiko, vienu ar dviem sakiniais.
+1457|Dėl šio užsakymo ginčo pradėti negalima.
+1458|Pasirink turgų
+1459|Įvesk pavadinimą
+1460|Įvesk miestą ar kaimą, kuriame tai siūloma.
+1461|Kai kurie pavadinimo ar aprašymo žodžiai nepriimti. Prašome juos perrašyti.
+1462|Šis pasiūlymas nebegalioja.
+1463|Įvesk siūlomo asmens piliečio numerį.
+1464|Nežinomas veiksmas.
+1465|Pirmiausia pasirink savo CV failą.
+1466|Šiame CV nerasta nieko tinkamo. Užpildyk laukus rankiniu būdu arba pabandyk PDF su tikru tekstu.
+1467|Neteisingas slaptažodis. Niekas nepakeista.
+1468|Parašyk šio pakeitimo priežastį. Niekas nepakeista.
+1469|Tai nepanašu į Google patvirtinimo kodą.
+1470|Namai ir butai
+1471|Automobiliai ir transporto priemonės
+1472|Butai, namai, žemė ir biurai parduoti ar išnuomoti, iš savininkų ir agentūrų.
+1473|Automobiliai, motociklai, mikroautobusai ir dalys iš savininkų ir prekiautojų.
+1474|Programinė įranga ir programėlės
+1475|Programinės įrangos licencijos
+1476|Butai
+1477|Namai
+1478|Žemė
+1479|Biurai ir parduotuvės
+1480|Kambariai
+1481|Poilsio namai
+1482|Automobiliai
+1483|Motociklai
+1484|Mikroautobusai ir sunkvežimiai
+1485|Žemės ūkio technika
+1486|Dalys ir priedai
+1487|Valtys
+1488|Parduoti ar išnuomoti
+1489|Plotas (m²)
+1490|Aukštas
+1491|Statybos metai
+1492|Šildymas
+1493|Markė
+1494|Modelis
+1495|Kilometrai
+1496|Kuras
+1497|Pavarų dėžė
+1498|Parduodama
+1499|Nuomojama, per mėnesį
+1500|Benzinas
+1501|Dyzelinas
+1502|Hibridas
+1503|Elektra
+1504|Dujos (LPG)
+1505|Mechaninė
+1506|Automatinė
+1507|Patinka
+1508|Myliu
+1509|Juokinga
+1510|Stebina
+1511|Liūdna
+1512|Šaunu
+1513|Ginčų sprendimo centras
+1514|Kur yra byla
+1515|Darbuotojai
+1516|Kitas žingsnis
+1517|Jei pardavėjas iki to laiko neatsakys, pinigai automatiškai grįš pirkėjui.
+1518|Jei iki to laiko niekas neapskųs, sprendimas įsigalios.
+1519|Jei vertintojai iki to laiko nebaigs, spręs Econarca darbuotojai.
+1520|Atidaryti bylą
+1521|Pirmiausia parašyk pardavėjui: dauguma problemų baigiasi ten. Atidaryk bylą, jei pokalbis nepadėjo. Pinigai lieka garantinėje sąskaitoje, kol byla išspręsta.
+1522|Kokia tai problema?
+1523|Dėl ko buvo susitarta
+1524|Pasiūlymas, kaina, data, kas buvo įskaičiuota į kainą.
+1525|Ko vėliau paprašyta ar kas pakeista
+1526|Kas nutiko
+1527|Įrodymai: prekės ar darbo nuotraukos, žinučių ekrano kopijos (iki 8)
+1528|Atidaryti bylą
+1529|Pasiūlymas, koks jis buvo
+1530|Problema
+1531|Bylos medžiaga
+1532|Econarca darbuotojai
+1533|Įrodymai
+1534|Bylos medžiagoje dar nieko nėra.
+1535|Tavo atsakymas
+1536|Grąžinama suma (tik daliniam grąžinimui)
+1537|Paaiškink
+1538|Įrodymai (iki 8 nuotraukų)
+1539|Siųsti atsakymą
+1540|Pardavėjo pasiūlymas
+1541|Grąžinti dalį pinigų
+1542|Ištaisyti problemą iki datos
+1543|Prašyti sprendimo
+1544|Galima po pardavėjo atsakymo arba po trijų dienų.
+1545|Apskųsti sprendimą
+1546|Tik su naujomis aplinkybėmis. Econarca darbuotojai peržiūri visą bylą.
+1547|Apskųsti
+1548|Pridėti įrodymų
+1549|Pridėti prie bylos medžiagos
+1550|Spręsk remdamasis įrodymais ir tuo, dėl ko buvo susitarta. Pirkėjo ir pardavėjo vardai nuo tavęs paslėpti.
+1551|Kaip sprendžiamos bylos ir įstatymai, kurie tave saugo
+1552|Uždarytos bylos
+1553|Išspręsta tarp šalių
+1554|Kvalifikuoti vertintojai
+1555|Kaip sprendžiama problema
+1556|Pirmiausia pokalbis
+1557|Rašyk kitai šaliai iš užsakymo. Dauguma problemų baigiasi ten.
+1558|Atidaryk bylą su įrodymais
+1559|Pasakyk, dėl ko buvo susitarta, ko vėliau paprašyta ir kas nutiko; pridėk nuotraukų. Pinigai lieka garantinėje sąskaitoje.
+1560|Pardavėjas turi tris dienas
+1561|Grąžinimas, dalinis grąžinimas, ištaisymas iki datos arba sava pozicija su įrodymais. Neatsakius pinigai grąžinami automatiškai.
+1562|Sprendžia kvalifikuoti vertintojai
+1563|Jei vis dar nesutariate, sprendžia trys ilgą ir švarią istoriją turintys vertintojai: grąžinimas, mokėjimas pardavėjui arba padalijimas. Ne burtų keliu.
+1564|Apskundimas darbuotojams
+1565|Per dvi dienas, su naujomis aplinkybėmis. Didelės vertės užsakymai visada perduodami Econarca darbuotojams.
+1566|Tavo bylos
+1567|Tapti vertintoju
+1568|Vertintojai yra ilgą ir švarią istoriją turintys piliečiai. Kiekvienai bylai jie atrenkami pagal patirtį tame pačiame turguje ir pagal tai, kiek mažai bylų turėjo pastaruoju metu, niekada ne burtų keliu ir niekada, jei prekiavo su kuria nors šalimi.
+1569|Pilietis bent 90 dienų
+1570|Bent 10 įvykdytų užsakymų
+1571|Per pastaruosius metus nė vienos pralaimėtos bylos
+1572|Esi vertintojų sąraše.
+1573|Išeiti iš sąrašo
+1574|Vertintojo gairės
+1575|Spręsk tik pagal tai, dėl ko buvo susitarta, ir pagal bylos medžiagoje esančius įrodymus.
+1576|Pristatymo įrodymo nebuvimas yra pardavėjo nenaudai; defekto įrodymo nebuvimas yra pirkėjo nenaudai.
+1577|Rinkis padalijimą, kai abi šalys iš dalies teisios.
+1578|Niekada nesusisiek su šalimis. Pranešk apie bet kokį interesų konfliktą ir nebalsuok.
+1579|Perskaičiau gaires ir jų laikysiuosi.
+1580|Prisijungti prie vertintojų
+1581|Bylų vertinti dar negali: pažiūrėk, ko dar trūksta.
+1582|Econarca suveda pirkėjus ir pardavėjus. Kiekvieno užsakymo sutartis sudaroma tarp pirkėjo ir pardavėjo; Econarca nėra jos šalis ir neatsako už prekes ar darbą. Econarca laiko pinigus garantinėje sąskaitoje ir vykdo sąžiningą, dokumentuotą procedūrą, kad nuspręstų, kas juos gauna.
+1583|Žingsniai ir jų terminai
+1584|Pirkėjas atidaro bylą su įrodymais. Pasiūlymas, koks jis buvo užsakymo apmokėjimo metu, išsaugomas bylos medžiagoje.
+1585|Pardavėjas turi 3 dienas atsakyti. Neatsakius pirkėjui pinigai grąžinami automatiškai.
+1586|Nepavykus susitarti, trys kvalifikuoti vertintojai per 3 dienas nusprendžia: grąžinimas, mokėjimas pardavėjui arba padalijimas.
+1587|Sprendimas įsigalioja po 2 dienų, jei nė viena šalis jo neapskundžia su naujomis aplinkybėmis; tada sprendžia Econarca darbuotojai.
+1588|Užsakymus nuo 500 USDC ir bylas, kurioms nepakanka kvalifikuotų vertintojų, sprendžia Econarca darbuotojai.
+1589|Kas gali vertinti
+1590|Pilietis bent 90 dienų, turintis bent 10 įvykdytų užsakymų, per pastaruosius metus nepralaimėjęs bylos ir perskaitęs vertintojo gaires. Niekada tas, kas prekiavo su kuria nors šalimi ar užsiregistravo iš to paties tinklo. Vertintojai mato bylą be šalių vardų.
+1591|Taikomi įstatymai
+1592|ES vartotojų teisių direktyva 2011/83/ES: pirkdamas iš prekybininko nuotoliniu būdu, paprastai turi 14 dienų atsisakyti sutarties.
+1593|ES prekių pardavimo direktyva (ES) 2019/771: iš prekybininko pirkta prekė turi atitikti sutartį, taikoma bent dvejų metų įstatyminė garantija.
+1594|ES skaitmeninių paslaugų aktas (ES) 2022/2065: prekybos platformos turi identifikuoti prekybininkus (30 straipsnis) ir užtikrinti skundų sistemą (20 straipsnis) bei prieigą prie sertifikuoto neteisminio ginčų sprendimo dėl platformos sprendimų (21 straipsnis).
+1595|Pardavimams tarp dviejų privačių asmenų vartotojų teisė paprastai netaikoma; lemia jų susitarimas ir įrodymai.
+1596|Taikoma ir nacionalinė vartotojų teisė: Rumunijoje vartotojų apsaugos institucija ANPC ir Civilinis kodeksas; kiekvienoje šalyje jos vartotojų apsaugos institucija ir teismai.
+1597|ES elektroninė ginčų sprendimo platforma uždaryta 2025 m. liepos 20 d. Vartotojų ginče su prekybininku vis dar gali kreiptis į savo šalies patvirtintą neteisminio ginčų sprendimo įstaigą arba į Europos vartotojų centrą, jei pardavėjas yra kitoje ES šalyje.
+1598|Econarca sprendimas neatima iš tavęs teisės kreiptis į teismą ar vartotojų apsaugos instituciją.
+1599|Bandomojo projekto metu visi pinigai yra bandomieji USDC. Teisininkas peržiūrės šias taisykles prieš įjungiant tikrus pinigus.
+1600|Atidaryti bylos medžiagą
+1601|Rašyti pardavėjui
+1602|Kažkas negerai: atidaryti bylą
+1603|Kas yra Econarca?
+1604|Econarca yra turgus ir piliečių tauta: žmonės šalyje {country} siūlo paslaugas, darbus adresu, prekes, nekilnojamąjį turtą ir automobilius bei valdo savo iždą, rotušę ir ginčų sprendimo centrą.
+1605|Kaip rasti darbą ar klientų šalyje {country}?
+1606|Tapk piliečiu, pasirink savo profesiją ir miestą ir paskelbk, ką siūlai. Pirkėjai ieško pagal turgų, profesiją ir miestą; tavo įmonės puslapis ir CV padeda jiems pasirinkti tave.
+1607|Kaip apsaugoti mano pinigai?
+1608|Pirkėjas moka į garantinę sąskaitą. Pinigai pasiekia pardavėją, kai pirkėjas patvirtina, pasibaigus išmokėjimo terminui arba po ginčų sprendimo centro sprendimo.
+1609|Kiek tai kainuoja?
+1610|Skelbti nemokama. Nedideli komisiniai imami tik nuo įvykdytų pardavimų, o šalies mokestis, kurį nustato jos išrinktas gubernatorius, patenka į jos iždą. Visi tarifai vieši skaidrumo puslapyje.
+1611|Ar tai tikri pinigai?
+1612|Dar ne: bandomasis projektas naudoja bandomuosius USDC. Tikri USDC bus įjungti, kai Econarca turės pakankamai piliečių, kad tai būtų prasminga. Jei susitinkate gyvai, galite susitarti atsiskaityti ir vietine valiuta už platformos ribų.
+1613|Kas valdo šalį {country} Econarca?
+1614|Jos piliečiai: kas mėnesį jie renka gubernatorių ir keturis tarybos narius bei balsuoja, kaip leisti iždą.
+1615|Klausimai apie Econarca šalyje {country}
+1616|Tikri USDC: dar ne
+1617|Šiandien kiekvienas Econarca likutis yra bandomieji USDC: jie neturi vertės ir jų negalima išsiimti. Vis dėlto su jais gali skelbti, pirkti, parduoti ir naudotis visomis paslaugomis. Jei su pirkėju ar pardavėju susitinki gyvai, galite susitarti atsiskaityti vietine valiuta už platformos ribų; Econarca šių pinigų netvarko.
+1618|Tikri USDC bus įjungti, kai Econarca turės pakankamai piliečių, kad tai būtų prasminga. Tada galėsi gauti išmokas į savo pinigines. Jau dabar čia gali išsaugoti savo USDC adresus, net kelis, ir bet kada juos pašalinti. Econarca niekada neprašys tavo privačių raktų ar atkūrimo frazių.
+1619|Pridėti USDC adresą
+1620|Tinklas
+1621|Adresas
+1622|Pavadinimas (neprivaloma)
+1623|Pavyzdžiui: telefono piniginė
+1624|Išsaugoti adresą
+1625|Teisiniai duomenys
+1626|Įmonės ir registruoti savarankiškai dirbantys asmenys gali rodyti savo oficialius duomenis. Jie iš karto patikrinami viešame registre: ANAF Rumunijoje, VIES ES PVM mokėtojų kodams.
+1627|Patvirtino
+1628|data
+1629|Teisinis pavadinimas
+1630|Registracijos numeris (CUI, registracijos numeris)
+1631|PVM mokėtojo kodas
+1632|Išsaugoti ir patikrinti
+1633|Patikrinta įmonė
+1634|Įm. kodas
+1635|PVM kodas
+1636|nepatikrinta
+1637|Atidarė bylą
+1638|Pridėjo įrodymų
+1639|Grąžino pinigus
+1640|Pasiūlė dalinį grąžinimą
+1641|Pasiūlė ištaisyti
+1642|Atsakė ir nesutiko
+1643|Priėmė pasiūlymą
+1644|Atmetė pasiūlymą
+1645|Paprašė sprendimo
+1646|Vertintojai atrinkti
+1647|Perduota Econarca darbuotojams
+1648|Vertintojai nusprendė
+1649|Apskundė
+1650|Darbuotojai nusprendė
+1651|Automatinis sprendimas
+1652|Byla uždaryta
+1653|Byla atidaryta
+1654|Pirkėjas ir pardavėjas kalbasi
+1655|Sprendžia vertintojai
+1656|Apskundimo laikas
+1657|Uždaryta
+1658|Grąžinti visus pinigus
+1659|Nesutinku: štai mano pozicija
+1660|Sprendžia Econarca darbuotojai
+1661|Ši byla jau uždaryta.
+1662|Prie bylos medžiagos pridėti gali tik pirkėjas ir pardavėjas.
+1663|Į šią bylą atsakyti gali tik pardavėjas.
+1664|Byla jau perduota vertintojams.
+1665|Pasiūlyk dalį kainos: daugiau nei nieko ir mažiau nei visą kainą.
+1666|Pasakyk, ką ištaisysi ir iki kada.
+1667|Paaiškink savo poziciją vienu ar dviem sakiniais.
+1668|Į pardavėjo pasiūlymą atsakyti gali tik pirkėjas.
+1669|Joks pasiūlymas nelaukia atsakymo.
+1670|Pirmiausia perskaityk vertintojo gaires ir pažymėk langelį.
+1671|Sprendimo prašyti gali tik pirkėjas ir pardavėjas.
+1672|Prieš prašant sprendimo pardavėjas turi tris dienas atsakyti.
+1673|Pasirink vieną iš sprendimų.
+1674|Pagrįsk vienu ar dviem sakiniais.
+1675|Ši byla nelaukia vertintojų.
+1676|Nesi šios bylos vertintojas arba jau balsavai.
+1677|Apskųsti gali tik pirkėjas ir pardavėjas.
+1678|Nėra sprendimo, kurį būtų galima apskųsti.
+1679|Apskundimui reikia naujų aplinkybių: paaiškink jas keliais sakiniais.
+1680|ANAF registre nėra įmonės su šiuo CUI.
+1681|Neaktyvus mokesčių mokėtojas ANAF registre.
+1682|Šios šalies PVM registras šiuo metu neatsako. Bandyk vėliau.
+1683|Nepavyko pasiekti registro. Bandyk vėliau.
+1684|Šiai šaliai dar neprijungtas nemokamas viešas registras. Numeriai rodomi taip, kaip juos įvedei.
+1685|Pirmiausia susikurk įmonės puslapį.
+1686|Įvesk registracijos numerį arba PVM mokėtojo kodą.
+1687|Pasirink adreso tinklą.
+1688|Tai nepanašu į šio tinklo adresą. Nukopijuok jį dar kartą iš savo piniginės programėlės.
+1689|Iki dešimties adresų. Pirmiausia pašalink vieną.
+1690|Šis adresas jau yra tavo sąraše.
+1691|Šio adreso nėra tavo sąraše.
+1692|Paskelbta miesto aikštėje.
+1693|Pasidalinta grupėje.
+1694|Nepristatyta
+1695|Neatitinka aprašymo
+1696|Darbas nebaigtas
+1697|Prasta kokybė
+1698|Kažkas kita
+1699|Padalyti pinigus per pusę
+1700|Ką pardavėjas siūlė, kaip tai atrodė atidarant bylą (skelbimas vėliau gali pasikeisti).
+1701|Septyni turgūs: darbas internetu, darbai tavo adresu, parduotuvės, naudoti daiktai, vietinis maistas, nekilnojamasis turtas ir automobiliai.
+1702|Vertintojas
+1703|Pirkėjo ir pardavėjo ginčai pirmiausia sprendžiami pokalbiu, paskui trys kvalifikuoti ilgą ir švarią istoriją turintys vertintojai. Niekada ne burtų keliu.
+1704|Jei kas nors negerai, atidaryk bylą. Pardavėjas gali grąžinti pinigus arba sprendžia trys kvalifikuoti vertintojai.
+1705|Kiekvienai bylai trys kvalifikuoti ilgą ir švarią istoriją turintys vertintojai. Ne burtų keliu, ne operatorius, ne gubernatorius.
+1706|Ginčijamas mokėjimas lieka garantinėje sąskaitoje, kol byla išspręsta. Vertintojams kol kas nemokama.
+1707|Kvalifikuoti vertintojai sprendžia pirkėjo ir pardavėjo ginčus pagal įrodymus.
+1708|Pamiršote slaptažodį?
+1709|Patikrinkite el. paštą.
+1710|Jei su šiuo adresu susieta paskyra, išsiuntėme nuorodą naujam slaptažodžiui pasirinkti. Ji galioja vieną valandą.
+1711|Jei per kelias minutes ji neatkeliavo, patikrinkite šlamšto aplanką.
+1712|Įveskite savo paskyros el. pašto adresą. Atsiųsime nuorodą naujam slaptažodžiui pasirinkti.
+1713|Siųsti nuorodą
+1714|Pasirinkite naują slaptažodį
+1715|Ši nuoroda nebegalioja arba jau panaudota. Paprašykite naujos.
+1716|Siųsti naują nuorodą
+1717|Kiti šioje paskyroje prisijungę įrenginiai bus atjungti.
+1718|Išsaugoti naują slaptažodį
+1719|Autentifikatoriaus kodas
+1720|6 skaitmenų kodas iš jūsų autentifikavimo programėlės
+1721|Penki neteisingi kodai užrakina šį žingsnį 15 minučių. Pametėte telefoną? Rašykite adresu support@econarca.com.
+1722|Kontaktai ir pranešimai apie klaidas
+1723|Ačiū. Jūsų žinutė gauta.
+1724|Numeris
+1725|Perskaitome kiekvieną pranešimą. Jei prireiks daugiau informacijos, atsakysime į jūsų el. paštą; patikrinkite ir šlamšto aplanką.
+1726|Radote kažką, kas neveikia arba atrodo blogai? Parašykite, ką darėte ir kas nutiko. Ekrano nuotraukos labai padeda.
+1727|Dėl ko rašote?
+1728|Kažkas neveikia (klaida)
+1729|Klausimas
+1730|Idėja
+1731|Jūsų el. paštas
+1732|Puslapis, kuriame tai nutiko (neprivaloma)
+1733|Kas nutiko?
+1734|Ekrano nuotraukos arba nuotraukos (iki 4)
+1735|Jas mato tik mūsų komanda. Prieš siųsdami paslėpkite slaptažodžius ir privačią informaciją.
+1736|patvirtinta
+1737|Patvirtinkite el. paštą: išsiuntėme nuorodą adresu
+1738|Jei ji neatkeliavo, patikrinkite šlamšto aplanką.
+1739|Siųsti dar kartą
+1740|Autentifikatoriaus kodas (neprivaloma)
+1741|Įjungta
+1742|Prisijungiant po slaptažodžio prašoma 6 skaitmenų kodo iš jūsų autentifikavimo programėlės.
+1743|Išjungti autentifikatorių
+1744|Dabartinis 6 skaitmenų kodas
+1745|Išjungti
+1746|Antras žingsnis saugo jūsų paskyrą, net jei kas nors sužinotų jūsų slaptažodį. Pridėkite šį raktą į autentifikavimo programėlę (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) ir patvirtinkite kodu.
+1747|Raktas
+1748|Atidaryti autentifikavimo programėlėje šiame telefone
+1749|Programėlėje rodomas 6 skaitmenų kodas
+1750|Išsaugokite rakto kopiją saugioje vietoje. Jei pamestumėte telefoną, rašykite adresu support@econarca.com ir mes jį atstatysime įsitikinę, kad tai jūs.
+1751|Įjungti
+1752|Pranešti apie klaidą
+1753|Šią valandą jau išsiuntėme tris el. laiškus. Šiek tiek palaukite ir patikrinkite šlamšto aplanką.
+1754|Pirmiausia patvirtinkite el. paštą. Išsiuntėme jums nuorodą; jei ji neatkeliavo, patikrinkite šlamšto aplanką arba išsiųskite ją dar kartą iš savo profilio.
+1755|Per daug bandymų. Palaukite valandą ir bandykite dar kartą.
+1756|Autentifikatorius jau įjungtas.
+1757|Autentifikatorius jau išjungtas.
+1758|Keliais žodžiais aprašykite, kas nutiko.
+1759|Šiandien išsiuntėte daug pranešimų. Ačiū; perskaitysime juos, kol nepasiekė nauji.
+1760|Prisijunkite iš naujo: kodo žingsnis nebegalioja po 10 minučių.
+1761|Jūsų el. paštas patvirtintas. Ačiū.
+1762|El. laišką išsiuntėme dar kartą. Jei per kelias minutes jis neatkeliavo, patikrinkite šlamšto aplanką.
+1763|Jūsų naujas slaptažodis išsaugotas. Prisijunkite su juo.
+1764|Autentifikatorius įjungtas. Nuo šiol prisijungiant bus prašoma kodo.
+1765|Autentifikatorius išjungtas.
+1766|Rašykite Econarca komandai arba pranešykite apie klaidą su ekrano nuotraukomis.
+1767|Išsiuntėme jums el. laišką adresui patvirtinti. Jei per kelias minutes jis neatkeliavo, patikrinkite šlamšto aplanką.
+1768|Patvirtinkite el. paštą naudojimui su Econarca
+1769|Atkurkite savo Econarca slaptažodį
+1770|Parašykite mums arba pranešykite apie klaidą su ekrano nuotraukomis, kad galėtume ją ištaisyti.
+1771|Sveiki, {name}!
+1772|Patvirtinkite savo el. pašto adresą naudojimui su Econarca atidarę šią nuorodą:
+1773|Nuoroda galioja 48 valandas. Jei paskyros nesukūrėte, ignoruokite šį laišką.
+1774|Kažkas paprašė atkurti jūsų Econarca paskyros slaptažodį. Norėdami pasirinkti naują slaptažodį, atidarykite šią nuorodą:
+1775|Nuoroda galioja vieną valandą ir gali būti panaudota tik kartą. Jei tai buvote ne jūs, ignoruokite šį laišką; jūsų slaptažodis nepasikeis.
+1776|{country}: Econarca piliečių siūlomos paslaugos, darbai vietoje, parduotuvių prekės, naudoti daiktai ir vietinis maistas.
+1777|{country}: miestas, kurį kuri dirbdamas, svetainėje Econarca.
+1778|{country}: ką piliečiai ir įmonės skelbia Econarca.
+1779|{country}: paslaugos, darbai ir prekės Econarca.
+1780|{city}, {country}: piliečiai, įmonės ir skelbimai Econarca.
+1781|{country}: viešieji pinigai Econarca. Iš kur jie ateina, kaip piliečiai nusprendžia juos leisti ir kur jie pasidėjo.
+1782|Kaip Econarca sprendžia pirkėjų ir pardavėjų ginčus ir kokie įstatymai saugo abi puses.
+1784|internetinė prekyvietė, paslaugos, laisvai samdomas darbas, darbas vietoje, pirkti ir parduoti, naudoti daiktai, vietinis maistas, parduotuvės, ekonomikos žaidimas, piliečiai, rinkimai
+1785|{country}: paslaugos, darbai ir prekės
+1786|Tavo įmonės puslapis paruoštas. Pridėk, ką siūlai: kiekvienas skelbimas atsiranda čia ir gali būti rastas per Google.
+1787|Tavo įmonės puslapis dabar yra įmonė. Pakviesk žmones, su kuriais dirbi.
+1788|Įmonė uždaryta. Tavo įmonės puslapis lieka.
+1789|Rodyti ir turguje, ne tik mano įmonės puslapyje
+1790|Bet kuriuo atveju jis yra tavo įmonės puslapyje ir gali būti rastas per Google.
+1791|Paskelbta tavo įmonės puslapyje
+1792|Komanda
+1793|Kol kas nieko nesiūloma. Pridėk pirmą prekę ar paslaugą: ji atsiras čia ir gali būti rasta per Google.
+1794|Dirbi su kitais po vienu pavadinimu? Paversk šį puslapį įmone ir pakviesk juos. Kiekvienas žmogus vis tiek gauna užmokestį už savo skelbimus.
+1795|Paversti įmone
+1796|Įmonė yra tavo įmonės puslapis su komanda. Jos nereikia, kad galėtum parduoti: pakanka įmonės puslapio. Paversk jį įmone, kai dirbi su kitais po vienu pavadinimu.
+1797|Kartu sukuriamas ir jos įmonės puslapis.
+1798|Tavo puslapis tam, ką parduodi ar siūlai, randamas per Google. Pridėk komandą, ir jis taps įmone.
+1799|tik tavo įmonės puslapyje
+1800|Blokuoti
+1801|Atblokuoti
+1802|Užblokuoti piliečiai
+1803|Žinutė ištrinta
+1804|Užblokavote šį pilietį. Jis negali jums rašyti.
+1805|Niekas neužblokuotas.
+1806|Užblokuota. Jis nebegali jums rašyti.
+1807|Atblokuota.
+1808|Žinutę gali pakeisti tik siuntėjas.
+1809|Ši žinutė ištrinta.
+1810|{name} išrinktas gubernatoriumi.
+1811|Rinkimai baigėsi be balsų. Pareigos lieka kaip buvo.
+1812|Nė vienas tarybos kandidatas negavo balsų. Taryba lieka kaip buvo.
+1813|Išrinkti į tarybą: {names}.
+1814|{name} kandidatuoja į gubernatorius.
+1815|{name} kandidatuoja į tarybą.
+1816|{name} priėmė pasiūlymą ir kandidatuoja į gubernatorius.
+1817|Importo muitas nustatytas {duty}% prekėms, pirktoms kitose šalyse. Tik naujiems užsakymams.
+1818|Mokesčiai nustatyti {services}% paslaugoms ir {goods}% prekėms. Tik naujiems užsakymams.
+1819|Operatorius nustatė mokesčius: {services}% paslaugoms ir {goods}% prekėms. Tik naujiems užsakymams.
+1820|{name} išrinktas {city} meru.
+1821|{name} kandidatuoja į {city} merus.
+1822|Byla {case} baigta: pinigai grąžinti pirkėjui.
+1823|Byla {case} baigta: pardavėjui sumokėta.
+1824|Byla {case} baigta: pinigai padalyti tarp pirkėjo ir pardavėjo.
+1825|{name} išrinktas gubernatoriumi (demonstracinė vyriausybė).
+1826|{name} paliko tarybą.
+1827|Naujas pasiūlymas biudžeto rate {round}: „{title}“, {amount} USDC gavėjui {name}.
+1828|Biudžeto ratas {round}: {amount} USDC paskirstymas nustatytas automatiškai pagal paramą. Piliečiai balsuoja {days} d.
+1829|Biudžeto ratas {round}: {amount} USDC paskirstymą nustatė gubernatorius ir taryba. Piliečiai balsuoja {days} d.
+1830|Biudžeto ratas {round} baigėsi be sprendimo: nė vienas pasiūlymas neturėjo paramos. Atidarytas naujas ratas.
+1831|Biudžeto ratas {round}: toliau eina pasiūlymų: {count}. Gubernatorius ir taryba nustato sumas neviršydami {amount} USDC.
+1832|Biudžeto ratas {round} nebegalioja: balsavo mažiau nei {min} piliečių. Pinigai lieka iždė.
+1833|Biudžeto ratas {round} atmestas: {pct}% už. Pinigai lieka iždė.
+1834|Biudžeto ratas {round} priimtas {pct}% balsų už: iš iždo išmokėta {amount} USDC.
+1835|Visa ekonomika
+1836|Kainos laike
+1837|Kainų indeksas: kiekvienos rinkos vidutinė kaina, palyginti su pirmąja prekybos savaite (= 100), paskutinės 12 savaičių.
+1838|Dar nepakanka prekybos kainoms laike parodyti.
+1839|Šio puslapio nėra
+1840|Adresas gali būti parašytas klaidingai arba savininkas puslapį pašalino.
+1841|Mūsų pusėje kažkas nepavyko
+1842|Niekas neprarasta ir pinigai nepajudėjo. Grįžkite ir bandykite dar kartą; jei siuntėte nuotrauką, bandykite mažesnę.
+1843|Failas per didelis
+1844|Nuotraukos gali būti iki 20 MB. Pasirinkite mažesnę ir bandykite dar kartą.
+1845|Formos galiojimas baigėsi
+1846|Grįžkite, iš naujo įkelkite puslapį ir išsiųskite dar kartą. Niekas nepakeista.
+1847|To padaryti negalima
+1848|Grįžkite ir bandykite dar kartą.
+1849|Atgal
+1850|Jei kartojasi, parašykite {email} ir papasakokite, ką darėte. Kodas {code}.
+1851|Vertintojas pakeistas
+1852|Pelnas skaičiuojamas pagal šalis: kas uždirbama jūsų šalyje, dalijama tik tarp jos piliečių, o jums skaičiuojami tik piliečiai, kuriuos pakvietėte savo šalyje.
+1853|pasiūlė jus į tarybą.
+1854|Piliečio numeris arba visas vardas
+1855|Nė vienas šios šalies pilietis neturi tokio vardo ar numerio.
+1985|Per daug užklausų
+1986|Palaukite minutę ir bandykite dar kartą.
+1856|Baltoji knyga
+1857|Klausimai ir atsakymai
+1858|Kaip naudotis Econarca
+1859|Platformos komisinis mokestis pagal rinką
+1860|Paskutinį kartą atnaujinta
+1861|Klausimai, kuriuos žmonės užduoda apie Econarca: saugumas, mokesčiai, mėnesio premija, rinkimai, ginčai, šifravimas ir tikri USDC.
+1862|Žingsnis po žingsnio: tapkite piliečiu, parduokite, pirkite saugiai, atidarykite verslo puslapį, išspręskite problemą, balsuokite, naudokitės iždu, pakvieskite žmones ir apsaugokite savo paskyrą.
+1863|Kas yra Econarca, kokias problemas ji sprendžia, kaip veikia jos ekonomika, pelno dalijimas ir valdymas, jos saugumas ir tikrų USDC planas.
+1864|Kas yra Econarca
+1865|Econarca yra turgus ir piliečių tauta kiekvienoje pasaulio šalyje.
+1866|Žmonės siūlo paslaugas, darbą vietoje, parduotuvių prekes, naudotus daiktus, vietinį maistą, būstą ir transporto priemones, o pirkėjai moka per garantinę sąskaitą.
+1867|Kiekvieną Econarca šalį valdo jos piliečiai: kas mėnesį jie renka gubernatorių ir tarybą, balsuoja, kaip leisti iždą, ir sprendžia ginčus per kvalifikuotus vertintojus.
+1868|Ją sukūrė ir valdo Qubitpage. Bandomuoju laikotarpiu kiekvienas likutis yra bandomieji USDC: niekas dar nekainuoja ir neuždirba tikrų pinigų.
+1869|Problemos, su kuriomis žmonės susiduria šiandien
+1870|Sunku rasti sąžiningą darbą ir sąžiningus klientus. Vietiniai amatininkai, ūkininkai ir mažos parduotuvės priklauso nuo didelių platformų, kurios ima didelius mokesčius, slepia taisykles ir gali uždaryti paskyrą be paaiškinimo.
+1871|Vienas kito nepažįstantys pirkėjai ir pardavėjai neturi saugaus būdo sumokėti: viena pusė visada rizikuoja pirma išsiųsdama pinigus ar prekes.
+1872|Mokėjimai tarp šalių lėti ir brangūs, o daugelis žmonių neturi banko sąskaitos ar kortelės, veikiančios užsienyje.
+1873|Netikri atsiliepimai, netikros paskyros ir neaiškūs ginčai daro prekybą internete nesaugią.
+1874|Piliečiai retai mato, kaip renkami ir leidžiami vieši pinigai, ir mažai apie tai sprendžia.
+1875|Ką sprendžia Econarca
+1876|Garantinė sąskaita kiekvienam užsakymui: pirkėjo pinigai laukia neutralioje sąskaitoje ir pardavėją pasiekia tik tada, kai pirkėjas patvirtina, kai praeina išmokėjimo laikas arba po sprendimo ginče.
+1877|Maži, vieši mokesčiai: nedidelis komisinis mokestis imamas tik iš įvykdytų pardavimų, o kiekvienos rinkos tarifas parodomas prieš perkant ar parduodant.
+1878|Viena valiuta visiems: kainos ir mokėjimai USDC, skaitmeniniu doleriu, kad statybininkas Rumunijoje ir klientas Brazilijoje galėtų prekiauti be valiutos keityklų.
+1879|Teisingi ginčai: pirmiausia kalbasi abi pusės; tada sprendžia vertintojai su ilga ir švaria istorija; didelės vertės bylos ir apeliacijos perduodamos personalui. Niekada burtų keliu.
+1880|Skaidrūs vieši pinigai: nedidelis kiekvienos šalies pardavimo mokestis patenka į jos iždą, o piliečiai sprendžia, kaip jį leisti viešuose biudžeto raunduose, kuriuos kiekvienas gali sekti didžiojoje knygoje.
+1881|Pelno dalis jį kuriantiems žmonėms: 49 % platformos pelno kas mėnesį dalijama piliečiams, kurie atneša tikrą prekybą, šalis po šalies.
+1882|Kaip veikia ekonomika
+1883|Kiekvienas mokėjimas įrašomas du kartus dvejybinėje apskaitoje, todėl visų sąskaitų suma visada sutampa. Kiekvienas gali tai patikrinti puslapyje Skaidrumas.
+1884|Kai užsakymas įvykdomas, pardavėjas gauna kainą atėmus platformos komisinį mokestį ir šalies mokestį.
+1885|Platformos komisinis mokestis apmoka serverius, plėtrą ir pagalbą. Kas lieka po išlaidų, yra pelnas.
+1886|Apskaita vedama šalis po šalies. 49 % kiekvienos šalies pelno dalijama tik tos šalies piliečiams; operatorius pasilieka 51 %.
+1887|Jūsų dalis priklauso nuo komisinių iš piliečių, kuriuos atvedėte savo šalyje (jų pirmuosius 24 mėnesius), plius 70 % komisinių iš jūsų pačių pardavimų, padauginus iš lojalumo, kuris per 24 mėnesius išauga nuo 1,0 iki 2,0.
+1888|Niekas negauna daugiau nei 5 % šalies fondo, kai prisidedančiųjų daug; ką ribą pasiekęs pilietis negali gauti, atitenka kitiems. Vien registracijos nieko neduoda.
+1889|Kaip šalis valdo save
+1890|Kas mėnesį piliečiai renka gubernatorių ir keturių narių tarybą. Kandidatuoti gali bet kas, ir bet kas gali pasiūlyti kitą pilietį, kuris sąraše atsiranda tik sutikęs.
+1891|Balsai skaičiuojami po vieną žmogui: paskyros, užregistruotos iš to paties tinklo, skaičiuojamos kartu vieną kartą.
+1892|Gubernatorius nustato šalies mokesčius fiksuotose ribose: paslaugos nuo 1 iki 5 %, prekės nuo 0,5 iki 2 %, importo muitas nuo 0 iki 5 %. Pakeitimai taikomi tik naujiems užsakymams ir skelbiami oficialiajame leidinyje.
+1893|Iždas leidžiamas biudžeto raunduose: piliečiai siūlo paskirtis, penkios labiausiai remiamos keliauja toliau, gubernatorius ir taryba nustato sumas, o visi piliečiai balsuoja dėl viso paskirstymo.
+1894|Balsai dėl iždo sveriami pagal reputaciją nuo 1,0 iki 3,0, todėl netikros paskyros bevertės ir niekas negali balsuoti savo naudai.
+1895|Saugumas ir technologijos
+1896|Econarca veikia savo dedikuotuose serveriuose su Python (FastAPI) ir PostgreSQL duomenų baze už žiniatinklio serverio Caddy.
+1897|Visi ryšiai naudoja TLS 1.3 su hibridiniu postkvantiniu raktų apsikeitimu (X25519 su ML-KEM-768), todėl įrašytas srautas lieka apsaugotas net nuo būsimų kvantinių kompiuterių.
+1898|Prie serverių jungiamasi tik Ed25519 raktais per SSH, kuris pirmiausia siūlo postkvantinį raktų apsikeitimą; slaptažodžiais prie jų prisijungti negalima.
+1899|Slaptažodžiai saugomi naudojant scrypt su didele kaina ir niekada skaitomu pavidalu. Prisijungimas užrakinamas po pakartotinių klaidingų bandymų, o galima įjungti antrą žingsnį su autentifikavimo programėle; administratoriai juo naudojasi.
+1900|Kiekviena forma apsaugota nuo klastojimo, įkeltos nuotraukos perkoduojamos, o griežtos saugumo antraštės neleidžia svetainės įterpti į rėmelį ar įkelti svetimų scenarijų.
+1901|Vieši mokesčių tarifai, didžiosios knygos patikra ir statistika atviri visiems.
+1902|Tikri USDC: planas
+1903|Tikri USDC bus įjungti, kai Econarca turės pakankamai piliečių, kad tai būtų prasminga. Iki tol viskas yra bandomieji pinigai.
+1904|Tada kiekvienas pilietis turės asmeninę piniginę Econarca. Ją papildysite siųsdami USDC iš savo piniginės ar biržos vienu iš palaikomų tinklų.
+1905|Leisite juos Econarca kaip šiandien: kaina patenka į garantinę sąskaitą ir pasiekia pardavėją, kai užsakymas įvykdomas.
+1906|Bet kada galėsite išsiimti į USDC adresus, išsaugotus piniginėje. Iš ten galėsite juos pasilikti, nusiųsti bet kam arba iškeisti į vietinius pinigus biržoje ar kortele, priimančia USDC, kur tai leidžiama.
+1907|Didelės garantinės sumos bus laikomos blokų grandinės sąskaitose du-iš-trijų, tapatybės patikra atitiks kiekvienos šalies įstatymus, o Econarca niekada neprašys jūsų privačių raktų ar atkūrimo žodžių.
+1908|Ar Econarca saugi?
+1909|Mokėjimai laukia garantinėje sąskaitoje, kol užsakymas įvykdomas, kiekvieną likutį tikrina dvejybinė apskaita, ryšiai naudoja postkvantinį šifravimą, o ginčus sprendžia kvalifikuoti vertintojai arba personalas. Bandomuoju laikotarpiu naudojami tik bandomieji USDC, todėl tikri pinigai nerizikuojami.
+1910|Ar Econarca nemokama?
+1911|Prisijungimas, skelbimas ir naršymas nemokami. Nedidelis komisinis mokestis imamas tik iš įvykdytų pardavimų; kiekvienos rinkos tarifas viešas.
+1912|Kas yra USDC?
+1913|USDC yra skaitmeninis doleris: vienas USDC turėtų būti vertas vieno JAV dolerio. Econarca jį naudoja, kad žmonės skirtingose šalyse galėtų prekiauti viena valiuta. Bandomuoju laikotarpiu visi USDC yra bandomieji pinigai.
+1914|Kaip uždirbti pinigų Econarca?
+1915|Parduokite paslaugas, darbą, prekes ar nebereikalingus daiktus; dirbkite įmonei Econarca; laimėkite iždo dotacijas; ir gaukite mėnesio indėlio premiją, kai atnešate tikrą prekybą į savo šalį.
+1916|Kaip veikia mėnesio premija?
+1917|Kas mėnesį 49 % platformos pelno jūsų šalyje dalijama jos piliečiams pagal indėlį: komisiniai iš jūsų pardavimų skaičiuojami 70 %, o komisiniai iš piliečių, kuriuos atvedėte savo šalyje, skaičiuojami visi pirmuosius jų 24 mėnesius. Lojalumas per dvejus metus padidina jūsų dalį iki dvigubos.
+1918|Kodėl pelnas dalijamas šalis po šalies?
+1919|Kad tai, kas uždirbta šalyje, liktų jį sukūrusiems žmonėms. Šalis su daug narių negali paimti mažesnės šalies dalies.
+1920|Kokius mokesčius mokėsiu?
+1921|Pirkėjas moka nurodytą kainą. Pardavėjas ją gauna atėmus rinkos platformos komisinį mokestį ir šalies mokestį. Abi sumos rodomos kiekviename skelbime prieš perkant.
+1922|Kaip apsaugoti mano pinigai, kai perku?
+1923|Jūsų mokėjimas laukia garantinėje sąskaitoje. Pardavėjas jį gauna, kai patvirtinate pristatymą, kai be skundo praeina išmokėjimo laikas arba po sprendimo ginče.
+1924|Kas nutinka, jei su užsakymu kažkas negerai?
+1925|Atidarykite bylą iš savo užsakymo. Pardavėjas turi tris dienas atsakyti; jei nesutariate, sprendžia trys kvalifikuoti vertintojai; su naujais faktais galite apeliuoti personalui.
+1926|Kas valdo mano šalį Econarca?
+1927|Jos piliečiai. Kas mėnesį jie renka gubernatorių ir keturių narių tarybą, kurie nustato mokesčius fiksuotose ribose ir sprendžia iždo sumas, dėl kurių vėliau balsuoja visi piliečiai.
+1928|Ar galiu pasiūlyti ką nors kitą į gubernatorius ar į tarybą?
+1929|Taip. Asamblėjoje pasiūlykite kitą pilietį pagal paso numerį ar visą vardą. Sąraše jis atsiranda tik sutikęs.
+1930|Ar netikros paskyros gali laimėti rinkimus ar balsavimus?
+1931|Ne. Balsai skaičiuojami po vieną žmogui, paskyros iš to paties tinklo skaičiuojamos kartu vieną kartą, o balsavimams dėl iždo reikia bent 14 dienų senumo paskyros su tikra reputacija.
+1932|Kaip prisijungti saugiau?
+1933|Įjunkite antrą žingsnį savo paskyroje: po slaptažodžio įvedate kodą iš autentifikavimo programėlės.
+1934|Ar Econarca naudoja postkvantinį šifravimą?
+1935|Taip. Svetainė susitaria dėl hibridinio raktų apsikeitimo X25519 su ML-KEM-768, o serverių SSH pirmiausia siūlo postkvantinį raktų apsikeitimą.
+1936|Kokia technologija veikia Econarca?
+1937|Python su FastAPI, PostgreSQL duomenų bazė su dvejybine apskaita ir žiniatinklio serveris Caddy Ubuntu Linux serveriuose.
+1938|Ar galiu naudotis Econarca savo kalba?
+1939|Taip. Econarca prieinama 77 kalbomis ir atsidaro jūsų šalies kalba; ją galite pakeisti kiekvieno puslapio apačioje.
+1940|Ar galiu prekiauti su žmonėmis kitose šalyse?
+1941|Taip. Paslaugas galima pirkti iš bet kur. Prekėms iš kitos šalies gali būti taikomas pirkėjo šalies nustatytas importo muitas, kuris parodomas prieš mokant.
+1942|Kaip veiks tikri USDC?
+1944|Kaip galiu leisti tikrus USDC už Econarca ribų?
+1945|Išsiimkite juos į savo piniginę, tada nusiųskite bet kam, pasilikite arba iškeiskite į vietinius pinigus biržoje ar kortele, priimančia USDC, kur leidžia įstatymai.
+1946|Ar Econarca kada nors paprašys mano privačių raktų?
+1947|Niekada. Econarca niekada neprašo jūsų privačių raktų ar atkūrimo žodžių.
+1948|Kas stovi už Econarca?
+1949|Econarca sukūrė ir valdo Qubitpage. Kontaktai: support@econarca.com.
+70|Tapkite piliečiu
+1950|Paspauskite Tapti piliečiu.
+1951|Įveskite vardą, el. paštą ir slaptažodį, pasirinkite savo šalį ir miestą, miestelį ar kaimą.
+1952|Atsiimkite nemokamus bandomuosius USDC Piniginėje.
+1953|Parduokite paslaugą ar produktą
+1954|Atidarykite Parduoti.
+1955|Pasirinkite rinką, parašykite aiškų pavadinimą ir aprašymą, pridėkite nuotraukų ir nustatykite kainą.
+1956|Paskelbkite. Jūsų skelbimas atsiranda jūsų šalies rinkoje ir jūsų verslo puslapyje.
+1957|Pirkite saugiai
+1958|Raskite, ko reikia, Turguje arba Verslų kataloge.
+1959|Perskaitykite skelbime nurodytus mokesčius ir paspauskite Pirkti.
+1960|Jūsų pinigai laukia garantinėje sąskaitoje. Patvirtinkite, kai gausite tai, už ką sumokėjote.
+1961|Atidarykite verslo puslapį
+1962|Atidarykite Mano verslo puslapis ir pridėkite savo amatą, miestą, paslaugas ir nuotraukas.
+1963|Pridėkite įmonės kodą, kad ji būtų patikrinta ir rodoma kaip patvirtinta įmonė.
+1964|Pakvieskite savo komandą, kad ji taptų įmone.
+1965|Išspręskite problemą
+1966|Atidarykite užsakymą ir pasirinkite Atidaryti bylą.
+1967|Papasakokite, dėl ko buvo susitarta ir kas nepavyko, ir pridėkite nuotraukų.
+1968|Palaukite pardavėjo atsakymo; jei nesutinkate, paprašykite sprendimo.
+1969|Balsuokite ir kandidatuokite
+1970|Atidarykite savo šalies Asamblėją.
+1971|Balsuokite už vieną gubernatorių ir vieną tarybos narį; balsą galite keisti, kol rinkimai užsidarys.
+1972|Kandidatuokite patys arba pasiūlykite kitą pilietį pagal paso numerį ar vardą.
+1973|Dalyvaukite ižde
+1974|Atidarykite Iždą.
+1975|Pasiūlykite paskirtį: dotaciją verslui, viešuosius darbus, mokymus ar prizus, su gavėju ir suma.
+1976|Palaikykite jums patinkančius pasiūlymus ir balsuokite dėl galutinio paskirstymo.
+1977|Pakvieskite žmones ir uždirbkite premiją
+1978|Atidarykite Pakviesti ir nukopijuokite savo nuorodą.
+1979|Pasidalykite ja su savo šalies žmonėmis, kurie parduoda tikrus dalykus.
+1980|Kas mėnesį gaunate savo dalį iš savo šalies 49 % fondo, rodomą Piniginėje.
+1981|Apsaugokite savo paskyrą
+1982|Atidarykite paskyros nustatymus.
+1983|Įjunkite antrą žingsnį ir nuskaitykite kodą autentifikavimo programėle.
+1984|Nuo tada prisijungiant po slaptažodžio prašoma šešiaženklio kodo.
+1943|Tikri USDC bus įjungti, kai Econarca turės pakankamai piliečių, kad tai būtų prasminga. Tada papildysite savo Econarca piniginę iš savo USDC piniginės ar biržos, mokėsite per garantinę sąskaitą kaip šiandien ir išsiimsite į išsaugotus adresus, kada norėsite.
+1987|Šablonas prideda į skelbimo formą jūsų pačių laukus, pavyzdžiui, telefonų specifikacijas ar automobilių duomenis. Jo CSV turi stulpelį kiekvienam laukui, todėl galite užpildyti daug prekių skaičiuoklėje ir jas importuoti.
+1988|Paskyra
+1989|Įnešti tikrų USDC
+1990|Iš viso įnešta
+1991|AliExpress ir Alibaba: prekių sąrašo eksportas iš pardavėjo centro.
+1992|Visos tikrų USDC operacijos Econarca
+1993|Naujas prekes rodyti ir pagrindiniame sraute (neviršijant dienos limito)
+1994|Amazon: Atsargos, Atsargų ataskaitos, ataskaita Visi skelbimai arba atsargų failas.
+1995|Suma
+1996|Bet kokia būklė
+1997|Bet kokia skaičiuoklė su pavadinimo ir kainos stulpeliu.
+1998|Taikyti
+1999|Atgal
+2000|Blokų grandinė
+2001|CarphaCom parduotuvės: Prekės, Eksportuoti į CSV, tada įkelkite čia.
+2002|Keisti procentu, pavyzdžiui, 10 arba -15
+2003|Keisti pagrindinę kategoriją
+2004|Keisti kainą %
+2005|Patikrinkite stulpelius
+2006|Pasirinkti
+2007|Pasirinkite, kiek norite pridėti. Tame pačiame puslapyje pildote formą po formos: nuotraukos, pavadinimas, aprašymas, kaina ir kur rodoma. Išsaugokite, ir kita atsidaro su ta pačia rinka, kategorija ir vieta.
+2008|Pasirinksiu vėliau
+2009|Pasirinkite veiksmą
+2010|Kodas
+2011|Spalva / dydis
+2012|Spalvos (atskirtos kableliais)
+2013|Būklė
+2014|Sukurti kelis
+2015|Sukurti kelis skelbimus
+2016|Ištrinti šį šabloną?
+2017|Visam laikui ištrinti {n} skelbimų?
+2018|Išsami informacija
+2019|Atsisiųsti jo CSV
+2020|Atsisiųsti pavyzdinį CSV
+2021|Ankstesni importai
+2022|Econarca adresas
+2023|Econarca susiejo jūsų stulpelius su savo laukais. Pakeiskite neteisingus; privalomi tik pavadinimas ir kaina.
+2024|Redaguoti po vieną
+2025|Redaguoti šabloną
+2026|Kiekvienas tikrų USDC pervedimas tarp Econarca ir blokų grandinės su nuoroda patikrinti viešojoje naršyklėje.
+2027|Šablono pavyzdys
+2028|Eksportuoti į CSV
+2029|Laukai, po vieną eilutėje
+2030|Failas
+2031|Failas (CSV, TSV, Excel .xlsx, JSON arba XML, iki 5000 prekių)
+2032|Baigti
+2033|Nuo
+2034|Tinka ir Google Merchant prekių srautai (XML).
+2035|Jau turite juos skaičiuoklėje?
+2036|Didžiausia kaina
+2037|Kiek skelbimų
+2038|Pagal numatytuosius naudoju
+2039|Importuoti iš failo
+2040|Importuoti skelbimus
+2041|Importuoti skelbimus iš failo
+2042|Importuoti {n} prekių
+2043|Pakartotinai importuojant tą patį failą atnaujinama prekių su tuo pačiu kodu kaina, atsargos ir tekstas, o ne kuriamos kopijos.
+2044|Skelbimų šablonai
+2045|Įkelti daugiau
+2046|Šių prekių pagrindinė kategorija (paieškai ir pagrindiniam srautui)
+2047|Pagrindinis srautas šiandien: panaudota {n} iš {max}. Skelbimai virš limito lieka jūsų parduotuvėje ir paieškoje.
+2048|Mano USDC adresai
+2049|Mano pervedimai blokų grandinėje
+2050|Mano parduotuvės kategorijos
+2051|Pavadinimas
+2052|Nauja
+2053|Nauja kategorija
+2054|Nauja kaina USDC
+2055|Naujas šablonas
+2056|Pervedimų dar nėra.
+2057|Nieko nerasta. Išbandykite kitus žodžius ar kitą kategoriją.
+2058|Seniausi
+2059|Tik USDC šiame tinkle. Kitos monetos ar tinklai prarandami. Pervedimų blokų grandinėje atšaukti negalima.
+2060|Tik mano parduotuvėje
+2061|Tik mano
+2062|Aktyvūs
+2063|Puslapiai
+2064|Įnešta
+2065|Telefonai
+2066|Nuotraukos
+2067|Failo nuotraukos atsisiunčiamos fone; skelbimuose jos atsiras po kelių minučių.
+2068|PrestaShop ir OpenCart: katalogo eksportas į CSV.
+2069|Peržiūra
+2070|Ankstesnis
+2071|Kainos faile nurodytos {c}. Kiek USDC yra 1 {c}?
+2072|Prekės duomenys: kodas, atsargos, būklė, spalvos, dydžiai
+2073|Prekės visada rodomos jūsų parduotuvėje ir paieškoje. Failo kategorijos tampa jūsų parduotuvės kategorijomis.
+2074|Įdėti į parduotuvės kategoriją
+2075|Greitas redagavimas
+2076|Nuskaityti failą
+2077|Tikri USDC
+2078|Tikri USDC dar neįjungti. Kol kas viskas Econarca yra bandomieji USDC; šis puslapis užsipildys, kai prasidės tikri USDC.
+2079|Ginčų sprendimo centro taisyklės
+2080|Eilutė
+2081|Eilutės
+2082|Praleistos eilutės
+2083|Eilutės, kurios bus praleistos
+2084|Išsaugoti ir baigti
+2085|Išsaugoti ir kitas
+2086|Pirmiausia žemiau išsaugokite vieną savo USDC adresą.
+2087|Išsaugoti šabloną
+2088|Ieškoti pagal pavadinimą ar kodą
+2089|Mano skelbimai
+2090|Pažymėti
+2091|Pažymėti viską šiame puslapyje
+2092|Parduoti už tikrus USDC
+2093|Siųskite USDC tinklu {net} šiuo adresu iš vieno iš žemiau išsaugotų adresų. Po kelių patvirtinimų jie pridedami prie jūsų likučio.
+2094|Nustatyti kainą
+2095|Nustatyti atsargas
+2096|Parduotuvės kategorija
+2097|Parduotuvės kategorijos pavadinimas (tuščia = nėra)
+2098|Shopify: Products, Export.
+2099|Rodyti pagrindiniame sraute
+2100|Dydžiai (atskirti kableliais)
+2101|Praleista
+2102|Išparduota
+2103|Pradžia
+2104|Atsargos
+2105|Atsargos (tuščia = neskaičiuojamos)
+2106|Sustoti čia
+2107|Pagalba
+2108|Šablonas (neprivaloma)
+2109|Šablonai ir kategorijos
+2110|Šablonai ir parduotuvės kategorijos
+2111|Bandomieji USDC
+2112|Econarca adreso likutis naršyklėje visada turi padengti visų piliečių tikrus USDC; didžiosios knygos patikra puslapyje Skaidrumas rodo apskaitos vidų.
+2113|Antspaudas perpiešiamas kiekvieną kartą, kai prisijungia pilietis.
+2114|Šis importas atšauktas.
+2115|Pirmiausia pažymėkite bent vieną skelbimą.
+2116|Į mano adresą
+2117|Pervedimai
+2118|Pirmiausia paskyroje įjunkite antrą žingsnį (autentifikavimo kodą).
+2119|USDC naršyklė
+2120|Atnaujinti peržiūrą
+2121|Atnaujinta
+2122|Įkelkite prekių failą iš savo kitos parduotuvės arba patys užpildytą lentelę. Econarca pati atpažįsta stulpelius; jūs juos patikrinate ir matote peržiūrą prieš ką nors paskelbiant.
+2123|Naudoti visus {n} rezultatus
+2124|Naudoti vieną iš mano šablonų
+2125|Kas
+2126|Kada
+2127|Kada (UTC)
+2128|Iš kur gali būti failas
+2129|Su spalvomis ar dydžiais pirkėjas prieš mokėdamas pasirenka vieną. Su atsargomis skelbimas ties nuliu rodo Išparduota.
+2130|Iš viso išimta
+2131|WooCommerce: Prekės, Eksportuoti (CSV).
+2132|Kiekvienoje eilutėje parašykite lauko pavadinimą. Sąrašui pridėkite dvitaškį ir kableliais atskirtus pasirinkimus, skaičiams (skaičius), o pabaigoje *, jei privaloma. Pavyzdys: Spalva: Juoda, Balta *
+2133|Jūsų kodas (SKU)
+2134|Jūsų šalis spėjama pagal interneto adresą, kad svetainė atsidarytų jūsų kalba; abu galite bet kada pakeisti.
+2135|Jūsų pačių kategorijos, rodomos parduotuvės puslapyje. Pagrindinės Econarca kategorijos paieškai ir pagrindiniam srautui lieka tos pačios.
+2136|eBay: Seller Hub, Ataskaitos, Atsisiuntimai, aktyvūs skelbimai (CSV) arba File Exchange failas.
+2137|laukai
+2138|skelbimai
+2139|sukūrė
+2140|nėra faile
+2141|dar nenustatyta
+2142|puslapis {p} iš {n}
+2143|pasiūlė
+2144|tikras
+2145|tikri USDC
+2146|raundas
+2147|darbuotojai
+2148|atsargos
+2149|bandomieji USDC
+2150|taip
+2151|Naujų skelbimų: {a}, atnaujinta: {b}, praleista: {c}.
+2152|Paruošta prekių: {a}, bus praleista eilučių: {b}.
+2153|Skelbimų: {n}
+2154|Eilučių: {n}
+2155|Rinkodara ir socialiniai tinklai
+2156|Teisė ir dokumentai
+2157|Muzika ir garsas
+2158|Administravimas ir klientų aptarnavimas
+2159|Kraustymasis ir transportas
+2160|Prietaisų ir telefonų remontas
+2161|Plaukai ir grožis
+2162|Priežiūra ir vaikų priežiūra
+2163|Renginiai ir maitinimas
+2164|Kompiuterių pagalba
+2165|Automobilių remontas
+2166|Telefonai ir priedai
+2167|Kompiuteriai ir planšetės
+2168|Buitinė technika
+2169|Sodas ir pasidaryk pats
+2170|Įrankiai
+2171|Kūdikiai ir vaikai
+2172|Žaislai ir žaidimai
+2173|Avalynė ir krepšiai
+2174|Knygos, filmai ir muzika
+2175|Biuras ir mokykla
+2176|Automobilių dalys ir priedai
+2177|Menas ir kolekcionavimas
+2178|Pramonė ir verslas
+2179|Šventės ir dovanos
+2180|Namai ir sodas
+2181|Gėrimai
+2182|Mėsa ir žuvis
+2183|Vietiniai amatai
+2184|Nauja, kita (atidaryta pakuotė)
+2185|Atnaujinta
+2186|Naudota
+2187|Dalims arba sugedusi
+2188|Tavo dalis
+2189|Viskas, kas įskaičiuojama į tavo dalį iš prisidedančiųjų fondo, ir viskas, kas neįskaičiuojama, su datomis. Išmokos patenka į tavo Econarca likutį.
+2190|Kaip skaičiuojama tavo dalis
+2191|Tavo pardavimai: kai pirkėjo pinigai atlaisvinami tau, Econarca pasilieka savo komisinį mokestį. 70 % šio mokesčio skaičiuojama tau kaip taškai.
+2192|Tavo pakviesti žmonės: kai tavo pakviestas pilietis, gyvenantis tavo šalyje, ką nors parduoda, visas komisinis mokestis skaičiuojamas tau kaip taškai per pirmuosius 24 to piliečio mėnesius.
+2193|Lojalumas: tavo taškai pirmąjį pilietybės mėnesį dauginami iš 1,0 ir tolygiai didėja iki 2,0 po 24 mėnesių.
+2194|Šalies fondas: kiekvieną mėnesį {p} % tavo šalyje uždirbto pelno padalijama jos piliečiams pagal jų taškus. Kai prisidedančiųjų yra 20 ar daugiau, niekas negauna daugiau nei 5 % fondo.
+2195|Kada: pardavimas įskaičiuojamas tą mėnesį, kai pinigai buvo atlaisvinti pardavėjui. Tas mėnuo išmokamas praėjus {d} dienų po jo pabaigos, kai Econarca jį patikrina. Grąžinti ar atšaukti pardavimai niekada neįskaičiuojami, o pardavimas, kuris dar yra saugojime ar ginče, įskaičiuojamas tik atlaisvinus pinigus.
+2196|Pavyzdys nuo pradžios iki pabaigos
+2197|Kovą parduodi prekę už 200 USDC. Parduotuvėse komisinis mokestis yra {r} %, todėl Econarca pasilieka {f} USDC: gauni {p} taškų (70 %).
+2198|Ana, kurią pakvietei, kovą parduoda už 500 USDC. Econarca pasilieka {f} USDC: gauni {f} taškų (100 %, tai jos 3-iasis mėnuo).
+2199|Esi pilietis 12 mėnesių, todėl lojalumas yra 1,5: ({a} + {b}) x 1,5 = {c} taškų.
+2200|Visi tavo šalies piliečiai kartu kovą turi {t} taškų, o šalies fondas už kovą yra 1 000 USDC. Tavo dalis: {c} / {t} = 1 %, tai yra 10,00 USDC.
+2201|Kovas baigiasi kovo 31 d.; po {d} dienų laukimo mėnesį galima išmokėti nuo balandžio 30 d. Kai Econarca jį patikrina, į tavo likutį patenka 10,00 USDC. Jei Anos pirkėjui būtų grąžinti pinigai, jos pardavimas nebūtų įskaičiuotas ir gautum mažiau.
+2202|Econarca patikrina kiekvieną išmoką prieš ją atlikdama ir gali išmoką sulaikyti, pavyzdžiui, kai mato netikrus pardavimus tarp susijusių paskyrų. Vien už registracijas nieko nemokama.
+2203|Mėnuo po mėnesio
+2204|Mėnuo
+2205|Tavo pardavimai: komisinis
+2206|Pakviesti piliečiai: komisinis
+2207|Lojalumas
+2208|Taškai
+2209|Išmoka
+2210|šį mėnesį nieko
+2211|tikrinama
+2212|nuo
+2213|Taškų dar nėra. Jie prasideda nuo tavo pirmojo atlaisvinto pardavimo arba nuo pirmojo tavo pakviesto piliečio pardavimo.
+2214|Pardavimai, kurie įskaičiuojami tau
+2215|Pardavimas
+2216|Komisinis
+2217|Būsena
+2218|Įskaičiuojama į
+2219|tu
+2220|testas
+2221|ginče
+2222|išmoka nuo
+2223|neįskaičiuojama
+2224|kai pinigai bus atlaisvinti
+2225|Kol kas nieko.
+2226|Prisijungė
+2227|Įskaičiuojama tau iki
+2228|Užbaigti pardavimai
+2229|Komisinis iš jų
+2230|gyvena kitoje šalyje: neįskaičiuojama
+2231|Gautos išmokos
+2232|Išmokėta
+2233|Tinklo mokesčiai ir Econarca komisiniai
+2234|Yra dvi skirtingos išlaidos, ir jos niekada nemaišomos.
+2235|Econarca komisinis mokestis
+2236|Kiekvieno pardavimo procentas, kurį Econarca pasilieka, kai pinigai atlaisvinami pardavėjui. Tarifai skelbiami puslapyje Skaidrumas. Dalis komisinių pelno dalijama su prisidedančiais piliečiais.
+2237|Tinklo mokestis
+2238|USDC egzistuoja blokų grandinėje. Kiekvienas pervedimas blokų grandinėje kainuoja nedidelį mokestį, mokamą tinklui (ne Econarca). Tinkle, kurį naudoja Econarca, tai paprastai cento dalis; Econarca parodo mokestį prieš tau patvirtinant.
+2239|Kas vyksta
+2240|Blokų grandinėje?
+2241|Tinklo mokestis
+2242|Įneši USDC iš savo piniginės ar biržos į savo Econarca adresą
+2243|Tavo piniginė ar birža sumoka už pervedimą į tavo adresą. Perkėlimas į Econarca saugojimo piniginę kainuoja antrą nedidelį mokestį, atimamą iš gautos sumos.
+2244|Ką nors perki: pinigai patenka į saugojimą
+2245|ne
+2246|jokio: USDC jau yra Econarca saugojimo piniginėje; keičiasi tik įrašai
+2247|Pinigai atlaisvinami pardavėjui
+2248|jokio
+2249|Pirkėjui grąžinami pinigai
+2250|Gauni savo dalį iš prisidedančiųjų fondo
+2251|jokio: ji patenka į tavo Econarca likutį
+2252|Siunti USDC į išorę: į savo piniginę, kitam asmeniui ar į biržą
+2253|moki tu, parodomas prieš patvirtinimą ir pridedamas prie sumos
+2254|Econarca laiko kiekvieno piliečio USDC savo saugojimo piniginėje, todėl pirkimai, pardavimai, grąžinimai ir išmokos Econarca viduje nejudina monetų blokų grandinėje ir nekainuoja tinklo mokesčio. Blokų grandinė naudojama tik tada, kai USDC įeina ar išeina. Kiekvienas toks pervedimas matomas viešoje naršyklėje.
+2255|Gauti USDC
+2256|Tavo asmeninis USDC adresas. Siųsk į jį USDC iš bet kurios piniginės ar biržos, tik tinkle {net}.
+2257|Tinklo mokestis: tinklas ima mokestį iš siuntėjo už pervedimą į šį adresą. Tada Econarca perkelia USDC į savo saugojimo piniginę, o tai dabar kainuoja apie {f} USDC; tai atimama iš gautos sumos. Econarca iš to nieko nepasilieka.
+2258|Gauk savo USDC adresą, kad galėtum gauti pinigų iš bet kurios piniginės ar biržos.
+2259|Sukurti mano USDC adresą
+2260|Siųsti USDC
+2261|Į adresą: tavo piniginė, kito asmens piniginė ar birža
+2262|Tinklo mokestis dabar: {f} USDC, pridedamas prie sumos ir mokamas tinklui, ne Econarca.
+2263|Iš viso nuskaičiuojama nuo tavo likučio
+2264|tinklo mokestis
+2265|Vien už registracijas nieko nemokama.
+2266|Tavo dalis: kaip ji skaičiuojama, su pavyzdžiu
+2267|Tinklo mokesčiai
+2268|Tavo asmeninis USDC adresas paruoštas.
+2269|Asmeniniai adresai dar neparuošti. Bandyk vėliau.
+2270|Tai adresas Econarca viduje. Norėdamas sumokėti piliečiui, naudok pačią Econarca: tai nekainuoja tinklo mokesčio.
+2271|Adresas turi būti 0x ir po jo 40 raidžių bei skaitmenų.
+2272|Perkelta į saugojimo piniginę
+2273|Sumokėtas tinklo mokestis už perkėlimą
+2274|Tavo likutis turi padengti sumą ir tinklo mokestį.
+2275|Jokių pardavimo laiškų.
+2276|Neprašyti interneto paslaugų, SEO, rinkodaros ir panašūs pasiūlymai automatiškai patenka į juodąjį sąrašą ir pranešami kaip šlamštas siuntėjo el. pašto paslaugų teikėjui.
+2277|Econarca šias paslaugas kuria ir palaiko pati. Jei norite įrodyti savo SEO ar rinkodaros įgūdžius, tapkite piliečiu ir atveskite tikrų žmonių, kurie čia prekiauja: uždirbsite komisinius iš jų sandorių, ir tik taip Econarca mokama už paslaugas.
+2278|Econarca yra naujovė, kurią galite padėti kurti dėl geresnio gyvenimo, arba galite tiesiog eiti toliau.
+2279|Žinutes ir pranešimus gali siųsti tik piliečiai, turintys Econarca paskyrą. Pirmiausia prisijunkite arba tapkite piliečiu.
+2280|Apsauga nuo šlamšto: parašykite sudėties rezultatą
+2281|Žinutė atrodo automatinė ir nebuvo išsiųsta.
+2282|Patikrinimo laikas baigėsi. Išspręskite naują sudėtį ir siųskite dar kartą.
+2283|Forma išsiųsta per greitai. Palaukite akimirką ir siųskite dar kartą.
+2284|Rezultatas neteisingas. Pabandykite naują sudėtį.
+2285|Tik tikri žmonės.
+2286|Kiekviena paskyra priklauso tikram asmeniui ar įmonei su tikra tapatybe. Paskyros, sukurtos mūsų sistemoms šlamštu užversti, ištrinamos, užblokuojamos visam laikui ir apie jas pranešama valdžios institucijoms.
+2287|Kol nepatvirtinote savo tapatybės asmens dokumentu ar įmonės dokumentais, bendruose puslapiuose, pavyzdžiui, sraute, galite skelbti tik kartą per dvi dienas.
+2288|Registruojuosi savo tikra tapatybe ir sutinku su šiomis taisyklėmis.
+2289|Patvirtinkite, kad registruojatės savo tikra tapatybe ir sutinkate su taisyklėmis prieš šlamštą.
+2290|Šlamšto laiškai apie interneto paslaugas, SEO ar rinkodarą patenka į juodąjį sąrašą ir pranešami automatiškai. Norite įrodyti savo įgūdžius? Tapkite piliečiu, atveskite tikrų prekiaujančių žmonių ir uždirbkite komisinius.
+2291|Pranešimai
+2292|Grandinės ID
+2293|Econarca siunčia tik tinkle {net}. Patikrinkite, ar piniginė ar birža, į kurią siunčiate, priima USDC tinkle {net}; kitaip pinigai gali dingti.
+2294|Gavėjo adresas priima USDC tinkle {net}.
+2295|Patvirtinkite, kad gavėjo adresas priima USDC šiame tinkle.
+2296|Žaidimo muitas ir tikras muitas yra du skirtingi dalykai.
+2297|Econarca importo ir eksporto muitai yra žaidimo dalis: kiekvienos šalies piliečių išrinktas gubernatorius nustato tarifą, o pinigai patenka į tos šalies iždą, kuris dalijamas piliečiams visų labui.
+2298|Tikri muitai, PVM ir taisyklės fizinėms prekėms, siunčiamoms tarp tikrų šalių, yra atskiras dalykas. Juos nustato tikros valstybės už Econarca ribų, o pirkėjas ir pardavėjas privalo jų laikytis. Econarca jų nerenka, o žaidimo muitas jų nepakeičia.
+2299|Importo muitas yra pirkėjo šalies žaidimo muitas. Tikri muitai ir mokesčiai už fizinių prekių siuntimą yra atskiri ir atitinka tikrų šalių taisykles.
+2300|Daugiau
+2301|Tai žaidimo muitas; jis patenka į jūsų šalies iždą. Tikrą muitą fizinėms prekėms nustato tikros valstybės, ne čia.
+2302|žaidime, į iždą; tikras muitas atskirai
+2303|Valiutų kursai
+2304|Kiek vertas 1 USDC tikromis valiutomis. USDC yra skaitmeninis doleris: 1 USDC galima iškeisti į 1 JAV dolerį. Kursai keičiasi kasdien; jūsų bankas ar birža gali pasiūlyti šiek tiek kitokį kursą.
+2305|Valiuta
+2306|jūsų šalis
+2307|Kiek vertas 1 USDC eurais, doleriais, jenomis ir visomis kitomis valiutomis, atnaujinama kasdien.
+2308|Patvirtinkite savo tapatybę
+2309|Econarca skirta tikriems žmonėms ir tikroms įmonėms. Patvirtinti piliečiai skelbia laisvai; iki tol bendruose puslapiuose, pavyzdžiui, sraute ir aikštėje, galite skelbti kartą per dvi dienas.
+2310|Jūsų tapatybė patvirtinta.
+2311|Jūsų dokumentai laukia patikrinimo.
+2312|Gausite el. laišką, kai jie bus patikrinti.
+2313|Jūsų paskutiniai dokumentai nebuvo priimti.
+2314|Tvirtinu
+2315|save, asmens dokumentu
+2316|savo įmonę, jos registracijos dokumentais
+2317|Visas teisinis vardas ir pavardė, arba registruotas įmonės pavadinimas
+2318|Dokumentas
+2319|Asmens tapatybės kortelė
+2320|Vairuotojo pažymėjimas
+2321|Įmonės registracijos pažymėjimas
+2322|Įmonės kodas (tik įmonėms)
+2323|Dokumento nuotraukos: priekis, nugarėlė ir nuotrauka, kurioje jį laikote (iki 3)
+2324|Šias nuotraukas mato tik Econarca tikrinimo komanda. Jos ištrinamos praėjus 30 dienų po sprendimo; išsaugomas tik rezultatas.
+2325|Siųsti patikrinti
+2326|Patvirtinta tapatybė
+2327|Ačiū. Jūsų dokumentai laukia patikrinimo; gausite žinutę, kai jie bus patikrinti.
+2328|Kol jūsų tapatybė nepatvirtinta, čia galite skelbti kartą per dvi dienas. Patvirtinkite tapatybę, kad galėtumėte skelbti daugiau.
+2329|Jūsų tapatybė jau patvirtinta.
+2330|Jūsų dokumentai jau laukia patikrinimo.
+2331|Parašykite savo visą teisinį vardą ir pavardę, arba registruotą įmonės pavadinimą.
+2332|Parašykite įmonės kodą.
+2333|Pridėkite dokumento nuotrauką.
+2334|Išmokos iš jūsų paskyros sustabdytos, kol Econarca ją tikrina. Jei reikia pagalbos, rašykite pagalbos tarnybai.
+2335|Galima išsiimti: {a} USDC. Sulaikyta iš naujausių pardavimų: {h} USDC, bus atlaisvinta {d}.
+2336|Pinigus už pardavimą galima išsiimti praėjus {n} dienoms po to, kai pirkėjo pinigai jums atlaisvinti. Nauji pardavėjai laukia 14 dienų; po 90 dienų ir 10 užbaigtų pardavimų be pralaimėto ginčo laukiama 7 dienas. Tai apsaugo pirkėjus ir sąžiningus pardavėjus nuo sukčiavimo.
+2337|Dalis jūsų likučio gauta iš naujausių pardavimų ir dar sulaikyta. Ją išsiimsite, kai sulaikymas baigsis; datą rasite piniginėje.
+2338|Apmokėta, laukiama pardavėjo
+2339|Užsakymas ruošiamas
+2340|Išsiųsta
+2341|Pristatyta
+2342|Gauta
+2343|Būsena pas kurjerį
+2344|Ruošiu užsakymą
+2345|Siuntiniams įveskite kurjerio ar pašto sekimo numerį. Econarca seka siuntinį ir pažymi užsakymą pristatytu, kai tai padaro kurjeris.
+2346|Perduota asmeniškai, be kurjerio
+2347|Pažymėti kaip išsiųstą
+2348|Šio užsakymo dabar pakeisti negalima.
+2349|Įveskite kurjerio ar pašto sekimo numerį arba pasirinkite asmeninį perdavimą.
+2350|Pirkėjas mato, kad ruošiate užsakymą.
+2351|Pažymėta kaip išsiųsta. Pirkėjas gali sekti siuntinį.
+2352|Sąskaita faktūra
+2353|Sąskaitos faktūros
+2354|Kai įmonė parduoda Econarca, užbaigus pardavimą automatiškai išrašoma sąskaita faktūra su abiejų šalių duomenimis ir suma USDC bei kiekvienos šalies vietine valiuta tuo metu. Pardavėjas ir pirkėjas ją randa čia ir gali atsispausdinti arba išsaugoti PDF formatu.
+2355|Jūsų sąskaitų duomenys
+2356|Įmonės kodas arba PVM kodas (neprivaloma)
+2357|Jei paliksite tuščią, Econarca naudos jūsų patvirtintą tapatybę, įmonės duomenis iš jūsų parduotuvės puslapio ir jūsų miestą bei šalį.
+2358|Data
+2359|Bandymas
+2360|Sąskaitų dar nėra. Jos atsiranda, kai užbaigiamas įmonės pardavimas.
+2361|Norėdami išrašyti sąskaitas už savo pardavimus, sukurkite parduotuvės puslapį.
+2362|Parduotuvės puslapis
+2363|Spausdinti arba išsaugoti PDF
+2364|Bandomieji USDC: tikrų pinigų nesumokėta. Tai ne mokesčių dokumentas.
+2365|Įmonės kodas arba PVM kodas
+2366|Tapatybė patvirtinta Econarca
+2367|Kiekis
+2368|Vertė vietine valiuta pardavimo metu
+2369|USDC yra skaitmeninis doleris (1 USDC = 1 JAV doleris). Kursai užfiksuoti {at}, šaltinis: {src}. Mokesčių institucija gali reikalauti savo oficialaus kurso (pavyzdžiui, tos dienos centrinio banko kurso).
+2370|Econarca išrašė automatiškai pagal duomenis, kuriuos pardavėjas ir pirkėjas nurodė savo profiliuose. Pardavėjas atsako už savo šalies sąskaitų išrašymo ir mokesčių taisyklių, pavyzdžiui, nacionalinių e. sąskaitų sistemų, laikymąsi.
+2371|Žaidimo importo muitas (šalies iždas Econarca, ne tikras mokestis)
+2372|Išsaugota. Naujos sąskaitos naudos šiuos duomenis.
+2373|Suma negali būti didesnė, nei prašė pasiūlymas.
+2374|Sumos kartu viršija rato biudžetą.
+2375|Įrašas pakeistas.
+2376|Komentaras pakeistas.
+2377|Skelbimas pakeistas.
+2378|Šį skelbimą gali pakeisti tik autorius.

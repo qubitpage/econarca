@@ -1,0 +1,17 @@
+{% extends layout %}{% block body %}
+<h1>{{ t("Transparency") }}</h1>
+{% include "_about.html" %}
+<p class="{{ 'ok' if s.ok else 'bad' }}" style="margin-top:14px;font-weight:600">{{ t("Every unit issued is accounted for.") if s.ok else t("Ledger mismatch. The operator has been alerted.") }}</p>
+<table style="max-width:560px">
+<tr><td>{{ t("Test USDC issued") }}</td><td class="num money">{{ s.issued|usdc }}</td></tr>
+<tr><td>{{ t("Held in all accounts") }}</td><td class="num money">{{ s.held|usdc }}</td></tr>
+<tr><td><small>{{ t("In citizens' wallets") }}</small></td><td class="num"><small>{{ s.users|usdc }}</small></td></tr>
+<tr><td><small>{{ t("In escrow") }}</small></td><td class="num"><small>{{ s.escrow|usdc }}</small></td></tr>
+<tr><td><small>{{ t("In nation treasuries") }}</small></td><td class="num"><small>{{ s.nations|usdc }}</small></td></tr>
+<tr><td><small>{{ t("Platform fees collected") }}</small></td><td class="num"><small>{{ s.platform|usdc }}</small></td></tr>
+</table>
+{% if nxt %}<h2>{{ t("Announced commission change") }}</h2>
+<p>{{ t("New rates apply to orders bought from") }} <b>{{ nxt["from"] }}</b>.</p>
+<table style="max-width:560px"><tr><th>{{ t("Market") }}</th><th class="num">{{ t("Today") }}</th><th class="num">{{ nxt["from"] }}</th></tr>
+{% for key, mname in MARKETS.items() %}<tr><td>{{ t(mname) }}</td><td class="num">{{ "%.2f"|format(bp[key] / 100) }}%</td><td class="num">{{ "%.2f"|format(nxt.bp[key] / 100) }}%</td></tr>{% endfor %}</table>{% endif %}
+{% endblock %}

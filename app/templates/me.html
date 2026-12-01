@@ -1,0 +1,95 @@
+{% extends layout %}{% from "_trade.html" import trade_select with context %}{% from "_cv.html" import cv_form, cv_when with context %}{% block title %}{{ t("My account") }} - Econarca{% endblock %}{% block body %}
+<header class="chead">
+  <span class="acc-seal" data-seal="citizen-{{ user.id }}" data-layers="6" data-w="1.4"></span>
+  <div><h1>{{ user.display_name }}</h1><p class="soft" style="margin:4px 0 0">{{ t("Citizen number") }} EA{{ "%08d"|format(user.id) }} · {{ user.nation_name }}</p></div>
+  <a class="btn ghost switch" href="/profile/{{ user.id }}">{{ t("See my public page") }}</a>
+</header>
+<div class="acc">
+<section class="plate"><h2>{{ t("Passport details") }}</h2>
+<form class="photoform" method="post" action="/me/photo" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+{% if user.photo %}<img class="avatar big" src="{{ photo(user.photo) }}" alt="" width="96" height="96">{% else %}<span class="avatar big" data-seal="citizen-{{ user.id }}" data-layers="6" data-w="1.4"></span>{% endif %}
+<div><label for="m-photo">{{ t("Your photo") }}</label><input id="m-photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required><button class="alt small" style="margin-top:8px">{{ t("Upload photo") }}</button></div></form>
+{% if user.photo %}<form method="post" action="/me/photo/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small" style="margin:0 0 6px">{{ t("Remove photo") }}</button></form>{% endif %}
+<details><summary>{{ t("Fill my profile from my CV") }}</summary>
+<form method="post" action="/me/cv" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="m-cv">{{ t("CV file (PDF, Word .docx or text)") }}</label><input id="m-cv" name="cv" type="file" accept=".pdf,.docx,.txt,application/pdf" required>
+<small>{{ t("We read it, show you what we found and you confirm. The file is not kept.") }}</small><br><button class="alt">{{ t("Read my CV") }}</button></form></details>
+<form method="post" action="/me"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="m-name">{{ t("Display name") }}</label><input id="m-name" name="name" value="{{ user.display_name }}" maxlength="60" autocomplete="name">
+<label for="m-head">{{ t("Headline") }}</label><input id="m-head" name="headline" value="{{ user.headline }}" maxlength="100" placeholder="{{ t('Master tiler, 12 years of experience') }}">
+<label for="m-city">{{ t("City, town or village") }}</label><input id="m-city" name="city" value="{{ user.city }}" maxlength="120" autocomplete="off" data-place="{{ user.nation_code }}"><input type="hidden" name="place_id" value="{{ user.place_id or "" if user else "" }}"><div class="plist" hidden></div><small class="phint">{{ t("Type your city, town or village. Add the commune or county to narrow the list.") }} {{ t("Place names: GeoNames, CC BY 4.0.") }}</small>
+<label for="m-prof">{{ t("What do you do?") }}</label>{{ trade_select("profession", "m-prof", user.profession) }}
+<label for="m-handle">{{ t("Address of my public page") }}</label><div class="addr"><span>econarca.com/</span><input id="m-handle" name="handle" value="{{ user.handle or '' }}" maxlength="30" pattern="[A-Za-z0-9][A-Za-z0-9_\-]{2,29}" autocapitalize="none" spellcheck="false"></div>
+<small>{{ t("Letters, digits and hyphens. This is the link you share.") }}</small>
+<label class="chk"><input type="checkbox" name="open_to_work" value="1"{% if user.open_to_work %} checked{% endif %}> {{ t("I am available for work") }}</label>
+<label for="m-wnote">{{ t("What work, when and where") }}</label><input id="m-wnote" name="work_note" value="{{ user.work_note }}" maxlength="200" placeholder="{{ t('Tiling and painting, weekends, within 30 km of Cluj') }}">
+<small>{{ t("You do not need a business page. Citizens who look for workers see you under Businesses, Professionals, Available for work.") }}</small>
+<label class="chk"><input type="checkbox" name="show_cv" value="1"{% if user.show_cv %} checked{% endif %}> {{ t("Show my CV on my public page") }}</label>
+<label class="chk"><input type="checkbox" name="index_profile" value="1"{% if user.index_profile %} checked{% endif %}> {{ t("Show my profile and my CV in Google and other search engines") }}</label>
+<label class="chk"><input type="checkbox" name="index_listings" value="1"{% if user.index_listings %} checked{% endif %}> {{ t("Show my listings in Google and other search engines") }}</label>
+<small>{{ t("You decide. Switch either off at any time; search engines drop the page at their next visit.") }}</small>
+<label for="m-bio">{{ t("About me") }}</label><textarea id="m-bio" name="bio" maxlength="2000">{{ user.bio }}</textarea>
+<label for="m-skills">{{ t("Skills and trades") }}</label><input id="m-skills" name="skills" value="{{ user.skills }}" placeholder="plumbing, web design, translation">
+<details{% if user.socials %} open{% endif %}><summary>{{ t("Links to your other pages") }}</summary>
+{% for key, name in SOCIALS.items() %}<label for="s-{{ key }}">{{ name }}</label><input id="s-{{ key }}" name="s_{{ key }}" value="{{ (user.socials or {}).get(key, '') }}" placeholder="https://" inputmode="url" autocapitalize="none">{% endfor %}</details>
+<p class="soft" style="margin:14px 0 0;font-size:14px">{{ t("Country") }}: <b>{{ user.nation_name }}</b>. {{ t("Your country cannot be changed after you join.") }}</p>
+<button>{{ t("Save") }}</button></form>
+</section>
+<div class="acc-col">
+<section class="plate"><h2>{{ t("Business") }}</h2><p class="soft" style="margin:0">{{ t("A page for your shop, workshop or practice. It shows on your profile and gathers what you offer.") }}</p>
+<a class="btn" style="background:var(--ink);color:#fff" href="/shop">{{ t("Set up your business page") }}</a></section>
+<section class="plate" id="cv"><h2>{{ t("My CV") }}</h2>
+<p class="soft" style="margin:0">{{ t("Work experience, education and languages. Add them by hand or read them from your CV file in Passport details.") }}</p>
+{% for kind, label, addlabel in [("work", "Work experience", "Add work experience"), ("edu", "Education", "Add education"), ("lang", "Languages", "Add a language")] %}
+<h3 class="cvh">{{ t(label) }}</h3>
+{% for it in cvi[kind] %}<div class="cvrow"><b>{{ it.title }}</b>{% if it.org %} &middot; {{ it.org }}{% endif %}{% if kind != "lang" %}<br><small>{{ cv_when(it) }}{% if it.place %} &middot; {{ it.place }}{% endif %}</small>{% endif %}
+<details><summary>{{ t("Edit") }}</summary>{{ cv_form("/me/cvitem/" ~ it.id, kind, it, it.id) }}
+<form method="post" action="/me/cvitem/{{ it.id }}/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove") }}</button></form></details></div>{% endfor %}
+<details{% if kind == "work" and not cvi.work %} open{% endif %}><summary>{{ t(addlabel) }}</summary>{{ cv_form("/me/cvitem", kind, none, kind) }}</details>
+{% endfor %}</section>
+<section class="plate"><h2>{{ t("Qualifications") }}</h2>
+{% for q in quals %}<div class="qrow"><div><b>{{ q.title }}</b> <span class="tag">{{ t(q.status) }}</span><br><small>{{ q.issuer }}{% if q.year %}{% if q.issuer %}, {% endif %}{{ q.year }}{% endif %}</small></div>
+{% if q.status == "declared" %}<form method="post" action="/me/qualification/{{ q.id }}/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Remove") }}</button></form>{% endif %}</div>
+{% else %}<p class="soft">{{ t("No qualifications added yet.") }}</p>{% endfor %}
+<details{% if not quals %} open{% endif %}><summary>{{ t("Add a qualification") }}</summary>
+<form method="post" action="/me/qualification"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="q-title">{{ t("Title") }}</label><input id="q-title" name="title" required maxlength="160">
+<label for="q-issuer">{{ t("Issuer") }}</label><input id="q-issuer" name="issuer" maxlength="160">
+<div class="two"><div><label for="q-year">{{ t("Year") }}</label><input id="q-year" name="year" inputmode="numeric" maxlength="4"></div>
+<div><label for="q-url">{{ t("Evidence link (https)") }}</label><input id="q-url" name="evidence_url" type="url" placeholder="https://"></div></div>
+<button>{{ t("Add qualification") }}</button></form></details>
+</section>
+<section class="plate" id="security"><h2>{{ t("Security") }}</h2>
+<p class="soft" style="margin:0">{{ t("Signed in as") }} <b>{{ user.email }}</b></p>
+<form method="post" action="/me/password"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="p-old">{{ t("Current password") }}</label><div class="pwrow"><input id="p-old" name="old" type="password" required autocomplete="current-password"><button type="button" class="alt small" data-pw data-show="{{ t('Show') }}" data-hide="{{ t('Hide') }}">{{ t("Show") }}</button></div>
+<label for="p-new">{{ t("New password") }}</label><div class="pwrow"><input id="p-new" name="new" type="password" required minlength="8" autocomplete="new-password"><button type="button" class="alt small" data-pw data-show="{{ t('Show') }}" data-hide="{{ t('Hide') }}">{{ t("Show") }}</button></div>
+<small>{{ t("At least 8 characters.") }}</small><br>
+<button>{{ t("Change password") }}</button></form>
+<h3 id="email">{{ t("Email") }}</h3>
+{% if user.email_ok %}<p class="soft" style="margin:0">{{ user.email }}: {{ t("confirmed") }}.</p>
+{% else %}<p style="margin:0">{{ t("Confirm your email: we sent a link to") }} <b>{{ user.email }}</b>. {{ t("If it has not arrived, check your spam folder.") }}</p>
+<form method="post" action="/verify/resend"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Send it again") }}</button></form>{% endif %}
+<h3 id="twofa">{{ t("Authenticator code (optional)") }}</h3>
+{% if user.totp_on %}<p style="margin:0"><b>{{ t("On") }}.</b> {{ t("Sign-in asks for a 6-digit code from your authenticator app after the password.") }}</p>
+<details><summary>{{ t("Turn off the authenticator") }}</summary>
+<form method="post" action="/me/2fa/off"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="f-code">{{ t("Current 6-digit code") }}</label><input id="f-code" name="code" inputmode="numeric" autocomplete="one-time-code" required>
+<label for="f-pw">{{ t("Current password") }}</label><input id="f-pw" name="password" type="password" required autocomplete="current-password">
+<button class="alt">{{ t("Turn off") }}</button></form></details>
+{% else %}<p class="soft" style="margin:0">{{ t("A second step keeps your account safe even if someone learns your password. Add this key to an authenticator app (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), then confirm with a code.") }}</p>
+<label for="f-key">{{ t("Key") }}</label><input id="f-key" readonly value="{{ totp_key }}" style="font-family:ui-monospace,monospace;letter-spacing:.06em">
+<p style="margin:8px 0 0"><a href="{{ totp_link }}">{{ t("Open in an authenticator app on this phone") }}</a></p>
+<form method="post" action="/me/2fa/on"><input type="hidden" name="csrf" value="{{ csrf }}">
+<label for="n-code">{{ t("6-digit code shown by the app") }}</label><input id="n-code" name="code" inputmode="numeric" autocomplete="one-time-code" required>
+<label for="n-pw">{{ t("Current password") }}</label><input id="n-pw" name="password" type="password" required autocomplete="current-password">
+<small>{{ t("Keep a copy of the key somewhere safe. If you lose your phone, write to support@econarca.com and we will reset it after checking it is you.") }}</small><br>
+<button>{{ t("Turn on") }}</button></form>{% endif %}
+<form method="post" action="/logout" style="margin-top:6px"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Sign out") }}</button></form>
+<details><summary style="color:#C2362B">{{ t("Delete my account") }}</summary><p class="soft" style="color:#4A5296">{{ t("Your profile, listings, messages and business page are removed. Orders and reviews stay without your name. This cannot be undone.") }}</p>
+<form method="post" action="/me/delete"><input type="hidden" name="csrf" value="{{ csrf }}"><label for="d-pw">{{ t("Current password") }}</label><input id="d-pw" name="password" type="password" required autocomplete="current-password">
+<button class="warn">{{ t("Delete my account") }}</button></form></details>
+</section>
+</div>
+</div>
+{% endblock %}

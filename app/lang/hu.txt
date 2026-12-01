@@ -1,0 +1,2378 @@
+0|Piacok
+1|Pénztárca
+2|Rendelések
+3|Országok
+4|Átláthatóság
+5|Belépés
+6|Regisztráció
+7|Kilépés
+8|Profilom
+9|Eladás
+10|Kísérleti időszak: csak teszt USDC. Valódi pénz nincs benne.
+11|Távoli szolgáltatások
+12|Helyszíni munka
+13|Boltok
+14|Személyes tárgyak
+15|Helyi
+16|Legújabb hirdetések
+17|Itt még nincs semmi.
+18|E-mail
+19|Jelszó
+20|Megjelenített név
+21|Ország
+22|Fiók létrehozása
+23|Egyenleg
+24|1000 teszt USDC igénylése
+25|Előzmények
+26|Új hirdetés
+27|Piac
+28|Cím
+29|Leírás
+30|Ár (USDC)
+31|Közzététel
+32|Megveszem
+33|Eladó
+34|Ár
+35|Platformdíj
+36|Országos adó
+37|Az eladó kapja
+38|Vevő
+39|Állapot
+40|Kézbesítettnek jelölés
+41|Átvétel megerősítése
+42|Visszatérítés a vevőnek
+43|Futárszolgálat
+44|Követési szám
+45|Polgárok
+46|Kincstár
+47|Termelés
+48|Szolgáltatási adó
+49|Áruadó
+50|Mentés
+51|Rólam
+52|Készségek és szakmák
+53|Végzettségek
+54|Végzettség hozzáadása
+55|Kiállító
+56|Év
+57|Bizonyíték linkje (https)
+58|bejelentett
+59|ellenőrzött
+60|Teljesített rendelések
+61|Hirdetések
+62|Hirdetés lezárása
+63|fizetve
+64|kézbesítve
+65|teljesítve
+66|visszatérítve
+67|vitatott
+68|Egy ország, amelyet munkával építesz.
+69|Kínálj szolgáltatást, add el, amit készítesz, fogadj fel egy építőt. A munka valódi, a fizetés USDC-ben történik, és a polgárok irányítják az országot.
+71|Csatlakozás
+72|Én
+73|Ország
+74|Polgár ekkortól
+75|Tervezés, programozás, fordítás, tanítás: online átadott munka.
+76|Építők, vízvezeték-szerelők, villanyszerelők, takarítók: munka a címeden.
+77|Új áruk a polgárok saját boltjaiból.
+78|Használt holmik, polgártól polgárnak.
+79|Étel, termény és szolgáltatások a közeledben.
+80|Itt még nincs hirdetés. A tiéd lehet az első.
+81|Még nincs mozgás. Igényeld a teszt USDC-t az induláshoz.
+82|Még nincs rendelés. Vegyél vagy adj el valamit, és itt megjelenik.
+83|Még nincs végzettség hozzáadva.
+84|Nyilvános oldalam
+85|Vásárláshoz lépj be
+86|bizonyíték
+87|Csap
+88|Rendelés kifizetve
+89|Rendelés kiutalva
+90|Rendelés visszatérítve
+91|Főkönyvi ellenőrzés
+92|Kibocsátott teszt USDC
+93|Az összes számlán
+94|A polgárok pénztárcáiban
+95|Letétben
+96|Az országok kincstáraiban
+97|Beszedett platformdíjak
+98|Minden kibocsátott egység el van számolva.
+99|Eltérés a főkönyvben. Az üzemeltető értesítést kapott.
+100|Világ
+101|Válaszd ki, hol lépsz be
+102|nyitott ország
+103|később nyílik
+104|Belépés
+105|Főváros
+106|Nyelv
+107|Városok
+108|Országok
+109|Ország váltása
+110|Az egész kontinens
+111|Koppints egy országra a térképen vagy a listában.
+112|Város vagy település
+113|Mivel foglalkozol?
+114|Foglalkozás
+115|Intézmények
+116|Közgyűlés
+117|Európa
+118|Észak-Amerika
+119|Dél-Amerika
+120|Afrika
+121|Ázsia
+122|Óceánia
+123|Minden ország
+124|Csak az én országom
+125|Itt választanak a polgárok kormányzót, és szavaznak az ország adóiról.
+126|Minden teljesített rendelés adóját őrzi. A polgárok döntik el, mire költik.
+127|Minden nyitott országnak saját polgárai, kincstára és adói vannak. A kísérlet bővülésével újabb országok nyílnak.
+128|Polgár
+129|Gazdálkodó vagy termelő
+130|Építő
+131|Villanyszerelő, vízvezeték-szerelő vagy szerelő
+132|Kézműves vagy alkotó
+133|Tervező, programozó vagy online szakember
+134|Boltos
+135|Pék, szakács vagy étteremtulajdonos
+136|Futár vagy sofőr
+137|Importőr vagy exportőr
+138|Használtcikk-eladó
+139|Fiókom
+140|Útlevéladatok
+141|Biztonság
+142|Jelenlegi jelszó
+143|Új jelszó
+144|Jelszó módosítása
+145|Legalább 8 karakter.
+146|Eltávolítás
+147|Mutat
+148|Elrejt
+149|Már polgár vagy?
+150|Új vagy itt?
+151|A csatlakozás után az országod nem változtatható.
+152|Bejelentkezve mint
+153|Polgárszám
+154|Végzettség hozzáadása
+155|A választott ország polgára leszel. A kísérlet csak teszt USDC-t használ.
+156|Hibás e-mail vagy jelszó.
+157|Profil mentve.
+158|Jelszó módosítva.
+159|A jelenlegi jelszó hibás.
+160|A jelszónak legalább 8 karakterből kell állnia
+161|Túl sok próbálkozás. Várj 15 percet, és próbáld újra.
+162|Üdv, polgár! Igényeld a teszt USDC-t az induláshoz.
+163|Ez az ország még nincs megnyitva.
+164|Válassz egy nyitott országot
+165|Nincs elég USDC a pénztárcádban.
+166|A végzettség bejelentettként hozzáadva.
+167|Végzettség eltávolítva.
+168|Ez az e-mail már regisztrálva van
+169|1000 teszt USDC került a pénztárcádba.
+170|Letétbe fizetve. Az eladót értesítettük a kézbesítésről.
+171|Kézbesítettnek jelölve.
+172|Megerősítve. A letét az eladónak kiutalva.
+173|Visszatérítve a vevőnek.
+174|A vitákról három, sorsolással kiválasztott polgárból álló esküdtszék dönt.
+175|Nyitott ügyek
+176|Esküdtszék által tárgyalt ügyek
+177|Leadott esküdti szavazatok
+178|A szavazatodra váró ügyek
+179|Ügy
+180|Rendelés ideje
+181|A vevő szerint
+182|Az eladó válasza
+183|Még nincs válasz.
+184|A döntésed
+185|A pénz visszaadása a vevőnek
+186|Kifizetés az eladónak
+187|Az indoklásod
+188|A vevő és az eladó neve rejtve van az esküdtszék előtt. Két szavazat dönt az ügyben.
+189|Szavazok
+190|Nincs rád váró ügy.
+191|Szolgáltál már
+192|Saját ügyeid
+193|Három polgárból álló esküdtszék dönt.
+194|szavazott.
+195|Még nincs elég polgár az esküdtszékhez: az üzemeltető dönt.
+196|Hogyan működik a bíróság
+197|A vevő vitát nyit. A pénz letétben marad.
+198|A két országból három polgárt sorsolnak ki. A felek és a bemutató polgárok nem lehetnek esküdtek.
+199|Az eladó válaszolhat. Minden esküdt elolvassa mindkét felet, és írásos indoklással szavaz.
+200|Két szavazat dönt: a pénz visszakerül a vevőhöz, vagy az eladóhoz kerül.
+201|Az eladó még visszatérítheti a pénzt, vagy a vevő megerősítheti.
+202|Válasz a vitára
+203|ügy vár a szavazatodra.
+204|Viták, amelyekben polgári esküdtszék dönt.
+205|A szavazatodat rögzítettük. Köszönjük a szolgálatot.
+206|A válaszod bekerült az ügy aktájába.
+207|Statisztikai hivatal
+208|Statisztika
+209|Bélyegek
+210|legmagasabb
+211|Az egész gazdaság nyilvános számai, a főkönyvből számolva. A bemutató polgárok ügyletei is benne vannak, teszt USDC-ben.
+212|Forgalom 30 nap alatt
+213|A pénz forgási sebessége
+214|Vagyoneloszlás (Gini)
+215|Napi forgalom
+216|Napi teljesített rendelések
+217|Napi új polgárok
+218|polgár
+219|bemutató polgár
+220|Átlagár piaconként
+221|Hol van a pénz
+222|A pénz forgási sebessége: a 30 napi forgalom osztva a forgalomban lévő USDC-vel. Gini: 0 azt jelenti, mindenkinek ugyanannyi van, 1 azt, hogy egy polgáré minden.
+223|Az egész gazdaság nyilvános számai.
+224|Első eladás
+225|Első vásárlás
+226|Szavazó
+227|Tíz rendelés
+228|Képzett
+229|Vállalkozó
+230|Tisztséget viselt
+231|Esküdt
+232|Cégtulajdonos
+233|Hirdetéseim
+234|Cégoldal szerkesztése
+235|rendelés
+236|lezárva
+237|Lezárás
+238|Újranyitás
+239|Törlés
+240|Végleg törlöd ezt a hirdetést?
+241|Még nincs hirdetésed.
+242|Hirdetés szerkesztése
+243|Fotók
+244|Borító
+245|Fotók hozzáadása
+246|még engedélyezett
+247|Fotó cseréjéhez jelöld az Eltávolítást a régin, és add hozzá az újat.
+248|Lemondod ezt a rendelést, és visszakéred a pénzt?
+249|Rendelés lemondása
+250|Vita
+251|A pénz letétben marad. Az eladó visszatérítheti, vagy a vevő megerősítheti; a többiről polgári bíróság dönt.
+252|Valami nem stimmel
+253|Mi történt?
+254|Vita nyitása
+255|Kép eltávolítása
+256|Törlöd a cégoldalt? A hirdetéseid megmaradnak.
+257|Cégoldal törlése
+258|Fotó eltávolítása
+259|lemondva
+260|Rendelés lemondva. Az USDC visszakerült a pénztárcádba.
+261|Vita megnyitva. A pénz a rendezésig letétben marad.
+262|Értékelés eltávolítva.
+263|Hirdetés frissítve.
+264|Hirdetés újranyitva.
+265|Hirdetés lezárva. Bármikor újranyithatod.
+266|Hirdetés törölve.
+267|Fotó eltávolítva.
+268|Kép eltávolítva.
+269|Cégoldal törölve. A hirdetéseid a profilodon maradnak.
+270|Rendelés lemondva
+271|Hírfolyam
+272|Rangsorok
+273|Üzenetek
+274|Üzenet
+275|Minden ország
+276|Környék
+277|Az egész ország
+278|Minden
+279|Sorrend
+280|Legújabb
+281|Legkedveltebb
+282|Legalacsonyabb ár
+283|Tetszik
+284|Nem tetszik
+285|Értékelések
+286|Még nincs értékelés. Csak teljesített rendelés után írhat a vevő.
+287|Előbb kérdezd az eladót
+288|Fotók (legfeljebb 6)
+289|A fotók átméretezése automatikus. Az első a borító.
+290|Hozd létre a cégoldaladat
+291|Futárszolgálat (automatikusan felismerve)
+292|Értékelésed
+293|Értékelés írása
+294|Csillag
+295|Milyen volt?
+296|Nézd át, mit olvastunk ki az önéletrajzodból
+297|Semmi nem mentődik, amíg meg nem erősíted. Javíts ki mindent, ami hibás. Magát az önéletrajzfájlt nem őrizzük meg.
+298|Bemutatkozó cím
+299|Mentés a profilomba
+300|Mégse
+301|Hozzáadás
+302|Cégoldalad
+303|Cég neve
+304|Mit kínálsz?
+305|Egy bolt, egy műhely, egy rendelő, egy termelői stand: egyetlen oldal, amely összegyűjti, amit kínálsz. Csak a név kell; a többit add hozzá, amikor szeretnéd.
+306|A cégről (nem kötelező)
+307|Kép vagy logó (nem kötelező)
+308|Nyilvános oldal megtekintése
+309|Termékek
+310|Szolgáltatások
+311|Termékek és szolgáltatások
+312|Étel és helyi termény
+313|Szerkesztés
+314|Kínálat
+315|Cég
+316|válaszra vár
+317|kapcsolatba lépne veled
+318|Még nincs beszélgetés. Használd a Kérdezd az eladót gombot egy hirdetésen, vagy az Üzenet gombot egy profilon.
+319|Bemutatkozás
+320|Összes üzenet
+321|Ez egy bemutató polgár, nem tud üzenetekre válaszolni.
+322|Ez a beszélgetés lezárult.
+323|A kérésed várakozik. Ha elfogadják, újra írhatsz.
+324|Mutatkozz be. Az első üzenet kapcsolatfelvételi kérés.
+325|Üzenet írása
+326|Küldés
+327|Rangsorok és statisztika
+328|Forgalomban lévő USDC
+329|Megbecsülés
+330|Teljesített rendelésekkel, jó értékelésekkel, ellenőrzött végzettségekkel, szavazással és tisztségviseléssel szerezhető. A visszatérítések csökkentik.
+331|Még senkinek nincs pontja.
+332|Közösségi hozzájárulás
+333|A teljesített eladások után a nemzeti kincstárba fizetett adó.
+334|Még nem fizettek adót.
+335|Országok bajnoksága
+336|Forgalom piaconként
+337|Újonc
+338|Lakos
+339|Megbízható polgár
+340|Mester
+341|A nemzet oszlopa
+342|Fotód
+343|Fotó feltöltése
+344|Profil kitöltése az önéletrajzomból
+345|Önéletrajzfájl (PDF, Word .docx vagy szöveg)
+346|Önéletrajz beolvasása
+347|Beolvassuk, megmutatjuk, mit találtunk, és te megerősíted. A fájlt nem őrizzük meg.
+348|Burkolómester, 12 év tapasztalat
+349|Linkek a többi oldaladra
+350|Oldal a boltod, műhelyed vagy rendelőd számára. Megjelenik a profilodon, és összegyűjti, amit kínálsz.
+351|Fotó mentve.
+352|A cégoldalad elmentve.
+353|Köszönjük. Az értékelésed nyilvános.
+354|A profil kitöltve az önéletrajzodból. Nézd át, és javíts ki mindent, ami hibás.
+355|Útlevél
+356|Nyisd ki az útleveled
+357|Koppints a megnyitáshoz
+358|Bemutató
+359|Üdv, polgár! Ez az útleveled. Nyisd ki.
+360|Adataim szerkesztése
+361|Kormányzó
+362|Még nincs kormányzó
+363|Szavaztál.
+364|Szavazz, vagy indulj jelöltként.
+365|Az országod, az adói és ami az övé.
+366|Anyakönyv
+367|Adataid és végzettségeid.
+368|nyilvántartva
+369|Vásárolj szolgáltatást, árut és helyi terményt.
+370|Műhely
+371|Kínálj szolgáltatást vagy terméket.
+372|meghirdetve
+373|Posta
+374|Rendelések, kézbesítések és követési számok.
+375|Az USDC-d, minden mozgással.
+376|Bíróság
+377|Polgári esküdtszékek döntenek a vitákról. Később nyílik.
+378|Vám
+379|Kereskedelem az országok között. Később nyílik.
+380|Első lépéseid
+381|Igényeld a teszt USDC-t
+382|Add meg, hol élsz és mivel foglalkozol
+383|Kínálj szolgáltatást vagy terméket
+384|Szavazz kormányzóra
+385|Vegyél vagy adj el egyszer
+386|Egy polgár kormányzónak jelölt téged.
+387|Válaszolj a Közgyűlésben
+388|A polgárok minden hónapban kormányzót választanak. A kormányzó rögzített határokon belül állapítja meg az adókat.
+389|Az első választás dönt.
+390|Adók módosítása
+391|Határok: szolgáltatások 1–5%, áruk 0,5–2%. Csak az új rendelésekre vonatkozik.
+392|Választás
+393|Lezárul
+394|leadott szavazat
+395|szavazat
+396|Jelölte
+397|Szavazatod
+398|Szavazás
+399|Még nincs jelölt. Légy az első.
+400|kormányzónak jelölt téged.
+401|Elfogadom
+402|Elutasítom
+403|Jelöltségem visszavonása
+404|Indulok jelöltként
+405|Mit tennél kormányzóként?
+406|Másik polgár jelölése
+407|A szám minden útlevélben szerepel. A polgárnak el kell fogadnia, mielőtt felkerül a listára.
+408|Jelölés
+409|Itt csak az ország polgárai szavazhatnak.
+410|Hivatalos közlöny
+411|Még nincs közzétéve semmi.
+412|Kormányzójelölt vagy.
+413|Jelölés elküldve. A polgár elfogadása után megjelenik a listán.
+414|Jelölés elutasítva.
+415|Már nem vagy jelölt.
+416|A szavazatodat rögzítettük. A választás lezárásáig módosíthatod.
+417|Az adók frissítve, és megjelentek a közlönyben.
+418|felfüggesztve
+419|Ez a fiók fel van függesztve. Írj a support@econarca.com címre.
+420|Keresés
+421|Kategória
+422|Minden kategória
+423|Hirdetések keresése
+424|Tervezés
+425|Programozás
+426|Írás és fordítás
+427|Oktatás
+428|Üzlet és könyvelés
+429|Fotó és videó
+430|Építés és javítás
+431|Vízvezeték-szerelés
+432|Villanyszerelés
+433|Festés
+434|Konyhák és szerelés
+435|Kert
+436|Takarítás
+437|Otthon
+438|Ruházat
+439|Kézművesség
+440|Étel és ital
+441|Elektronika
+442|Szépség
+443|Kerékpár és sport
+444|Zene
+445|Könyvek
+446|Bútor
+447|Pékáru
+448|Gyümölcs és zöldség
+449|Tejtermék és tojás
+450|Ételek
+451|Méz és befőtt
+452|Egyéb
+453|Meghívás
+454|Meghívó linked
+455|Oszd meg ezt a linket. Akik ezen keresztül csatlakoznak, az általad bevezetett polgárok.
+456|Általad bevezetett polgárok
+457|Még senki.
+458|Havonta a platform nyereségének 49%-át hozzájárulás szerint osztjuk szét a polgárok között: az általad bevezetett polgárok jutalékai (az első 24 hónapjukban) plusz a saját eladásaid jutalékainak 70%-a, hűséggel növelve. Pusztán regisztrációért nem jár semmi.
+459|csatlakozott
+460|Behozatali vám
+461|A másik országból vásárolt áru után behozatali vámot kell fizetni a vevő országának. Minden kormány maga állapítja meg a mértékét, 0 és 5% között.
+462|Export
+463|Import
+464|Kereskedelem az országok között
+465|Automatikusan kiutalva az eladónak ekkor:
+466|hacsak nem nyitsz vitát.
+467|Fiókom törlése
+468|A profilod, hirdetéseid, üzeneteid és cégoldalad törlődik. A rendelések és értékelések a neved nélkül maradnak. Ez nem vonható vissza.
+469|Előbb teljesítsd vagy mondd le a nyitott rendeléseidet.
+470|Fiók törölve.
+471|Behozatali vám %
+472|teljesített eladás
+473|Másolás
+474|Fizetés szakaszokban (nem kötelező)
+475|Lépésekben végzett munkához. A vevő mindent letétbe fizet, és minden szakaszt a befejezésekor utal ki.
+476|Szakasz
+477|Arány %
+478|Minden szakasznak kell egy név és egy százalékos arány.
+479|Szakaszok csak szolgáltatásokhoz és helyszíni munkához vannak.
+480|Használj kettő–négy, egyenként legalább 5%-os szakaszt, amelyek összesen 100%-ot adnak.
+481|Ez a szakasz nem utalható ki.
+482|A szakaszokat sorrendben utald ki.
+483|Szakaszokban fizetve
+484|Szakasz kiutalása
+485|kiutalva
+486|letétben
+487|A szakasz kiutalva az eladónak.
+488|Visszaadva a vevőnek
+489|Újság
+490|A polgárok hirdetményei és álláshirdetései a hivatalos közlöny mellett.
+491|Hirdetmény
+492|Állásajánlat
+493|Keres
+494|Esemény
+495|Mind
+496|Hirdetmény feladása
+497|Fajta
+498|Szöveg
+499|Az újságba csak az ország polgárai adhatnak fel.
+500|Adj címet a hirdetménynek.
+501|Válaszd ki a hirdetmény fajtáját.
+502|Naponta legfeljebb három hirdetmény.
+503|A hirdetményed megjelent az újságban.
+504|Hirdetmény eltávolítva.
+505|Még nincs hirdetmény. Add fel az elsőt.
+506|Újság olvasása
+507|Hivatalos közlöny
+508|Cég
+509|A cég egy nyilvános név és egy csapat. Mindenki továbbra is a saját hirdetései után kap pénzt.
+510|Meghívások
+511|meghív, hogy csatlakozz
+512|Cég alapítása
+513|Cégnév
+514|A cégről
+515|Cég alapítása
+516|Emberek
+517|Alapító
+518|Tag
+519|meghívva
+520|Polgár meghívása
+521|Cég szerkesztése
+522|Bezárod a céget? A hirdetései az eladóknál maradnak.
+523|Cég bezárása
+524|Kilépés a cégből
+525|Ezen a néven még nincs kínálat.
+526|Kínálás a cég nevében
+527|Kínálja
+528|Itt dolgozik:
+529|Meghívás a cégembe
+530|meghívás vár a válaszodra.
+531|Dolgozz együtt másokkal egy név alatt.
+532|A cég megalakult. Hívd meg, akikkel együtt dolgozol.
+533|Mentve.
+534|Meghívás elküldve. Megjelenik az útlevelükben.
+535|Üdv a cégben!
+536|Meghívás elutasítva.
+537|Kiléptél a cégből.
+538|Eltávolítva a cégből.
+539|Cég bezárva.
+540|Adj nevet a cégnek.
+541|Már egy cég tagja vagy. Előbb lépj ki.
+542|Már létezik ilyen nevű cég.
+543|Ezt csak az alapító teheti meg.
+544|Egyik polgárnak sincs ilyen száma.
+545|Egy cégben egyelőre legfeljebb 50 ember lehet.
+546|Ez a meghívás már nem érvényes.
+547|Az alapító nem léphet ki. Inkább zárd be a céget.
+548|Polgármester
+549|Még nincs polgármester
+550|A polgármester a várost képviseli. Az itt lakó polgárok választják havonta.
+551|Polgármestert akkor választanak, ha legalább három polgár él itt.
+552|polgár él itt
+553|Mit tennél polgármesterként?
+554|Add meg a városodat az adataidban, hogy itt részt vehess.
+555|Itt még senki nem él.
+556|Hirdetések ebből a városból
+557|Ebből a városból még nincs kínálat.
+558|Ezt csak a városban élő polgárok tehetik meg.
+559|Felkerültél a jelöltek listájára.
+560|Jelöltség visszavonva.
+561|A szavazatodat rögzítettük.
+562|Ez a jelölt nincs a listán.
+563|Bejelentett jutalékváltozás
+564|Az új díjak az ettől kezdve vásárolt rendelésekre vonatkoznak:
+565|Ma
+566|Város vagy falu
+567|Írd be a városod vagy falvad nevét. A lista szűkítéséhez add hozzá a járást vagy a megyét.
+568|Helynevek: GeoNames, CC BY 4.0.
+569|Csoportok
+570|Gyűljetek össze egy szakma, érdeklődés vagy hely körül. Írj, kommentelj, és ismerd meg a többi tagot.
+571|csatlakozási kérés vár a válaszodra.
+572|Csoportok keresése
+573|Téma
+574|Minden téma
+575|Csak az országom
+576|Csoportjaim
+577|Világszerte
+578|zárt csoport
+579|tag
+580|kérelmezve
+581|Nincs találat. Indítsd el az elsőt.
+582|Csoport indítása
+583|A csoport neve
+584|Miről szól a csoport?
+585|Kinek szól?
+586|Zárt csoport: csatlakozni kérni kell, és csak a tagok olvassák a bejegyzéseket
+587|A csoport indítása
+588|Indította
+589|Csatlakozáshoz lépj be
+590|Csatlakozás kérése
+591|Belépés a csoportba
+592|Kérés visszavonása
+593|Kilépés a csoportból
+594|Minden csoport
+595|Ossz meg valamit a csoporttal
+596|Fotó (nem kötelező)
+597|Közzététel
+598|Ez egy zárt csoport. A bejegyzéseit csak a tagok olvassák.
+599|Hozzászólás írása
+600|Eltávolítod ezt a bejegyzést?
+601|Bejegyzés eltávolítása
+602|Még nincs bejegyzés. Légy az első.
+603|Tagok
+604|Tulajdonos
+605|Csoport szerkesztése
+606|Törlöd a csoportot és a bejegyzéseit?
+607|Csoport törlése
+608|csoportnak vagy a tagja.
+609|Ismerj meg embereket, akiknek ugyanaz a szakmájuk vagy érdeklődésük.
+610|Szakmák és építőipar
+611|Gazdálkodás és kertészet
+612|Étel és főzés
+613|Technológia
+614|Kézművesség és alkotás
+615|Helyi élet
+616|Kultúra és művészet
+617|Sport és szabadidő
+618|Tanulás és nyelvek
+619|A csoport elkészült. Oszd meg az oldalát, hogy jöjjenek tagok.
+620|Benne vagy a csoportban.
+621|Kérés elküldve. A csoport tulajdonosa dönt.
+622|Kiléptél a csoportból.
+623|Eltávolítva a csoportból.
+624|Csoport törölve.
+625|Adj nevet a csoportnak.
+626|Már létezik ilyen nevű csoport.
+627|Legfeljebb öt csoportot vezethetsz.
+628|Ezt csak a csoport tulajdonosa teheti meg.
+629|Előbb lépj be a csoportba.
+630|Ez a csoport már nem létezik.
+631|A tulajdonos nem léphet ki. Inkább töröld a csoportot.
+632|Írj valamit, vagy adj hozzá fotót.
+633|Naponta legfeljebb húsz bejegyzés.
+634|Ez a bejegyzés már nem létezik.
+635|Előbb írj hozzászólást.
+636|Ezt a bejegyzést nem távolíthatod el.
+637|Ezt a hozzászólást nem távolíthatod el.
+638|Vétel és eladás
+639|Országom
+640|Az egész gazdaság
+641|Súgó
+642|Vásárlás
+643|Cégoldalam
+644|Az ország kezdőlapja
+645|Városom
+646|Menü
+647|Hogyan működik
+648|Körbevezetés
+649|Minden ajánlat: szolgáltatások, helyszíni munka, bolti áruk, használt holmik és helyi étel. Szűrj ország, város, piac vagy kategória szerint.
+650|Kínálj szolgáltatást, elvégezhető munkát, terméket vagy valamit, amire már nincs szükséged. Te szabod meg az árat; a vevők letétbe fizetnek.
+651|Szerkeszd, szüneteltesd vagy töröld, amit kínálsz, és cseréld a fotóit.
+652|Amit vettél és amit eladtál. Itt jelölheted kézbesítettnek, erősítheted meg, utalhatsz ki szakaszt, mondhatsz le, téríthetsz vissza vagy nyithatsz vitát.
+653|Egyenleged és minden befelé és kifelé menő fizetés. A kísérletben itt igényelhetsz ingyen teszt USDC-t.
+654|Privát beszélgetések. Egy új kapcsolat előbb kér; te elfogadod vagy elutasítod.
+655|Nyilvános oldal a boltod, műhelyed vagy szolgáltatásod számára, a hirdetéseiddel.
+656|Dolgozz együtt másokkal egy név alatt. Hívj meg embereket; mindenki a saját hirdetései után kap pénzt.
+657|Országod öt piaca, kincstára, kormányzója és legújabb hirdetései.
+658|Válassz kormányzót minden hónapban, indulj jelöltként, és nézd meg a kormányzó által megszabott adókat.
+659|A polgárok hirdetményei, állásajánlatai és eseményei a hivatalos közlöny mellett.
+660|Városod vagy falvad emberei és hirdetései, és a választott polgármester.
+661|A vevő és az eladó vitáiról három, sorsolással kiválasztott polgár dönt. Téged is behívhatnak.
+662|A behozatali vám, amelyet minden ország a külföldről vásárolt árukra kivet, és az országok közötti kereskedelem.
+663|A legnagyobb megbecsülésű polgárok, a legnagyobb hozzájárulók és az országok összevetése.
+664|Meghívó linked és a havi bónusz, amelyen a valódi forgalmat hozó polgárok osztoznak.
+665|Az otthonod: személyazonosság, megbecsülés, megszerzett bélyegek és minden intézmény ajtaja.
+666|Fotó, lakóhely, foglalkozás, végzettségek, önéletrajz, közösségi linkek és jelszó.
+667|Ahogy a többi polgár lát téged.
+668|A térkép: kontinensek, országok és városok. Lépj be bármelyik nyitott országba, és nézz körül.
+669|Minden ország a polgáraival, termelésével és adókulcsaival.
+670|Bizonyíték, hogy minden pénzegység el van számolva, és minden bejelentett jutalékváltozás.
+671|Minden az Econarcában, és hogy melyik rész mire való.
+672|Mi az Econarca, az első tíz perced, és hogyan működik egy vásárlás.
+673|Rövid körbevezetés a menüben. Fél percig tart.
+674|Írj nekünk, ha valami nem világos vagy nem működik.
+675|Hogyan működik az Econarca
+676|Az Econarca olyan emberek nemzete, akik valódi dolgokkal kereskednek egymással: szolgáltatásokkal, helyszíni munkával, bolti árukkal, használt holmikkal és helyi étellel.
+677|Az országod polgára vagy. A polgárok kormányzót választanak, kis adót fizetnek az eladásaik után, és saját bíróságukon rendezik a vitákat.
+678|A kísérlet alatt minden pénz teszt USDC. Itt még semmi sem kerül és nem hoz valódi pénzt.
+679|Az első tíz perced
+680|Szerezd meg az útleveled
+681|Regisztrálj, válaszd ki az országod és a városod vagy falvad.
+682|Nyisd meg a Pénztárcát, és vedd fel az ingyenes tesztpénzt, hogy kipróbálhasd a vásárlást.
+683|Mondd el, mivel foglalkozol
+684|Add meg a foglalkozásod, készségeid, egy fotót és a végzettségeidet, vagy töltsd fel az önéletrajzod.
+685|Kínálj valamit
+686|Nyisd meg az Eladást, és hirdess meg egy szolgáltatást, munkát, terméket vagy tárgyat fotókkal és árral.
+687|Vegyél valamit
+688|Keresd meg a Vásárlásban, és fizess. A pénz letétben vár, amíg meg nem kapod, amiért fizettél.
+689|Vegyél részt
+690|Szavazz a kormányzóra, lépj be egy csoportba, olvasd az újságot.
+691|Hogyan működik egy vásárlás
+692|Te fizetsz. A pénz kikerül a pénztárcádból, és letétben vár. Az eladó még nem fér hozzá.
+693|Az eladó kézbesít, és kézbesítettnek jelöli a rendelést, csomagoknál követési számmal.
+694|Te megerősíted, és az eladó megkapja a pénzt. Ha 7 napig nem teszel semmit, a rendelés magától kiutalódik.
+695|Ha valami nem stimmel, nyiss vitát. Az eladó visszatérítheti a pénzt, vagy három polgárból álló esküdtszék dönt.
+696|Hová megy a pénz
+697|A vevő a feltüntetett árat fizeti. Az eladó a platformjutalékkal és az országos adóval csökkentve kapja meg; mindkettő minden hirdetésen látszik vásárlás előtt.
+698|Az adó az eladó országának kincstárába kerül. A kulcsok nyilvánosak, és a kormányzó csak rögzített határokon belül módosíthatja őket.
+699|Melyik menü mit csinál
+700|Kérdésed van? Írj ide:
+701|Üdv az Econarcában
+702|Minden, amit a polgárok kínálnak, a közeledben vagy bárhol.
+703|Kínáld a munkádat, a termékeidet vagy a feleslegessé vált holmikat.
+704|Kövesd, mit vettél és adtál el. Erősítsd meg, vagy nyiss vitát.
+705|A személyazonosságod és országod intézményeinek ajtajai.
+706|Ez az egyenleged. Koppints rá a pénztárca megnyitásához.
+707|Az Econarca minden része egy sorral arról, mire való. Az útmutató is itt van.
+708|Tovább
+709|Kihagyás
+710|Kész
+711|Mi ez az oldal?
+712|Vállalkozások
+713|Vállalkozások és szakemberek
+714|Boltok, műhelyek, gazdaságok és szakemberek ország, város és szakma szerint.
+715|Szakemberek
+716|Terület
+717|Minden terület
+718|Szakma
+719|Minden szakma
+720|Név vagy szolgáltatás
+721|ajánlat
+722|Még nincs találat. Változtass a szűrőkön.
+723|Nincs találat. Változtass a szűrőkön, vagy hozd létre a sajátodat.
+724|Szakma vagy ágazat
+725|Válaszd a legközelebbit
+726|Szolgáltatások vagy termékek, vesszővel elválasztva (nem kötelező)
+727|Szakmával az oldalad megjelenik a cégjegyzékben az adott szakma és a városod alatt.
+728|Építés és felújítás
+729|Fővállalkozó
+730|Kőműves
+731|Ács és asztalos
+732|Tetőfedő
+733|Burkoló
+734|Vakoló és gipszkartonos
+735|Festő és dekoratőr
+736|Padlóburkoló
+737|Nyílászáró-beépítő
+738|Szigetelő és homlokzatszerelő
+739|Beton és alapozás
+740|Állványozó
+741|Bontás és földmunka
+742|Térkövezés és kertépítés
+743|Építész
+744|Statikus mérnök
+745|Földmérő
+746|Építésvezető
+747|Belsőépítész
+748|Szerelés és otthoni javítás
+749|Vízvezeték-szerelő
+750|Villanyszerelő
+751|Fűtésszerelő
+752|Gázszerelő
+753|Klíma és szellőzés
+754|Napelem-szerelő
+755|Lakatos
+756|Háztartásigép-javítás
+757|Ezermester
+758|Kéményseprő
+759|Kártevőirtás
+760|Riasztó- és kameraszerelő
+761|Kútfúrás és vízrendszerek
+762|Liftszerelő
+763|Takarítás, kert és háztartás
+764|Lakástakarítás
+765|Irodai és üzleti takarítás
+766|Ablaktisztítás
+767|Szőnyeg- és kárpittisztítás
+768|Mosás és vasalás
+769|Kertész
+770|Favágó és faápoló
+771|Házvezető
+772|Költöztetés
+773|Hulladék- és sittszállítás
+774|Hóeltakarítás
+775|Járművek és szállítás
+776|Autószerelő
+777|Autóvillamossági szerelő
+778|Karosszéria és autófényezés
+779|Gumiszerviz
+780|Autómosás és ápolás
+781|Műszaki vizsga
+782|Motorjavítás
+783|Kerékpárjavítás
+784|Taxi és magánsofőr
+785|Futár és kiszállítás
+786|Fuvarozás és teherautó
+787|Busz- és autóbuszsofőr
+788|Autómentés és segélyszolgálat
+789|Autósoktató
+790|Autó- és kisbuszkölcsönzés
+791|Mezőgazdasági gépjavítás
+792|Hajójavítás és szolgáltatások
+793|Mezőgazdaság, erdészet és halászat
+794|Szántóföldi gazda
+795|Zöldségtermesztő
+796|Gyümölcstermesztő
+797|Állattenyésztő
+798|Tejtermelő
+799|Baromfi és tojás
+800|Méhész
+801|Szőlész
+802|Juhász
+803|Halász és haltenyésztő
+804|Erdész és favágó
+805|Faiskola
+806|Mezőgazdasági bérvállalkozó
+807|Gombatermesztő
+808|Fűszer- és virágtermesztő
+809|Agronómus
+810|Cukrászat és torták
+811|Hentes
+812|Sajtkészítő
+813|Étterem
+814|Kávézó
+815|Gyorsétterem és elvitel
+816|Catering
+817|Szakács
+818|Pultos és barista
+819|Pincér
+820|Befőttek és házi étel
+821|Sörfőzde, borászat vagy pálinkafőzde
+822|Élelmiszerbolt
+823|Piaci stand
+824|Molnár
+825|Fagylalt és édesség
+826|Boltok és áruk
+827|Ruha és cipő
+828|Elektronika és telefon
+829|Számítógép és tartozékok
+830|Otthon és kert
+831|Építőanyagok
+832|Szerszám és vasáru
+833|Könyv és írószer
+834|Játék és gyermekáruk
+835|Sportszerek
+836|Kozmetikum és parfüm
+837|Ékszer és óra
+838|Virág és növény
+839|Állateledel és felszerelés
+840|Patika és egészségtermékek
+841|Régiségek és gyűjtemények
+842|Autóalkatrész
+843|Használtcikk-bolt
+844|Ajándék és szuvenír
+845|Hangszerek
+846|Webáruház
+847|Kézművesség és gyártás
+848|Szabó és varrónő
+849|Cipész
+850|Bútorasztalos
+851|Kovács és fémműves
+852|Hegesztő
+853|Fazekas és kerámia
+854|Üvegműves
+855|Ötvös és ékszerész
+856|Bőrdíszműves
+857|Kárpitos
+858|Nyomda
+859|Kőfaragó
+860|Kötés és textil
+861|Gyertya- és szappankészítő
+862|Játékkészítő
+863|Gépész és CNC-kezelő
+864|3D nyomtatás
+865|Csomagolásgyártó
+866|Gyári dolgozó
+867|Órajavítás
+868|Telefon- és elektronikajavítás
+869|Technológia és szoftver
+870|Szoftverfejlesztő
+871|Webfejlesztő
+872|Mobilalkalmazás-fejlesztő
+873|Játékfejlesztő
+874|Adatelemző
+875|MI- és gépi tanulási mérnök
+876|Rendszergazda
+877|Kiberbiztonsági szakértő
+878|IT-támogatás és számítógép-javítás
+879|Hálózatszerelő
+880|Adatbázis-adminisztrátor
+881|Szoftvertesztelő
+882|UX- és UI-tervező
+883|Elektronikai és beágyazottrendszer-mérnök
+884|Robotikai mérnök
+885|Felhő- és tárhelyszolgáltatás
+886|Tervezés, média és művészet
+887|Grafikus
+888|Illusztrátor
+889|Fotós
+890|Videós és vágó
+891|Animátor és 3D-művész
+892|Zenész
+893|Énekes
+894|DJ és hangtechnikus
+895|Színész és előadó
+896|Festő és szobrász
+897|Író és szövegíró
+898|Újságíró
+899|Fordító és tolmács
+900|Szinkronszínész
+901|Divattervező
+902|Tetováló
+903|Szerkesztő és korrektor
+904|Marketing és értékesítés
+905|Digitális marketing
+906|Közösségimédia-menedzser
+907|SEO-szakértő
+908|Reklám
+909|PR
+910|Értékesítési ügynök
+911|Piackutatás
+912|Rendezvényszervező
+913|Márkatanácsadó
+914|Ügyfélszolgálat és telefonos központ
+915|Üzlet, pénzügy és jog
+916|Könyvelő
+917|Könyvelési asszisztens
+918|Adótanácsadó
+919|Könyvvizsgáló
+920|Ügyvéd
+921|Közjegyző
+922|Pénzügyi tanácsadó
+923|Biztosítási ügynök
+924|Üzleti tanácsadó
+925|Toborzás és HR
+926|Projektmenedzser
+927|Virtuális asszisztens
+928|Titkár és irodai adminisztráció
+929|Ingatlanközvetítő
+930|Ingatlankezelő
+931|Vámügynök
+932|Hitel- és jelzálogközvetítő
+933|Cégalapító vagy vezető
+934|Oktatás és képzés
+935|Iskolai tanár
+936|Magántanár
+937|Nyelvtanár
+938|Zenetanár
+939|Óvodapedagógus
+940|Egyetemi oktató
+941|Szakoktató
+942|Edző
+943|Tánctanár
+944|Vizsgafelkészítés
+945|Gyógypedagógus
+946|Könyvtáros
+947|Online kurzus készítője
+948|Egészség és gondozás
+949|Orvos
+950|Fogorvos
+951|Ápoló
+952|Gyógyszerész
+953|Gyógytornász
+954|Pszichológus és terapeuta
+955|Optikus
+956|Dietetikus
+957|Szülésznő
+958|Idősgondozás
+959|Bébiszitter és dada
+960|Masszőr
+961|Állatorvos
+962|Fogtechnikus
+963|Mentőtiszt
+964|Logopédus
+965|Orvosi laborasszisztens
+966|Szépség és jóllét
+967|Fodrász
+968|Borbély
+969|Kozmetikus
+970|Manikűr és pedikűr
+971|Sminkes
+972|Spa és szauna
+973|Személyi edző
+974|Jóga- és pilatesoktató
+975|Turizmus, vendéglátás és rendezvények
+976|Szálloda vagy panzió
+977|Falusi turizmus
+978|Idegenvezető
+979|Utazási iroda
+980|Rendezvénytervező
+981|Esküvői szolgáltatások
+982|Gyermekszórakoztató
+983|Teremkiadás
+984|Kemping
+985|Hegyi és síoktató vezető
+986|Recepciós
+987|Energia, ipar és környezet
+988|Villamosmérnök
+989|Gépészmérnök
+990|Vegyészmérnök
+991|Építőmérnök
+992|Ipari technikus
+993|Bányászat és kőfejtés
+994|Olaj és gáz
+995|Megújuló energia
+996|Víz és csatorna
+997|Újrahasznosítás és hulladékkezelés
+998|Környezetvédelmi tanácsadó
+999|Laboratóriumi technikus
+1000|Minőségellenőr
+1001|Munkavédelmi szakember
+1002|Logisztika és kereskedelem
+1003|Raktári dolgozó
+1004|Szállítmányozó
+1005|Nagykereskedő
+1006|Csomagoló
+1007|Diszpécser
+1008|Postai szolgáltatások
+1009|Hajózási és kikötői szolgáltatások
+1010|Légi szolgáltatások
+1011|Vasúti szolgáltatások
+1012|Targoncavezető
+1013|Közszolgálat és közösség
+1014|Köztisztviselő
+1015|Szociális munkás
+1016|Biztonsági őr
+1017|Tűzoltó és mentő
+1018|Rendőr
+1019|Katona
+1020|Lelkész
+1021|Jótékonysági és civil szervezeti munkatárs
+1022|Temetkezési szolgáltatás
+1023|Közösségszervező
+1024|Állatok és háziállatok
+1025|Kutyakiképző
+1026|Kisállatkozmetikus
+1027|Állatfelügyelet és kutyasétáltatás
+1028|Állattenyésztő
+1029|Lovasiskola és istálló
+1030|Patkolókovács
+1031|Tudomány és kutatás
+1032|Kutató
+1033|Biológus
+1034|Vegyész
+1035|Fizikus
+1036|Matematikus és statisztikus
+1037|Geológus
+1038|Közgazdász
+1039|Történész és régész
+1040|Meteorológus
+1041|Diák
+1042|Nyugdíjas
+1043|Háztartásbeli
+1044|Álláskereső
+1045|Segédmunkás
+1046|Idénymunkás
+1047|Szabadúszó
+1048|Egyéb foglalkozás
+1049|Mutassa a cégoldalamat a Google-ben és más keresőkben
+1050|Mutassa a profilomat a Google-ben és más keresőkben
+1051|Mutassa a hirdetéseimet a Google-ben és más keresőkben
+1052|Te döntesz. Bármikor kikapcsolhatod; a keresők a következő látogatáskor törlik az oldalt.
+1053|Küldés…
+1054|Feltöltés
+1055|A fotó nagyobb 20 MB-nál. Válassz kisebbet.
+1056|Nem sikerült elküldeni. Ellenőrizd a kapcsolatot, és próbáld újra.
+1057|mi ez az intézmény
+1058|Mire való
+1059|Ki irányítja
+1060|Mit tehetsz itt
+1061|A pénz
+1062|Nemzeted otthona: piacai, intézményei és emberei.
+1063|A polgárok. Havonta kormányzót választanak; egy ország senkinek a tulajdona.
+1064|Böngészd az öt piacot, nyisd meg az intézményeket, ismerd meg a vállalkozásokat és csoportokat, olvasd az újságot.
+1065|Minden eladás után egy kis adó kerül az ország kincstárába. A polgárok döntik el, mire költik.
+1066|Ahol az országot kormányozzák: választások, adók és a hivatalos közlöny.
+1067|A kormányzó, akit a polgárok egy hónapra választanak, fejenként egy szavazattal.
+1068|Szavazz, indulj jelöltként, jelölj más polgárt, és olvass el minden döntést a közlönyben.
+1069|A kormányzó állapítja meg az eladási adót (szolgáltatások 1–5%, áruk 0,5–2%) és a behozatali vámot (0–5%). A pénz a kincstárba kerül, soha nem a kormányzóhoz.
+1070|Az ország közpénze: minden beszedett és minden elköltött egység, nyilvánosan.
+1071|A kormányzó javasol minden kifizetést; a polgárok szavazással elfogadják vagy elutasítják.
+1072|Nézd meg, honnan jött a pénz, szavazz a költési javaslatokról, és ellenőrizz minden kifizetést.
+1073|Csak öt cél engedélyezett: támogatás újonnan érkezőknek, helyi eladók népszerűsítése, képzés, versenydíjak és közmunkák. A kormányzó nem kaphat belőle pénzt.
+1074|Ahol a vevő és az eladó közötti nézeteltérés rendeződik.
+1075|Ügyenként három, sorsolással kiválasztott polgár. Nem az üzemeltető, nem a kormányzó.
+1076|Ha behívnak, olvasd el mindkét felet, és szavazz. Ha vitában vagy, írd le az álláspontodat a rendelésnél.
+1077|A vitatott összeg letétben marad, amíg az esküdtszék el nem dönti, ki kapja. Az esküdtek még nem kapnak díjazást.
+1078|Az országok közötti határ: mit számít fel mindegyik a külföldről vásárolt árukra.
+1079|Minden ország kormányzója 0 és 5% között állapítja meg a behozatali vámot.
+1080|Hasonlítsd össze a vámokat, és nézd meg, mennyit ad el és vásárol minden ország a többitől.
+1081|A vámot a vevő fizeti az áron felül, és a vevő országának kincstárába kerül. A szolgáltatások vámmentesen lépik át a határt.
+1082|Az ország hirdetőtáblája: hirdetmények, állásajánlatok, keresések és események.
+1083|Bármely polgár naponta legfeljebb három hirdetményt adhat fel. A mellette lévő közlöny a hivatalos nyilvántartás.
+1084|Adj fel hirdetményt, válaszolj egyre üzenetben, és kövesd, miről döntött a kormány.
+1085|A feladás ingyenes.
+1086|Az egész gazdaság nyilvános számai, mindenkinek ugyanazok.
+1087|Senki nem szerkeszti őket: a főkönyvből és a rendelésekből számolódnak.
+1088|Nézd meg, mennyit termelnek és forgalmaznak, hol, és hogyan viszonyulnak egymáshoz az országok.
+1089|A kísérlet alatt minden megjelenített összeg teszt USDC.
+1090|Városod vagy falvad: emberei, vállalkozásai és hirdetései.
+1091|Havonta választott polgármester, ha legalább három polgár él itt.
+1092|Keress helyi vállalkozásokat és szomszédokat, indulj polgármesternek, szavazz.
+1093|A városnak még nincs saját költségvetése; a közpénz az ország kincstárában van.
+1094|A bizonyíték, hogy a pénz stimmel.
+1095|Maga a főkönyv: minden kifizetést kétszer írnak le, és az összegeknek egyezniük kell.
+1096|Ellenőrizd, hogy a kibocsátott pénz egyenlő-e a meglévővel, és nézd meg a bejelentett jutalékváltozásokat.
+1097|A platformjutalék (piaconként 1,5–5%) fedezi a szervereket, a fejlesztést és a támogatást; a nyereség 49%-a a hozzájárulási bónuszon keresztül a polgároké.
+1098|Minden ország csak nyilvános szavazással költheti a kincstárát: a kormányzó javasol egy kifizetést, a polgárok elfogadják vagy elutasítják.
+1099|Az ország közpénze: honnan jött, és mire szavaznak a polgárok.
+1100|Szavazásra vár
+1101|Bevétel forrás szerint
+1102|Adó ezen:
+1103|Összes beszedett
+1104|Kifizetve
+1105|Költési javaslatok
+1106|Egy javaslat akkor megy át, ha több az igen, mint a nem, és legalább három szavazó van. Ekkor a kifizetés automatikusan megtörténik.
+1107|címzett:
+1108|A szavazás lezárul:
+1109|Igen
+1110|Nem
+1111|Javaslat visszavonása
+1112|Még nincs javaslat.
+1113|Kifizetés javaslása
+1114|Cél
+1115|Összeg (USDC)
+1116|Kedvezményezett (polgárszám)
+1117|Miért ez a kifizetés?
+1118|Egy kifizetés legfeljebb a kincstár 30%-a lehet.
+1119|A kormányzó nem lehet kedvezményezett.
+1120|Eldöntött javaslatok
+1121|Még nem volt kifizetés.
+1122|Legutóbbi mozgások
+1123|Még nem mozdult semmi.
+1124|Támogatás újonnan érkezőknek
+1125|Helyi eladók népszerűsítése
+1126|Képzés
+1127|Versenydíjak
+1128|Közmunkák
+1129|elutasítva
+1130|lejárt
+1131|visszavonva
+1132|Kifizetést csak a kormányzó javasolhat.
+1133|Válassz célt.
+1134|A kedvezményezettnek az ország polgárának kell lennie.
+1135|Írd le a kifizetést egy-két mondatban.
+1136|Adj meg olyan összeget, amelyet a kincstár fedezni tud.
+1137|Egyszerre legfeljebb három javaslat lehet nyitva.
+1138|Ez a javaslat lezárult.
+1139|A kedvezményezett nem szavazhat erről a kifizetésről.
+1140|Javaslat közzétéve. A polgárok három napig szavazhatnak.
+1141|Javaslat visszavonva.
+1142|Nyilvános oldalam címe
+1143|Cégoldalam címe
+1144|Betűk, számjegyek és kötőjelek. Ezt a linket osztod meg.
+1145|Megosztható link
+1146|Termék vagy szolgáltatás hozzáadása
+1147|A címedhez 3–30 betűt, számjegyet vagy kötőjelet használj.
+1148|Ez a cím foglalt. Válassz másikat.
+1149|A cégcímedhez 3–40 betűt, számjegyet vagy kötőjelet használj.
+1150|Közép-Amerika és a Karib-térség
+1151|Munkát vállalok
+1152|Milyen munkát, mikor és hol
+1153|Burkolás és festés, hétvégén, Kolozsvár 30 km-es körzetében
+1154|Nincs szükséged cégoldalra. A munkaerőt kereső polgárok a Vállalkozások, Szakemberek, Munkát vállal részben látnak.
+1155|Önéletrajzom megjelenítése a nyilvános oldalamon
+1156|Profilom és önéletrajzom megjelenítése a Google-ben és más keresőkben
+1157|Önéletrajzom
+1158|Munkatapasztalat, tanulmányok és nyelvek. Add meg kézzel, vagy olvasd be az önéletrajzfájlodból az Útlevéladatoknál.
+1159|Munkatapasztalat
+1160|Tanulmányok
+1161|Nyelvek
+1162|Munkatapasztalat hozzáadása
+1163|Tanulmány hozzáadása
+1164|Nyelv hozzáadása
+1165|Szint
+1166|anyanyelv, folyékony, B2
+1167|Munkakör
+1168|Képzés vagy diploma
+1169|Munkáltató
+1170|Iskola vagy egyetem
+1171|Város és ország
+1172|Kezdő év
+1173|Záró év
+1174|üres = máig
+1175|Mit csináltál
+1176|Mit tanultál
+1177|Hozzáadás az önéletrajzomhoz
+1178|máig
+1179|Munkát vállal
+1180|Itt csak te látod az önéletrajzod. Kapcsold be az Adataimnál, hogy mindenki lássa.
+1181|Ebben a fájlban nem találtunk dátumozott munka- vagy tanulmányi sorokat. Kézzel is felveheted őket az Önéletrajzomban.
+1182|Legalább a címet írd be.
+1183|Az önéletrajzodban már 60 sor van. Előbb törölj egyet.
+1184|Hozzáadva az önéletrajzodhoz.
+1185|Önéletrajzsor mentve.
+1186|Eltávolítva az önéletrajzodból.
+1187|A kincstárban
+1188|Minden teljesített rendelés kis adót fizet az országnak, a külföldi vevők pedig behozatali vámot. Ez a pénz itt vár, amíg a polgárok el nem döntik, mire költik.
+1189|Honnan jön
+1190|A polgárok döntése alapján kifizetve
+1191|Hogyan költik a pénzt
+1192|Senki nem költi egyedül a kincstárat. Minden forduló öt lépésen megy át, mindegyiknek határideje van, és minden lépés nyilvános.
+1193|Most, eddig:
+1194|Forduló
+1195|Olvasd el lent a javaslatokat, és támogasd, amelyeket szeretnéd. A javaslattételi napok végén az öt legtöbb támogatást kapott megy tovább.
+1196|A forduló költségvetése
+1197|a kincstár fele
+1198|A kormányzó és a tanács dönti el, mennyit kap az öt közül mindegyik a forduló költségvetéséből. Az összegek a polgárok szavazására kerülnek, ha a kormányzó és a tanács többsége aláírta. Ha nem döntenek időben, az összegek a támogatás arányában alakulnak.
+1199|Eddig megállapítva
+1200|kért
+1201|Összegek mentése és aláírása
+1202|A felosztás aláírása
+1203|Aláírta
+1204|/
+1205|Így javasolja a kormányzó és a tanács felosztani a pénzt. Szavazz igennel a kifizetésre, nemmel, hogy a pénz a kincstárban maradjon. A súlyozott szavazatok legalább 51%-a dönt; legalább öt polgárnak kell szavaznia.
+1206|A kormányzó nem döntött időben, ezért az összegek a támogatás arányában alakultak.
+1207|Összesen
+1208|szavazó
+1209|Igen, fizessék ki
+1210|Nem, maradjon a pénz
+1211|A szavazás lezárásáig módosíthatod.
+1212|A hangod számít
+1213|A megbecsüléseddel nő, legfeljebb háromszorosára.
+1214|Javaslatok
+1215|A végső öt
+1216|A pénz címzettje
+1217|támogatás
+1218|Visszavonás
+1219|Támogatva
+1220|Ebben a fordulóban még nincs javaslat. Bármely Lakos rangú polgár megteheti az elsőt.
+1221|Javasold, mire menjen a pénz
+1222|Mire való a pénz?
+1223|Mit fizet a pénz, és mit kapnak érte a polgárok?
+1224|Ki kapja a pénzt?
+1225|Egy vállalkozás ebből az országból
+1226|Egy polgár
+1227|Kért összeg (USDC)
+1228|A forduló költségvetéséig
+1229|Polgáronként fordulónként egy javaslat. A kormányzó és a tanács nem kaphat pénzt.
+1230|A javaslat közzététele
+1231|Javaslattételhez Lakos rang (20 megbecsülési pont) és 14 nap polgárság kell. Addig támogathatsz javaslatokat.
+1232|Kormányzó és tanács
+1233|A megválasztott kormányzó legfeljebb négy tanácsadót nevez ki. Együtt állapítják meg az összegeket a 3. lépésben; egyikük sem kaphat pénzt a fordulóból, és nem szavazhat róla.
+1234|profil megtekintése
+1235|Még nincs kormányzó: az összegek a támogatás arányában alakulnak.
+1236|tanácsadó
+1237|Nincs kinevezett tanácsadó.
+1238|Tanácsadó kinevezése
+1239|A hamis fiókok ellen
+1240|Minden hang a polgár megbecsülésével számít, 1–3-szoros súllyal. Egy új fiók teljesített rendelés, szavazás vagy esküdti szolgálat nélkül 0-nak számít.
+1241|A fiókok a 14. naptól számítanak.
+1242|Az azonos hálózatról regisztrált fiókok együtt egyszer számítanak.
+1243|Aki pénzt kapna, nem támogathatja és nem szavazhat rá, és a hálózatához tartozó fiókok sem.
+1244|A kormányzó és a tanács nem kaphat pénzt az általuk eldöntött fordulókból.
+1245|Minden kifizetés nyilvános tétel a főkönyvben, a kedvezményezett nevével.
+1246|Mit jelentenek a célok
+1247|Hová ment a pénz
+1248|Korábbi fordulók
+1249|A kincstári számla legutóbbi mozgásai
+1250|Új kemence a falusi pékségnek
+1251|Polgárszám vagy nyilvános cím, például EA00000012
+1252|Polgárszám vagy nyilvános cím
+1253|Vállalkozások támogatása
+1254|Pénz egy polgár vállalkozásának indításához vagy bővítéséhez: szerszám, készlet, műhely, weboldal.
+1255|Segítség újonnan érkezőknek
+1256|Első lökés a frissen érkezett polgároknak: első szerszámaik vagy első hirdetésük.
+1257|Egy városban vagy faluban mindenkinek végzett munka, amelyet az elvégző polgár kap meg: takarítás, javítás, faültetés.
+1258|Képzés és tanfolyamok
+1259|Tanfolyam, óra vagy bizonyítvány polgároknak, akik szakmát akarnak tanulni.
+1260|Reklám, amely vevőket hoz az ország eladóihoz.
+1261|Versenyek és díjak
+1262|Díjazott verseny: a hónap legjobb boltja, legjobb fotója, legjobb értékelése.
+1263|Közösség és kultúra
+1264|Események, csoportok, helyi újságok és más dolgok, amelyek összehozzák a polgárokat.
+1265|Bármely polgár javasolhatja, mire menjen a pénz és ki kapja. A polgárok támogatják a nekik tetsző javaslatokat.
+1266|Végső öt
+1267|Az öt legtöbb támogatást kapott javaslat megy tovább.
+1268|Összegek
+1269|A kormányzó és a tanács állapítja meg, mennyit kap az öt közül mindegyik.
+1270|A polgárok szavazása
+1271|Minden polgár szavaz a felosztásról. A súlyozott szavazatok legalább 51%-a dönt.
+1272|Kifizetés
+1273|A pénz a kincstárból minden megnevezett személyhez kerül, a nyilvános főkönyvben.
+1274|A tanácsot csak a kormányzó nevezi ki.
+1275|A tanácsot már a kormányzó vezeti.
+1276|A tanácsnak legfeljebb négy tanácsadója van.
+1277|A tanácsadónak az ország megbecsült polgárának kell lennie.
+1278|A tanácsadó nem regisztrálhatott a kormányzó saját hálózatáról.
+1279|Ezt csak a kormányzó vagy a tanácsadó teheti meg.
+1280|Ebben a fordulóban lezárult a javaslattétel. A következő forduló a szavazás után nyílik.
+1281|Javaslattételhez Lakos rang (20 megbecsülési pont) és 14 nap polgárság kell.
+1282|Válaszd ki, mire való a pénz.
+1283|Adj címet a javaslatnak, és írd le néhány mondatban, mit fizet a pénz, és mit kapnak érte a polgárok.
+1284|Ebben a fordulóban már van javaslatod.
+1285|Ez a cégoldal nem létezik.
+1286|A pénznek az ország egy polgárához vagy vállalkozásához kell kerülnie.
+1287|A kormányzó és a tanács nem kaphat pénzt az általuk eldöntött fordulóból.
+1288|Erre a javaslatra már nem lehet támogatást adni.
+1289|Nem támogathatsz olyan javaslatot, amely neked vagy a hálózatodnak fizet.
+1290|Csak a szerző vonhatja vissza, és csak amíg a javaslattétel nyitva van.
+1291|Az összegeket csak a forduló 3. lépésében lehet megadni.
+1292|Az összegeket csak a kormányzó állapítja meg.
+1293|Legalább egy javaslathoz adj meg összeget.
+1294|Még nincs aláírandó felosztás.
+1295|A felosztást csak a tanács tagjai írják alá.
+1296|Most nincs szavazásra bocsátott felosztás.
+1297|Az összegeket a kormányzó és a tanács állapítja meg; a szavazás a többi polgáré.
+1298|Ebből a felosztásból pénzt kapnál, ezért nem szavazol róla.
+1299|Csak az ország polgárai vesznek részt.
+1300|Ez a fiók nem vesz részt.
+1301|A hangod a polgárságod 14. napjától számít.
+1302|A hangod akkor számít, ha van megbecsülésed: egy teljesített rendelés, egy szavazás vagy egy esküdti szolgálat.
+1303|Javaslat közzétéve. A polgárok a javaslattételi napok végéig támogathatják.
+1304|Támogatás visszavonva.
+1305|Összegek mentve és aláírva. A polgárok szavazására kerülnek, ha a tanács többsége aláírta.
+1306|Aláírtad a felosztást.
+1307|A szavazatodat rögzítettük. A szavazás lezárásáig módosíthatod.
+1308|Tanácsadó kinevezve.
+1309|Eltávolítva a tanácsból.
+1310|A polgárok. Bárki javasolhat felhasználást, az öt legtöbbet támogatott megy tovább, a kormányzó és tanácsa állapítja meg az összegeket, és minden polgár szavaz a felosztásról.
+1311|Javasolj felhasználást (vállalkozási támogatás, közmunka, képzés és más), támogass javaslatokat, szavazz a felosztásról, és ellenőrizz minden kifizetést.
+1312|Hét cél, a vállalkozások támogatásától a közösségig és kultúráig. A kormányzó és a tanács nem kaphat pénzt, és a szavazatok megbecsülés szerint súlyozottak, így a hamis fiókok nem számítanak.
+1313|Az ország közpénze: honnan jön, hogyan döntenek róla a polgárok, és hová ment.
+1314|Ami ma rád vár, a pénzed és az országod.
+1315|Szia
+1316|Rád vár
+1317|eddig:
+1318|A pénzed
+1319|Ajánlataid
+1320|Nyitott rendelések
+1321|Semmi nem vár rád. Kínálj valamit, vagy nézd meg, mit árulnak a szomszédaid.
+1322|Kézbesítendő rendelések
+1323|Megerősítendő kézbesítések
+1324|Ítéletedre váró ügyek
+1325|Olvasatlan üzenetek
+1326|Szavazz a kincstár felosztásáról
+1327|Támogass egy kincstári javaslatot
+1328|Még nincs fotó. A fotós hirdetések jobban fogynak.
+1329|Az eladó nem adott hozzá fotót.
+1330|Hogyan működik az eladás
+1331|Közzéteszed
+1332|Az ajánlatod megjelenik a választott piacon, az országodban és a cégoldaladon.
+1333|A vevő letétbe fizet
+1334|A pénz biztonságban van, amíg a munka vagy az áru meg nem érkezik. Közben senki sem költheti el.
+1335|Kézbesítesz
+1336|Jelöld kézbesítettnek a rendelést. Nagy munkáknál oszd szakaszokra az árat; minden szakasz a befejezésekor fizetődik.
+1337|Megkapod a pénzt
+1338|Amikor a vevő megerősíti, vagy automatikusan 7 nap után, ha nincs panasz.
+1339|Díjak piaconként
+1340|Az országod minden teljesített eladás után kis adót is felszámít, amelyet a megválasztott kormányzó határoz meg. Ez a kincstárba kerül.
+1341|Kezdőlap
+1342|Az Econarca rövid ideig karbantartás alatt áll. Körülnézhetsz; a módosítások szünetelnek.
+1343|Város
+1344|Főtér
+1345|Régi kinézet
+1346|Küldés.
+1347|A város:
+1348|Koppints egy épületre a belépéshez.
+1349|A főtéren
+1350|Helyek a városban
+1351|Válaszd ki az országod
+1352|Ország keresése
+1353|Világtérkép. Húzd a mozgatáshoz, görgess vagy csippents a nagyításhoz, koppints egy országra.
+1354|A térkép betöltése
+1355|Nagyítás
+1356|Kicsinyítés
+1357|Az egész világ
+1358|Minden ország listában
+1359|Mi újság a munkádban vagy a városodban?
+1360|Fotó
+1361|Közzététel mint
+1362|a közzétételhez, kedveléshez és hozzászóláshoz.
+1363|hozzászólás
+1364|A főtér csendes. Írj elsőként.
+1365|Régebbi bejegyzések
+1366|A városban
+1367|Bejelentés a főtéren is
+1368|Néhány szó a főtérre (nem kötelező)
+1369|Városháza
+1370|Válassz kormányzót, nézd a tanács munkáját és az általuk megszabott adókat.
+1371|Az ország pénze: mi jött be, és mire döntöttek a polgárok elkölteni.
+1372|Bíróság
+1373|Három sorsolt polgár rendezi a vevők és eladók vitáit.
+1374|Öt stand: online munka, munka a címeden, boltok, használt holmik, helyi étel.
+1375|Céhház
+1376|Az ország minden vállalkozása és szakembere, szakma és város szerint.
+1377|Főtér
+1378|Amit a polgárok és vállalkozások ma közzétesznek. Szólj hozzá, kedveld, kommenteld.
+1379|Rendeléseid: kézbesítés, megerősítés, szakasz kiutalása, vita nyitása.
+1380|Bank
+1381|Pénztárcád: egyenleg, minden kifizetés, ingyenes tesztpénz a kísérletben.
+1382|Hirdetmények, állások és események a hivatalos közlöny mellett.
+1383|Klubházak
+1384|Csoportok egy szakma, hobbi vagy hely körül.
+1385|Kikötő
+1386|Kereskedelem más országokkal és a vám, amelyet mindegyik felszámít.
+1387|Csillagvizsgáló
+1388|Az egész gazdaság számai, a főkönyvből számolva.
+1389|Ez a fiók nem tehet közzé.
+1390|Üres hely
+1391|A kormányzó legfeljebb négy tanácsadót nevez ki a jó megbecsülésű polgárok közül. Együtt döntik el, mennyit kap a költségvetés egyes felhasználásai; utána a polgárok szavaznak.
+1392|Tanácsi választás
+1393|Négy hely. Minden polgárnak egy tanácsi szavazata van; a négy legtöbb szavazatot kapott jut be.
+1394|Indulás a tanácsba
+1395|Kiket képviselnél a tanácsban?
+1396|Választásonként egy tisztségre indulhatsz. A tanácsba való indulás levesz a kormányzójelöltek listájáról.
+1397|Tanácstag
+1398|A polgárok fejenként egy szavazattal választják a négy tanácstagot, hogy a tanács a többségnél többeket képviseljen. A kormányzóval együtt döntik el, mennyit kap a költségvetés egyes felhasználásai; utána a polgárok szavaznak.
+1399|A polgárok havonta választják a kormányzót és a négy tanácstagot. Együtt állapítják meg az összegeket a 3. lépésben; egyikük sem kaphat pénzt a fordulóból, és nem szavazhat róla.
+1400|Lemondás
+1401|Még nincs megválasztott tanács. A következő választás tölti be a helyeket.
+1402|Indulsz a tanácsba.
+1403|Lemondtál a tanácsból.
+1404|A tanácstagokat a polgárok választják. Lemondani csak maga a tag tud.
+1405|Másik ország
+1406|Egy másik ország főterén írsz. Ezt naponta háromszor teheted meg.
+1407|Légy kedves, és maradj a témánál. A durva szavakat, az ismételt bejegyzéseket és a linkáradatot automatikusan megállítjuk.
+1408|szerkesztve
+1409|Beállítások
+1410|Reakciók
+1411|Megosztás
+1412|Link másolva.
+1413|Itt vagy
+1414|Előző fotó
+1415|Következő fotó
+1416|Teljes képernyő
+1417|hónap
+1418|Kísérlet: az árak teszt USDC-ben vannak. Itt nem cserél gazdát valódi pénz; ha személyesen találkoztok, megállapodhattok helyi pénzben való fizetésben is.
+1419|cég:
+1420|részletek
+1421|Megosztás egy csoportodban
+1422|Csoport
+1423|Néhány szó (nem kötelező)
+1424|Megosztás a csoportban
+1425|Továbbiak ettől az eladótól
+1426|Link másolása
+1427|Ahol a munka zajlik, vagy ahol a tárgy megtekinthető. A vevők város szerint keresnek.
+1428|Írj, amennyit szükséges. Egy üres sor új bekezdést kezd; a - jellel kezdődő sor listaelem lesz.
+1429|Fotók (legfeljebb 12)
+1430|Néhány szót nem fogadtunk el. Egy nyugodtabb változat van a mezőben: nézd át, és küldd el újra.
+1431|Túl sok link egy bejegyzésben. Legfeljebb hármat hagyj.
+1432|Kérjük, ne írj mindent nagybetűvel.
+1433|Kérjük, ne ismételd sokszor ugyanazt a karaktert vagy szót.
+1434|Ezt a szöveget már közzétetted. Módosítsd, vagy írj valami újat.
+1435|Másik ország főterén naponta háromszor írhatsz.
+1436|Ezt a bejegyzést csak a szerzője módosíthatja.
+1437|Ezt a hozzászólást már megírtad itt.
+1438|Túl sok hozzászólás rövid idő alatt. Várj egy kicsit, és próbáld újra.
+1439|Ezt a hozzászólást csak a szerzője módosíthatja.
+1440|Ezt a szöveget már közzétetted ebben a csoportban.
+1441|Ezt az ajánlatot az elmúlt hét napban már megosztották ebben a csoportban.
+1442|Adj meg érvényes összeget
+1443|Az összegnek 0,01 és 1 000 000 között kell lennie
+1444|Adj meg érvényes e-mail-címet
+1445|Adj meg megjelenített nevet
+1446|Ez a rendelés nem vitatott.
+1447|A teszt USDC pénztár egyelőre zárva.
+1448|Ehhez a fiókhoz már igényeltek teszt USDC-t
+1449|Adminisztrátori fiók nem törölhető a weboldalról.
+1450|A hirdetés nem található
+1451|A saját hirdetésedet nem veheted meg
+1452|Ez a rendelés nem jelölhető kézbesítettnek
+1453|Ez a rendelés nem erősíthető meg
+1454|Ez a rendelés nem téríthető vissza
+1455|Csak a még nem kézbesített rendelés mondható le.
+1456|Írd le egy-két mondatban, mi ment félre.
+1457|Erre a rendelésre nem nyitható vita.
+1458|Válassz piacot
+1459|Adj meg címet
+1460|Add meg a várost vagy falut, ahol ezt kínálod.
+1461|A cím vagy a leírás néhány szavát nem fogadtuk el. Kérjük, írd át őket.
+1462|Ez az ajánlat már nem érhető el.
+1463|Add meg a jelölt személy polgárszámát.
+1464|Ismeretlen művelet.
+1465|Előbb válaszd ki az önéletrajzfájlt.
+1466|Ebben az önéletrajzban nem találtunk használhatót. Töltsd ki kézzel a mezőket, vagy próbálj valódi szöveget tartalmazó PDF-et.
+1467|Hibás jelszó. Semmi nem változott.
+1468|Írd le a módosítás okát. Semmi nem változott.
+1469|Ez nem úgy néz ki, mint egy Google-ellenőrző kód.
+1470|Házak és lakások
+1471|Autók és járművek
+1472|Lakások, házak, telkek és irodák eladásra vagy kiadásra, tulajdonosoktól és irodáktól.
+1473|Autók, motorok, kisbuszok és alkatrészek, tulajdonosoktól és kereskedőktől.
+1474|Szoftverek és alkalmazások
+1475|Szoftverlicencek
+1476|Lakások
+1477|Házak
+1478|Telkek
+1479|Irodák és üzlethelyiségek
+1480|Szobák
+1481|Nyaralók
+1482|Autók
+1483|Motorok
+1484|Kisbuszok és teherautók
+1485|Mezőgazdasági gépek
+1486|Alkatrészek és tartozékok
+1487|Hajók
+1488|Eladó vagy kiadó
+1489|Alapterület (m²)
+1490|Emelet
+1491|Építés éve
+1492|Fűtés
+1493|Márka
+1494|Modell
+1495|Kilométer
+1496|Üzemanyag
+1497|Váltó
+1498|Eladó
+1499|Kiadó, havonta
+1500|Benzin
+1501|Dízel
+1502|Hibrid
+1503|Elektromos
+1504|LPG
+1505|Kézi
+1506|Automata
+1507|Tetszik
+1508|Imádom
+1509|Vicces
+1510|Meglepő
+1511|Szomorú
+1512|Szép munka
+1513|Vitarendező központ
+1514|Hol tart az ügy
+1515|Munkatársak
+1516|Következő lépés:
+1517|Ha az eladó addig nem válaszol, a pénz automatikusan visszakerül a vevőhöz.
+1518|Ha addig senki nem fellebbez, a döntés hatályba lép.
+1519|Ha a döntéshozók addig nem végeznek, az Econarca munkatársai döntenek.
+1520|Ügy nyitása
+1521|Előbb írj az eladónak: a legtöbb probléma ott véget ér. Akkor nyiss ügyet, ha a beszélgetés nem segített. A pénz az ügy lezárásáig letétben marad.
+1522|Milyen probléma?
+1523|Miben állapodtatok meg
+1524|Az ajánlat, az ár, a dátum, mi tartozott hozzá.
+1525|Mit kértek vagy változtattak később
+1526|Mi ment félre
+1527|Bizonyíték: fotók az áruról vagy a munkáról, képernyőképek az üzenetekről (legfeljebb 8)
+1528|Az ügy megnyitása
+1529|Az ajánlat, ahogy volt
+1530|Probléma
+1531|Ügyirat
+1532|Az Econarca munkatársai
+1533|Bizonyíték
+1534|Még nincs semmi az ügyiratban.
+1535|Válaszod
+1536|Visszaadandó összeg (csak részleges visszatérítésnél)
+1537|Magyarázat
+1538|Bizonyíték (legfeljebb 8 fotó)
+1539|Válaszom elküldése
+1540|Az eladó ajánlata
+1541|A pénz egy részének visszaadása
+1542|A hiba kijavítása egy határidőig
+1543|Döntés kérése
+1544|Az eladó válasza után vagy három nap elteltével lehetséges.
+1545|Fellebbezés a döntés ellen
+1546|Csak új tényekkel. Az Econarca munkatársai az egész ügyet átnézik.
+1547|Fellebbezés
+1548|Bizonyíték hozzáadása
+1549|Hozzáadás az ügyirathoz
+1550|A bizonyítékok és a megállapodás alapján dönts. A vevő és az eladó neve rejtve van előtted.
+1551|Hogyan döntenek az ügyekben, és mely törvények védenek
+1552|Lezárt ügyek
+1553|A felek között rendezve
+1554|Minősített döntéshozók
+1555|Hogyan oldódik meg egy probléma
+1556|Először beszéljetek
+1557|Írj a másik félnek a rendelésből. A legtöbb probléma ott véget ér.
+1558|Nyiss ügyet bizonyítékkal
+1559|Írd le, miben állapodtatok meg, mit kértek később és mi ment félre; adj hozzá fotókat. A pénz letétben marad.
+1560|Az eladónak három napja van
+1561|Visszatérítés, részleges visszatérítés, javítás határidőig, vagy saját álláspont bizonyítékkal. Válasz hiányában automatikus visszatérítés.
+1562|Minősített döntéshozók döntenek
+1563|Ha továbbra sem értetek egyet, három, hosszú és tiszta múltú döntéshozó dönt: visszatérítés, kifizetés az eladónak vagy megosztás. Nem sorsolással.
+1564|Fellebbezés a munkatársakhoz
+1565|Két napon belül, új tényekkel. A nagy értékű rendelések mindig az Econarca munkatársaihoz kerülnek.
+1566|Ügyeid
+1567|Legyél döntéshozó
+1568|A döntéshozók hosszú és tiszta múltú polgárok. Ügyenként választjuk őket az adott piacon szerzett tapasztalat és a közelmúltbeli kevés ügyük alapján, soha nem sorsolással, és soha nem, ha kereskedtek valamelyik féllel.
+1569|Legalább 90 napja polgár
+1570|Legalább 10 teljesített rendelés
+1571|Nem vesztett ügyet az elmúlt évben
+1572|Felkerültél a döntéshozók listájára.
+1573|Lekerülés a listáról
+1574|Útmutató döntéshozóknak
+1575|Csak a megállapodás és az ügyiratban lévő bizonyítékok alapján dönts.
+1576|A kézbesítési bizonyíték hiánya az eladó ellen szól; a hiba bizonyítékának hiánya a vevő ellen.
+1577|Válaszd a megosztást, ha mindkét félnek részben igaza van.
+1578|Soha ne vedd fel a kapcsolatot a felekkel. Jelents minden összeférhetetlenséget, és ne szavazz.
+1579|Elolvastam az útmutatót, és követni fogom.
+1580|Csatlakozás a döntéshozókhoz
+1581|Még nem dönthetsz ügyekben: nézd meg, mi hiányzik.
+1582|Az Econarca összeköti a vevőket és az eladókat. Minden rendelés szerződése a vevő és az eladó között jön létre; az Econarca nem szerződő fél, és nem felel az áruért vagy a munkáért. Az Econarca letétben tartja a pénzt, és tisztességes, dokumentált eljárást folytat annak eldöntésére, ki kapja.
+1583|A lépések és határidőik
+1584|A vevő bizonyítékkal nyit ügyet. Az ajánlat, ahogy a rendelés kifizetésekor állt, az ügyiratban marad.
+1585|Az eladónak 3 napja van válaszolni. Válasz nélkül a vevő automatikusan visszakapja a pénzt.
+1586|Ha nincs megegyezés, három minősített döntéshozó 3 napon belül dönt: visszatérítés, kifizetés az eladónak vagy megosztás.
+1587|A döntés 2 nap után lép hatályba, hacsak valamelyik fél nem fellebbez új tényekkel; ekkor az Econarca munkatársai döntenek.
+1588|Az 500 USDC-s vagy nagyobb rendelésekről, valamint az elég minősített döntéshozó nélküli ügyekről az Econarca munkatársai döntenek.
+1589|Ki lehet döntéshozó
+1590|Legalább 90 napja polgár, legalább 10 teljesített rendeléssel és az elmúlt évben vesztes ügy nélkül, aki elolvasta az útmutatót. Soha nem az, aki valamelyik féllel kereskedett, vagy ugyanarról a hálózatról regisztrált. A döntéshozók a felek neve nélkül látják az ügyet.
+1591|Alkalmazandó jogszabályok
+1592|A fogyasztók jogairól szóló 2011/83/EU irányelv: ha távollévők között vásárolsz vállalkozástól, általában 14 napod van elállni.
+1593|Az áruk adásvételéről szóló (EU) 2019/771 irányelv: a vállalkozástól vett árunak meg kell felelnie a szerződésnek, legalább két év jogszabályi jótállással.
+1594|A digitális szolgáltatásokról szóló (EU) 2022/2065 rendelet: a piactereknek azonosítaniuk kell a kereskedőket (30. cikk), panaszkezelési rendszert (20. cikk) és a platformdöntésekhez minősített peren kívüli vitarendezést (21. cikk) kell biztosítaniuk.
+1595|Két magánszemély közötti adásvételre általában nem vonatkozik a fogyasztóvédelmi jog; a megállapodásuk és a bizonyítékok döntenek.
+1596|A nemzeti fogyasztóvédelmi jog is alkalmazandó: Romániában az ANPC fogyasztóvédelmi hatóság és a Polgári Törvénykönyv; minden országban a saját fogyasztóvédelmi szerve és bíróságai.
+1597|Az EU online vitarendezési platformja 2025. július 20-án megszűnt. Kereskedővel szembeni fogyasztói vitában továbbra is fordulhatsz országod jóváhagyott alternatív vitarendezési testületéhez, vagy más EU-országbeli eladó esetén az Európai Fogyasztói Központhoz.
+1598|Az Econarcán hozott döntés nem veszi el a jogodat, hogy bírósághoz vagy fogyasztóvédelmi hatósághoz fordulj.
+1599|A kísérlet alatt minden pénz teszt USDC. Ezeket a szabályokat ügyvéd vizsgálja át, mielőtt valódi pénzt engedélyeznénk.
+1600|Az ügyirat megnyitása
+1601|Írj az eladónak
+1602|Valami nem stimmel: nyiss ügyet
+1603|Mi az Econarca?
+1604|Az Econarca piactér és polgárok nemzete: {country} lakói szolgáltatást, helyszíni munkát, árut, ingatlant és autót kínálnak, és maguk irányítják kincstárukat, városházukat és vitarendező központjukat.
+1605|Hogyan találok munkát vagy ügyfeleket itt: {country}?
+1606|Legyél polgár, válaszd ki a szakmád és a városod, és tedd közzé, amit kínálsz. A vevők piac, szakma és város szerint keresnek; a cégoldalad és az önéletrajzod segít, hogy téged válasszanak.
+1607|Hogyan védett a pénzem?
+1608|A vevő letétbe fizet. A pénz akkor jut el az eladóhoz, ha a vevő megerősíti, ha lejár a kiutalási idő, vagy a vitarendező központ döntése után.
+1609|Mennyibe kerül?
+1610|A közzététel ingyenes. Csak a teljesített eladásokból vonunk le kis jutalékot, és az ország adója, amelyet a választott kormányzó szab meg, a kincstárba kerül. Minden díj nyilvános az átláthatósági oldalon.
+1611|Valódi pénz?
+1612|Még nem: a kísérlet teszt USDC-vel fut. A valódi USDC-t akkor kapcsoljuk be, amikor az Econarcának elég polgára lesz ahhoz, hogy értelme legyen. Ha személyesen találkoztok, a platformon kívül helyi pénzben is megállapodhattok.
+1613|Ki irányítja ezt az országot az Econarcán: {country}?
+1614|A polgárai: havonta választanak egy kormányzót és négy tanácstagot, és szavaznak arról, mire költik a kincstárat.
+1615|Kérdések az Econarcáról – {country}
+1616|Valódi USDC: még nem
+1617|Ma minden egyenleg az Econarcán teszt USDC: nincs értéke, és nem vehető ki. Mégis közzétehetsz, vásárolhatsz, eladhatsz és minden szolgáltatást használhatsz vele. Ha személyesen találkozol egy vevővel vagy eladóval, a platformon kívül helyi pénzben is megállapodhattok; az Econarca ezt a pénzt nem kezeli.
+1618|A valódi USDC-t akkor kapcsoljuk be, amikor az Econarcának elég polgára lesz ahhoz, hogy értelme legyen. Akkor a saját tárcáidba kaphatsz kifizetéseket. USDC-címeidet már most elmentheted itt, akár többet is, és bármikor törölheted őket. Az Econarca soha nem kéri a privát kulcsaidat vagy a helyreállító szavaidat.
+1619|USDC-cím hozzáadása
+1620|Hálózat
+1621|Cím
+1622|Név (nem kötelező)
+1623|Például: a telefonos tárcám
+1624|A cím mentése
+1625|Jogi adatok
+1626|A cégek és bejegyzett egyéni vállalkozók megjeleníthetik hivatalos adataikat. Ezeket azonnal ellenőrizzük a nyilvános nyilvántartásban: Romániában az ANAF, az uniós adószámoknál a VIES.
+1627|Megerősítette
+1628|ekkor:
+1629|Hivatalos név
+1630|Cégszám (CUI, cégjegyzékszám)
+1631|Közösségi adószám
+1632|Mentés és ellenőrzés
+1633|Ellenőrzött cég
+1634|Cégszám
+1635|ÁFA
+1636|nincs ellenőrizve
+1637|Megnyitotta az ügyet
+1638|Bizonyítékot csatolt
+1639|Visszaadta a pénzt
+1640|Részleges visszatérítést ajánlott
+1641|Javítást ajánlott
+1642|Válaszolt és nem értett egyet
+1643|Elfogadta az ajánlatot
+1644|Elutasította az ajánlatot
+1645|Döntést kért
+1646|Döntéshozók kiválasztva
+1647|Az Econarca munkatársaihoz küldve
+1648|A döntéshozók döntöttek
+1649|Fellebbezett
+1650|A munkatársak döntöttek
+1651|Automatikus döntés
+1652|Ügy lezárva
+1653|Ügy megnyitva
+1654|A vevő és az eladó egyeztet
+1655|A döntéshozók döntenek
+1656|Fellebbezési idő
+1657|Lezárva
+1658|Az összes pénz visszaadása
+1659|Nem értek egyet: ez az álláspontom
+1660|Az Econarca munkatársai döntenek
+1661|Ez az ügy már lezárult.
+1662|Az ügyirathoz csak a vevő és az eladó adhat hozzá.
+1663|Erre az ügyre csak az eladó válaszolhat.
+1664|Az ügy már a döntéshozóknál van.
+1665|Ajánlj fel egy részt az árból: többet a semminél és kevesebbet az egésznél.
+1666|Írd le, mit javítasz és mikorra.
+1667|Írd le az álláspontodat egy-két mondatban.
+1668|Az eladó ajánlatára csak a vevő válaszolhat.
+1669|Nincs válaszra váró ajánlat.
+1670|Előbb olvasd el az útmutatót, és jelöld be a négyzetet.
+1671|Döntést csak a vevő és az eladó kérhet.
+1672|Az eladónak három napja van válaszolni, mielőtt döntést lehetne kérni.
+1673|Válassz egyet a döntések közül.
+1674|Indokold egy-két mondatban.
+1675|Ez az ügy nem vár döntéshozókra.
+1676|Nem vagy ennek az ügynek a döntéshozója, vagy már szavaztál.
+1677|Fellebbezni csak a vevő és az eladó tud.
+1678|Nincs megfellebbezhető döntés.
+1679|A fellebbezéshez új tények kellenek: írd le őket néhány mondatban.
+1680|Ezzel a CUI-val nincs cég az ANAF nyilvántartásában.
+1681|Inaktív adózó az ANAF nyilvántartásában.
+1682|Ennek az országnak az áfa-nyilvántartása most nem válaszol. Próbáld újra később.
+1683|A nyilvántartás nem volt elérhető. Próbáld újra később.
+1684|Ehhez az országhoz még nincs ingyenes nyilvános nyilvántartás kapcsolva. A számok úgy jelennek meg, ahogy megadtad.
+1685|Előbb hozd létre a cégoldalad.
+1686|Add meg a cégszámot vagy a közösségi adószámot.
+1687|Válaszd ki a cím hálózatát.
+1688|Ez nem tűnik az adott hálózat címének. Másold ki újra a tárca alkalmazásodból.
+1689|Legfeljebb tíz cím. Előbb törölj egyet.
+1690|Ez a cím már a listádon van.
+1691|Ez a cím nincs a listádon.
+1692|Közzétéve a főtéren.
+1693|Megosztva a csoportban.
+1694|Nem érkezett meg
+1695|Nem olyan, mint a leírásban
+1696|A munka nincs befejezve
+1697|Gyenge minőség
+1698|Valami más
+1699|A pénz felezése
+1700|Amit az eladó kínált, ahogy az ügy megnyitásakor állt (a hirdetés később változhat).
+1701|Hét piac: online munka, munka a címeden, boltok, használt holmik, helyi étel, ingatlanok és autók.
+1702|Döntéshozó
+1703|A vevő és az eladó közötti vitákat először beszélgetéssel, majd három hosszú és tiszta múltú minősített döntéshozó rendezi. Soha nem sorsolással.
+1704|Ha valami nem stimmel, nyiss ügyet. Az eladó visszatérítheti a pénzt, vagy három minősített döntéshozó dönt.
+1705|Ügyenként három hosszú és tiszta múltú minősített döntéshozó. Nem sorsolással, nem az üzemeltető, nem a kormányzó.
+1706|A vitatott összeg az ügy eldöntéséig letétben marad. A döntéshozók még nem kapnak díjazást.
+1707|Minősített döntéshozók rendezik a vevők és eladók vitáit, a bizonyítékok alapján.
+1708|Elfelejtette a jelszavát?
+1709|Nézze meg az e-mailjeit.
+1710|Ha ehhez a címhez tartozik fiók, küldtünk egy hivatkozást az új jelszó megadásához. Egy óráig érvényes.
+1711|Ha néhány percen belül nem érkezik meg, nézze meg a spam mappát.
+1712|Adja meg a fiókja e-mail-címét. Küldünk egy hivatkozást az új jelszó megadásához.
+1713|Hivatkozás küldése
+1714|Válasszon új jelszót
+1715|Ez a hivatkozás lejárt, vagy már felhasználták. Kérjen újat.
+1716|Új hivatkozás küldése
+1717|A fiókba bejelentkezett többi eszközről kijelentkeztetjük.
+1718|Új jelszó mentése
+1719|Hitelesítő kód
+1720|6 számjegyű kód a hitelesítő alkalmazásból
+1721|Öt hibás kód 15 percre zárolja ezt a lépést. Elvesztette a telefonját? Írjon a support@econarca.com címre.
+1722|Kapcsolat és hibajelentés
+1723|Köszönjük. Üzenetét megkaptuk.
+1724|Szám
+1725|Minden jelentést elolvasunk. Ha további részletekre van szükségünk, válaszolunk az e-mail-címére; nézze meg a spam mappát is.
+1726|Talált valamit, ami nem működik vagy rosszul néz ki? Írja meg, mit tett, és mi történt. A képernyőképek sokat segítenek.
+1727|Miről van szó?
+1728|Valami nem működik (hiba)
+1729|Kérdés
+1730|Ötlet
+1731|Az Ön e-mail-címe
+1732|Az oldal, ahol történt (nem kötelező)
+1733|Mi történt?
+1734|Képernyőképek vagy fotók (legfeljebb 4)
+1735|Csak a csapatunk láthatja őket. Küldés előtt takarja el a jelszavakat és a személyes adatokat.
+1736|megerősítve
+1737|Erősítse meg az e-mail-címét: hivatkozást küldtünk erre a címre:
+1738|Ha nem érkezett meg, nézze meg a spam mappát.
+1739|Küldés újra
+1740|Hitelesítő kód (nem kötelező)
+1741|Be
+1742|A bejelentkezés a jelszó után egy 6 számjegyű kódot kér a hitelesítő alkalmazásból.
+1743|Hitelesítő kikapcsolása
+1744|Aktuális 6 számjegyű kód
+1745|Kikapcsolás
+1746|A második lépés akkor is védi a fiókját, ha valaki megtudja a jelszavát. Adja hozzá ezt a kulcsot egy hitelesítő alkalmazáshoz (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), majd erősítse meg egy kóddal.
+1747|Kulcs
+1748|Megnyitás hitelesítő alkalmazásban ezen a telefonon
+1749|Az alkalmazásban látható 6 számjegyű kód
+1750|Tartson egy másolatot a kulcsról biztos helyen. Ha elveszíti a telefonját, írjon a support@econarca.com címre, és miután megbizonyosodtunk arról, hogy Ön az, visszaállítjuk.
+1751|Bekapcsolás
+1752|Hiba jelentése
+1753|Ebben az órában már három e-mailt küldtünk. Várjon egy kicsit, és nézze meg a spam mappát.
+1754|Először erősítse meg az e-mail-címét. Küldtünk egy hivatkozást; ha nem érkezett meg, nézze meg a spam mappát, vagy küldje el újra a profiljából.
+1755|Túl sok próbálkozás. Várjon egy órát, és próbálja újra.
+1756|A hitelesítő már be van kapcsolva.
+1757|A hitelesítő már ki van kapcsolva.
+1758|Írja le néhány szóban, mi történt.
+1759|Ma már sok jelentést küldött. Köszönjük; elolvassuk őket, mielőtt továbbiak érkeznek.
+1760|Jelentkezzen be újra: a kódlépés 10 perc után lejárt.
+1761|Az e-mail-címe meg van erősítve. Köszönjük.
+1762|Újra elküldtük az e-mailt. Ha néhány percen belül nem érkezik meg, nézze meg a spam mappát.
+1763|Az új jelszava mentve. Jelentkezzen be vele.
+1764|A hitelesítő be van kapcsolva. A bejelentkezés mostantól kódot kér.
+1765|A hitelesítő ki van kapcsolva.
+1766|Írjon az Econarca csapatának, vagy jelentsen hibát képernyőképekkel.
+1767|Küldtünk egy e-mailt a címe megerősítéséhez. Ha néhány percen belül nem érkezik meg, nézze meg a spam mappát.
+1768|Erősítse meg az e-mail-címét az Econarca számára
+1769|Econarca jelszó visszaállítása
+1770|Írjon nekünk, vagy jelentsen hibát képernyőképekkel, hogy kijavíthassuk.
+1771|Kedves {name}!
+1772|Erősítse meg az e-mail-címét az Econarca számára a következő hivatkozás megnyitásával:
+1773|A hivatkozás 48 óráig érvényes. Ha nem Ön hozott létre fiókot, hagyja figyelmen kívül ezt az e-mailt.
+1774|Valaki kérte az Econarca-fiókja jelszavának visszaállítását. Új jelszó választásához nyissa meg ezt a hivatkozást:
+1775|A hivatkozás egy óráig érvényes, és csak egyszer használható. Ha nem Ön volt, hagyja figyelmen kívül ezt az e-mailt; a jelszava nem változik.
+1776|{country} az Econarcán: polgárai szolgáltatásai, helyszíni munkák, boltok, használt holmik és helyi ételek.
+1777|{country} az Econarcán: egy város, amelyet munkával építesz.
+1778|Econarca, {country}: amit a polgárok és a vállalkozások közzétesznek.
+1779|{country} az Econarcán: kínált szolgáltatások, munkák és áruk.
+1780|{city}, {country}: polgárok, vállalkozások és hirdetések az Econarcán.
+1781|Közpénz, {country} az Econarcán: honnan jön, hogyan döntenek a polgárok a költéséről és hová ment.
+1782|Hogyan rendezi az Econarca a vevők és eladók vitáit, és mely törvények védik mindkét felet.
+1784|online piactér, szolgáltatások, szabadúszó munka, helyi állások, vétel és eladás, használt, helyi étel, boltok, gazdasági játék, polgárok, választások
+1785|Szolgáltatások, munka és áruk: {country}
+1786|A cégoldalad készen áll. Add hozzá, amit kínálsz: minden hirdetés itt jelenik meg, és megtalálható a Google-ben.
+1787|A cégoldalad mostantól cég. Hívd meg azokat, akikkel együtt dolgozol.
+1788|A cég megszűnt. A cégoldalad megmarad.
+1789|Jelenjen meg a piacon is, ne csak a cégoldalamon
+1790|Mindkét esetben megjelenik a cégoldaladon, és megtalálható a Google-ben.
+1791|Közzé van téve a cégoldaladon
+1792|Csapat
+1793|Még nincs semmi kínálatban. Add hozzá az első termékedet vagy szolgáltatásodat: itt jelenik meg, és megtalálható a Google-ben.
+1794|Másokkal dolgozol együtt ezen a néven? Tedd céggé ezt az oldalt, és hívd meg őket. Mindenki továbbra is a saját hirdetéseiért kap fizetést.
+1795|Tedd céggé
+1796|A cég a cégoldalad csapattal. Az eladáshoz nincs rá szükséged: a cégoldalad elég. Tedd céggé, ha másokkal dolgozol együtt egy név alatt.
+1797|A cégoldala vele együtt jön létre.
+1798|Az oldalad arról, amit eladsz vagy kínálsz, megtalálható a Google-ben. Adj hozzá csapatot, hogy céggé tehesd.
+1799|csak a cégoldaladon
+1800|Letiltás
+1801|Letiltás feloldása
+1802|Letiltott polgárok
+1803|Üzenet törölve
+1804|Letiltottad ezt a polgárt. Nem tud írni neked.
+1805|Senki sincs letiltva.
+1806|Letiltva. Már nem tud írni neked.
+1807|Letiltás feloldva.
+1808|Az üzenetet csak a küldője módosíthatja.
+1809|Ezt az üzenetet törölték.
+1810|{name} lett a kormányzó.
+1811|A választás szavazatok nélkül zárult. A tisztség változatlan marad.
+1812|Egyetlen tanácsjelölt sem kapott szavazatot. A tanács változatlan marad.
+1813|A tanácsba választva: {names}.
+1814|{name} indul a kormányzói tisztségért.
+1815|{name} indul a tanácsba.
+1816|{name} elfogadott egy felkérést, és indul a kormányzói tisztségért.
+1817|A más országokból vásárolt árukra kivetett vám {duty}%. Csak új rendelésekre.
+1818|Az adók: szolgáltatásokra {services}%, árukra {goods}%. Csak új rendelésekre.
+1819|Az üzemeltető által megállapított adók: szolgáltatásokra {services}%, árukra {goods}%. Csak új rendelésekre.
+1820|{name} lett {city} polgármestere.
+1821|{name} indul {city} polgármesteri tisztségéért.
+1822|A(z) {case} ügy lezárult: a pénz visszakerült a vevőhöz.
+1823|A(z) {case} ügy lezárult: az eladó megkapta a pénzt.
+1824|A(z) {case} ügy lezárult: a pénzt megosztották a vevő és az eladó között.
+1825|{name} lett a kormányzó (bemutató kormány).
+1826|{name} kilépett a tanácsból.
+1827|Új javaslat a(z) {round}. költségvetési körben: „{title}”, {amount} USDC {name} részére.
+1828|{round}. költségvetési kör: a(z) {amount} USDC elosztását a támogatás alapján automatikusan határozták meg. A polgárok {days} napig szavaznak.
+1829|{round}. költségvetési kör: a(z) {amount} USDC elosztását a kormányzó és a tanács határozta meg. A polgárok {days} napig szavaznak.
+1830|A(z) {round}. költségvetési kör döntés nélkül zárult: egyik javaslat sem kapott támogatást. Új kör nyílt.
+1831|{round}. költségvetési kör: {count} javaslat jut tovább. A kormányzó és a tanács {amount} USDC keretén belül határozza meg az összegeket.
+1832|A(z) {round}. költségvetési kör lejárt: kevesebb mint {min} polgár szavazott. A pénz a kincstárban marad.
+1833|A(z) {round}. költségvetési kört elutasították: {pct}% igen. A pénz a kincstárban marad.
+1834|A(z) {round}. költségvetési kör {pct}% igennel elfogadva: {amount} USDC kifizetve a kincstárból.
+1835|A teljes gazdaság
+1836|Árak időben
+1837|Árindex: minden piac átlagára az első kereskedési hetéhez képest (= 100), az utolsó 12 hét.
+1838|Még nincs elég kereskedés az árak időbeli ábrázolásához.
+1839|Ez az oldal nem létezik
+1840|Lehet, hogy elírták a címet, vagy a tulajdonos törölte az oldalt.
+1841|Hiba történt nálunk
+1842|Semmi nem veszett el, és pénz sem mozdult. Menj vissza, és próbáld újra; ha fotót küldtél, próbálj kisebbet.
+1843|A fájl túl nagy
+1844|A fotók legfeljebb 20 MB-osak lehetnek. Válassz kisebbet, és próbáld újra.
+1845|Az űrlap lejárt
+1846|Menj vissza, töltsd újra az oldalt, és küldd el ismét. Semmi nem változott.
+1847|Ez nem lehetséges
+1848|Menj vissza, és próbáld újra.
+1849|Vissza
+1850|Ha újra előfordul, írj a(z) {email} címre, és mondd el, mit csináltál. Kód: {code}.
+1851|Bíráló lecserélve
+1852|A nyereséget országonként számoljuk: amit az országodban keresnek, csak annak polgárai között osztjuk el, és neked csak a saját országodban meghívott polgárok számítanak.
+1853|tanácstagnak jelölt téged.
+1854|Polgári szám vagy teljes név
+1855|Ennek az országnak egyetlen polgára sem viseli ezt a nevet vagy számot.
+1985|Túl sok kérés
+1986|Várj egy percet, és próbáld újra.
+1856|Fehér könyv
+1857|Kérdések és válaszok
+1858|Hogyan használd az Econarcát
+1859|A platform jutaléka piaconként
+1860|Utoljára frissítve
+1861|Kérdések, amelyeket az emberek az Econarcáról feltesznek: biztonság, díjak, havi bónusz, választások, viták, titkosítás és valódi USDC.
+1862|Lépésről lépésre: legyél polgár, adj el, vásárolj biztonságosan, nyiss vállalkozási oldalt, rendezz egy problémát, szavazz, használd a kincstárat, hívj meg másokat és védd a fiókodat.
+1863|Mi az Econarca, milyen problémákat old meg, hogyan működik a gazdasága, a nyereségmegosztás és a kormányzás, a biztonsága és a valódi USDC terve.
+1864|Mi az Econarca
+1865|Az Econarca piactér és polgári nemzet a világ minden országában.
+1866|Az emberek szolgáltatásokat, helyszíni munkát, bolti árut, használt tárgyakat, helyi élelmiszert, lakásokat és járműveket kínálnak, a vevők pedig letéti számlán keresztül fizetnek.
+1867|Az Econarca minden országát a saját polgárai irányítják: minden hónapban kormányzót és tanácsot választanak, szavaznak a kincstár felhasználásáról, és képzett bírálók útján rendezik a vitákat.
+1868|A Qubitpage építette és üzemelteti. A próbaidőszakban minden egyenleg teszt-USDC: még semmi sem kerül és nem hoz valódi pénzt.
+1869|A problémák, amelyekkel az emberek ma szembesülnek
+1870|Nehéz becsületes munkát és becsületes vevőket találni. A helyi mesteremberek, gazdák és kisboltok nagy platformoktól függenek, amelyek magas díjakat szednek, elrejtik a szabályokat, és magyarázat nélkül megszüntethetnek egy fiókot.
+1871|Az egymást nem ismerő vevőknek és eladóknak nincs biztonságos fizetési módjuk: az egyik fél mindig vállalja a kockázatot, hogy elsőként küldi a pénzt vagy az árut.
+1872|A határokon átnyúló fizetés lassú és drága, és sok embernek nincs külföldön is működő bankszámlája vagy kártyája.
+1873|A hamis értékelések, hamis fiókok és tisztázatlan viták miatt az online kereskedelem bizonytalannak tűnik.
+1874|A polgárok ritkán látják, hogyan szedik be és költik el a közpénzt, és kevés beleszólásuk van.
+1875|Mit old meg az Econarca
+1876|Letét minden rendelésnél: a vevő pénze semleges számlán vár, és csak akkor jut el az eladóhoz, ha a vevő megerősíti, ha lejár a feloldási idő, vagy egy vitában hozott döntés után.
+1877|Alacsony, nyilvános díjak: kis jutalékot csak a teljesült eladásokból vonunk le, és minden piac díja megjelenik, mielőtt vásárolsz vagy eladsz.
+1878|Egy pénznem mindenkinek: árak és fizetések USDC-ben, digitális dollárban, így egy romániai építő és egy brazíliai ügyfél pénzváltó nélkül kereskedhet.
+1879|Igazságos viták: először a két fél beszél; aztán hosszú és tiszta múltú bírálók döntenek; a nagy értékű ügyek és a fellebbezések a személyzethez kerülnek. Soha nem sorsolással.
+1880|Átlátható közpénz: minden ország kis forgalmi adója a saját kincstárába kerül, és a polgárok nyilvános költségvetési fordulókban döntenek a felhasználásáról, amelyeket bárki követhet a főkönyvben.
+1881|Részesedés a nyereségből azoknak, akik építik: a platform nyereségének 49%-át minden hónapban megosztjuk a valódi kereskedelmet hozó polgárokkal, országonként.
+1882|Hogyan működik a gazdaság
+1883|Minden fizetést kétszer rögzítünk kettős könyvvitelben, így az összes számla összege mindig egyezik. Bárki ellenőrizheti az Átláthatóság oldalon.
+1884|Amikor egy rendelés teljesül, az eladó megkapja az árat a platform jutaléka és az ország adója nélkül.
+1885|A platform jutaléka fizeti a szervereket, a fejlesztést és a támogatást. Ami a költségek után marad, az a nyereség.
+1886|A könyvelés országonként történik. Minden ország nyereségének 49%-át csak az adott ország polgárai között osztjuk szét; az üzemeltető 51%-ot tart meg.
+1887|A részesedésed a saját országodban általad behozott polgárok jutalékaitól (az első 24 hónapjukban), valamint a saját eladásaid jutalékainak 70%-ától függ, megszorozva a hűséggel, amely 24 hónap alatt 1,0-ról 2,0-ra nő.
+1888|Senki sem kap többet egy ország alapjának 5%-ánál, ha sok a hozzájáruló; amit a plafont elérő polgár nem kaphat meg, az a többiekhez kerül. A puszta regisztráció semmit sem hoz.
+1889|Hogyan kormányozza magát egy ország
+1890|A polgárok minden hónapban kormányzót és négytagú tanácsot választanak. Bárki indulhat, és bárki javasolhat egy másik polgárt, aki csak az elfogadás után kerül a listára.
+1891|A szavazatok személyenként egyet érnek: az ugyanarról a hálózatról regisztrált fiókok együtt egyszer számítanak.
+1892|A kormányzó rögzített határokon belül állítja be az ország adóit: szolgáltatások 1–5%, áruk 0,5–2%, behozatali vám 0–5%. A változások csak az új rendelésekre vonatkoznak, és a közlönyben jelennek meg.
+1893|A kincstárat költségvetési fordulókban költik el: a polgárok felhasználásokat javasolnak, az öt legtámogatottabb továbbjut, a kormányzó és a tanács meghatározza az összegeket, és minden polgár szavaz a teljes elosztásról.
+1894|A kincstári szavazatokat a megbecsültség súlyozza 1,0 és 3,0 között, így a hamis fiókok értéktelenek, és senki sem szavazhat a saját javára.
+1895|Biztonság és technológia
+1896|Az Econarca saját dedikált szervereken fut, Pythonnal (FastAPI) és PostgreSQL adatbázissal a Caddy webszerver mögött.
+1897|Minden kapcsolat TLS 1.3-at használ hibrid poszt-kvantum kulcscserével (X25519 és ML-KEM-768), így a rögzített forgalom a jövőbeli kvantumszámítógépekkel szemben is védett marad.
+1898|A szerverek csak Ed25519 kulcsokkal érhetők el SSH-n keresztül, amely elsőként poszt-kvantum kulcscserét kínál; jelszóval nem lehet bejelentkezni rájuk.
+1899|A jelszavakat scrypttel, magas költséggel tároljuk, soha nem olvasható formában. A bejelentkezés ismételt hibás próbálkozások után zárolódik, és bekapcsolható egy második lépés hitelesítő alkalmazással; az adminisztrátorok használják.
+1900|Minden űrlap védett a hamisítás ellen, a feltöltött fényképeket újrakódoljuk, és szigorú biztonsági fejlécek megakadályozzák, hogy az oldalt keretbe ágyazzák vagy idegen szkripteket töltsön be.
+1901|A nyilvános díjtételek, a főkönyv ellenőrzése és a statisztikák mindenki számára nyitottak.
+1902|Valódi USDC: a terv
+1903|A valódi USDC-t akkor kapcsoljuk be, amikor az Econarcának elég polgára lesz ahhoz, hogy értelme legyen. Addig minden tesztpénz.
+1904|Ezután minden polgárnak lesz személyes tárcája az Econarcán. Úgy töltöd fel, hogy USDC-t küldesz a saját tárcádból vagy egy tőzsdéről, valamelyik támogatott hálózaton.
+1905|Az Econarcán úgy költöd, mint ma: az ár letétbe kerül, és a rendelés teljesülésekor eljut az eladóhoz.
+1906|Bármikor kivehetsz a tárcádban elmentett USDC-címekre. Onnan megtarthatod, bárkinek elküldheted, vagy helyi pénzre válthatod egy tőzsdén vagy USDC-t elfogadó kártyával, ahol ez megengedett.
+1907|A nagy letéteket a blokkláncon kettő a háromból számlákon tartjuk, a személyazonosság-ellenőrzés minden ország törvényét követi, és az Econarca soha nem kéri el a privát kulcsaidat vagy a helyreállító szavaidat.
+1908|Biztonságos az Econarca?
+1909|A fizetések letétben várnak, amíg a rendelés kész, minden egyenleget kettős könyvvitel ellenőriz, a kapcsolatok poszt-kvantum titkosítást használnak, a vitákról pedig képzett bírálók vagy a személyzet dönt. A próbaidőszakban csak teszt-USDC-t használunk, így valódi pénz nincs veszélyben.
+1910|Ingyenes az Econarca?
+1911|A csatlakozás, a közzététel és a böngészés ingyenes. Kis jutalékot csak a teljesült eladásokból vonunk le; minden piac díja nyilvános.
+1912|Mi az USDC?
+1913|Az USDC digitális dollár: egy USDC értéke egy amerikai dollár. Az Econarca azért használja, hogy a különböző országokban élők egy pénznemben kereskedhessenek. A próbaidőszakban minden USDC tesztpénz.
+1914|Hogyan keresek pénzt az Econarcán?
+1915|Adj el szolgáltatásokat, munkát, árut vagy olyan tárgyakat, amelyekre már nincs szükséged; dolgozz egy cégnek az Econarcán; nyerj kincstári támogatást; és kapd meg a havi hozzájárulási bónuszt, amikor valódi kereskedelmet hozol az országodba.
+1916|Hogyan működik a havi bónusz?
+1917|Minden hónapban a platform országodban elért nyereségének 49%-át hozzájárulás szerint osztjuk szét a polgárok között: a saját eladásaid jutalékai 70%-kal számítanak, az országodban általad behozott polgárok jutalékai pedig teljes mértékben az első 24 hónapjukban. A hűség két év alatt akár duplájára növeli a részesedésedet.
+1918|Miért országonként osztjuk a nyereséget?
+1919|Hogy ami egy országban keletkezik, azoknál maradjon, akik létrehozták. Egy sok tagot számláló ország nem veheti el egy kisebb ország részét.
+1920|Milyen díjakat fizetek?
+1921|A vevő a feltüntetett árat fizeti. Az eladó ezt kapja meg a piac platformjutaléka és az ország adója nélkül. Mindkét összeg minden hirdetésen látható vásárlás előtt.
+1922|Hogyan védett a pénzem vásárláskor?
+1923|A fizetésed letétben vár. Az eladó akkor kapja meg, amikor megerősíted az átvételt, amikor panasz nélkül lejár a feloldási idő, vagy egy vitában hozott döntés után.
+1924|Mi történik, ha valami rosszul megy egy rendeléssel?
+1925|Nyiss ügyet a rendelésedből. Az eladónak három napja van válaszolni; ha nem értetek egyet, három képzett bíráló dönt; új tényekkel fellebbezhetsz a személyzethez.
+1926|Ki irányítja az országomat az Econarcán?
+1927|A polgárai. Minden hónapban kormányzót és négytagú tanácsot választanak, akik rögzített határokon belül állítják be az adókat, és meghatározzák a kincstári összegeket, amelyekről aztán minden polgár szavaz.
+1928|Javasolhatok valaki mást kormányzónak vagy a tanácsba?
+1929|Igen. A Közgyűlésben javasolj egy másik polgárt az útlevélszáma vagy a teljes neve alapján. Csak az elfogadás után kerül a listára.
+1930|Nyerhetnek hamis fiókok választásokat vagy szavazásokat?
+1931|Nem. A szavazatok személyenként egyet érnek, az ugyanarról a hálózatról érkező fiókok együtt egyszer számítanak, a kincstári szavazáshoz pedig legalább 14 napos, valódi megbecsültségű fiók kell.
+1932|Hogyan jelentkezhetek be biztonságosabban?
+1933|Kapcsold be a második lépést a fiókodban: a jelszó után egy hitelesítő alkalmazás kódját írod be.
+1934|Használ az Econarca poszt-kvantum titkosítást?
+1935|Igen. A webhely hibrid X25519 és ML-KEM-768 kulcscserét egyeztet, a szerverek SSH-ja pedig elsőként poszt-kvantum kulcscserét kínál.
+1936|Milyen technológia működteti az Econarcát?
+1937|Python és FastAPI, PostgreSQL adatbázis kettős könyvvitellel, valamint a Caddy webszerver Ubuntu Linux szervereken.
+1938|Használhatom az Econarcát a saját nyelvemen?
+1939|Igen. Az Econarca 77 nyelven érhető el, és az országod nyelvén nyílik meg; minden oldal alján megváltoztathatod.
+1940|Kereskedhetek más országokban élőkkel?
+1941|Igen. Szolgáltatást bárhonnan lehet vásárolni. Egy másik országból érkező árura a vevő országa által megállapított behozatali vám vonatkozhat, ami fizetés előtt megjelenik.
+1942|Hogyan fog működni a valódi USDC?
+1944|Hogyan költhetem a valódi USDC-t az Econarcán kívül?
+1945|Vedd ki a saját tárcádba, majd küldd el bárkinek, tartsd meg, vagy váltsd helyi pénzre egy tőzsdén vagy USDC-t elfogadó kártyával, ahol a törvény megengedi.
+1946|Kéri valaha az Econarca a privát kulcsaimat?
+1947|Soha. Az Econarca soha nem kéri el a privát kulcsaidat vagy a helyreállító szavaidat.
+1948|Ki áll az Econarca mögött?
+1949|Az Econarcát a Qubitpage építette és üzemelteti. Kapcsolat: support@econarca.com.
+70|Legyél polgár
+1950|Nyomd meg a Legyél polgár gombot.
+1951|Add meg a neved, az e-mail-címed és egy jelszót, majd válaszd ki az országodat és a városodat, községedet vagy falvadat.
+1952|Igényeld az ingyenes teszt-USDC-t a Tárcában.
+1953|Adj el egy szolgáltatást vagy terméket
+1954|Nyisd meg az Eladás menüt.
+1955|Válaszd ki a piacot, írj világos címet és leírást, adj hozzá fényképeket, és állítsd be az árat.
+1956|Tedd közzé. A hirdetésed megjelenik az országod piacán és a vállalkozási oldaladon.
+1957|Vásárolj biztonságosan
+1958|Keresd meg, amire szükséged van, a Piacon vagy a Vállalkozások jegyzékében.
+1959|Olvasd el a hirdetésen látható díjakat, és nyomd meg a Vásárlás gombot.
+1960|A pénzed letétben vár. Erősítsd meg, amikor megkaptad, amiért fizettél.
+1961|Nyiss vállalkozási oldalt
+1962|Nyisd meg a Vállalkozási oldalam menüt, és add hozzá a szakmádat, a városodat, a szolgáltatásaidat és fényképeket.
+1963|Add meg a cégjegyzékszámodat, hogy ellenőrizzük és igazolt cégként jelenjen meg.
+1964|Hívd meg a csapatodat, hogy céggé váljon.
+1965|Rendezz egy problémát
+1966|Nyisd meg a rendelést, és válaszd az Ügy nyitása lehetőséget.
+1967|Írd le, miben állapodtatok meg és mi ment rosszul, és adj hozzá fényképeket.
+1968|Várd meg az eladó válaszát; ha nem értesz egyet, kérj döntést.
+1969|Szavazz és indulj
+1970|Nyisd meg az országod Közgyűlését.
+1971|Szavazz egy kormányzóra és egy tanácstagra; a szavazatodat a választás lezárásáig megváltoztathatod.
+1972|Indulj jelöltként, vagy javasolj egy másik polgárt útlevélszám vagy név alapján.
+1973|Vegyél részt a kincstárban
+1974|Nyisd meg a Kincstárat.
+1975|Javasolj egy felhasználást: támogatást egy vállalkozásnak, közmunkákat, képzést vagy díjakat, a kedvezményezettel és az összeggel.
+1976|Támogasd a neked tetsző javaslatokat, és szavazz a végső elosztásról.
+1977|Hívj meg embereket és szerezd meg a bónuszt
+1978|Nyisd meg a Meghívás menüt, és másold ki a linkedet.
+1979|Oszd meg az országodban élő emberekkel, akik valódi dolgokat árulnak.
+1980|Minden hónapban megkapod a részedet az országod 49%-os alapjából, ami a Tárcádban jelenik meg.
+1981|Védd a fiókodat
+1982|Nyisd meg a fiókbeállításaidat.
+1983|Kapcsold be a második lépést, és olvasd be a kódot egy hitelesítő alkalmazással.
+1984|Ettől kezdve a bejelentkezés a jelszó után a hatjegyű kódot kéri.
+1943|A valódi USDC-t akkor kapcsoljuk be, amikor az Econarcának elég polgára lesz ahhoz, hogy értelme legyen. Ekkor a saját USDC-tárcádból vagy egy tőzsdéről töltöd fel az Econarca-tárcádat, letéten keresztül fizetsz, mint ma, és amikor csak akarod, kiveszed az elmentett címeidre.
+1987|A sablon saját mezőket ad a hirdetési űrlaphoz, például a telefonok műszaki adatait vagy az autók adatait. A CSV-jében minden mezőnek van egy oszlopa, így sok terméket kitölthetsz egy táblázatban, és importálhatod őket.
+1988|Fiók
+1989|Valódi USDC befizetése
+1990|Összes befizetés
+1991|AliExpress és Alibaba: terméklista exportja az eladói központból.
+1992|Az összes valódi USDC-tranzakció az Econarcán
+1993|Az új termékek a fő hírfolyamban is jelenjenek meg (a napi kereten belül)
+1994|Amazon: Készlet, Készletjelentések, Összes ajánlat jelentés vagy készletfájl.
+1995|Összeg
+1996|Bármilyen állapot
+1997|Bármilyen táblázat cím- és ároszloppal.
+1998|Alkalmaz
+1999|Vissza
+2000|Blokklánc
+2001|CarphaCom-boltok: Termékek, Exportálás CSV-be, majd töltsd fel ide.
+2002|Módosítás százalékkal, például 10 vagy -15
+2003|Fő kategória módosítása
+2004|Ár módosítása %-kal
+2005|Ellenőrizd az oszlopokat
+2006|Választás
+2007|Válaszd ki, hányat szeretnél hozzáadni. Ugyanazon az oldalon töltöd ki az űrlapokat egymás után: fotók, cím, leírás, ár és hol jelenjen meg. Mentés után a következő ugyanazzal a piaccal, kategóriával és településsel nyílik meg.
+2008|Később választok
+2009|Válaszd ki, mit teszel
+2010|Kód
+2011|Szín / méret
+2012|Színek (vesszővel elválasztva)
+2013|Állapot
+2014|Több létrehozása
+2015|Több hirdetés létrehozása
+2016|Törlöd ezt a sablont?
+2017|Véglegesen törlöd a(z) {n} hirdetést?
+2018|Részletek
+2019|CSV letöltése
+2020|Minta CSV letöltése
+2021|Korábbi importálások
+2022|Econarca-cím
+2023|Az Econarca összepárosította az oszlopaidat a saját mezőivel. Javítsd a hibásakat; csak a cím és az ár kötelező.
+2024|Szerkesztés egyenként
+2025|Sablon szerkesztése
+2026|Minden valódi USDC-átutalás az Econarca és a blokklánc között, a nyilvános böngészőben ellenőrizhető linkkel.
+2027|Példa a sablonhoz
+2028|Exportálás CSV-be
+2029|Mezők, soronként egy
+2030|Fájl
+2031|Fájl (CSV, TSV, Excel .xlsx, JSON vagy XML, legfeljebb 5000 termék)
+2032|Befejezés
+2033|Feladó
+2034|A Google Merchant termékfeedek (XML) is működnek.
+2035|Már táblázatban vannak?
+2036|Legmagasabb ár
+2037|Hány hirdetés
+2038|Alapértelmezetten ezt használom
+2039|Importálás fájlból
+2040|Hirdetések importálása
+2041|Hirdetések importálása fájlból
+2042|{n} termék importálása
+2043|Ugyanannak a fájlnak az újbóli importálása frissíti az azonos kódú termékek árát, készletét és szövegét, másolatok helyett.
+2044|Hirdetéssablonok
+2045|Továbbiak betöltése
+2046|Ezeknek a termékeknek a fő kategóriája (kereséshez és a fő hírfolyamhoz)
+2047|Fő hírfolyam ma: {max}-ből {n} felhasználva. A keret feletti hirdetések a boltodban és a keresésben maradnak.
+2048|USDC-címeim
+2049|Blokklánc-átutalásaim
+2050|Boltom kategóriái
+2051|Név
+2052|Új
+2053|Új kategória
+2054|Új ár USDC-ben
+2055|Új sablon
+2056|Még nincs átutalás.
+2057|Nincs találat. Próbálj más szavakat vagy más kategóriát.
+2058|Legrégebbi
+2059|Csak USDC ezen a hálózaton. Más érmék vagy hálózatok elvesznek. A blokklánc-átutalások nem vonhatók vissza.
+2060|Csak a boltomban
+2061|Csak az enyéim
+2062|Aktív
+2063|Oldalak
+2064|Befizetve
+2065|Telefonok
+2066|Képek
+2067|A fájl képei a háttérben töltődnek le; néhány percen belül megjelennek a hirdetéseken.
+2068|PrestaShop és OpenCart: katalógus exportja CSV-be.
+2069|Előnézet
+2070|Előző
+2071|A fájlban az árak {c} pénznemben vannak. Hány USDC 1 {c}?
+2072|Termékadatok: kód, készlet, állapot, színek, méretek
+2073|A termékek mindig megjelennek a boltodban és a keresésben. A fájl kategóriái a boltod kategóriái lesznek.
+2074|Bolti kategóriába tétel
+2075|Gyors szerkesztés
+2076|Fájl beolvasása
+2077|Valódi USDC
+2078|A valódi USDC még nincs bekapcsolva. Egyelőre minden teszt-USDC az Econarcán; ez az oldal akkor telik meg, amikor a valódi USDC elindul.
+2079|A vitarendezési központ szabályai
+2080|Sor
+2081|Sorok
+2082|Kihagyott sorok
+2083|Kihagyandó sorok
+2084|Mentés és befejezés
+2085|Mentés és következő
+2086|Előbb ments el lent egy saját USDC-címet.
+2087|Sablon mentése
+2088|Keresés név vagy kód szerint
+2089|Hirdetéseim megtekintése
+2090|Kijelölés
+2091|Az oldal összes elemének kijelölése
+2092|Eladás valódi USDC-ért
+2093|Küldj USDC-t a(z) {net} hálózaton erre a címre, a lent mentett címek egyikéről. Néhány megerősítés után jóváírjuk az egyenlegeden.
+2094|Ár beállítása
+2095|Készlet beállítása
+2096|Bolti kategória
+2097|Bolti kategória neve (üres = nincs)
+2098|Shopify: Products, Export.
+2099|Megjelenítés a fő hírfolyamban
+2100|Méretek (vesszővel elválasztva)
+2101|Kihagyva
+2102|Elfogyott
+2103|Kezdet
+2104|Készlet
+2105|Készlet (üres = nem számoljuk)
+2106|Itt megállok
+2107|Segítség
+2108|Sablon (nem kötelező)
+2109|Sablonok és kategóriák
+2110|Sablonok és bolti kategóriák
+2111|Teszt-USDC
+2112|Az Econarca-cím egyenlegének a böngészőben mindig fedeznie kell az összes polgár valódi USDC-jét; az Átláthatóság oldalon lévő főkönyvi ellenőrzés a könyvek belsejét mutatja.
+2113|A pecsét minden alkalommal újrarajzolódik, amikor egy polgár csatlakozik.
+2114|Ezt az importálást megszakították.
+2115|Előbb jelölj ki legalább egy hirdetést.
+2116|A címemre
+2117|Átutalások
+2118|Előbb kapcsold be a második lépést (hitelesítő kód) a fiókodban.
+2119|USDC-böngésző
+2120|Előnézet frissítése
+2121|Frissítve
+2122|Töltsd fel a másik boltod termékfájlját vagy egy általad kitöltött táblázatot. Az Econarca magától felismeri az oszlopokat; te ellenőrzöd őket, és előnézetet látsz, mielőtt bármi megjelenne.
+2123|Mind a(z) {n} találat használata
+2124|Egyik sablonom használata
+2125|Mi
+2126|Mikor
+2127|Mikor (UTC)
+2128|Honnan származhat a fájl
+2129|Színek vagy méretek esetén a vevő fizetés előtt választ egyet. Készlet esetén nullánál a hirdetés Elfogyott jelzést mutat.
+2130|Összes kivét
+2131|WooCommerce: Termékek, Exportálás (CSV).
+2132|Minden sorba egy mezőnevet írj. Listához tegyél kettőspontot és vesszővel elválasztott lehetőségeket, számhoz (szám)-ot, és a végére *-ot, ha kötelező. Példa: Szín: Fekete, Fehér *
+2133|Saját kód (SKU)
+2134|Az országodat az internetcímedből becsüljük meg, hogy az oldal a nyelveden nyíljon meg; mindkettőt bármikor módosíthatod.
+2135|Saját kategóriáid, a bolti oldaladon jelennek meg. Az Econarca fő kategóriái a kereséshez és a fő hírfolyamhoz változatlanok maradnak.
+2136|eBay: Seller Hub, Jelentések, Letöltések, aktív hirdetések (CSV) vagy egy File Exchange fájl.
+2137|mező
+2138|hirdetés
+2139|készítette
+2140|nincs a fájlban
+2141|még nincs beállítva
+2142|{p}. oldal / {n}
+2143|javasolta
+2144|valódi
+2145|valódi USDC
+2146|forduló
+2147|munkatársak
+2148|készlet
+2149|teszt-USDC
+2150|igen
+2151|{a} új hirdetés, {b} frissítve, {c} kihagyva.
+2152|{a} termék kész, {b} sort kihagyunk.
+2153|{n} hirdetés
+2154|{n} sor
+2155|Marketing és közösségi média
+2156|Jog és papírmunka
+2157|Zene és hang
+2158|Adminisztráció és ügyfélszolgálat
+2159|Költöztetés és szállítás
+2160|Készülék- és telefonjavítás
+2161|Haj és szépség
+2162|Gondozás és gyermekfelügyelet
+2163|Rendezvények és catering
+2164|Számítógépes segítség
+2165|Autójavítás
+2166|Telefonok és kiegészítők
+2167|Számítógépek és tabletek
+2168|Háztartási gépek
+2169|Kert és barkács
+2170|Szerszámok
+2171|Baba és gyerek
+2172|Játékok
+2173|Cipők és táskák
+2174|Könyvek, filmek és zene
+2175|Iroda és iskola
+2176|Autóalkatrészek és kiegészítők
+2177|Művészet és gyűjtemények
+2178|Ipar és üzlet
+2179|Buli és ajándékok
+2180|Otthon és kert
+2181|Italok
+2182|Hús és hal
+2183|Helyi kézművesség
+2184|Új, egyéb (bontott csomagolás)
+2185|Felújított
+2186|Használt
+2187|Alkatrésznek vagy hibás
+2188|A te részed
+2189|Minden, ami beleszámít a hozzájárulók alapjából való részedbe, és minden, ami nem, dátumokkal. A kifizetések az Econarca-egyenlegedre érkeznek.
+2190|Hogyan számoljuk a részedet
+2191|Saját eladásaid: amikor a vevő pénzét neked felszabadítják, az Econarca megtartja a jutalékát. Ennek a jutaléknak a 70%-a pontként számít neked.
+2192|Az általad meghívottak: amikor egy általad meghívott, az országodban élő polgár elad valamit, a teljes jutalék pontként számít neked, az adott polgár első 24 hónapjában.
+2193|Hűség: a pontjaidat polgárságod első hónapjában 1,0-val szorozzuk, és ez 24 hónap alatt egyenletesen 2,0-ra nő.
+2194|Az ország alapja: minden hónapban az országodban elért nyereség {p}%-át szétosztjuk a polgárai között a pontjaik arányában. 20 vagy több hozzájáruló esetén senki sem kaphat többet az alap 5%-ánál.
+2195|Mikor: egy eladás abban a hónapban számít, amikor a pénzt az eladónak felszabadították. Azt a hónapot a vége után {d} nappal fizetjük ki, miután az Econarca ellenőrizte. A visszatérített vagy törölt eladások soha nem számítanak, a még letétben vagy vitában lévő eladás pedig csak a pénz felszabadítása után számít.
+2196|Példa az elejétől a végéig
+2197|Márciusban eladsz egy terméket 200 USDC-ért. A boltokban a jutalék {r}%, így az Econarca {f} USDC-t tart meg: {p} pontot kapsz (70%).
+2198|Ana, akit meghívtál, márciusban 500 USDC-ért ad el. Az Econarca {f} USDC-t tart meg: {f} pontot kapsz (100%, ez a 3. hónapja).
+2199|12 hónapja vagy polgár, így a hűség 1,5: ({a} + {b}) x 1,5 = {c} pont.
+2200|Az országod összes polgárának együtt {t} pontja van márciusban, és az ország márciusi alapja 1000 USDC. A te részed: {c} / {t} = 1%, azaz 10,00 USDC.
+2201|A március március 31-én ér véget; a {d} napos várakozás után a hónap április 30-tól fizethető. Miután az Econarca ellenőrizte, 10,00 USDC érkezik az Econarca-egyenlegedre. Ha Ana vevője visszakapta volna a pénzét, az ő eladása nem számítana, és kevesebbet kapnál.
+2202|Az Econarca minden kifizetést ellenőriz, mielőtt teljesítené, és visszatarthat egy kifizetést, például ha összekapcsolt fiókok közötti álvásárlásokat lát. Pusztán regisztrációért nem fizetünk semmit.
+2203|Hónapról hónapra
+2204|Hónap
+2205|Eladásaid: jutalék
+2206|Meghívott polgárok: jutalék
+2207|Hűség
+2208|Pontok
+2209|Kifizetés
+2210|ebben a hónapban semmi
+2211|ellenőrzés alatt
+2212|ettől:
+2213|Még nincs pontod. Az első felszabadított eladásoddal vagy egy általad meghívott polgár első eladásával kezdődnek.
+2214|Neked számító eladások
+2215|Eladás
+2216|Jutalék
+2217|Állapot
+2218|Ebben számít
+2219|te
+2220|teszt
+2221|vitában
+2222|kifizetés ettől:
+2223|nem számít
+2224|amikor a pénzt felszabadítják
+2225|Még semmi.
+2226|Csatlakozott
+2227|Neked számít eddig:
+2228|Lezárt eladások
+2229|Tőlük származó jutalék
+2230|másik országban él: nem számít
+2231|Kapott kifizetések
+2232|Kifizetve
+2233|Hálózati díjak és az Econarca jutalékai
+2234|Két különböző költség létezik, és soha nem keverednek.
+2235|Az Econarca jutaléka
+2236|Minden eladás egy százaléka, amelyet az Econarca megtart, amikor a pénzt az eladónak felszabadítják. A díjtételek nyilvánosak az Átláthatóság oldalon. A jutalékokból származó nyereség egy részét megosztjuk a hozzájáruló polgárokkal.
+2237|A hálózati díj
+2238|Az USDC egy blokkláncon létezik. Minden blokkláncos átutalás egy kis díjba kerül, amelyet a hálózatnak fizetnek (nem az Econarcának). Az Econarca által használt hálózaton ez általában egy cent töredéke; az Econarca megmutatja a díjat, mielőtt megerősítenéd.
+2239|Mi történik
+2240|A blokkláncon?
+2241|Hálózati díj
+2242|USDC-t teszel a pénztárcádból vagy egy tőzsdéről az Econarca-címedre
+2243|A pénztárcád vagy tőzsdéd fizeti az átutalást a címedre. Az Econarca letéti pénztárcájába való áthelyezés egy második kis díjba kerül, amelyet a kapott összegből vonunk le.
+2244|Veszel valamit: a pénz letétbe kerül
+2245|nem
+2246|nincs: az USDC már az Econarca letéti pénztárcájában van; csak a nyilvántartás változik
+2247|A pénzt felszabadítják az eladónak
+2248|nincs
+2249|A vevő visszakapja a pénzét
+2250|Megkapod a részedet a hozzájárulók alapjából
+2251|nincs: az Econarca-egyenlegedre érkezik
+2252|USDC-t küldesz ki: a saját pénztárcádba, egy másik személynek vagy egy tőzsdére
+2253|te fizeted, megerősítés előtt látod, és hozzáadódik az összeghez
+2254|Az Econarca minden polgár USDC-jét a saját letéti pénztárcájában tartja, ezért az Econarcán belüli vásárlások, eladások, visszatérítések és kifizetések nem mozgatnak érméket a blokkláncon, és nincs hálózati díjuk. A blokkláncot csak akkor használjuk, amikor USDC érkezik vagy távozik. Minden ilyen átutalás szerepel a nyilvános böngészőben.
+2255|USDC fogadása
+2256|A személyes USDC-címed. Bármely pénztárcából vagy tőzsdéről küldhetsz rá USDC-t, csak a(z) {net} hálózaton.
+2257|Hálózati díj: a hálózat a feladótól kér díjat az erre a címre történő átutalásért. Ezután az Econarca áthelyezi az USDC-t a letéti pénztárcájába, ami most körülbelül {f} USDC; ezt a kapott összegből vonjuk le. Az Econarca ebből semmit sem tart meg.
+2258|Szerezz saját USDC-címet, hogy bármely pénztárcából vagy tőzsdéről fogadhass pénzt.
+2259|USDC-címem létrehozása
+2260|USDC küldése
+2261|Címzett: a saját pénztárcád, egy másik személy pénztárcája vagy egy tőzsde
+2262|Hálózati díj most: {f} USDC, hozzáadódik az összeghez, és a hálózatnak fizetjük, nem az Econarcának.
+2263|Összesen levonva az egyenlegedből
+2264|hálózati díj
+2265|Pusztán regisztrációért nem fizetünk semmit.
+2266|A részed: hogyan számoljuk, példával
+2267|Hálózati díjak
+2268|A személyes USDC-címed elkészült.
+2269|A személyes címek még nem állnak készen. Próbáld újra később.
+2270|Ez egy Econarcán belüli cím. Polgár fizetéséhez használd magát az Econarcát: nincs hálózati díja.
+2271|A címnek 0x-szel kell kezdődnie, utána 40 betűvel és számjeggyel.
+2272|Áthelyezve a letéti pénztárcába
+2273|Hálózati díj kifizetve az áthelyezésért
+2274|Az egyenlegednek fedeznie kell az összeget és a hálózati díjat.
+2275|Nem kérünk értékesítési e-maileket.
+2276|A webes szolgáltatásokról, SEO-ról, marketingről és hasonlókról szóló kéretlen ajánlatok automatikusan feketelistára kerülnek, és spamként jelentjük őket a feladó e-mail-szolgáltatójának.
+2277|Az Econarca maga építi és üzemelteti ezeket a szolgáltatásokat. Ha be akarod bizonyítani SEO- vagy marketingtudásodat, légy polgár, és hozz valódi embereket, akik itt kereskednek: jutalékot kapsz a tranzakcióik után, és az Econarcán csak így fizetnek a szolgáltatásokért.
+2278|Az Econarca egy újítás, amelyet segíthetsz felépíteni egy jobb életért, vagy egyszerűen továbbléphetsz.
+2279|Csak Econarca-fiókkal rendelkező polgárok küldhetnek üzenetet és bejelentést. Előbb jelentkezz be, vagy légy polgár.
+2280|Spamszűrés: írd be az összeadás eredményét
+2281|Az üzenet automatikusnak tűnik, ezért nem küldtük el.
+2282|Az ellenőrzés lejárt. Oldd meg az új összeadást, és küldd el újra.
+2283|Túl gyorsan küldted el az űrlapot. Várj egy kicsit, és küldd el újra.
+2284|Az eredmény nem jó. Próbáld meg az új összeadást.
+2285|Csak valódi emberek.
+2286|Minden fiók valódi személyhez vagy céghez tartozik, valódi személyazonossággal. A rendszereink elárasztására létrehozott fiókokat töröljük, örökre kitiltjuk, és jelentjük a hatóságoknak.
+2287|Amíg személyi igazolvánnyal vagy cégiratokkal nem igazolod a személyazonosságodat, a közös oldalakon, például a hírfolyamban, csak kétnaponta egyszer tehetsz közzé.
+2288|Valódi személyazonosságommal regisztrálok, és elfogadom ezeket a szabályokat.
+2289|Erősítsd meg, hogy valódi személyazonosságoddal regisztrálsz, és elfogadod a spamellenes szabályokat.
+2290|A webes szolgáltatásokról, SEO-ról vagy marketingről szóló spamek feketelistára kerülnek, és automatikusan jelentjük őket. Bizonyítanád a tudásod? Légy polgár, hozz valódi, kereskedő embereket, és keress jutalékot.
+2291|Közlemények
+2292|Lánc-azonosító
+2293|Az Econarca csak a(z) {net} hálózaton küld. Ellenőrizd, hogy a tárca vagy tőzsde, ahová küldesz, fogadja-e az USDC-t a(z) {net} hálózaton; ha nem, a pénz elveszhet.
+2294|A fogadó cím fogadja az USDC-t a(z) {net} hálózaton.
+2295|Erősítsd meg, hogy a fogadó cím fogadja az USDC-t ezen a hálózaton.
+2296|A játékbeli vám és a valódi vám két különböző dolog.
+2297|Az Econarca import- és exportvámjai a játék részei: minden ország polgárai által választott kormányzó határozza meg a mértéket, a pénz pedig az ország kincstárába kerül, amelyet mindenki javára osztanak szét a polgárok között.
+2298|A valódi országok között szállított fizikai árukra vonatkozó valódi vámok, áfa és szabályok ettől függetlenek. Ezeket a valódi országok határozzák meg az Econarcán kívül, és a vevőnek és az eladónak be kell tartania őket. Az Econarca nem szedi be őket, és a játékbeli vám nem helyettesíti őket.
+2299|A behozatali vám a vevő országának játékbeli vámja. A fizikai áruk szállításának valódi vámjai és adói külön vannak, és a valódi országok szabályait követik.
+2300|Bővebben
+2301|Ez a játékbeli vám; az országod kincstárába kerül. A fizikai árukra vonatkozó valódi vámot a valódi országok határozzák meg, nem mi.
+2302|játékbeli, a kincstárnak; a valódi vám külön van
+2303|Árfolyamok
+2304|Mennyit ér 1 USDC valódi pénznemekben. Az USDC digitális dollár: 1 USDC 1 amerikai dollárra váltható. Az árfolyamok naponta változnak; bankod vagy tőzsdéd kissé eltérő árfolyamot adhat.
+2305|Pénznem
+2306|az országod
+2307|Mennyit ér 1 USDC euróban, dollárban, jenben és minden más pénznemben, naponta frissítve.
+2308|Igazold a személyazonosságod
+2309|Az Econarca valódi embereknek és valódi cégeknek szól. Az igazolt polgárok szabadon tehetnek közzé; addig a közös oldalakon, például a hírfolyamban és a téren, kétnaponta egyszer tehetsz közzé.
+2310|A személyazonosságod igazolva.
+2311|Az irataid ellenőrzésre várnak.
+2312|E-mailt kapsz, amikor ellenőriztük őket.
+2313|A legutóbbi irataidat nem fogadtuk el.
+2314|Igazolom
+2315|magamat, személyi okmánnyal
+2316|a cégemet, a cégbejegyzési iratokkal
+2317|Teljes hivatalos név, vagy a cég bejegyzett neve
+2318|Okmány
+2319|Személyi igazolvány
+2320|Vezetői engedély
+2321|Cégkivonat
+2322|Cégjegyzékszám (csak cégeknek)
+2323|Az okmány fotói: előlap, hátlap és egy fotó rólad az okmánnyal a kezedben (legfeljebb 3)
+2324|Ezeket a fotókat csak az Econarca ellenőrző csapata látja. A döntés után 30 nappal töröljük őket; csak az eredményt őrizzük meg.
+2325|Ellenőrzésre küldés
+2326|Igazolt személyazonosság
+2327|Köszönjük. Az irataid ellenőrzésre várnak; üzenetet kapsz, amikor ellenőriztük őket.
+2328|Amíg a személyazonosságod nincs igazolva, itt kétnaponta egyszer tehetsz közzé. Igazold a személyazonosságod, hogy többet közzétehess.
+2329|A személyazonosságod már igazolva van.
+2330|Az irataid már ellenőrzésre várnak.
+2331|Írd be a teljes hivatalos neved, vagy a cég bejegyzett nevét.
+2332|Írd be a cégjegyzékszámot.
+2333|Adj hozzá egy fotót az okmányról.
+2334|A fiókodból való kifizetés szünetel, amíg az Econarca ellenőrzi. Írj a támogatásnak, ha segítség kell.
+2335|Kivehető: {a} USDC. Friss eladásokból visszatartva: {h} USDC, felszabadul: {d}.
+2336|Egy eladás pénze {n} nappal azután vehető ki, hogy a vevő pénzét neked felszabadították. Az új eladók 14 napot várnak; 90 nap és 10 lezárt eladás után, elvesztett vita nélkül, 7 nap a várakozás. Ez megvédi a vevőket és a tisztességes eladókat a csalástól.
+2337|Az egyenleged egy része friss eladásokból származik, és még vissza van tartva. A visszatartás végén kiveheted; a dátumot a pénztárcádban látod.
+2338|Fizetve, az eladóra vár
+2339|A rendelés előkészítés alatt
+2340|Feladva
+2341|Kézbesítve
+2342|Átvéve
+2343|Futárnál lévő állapot
+2344|Előkészítem a rendelést
+2345|Csomagnál add meg a futár vagy a posta követési számát. Az Econarca követi a csomagot, és kézbesítettnek jelöli a rendelést, amikor a futár ezt jelzi.
+2346|Személyesen átadva, futár nélkül
+2347|Feladottnak jelölöm
+2348|Ez a rendelés most nem módosítható.
+2349|Add meg a futár vagy a posta követési számát, vagy válaszd a személyes átadást.
+2350|A vevő látja, hogy előkészíted a rendelést.
+2351|Feladottnak jelölve. A vevő követheti a csomagot.
+2352|Számla
+2353|Számlák
+2354|Amikor egy vállalkozás az Econarcán értékesít, az eladás lezárásakor automatikusan számla készül mindkét fél adataival és az összeggel USDC-ben, valamint mindkét fél helyi pénznemében az adott pillanatban. Az eladó és a vevő itt találja meg, és kinyomtathatja vagy PDF-be mentheti.
+2355|Számlázási adataid
+2356|Adószám vagy közösségi adószám (nem kötelező)
+2357|Ha üresen hagyod, az Econarca az igazolt személyazonosságodat, a boltoldalad cégadatait, valamint a városodat és az országodat használja.
+2358|Dátum
+2359|Teszt
+2360|Még nincs számla. Akkor jelennek meg, amikor egy vállalkozás eladása lezárul.
+2361|Ha számlát szeretnél kiállítani az eladásaidról, nyiss boltoldalt.
+2362|Boltoldal
+2363|Nyomtatás vagy mentés PDF-be
+2364|Teszt USDC: valódi pénzt nem fizettek. Ez nem adóügyi dokumentum.
+2365|Adószám vagy közösségi adószám
+2366|Igazolt személyazonosság az Econarcán
+2367|Menny.
+2368|Érték helyi pénznemben az eladás időpontjában
+2369|Az USDC digitális dollár (1 USDC = 1 amerikai dollár). Az árfolyamok rögzítve: {at}, forrás: {src}. Az adóhatóságod saját hivatalos árfolyamot írhat elő (például a jegybank aznapi árfolyamát).
+2370|Az Econarca automatikusan állította ki az eladó és a vevő profiljában megadott adatokból. Az eladó felel azért, hogy betartsa országa számlázási és adószabályait, például a nemzeti e-számlázási rendszereket.
+2371|Játékbeli behozatali vám (az ország kincstára az Econarcán, nem valódi adó)
+2372|Mentve. Az új számlák ezeket az adatokat használják.
+2373|Egy összeg nem lehet több annál, amit a javaslat kért.
+2374|Az összegek együtt meghaladják a forduló keretét.
+2375|Bejegyzés módosítva.
+2376|Hozzászólás módosítva.
+2377|Hirdetmény módosítva.
+2378|Ezt a hirdetményt csak a szerzője módosíthatja.

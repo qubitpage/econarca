@@ -1,0 +1,19 @@
+{% extends layout %}{% from "_captcha.html" import captcha_box with context %}{% block body %}
+<h1>{{ t("Contact and bug reports") }}</h1>
+{% include "_spam_notice.html" %}
+{% if sent %}<div class="plate narrow" style="margin-top:22px"><p style="margin:0"><b>{{ t("Thank you. Your message is received.") }}</b> {{ t("Number") }} {{ sent }}.</p>
+<p style="margin:12px 0 0">{{ t("We read every report. If we need more details, we reply to your email; check your spam folder too.") }}</p></div>
+{% elif not user %}<div class="plate narrow" style="margin-top:22px"><p style="margin:0">{{ t("Only citizens with an Econarca account can send messages and reports. Sign in or become a citizen first.") }}</p>
+<p style="margin:12px 0 0"><a class="btn" href="/login">{{ t("Sign in") }}</a> <a class="btn alt" href="/register">{{ t("Become a citizen") }}</a></p></div>
+{% else %}<form class="narrow" style="margin-top:22px" method="post" action="/contact" enctype="multipart/form-data"><input type="hidden" name="csrf" value="{{ csrf }}">
+<p style="margin-top:0">{{ t("Found something that does not work, or looks wrong? Tell us what you did and what happened. Screenshots help a lot.") }}</p>
+<label for="k-kind">{{ t("What is it about?") }}</label><select id="k-kind" name="kind">
+<option value="bug">{{ t("Something does not work (bug)") }}</option><option value="question">{{ t("A question") }}</option><option value="idea">{{ t("An idea") }}</option><option value="other">{{ t("Something else") }}</option></select>
+<label for="k-email">{{ t("Your email") }}</label><input id="k-email" name="email" type="email" required autocapitalize="none" autocomplete="email" value="{{ user.email if user else '' }}">
+<label for="k-page">{{ t("Page where it happened (optional)") }}</label><input id="k-page" name="page" maxlength="300" value="{{ from_page }}" placeholder="https://econarca.com/...">
+<label for="k-body">{{ t("What happened?") }}</label><textarea id="k-body" name="body" rows="7" required minlength="10" maxlength="5000">{{ draft }}</textarea>
+<label for="k-photos">{{ t("Screenshots or photos (up to 4)") }}</label><input id="k-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+<small>{{ t("Only our team can see them. Hide passwords and private details before you send them.") }}</small><br>
+{{ captcha_box() }}
+<button>{{ t("Send") }}</button></form>{% endif %}
+{% endblock %}

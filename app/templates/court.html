@@ -1,0 +1,36 @@
+{% extends layout %}{% block title %}{{ t("Resolution centre") }} - Econarca{% endblock %}{% block body %}
+{% include "_about.html" %}
+<dl class="census"><div><dt>{{ t("Open cases") }}</dt><dd>{{ fig.open }}</dd></div><div><dt>{{ t("Closed cases") }}</dt><dd>{{ fig.closed }}</dd></div>
+<div><dt>{{ t("Settled between the two sides") }}</dt><dd>{{ fig.agreed }}</dd></div><div><dt>{{ t("Qualified reviewers") }}</dt><dd>{{ fig.reviewers }}</dd></div></dl>
+<h2>{{ t("How a problem is solved") }}</h2>
+<ol class="hsteps case-how">
+  <li><b>{{ t("Talk first") }}</b><span>{{ t("Write to the other side from the order. Most problems end there.") }}</span></li>
+  <li><b>{{ t("Open a case with evidence") }}</b><span>{{ t("Say what was agreed, what was asked later and what went wrong; add photos. The money stays in escrow.") }}</span></li>
+  <li><b>{{ t("The seller has three days") }}</b><span>{{ t("Refund, partial refund, a fix by a date, or their side with evidence. No answer means an automatic refund.") }}</span></li>
+  <li><b>{{ t("Qualified reviewers decide") }}</b><span>{{ t("If you still disagree, three reviewers with a long, clean record decide: refund, pay the seller, or split. Not by lot.") }}</span></li>
+  <li><b>{{ t("Appeal to staff") }}</b><span>{{ t("Within two days, with new facts. High-value orders always go to Econarca staff.") }}</span></li>
+</ol>
+<p><a href="/court/rules">{{ t("How cases are decided, and the laws that protect you") }}</a></p>
+{% if user %}
+{% if party %}<h2>{{ t("Your cases") }}</h2><div class="case-list">{% for o in party %}<a class="plate case-row" href="/case/{{ o.id }}"><b>{{ o.title }}</b>
+  <span>{{ t("Case") }} {{ "%06d"|format(o.id) }} &middot; {{ t({"talk": "Buyer and seller talk", "panel": "Reviewers decide", "staff": "Econarca staff decide", "proposed": "Time to appeal"}.get(o.dispute_stage, "Open")) }}</span></a>{% endfor %}</div>{% endif %}
+{% if mine %}<h2>{{ t("Cases waiting for your vote") }}</h2><div class="case-list">{% for o in mine %}<a class="plate case-row" href="/case/{{ o.id }}"><b>{{ o.title }}</b>
+  <span>{{ t("Case") }} {{ "%06d"|format(o.id) }} &middot; {{ o.voted }}/{{ o.jury }} {{ t("have voted.") }}</span></a>{% endfor %}</div>{% endif %}
+<section class="plate reviewer-box"><h2>{{ t("Become a reviewer") }}</h2>
+  <p>{{ t("Reviewers are citizens with a long, clean record. They are chosen for each case by experience in the same market and by how few cases they have had lately, never by lot, and never when they have traded with either side.") }}</p>
+  <ul class="req">
+    <li class="{{ 'ok' if el.days >= C.MIN_DAYS else 'no' }}">{{ t("Citizen for at least 90 days") }} ({{ el.days }})</li>
+    <li class="{{ 'ok' if el.orders >= C.MIN_ORDERS else 'no' }}">{{ t("At least 10 completed orders") }} ({{ el.orders }})</li>
+    <li class="{{ 'ok' if not el.lost else 'no' }}">{{ t("No case lost in the last year") }}</li></ul>
+  {% if el.joined %}<p><b>{{ t("You are on the list of reviewers.") }}</b> {% if served %}{{ t("You have served on") }} {{ served }}.{% endif %}</p>
+  <form method="post" action="/court/reviewer"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="leave" value="1"><button class="alt small">{{ t("Leave the list") }}</button></form>
+  {% elif el.ok %}<details><summary>{{ t("Reviewer guide") }}</summary><ol>
+    <li>{{ t("Decide only on what was agreed and on the evidence in the file.") }}</li>
+    <li>{{ t("Missing delivery proof counts against the seller; missing evidence of a fault counts against the buyer.") }}</li>
+    <li>{{ t("Choose a split when both sides are partly right.") }}</li>
+    <li>{{ t("Never contact the parties. Report any conflict of interest and do not vote.") }}</li></ol>
+  <form method="post" action="/court/reviewer"><input type="hidden" name="csrf" value="{{ csrf }}"><label class="chk"><input type="checkbox" name="guide" value="1" required> {{ t("I read the guide and I will follow it.") }}</label><button>{{ t("Join the reviewers") }}</button></form></details>
+  {% else %}<p class="soft">{{ t("You cannot review cases yet: see what is still missing.") }}</p>{% endif %}
+</section>
+{% else %}<p style="margin-top:20px"><a class="t-btn" href="/register">{{ t("Become a citizen") }}</a></p>{% endif %}
+{% endblock %}

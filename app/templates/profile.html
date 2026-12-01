@@ -1,0 +1,44 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% from "_cv.html" import cv_show with context %}{% block title %}{{ p.display_name }}{% if p.headline %}, {{ p.headline|truncate(50, true, "") }}{% endif %}{% if p.city %}, {{ p.city|place }}{% endif %} - Econarca{% endblock %}{% block body %}
+<article class="plate passport" style="max-width:760px">
+  {% set prof = PROFESSIONS.get(p.profession, PROFESSIONS["citizen"]) %}{{ pic(prof[1], "", "(min-width:800px) 760px, 100vw", "pp-vig") }}
+  {% if p.photo %}<img class="pp-photo" src="{{ photo(p.photo) }}" alt="{{ p.display_name }}" width="480" height="480">{% else %}<div class="pp-seal" data-seal="citizen-{{ p.id }}" data-layers="8" data-w=".9"></div>{% endif %}
+  <div>
+    <h1>{{ p.display_name }}{% if p.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}{% if p.suspended %} <span class="stamp stamp-refunded" style="font-size:11px">{{ t("suspended") }}</span>{% endif %}</h1>
+    {% if p.headline %}<p style="margin:4px 0 0;font-weight:600;color:#333C8C">{{ p.headline }}</p>{% endif %}
+    {% if p.open_to_work and not p.suspended %}<p class="avail"><b>{{ t("Available for work") }}</b>{% if p.work_note %}<span>{{ p.work_note }}</span>{% endif %}</p>{% endif %}
+    <dl class="facts">
+      <div><dt>{{ t("Standing") }}</dt><dd>{{ t(st.rank) }} · {{ st.score }}</dd></div>
+      <div><dt>{{ t("Country") }}</dt><dd><a href="/c/{{ p.nation_code }}">{{ p.nation_name }}</a></dd></div>
+      {% if p.city %}<div><dt>{{ t("City or town") }}</dt><dd><a href="/c/{{ p.nation_code }}/city/{{ p.city|urlencode }}">{{ p.city|place }}</a></dd></div>{% endif %}
+      <div><dt>{{ t("Profession") }}</dt><dd>{{ t(prof[0]) }}</dd></div>
+      <div><dt>{{ t("Citizen since") }}</dt><dd>{{ p.created_at.strftime("%Y-%m-%d") }}</dd></div>
+      <div><dt>{{ t("Completed orders") }}</dt><dd>{{ done }}</dd></div>
+      {% if st.reviews %}<div><dt>{{ t("Reviews") }}</dt><dd>{{ "%.1f"|format(st.rating) }} ★ ({{ st.reviews }})</dd></div>{% endif %}
+      <div><dt>{{ t("Public contribution") }}</dt><dd>{{ st.tax|usdc }}</dd></div>
+    </dl>
+  </div>
+  <div class="mrz" aria-hidden="true">{{ ("ECN<" ~ p.nation_name ~ "<<" ~ p.display_name|replace(" ", "<") ~ "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<")|upper|truncate(40, True, "") }}<br>EA{{ "%08d"|format(p.id) }}{{ "<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<" }}</div>
+</article>
+<p class="pactions">{% if user and user.id == p.id %}<a class="btn ghost" href="/me">{{ t("Edit my details") }}</a>
+{% elif user and not p.is_demo %}<a class="btn" href="/messages/{{ p.id }}">{{ t("Message") }}</a>{% endif %}
+{% for key, v in (p.socials or {}).items() if key in SOCIALS %}<a class="tag" href="{{ v }}" target="_blank" rel="noopener nofollow me">{{ SOCIALS[key] }}</a>{% endfor %}</p>
+{% if earned %}{% include "_stamps.html" %}{% endif %}
+{% if p.bio %}<p style="white-space:pre-wrap;max-width:60ch;margin-top:18px">{{ p.bio }}</p>{% endif %}
+{% if p.skills %}<p style="margin-top:14px">{% for s in p.skills.split(",") %}{% if s.strip() %}<span class="tag">{{ s.strip() }}</span>{% endif %}{% endfor %}</p>{% endif %}
+<p class="sharel"><input id="share-link" readonly value="{{ seo.share }}" aria-label="{{ t('Link to share') }}"><button type="button" class="alt small" data-copy="share-link">{{ t("Copy") }}</button></p>
+{% if pfirm %}<p style="margin-top:16px">{{ t("Works at") }} <a href="/firm/{{ pfirm.id }}"><b>{{ pfirm.name }}</b></a></p>{% endif %}
+{% if myfirm %}<form method="post" action="/firm/{{ myfirm.id }}/invite" style="margin-top:12px"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="citizen" value="{{ p.id }}"><input type="hidden" name="back" value="/profile/{{ p.id }}"><button class="alt">{{ t("Invite to my company") }}</button></form>{% endif %}
+{% if pgroups %}<p style="margin-top:12px">{{ t("Groups") }}: {% for x in pgroups %}<a class="tag" href="/group/{{ x.id }}">{{ x.name }}</a>{% endfor %}</p>{% endif %}
+{% if shop %}<h2>{{ t("Business") }}</h2>
+<a class="shopcard" href="/shop/{{ shop.id }}">{% if shop.photo %}<img class="avatar big" src="{{ photo(shop.photo) }}" alt="" width="96" height="96">{% else %}<span class="acc-seal" data-seal="shop-{{ shop.id }}" data-layers="6" data-w="1.4"></span>{% endif %}
+<span><b>{{ shop.name }}</b><small>{{ t(SHOP_KINDS[shop.kind]) }}{% if shop.about %} · {{ shop.about|truncate(110) }}{% endif %}</small></span></a>{% endif %}
+{{ cv_show(cvi) }}
+{% if user and user.id == p.id and not p.show_cv and (cvi.work or cvi.edu or cvi.lang) %}<p class="soft">{{ t("Only you see your CV here. Switch it on in My details to show it to everyone.") }}</p>{% endif %}
+<h2>{{ t("Qualifications") }}</h2>
+{% if quals %}<table>{% for q in quals %}<tr><td><b>{{ q.title }}</b><br><small>{{ q.issuer }}{% if q.year %}{% if q.issuer %}, {% endif %}{{ q.year }}{% endif %}{% if q.evidence_url %}, <a href="{{ q.evidence_url }}" rel="nofollow noopener" target="_blank">{{ t("evidence") }}</a>{% endif %}</small></td>
+<td class="num"><span class="tag">{{ t(q.status) }}</span></td></tr>{% endfor %}</table>{% else %}<p class="empty">{{ t("No qualifications added yet.") }}</p>{% endif %}
+{% if reviews %}<h2>{{ t("Reviews") }}</h2>{% for r in reviews %}<div class="rev"><span class="stars">{{ "★" * r.rating }}<i>{{ "★" * (5 - r.rating) }}</i></span> <b>{{ r.display_name }}</b> <small>{{ r.title }}</small>{% if r.body %}<p>{{ r.body }}</p>{% endif %}</div>{% endfor %}{% endif %}
+<h2>{{ t("Listings") }}</h2>
+{% include "_browse.html" %}{% with rows=listings %}{% include "_cards.html" %}{% endwith %}{% include "_pages.html" %}
+<section class="share-sec"><h2>{{ t("Share") }}</h2>{% set share_url = SITE_URL ~ request.url.path %}{% set share_title = p.display_name %}{% include "_share.html" %}</section>
+{% endblock %}

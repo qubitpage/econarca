@@ -1,0 +1,40 @@
+{% extends layout %}{% block title %}{{ t("Statistics office") }} - Econarca{% endblock %}{% block body %}
+{% macro bars(rows, field, money=false) %}{% set vals = rows|map(attribute=field)|list %}{% set top = [vals|max, 1]|max %}
+<svg class="chart" viewBox="0 0 300 96" role="img" aria-label="{{ caller() }}">
+<line x1="0" y1="80.5" x2="300" y2="80.5"/>{% for v in vals %}{% if v %}<rect x="{{ loop.index0 * 10 + 1 }}" y="{{ 80 - (v / top * 70) }}" width="8" height="{{ v / top * 70 }}" rx="1.5"><title>{{ rows[loop.index0].day }}: {{ (v|usdc) if money else v }}</title></rect>{% endif %}{% endfor %}
+<text x="0" y="93">{{ rows[0].day.strftime("%d.%m") }}</text><text x="300" y="93" text-anchor="end">{{ rows[-1].day.strftime("%d.%m") }}</text>
+<text x="300" y="9" text-anchor="end">{{ t("highest") }} {{ (top|usdc) if money else top }}</text></svg>{% endmacro %}
+{% macro line(vals, w=300, h=96, labels=true) %}{% set got = vals|reject("none")|list %}{% set top = [got|max if got else 1, 1]|max %}{% set low = got|min if got else 0 %}{% set span = top - low if top > low else 0 %}{% set step = w / [vals|length - 1, 1]|max %}
+<svg class="chart" viewBox="0 0 {{ w }} {{ h }}" role="img" aria-label="{{ caller() }}"><line x1="0" y1="{{ h - 16 }}.5" x2="{{ w }}" y2="{{ h - 16 }}.5"/>
+<polyline fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" points="{% for v in vals %}{% if v is not none %}{{ "%.1f"|format(loop.index0 * step) }},{{ "%.1f"|format(h - 20 - ((v - low) / span * (h - 32) if span else (h - 32) / 2)) }} {% endif %}{% endfor %}"/>
+{% for v in vals %}{% if v is not none %}<circle cx="{{ "%.1f"|format(loop.index0 * step) }}" cy="{{ "%.1f"|format(h - 20 - ((v - low) / span * (h - 32) if span else (h - 32) / 2)) }}" r="2.5"><title>{{ d.prices.weeks[loop.index0].strftime("%d.%m") }}: {{ v }}</title></circle>{% endif %}{% endfor %}
+{% if labels %}<text x="0" y="{{ h - 3 }}">{{ d.prices.weeks[0].strftime("%d.%m") }}</text><text x="{{ w }}" y="{{ h - 3 }}" text-anchor="end">{{ d.prices.weeks[-1].strftime("%d.%m") }}</text>{% endif %}</svg>{% endmacro %}
+<h1>{{ t("Statistics office") }}{% if d.n %}: {{ cname(d.n.code, lang, d.n.name) }}{% endif %}</h1>
+<form method="get" action="/stats" class="row" style="margin:8px 0"><label><span>{{ t("Country") }}</span><select name="c" onchange="this.form.submit()"><option value="">{{ t("Whole economy") }}</option>{% for k in loc_countries(d.traded, lang) %}<option value="{{ k.code }}"{% if d.n and d.n.code == k.code %} selected{% endif %}>{{ k.name }}</option>{% endfor %}</select></label><noscript><button>{{ t("Show") }}</button></noscript></form>
+{% include "_about.html" %}
+<p class="soft" style="margin:10px 0 0;max-width:44em">{{ t("Public figures of the whole economy, counted from the ledger. Trades of demo citizens are included and use test USDC.") }}</p>
+<dl class="census" style="flex-wrap:wrap">
+  <div><dt>{{ t("USDC in circulation") }}</dt><dd>{{ d.s.held|usdc }}</dd></div>
+  <div><dt>{{ t("Trade in 30 days") }}</dt><dd>{{ d.vol30|usdc }}</dd></div>
+  <div><dt>{{ t("Speed of money") }}</dt><dd>{{ "%.2f"|format(d.velocity) }}</dd></div>
+  <div><dt>{{ t("Spread of wealth (Gini)") }}</dt><dd>{{ "%.2f"|format(d.gini) }}</dd></div>
+</dl>
+<div class="acc">
+<section><h2>{{ t("Trade per day") }}</h2>{% call bars(d.days, "volume", true) %}{{ t("Trade per day") }}{% endcall %}</section>
+<section><h2>{{ t("Completed orders per day") }}</h2>{% call bars(d.days, "orders") %}{{ t("Completed orders per day") }}{% endcall %}</section>
+<section><h2>{{ t("New citizens per day") }}</h2>{% call bars(d.days, "citizens") %}{{ t("New citizens per day") }}{% endcall %}
+<p class="soft">{{ d.people.real }} {{ t("citizens") }}, {{ d.people.demo }} {{ t("demo citizens") }}, {{ d.countries }} {{ t("countries open") }}.</p></section>
+<section><h2>{{ t("Average price by market") }}</h2>
+<table>{% for key, name in MARKETS.items() %}{% set m = d.markets.get(key) %}<tr><td>{{ t(name) }}</td><td class="num">{{ m.orders if m else 0 }} {{ t("orders") }}</td><td class="num money">{{ (m.avg_price if m else 0)|usdc }}</td></tr>{% endfor %}</table></section>
+</div>
+<h2>{{ t("Prices over time") }}</h2>
+<p class="soft" style="max-width:44em">{{ t("Price index: average price of each market against its first week of trade (= 100), last 12 weeks.") }}{% if d.prices.last is not none %} <b>{{ d.prices.last }}</b>{% endif %}</p>
+{% set pts = d.prices.index|map(attribute="v")|reject("none")|list %}{% if pts|length >= 2 %}{% call line(d.prices.index|map(attribute="v")|list) %}{{ t("Prices over time") }}{% endcall %}{% elif pts %}<p class="soft">{{ t("Not enough trade yet to draw prices over time.") }}</p>{% endif %}{% if d.prices.last is not none %}
+<table style="max-width:640px">{% for key, name in MARKETS.items() %}{% set v = d.prices.usd[key] %}{% if v|reject("none")|list %}<tr><td>{{ t(name) }}</td><td style="width:140px">{% if v|reject("none")|list|length >= 2 %}{% call line(v, 140, 36, false) %}{{ t(name) }}{% endcall %}{% endif %}</td><td class="num money">{{ "%.2f"|format((v|reject("none")|list)[-1]) }} USDC</td></tr>{% endif %}{% endfor %}</table>
+{% else %}<p class="soft">{{ t("Not enough trade yet to draw prices over time.") }}</p>{% endif %}
+<h2>{{ t("Where the money is") }}</h2>
+<table style="max-width:560px"><tr><td>{{ t("In citizens' wallets") }}</td><td class="num money">{{ d.s.users|usdc }}</td></tr><tr><td>{{ t("In escrow") }}</td><td class="num money">{{ d.s.escrow|usdc }}</td></tr>
+<tr><td>{{ t("In nation treasuries") }}</td><td class="num money">{{ d.s.nations|usdc }}</td></tr><tr><td>{{ t("Platform fees collected") }}</td><td class="num money">{{ d.s.platform|usdc }}</td></tr></table>
+<p style="margin-top:18px"><a href="/transparency">{{ t("Ledger check") }}</a> · <a href="/ranks">{{ t("Ranks") }}</a></p>
+<p class="soft">{{ t("Speed of money: trade in 30 days divided by the USDC in circulation. Gini: 0 means everyone holds the same, 1 means one citizen holds everything.") }}</p>
+{% endblock %}

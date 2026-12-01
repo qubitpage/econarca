@@ -1,0 +1,2378 @@
+0|Bozorlar
+1|Hamyon
+2|Buyurtmalar
+3|Millatlar
+4|Shaffoflik
+5|Kirish
+6|Roʻyxatdan oʻtish
+7|Chiqish
+8|Profilim
+9|Sotish
+10|Pilot: faqat test USDC. Haqiqiy pul ishlatilmaydi.
+11|Masofaviy xizmatlar
+12|Joyida ish
+13|Doʻkonlar
+14|Ishlatilgan buyumlar
+15|Mahalliy
+16|Soʻnggi eʼlonlar
+17|Bu yerda hali hech narsa yoʻq.
+18|Email
+19|Parol
+20|Koʻrinadigan ism
+21|Millat
+22|Hisob yaratish
+23|Balans
+24|1 000 test USDC olish
+25|Tarix
+26|Yangi eʼlon
+27|Bozor
+28|Sarlavha
+29|Tavsif
+30|Narx (USDC)
+31|Eʼlon qilish
+32|Hozir sotib olish
+33|Sotuvchi
+34|Narx
+35|Platforma yigʻimi
+36|Millat soligʻi
+37|Sotuvchi oladi
+38|Xaridor
+39|Holat
+40|Yetkazildi deb belgilash
+41|Olinganini tasdiqlash
+42|Xaridorga pulni qaytarish
+43|Tashuvchi
+44|Kuzatuv raqami
+45|Fuqarolar
+46|Xazina
+47|Ishlab chiqarish
+48|Xizmatlar soligʻi
+49|Tovarlar soligʻi
+50|Saqlash
+51|Men haqimda
+52|Koʻnikmalar va kasblar
+53|Malakalar
+54|Malaka qoʻshish
+55|Bergan tashkilot
+56|Yil
+57|Dalil havolasi (https)
+58|eʼlon qilingan
+59|tekshirilgan
+60|Bajarilgan buyurtmalar
+61|Eʼlonlar
+62|Eʼlonni yopish
+63|toʻlangan
+64|yetkazilgan
+65|bajarilgan
+66|qaytarilgan
+67|bahsli
+68|Mehnating bilan quradigan mamlakat.
+69|Xizmat taklif qil, yasaganingni sot, quruvchi yolla. Mehnat haqiqiy, toʻlov USDC bilan, millatni esa fuqarolar boshqaradi.
+71|Qoʻshilish
+72|Men
+73|Mamlakat
+74|Fuqarolik sanasi
+75|Dizayn, kod, tarjima, oʻqitish: onlayn topshiriladigan ish.
+76|Quruvchilar, santexniklar, elektriklar, farroshlar: sening manzilingda bajariladigan ish.
+77|Fuqarolarning oʻz doʻkonlaridan yangi tovarlar.
+78|Fuqarolar bir-biriga sotadigan ishlatilgan buyumlar.
+79|Yaqiningdagi oziq-ovqat, mahsulot va xizmatlar.
+80|Bu yerda hali eʼlon yoʻq. Seniki birinchi boʻlishi mumkin.
+81|Hali harakat yoʻq. Boshlash uchun test USDC ni ol.
+82|Hali buyurtma yoʻq. Biror narsa sotib ol yoki sot, u shu yerda paydo boʻladi.
+83|Hali malaka qoʻshilmagan.
+84|Ommaviy sahifamni koʻrish
+85|Sotib olish uchun kir
+86|dalil
+87|Test USDC tarqatish
+88|Buyurtma toʻlandi
+89|Buyurtma puli oʻtkazildi
+90|Buyurtma puli qaytarildi
+91|Daftarni tekshirish
+92|Chiqarilgan test USDC
+93|Barcha hisoblarda
+94|Fuqarolar hamyonlarida
+95|Kafolat hisobida
+96|Millatlar xazinalarida
+97|Yigʻilgan platforma yigʻimlari
+98|Chiqarilgan har bir birlik hisobga olingan.
+99|Daftarda nomuvofiqlik bor. Operator ogohlantirildi.
+100|Dunyo
+101|Qayerdan kirishni tanla
+102|ochiq mamlakat
+103|keyinroq ochiladi
+104|Kirish
+105|Poytaxt
+106|Til
+107|Shaharlar
+108|Mamlakatlar
+109|Mamlakatni oʻzgartirish
+110|Butun qitʼa
+111|Xaritada yoki roʻyxatda mamlakatga tegin.
+112|Shahar yoki qishloq
+113|Nima bilan shugʻullanasan?
+114|Kasb
+115|Muassasalar
+116|Assambleya
+117|Yevropa
+118|Shimoliy Amerika
+119|Janubiy Amerika
+120|Afrika
+121|Osiyo
+122|Okeaniya
+123|Barcha mamlakatlarni koʻrsatish
+124|Faqat mening mamlakatimni koʻrsatish
+125|Bu yerda fuqarolar gubernator saylaydi va mamlakat soliqlari boʻyicha ovoz beradi.
+126|Har bir bajarilgan buyurtma soligʻini saqlaydi. Uni qanday sarflashni fuqarolar hal qiladi.
+127|Har bir ochiq mamlakatning oʻz fuqarolari, xazinasi va soliqlari bor. Pilot oʻsgan sari koʻproq mamlakatlar ochiladi.
+128|Fuqaro
+129|Fermer yoki yetishtiruvchi
+130|Quruvchi
+131|Elektrik, santexnik yoki oʻrnatuvchi
+132|Hunarmand yoki usta
+133|Dizayner, dasturchi yoki onlayn mutaxassis
+134|Doʻkondor
+135|Novvoy, oshpaz yoki restoran egasi
+136|Kuryer yoki haydovchi
+137|Importchi yoki eksportchi
+138|Ishlatilgan buyumlar sotuvchisi
+139|Hisobim
+140|Pasport maʼlumotlari
+141|Xavfsizlik
+142|Joriy parol
+143|Yangi parol
+144|Parolni oʻzgartirish
+145|Kamida 8 ta belgi.
+146|Olib tashlash
+147|Koʻrsatish
+148|Yashirish
+149|Allaqachon fuqaromisan?
+150|Bu yerda yangimisan?
+151|Qoʻshilgandan keyin mamlakatni oʻzgartirib boʻlmaydi.
+152|Kirgan foydalanuvchi
+153|Fuqaro raqami
+154|Malaka qoʻshish
+155|Sen tanlagan mamlakatning fuqarosi sifatida qoʻshilasan. Pilot faqat test USDC dan foydalanadi.
+156|Email yoki parol notoʻgʻri.
+157|Profil saqlandi.
+158|Parol oʻzgartirildi.
+159|Joriy parol notoʻgʻri.
+160|Parol kamida 8 ta belgidan iborat boʻlishi kerak
+161|Juda koʻp urinish. 15 daqiqa kut va qaytadan urinib koʻr.
+162|Xush kelibsan, fuqaro. Boshlash uchun test USDC ni ol.
+163|Bu mamlakat hali ochilmagan.
+164|Ochiq mamlakatni tanla
+165|Hamyoningda USDC yetarli emas.
+166|Malaka eʼlon qilingan sifatida qoʻshildi.
+167|Malaka olib tashlandi.
+168|Bu email allaqachon roʻyxatdan oʻtgan
+169|Hamyoningga 1 000 test USDC qoʻshildi.
+170|Kafolat hisobiga toʻlandi. Sotuvchiga yetkazish aytildi.
+171|Yetkazildi deb belgilandi.
+172|Tasdiqlandi. Kafolat hisobidagi pul sotuvchiga oʻtkazildi.
+173|Xaridorga qaytarildi.
+174|Nizolarni qurʼa orqali tanlangan uch fuqarodan iborat hakamlar hayʼati hal qiladi.
+175|Ochiq ishlar
+176|Hakamlar koʻrgan ishlar
+177|Berilgan ovozlar
+178|Ovozingni kutayotgan ishlar
+179|Ish
+180|Buyurtma qilingan
+181|Xaridor aytadi
+182|Sotuvchi javob beradi
+183|Hali javob yoʻq.
+184|Qaroring
+185|Pulni xaridorga qaytarish
+186|Sotuvchiga toʻlash
+187|Asosing
+188|Xaridor va sotuvchining ismlari hakamlardan yashirilgan. Ishni ikki ovoz hal qiladi.
+189|Ovoz berish
+190|Seni kutayotgan ish yoʻq.
+191|Hakam boʻlgan ishlaring
+192|Oʻz ishlaring
+193|Uch fuqarodan iborat hakamlar qaror qabul qilmoqda.
+194|ovoz berdi.
+195|Hakamlar uchun hali yetarli fuqaro yoʻq: operator hal qiladi.
+196|Sud qanday ishlaydi
+197|Xaridor nizo ochadi. Pul kafolat hisobida qoladi.
+198|Ikki mamlakatdan qurʼa orqali uch fuqaro tanlanadi. Tomonlar va namoyish fuqarolari hakam boʻla olmaydi.
+199|Sotuvchi javob berishi mumkin. Har bir hakam ikkala tomonni oʻqiydi va yozma asos bilan ovoz beradi.
+200|Ikki ovoz hal qiladi: pul xaridorga qaytadi yoki sotuvchiga oʻtadi.
+201|Sotuvchi hali ham pulni qaytarishi, xaridor esa tasdiqlashi mumkin.
+202|Nizoga javob berish
+203|ish ovozingni kutmoqda.
+204|Nizolarni fuqarolar hakamlari hal qiladi.
+205|Ovozing qayd etildi. Ishtirok etganing uchun rahmat.
+206|Javobing ish hujjatlarida.
+207|Statistika boshqarmasi
+208|Statistika
+209|Muhrlar
+210|eng yuqori
+211|Butun iqtisodiyotning daftardan hisoblangan ommaviy koʻrsatkichlari. Namoyish fuqarolarining savdosi kiritilgan va test USDC dan foydalanadi.
+212|30 kundagi savdo
+213|Pul aylanish tezligi
+214|Boylik taqsimoti (Jini)
+215|Kunlik savdo
+216|Kunlik bajarilgan buyurtmalar
+217|Kunlik yangi fuqarolar
+218|fuqaro
+219|namoyish fuqarosi
+220|Bozorlar boʻyicha oʻrtacha narx
+221|Pul qayerda
+222|Pul aylanish tezligi: 30 kundagi savdoning muomaladagi USDC ga nisbati. Jini: 0 hammada teng ekanini, 1 hammasi bitta fuqaroda ekanini bildiradi.
+223|Butun iqtisodiyotning ommaviy koʻrsatkichlari.
+224|Birinchi sotuv
+225|Birinchi xarid
+226|Saylovchi
+227|Oʻnta buyurtma
+228|Malakali
+229|Biznesda
+230|Lavozimda boʻlgan
+231|Hakam
+232|Biznes egasi
+233|Eʼlonlarim
+234|Biznes sahifasini tahrirlash
+235|buyurtma
+236|yopiq
+237|Yopish
+238|Qayta ochish
+239|Oʻchirish
+240|Bu eʼlon butunlay oʻchirilsinmi?
+241|Hali eʼloning yoʻq.
+242|Eʼlonni tahrirlash
+243|Suratlar
+244|Muqova
+245|Surat qoʻshish
+246|yana ruxsat etiladi
+247|Suratni almashtirish uchun eskisida Olib tashlashni belgila va yangisini qoʻsh.
+248|Bu buyurtma bekor qilinib, pul qaytarib olinsinmi?
+249|Buyurtmani bekor qilish
+250|Nizo
+251|Pul kafolat hisobida qoladi. Sotuvchi pulni qaytarishi yoki xaridor tasdiqlashi mumkin; qolganini fuqarolar sudi hal qiladi.
+252|Nimadir notoʻgʻri
+253|Nima notoʻgʻri ketdi?
+254|Nizo ochish
+255|Rasmni olib tashlash
+256|Biznes sahifasi oʻchirilsinmi? Eʼlonlaring qoladi.
+257|Biznes sahifasini oʻchirish
+258|Suratni olib tashlash
+259|bekor qilingan
+260|Buyurtma bekor qilindi. USDC hamyoningga qaytdi.
+261|Nizo ochildi. Pul hal boʻlguncha kafolat hisobida qoladi.
+262|Sharh olib tashlandi.
+263|Eʼlon yangilandi.
+264|Eʼlon qayta ochildi.
+265|Eʼlon yopildi. Uni istalgan vaqtda qayta ochishing mumkin.
+266|Eʼlon oʻchirildi.
+267|Surat olib tashlandi.
+268|Rasm olib tashlandi.
+269|Biznes sahifasi oʻchirildi. Eʼlonlaring profilingda qoladi.
+270|Buyurtma bekor qilindi
+271|Lenta
+272|Reytinglar
+273|Xabarlar
+274|Xabar
+275|Barcha mamlakatlar
+276|Mahalliy hudud
+277|Butun mamlakat
+278|Hammasi
+279|Buyurtma berish
+280|Eng yangilari
+281|Eng koʻp yoqqanlari
+282|Eng past narx
+283|Yoqdi
+284|Yoqmadi
+285|Sharhlar
+286|Hali sharh yoʻq. Sharhni faqat buyurtmani yakunlagan xaridorlar yozishi mumkin.
+287|Avval sotuvchidan soʻra
+288|Suratlar (6 tagacha)
+289|Suratlar hajmi avtomatik oʻzgartiriladi. Birinchisi muqova.
+290|Biznes sahifangni yarat
+291|Tashuvchi (avtomatik topildi)
+292|Sharhing
+293|Sharh yozish
+294|Yulduzlar
+295|Qanday boʻldi?
+296|CV dan nima oʻqiganimizni tekshir
+297|Tasdiqlamaguningcha hech narsa saqlanmaydi. Notoʻgʻri boʻlgan hamma narsani tuzat. CV faylining oʻzi saqlanmaydi.
+298|Sarlavha
+299|Profilimga saqlash
+300|Bekor qilish
+301|Qoʻshish
+302|Biznes sahifang
+303|Biznes nomi
+304|Nimani taklif qilasan?
+305|Doʻkon, ustaxona, kabinet, ferma rastasi: taklif qilganlaringni toʻplaydigan bitta sahifa. Faqat nom kerak; qolganini xohlagan vaqtda qoʻsh.
+306|Biznes haqida (ixtiyoriy)
+307|Rasm yoki logotip (ixtiyoriy)
+308|Ommaviy sahifani koʻrish
+309|Mahsulotlar
+310|Xizmatlar
+311|Mahsulotlar va xizmatlar
+312|Oziq-ovqat va mahalliy mahsulotlar
+313|Tahrirlash
+314|Taklifda
+315|Biznes
+316|javob kutmoqda
+317|sen bilan bogʻlanmoqchi
+318|Hali suhbat yoʻq. Eʼlondagi «Sotuvchidan soʻra» yoki profildagi «Xabar» tugmasidan foydalan.
+319|Haqida
+320|Barcha xabarlar
+321|Bu namoyish fuqarosi va u xabarlarga javob bera olmaydi.
+322|Bu suhbat yopiq.
+323|Soʻroving kutmoqda. U qabul qilingach, yana yozishing mumkin.
+324|Oʻzingni tanishtir. Birinchi xabar aloqa soʻrovi hisoblanadi.
+325|Xabar yozish
+326|Yuborish
+327|Reytinglar va statistika
+328|Muomaladagi USDC
+329|Obroʻ
+330|Bajarilgan buyurtmalar, yaxshi sharhlar, tekshirilgan malakalar, ovoz berish va lavozim orqali qozoniladi. Pul qaytarishlar uni kamaytiradi.
+331|Hali hech kimda ball yoʻq.
+332|Jamoatchilik hissasi
+333|Bajarilgan sotuvlar orqali milliy xazinaga toʻlangan soliq.
+334|Hali soliq toʻlanmagan.
+335|Mamlakatlar ligasi
+336|Bozorlar boʻyicha savdo
+337|Yangi kelgan
+338|Rezident
+339|Ishonchli fuqaro
+340|Usta
+341|Millat tayanchi
+342|Surating
+343|Surat yuklash
+344|Profilimni CV dan toʻldirish
+345|CV fayli (PDF, Word .docx yoki matn)
+346|CV ni oʻqish
+347|Biz uni oʻqiymiz, topganimizni koʻrsatamiz, sen esa tasdiqlaysan. Fayl saqlanmaydi.
+348|Kafel ustasi, 12 yillik tajriba
+349|Boshqa sahifalaringga havolalar
+350|Doʻkoning, ustaxonang yoki kabineting uchun sahifa. U profilingda koʻrinadi va taklif qilganlaringni toʻplaydi.
+351|Surat saqlandi.
+352|Biznes sahifang saqlandi.
+353|Rahmat. Sharhing ommaviy.
+354|Profil CV dan toʻldirildi. Uni tekshir va notoʻgʻri boʻlgan hamma narsani tuzat.
+355|Pasport
+356|Pasportingni och
+357|Ochish uchun tegin
+358|Namoyish
+359|Xush kelibsan, fuqaro. Bu sening pasporting. Uni och.
+360|Maʼlumotlarimni tahrirlash
+361|Gubernator
+362|Hali gubernator yoʻq
+363|Sen ovoz berding.
+364|Ovoz ber yoki nomzod boʻl.
+365|Mamlakating, uning soliqlari va unga tegishli narsalar.
+366|Reyestr
+367|Maʼlumotlaring va malakalaring.
+368|roʻyxatda
+369|Xizmatlar, tovarlar va mahalliy mahsulotlar sotib ol.
+370|Ustaxona
+371|Xizmat yoki mahsulot taklif qil.
+372|eʼlonda
+373|Pochta
+374|Buyurtmalar, yetkazishlar va kuzatuv raqamlari.
+375|USDC, har bir harakati bilan.
+376|Sud
+377|Nizolarni fuqarolar hakamlari hal qiladi. Keyinroq ochiladi.
+378|Bojxona
+379|Mamlakatlar oʻrtasidagi savdo. Keyinroq ochiladi.
+380|Birinchi qadamlaring
+381|Test USDC ni ol
+382|Qayerda yashashing va nima bilan shugʻullanishingni yoz
+383|Xizmat yoki mahsulot taklif qil
+384|Gubernatorga ovoz ber
+385|Bir marta sotib ol yoki sot
+386|Bir fuqaro seni gubernatorlikka nomzod qilib koʻrsatdi.
+387|Assambleyada javob berish
+388|Fuqarolar har oy gubernator saylaydi. Gubernator soliqlarni belgilangan chegaralarda belgilaydi.
+389|Birinchi saylov hal qiladi.
+390|Soliqlarni oʻzgartirish
+391|Chegaralar: xizmatlar 1-5%, tovarlar 0,5-2%. Faqat yangi buyurtmalarga qoʻllaniladi.
+392|Saylov
+393|Yopiladi
+394|berilgan ovoz
+395|ovoz
+396|Nomzod qilgan
+397|Ovozing
+398|Ovoz berish
+399|Hali nomzod yoʻq. Birinchi boʻl.
+400|seni gubernatorlikka nomzod qilib koʻrsatdi.
+401|Qabul qilish
+402|Rad etish
+403|Nomzodligimni qaytarib olish
+404|Nomzod boʻlish
+405|Gubernator sifatida nima qilasan?
+406|Boshqa fuqaroni nomzod qilish
+407|Raqam har bir pasportda bor. Fuqaro roʻyxatda paydo boʻlishidan oldin rozilik berishi kerak.
+408|Nomzod qilish
+409|Bu yerda faqat shu mamlakat fuqarolari ovoz bera oladi.
+410|Rasmiy axborotnoma
+411|Hali hech narsa eʼlon qilinmagan.
+412|Sen gubernatorlikka nomzodsan.
+413|Nomzodlik yuborildi. Fuqaro rozi boʻlganda roʻyxatda paydo boʻladi.
+414|Nomzodlik rad etildi.
+415|Sen endi nomzod emassan.
+416|Ovozing qayd etildi. Saylov yopilguncha uni oʻzgartirishing mumkin.
+417|Soliqlar yangilandi va axborotnomada eʼlon qilindi.
+418|toʻxtatilgan
+419|Bu hisob toʻxtatilgan. support@econarca.com manziliga yoz.
+420|Qidirish
+421|Toifa
+422|Barcha toifalar
+423|Eʼlonlarni qidirish
+424|Dizayn
+425|Dasturlash
+426|Yozish va tarjima
+427|Oʻqitish
+428|Biznes va buxgalteriya
+429|Foto va video
+430|Qurilish va taʼmirlash
+431|Santexnika
+432|Elektr ishlari
+433|Boʻyash
+434|Oshxonalar va oʻrnatish
+435|Bogʻ
+436|Tozalash
+437|Uy
+438|Kiyim
+439|Hunarmandchilik
+440|Ovqat va ichimlik
+441|Elektronika
+442|Goʻzallik
+443|Velosipedlar va sport
+444|Musiqa
+445|Kitoblar
+446|Mebel
+447|Novvoyxona
+448|Meva va sabzavotlar
+449|Sut mahsulotlari va tuxum
+450|Taomlar
+451|Asal va murabbolar
+452|Boshqa
+453|Taklif qilish
+454|Taklif havolang
+455|Bu havolani ulash. U orqali qoʻshilganlar sen tanishtirgan fuqarolardir.
+456|Sen tanishtirgan fuqarolar
+457|Hali hech kim.
+458|Har oy platforma foydasining 49% fuqarolar oʻrtasida hissaga qarab taqsimlanadi: sen tanishtirgan fuqarolardan tushgan komissiyalar (ularning birinchi 24 oyi) va oʻz sotuvlaringdan tushgan komissiyalarning 70%, sadoqatga qarab oshirilgan. Faqat roʻyxatdan oʻtish uchun hech narsa toʻlanmaydi.
+459|qoʻshildi
+460|Import boji
+461|Boshqa mamlakatdan sotib olingan tovarlar uchun xaridor mamlakatiga import boji toʻlanadi. Har bir hukumat oʻz stavkasini 0 dan 5% gacha belgilaydi.
+462|Eksport
+463|Import
+464|Mamlakatlar oʻrtasidagi savdo
+465|Sotuvchiga avtomatik oʻtkaziladi:
+466|agar nizo ochmasang.
+467|Hisobimni oʻchirish
+468|Profiling, eʼlonlaring, xabarlaring va biznes sahifang oʻchiriladi. Buyurtmalar va sharhlar isming boʻlmagan holda qoladi. Buni qaytarib boʻlmaydi.
+469|Avval ochiq buyurtmalaringni yakunla yoki bekor qil.
+470|Hisob oʻchirildi.
+471|Import boji %
+472|bajarilgan sotuv
+473|Nusxalash
+474|Bosqichma-bosqich toʻlov (ixtiyoriy)
+475|Bosqichlab bajariladigan ish uchun. Xaridor hammasini kafolat hisobiga toʻlaydi va har bir bosqichni tugaganda oʻtkazadi.
+476|Bosqich
+477|Ulush %
+478|Har bir bosqichga nom va foizdagi ulush kerak.
+479|Bosqichlar faqat xizmatlar va joyida ish uchun.
+480|Har biri kamida 5% va jami 100% boʻlgan ikkitadan toʻrttagacha bosqich ishlat.
+481|Bu bosqichni oʻtkazib boʻlmaydi.
+482|Bosqichlarni tartib bilan oʻtkaz.
+483|Bosqichma-bosqich toʻlangan
+484|Bu bosqichni oʻtkazish
+485|oʻtkazilgan
+486|kafolat hisobida
+487|Bosqich sotuvchiga oʻtkazildi.
+488|Xaridorga qaytarildi
+489|Gazeta
+490|Rasmiy axborotnoma yonida fuqarolarning eʼlonlari va ish takliflari.
+491|Eʼlon
+492|Ish taklifi
+493|Qidirilmoqda
+494|Tadbir
+495|Hammasi
+496|Eʼlon joylash
+497|Turi
+498|Matn
+499|Bu mamlakat gazetasida faqat uning fuqarolari eʼlon joylashi mumkin.
+500|Eʼlonga sarlavha ber.
+501|Eʼlon turini tanla.
+502|Cheklov kuniga uchta eʼlon.
+503|Eʼloning gazetada.
+504|Eʼlon olib tashlandi.
+505|Hali eʼlon yoʻq. Birinchi boʻlib joyla.
+506|Gazetani oʻqish
+507|Rasmiy axborotnoma
+508|Kompaniya
+509|Kompaniya ommaviy nom va jamoadir. Har kim baribir oʻz eʼlonlari uchun haq oladi.
+510|Takliflar
+511|seni qoʻshilishga taklif qilmoqda:
+512|Kompaniya tashkil etish
+513|Kompaniya nomi
+514|Kompaniya haqida
+515|Kompaniyani tashkil etish
+516|Odamlar
+517|Asoschi
+518|Aʼzo
+519|taklif qilingan
+520|Fuqaroni taklif qilish
+521|Kompaniyani tahrirlash
+522|Bu kompaniya yopilsinmi? Uning eʼlonlari sotuvchilarda qoladi.
+523|Kompaniyani yopish
+524|Kompaniyadan chiqish
+525|Bu nom ostida hali hech narsa taklif qilinmagan.
+526|Buni kompaniya nomidan taklif qilish
+527|Taklif qilgan
+528|Ish joyi
+529|Kompaniyamga taklif qilish
+530|taklif javobingni kutmoqda.
+531|Boshqalar bilan bitta nom ostida ishla.
+532|Kompaniya tashkil etildi. Birga ishlaydigan odamlaringni taklif qil.
+533|Saqlandi.
+534|Taklif yuborildi. U ularning pasportida koʻrinadi.
+535|Kompaniyaga xush kelibsan.
+536|Taklif rad etildi.
+537|Kompaniyadan chiqding.
+538|Kompaniyadan chiqarildi.
+539|Kompaniya yopildi.
+540|Kompaniyaga nom ber.
+541|Sen allaqachon kompaniya aʼzosisan. Avval undan chiq.
+542|Bu nomdagi kompaniya allaqachon mavjud.
+543|Buni faqat asoschi qila oladi.
+544|Bu raqamli fuqaro yoʻq.
+545|Hozircha kompaniyada 50 kishigacha boʻlishi mumkin.
+546|Bu taklif endi amal qilmaydi.
+547|Asoschi chiqa olmaydi. Buning oʻrniga kompaniyani yop.
+548|Hokim
+549|Hali hokim yoʻq
+550|Hokim shahar nomidan gapiradi. Uni har oy shu yerda yashovchi fuqarolar saylaydi.
+551|Bu yerda uch fuqaro yashaganda hokim saylanadi.
+552|fuqaro shu yerda yashaydi
+553|Hokim sifatida nima qilasan?
+554|Bu yerda ishtirok etish uchun maʼlumotlaringda shahringni koʻrsat.
+555|Bu yerda hali hech kim yashamaydi.
+556|Bu shahardan eʼlonlar
+557|Bu shahardan hali hech narsa taklif qilinmagan.
+558|Buni faqat shu shaharda yashovchi fuqarolar qila oladi.
+559|Sen nomzodlar roʻyxatidasan.
+560|Nomzodlik qaytarib olindi.
+561|Ovozing qayd etildi.
+562|Bu nomzod roʻyxatda yoʻq.
+563|Eʼlon qilingan komissiya oʻzgarishi
+564|Yangi stavkalar shu sanadan sotib olingan buyurtmalarga qoʻllaniladi:
+565|Bugun
+566|Shahar, shaharcha yoki qishloq
+567|Shahringni, shaharchangni yoki qishlogʻingni yoz. Roʻyxatni toraytirish uchun tuman yoki viloyatni qoʻsh.
+568|Joy nomlari: GeoNames, CC BY 4.0.
+569|Guruhlar
+570|Kasb, qiziqish yoki joy atrofida boshqalar bilan birlash. Post yoz, izoh qoldir va boshqa aʼzolar bilan tanish.
+571|qoʻshilish soʻrovi javobingni kutmoqda.
+572|Guruhlarni qidirish
+573|Mavzu
+574|Barcha mavzular
+575|Faqat mening mamlakatim
+576|Guruhlarim
+577|Butun dunyoda
+578|yopiq guruh
+579|aʼzo
+580|soʻralgan
+581|Mos guruh yoʻq. Birinchisini yarat.
+582|Guruh yaratish
+583|Guruh nomi
+584|Guruh nima haqida?
+585|Kim uchun?
+586|Yopiq guruh: odamlar qoʻshilishni soʻraydi va postlarni faqat aʼzolar oʻqiydi
+587|Guruhni yaratish
+588|Yaratgan
+589|Qoʻshilish uchun kir
+590|Qoʻshilishni soʻrash
+591|Guruhga qoʻshilish
+592|Soʻrovni qaytarib olish
+593|Guruhdan chiqish
+594|Barcha guruhlar
+595|Guruh bilan biror narsa ulash
+596|Surat (ixtiyoriy)
+597|Joylash
+598|Bu yopiq guruh. Uning postlarini faqat aʼzolar oʻqiydi.
+599|Izoh yozish
+600|Bu post olib tashlansinmi?
+601|Postni olib tashlash
+602|Hali hech narsa joylanmagan. Birinchi boʻl.
+603|Aʼzolar
+604|Egasi
+605|Guruhni tahrirlash
+606|Bu guruh va uning postlari oʻchirilsinmi?
+607|Guruhni oʻchirish
+608|sen aʼzo boʻlgan guruh.
+609|Kasbing yoki qiziqishing bir xil boʻlgan odamlar bilan tanish.
+610|Kasblar va qurilish
+611|Dehqonchilik va bogʻdorchilik
+612|Ovqat va pazandalik
+613|Texnologiya
+614|Hunarmandchilik va ijod
+615|Mahalliy hayot
+616|Madaniyat va sanʼat
+617|Sport va tabiat
+618|Taʼlim va tillar
+619|Guruh yaratildi. Odamlarni jalb qilish uchun uning sahifasini ulash.
+620|Sen guruhdasan.
+621|Soʻrov yuborildi. Guruh egasi hal qiladi.
+622|Guruhdan chiqding.
+623|Guruhdan chiqarildi.
+624|Guruh oʻchirildi.
+625|Guruhga nom ber.
+626|Bu nomdagi guruh allaqachon mavjud.
+627|Beshtagacha guruhni boshqarishing mumkin.
+628|Buni faqat guruh egasi qila oladi.
+629|Avval guruhga qoʻshil.
+630|Bu guruh endi mavjud emas.
+631|Egasi chiqa olmaydi. Buning oʻrniga guruhni oʻchir.
+632|Biror narsa yoz yoki surat qoʻsh.
+633|Cheklov kuniga yigirmata post.
+634|Bu post endi mavjud emas.
+635|Avval izoh yoz.
+636|Bu postni olib tashlay olmaysan.
+637|Bu izohni olib tashlay olmaysan.
+638|Sotib olish va sotish
+639|Mening mamlakatim
+640|Butun iqtisodiyot
+641|Yordam
+642|Sotib olish
+643|Biznes sahifam
+644|Mamlakat bosh sahifasi
+645|Mening shahrim
+646|Menyu
+647|Qanday ishlaydi
+648|Menga koʻrsat
+649|Taklif qilinayotgan hamma narsa: xizmatlar, joyida ish, doʻkon tovarlari, ishlatilgan buyumlar va mahalliy oziq-ovqat. Mamlakat, shahar, bozor yoki toifa boʻyicha saralash.
+650|Xizmat, bajara oladigan ishing, mahsulot yoki endi kerak boʻlmagan narsani taklif qil. Narxni sen belgilaysan; xaridorlar kafolat hisobiga toʻlaydi.
+651|Taklifingni tahrirla, toʻxtat yoki oʻchir va suratlarini almashtir.
+652|Nima sotib olganing va nima sotganing. Bu yerda yetkazishni belgila, tasdiqla, bosqichni oʻtkaz, bekor qil, pulni qaytar yoki nizo och.
+653|Balansing va har bir kirim va chiqim toʻlovi. Pilotda bu yerda bepul test USDC olasan.
+654|Shaxsiy suhbatlar. Yangi kontakt avval soʻraydi; sen qabul qilasan yoki rad etasan.
+655|Doʻkoning, ustaxonang yoki xizmating uchun eʼlonlaring joylashgan ommaviy sahifa.
+656|Boshqalar bilan bitta nom ostida ishla. Odamlarni taklif qil; har kim baribir oʻz eʼlonlari uchun haq oladi.
+657|Mamlakatingning beshta bozori, xazinasi, gubernatori va soʻnggi eʼlonlari.
+658|Har oy gubernator sayla, nomzod boʻl va gubernator belgilagan soliqlarni koʻr.
+659|Rasmiy axborotnoma yonida fuqarolarning eʼlonlari, ish takliflari va tadbirlari.
+660|Shahring yoki qishlogʻingning odamlari va eʼlonlari, shuningdek saylangan hokimi.
+661|Xaridor va sotuvchi oʻrtasidagi nizolarni qurʼa orqali tanlangan uch fuqaro hal qiladi. Seni ham chaqirishlari mumkin.
+662|Har bir mamlakat chet eldan sotib olingan tovarlarga oladigan import boji va mamlakatlar oʻrtasidagi savdo.
+663|Eng yaxshi obroʻli fuqarolar, eng katta hissa qoʻshganlar va mamlakatlarning taqqoslanishi.
+664|Taklif havolang va haqiqiy savdo olib keladigan fuqarolar oʻrtasida taqsimlanadigan oylik bonus.
+665|Sening uying: shaxsing, obroʻying, qozongan muhrlaring va har bir muassasaga eshiklar.
+666|Surat, joy, kasb, malakalar, CV, ijtimoiy havolalar va parol.
+667|Boshqa fuqarolar seni qanday koʻradi.
+668|Xarita: qitʼalar, mamlakatlar va shaharlar. Atrofni koʻrish uchun istalgan ochiq mamlakatga kir.
+669|Fuqarolari, ishlab chiqarishi va soliq stavkalari bilan barcha mamlakatlar.
+670|Pulning har bir birligi hisobga olinganining isboti va komissiyaning har qanday eʼlon qilingan oʻzgarishi.
+671|Econarca dagi hamma narsa va har bir qism nima uchunligi.
+672|Econarca nima, birinchi oʻn daqiqang va xarid qanday amalga oshadi.
+673|Menyu boʻylab qisqa sayohat. Yarim daqiqa oladi.
+674|Biror narsa tushunarsiz boʻlsa yoki ishlamasa, bizga yoz.
+675|Econarca qanday ishlaydi
+676|Econarca bir-biri bilan haqiqiy narsalar savdosini qiladigan odamlar millatidir: xizmatlar, joyida ish, doʻkon tovarlari, ishlatilgan buyumlar va mahalliy oziq-ovqat.
+677|Sen oʻz mamlakatingning fuqarosisan. Fuqarolar gubernator saylaydi, sotganlaridan kichik soliq toʻlaydi va nizolarni oʻz sudlarida hal qiladi.
+678|Pilot davomida barcha pul test USDC hisoblanadi. Bu yerda hali hech narsa haqiqiy pul turmaydi va haqiqiy pul keltirmaydi.
+679|Birinchi oʻn daqiqang
+680|Pasportingni ol
+681|Roʻyxatdan oʻt, mamlakatingni va shahringni, shaharchangni yoki qishlogʻingni tanla.
+682|Hamyonni och va xarid qilishni sinab koʻrish uchun bepul test pulini ol.
+683|Nima bilan shugʻullanishingni ayt
+684|Kasbingni, koʻnikmalaringni, suratingni va malakalaringni qoʻsh yoki CV yukla.
+685|Biror narsa taklif qil
+686|Sotish boʻlimini och va xizmat, ish, mahsulot yoki buyumni surat va narx bilan joyla.
+687|Biror narsa sotib ol
+688|Uni Sotib olish boʻlimida top va toʻla. Pul sen toʻlagan narsani olguningcha kafolat hisobida kutadi.
+689|Ishtirok et
+690|Gubernatoringga ovoz ber, guruhga qoʻshil, gazetani oʻqi.
+691|Xarid qanday amalga oshadi
+692|Sen toʻlaysan. Pul hamyoningdan chiqib, kafolat hisobida kutadi. Sotuvchi unga hali tega olmaydi.
+693|Sotuvchi yetkazadi va buyurtmani yetkazildi deb belgilaydi, posilkalar uchun kuzatuv raqami bilan.
+694|Sen tasdiqlaysan va sotuvchi haq oladi. 7 kun hech narsa qilmasang, buyurtma puli oʻzi oʻtkaziladi.
+695|Biror narsa notoʻgʻri boʻlsa, nizo och. Sotuvchi pulingni qaytarishi mumkin yoki uch fuqarodan iborat hakamlar hal qiladi.
+696|Pul qayerga ketadi
+697|Xaridor koʻrsatilgan narxni toʻlaydi. Sotuvchi uni platforma komissiyasi va mamlakat soligʻi ayirilgan holda oladi; ikkalasi ham xariddan oldin har bir eʼlonda koʻrsatiladi.
+698|Soliq sotuvchi mamlakatining xazinasiga tushadi. Stavkalar ommaviy va gubernator ularni faqat belgilangan chegaralarda oʻzgartira oladi.
+699|Har bir menyu nima qiladi
+700|Savoling bormi? Shu manzilga yoz:
+701|Econarca ga xush kelibsan
+702|Fuqarolar taklif qilayotgan hamma narsa, yaqiningda yoki istalgan joyda.
+703|Mehnatingni, mahsulotlaringni yoki endi kerak boʻlmagan buyumlarni taklif qil.
+704|Sotib olgan va sotganlaringni kuzat. Tasdiqla yoki nizo och.
+705|Shaxsing va mamlakating muassasalariga eshiklar.
+706|Bu sening balansing. Hamyonni ochish uchun unga tegin.
+707|Econarca ning har bir qismi, nima uchunligi haqida bir qator bilan. Qoʻllanma ham shu yerda.
+708|Keyingisi
+709|Oʻtkazib yuborish
+710|Tayyor
+711|Bu qanday sahifa?
+712|Bizneslar
+713|Bizneslar va mutaxassislar
+714|Mamlakat, shahar va kasb boʻyicha doʻkonlar, ustaxonalar, fermalar va mutaxassislar.
+715|Mutaxassislar
+716|Soha
+717|Barcha sohalar
+718|Kasb
+719|Barcha kasblar
+720|Ism yoki xizmat
+721|taklif qiladi
+722|Hali hech kim mos kelmaydi. Filtrlarni oʻzgartir.
+723|Hech qanday biznes mos kelmaydi. Filtrlarni oʻzgartir yoki oʻzingnikini yarat.
+724|Kasb yoki soha
+725|Eng yaqinini tanla
+726|Vergul bilan ajratilgan xizmatlar yoki mahsulotlar (ixtiyoriy)
+727|Kasb koʻrsatsang, sahifang bizneslar katalogida shu kasb va shahring ostida koʻrinadi.
+728|Qurilish va taʼmirlash
+729|Umumiy quruvchi
+730|Gʻishtchi va toshchi
+731|Duradgor va yogʻoch ustasi
+732|Tom ustasi
+733|Kafel ustasi
+734|Suvoqchi va gipsokarton oʻrnatuvchi
+735|Boʻyoqchi va pardozchi
+736|Pol yotqizuvchi
+737|Deraza va eshik oʻrnatuvchi
+738|Issiqlik izolyatsiyasi va fasad oʻrnatuvchi
+739|Beton va poydevor
+740|Havoza oʻrnatuvchi
+741|Buzish va yer ishlari
+742|Yoʻlak yotqizish va obodonlashtirish pudratchisi
+743|Meʼmor
+744|Konstruktor muhandis
+745|Yer oʻlchovchi
+746|Qurilish maydoni rahbari
+747|Interyer dizayneri
+748|Muhandislik tizimlari va uy taʼmiri
+749|Santexnik
+750|Elektrik
+751|Isitish muhandisi
+752|Gaz uskunalari oʻrnatuvchi
+753|Konditsionerlash va shamollatish
+754|Quyosh panellari oʻrnatuvchi
+755|Chilangar
+756|Maishiy texnika taʼmiri
+757|Har ishga usta
+758|Moʻri tozalovchi
+759|Zararkunandalarga qarshi kurash
+760|Signalizatsiya va kamera oʻrnatuvchi
+761|Quduq qazish va suv tizimlari
+762|Lift texnigi
+763|Tozalash, bogʻ va uy-roʻzgʻor
+764|Uy tozalash
+765|Ofis va tijorat binolarini tozalash
+766|Deraza yuvish
+767|Gilam va yumshoq mebel tozalash
+768|Kir yuvish va dazmollash
+769|Bogʻbon
+770|Daraxt parvarishlovchi
+771|Uy xizmatchisi
+772|Koʻchish
+773|Chiqindi va qurilish qoldiqlarini olib chiqish
+774|Qor tozalash
+775|Transport vositalari va tashish
+776|Avtomexanik
+777|Avtoelektrik
+778|Kuzov taʼmiri va avtomobil boʻyash
+779|Shina xizmati
+780|Avtomobil yuvish va parvarish
+781|Texnik koʻrik
+782|Mototsikl taʼmiri
+783|Velosiped taʼmiri
+784|Taksi va shaxsiy haydovchi
+785|Kuryer va yetkazib berish
+786|Yuk tashish
+787|Avtobus haydovchisi
+788|Evakuator va yoʻldagi yordam
+789|Haydovchilik instruktori
+790|Avtomobil va mikroavtobus ijarasi
+791|Qishloq xoʻjaligi texnikasi taʼmiri
+792|Qayiq taʼmiri va xizmatlari
+793|Qishloq xoʻjaligi, oʻrmonchilik va baliqchilik
+794|Gʻallachi fermer
+795|Sabzavot yetishtiruvchi
+796|Meva yetishtiruvchi
+797|Chorvador
+798|Sut fermeri
+799|Parranda va tuxum
+800|Asalarichi
+801|Uzumchi
+802|Choʻpon
+803|Baliqchi va baliq yetishtiruvchi
+804|Oʻrmonchi va daraxt kesuvchi
+805|Koʻchatxona
+806|Qishloq xoʻjaligi pudratchisi
+807|Qoʻziqorin yetishtiruvchi
+808|Koʻkat va gul yetishtiruvchi
+809|Agronom
+810|Qandolat va tortlar
+811|Qassob
+812|Pishloq ustasi
+813|Restoran
+814|Kafe
+815|Fastfud va olib ketish
+816|Ketering
+817|Oshpaz
+818|Barmen va barista
+819|Ofitsiant
+820|Murabbolar va uy taomlari
+821|Pivo zavodi, vino zavodi yoki spirt zavodi
+822|Oziq-ovqat doʻkoni
+823|Bozor rastasi
+824|Tegirmonchi
+825|Muzqaymoq va shirinliklar
+826|Doʻkonlar va tovarlar
+827|Kiyim va poyabzal
+828|Elektronika va telefonlar
+829|Kompyuterlar va aksessuarlar
+830|Uy va bogʻ tovarlari
+831|Qurilish materiallari
+832|Asboblar va xoʻjalik mollari
+833|Kitoblar va kanselyariya
+834|Oʻyinchoqlar va bolalar tovarlari
+835|Sport tovarlari
+836|Kosmetika va atirlar
+837|Zargarlik buyumlari va soatlar
+838|Gullar va oʻsimliklar
+839|Uy hayvonlari uchun tovarlar
+840|Dorixona va salomatlik mahsulotlari
+841|Antikvariat va kolleksiya buyumlari
+842|Avtomobil ehtiyot qismlari
+843|Ishlatilgan buyumlar doʻkoni
+844|Sovgʻalar va esdaliklar
+845|Musiqa asboblari
+846|Onlayn doʻkon
+847|Hunarmandchilik va ishlab chiqarish
+848|Tikuvchi
+849|Etikdoʻz
+850|Mebel ustasi
+851|Temirchi va metallga ishlov beruvchi
+852|Payvandchi
+853|Kulol va keramika
+854|Shisha ustasi
+855|Zargar
+856|Charm ustasi
+857|Yumshoq mebel ustasi
+858|Bosmaxona
+859|Toshtarosh
+860|Toʻqish va toʻqimachilik
+861|Sham va sovun ustasi
+862|Oʻyinchoq ustasi
+863|Tokar va CNC operatori
+864|3D chop etish
+865|Qadoqlash ishlab chiqaruvchisi
+866|Zavod operatori
+867|Soat taʼmiri
+868|Telefon va elektronika taʼmiri
+869|Texnologiya va dasturiy taʼminot
+870|Dasturiy taʼminot ishlab chiquvchisi
+871|Veb-dasturchi
+872|Mobil ilova dasturchisi
+873|Oʻyin dasturchisi
+874|Maʼlumotlar tahlilchisi
+875|Sunʼiy intellekt va mashinali oʻqitish muhandisi
+876|Tizim administratori
+877|Kiberxavfsizlik mutaxassisi
+878|IT yordam va kompyuter taʼmiri
+879|Tarmoq oʻrnatuvchi
+880|Maʼlumotlar bazasi administratori
+881|Dasturiy taʼminot testeri
+882|UX va UI dizayneri
+883|Elektronika va oʻrnatilgan tizimlar muhandisi
+884|Robototexnika muhandisi
+885|Bulutli va xosting xizmatlari
+886|Dizayn, media va sanʼat
+887|Grafik dizayner
+888|Illyustrator
+889|Fotograf
+890|Videograf va video montajchi
+891|Animator va 3D rassom
+892|Musiqachi
+893|Xonanda
+894|DJ va ovoz texnigi
+895|Aktyor va ijrochi
+896|Rassom va haykaltarosh
+897|Yozuvchi va kopirayter
+898|Jurnalist
+899|Tarjimon va ogʻzaki tarjimon
+900|Ovoz aktyori
+901|Moda dizayneri
+902|Tatuirovka ustasi
+903|Muharrir va korrektor
+904|Marketing va savdo
+905|Raqamli marketing
+906|Ijtimoiy tarmoqlar menejeri
+907|SEO mutaxassisi
+908|Reklama
+909|Jamoatchilik bilan aloqalar
+910|Savdo agenti
+911|Bozor tadqiqoti
+912|Tadbirlar promouteri
+913|Brend maslahatchisi
+914|Qoʻngʻiroqlar markazi va mijozlarni qoʻllab-quvvatlash
+915|Biznes, moliya va huquq
+916|Buxgalter
+917|Hisobchi
+918|Soliq maslahatchisi
+919|Auditor
+920|Yurist
+921|Notarius
+922|Moliyaviy maslahatchi
+923|Sugʻurta agenti
+924|Biznes maslahatchi
+925|Xodimlarni tanlash va HR
+926|Loyiha menejeri
+927|Virtual yordamchi
+928|Kotib va ofis maʼmuriyati
+929|Koʻchmas mulk agenti
+930|Mulk boshqaruvchisi
+931|Bojxona brokeri
+932|Kredit va ipoteka brokeri
+933|Kompaniya asoschisi yoki rahbari
+934|Taʼlim va oʻqitish
+935|Maktab oʻqituvchisi
+936|Xususiy repetitor
+937|Til oʻqituvchisi
+938|Musiqa oʻqituvchisi
+939|Bogʻcha tarbiyachisi
+940|Universitet oʻqituvchisi
+941|Kasbiy taʼlim oʻqituvchisi
+942|Sport murabbiyi
+943|Raqs oʻqituvchisi
+944|Imtihonlarga tayyorlash
+945|Maxsus ehtiyojlar pedagogi
+946|Kutubxonachi
+947|Onlayn kurs muallifi
+948|Salomatlik va parvarish
+949|Shifokor
+950|Tish shifokori
+951|Hamshira
+952|Farmatsevt
+953|Fizioterapevt
+954|Psixolog va terapevt
+955|Optik
+956|Dietolog
+957|Doya
+958|Keksalarni parvarish qilish
+959|Enaga
+960|Massajchi
+961|Veterinar
+962|Tish texnigi
+963|Tez yordam feldsheri
+964|Logoped
+965|Tibbiy laboratoriya texnigi
+966|Goʻzallik va farovonlik
+967|Sartarosh-stilist
+968|Sartarosh
+969|Kosmetolog
+970|Manikyur va pedikyur
+971|Vizajist
+972|Spa va sauna
+973|Shaxsiy murabbiy
+974|Yoga va pilates instruktori
+975|Turizm, mehmondoʻstlik va tadbirlar
+976|Mehmonxona yoki mehmon uyi
+977|Qishloq turizmi
+978|Gid
+979|Sayohat agenti
+980|Tadbirlar rejalashtiruvchisi
+981|Toʻy xizmatlari
+982|Bolalar animatori
+983|Zal ijarasi
+984|Lager
+985|Togʻ va changʻi gidi
+986|Resepshn xodimi
+987|Energetika, sanoat va atrof-muhit
+988|Elektr muhandisi
+989|Mexanika muhandisi
+990|Kimyo muhandisi
+991|Qurilish muhandisi
+992|Sanoat texnigi
+993|Togʻ-kon va karyerlar
+994|Neft va gaz
+995|Qayta tiklanadigan energiya
+996|Suv va kanalizatsiya
+997|Qayta ishlash va chiqindilarni boshqarish
+998|Ekologik maslahatchi
+999|Laborant
+1000|Sifat nazoratchisi
+1001|Mehnat xavfsizligi mutaxassisi
+1002|Logistika va savdo
+1003|Ombor xodimi
+1004|Yuk ekspeditori
+1005|Ulgurji savdogar
+1006|Qadoqlovchi
+1007|Dispetcher
+1008|Pochta xizmatlari
+1009|Kemachilik va port xizmatlari
+1010|Aviatsiya xizmatlari
+1011|Temir yoʻl xizmatlari
+1012|Yuklagich operatori
+1013|Davlat xizmati va jamoa
+1014|Davlat xizmatchisi
+1015|Ijtimoiy xodim
+1016|Qoʻriqchi
+1017|Oʻt oʻchiruvchi va qutqaruvchi
+1018|Politsiya xodimi
+1019|Harbiy xizmatchi
+1020|Diniy xizmatchi
+1021|Xayriya va NNT xodimi
+1022|Dafn xizmatlari
+1023|Jamoa tashkilotchisi
+1024|Hayvonlar va uy hayvonlari
+1025|It oʻrgatuvchi
+1026|Hayvonlar groomeri
+1027|Uy hayvonlariga qarovchi va it sayr qildiruvchi
+1028|Hayvon zotdori
+1029|Chavandozlik maktabi va otxonalar
+1030|Taqachi
+1031|Fan va tadqiqot
+1032|Tadqiqotchi
+1033|Biolog
+1034|Kimyogar
+1035|Fizik
+1036|Matematik va statistik
+1037|Geolog
+1038|Iqtisodchi
+1039|Tarixchi va arxeolog
+1040|Meteorolog
+1041|Talaba
+1042|Nafaqaxoʻr
+1043|Uy bekasi
+1044|Ish izlovchi
+1045|Qora ishchi
+1046|Mavsumiy ishchi
+1047|Frilanser
+1048|Boshqa mashgʻulot
+1049|Biznes sahifamni Google va boshqa qidiruv tizimlarida koʻrsatish
+1050|Profilimni Google va boshqa qidiruv tizimlarida koʻrsatish
+1051|Eʼlonlarimni Google va boshqa qidiruv tizimlarida koʻrsatish
+1052|Oʻzing hal qilasan. Istalganini istalgan vaqtda oʻchir; qidiruv tizimlari sahifani keyingi tashrifida olib tashlaydi.
+1053|Yuborilmoqda…
+1054|Yuklanmoqda
+1055|Surat 20 MB dan katta. Kichikrogʻini tanla.
+1056|Yuborilmadi. Ulanishni tekshir va qaytadan urinib koʻr.
+1057|bu muassasa nima
+1058|Nima uchun kerak
+1059|Uni kim boshqaradi
+1060|Bu yerda nima qila olasan
+1061|Pul
+1062|Millatingning uyi: uning bozorlari, muassasalari va odamlari.
+1063|Fuqarolar. Ular har oy gubernator saylaydi; mamlakat hech kimga tegishli emas.
+1064|Beshta bozorni koʻr, muassasalarni och, bizneslar va guruhlar bilan tanish, gazetani oʻqi.
+1065|Har bir sotuvdan kichik soliq mamlakat xazinasiga tushadi. Uni qanday sarflashni fuqarolar hal qiladi.
+1066|Mamlakat boshqariladigan joy: saylovlar, soliqlar va rasmiy axborotnoma.
+1067|Fuqarolar bir oyga saylaydigan gubernator, har kimga bitta ovoz.
+1068|Ovoz ber, nomzod boʻl, boshqa fuqaroni nomzod qil va har bir qarorni axborotnomada oʻqi.
+1069|Gubernator savdo soligʻini (xizmatlar 1-5%, tovarlar 0,5-2%) va import bojini (0-5%) belgilaydi. Pul xazinaga tushadi, hech qachon gubernatorga emas.
+1070|Mamlakatning jamoat puli: yigʻilgan va sarflangan har bir birlik, ochiq holda.
+1071|Gubernator har bir toʻlovni taklif qiladi; fuqarolar uni ovoz berish orqali tasdiqlaydi yoki rad etadi.
+1072|Pul qayerdan kelganini koʻr, xarajat takliflari boʻyicha ovoz ber va har bir toʻlovni tekshir.
+1073|Faqat beshta maqsadga ruxsat berilgan: yangi kelganlarga grantlar, mahalliy sotuvchilarni targʻib qilish, oʻqitish, tanlov mukofotlari va jamoat ishlari. Gubernatorga undan toʻlab boʻlmaydi.
+1074|Xaridor va sotuvchi oʻrtasidagi kelishmovchilik hal qilinadigan joy.
+1075|Har bir ish uchun qurʼa orqali tanlangan uch fuqaro. Operator ham, gubernator ham emas.
+1076|Chaqirilsang, ikkala tomonni oʻqi va ovoz ber. Nizoda boʻlsang, pozitsiyangni buyurtmada bayon qil.
+1077|Bahsli toʻlov hakamlar uni kim olishini hal qilguncha kafolat hisobida qoladi. Hakamlarga hali haq toʻlanmaydi.
+1078|Mamlakatlar oʻrtasidagi chegara: har biri chet eldan sotib olingan tovarlarga nima oladi.
+1079|Har bir mamlakat gubernatori oʻz import bojini 0 dan 5% gacha belgilaydi.
+1080|Bojlarni solishtir va har bir mamlakat boshqalarga qancha sotishini va ulardan qancha sotib olishini koʻr.
+1081|Bojni xaridor narx ustiga toʻlaydi va u xaridor mamlakatining xazinasiga tushadi. Xizmatlar chegaralardan bepul oʻtadi.
+1082|Mamlakatning eʼlonlar taxtasi: eʼlonlar, ish takliflari, qidiruvlar va tadbirlar.
+1083|Har qanday fuqaro kuniga uchtagacha eʼlon joylashi mumkin. Ularning yonidagi axborotnoma rasmiy yozuvdir.
+1084|Eʼlon joyla, biriga xabar bilan javob ber va hukumat nimaga qaror qilganini kuzat.
+1085|Joylash bepul.
+1086|Butun iqtisodiyotning ommaviy koʻrsatkichlari, hamma uchun bir xil.
+1087|Ularni hech kim tahrirlamaydi: ular daftar va buyurtmalardan hisoblanadi.
+1088|Qancha ishlab chiqarilib, savdo qilinishini, qayerda ekanini va mamlakatlar qanday taqqoslanishini koʻr.
+1089|Pilot davomida koʻrsatilgan har bir summa test USDC hisoblanadi.
+1090|Shahring, shaharchang yoki qishlogʻing: uning odamlari, bizneslari va eʼlonlari.
+1091|Bu yerda uch fuqaro yashaganda har oy saylanadigan hokim.
+1092|Mahalliy bizneslar va qoʻshnilarni top, hokimlikka nomzod boʻl, ovoz ber.
+1093|Shaharning hali oʻz byudjeti yoʻq; jamoat puli mamlakat xazinasida saqlanadi.
+1094|Pul toʻgʻri kelishining isboti.
+1095|Daftarning oʻzi: har bir toʻlov ikki marta yoziladi va jamilar mos kelishi kerak.
+1096|Chiqarilgan pul saqlanayotgan pulga teng ekanini tekshir va komissiyaning har qanday eʼlon qilingan oʻzgarishini koʻr.
+1097|Platforma komissiyasi (bozorga qarab 1,5-5%) serverlar, ishlab chiqish va qoʻllab-quvvatlashni qoplaydi; foydaning 49% hissa bonusi orqali fuqarolar bilan baham koʻriladi.
+1098|Har bir mamlakat xazinasini faqat ommaviy ovoz berish orqali sarflaydi: gubernator toʻlovni taklif qiladi, fuqarolar esa uni tasdiqlaydi yoki rad etadi.
+1099|Mamlakatning jamoat puli: qayerdan kelgani va fuqarolar ovoz beradigan xarajatlar.
+1100|Ovoz berishni kutmoqda
+1101|Manba boʻyicha daromad
+1102|Soliq:
+1103|Jami yigʻilgan
+1104|Toʻlangan
+1105|Xarajat takliflari
+1106|Taklif «ha» ovozlari «yoʻq»dan koʻp boʻlsa va kamida uch kishi ovoz bersa qabul qilinadi. Keyin toʻlov avtomatik amalga oshiriladi.
+1107|oluvchi:
+1108|Ovoz berish yopiladi
+1109|Ha
+1110|Yoʻq
+1111|Taklifni qaytarib olish
+1112|Hali taklif yoʻq.
+1113|Toʻlov taklif qilish
+1114|Maqsad
+1115|Summa (USDC)
+1116|Oluvchi (fuqaro raqami)
+1117|Nega bu toʻlov?
+1118|Bitta toʻlov xazinaning koʻpi bilan 30% boʻlishi mumkin.
+1119|Gubernator oluvchi boʻla olmaydi.
+1120|Hal qilingan takliflar
+1121|Hali birorta toʻlov amalga oshirilmagan.
+1122|Soʻnggi harakatlar
+1123|Hali hech narsa harakatlanmagan.
+1124|Yangi kelganlarga grantlar
+1125|Mahalliy sotuvchilarni targʻib qilish
+1126|Oʻqitish
+1127|Tanlov mukofotlari
+1128|Jamoat ishlari
+1129|rad etilgan
+1130|muddati oʻtgan
+1131|qaytarib olingan
+1132|Toʻlovni faqat gubernator taklif qila oladi.
+1133|Maqsadni tanla.
+1134|Oluvchi shu mamlakat fuqarosi boʻlishi kerak.
+1135|Toʻlovni bir-ikki gap bilan tushuntir.
+1136|Xazina qoplay oladigan summani kirit.
+1137|Bir vaqtning oʻzida uchtagacha taklif ochiq boʻlishi mumkin.
+1138|Bu taklif yopiq.
+1139|Oluvchi bu toʻlov boʻyicha ovoz bera olmaydi.
+1140|Taklif eʼlon qilindi. Fuqarolar uch kun ovoz berishi mumkin.
+1141|Taklif qaytarib olindi.
+1142|Ommaviy sahifam manzili
+1143|Biznes sahifam manzili
+1144|Harflar, raqamlar va chiziqchalar. Bu sen ulashadigan havola.
+1145|Ulashish uchun havola
+1146|Mahsulot yoki xizmat qoʻshish
+1147|Manzil uchun 3 dan 30 gacha harf, raqam yoki chiziqcha ishlat.
+1148|Bu manzil band. Boshqasini tanla.
+1149|Biznes manzili uchun 3 dan 40 gacha harf, raqam yoki chiziqcha ishlat.
+1150|Markaziy Amerika va Karib havzasi
+1151|Ishlashga tayyorman
+1152|Qanday ish, qachon va qayerda
+1153|Kafel va boʻyash, dam olish kunlari, Toshkentdan 30 km gacha
+1154|Senga biznes sahifasi kerak emas. Ishchi qidirayotgan fuqarolar seni Bizneslar, Mutaxassislar, Ishlashga tayyor boʻlimida koʻradi.
+1155|CV ni ommaviy sahifamda koʻrsatish
+1156|Profilim va CV ni Google va boshqa qidiruv tizimlarida koʻrsatish
+1157|Mening CV
+1158|Ish tajribasi, taʼlim va tillar. Ularni qoʻlda qoʻsh yoki Pasport maʼlumotlari boʻlimida CV faylidan oʻqi.
+1159|Ish tajribasi
+1160|Taʼlim
+1161|Tillar
+1162|Ish tajribasi qoʻshish
+1163|Taʼlim qoʻshish
+1164|Til qoʻshish
+1165|Daraja
+1166|ona tili, erkin, B2
+1167|Lavozim
+1168|Kurs yoki daraja
+1169|Ish beruvchi
+1170|Maktab yoki universitet
+1171|Shahar va mamlakat
+1172|Yildan
+1173|Yilgacha
+1174|boʻsh = hozirgacha
+1175|Nima qilding
+1176|Nima oʻqiding
+1177|CV ga qoʻshish
+1178|hozir
+1179|Ishlashga tayyor
+1180|Bu yerda CV ni faqat sen koʻrasan. Hammaga koʻrsatish uchun uni Maʼlumotlarim boʻlimida yoq.
+1181|Bu faylda sanasi koʻrsatilgan ish yoki taʼlim qatorlarini topmadik. Ularni Mening CV boʻlimida qoʻlda qoʻshishing mumkin.
+1182|Kamida sarlavhani yoz.
+1183|CV da allaqachon 60 qator bor. Avval bittasini olib tashla.
+1184|CV ga qoʻshildi.
+1185|CV qatori saqlandi.
+1186|CV dan olib tashlandi.
+1187|Xazinada
+1188|Har bir bajarilgan buyurtma mamlakatga kichik soliq toʻlaydi, chet ellik xaridorlar esa import boji toʻlaydi. Bu pul fuqarolar uni qanday sarflashni hal qilguncha shu yerda kutadi.
+1189|Qayerdan keladi
+1190|Fuqarolar qarori bilan toʻlangan
+1191|Pul qanday sarflanadi
+1192|Hech kim xazinani yolgʻiz sarflamaydi. Har bir raund har birining oʻz muddati bor beshta qadamdan oʻtadi va har bir qadam ommaviy.
+1193|Hozir, shu sanagacha:
+1194|Raund
+1195|Quyidagi takliflarni oʻqi va xohlaganlaringni qoʻllab-quvvatla. Taklif kunlari tugaganda eng koʻp qoʻllab-quvvatlangan beshtasi oldinga oʻtadi.
+1196|Bu raund byudjeti
+1197|xazinaning yarmi
+1198|Gubernator va kengash raund byudjetidan beshtadan har biri qancha olishini hal qiladi. Summalar gubernator va kengashning koʻpchiligi imzolaganda fuqarolar ovoziga qoʻyiladi. Agar oʻz vaqtida hal qilmasalar, summalar har bir taklif olgan qoʻllab-quvvatlashga mutanosib belgilanadi.
+1199|Hozirgacha belgilangan
+1200|soʻralgan
+1201|Summalarni saqlash va imzolash
+1202|Taqsimotni imzolash
+1203|Imzolagan
+1204|/
+1205|Gubernator va kengash pulni shunday taqsimlashni taklif qiladi. Toʻlash uchun «ha», pulni xazinada qoldirish uchun «yoʻq» deb ovoz ber. Vaznli ovozlarning kamida 51% hal qiladi; kamida besh fuqaro ovoz berishi kerak.
+1206|Gubernator oʻz vaqtida hal qilmadi, shuning uchun summalar qoʻllab-quvvatlashga mutanosib belgilandi.
+1207|Jami
+1208|ovoz beruvchilar
+1209|Ha, toʻlash
+1210|Yoʻq, pulni saqlash
+1211|Ovoz berish yopilguncha uni oʻzgartirishing mumkin.
+1212|Ovozing muhim
+1213|U obroʻying bilan birga uch baravargacha oʻsadi.
+1214|Takliflar
+1215|Soʻnggi beshlik
+1216|Pul kimga ketadi
+1217|qoʻllab-quvvatlash
+1218|Qaytarib olish
+1219|Qoʻllab-quvvatlangan
+1220|Bu raundda hali taklif yoʻq. Birinchisini Rezident darajasiga ega har qanday fuqaro berishi mumkin.
+1221|Pulni qanday ishlatishni taklif qil
+1222|Pul nima uchun?
+1223|Pul nimaga sarflanadi va fuqarolar nima oladi?
+1224|Pulni kim oladi?
+1225|Shu mamlakat biznesi
+1226|Fuqaro
+1227|Soʻralgan summa (USDC)
+1228|Raund byudjetigacha
+1229|Har raundda bir fuqaroga bitta taklif. Gubernator va kengash pul ola olmaydi.
+1230|Taklifni eʼlon qilish
+1231|Taklif berish uchun Rezident darajasi (20 obroʻ bali) va 14 kunlik fuqarolik kerak. Ungacha takliflarni qoʻllab-quvvatlashing mumkin.
+1232|Gubernator va kengash
+1233|Saylangan gubernator toʻrttagacha maslahatchi tayinlaydi. Ular birgalikda 3-qadamda summalarni belgilaydi; ulardan hech biri raunddan pul ola olmaydi yoki u boʻyicha ovoz bera olmaydi.
+1234|profilni koʻrish
+1235|Hali gubernator yoʻq: summalar qoʻllab-quvvatlashga mutanosib belgilanadi.
+1236|maslahatchi
+1237|Maslahatchilar tayinlanmagan.
+1238|Maslahatchi tayinlash
+1239|Soxta hisoblarga qarshi
+1240|Har bir ovoz fuqaroning obroʻsi bilan 1 dan 3 baravargacha hisoblanadi. Bajarilgan buyurtmasi, ovozi yoki hakamlik vazifasi boʻlmagan yangi hisob 0 hisoblanadi.
+1241|Hisoblar 14-kunidan boshlab hisoblanadi.
+1242|Bitta tarmoqdan roʻyxatdan oʻtgan bir nechta hisob birgalikda bir marta hisoblanadi.
+1243|Pulni oladigan kishi uni qoʻllab-quvvatlay yoki unga ovoz bera olmaydi, uning tarmogʻidagi hisoblar ham.
+1244|Gubernator va kengash oʻzlari hal qiladigan raundlardan pul ola olmaydi.
+1245|Har bir toʻlov oluvchining nomi bilan daftardagi ommaviy yozuvdir.
+1246|Har bir maqsad nimani anglatadi
+1247|Pul qayerga ketdi
+1248|Oldingi raundlar
+1249|Xazina hisobining soʻnggi harakatlari
+1250|Qishloq novvoyxonasi uchun yangi tandir
+1251|Fuqaro raqami yoki ommaviy manzil, masalan EA00000012
+1252|Fuqaro raqami yoki ommaviy manzil
+1253|Bizneslarga grantlar
+1254|Fuqaroning biznesini boshlash yoki rivojlantirish uchun pul: asboblar, zaxira, ustaxona, veb-sayt.
+1255|Yangi kelganlarga yordam
+1256|Yangi kelgan fuqarolar uchun birinchi turtki: ularning birinchi asboblari yoki birinchi eʼloni.
+1257|Shahar yoki qishloqda hamma uchun bajarilgan va uni bajargan fuqaroga toʻlanadigan ish: tozalash, taʼmirlash, daraxt ekish.
+1258|Oʻqitish va kurslar
+1259|Kasb oʻrganmoqchi boʻlgan fuqarolar uchun kurs, dars yoki sertifikat.
+1260|Mamlakat sotuvchilariga xaridor olib keladigan reklama.
+1261|Tanlovlar va mukofotlar
+1262|Mukofotli tanlov: eng yaxshi doʻkon, eng yaxshi surat, oyning eng yaxshi sharhi.
+1263|Jamoa va madaniyat
+1264|Tadbirlar, guruhlar, mahalliy gazetalar va fuqarolarni birlashtiradigan boshqa narsalar.
+1265|Har qanday fuqaro pulni qanday ishlatish va kim olishini taklif qiladi. Fuqarolar yoqqan takliflarni qoʻllab-quvvatlaydi.
+1266|Soʻnggi beshlik
+1267|Eng koʻp qoʻllab-quvvatlangan beshta taklif oldinga oʻtadi.
+1268|Summalar
+1269|Gubernator va kengash beshtadan har biri qancha olishini belgilaydi.
+1270|Fuqarolar ovozi
+1271|Har bir fuqaro taqsimot boʻyicha ovoz beradi. Vaznli ovozlarning kamida 51% hal qiladi.
+1272|Toʻlov
+1273|Pul xazinadan nomi aytilgan har bir kishiga ommaviy daftarda oʻtadi.
+1274|Kengashni faqat gubernator tayinlaydi.
+1275|Gubernator kengashga allaqachon rahbarlik qiladi.
+1276|Kengashda koʻpi bilan toʻrtta maslahatchi bor.
+1277|Maslahatchi shu mamlakatning obroʻli fuqarosi boʻlishi kerak.
+1278|Maslahatchi gubernatorning oʻz tarmogʻidan roʻyxatdan oʻtgan boʻla olmaydi.
+1279|Buni faqat gubernator yoki maslahatchi qila oladi.
+1280|Bu raund uchun takliflar yopiq. Keyingi raund ovoz berishdan keyin ochiladi.
+1281|Taklif berish uchun Rezident darajasi (20 obroʻ bali) va 14 kunlik fuqarolik kerak.
+1282|Pul nima uchun ekanini tanla.
+1283|Taklifga sarlavha ber va bir necha gap bilan pul nimaga sarflanishini va fuqarolar nima olishini tushuntir.
+1284|Bu raundda allaqachon taklifing bor.
+1285|Bunday biznes sahifasi yoʻq.
+1286|Pul shu mamlakat fuqarosi yoki biznesiga ketishi kerak.
+1287|Gubernator va kengash oʻzlari hal qiladigan raunddan pul ola olmaydi.
+1288|Bu taklifni qoʻllab-quvvatlash yopiq.
+1289|Senga yoki tarmogʻingga toʻlaydigan taklifni qoʻllab-quvvatlay olmaysan.
+1290|Faqat muallif va faqat takliflar ochiq boʻlganda qaytarib olishi mumkin.
+1291|Summalar faqat raundning 3-qadamida belgilanadi.
+1292|Summalarni faqat gubernator belgilaydi.
+1293|Kamida bitta taklifga summa ber.
+1294|Hali imzolanadigan taqsimot yoʻq.
+1295|Taqsimotni faqat kengash aʼzolari imzolaydi.
+1296|Hozir ovoz beriladigan taqsimot yoʻq.
+1297|Summalarni gubernator va kengash belgilaydi; ovoz berish boshqa fuqarolarga tegishli.
+1298|Bu taqsimotdan pul olar eding, shuning uchun u boʻyicha ovoz bermaysan.
+1299|Faqat shu mamlakat fuqarolari ishtirok etadi.
+1300|Bu hisob ishtirok etmaydi.
+1301|Ovozing fuqaroligingning 14-kunidan boshlab hisoblanadi.
+1302|Obroʻying boʻlganda ovozing hisoblanadi: bajarilgan buyurtma, ovoz yoki hakamlik vazifasi.
+1303|Taklif eʼlon qilindi. Fuqarolar uni taklif kunlari tugaguncha qoʻllab-quvvatlashi mumkin.
+1304|Qoʻllab-quvvatlash qaytarib olindi.
+1305|Summalar saqlandi va imzolandi. Kengash koʻpchiligi imzolaganda fuqarolar ovoziga qoʻyiladi.
+1306|Sen taqsimotni imzolading.
+1307|Ovozing qayd etildi. Ovoz berish yopilguncha uni oʻzgartirishing mumkin.
+1308|Maslahatchi tayinlandi.
+1309|Kengashdan chiqarildi.
+1310|Fuqarolar. Har kim foydalanishni taklif qiladi, eng koʻp qoʻllab-quvvatlangan beshtasi oldinga oʻtadi, gubernator va uning kengashi summalarni belgilaydi, barcha fuqarolar esa taqsimot boʻyicha ovoz beradi.
+1311|Foydalanishni taklif qil (biznesga grant, jamoat ishlari, oʻqitish va boshqalar), takliflarni qoʻllab-quvvatla, taqsimot boʻyicha ovoz ber va har bir toʻlovni tekshir.
+1312|Bizneslarga grantlardan jamoa va madaniyatgacha yettita maqsad. Gubernator va kengash pul ola olmaydi, ovozlar esa obroʻga qarab vaznlanadi, shuning uchun soxta hisoblar hech narsa hal qilmaydi.
+1313|Mamlakatning jamoat puli: qayerdan kelishi, fuqarolar uni qanday sarflashga qaror qilishi va qayerga ketgani.
+1314|Bugun seni nima kutmoqda, puling va mamlakating.
+1315|Salom
+1316|Seni kutmoqda
+1317|shu sanagacha:
+1318|Puling
+1319|Takliflaring
+1320|Ochiq buyurtmalar
+1321|Seni hech narsa kutmayapti. Biror narsa taklif qil yoki qoʻshnilaring nima sotayotganini koʻr.
+1322|Yetkaziladigan buyurtmalar
+1323|Tasdiqlanadigan yetkazishlar
+1324|Hukmingni kutayotgan ishlar
+1325|Oʻqilmagan xabarlar
+1326|Xazina taqsimoti boʻyicha ovoz ber
+1327|Xazina taklifini qoʻllab-quvvatla
+1328|Hali surat yoʻq. Suratli eʼlonlar yaxshiroq sotiladi.
+1329|Sotuvchi surat qoʻshmagan.
+1330|Sotish qanday amalga oshadi
+1331|Sen eʼlon qilasan
+1332|Taklifing tanlagan bozoringda, mamlakatingda va biznes sahifangda koʻrinadi.
+1333|Xaridor kafolat hisobiga toʻlaydi
+1334|Ish yoki tovarlar yetkazilguncha pul xavfsiz saqlanadi. Bu vaqt ichida uni hech kim sarflay olmaydi.
+1335|Sen yetkazasan
+1336|Buyurtmani yetkazildi deb belgila. Katta ishlar uchun narxni bosqichlarga boʻl; har bir bosqich tugaganda toʻlanadi.
+1337|Senga toʻlanadi
+1338|Xaridor tasdiqlaganda yoki shikoyatsiz 7 kundan keyin avtomatik.
+1339|Bozorlar boʻyicha yigʻimlar
+1340|Mamlakating ham har bir bajarilgan sotuvdan saylangan gubernator belgilagan kichik soliq oladi. U xazinaga tushadi.
+1341|Bosh sahifa
+1342|Econarca qisqa vaqtga texnik xizmatda. Atrofni koʻrishing mumkin; oʻzgarishlar toʻxtatilgan.
+1343|Shahar
+1344|Maydon
+1345|Eski dizayn
+1346|Yuborilmoqda.
+1347|Shahar:
+1348|Ichkariga kirish uchun binoga tegin.
+1349|Shahar maydonida
+1350|Shahardagi joylar
+1351|Mamlakatingni tanla
+1352|Mamlakat topish
+1353|Dunyo xaritasi. Siljitish uchun sudra, kattalashtirish uchun aylantir yoki chimchila, mamlakatga tegin.
+1354|Xarita yuklanmoqda
+1355|Kattalashtirish
+1356|Kichiklashtirish
+1357|Butun dunyo
+1358|Barcha mamlakatlar roʻyxat koʻrinishida
+1359|Ishingda yoki shahringda qanday yangilik bor?
+1360|Surat
+1361|Kim sifatida joylash
+1362|joylash, yoqtirish va izoh yozish uchun.
+1363|izoh
+1364|Maydon jim. Birinchi boʻlib joyla.
+1365|Eskiroq postlar
+1366|Shahar boʻylab
+1367|Buni shahar maydonida ham eʼlon qilish
+1368|Maydon uchun bir necha soʻz (ixtiyoriy)
+1369|Hokimiyat
+1370|Gubernator sayla, kengash ishini va u belgilagan soliqlarni koʻr.
+1371|Mamlakat puli: nima tushdi va fuqarolar uni nimaga sarflashga qaror qildi.
+1372|Sud binosi
+1373|Qurʼa orqali tanlangan uch fuqaro xaridor va sotuvchi oʻrtasidagi nizolarni hal qiladi.
+1374|Beshta rasta: onlayn ish, manzilingdagi ish, doʻkonlar, ishlatilgan buyumlar, mahalliy oziq-ovqat.
+1375|Hunarmandlar uyi
+1376|Mamlakatning barcha bizneslari va mutaxassislari, kasb va shahar boʻyicha.
+1377|Shahar maydoni
+1378|Fuqarolar va bizneslar bugun nima joylamoqda. Biror narsa ayt, yoqtir, izoh yoz.
+1379|Buyurtmalaring: yetkaz, tasdiqla, bosqichni oʻtkaz, nizo och.
+1380|Bank
+1381|Hamyoning: balans, har bir toʻlov, pilotdagi bepul test puli.
+1382|Rasmiy axborotnoma yonida eʼlonlar, ishlar va tadbirlar.
+1383|Klub uylari
+1384|Kasb, xobbi yoki joy atrofidagi guruhlar.
+1385|Port
+1386|Boshqa mamlakatlar bilan savdo va har biri oladigan boj.
+1387|Rasadxona
+1388|Butun iqtisodiyotning daftardan hisoblangan koʻrsatkichlari.
+1389|Bu hisob joylay olmaydi.
+1390|Boʻsh oʻrin
+1391|Gubernator obroʻsi yaxshi fuqarolar orasidan toʻrttagacha maslahatchi tayinlaydi. Ular birgalikda byudjetning har bir foydalanilishi qancha olishini belgilaydi; keyin fuqarolar ovoz beradi.
+1392|Kengash saylovi
+1393|Toʻrtta oʻrin. Har bir fuqaroning kengash saylovida bitta ovozi bor; eng koʻp ovoz olgan toʻrt kishi saylanadi.
+1394|Kengashga nomzod boʻlish
+1395|Kengashda kimning nomidan gapirasan?
+1396|Har bir saylovda bitta lavozimga nomzod boʻlishing mumkin. Kengashga nomzod boʻlish seni gubernator roʻyxatidan chiqaradi.
+1397|Kengash aʼzosi
+1398|Fuqarolar kengashning toʻrt aʼzosini har kim bitta ovoz bilan saylaydi, toki kengash faqat koʻpchilik nomidan gapirmasin. Gubernator bilan birga ular byudjetning har bir foydalanilishi qancha olishini belgilaydi; keyin fuqarolar ovoz beradi.
+1399|Fuqarolar har oy gubernator va kengashning toʻrt aʼzosini saylaydi. Ular birgalikda 3-qadamda summalarni belgilaydi; ulardan hech biri raunddan pul ola olmaydi yoki u boʻyicha ovoz bera olmaydi.
+1400|Isteʼfoga chiqish
+1401|Kengash hali saylanmagan. Keyingi saylov oʻrinlarni toʻldiradi.
+1402|Sen kengashga nomzodsan.
+1403|Sen kengashdan isteʼfoga chiqding.
+1404|Kengash aʼzolarini fuqarolar saylaydi. Faqat aʼzoning oʻzi isteʼfoga chiqa oladi.
+1405|Boshqa mamlakat
+1406|Sen boshqa mamlakat maydonida joylayapsan. Buni kuniga uch marta qila olasan.
+1407|Xushmuomala boʻl va mavzudan chetga chiqma. Qoʻpol soʻzlar, takroriy postlar va havolalar oqimi avtomatik toʻxtatiladi.
+1408|tahrirlangan
+1409|Sozlamalar
+1410|Reaksiyalar
+1411|Ulashish
+1412|Havola nusxalandi.
+1413|Sen shu yerdasan
+1414|Oldingi surat
+1415|Keyingi surat
+1416|Toʻliq ekran
+1417|oy
+1418|Pilot: narxlar test USDC da. Bu yerda haqiqiy pul qoʻldan qoʻlga oʻtmaydi; uchrashsangiz, mahalliy pulda toʻlashga ham kelishishingiz mumkin.
+1419|kompaniya:
+1420|batafsil
+1421|Guruhlaringdan birida ulashish
+1422|Guruh
+1423|Bir necha soʻz (ixtiyoriy)
+1424|Guruhda ulashish
+1425|Bu sotuvchidan yana
+1426|Havolani nusxalash
+1427|Ish bajariladigan yoki buyumni koʻrish mumkin boʻlgan joy. Xaridorlar shahar boʻyicha qidiradi.
+1428|Qancha kerak boʻlsa, shuncha yoz. Boʻsh qator yangi xatboshini boshlaydi; - bilan boshlanadigan qator roʻyxat bandiga aylanadi.
+1429|Suratlar (12 tagacha)
+1430|Baʼzi soʻzlar qabul qilinmadi. Yumshoqroq varianti maydonchada: uni tekshir va qayta joyla.
+1431|Bitta postda havolalar juda koʻp. Koʻpi bilan uchtasini qoldir.
+1432|Iltimos, hammasini katta harflarda yozma.
+1433|Iltimos, bir xil belgi yoki soʻzni koʻp marta takrorlama.
+1434|Bu matnni allaqachon joylagansan. Uni oʻzgartir yoki yangi narsa joyla.
+1435|Boshqa mamlakat maydonida kuniga uch marta joylashing mumkin.
+1436|Bu postni faqat muallif oʻzgartira oladi.
+1437|Bu izohni bu yerda allaqachon yozgansan.
+1438|Qisqa vaqtda izohlar juda koʻp. Biroz kut va qaytadan urinib koʻr.
+1439|Bu izohni faqat muallif oʻzgartira oladi.
+1440|Bu matnni bu guruhda allaqachon joylagansan.
+1441|Bu taklif soʻnggi yetti kunda bu guruhda ulashilgan.
+1442|Toʻgʻri summa kirit
+1443|Summa 0,01 dan 1 000 000 gacha boʻlishi kerak
+1444|Toʻgʻri email manzilini kirit
+1445|Koʻrinadigan ismni kirit
+1446|Bu buyurtma bahsli emas.
+1447|Test USDC tarqatish hozircha yopiq.
+1448|Bu hisob uchun test USDC allaqachon olingan
+1449|Administrator hisobini saytdan oʻchirib boʻlmaydi.
+1450|Eʼlon topilmadi
+1451|Oʻz eʼloningni sotib ololmaysan
+1452|Bu buyurtmani yetkazildi deb belgilab boʻlmaydi
+1453|Bu buyurtmani tasdiqlab boʻlmaydi
+1454|Bu buyurtma boʻyicha pulni qaytarib boʻlmaydi
+1455|Faqat hali yetkazilmagan buyurtmani bekor qilish mumkin.
+1456|Nima notoʻgʻri ketganini bir-ikki gap bilan ayt.
+1457|Bu buyurtma boʻyicha nizo ochib boʻlmaydi.
+1458|Bozorni tanla
+1459|Sarlavhani kirit
+1460|Bu taklif qilinayotgan shahar, shaharcha yoki qishloqni kirit.
+1461|Sarlavha yoki tavsifdagi baʼzi soʻzlar qabul qilinmadi. Iltimos, ularni qayta yoz.
+1462|Bu taklif endi mavjud emas.
+1463|Nomzod qilayotgan kishining fuqaro raqamini kirit.
+1464|Nomaʼlum amal.
+1465|Avval CV faylingni tanla.
+1466|Bu CV da foydali hech narsa topilmadi. Maydonlarni qoʻlda toʻldir yoki haqiqiy matnli PDF ni sinab koʻr.
+1467|Parol notoʻgʻri. Hech narsa oʻzgartirilmadi.
+1468|Bu oʻzgarish sababini yoz. Hech narsa oʻzgartirilmadi.
+1469|Bu Google tasdiqlash kodiga oʻxshamaydi.
+1470|Uylar va kvartiralar
+1471|Avtomobillar va transport vositalari
+1472|Egalari va agentliklardan sotiladigan yoki ijaraga beriladigan kvartiralar, uylar, yer va ofislar.
+1473|Egalari va dilerlardan avtomobillar, mototsikllar, mikroavtobuslar va ehtiyot qismlar.
+1474|Dasturlar va ilovalar
+1475|Dasturiy taʼminot litsenziyalari
+1476|Kvartiralar
+1477|Uylar
+1478|Yer
+1479|Ofislar va doʻkonlar
+1480|Xonalar
+1481|Dam olish uylari
+1482|Avtomobillar
+1483|Mototsikllar
+1484|Mikroavtobuslar va yuk mashinalari
+1485|Qishloq xoʻjaligi texnikasi
+1486|Ehtiyot qismlar va aksessuarlar
+1487|Qayiqlar
+1488|Sotish yoki ijara
+1489|Maydon (m²)
+1490|Qavat
+1491|Qurilgan yili
+1492|Isitish
+1493|Marka
+1494|Model
+1495|Yurgani (km)
+1496|Yoqilgʻi
+1497|Uzatmalar qutisi
+1498|Sotiladi
+1499|Ijaraga, oyiga
+1500|Benzin
+1501|Dizel
+1502|Gibrid
+1503|Elektr
+1504|Gaz (LPG)
+1505|Mexanik
+1506|Avtomat
+1507|Yoqadi
+1508|Sevaman
+1509|Kulgili
+1510|Ajablanarli
+1511|Qaygʻuli
+1512|Barakalla
+1513|Nizolarni hal qilish markazi
+1514|Ish qaysi bosqichda
+1515|Xodimlar
+1516|Keyingi qadam
+1517|Agar sotuvchi shu vaqtgacha javob bermasa, pul xaridorga avtomatik qaytadi.
+1518|Agar shu vaqtgacha hech kim shikoyat qilmasa, qaror kuchga kiradi.
+1519|Agar baholovchilar shu vaqtgacha tugatmasa, Econarca xodimlari hal qiladi.
+1520|Ish ochish
+1521|Avval sotuvchiga yoz: muammolarning koʻpi shu yerda hal boʻladi. Suhbat yordam bermasa, ish och. Pul ish hal boʻlguncha kafolat hisobida qoladi.
+1522|Qanday muammo?
+1523|Nima haqida kelishgan edingiz
+1524|Taklif, narx, sana, narxga nimalar kirgan.
+1525|Keyin nima soʻraldi yoki oʻzgartirildi
+1526|Nima notoʻgʻri ketdi
+1527|Dalillar: buyum yoki ish suratlari, xabarlar skrinshotlari (8 tagacha)
+1528|Ishni ochish
+1529|Taklif, qanday boʻlsa shunday
+1530|Muammo
+1531|Ish hujjatlari
+1532|Econarca xodimlari
+1533|Dalillar
+1534|Ish hujjatlarida hali hech narsa yoʻq.
+1535|Javobing
+1536|Qaytariladigan summa (faqat qisman qaytarish uchun)
+1537|Tushuntir
+1538|Dalillar (8 ta suratgacha)
+1539|Javobni yuborish
+1540|Sotuvchining taklifi
+1541|Pulning bir qismini qaytarish
+1542|Muammoni belgilangan sanagacha tuzatish
+1543|Qaror soʻrash
+1544|Sotuvchi javob bergandan keyin yoki uch kundan soʻng mumkin.
+1545|Qarorga shikoyat qilish
+1546|Faqat yangi faktlar bilan. Econarca xodimlari butun ishni qayta koʻrib chiqadi.
+1547|Shikoyat qilish
+1548|Dalil qoʻshish
+1549|Ish hujjatlariga qoʻshish
+1550|Dalillar va kelishilgan narsaga asoslanib hal qil. Xaridor va sotuvchining ismlari sendan yashirilgan.
+1551|Ishlar qanday hal qilinadi va seni himoya qiladigan qonunlar
+1552|Yopilgan ishlar
+1553|Tomonlar oʻrtasida hal qilingan
+1554|Malakali baholovchilar
+1555|Muammo qanday hal qilinadi
+1556|Avval suhbat
+1557|Buyurtmadan boshqa tomonga yoz. Muammolarning koʻpi shu yerda hal boʻladi.
+1558|Dalillar bilan ish och
+1559|Nima haqida kelishganingizni, keyin nima soʻralganini va nima notoʻgʻri ketganini ayt; surat qoʻsh. Pul kafolat hisobida qoladi.
+1560|Sotuvchining uch kuni bor
+1561|Pulni qaytarish, qisman qaytarish, belgilangan sanagacha tuzatish yoki dalillar bilan oʻz pozitsiyasi. Javob boʻlmasa, pul avtomatik qaytariladi.
+1562|Malakali baholovchilar hal qiladi
+1563|Hali ham kelisha olmasangiz, uzoq va toza tarixga ega uch baholovchi hal qiladi: qaytarish, sotuvchiga toʻlash yoki boʻlish. Qurʼa orqali emas.
+1564|Xodimlarga shikoyat
+1565|Ikki kun ichida, yangi faktlar bilan. Yuqori qiymatli buyurtmalar har doim Econarca xodimlariga yuboriladi.
+1566|Ishlaring
+1567|Baholovchi boʻlish
+1568|Baholovchilar uzoq va toza tarixga ega fuqarolardir. Har bir ish uchun ular shu bozordagi tajribasi va yaqinda qanchalik kam ish koʻrganiga qarab tanlanadi; hech qachon qurʼa orqali va hech qachon tomonlardan biri bilan savdo qilgan boʻlsa emas.
+1569|Kamida 90 kun fuqaro
+1570|Kamida 10 ta bajarilgan buyurtma
+1571|Soʻnggi yilda yutqazilgan ish yoʻq
+1572|Sen baholovchilar roʻyxatidasan.
+1573|Roʻyxatdan chiqish
+1574|Baholovchi qoʻllanmasi
+1575|Faqat kelishilgan narsa va ish hujjatlaridagi dalillarga asoslanib hal qil.
+1576|Yetkazish dalilining yoʻqligi sotuvchiga qarshi; nuqson dalilining yoʻqligi xaridorga qarshi.
+1577|Ikkala tomon ham qisman haq boʻlsa, boʻlishni tanla.
+1578|Hech qachon tomonlar bilan bogʻlanma. Har qanday manfaatlar toʻqnashuvini maʼlum qil va ovoz berma.
+1579|Qoʻllanmani oʻqidim va unga amal qilaman.
+1580|Baholovchilarga qoʻshilish
+1581|Hali ishlarni baholay olmaysan: nima yetishmayotganini koʻr.
+1582|Econarca xaridorlar va sotuvchilarni bogʻlaydi. Har bir buyurtma shartnomasi xaridor va sotuvchi oʻrtasida tuziladi; Econarca uning tarafi emas va tovarlar yoki ish uchun javobgar emas. Econarca pulni kafolat hisobida saqlaydi va uni kim olishini hal qilish uchun adolatli, hujjatlashtirilgan jarayon olib boradi.
+1583|Qadamlar va ularning muddatlari
+1584|Xaridor dalillar bilan ish ochadi. Buyurtma toʻlangan paytdagi taklif ish hujjatlarida saqlanadi.
+1585|Sotuvchining javob berish uchun 3 kuni bor. Javob boʻlmasa, xaridorga pul avtomatik qaytariladi.
+1586|Kelishuvga erishilmasa, uch malakali baholovchi 3 kun ichida hal qiladi: qaytarish, sotuvchiga toʻlash yoki boʻlish.
+1587|Tomonlardan hech biri yangi faktlar bilan shikoyat qilmasa, qaror 2 kundan keyin kuchga kiradi; shikoyat qilinsa, Econarca xodimlari hal qiladi.
+1588|500 USDC dan boshlanadigan buyurtmalarni va malakali baholovchilari yetarli boʻlmagan ishlarni Econarca xodimlari hal qiladi.
+1589|Kim baholay oladi
+1590|Kamida 90 kun fuqaro boʻlgan, kamida 10 ta bajarilgan buyurtmasi bor, soʻnggi yilda yutqazilgan ishi yoʻq va baholovchi qoʻllanmasini oʻqigan kishi. Tomonlardan biri bilan savdo qilgan yoki shu tarmoqdan roʻyxatdan oʻtgan kishi hech qachon. Baholovchilar ishni tomonlarning ismlarisiz koʻradi.
+1591|Amaldagi qonunlar
+1592|YeI isteʼmolchilar huquqlari toʻgʻrisidagi 2011/83/YeI direktivasi: savdogardan masofadan sotib olganda, odatda shartnomadan voz kechish uchun 14 kuning boʻladi.
+1593|YeI tovarlarni sotish toʻgʻrisidagi (YeI) 2019/771 direktivasi: savdogardan sotib olingan tovarlar shartnomaga mos boʻlishi kerak, kamida ikki yillik qonuniy kafolat bilan.
+1594|YeI raqamli xizmatlar toʻgʻrisidagi (YeI) 2022/2065 akti: savdo platformalari savdogarlarni aniqlashi (30-modda), shikoyat tizimini (20-modda) va platforma qarorlari boʻyicha sertifikatlangan suddan tashqari nizolarni hal qilishga kirishni (21-modda) taʼminlashi kerak.
+1595|Ikki jismoniy shaxs oʻrtasidagi sotuvlarga odatda isteʼmolchilar huquqi qoʻllanilmaydi; ularning kelishuvi va dalillar hal qiladi.
+1596|Milliy isteʼmolchilar huquqi ham qoʻllaniladi: Ruminiyada isteʼmolchilarni himoya qilish organi ANPC va Fuqarolik kodeksi; har bir mamlakatda uning isteʼmolchilarni himoya qilish organi va sudlari.
+1597|YeI ning onlayn nizolarni hal qilish platformasi 2025-yil 20-iyulda yopildi. Savdogar bilan isteʼmolchi nizosida hali ham mamlakatingning tasdiqlangan suddan tashqari nizolarni hal qilish organiga yoki sotuvchi boshqa YeI mamlakatida boʻlsa, Yevropa isteʼmolchilar markaziga murojaat qilishing mumkin.
+1598|Econarca qarori seni sudga yoki isteʼmolchilar organiga murojaat qilish huquqidan mahrum qilmaydi.
+1599|Pilot davomida barcha pul test USDC hisoblanadi. Haqiqiy pul yoqilishidan oldin yurist bu qoidalarni koʻrib chiqadi.
+1600|Ish hujjatlarini ochish
+1601|Sotuvchiga yozish
+1602|Nimadir notoʻgʻri: ish ochish
+1603|Econarca nima?
+1604|Econarca bozor va fuqarolar millatidir: {country} mamlakatida odamlar xizmatlar, manzildagi ish, tovarlar, koʻchmas mulk va avtomobillar taklif qiladi hamda oʻz xazinasi, hokimiyati va nizolarni hal qilish markazini oʻzlari boshqaradi.
+1605|{country} mamlakatida ish yoki mijozlarni qanday topish mumkin?
+1606|Fuqaro boʻl, kasbing va shahringni tanla va nima taklif qilishingni eʼlon qil. Xaridorlar bozor, kasb va shahar boʻyicha qidiradi; biznes sahifang va CV ularga seni tanlashga yordam beradi.
+1607|Pulim qanday himoyalangan?
+1608|Xaridor kafolat hisobiga toʻlaydi. Pul sotuvchiga xaridor tasdiqlaganda, oʻtkazish muddati tugagach yoki nizolarni hal qilish markazi qaroridan keyin yetib boradi.
+1609|Bu qancha turadi?
+1610|Eʼlon qilish bepul. Kichik komissiya faqat bajarilgan sotuvlardan olinadi, mamlakatning saylangan gubernatori belgilagan soliq esa uning xazinasiga tushadi. Barcha stavkalar shaffoflik sahifasida ommaviy.
+1611|Bu haqiqiy pulmi?
+1612|Hali yoʻq: pilot test USDC dan foydalanadi. Haqiqiy USDC Econarca'da buning ma'nosi bo'ladigan darajada fuqarolar yetarli bo'lganda yoqiladi. Uchrashsangiz, platformadan tashqarida mahalliy pulda toʻlashga ham kelishishingiz mumkin.
+1613|Econarca da {country} mamlakatini kim boshqaradi?
+1614|Uning fuqarolari: har oy ular gubernator va kengashning toʻrt aʼzosini saylaydi hamda xazinani qanday sarflash boʻyicha ovoz beradi.
+1615|{country} mamlakatida Econarca haqida savollar
+1616|Haqiqiy USDC: hali yoʻq
+1617|Bugun Econarca dagi har bir balans test USDC da: uning qiymati yoʻq va uni yechib olib boʻlmaydi. Shunga qaramay u bilan eʼlon joylash, sotib olish, sotish va barcha xizmatlardan foydalanish mumkin. Xaridor yoki sotuvchi bilan uchrashsang, platformadan tashqarida mahalliy pulda toʻlashga kelishishingiz mumkin; Econarca bu pulni boshqarmaydi.
+1618|Haqiqiy USDC Econarca'da buning ma'nosi bo'ladigan darajada fuqarolar yetarli bo'lganda yoqiladi. Shunda hamyonlaringga toʻlovlar olishing mumkin boʻladi. Hozirdanoq USDC manzillaringni, hatto bir nechtasini bu yerda saqlab, istalgan vaqtda olib tashlashing mumkin. Econarca hech qachon shaxsiy kalitlaring yoki tiklash iboralaringni soʻramaydi.
+1619|USDC manzilini qoʻshish
+1620|Tarmoq
+1621|Manzil
+1622|Nomi (ixtiyoriy)
+1623|Masalan: telefondagi hamyon
+1624|Manzilni saqlash
+1625|Yuridik maʼlumotlar
+1626|Kompaniyalar va roʻyxatdan oʻtgan yakka tartibdagi tadbirkorlar oʻz rasmiy maʼlumotlarini koʻrsatishi mumkin. Ular darhol ommaviy reyestrda tekshiriladi: Ruminiyada ANAF, YeI QQS raqamlari uchun VIES.
+1627|Tasdiqlagan
+1628|sana
+1629|Yuridik nomi
+1630|Roʻyxatdan oʻtish raqami (CUI, STIR)
+1631|QQS raqami
+1632|Saqlash va tekshirish
+1633|Tekshirilgan kompaniya
+1634|Roʻyx. №
+1635|QQS
+1636|tekshirilmagan
+1637|Ishni ochdi
+1638|Dalil qoʻshdi
+1639|Pulni qaytardi
+1640|Qisman qaytarishni taklif qildi
+1641|Tuzatishni taklif qildi
+1642|Javob berdi va rozi boʻlmadi
+1643|Taklifni qabul qildi
+1644|Taklifni rad etdi
+1645|Qaror soʻradi
+1646|Baholovchilar tanlandi
+1647|Econarca xodimlariga yuborildi
+1648|Baholovchilar hal qildi
+1649|Shikoyat qildi
+1650|Xodimlar hal qildi
+1651|Avtomatik qaror
+1652|Ish yopildi
+1653|Ish ochildi
+1654|Xaridor va sotuvchi gaplashmoqda
+1655|Baholovchilar hal qiladi
+1656|Shikoyat muddati
+1657|Yopiq
+1658|Butun pulni qaytarish
+1659|Rozi emasman: mening pozitsiyam shunday
+1660|Econarca xodimlari hal qiladi
+1661|Bu ish allaqachon yopilgan.
+1662|Ish hujjatlariga faqat xaridor va sotuvchi qoʻsha oladi.
+1663|Bu ishga faqat sotuvchi javob bera oladi.
+1664|Ish allaqachon baholovchilarda.
+1665|Narxning bir qismini taklif qil: hech narsadan koʻp va toʻliq narxdan kam.
+1666|Nimani va qaysi sanagacha tuzatishingni ayt.
+1667|Pozitsiyangni bir-ikki gap bilan tushuntir.
+1668|Sotuvchining taklifiga faqat xaridor javob bera oladi.
+1669|Hech qanday taklif javob kutmayapti.
+1670|Avval baholovchi qoʻllanmasini oʻqi va katakchani belgila.
+1671|Qarorni faqat xaridor va sotuvchi soʻrashi mumkin.
+1672|Qaror soʻrashdan oldin sotuvchining javob berish uchun uch kuni bor.
+1673|Qarorlardan birini tanla.
+1674|Bir-ikki gap bilan asosla.
+1675|Bu ish baholovchilarni kutmayapti.
+1676|Sen bu ishning baholovchisi emassan yoki allaqachon ovoz bergansan.
+1677|Faqat xaridor va sotuvchi shikoyat qilishi mumkin.
+1678|Shikoyat qilinadigan qaror yoʻq.
+1679|Shikoyat uchun yangi faktlar kerak: ularni bir necha gap bilan tushuntir.
+1680|ANAF reyestrida bu CUI bilan kompaniya yoʻq.
+1681|ANAF reyestridagi faol boʻlmagan soliq toʻlovchi.
+1682|Bu mamlakatning QQS reyestri hozir javob bermayapti. Keyinroq qayta urinib koʻr.
+1683|Reyestrga ulanib boʻlmadi. Keyinroq qayta urinib koʻr.
+1684|Bu mamlakat uchun hali bepul ommaviy reyestr ulanmagan. Raqamlar sen kiritgandek koʻrsatiladi.
+1685|Avval biznes sahifangni yarat.
+1686|Roʻyxatdan oʻtish raqami yoki QQS raqamini kirit.
+1687|Manzil tarmogʻini tanla.
+1688|Bu oʻsha tarmoq manziliga oʻxshamaydi. Uni hamyon ilovangdan qayta nusxala.
+1689|Oʻntagacha manzil. Avval bittasini olib tashla.
+1690|Bu manzil allaqachon roʻyxatingda.
+1691|Bu manzil roʻyxatingda yoʻq.
+1692|Shahar maydonida joylandi.
+1693|Guruhda ulashildi.
+1694|Yetkazilmadi
+1695|Tavsifga mos emas
+1696|Ish tugallanmadi
+1697|Sifati yomon
+1698|Boshqa narsa
+1699|Pulni teng boʻlish
+1700|Ish ochilgan paytda sotuvchi taklif qilgan narsa (eʼlon keyinroq oʻzgarishi mumkin).
+1701|Yettita bozor: onlayn ish, manzilingdagi ish, doʻkonlar, ishlatilgan buyumlar, mahalliy oziq-ovqat, koʻchmas mulk va avtomobillar.
+1702|Baholovchi
+1703|Xaridor va sotuvchi oʻrtasidagi nizolar avval suhbat orqali, keyin uzoq va toza tarixga ega uch malakali baholovchi tomonidan hal qilinadi. Hech qachon qurʼa orqali emas.
+1704|Biror narsa notoʻgʻri boʻlsa, ish och. Sotuvchi pulni qaytarishi mumkin yoki uch malakali baholovchi hal qiladi.
+1705|Har bir ish uchun uzoq va toza tarixga ega uch malakali baholovchi. Qurʼa orqali emas, operator emas, gubernator emas.
+1706|Bahsli toʻlov ish hal boʻlguncha kafolat hisobida qoladi. Baholovchilarga hali haq toʻlanmaydi.
+1707|Malakali baholovchilar xaridor va sotuvchi oʻrtasidagi nizolarni dalillar asosida hal qiladi.
+1708|Parolni unutdingizmi?
+1709|Emailingizni tekshiring.
+1710|Bu manzil bilan hisob boʻlsa, yangi parol tanlash uchun havola yubordik. Havola bir soat amal qiladi.
+1711|Bir necha daqiqada kelmasa, spam jildini tekshiring.
+1712|Hisobingiz emailini kiriting. Yangi parol tanlash uchun sizga havola yuboramiz.
+1713|Havolani yuborish
+1714|Yangi parol tanlang
+1715|Bu havolaning muddati tugagan yoki u allaqachon ishlatilgan. Yangisini soʻrang.
+1716|Yangi havola yuborish
+1717|Bu hisobga kirgan boshqa qurilmalardan chiqariladi.
+1718|Yangi parolni saqlash
+1719|Authenticator kodi
+1720|Authenticator ilovasidagi 6 xonali kod
+1721|Besh marta xato kod kiritsangiz, bu qadam 15 daqiqaga bloklanadi. Telefoningizni yoʻqotdingizmi? support@econarca.com manziliga yozing.
+1722|Aloqa va xato haqida xabar berish
+1723|Rahmat. Xabaringiz qabul qilindi.
+1724|Raqami
+1725|Har bir xabarni oʻqiymiz. Qoʻshimcha maʼlumot kerak boʻlsa, emailingizga javob beramiz; spam jildini ham tekshiring.
+1726|Ishlamayotgan yoki notoʻgʻri koʻrinayotgan narsa topdingizmi? Nima qilganingizni va nima boʻlganini yozing. Skrinshotlar juda yordam beradi.
+1727|Nima haqida?
+1728|Nimadir ishlamayapti (xato)
+1729|Savol
+1730|Gʻoya
+1731|Emailingiz
+1732|Xato boʻlgan sahifa (ixtiyoriy)
+1733|Nima boʻldi?
+1734|Skrinshotlar yoki suratlar (4 tagacha)
+1735|Faqat jamoamiz koʻra oladi. Yuborishdan oldin parollar va shaxsiy maʼlumotlarni yashiring.
+1736|tasdiqlandi
+1737|Emailingizni tasdiqlang: havolani quyidagi manzilga yubordik:
+1738|Kelmasa, spam jildini tekshiring.
+1739|Qayta yuborish
+1740|Authenticator kodi (ixtiyoriy)
+1741|Yoqilgan
+1742|Kirishda paroldan keyin authenticator ilovasidagi 6 xonali kod soʻraladi.
+1743|Authenticatorni oʻchirish
+1744|Joriy 6 xonali kod
+1745|Oʻchirish
+1746|Ikkinchi qadam kimdir parolingizni bilib olsa ham, hisobingizni himoya qiladi. Bu kalitni authenticator ilovasiga qoʻshing (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), keyin kod bilan tasdiqlang.
+1747|Kalit
+1748|Shu telefondagi authenticator ilovasida ochish
+1749|Ilova koʻrsatgan 6 xonali kod
+1750|Kalitning nusxasini xavfsiz joyda saqlang. Telefoningizni yoʻqotsangiz, support@econarca.com manziliga yozing; oʻzingiz ekaningizni tekshirgach, tiklab beramiz.
+1751|Yoqish
+1752|Xato haqida xabar berish
+1753|Bu soatda uchta xat yubordik. Biroz kuting va spam jildini tekshiring.
+1754|Avval emailingizni tasdiqlang. Sizga havola yubordik; kelmasa, spam jildini tekshiring yoki profilingizdan qayta yuboring.
+1755|Juda koʻp urinish. Bir soat kutib, qayta urinib koʻring.
+1756|Authenticator allaqachon yoqilgan.
+1757|Authenticator allaqachon oʻchirilgan.
+1758|Nima boʻlganini bir necha soʻz bilan yozing.
+1759|Bugun koʻp xabar yubordingiz. Rahmat; yangilari kelishidan oldin ularni oʻqiymiz.
+1760|Qayta kiring: kod qadamining muddati 10 daqiqadan keyin tugadi.
+1761|Emailingiz tasdiqlandi. Rahmat.
+1762|Xatni qayta yubordik. Bir necha daqiqada kelmasa, spam jildini tekshiring.
+1763|Yangi parolingiz saqlandi. U bilan kiring.
+1764|Authenticator yoqilgan. Endi kirishda kod soʻraladi.
+1765|Authenticator oʻchirilgan.
+1766|Econarcaga yozing yoki skrinshotlar bilan xato haqida xabar bering.
+1767|Manzilingizni tasdiqlash uchun sizga xat yubordik. Bir necha daqiqada kelmasa, spam jildini tekshiring.
+1768|Econarca uchun emailingizni tasdiqlang
+1769|Econarca parolini tiklash
+1770|Bizga yozing yoki tuzatishimiz uchun skrinshotlar bilan xato haqida xabar bering.
+1771|Salom, {name},
+1772|Quyidagi havolani ochib, Econarca uchun email manzilingizni tasdiqlang:
+1773|Havola 48 soat amal qiladi. Hisob ochmagan boʻlsangiz, bu xatga eʼtibor bermang.
+1774|Kimdir Econarca hisobingiz parolini tiklashni soʻradi. Yangi parol tanlash uchun quyidagi havolani oching:
+1775|Havola bir soat amal qiladi va faqat bir marta ishlatiladi. Bu siz boʻlmasangiz, bu xatga eʼtibor bermang; parolingiz oʻzgarmaydi.
+1776|{country} Econarca saytida: fuqarolar taklif qilgan xizmatlar, joyida ish, doʻkon mahsulotlari, ishlatilgan buyumlar va mahalliy taomlar.
+1777|{country} Econarca saytida: mehnat bilan quriladigan shahar.
+1778|{country} fuqarolari va tadbirkorlari Econarca saytida nimalarni joylaydi.
+1779|Econarca saytida {country} davlatida taklif qilinadigan xizmatlar, ish va tovarlar.
+1780|{city}, {country}: Econarca saytidagi fuqarolar, tadbirkorlar va eʼlonlar.
+1781|{country} davlat mablagʻlari Econarca saytida: qayerdan keladi, fuqarolar qanday sarflashga qaror qiladi va qayerga ketgan.
+1782|Econarca xaridor va sotuvchi oʻrtasidagi nizolarni qanday hal qiladi va ikkalasini himoya qiluvchi qonunlar.
+1784|onlayn bozor, xizmatlar, frilanser ish, mahalliy ish oʻrinlari, oldi-sotdi, ishlatilgan buyumlar, mahalliy oziq-ovqat, doʻkonlar, iqtisodiy oʻyin, fuqarolar, saylovlar
+1785|{country}: xizmatlar, ish va tovarlar
+1786|Biznes sahifang tayyor. Taklif qilayotgan narsangni qoʻsh: har bir eʼlon shu yerda koʻrinadi va Google orqali topiladi.
+1787|Biznes sahifang endi kompaniya. Birga ishlaydigan odamlaringni taklif qil.
+1788|Kompaniya yopildi. Biznes sahifang qoladi.
+1789|Bozorda ham koʻrsat, faqat biznes sahifamda emas
+1790|Har ikkala holatda ham u biznes sahifangda turadi va Google orqali topiladi.
+1791|U biznes sahifangda eʼlon qilingan
+1792|Jamoa
+1793|Hozircha hech narsa taklif qilinmagan. Birinchi mahsulot yoki xizmatingni qoʻsh: u shu yerda koʻrinadi va Google orqali topiladi.
+1794|Boshqalar bilan shu nom ostida ishlaysanmi? Bu sahifani kompaniyaga aylantir va ularni taklif qil. Har bir kishi oʻz eʼlonlari uchun baribir alohida haq oladi.
+1795|Kompaniya qilish
+1796|Kompaniya bu jamoali biznes sahifangdir. Sotish uchun u shart emas: biznes sahifang yetarli. Boshqalar bilan bir nom ostida ishlasang, uni kompaniyaga aylantir.
+1797|Uning biznes sahifasi u bilan birga yaratiladi.
+1798|Sotadigan yoki taklif qiladigan narsalaring uchun sahifang, Google orqali topiladi. Kompaniya qilish uchun jamoa qoʻsh.
+1799|faqat biznes sahifangda
+1800|Bloklash
+1801|Blokdan chiqarish
+1802|Bloklangan fuqarolar
+1803|Xabar oʻchirildi
+1804|Siz bu fuqaroni blokladingiz. U sizga yoza olmaydi.
+1805|Hech kim bloklanmagan.
+1806|Bloklandi. U endi sizga yoza olmaydi.
+1807|Blokdan chiqarildi.
+1808|Xabarni faqat yuboruvchi oʻzgartira oladi.
+1809|Bu xabar oʻchirildi.
+1810|{name} gubernator etib saylandi.
+1811|Saylov ovozsiz yopildi. Lavozim avvalgidek qoladi.
+1812|Kengashga birorta nomzod ovoz olmadi. Kengash avvalgidek qoladi.
+1813|Kengashga saylanganlar: {names}.
+1814|{name} gubernatorlikka nomzod.
+1815|{name} kengashga nomzod.
+1816|{name} taklifni qabul qildi va gubernatorlikka nomzod.
+1817|Boshqa mamlakatlardan sotib olingan tovarlar uchun import boji {duty}% etib belgilandi. Faqat yangi buyurtmalar.
+1818|Soliqlar xizmatlarga {services}%, tovarlarga {goods}% etib belgilandi. Faqat yangi buyurtmalar.
+1819|Operator soliqlarni xizmatlarga {services}%, tovarlarga {goods}% etib belgiladi. Faqat yangi buyurtmalar.
+1820|{name} {city} shahri hokimi etib saylandi.
+1821|{name} {city} shahri hokimligiga nomzod.
+1822|{case}-ish yopildi: pul xaridorga qaytarildi.
+1823|{case}-ish yopildi: sotuvchiga to'landi.
+1824|{case}-ish yopildi: pul xaridor va sotuvchi o'rtasida bo'lindi.
+1825|{name} gubernator etib saylandi (namunaviy hukumat).
+1826|{name} kengashni tark etdi.
+1827|{round}-byudjet bosqichida yangi taklif: "{title}", {name} uchun {amount} USDC.
+1828|{round}-byudjet bosqichi: {amount} USDC taqsimoti qo'llab-quvvatlashga ko'ra avtomatik belgilandi. Fuqarolar {days} kun ovoz beradi.
+1829|{round}-byudjet bosqichi: {amount} USDC taqsimotini gubernator va kengash belgiladi. Fuqarolar {days} kun ovoz beradi.
+1830|{round}-byudjet bosqichi qarorsiz yopildi: hech bir taklif qo'llab-quvvatlanmadi. Yangi bosqich ochildi.
+1831|{round}-byudjet bosqichi: {count} ta taklif keyingi bosqichga o'tadi. Gubernator va kengash summalarni {amount} USDC doirasida belgilaydi.
+1832|{round}-byudjet bosqichi kuchini yo'qotdi: {min} nafardan kam fuqaro ovoz berdi. Pul xazinada qoladi.
+1833|{round}-byudjet bosqichi rad etildi: {pct}% ha. Pul xazinada qoladi.
+1834|{round}-byudjet bosqichi {pct}% ha bilan qabul qilindi: xazinadan {amount} USDC to'landi.
+1835|Butun iqtisodiyot
+1836|Vaqt bo'yicha narxlar
+1837|Narx indeksi: har bir bozorning o'rtacha narxi uning birinchi savdo haftasiga nisbatan (= 100), oxirgi 12 hafta.
+1838|Vaqt bo'yicha narxlarni ko'rsatish uchun hali savdo yetarli emas.
+1839|Bu sahifa mavjud emas
+1840|Manzil xato yozilgan bo'lishi mumkin yoki egasi sahifani o'chirgan.
+1841|Bizning tomonda nimadir noto'g'ri ketdi
+1842|Hech narsa yo'qolmadi va pul harakatlanmadi. Orqaga qayting va yana bir bor urinib ko'ring; agar rasm yuborayotgan bo'lsangiz, kichikrog'ini sinab ko'ring.
+1843|Fayl juda katta
+1844|Rasmlar 20 MB gacha bo'lishi mumkin. Kichikrog'ini tanlab, qayta urinib ko'ring.
+1845|Shakl muddati tugadi
+1846|Orqaga qayting, sahifani qayta yuklang va yana yuboring. Hech narsa o'zgarmadi.
+1847|Buni qilib bo'lmaydi
+1848|Orqaga qaytib, qayta urinib ko'ring.
+1849|Orqaga
+1850|Takrorlansa, {email} manziliga yozing va nima qilayotganingizni ayting. Kod {code}.
+1851|Ko'rib chiquvchi almashtirildi
+1852|Foyda mamlakatma-mamlakat hisoblanadi: mamlakatingizda topilgan faqat uning fuqarolari orasida bo'linadi va siz uchun faqat o'z mamlakatingizda taklif qilgan fuqarolar hisoblanadi.
+1853|sizni kengashga taklif qildi.
+1854|Fuqaro raqami yoki to'liq ism
+1855|Bu mamlakatning hech bir fuqarosida bunday ism yoki raqam yo'q.
+1985|So'rovlar juda ko'p
+1986|Bir daqiqa kutib, qayta urinib ko'ring.
+1856|Oq kitob
+1857|Savollar va javoblar
+1858|Econarca'dan qanday foydalanish
+1859|Bozorlar bo'yicha platforma komissiyasi
+1860|Oxirgi yangilanish
+1861|Odamlar Econarca haqida beradigan savollar: xavfsizlik, to'lovlar, oylik bonus, saylovlar, nizolar, shifrlash va haqiqiy USDC.
+1862|Qadamma-qadam: fuqaro bo'ling, soting, xavfsiz xarid qiling, biznes sahifasini oching, muammoni hal qiling, ovoz bering, xazinadan foydalaning, odamlarni taklif qiling va hisobingizni himoya qiling.
+1863|Econarca nima, qaysi muammolarni hal qiladi, uning iqtisodiyoti, foydani taqsimlash va boshqaruvi qanday ishlaydi, xavfsizligi va haqiqiy USDC rejasi.
+1864|Econarca nima
+1865|Econarca dunyoning har bir mamlakatidagi bozor va fuqarolar millatidir.
+1866|Odamlar xizmatlar, manzilda bajariladigan ish, do'kon mollari, ishlatilgan buyumlar, mahalliy oziq-ovqat, uylar va transport vositalarini taklif qiladi, xaridorlar esa neytral kafolat hisobi orqali to'laydi.
+1867|Econarca'dagi har bir mamlakatni o'z fuqarolari boshqaradi: har oy hokim va kengashni saylaydi, xazina qanday sarflanishiga ovoz beradi va nizolarni malakali ekspertlar orqali hal qiladi.
+1868|Uni Qubitpage yaratgan va boshqaradi. Sinov davrida har bir balans sinov USDC'sidir: hozircha hech narsa haqiqiy pulga tushmaydi va haqiqiy pul keltirmaydi.
+1869|Bugun odamlar duch keladigan muammolar
+1870|Halol ish va halol mijoz topish qiyin. Mahalliy hunarmandlar, fermerlar va kichik do'konlar yuqori to'lov oladigan, qoidalarni yashiradigan va hisobni tushuntirmasdan yopishi mumkin bo'lgan katta platformalarga bog'liq.
+1871|Bir-birini tanimaydigan xaridor va sotuvchilarda xavfsiz to'lash usuli yo'q: bir tomon har doim pulni yoki tovarni birinchi yuborish xavfini oladi.
+1872|Chegaradan o'tgan to'lovlar sekin va qimmat, ko'pchilikda chet elda ishlaydigan bank hisobi yoki karta yo'q.
+1873|Soxta sharhlar, soxta hisoblar va noaniq nizolar onlayn savdoni xavfli qilib ko'rsatadi.
+1874|Fuqarolar davlat pullari qanday yig'ilib, sarflanishini kamdan-kam ko'radi va bunda ularning so'zi kam.
+1875|Econarca nimani hal qiladi
+1876|Har bir buyurtma uchun kafolat: xaridorning puli neytral hisobda kutadi va faqat xaridor tasdiqlaganda, chiqarish muddati o'tganda yoki nizo qaroridan keyin sotuvchiga yetib boradi.
+1877|Past va ochiq to'lovlar: faqat yakunlangan savdolardan kichik komissiya olinadi, har bir bozorning stavkasi xarid yoki sotishdan oldin ko'rsatiladi.
+1878|Hamma uchun bitta valyuta: narxlar va to'lovlar raqamli dollar USDC'da, shuning uchun Ruminiyadagi quruvchi va Braziliyadagi mijoz valyuta ayirboshlashsiz savdo qila oladi.
+1879|Adolatli nizolar: avval ikki tomon gaplashadi; keyin uzoq va toza tarixga ega ekspertlar qaror qiladi; katta qiymatdagi ishlar va apellyatsiyalar xodimlarga o'tadi. Hech qachon qur'a bilan emas.
+1880|Shaffof davlat puli: har bir mamlakatning kichik savdo solig'i o'z xazinasiga tushadi, fuqarolar esa uni har kim daftarda kuzata oladigan ochiq byudjet bosqichlarida qanday sarflashni hal qiladi.
+1881|Uni quruvchilar uchun foydadan ulush: platforma foydasining 49 foizi har oy haqiqiy savdo olib keladigan fuqarolar bilan mamlakatma-mamlakat bo'lishiladi.
+1882|Iqtisodiyot qanday ishlaydi
+1883|Har bir to'lov ikki yozuvli daftarga ikki marta yoziladi, shuning uchun barcha hisoblar yig'indisi doim mos keladi. Buni har kim Shaffoflik sahifasida tekshira oladi.
+1884|Buyurtma yakunlanganda sotuvchi narxdan platforma komissiyasi va mamlakat solig'i ayirilgan summani oladi.
+1885|Platforma komissiyasi serverlar, ishlab chiqish va yordam uchun to'lanadi. Xarajatlardan keyin qolgani foydadir.
+1886|Hisoblar mamlakatma-mamlakat yuritiladi. Har bir mamlakat foydasining 49 foizi faqat shu mamlakat fuqarolari o'rtasida bo'linadi; operator 51 foizini qoldiradi.
+1887|Ulushingiz o'z mamlakatingizga olib kelgan fuqarolarning komissiyalari (ularning dastlabki 24 oyi) hamda o'z savdolaringiz komissiyalarining 70 foiziga bog'liq bo'lib, 24 oy ichida 1,0 dan 2,0 gacha o'sadigan sadoqatga ko'paytiriladi.
+1888|Hissa qo'shuvchilar ko'p bo'lsa, hech kim mamlakat fondining 5 foizidan ko'pini olmaydi; chegaraga yetgan fuqaro ololmagani boshqalarga o'tadi. Faqat ro'yxatdan o'tish hech narsa bermaydi.
+1889|Mamlakat o'zini qanday boshqaradi
+1890|Har oy fuqarolar hokim va to'rt kishilik kengashni saylaydi. Har kim nomzod bo'lishi va har kim boshqa fuqaroni taklif qilishi mumkin, u faqat rozilik berganidan keyin ro'yxatda paydo bo'ladi.
+1891|Ovozlar har bir kishiga bittadan hisoblanadi: bir tarmoqdan ro'yxatdan o'tgan hisoblar birgalikda bir marta hisoblanadi.
+1892|Hokim mamlakat soliqlarini belgilangan chegaralarda o'rnatadi: xizmatlar 1 dan 5 foizgacha, tovarlar 0,5 dan 2 foizgacha, import boji 0 dan 5 foizgacha. O'zgarishlar faqat yangi buyurtmalarga tegishli va rasmiy nashrda e'lon qilinadi.
+1893|Xazina byudjet bosqichlarida sarflanadi: fuqarolar maqsadlarni taklif qiladi, eng ko'p qo'llab-quvvatlangan beshtasi oldinga o'tadi, hokim va kengash summalarni belgilaydi, barcha fuqarolar butun taqsimotga ovoz beradi.
+1894|Xazina ovozlari obro'ga qarab 1,0 dan 3,0 gacha tortiladi, shuning uchun soxta hisoblar qadrsiz va hech kim o'z manfaati uchun ovoz bera olmaydi.
+1895|Xavfsizlik va texnologiya
+1896|Econarca o'z maxsus serverlarida Python (FastAPI) va Caddy veb-serveri ortidagi PostgreSQL ma'lumotlar bazasi bilan ishlaydi.
+1897|Barcha ulanishlar gibrid postkvant kalit almashinuvi (X25519 va ML-KEM-768) bilan TLS 1.3 dan foydalanadi, shuning uchun yozib olingan trafik kelajakdagi kvant kompyuterlaridan ham himoyalangan.
+1898|Serverlarga faqat Ed25519 kalitlari bilan, avval postkvant kalit almashinuvini taklif qiladigan SSH orqali kirish mumkin; parol bilan kirib bo'lmaydi.
+1899|Parollar yuqori xarajat bilan scrypt orqali saqlanadi va hech qachon o'qiladigan shaklda emas. Bir necha noto'g'ri urinishdan keyin kirish bloklanadi, autentifikator ilovasi bilan ikkinchi qadamni yoqish mumkin; administratorlar undan foydalanadi.
+1900|Har bir shakl qalbakilashtirishdan himoyalangan, yuklangan rasmlar qayta kodlanadi, qat'iy xavfsizlik sarlavhalari saytni ramkaga joylash yoki begona skriptlarni yuklashga yo'l qo'ymaydi.
+1901|Ochiq to'lov stavkalari, daftar tekshiruvi va statistika hamma uchun ochiq.
+1902|Haqiqiy USDC: reja
+1903|Haqiqiy USDC Econarca'da buning ma'nosi bo'ladigan darajada fuqarolar yetarli bo'lganda yoqiladi. Ungacha hammasi sinov puli.
+1904|Shunda har bir fuqaroning Econarca'da shaxsiy hamyoni bo'ladi. Uni qo'llab-quvvatlanadigan tarmoqlardan birida o'z hamyoningiz yoki birjadan USDC yuborib to'ldirasiz.
+1905|Uni Econarca'da bugungidek sarflaysiz: narx kafolatga tushadi va buyurtma yakunlanganda sotuvchiga yetib boradi.
+1906|Istalgan vaqtda hamyoningizda saqlangan USDC manzillariga chiqarishingiz mumkin. U yerdan uni saqlash, istalgan kishiga yuborish yoki ruxsat etilgan joyda birjada yoki USDC qabul qiladigan karta bilan mahalliy pulga almashtirish mumkin.
+1907|Katta kafolat summalari blokcheyndagi uchdan ikki hisoblarda saqlanadi, shaxsni tekshirish har bir mamlakat qonuniga muvofiq bo'ladi, Econarca esa hech qachon shaxsiy kalitlaringiz yoki tiklash so'zlaringizni so'ramaydi.
+1908|Econarca xavfsizmi?
+1909|To'lovlar buyurtma tugaguncha kafolatda kutadi, har bir balans ikki yozuvli daftar bilan tekshiriladi, ulanishlar postkvant shifrlashdan foydalanadi, nizolarni malakali ekspertlar yoki xodimlar hal qiladi. Sinov davrida faqat sinov USDC ishlatiladi, shuning uchun haqiqiy pul xavf ostida emas.
+1910|Econarca bepulmi?
+1911|Qo'shilish, e'lon berish va ko'rib chiqish bepul. Faqat yakunlangan savdolardan kichik komissiya olinadi; har bir bozor stavkasi ochiq.
+1912|USDC nima?
+1913|USDC raqamli dollar: bitta USDC bitta AQSh dollariga teng bo'lishi kerak. Econarca undan turli mamlakatlardagi odamlar bitta valyutada savdo qilishi uchun foydalanadi. Sinov davrida barcha USDC sinov puli.
+1914|Econarca'da qanday pul topaman?
+1915|Xizmatlar, ish, tovarlar yoki endi kerak bo'lmagan buyumlarni soting; Econarca'dagi kompaniyada ishlang; xazina grantlarini yuting; va mamlakatingizga haqiqiy savdo olib kelganingizda oylik hissa bonusini oling.
+1916|Oylik bonus qanday ishlaydi?
+1917|Har oy mamlakatingizdagi platforma foydasining 49 foizi fuqarolar o'rtasida hissaga qarab bo'linadi: o'z savdolaringiz komissiyalari 70 foiz bilan hisoblanadi, mamlakatingizga olib kelgan fuqarolar komissiyalari ularning dastlabki 24 oyida to'liq hisoblanadi. Sadoqat ikki yilda ulushingizni ikki baravargacha oshiradi.
+1918|Nima uchun foyda mamlakatma-mamlakat bo'linadi?
+1919|Mamlakatda topilgan narsa uni yaratgan odamlarda qolishi uchun. A'zolari ko'p mamlakat kichikroq mamlakat ulushini ololmaydi.
+1920|Qanday to'lovlarni to'layman?
+1921|Xaridor ko'rsatilgan narxni to'laydi. Sotuvchi undan bozorning platforma komissiyasi va mamlakat solig'i ayirilganini oladi. Ikkala summa ham xariddan oldin har bir e'londa ko'rsatiladi.
+1922|Xarid qilganimda pulim qanday himoyalanadi?
+1923|To'lovingiz kafolatda kutadi. Sotuvchi uni siz yetkazib berishni tasdiqlaganingizda, shikoyatsiz chiqarish muddati o'tganda yoki nizo qaroridan keyin oladi.
+1924|Buyurtmada nimadir noto'g'ri bo'lsa nima bo'ladi?
+1925|Buyurtmangizdan ish oching. Sotuvchida javob berish uchun uch kun bor; kelisha olmasangiz, uchta malakali ekspert qaror qiladi; yangi faktlar bilan xodimlarga shikoyat qilishingiz mumkin.
+1926|Econarca'da mamlakatimni kim boshqaradi?
+1927|Uning fuqarolari. Har oy ular hokim va to'rt kishilik kengashni saylaydi, ular belgilangan chegaralarda soliqlarni o'rnatadi va keyin barcha fuqarolar ovoz beradigan xazina summalarini hal qiladi.
+1928|Hokimlikka yoki kengashga boshqa odamni taklif qila olamanmi?
+1929|Ha. Yig'inda boshqa fuqaroni pasport raqami yoki to'liq ismi bilan taklif qiling. U faqat rozilik berganidan keyin ro'yxatda paydo bo'ladi.
+1930|Soxta hisoblar saylov yoki ovoz berishda g'alaba qozona oladimi?
+1931|Yo'q. Ovozlar har bir kishiga bittadan hisoblanadi, bir tarmoqdagi hisoblar birgalikda bir marta hisoblanadi, xazina ovozlari uchun haqiqiy obro'ga ega kamida 14 kunlik hisob kerak.
+1932|Qanday qilib xavfsizroq kiraman?
+1933|Hisobingizda ikkinchi qadamni yoqing: paroldan keyin autentifikator ilovasidan kodni kiritasiz.
+1934|Econarca postkvant shifrlashdan foydalanadimi?
+1935|Ha. Sayt gibrid X25519 va ML-KEM-768 kalit almashinuvini kelishadi, serverlarning SSH esa avval postkvant kalit almashinuvini taklif qiladi.
+1936|Econarca'ni qanday texnologiya boshqaradi?
+1937|FastAPI bilan Python, ikki yozuvli daftarli PostgreSQL ma'lumotlar bazasi va Ubuntu Linux serverlaridagi Caddy veb-serveri.
+1938|Econarca'dan o'z tilimda foydalana olamanmi?
+1939|Ha. Econarca 77 tilda mavjud va mamlakatingiz tilida ochiladi; uni har bir sahifaning pastida o'zgartirishingiz mumkin.
+1940|Boshqa mamlakatlardagi odamlar bilan savdo qila olamanmi?
+1941|Ha. Xizmatlarni istalgan joydan sotib olish mumkin. Boshqa mamlakatdan kelgan tovarlarga xaridor mamlakati belgilagan import boji qo'llanilishi mumkin, u to'lovdan oldin ko'rsatiladi.
+1942|Haqiqiy USDC qanday ishlaydi?
+1943|Haqiqiy USDC Econarca'da buning ma'nosi bo'ladigan darajada fuqarolar yetarli bo'lganda yoqiladi. Shunda Econarca hamyoningizni o'z USDC hamyoningiz yoki birjadan to'ldirasiz, bugungidek kafolat orqali to'laysiz va xohlagan paytda saqlangan manzillaringizga chiqarasiz.
+1944|Econarca'dan tashqarida haqiqiy USDC'ni qanday sarflayman?
+1945|Uni o'z hamyoningizga chiqaring, so'ng istalgan kishiga yuboring, saqlang yoki qonun ruxsat bergan joyda birjada yoki USDC qabul qiladigan karta bilan mahalliy pulga almashtiring.
+1946|Econarca qachondir shaxsiy kalitlarimni so'raydimi?
+1947|Hech qachon. Econarca hech qachon shaxsiy kalitlaringiz yoki tiklash so'zlaringizni so'ramaydi.
+1948|Econarca ortida kim turibdi?
+1949|Econarca'ni Qubitpage yaratgan va boshqaradi. Aloqa: support@econarca.com.
+70|Fuqaro bo'ling
+1950|Fuqaro bo'lish tugmasini bosing.
+1951|Ismingiz, elektron pochtangiz va parolni kiriting, mamlakatingiz va shahar, shaharcha yoki qishlog'ingizni tanlang.
+1952|Hamyonda bepul sinov USDC'ingizni oling.
+1953|Xizmat yoki mahsulot soting
+1954|Sotish bo'limini oching.
+1955|Bozorni tanlang, aniq sarlavha va tavsif yozing, rasmlar qo'shing va narxni belgilang.
+1956|E'lon qiling. E'loningiz mamlakatingiz bozorida va biznes sahifangizda paydo bo'ladi.
+1957|Xavfsiz xarid qiling
+1958|Keraklisini Bozorda yoki Bizneslar katalogida toping.
+1959|E'londa ko'rsatilgan to'lovlarni o'qing va Sotib olish tugmasini bosing.
+1960|Pulingiz kafolatda kutadi. To'lagan narsangizni olganingizda tasdiqlang.
+1961|Biznes sahifasini oching
+1962|Mening biznes sahifam bo'limini oching va kasbingiz, shahringiz, xizmatlaringiz va rasmlaringizni qo'shing.
+1963|Tekshirilib, tasdiqlangan kompaniya sifatida ko'rsatilishi uchun kompaniya ro'yxat raqamini qo'shing.
+1964|Uni kompaniyaga aylantirish uchun jamoangizni taklif qiling.
+1965|Muammoni hal qiling
+1966|Buyurtmani oching va Ish ochish tugmasini tanlang.
+1967|Nima kelishilgani va nima noto'g'ri ketganini ayting, rasmlar qo'shing.
+1968|Sotuvchining javobini kuting; rozi bo'lmasangiz, qaror so'rang.
+1969|Ovoz bering va nomzod bo'ling
+1970|Mamlakatingiz Yig'inini oching.
+1971|Bitta hokim va bitta kengash a'zosiga ovoz bering; saylov yopilgunga qadar ovozingizni o'zgartirishingiz mumkin.
+1972|Nomzod bo'ling yoki boshqa fuqaroni pasport raqami yoki ismi bilan taklif qiling.
+1973|Xazinada ishtirok eting
+1974|Xazinani oching.
+1975|Maqsad taklif qiling: biznes uchun grant, jamoat ishlari, o'qitish yoki mukofotlar, oluvchi va summa bilan.
+1976|Yoqqan takliflarni qo'llab-quvvatlang va yakuniy taqsimotga ovoz bering.
+1977|Odamlarni taklif qiling va bonus toping
+1978|Taklif qilish bo'limini oching va havolangizni nusxalang.
+1979|Uni mamlakatingizdagi haqiqiy narsalar sotadigan odamlar bilan baham ko'ring.
+1980|Har oy mamlakatingizning 49 foizlik fondidan ulushingizni olasiz, u Hamyoningizda ko'rsatiladi.
+1981|Hisobingizni himoya qiling
+1982|Hisob sozlamalarini oching.
+1983|Ikkinchi qadamni yoqing va kodni autentifikator ilovasi bilan skanerlang.
+1984|Shundan keyin kirish paroldan so'ng olti xonali kodni so'raydi.
+1987|Shablon e'lon shakliga o'zingizning maydonlaringizni qo'shadi, masalan telefonlarning xususiyatlari yoki avtomobillar ma'lumotlari. Uning CSV faylida har bir maydon uchun ustun bor, shuning uchun jadvalda ko'p mahsulot to'ldirib, ularni import qilishingiz mumkin.
+1988|Hisob
+1989|Haqiqiy USDC qo'shish
+1990|Jami qo'shilgan
+1991|AliExpress va Alibaba: sotuvchi markazidan mahsulotlar ro'yxatini eksport qilish.
+1992|Econarca'dagi haqiqiy USDC bilan barcha tranzaksiyalar
+1993|Yangi mahsulotlarni asosiy lentada ham ko'rsatish (kunlik limit doirasida)
+1994|Amazon: Zaxira, Zaxira hisobotlari, Barcha e'lonlar hisoboti yoki zaxira fayli.
+1995|Summa
+1996|Har qanday holat
+1997|Sarlavha va narx ustuni bor har qanday jadval.
+1998|Qo'llash
+1999|Orqaga
+2000|Blokcheyn
+2001|CarphaCom do'konlari: Mahsulotlar, CSV'ga eksport, so'ng shu yerga yuklang.
+2002|Foiz bilan o'zgartirish, masalan 10 yoki -15
+2003|Asosiy toifani o'zgartirish
+2004|Narxni % ga o'zgartirish
+2005|Ustunlarni tekshiring
+2006|Tanlash
+2007|Nechta qo'shmoqchi ekaningizni tanlang. Bir sahifada shakllarni birin-ketin to'ldirasiz: rasmlar, sarlavha, tavsif, narx va qayerda ko'rsatilishi. Saqlang, keyingisi o'sha bozor, toifa va joy bilan ochiladi.
+2008|Keyinroq tanlayman
+2009|Amalni tanlang
+2010|Kod
+2011|Rang / o'lcham
+2012|Ranglar (vergul bilan ajratilgan)
+2013|Holati
+2014|Bir nechtasini yaratish
+2015|Bir nechta e'lon yaratish
+2016|Bu shablon o'chirilsinmi?
+2017|{n} ta e'lon butunlay o'chirilsinmi?
+2018|Tafsilotlar
+2019|Uning CSV faylini yuklab olish
+2020|Namuna CSV'ni yuklab olish
+2021|Oldingi importlar
+2022|Econarca manzili
+2023|Econarca ustunlaringizni o'z maydonlariga moslashtirdi. Noto'g'rilarini o'zgartiring; faqat sarlavha va narx majburiy.
+2024|Birma-bir tahrirlash
+2025|Shablonni tahrirlash
+2026|Econarca va blokcheyn o'rtasidagi har bir haqiqiy USDC o'tkazmasi, ochiq brauzerda tekshirish havolasi bilan.
+2027|Shablon uchun namuna
+2028|CSV'ga eksport
+2029|Maydonlar, har qatorda bittadan
+2030|Fayl
+2031|Fayl (CSV, TSV, Excel .xlsx, JSON yoki XML, 5000 tagacha mahsulot)
+2032|Tugatish
+2033|Kimdan
+2034|Google Merchant mahsulot lentalari (XML) ham ishlaydi.
+2035|Ular allaqachon jadvaldami?
+2036|Eng yuqori narx
+2037|Nechta e'lon
+2038|Standart sifatida ishlataman
+2039|Fayldan import
+2040|E'lonlarni import qilish
+2041|E'lonlarni fayldan import qilish
+2042|{n} ta mahsulotni import qilish
+2043|Xuddi shu faylni qayta import qilish nusxa yaratmasdan, kodi bir xil mahsulotlarning narxi, zaxirasi va matnini yangilaydi.
+2044|E'lon shablonlari
+2045|Ko'proq yuklash
+2046|Bu mahsulotlarning asosiy toifasi (qidiruv va asosiy lenta uchun)
+2047|Bugungi asosiy lenta: {max} dan {n} tasi ishlatildi. Limitdan oshgan e'lonlar do'koningizda va qidiruvda qoladi.
+2048|Mening USDC manzillarim
+2049|Mening blokcheyn o'tkazmalarim
+2050|Do'konim toifalari
+2051|Nomi
+2052|Yangi
+2053|Yangi toifa
+2054|USDC'dagi yangi narx
+2055|Yangi shablon
+2056|Hali o'tkazmalar yo'q.
+2057|Hech narsa topilmadi. Boshqa so'zlar yoki boshqa toifani sinab ko'ring.
+2058|Eng eskilari
+2059|Bu tarmoqda faqat USDC. Boshqa tangalar yoki tarmoqlar yo'qoladi. Blokcheyn o'tkazmalarini bekor qilib bo'lmaydi.
+2060|Faqat mening do'konimda
+2061|Faqat meniki
+2062|Faol
+2063|Sahifalar
+2064|Kiritilgan
+2065|Telefonlar
+2066|Rasmlar
+2067|Fayldagi rasmlar fonda yuklanadi; bir necha daqiqada e'lonlarda paydo bo'ladi.
+2068|PrestaShop va OpenCart: katalogni CSV'ga eksport qilish.
+2069|Oldindan ko'rish
+2070|Oldingi
+2071|Fayldagi narxlar {c} da. 1 {c} necha USDC?
+2072|Mahsulot ma'lumotlari: kod, zaxira, holat, ranglar, o'lchamlar
+2073|Mahsulotlar har doim do'koningizda va qidiruvda ko'rinadi. Fayldagi toifalar do'koningiz toifalariga aylanadi.
+2074|Do'kon toifasiga qo'yish
+2075|Tezkor tahrirlash
+2076|Faylni o'qish
+2077|Haqiqiy USDC
+2078|Haqiqiy USDC hali yoqilmagan. Hozircha Econarca'dagi hamma narsa sinov USDC; haqiqiy USDC boshlanganda bu sahifa to'ladi.
+2079|Nizolarni hal qilish markazi qoidalari
+2080|Qator
+2081|Qatorlar
+2082|O'tkazib yuborilgan qatorlar
+2083|O'tkazib yuboriladigan qatorlar
+2084|Saqlash va tugatish
+2085|Saqlash va keyingisi
+2086|Avval quyida o'z USDC manzillaringizdan birini saqlang.
+2087|Shablonni saqlash
+2088|Nomi yoki kodi bo'yicha qidirish
+2089|E'lonlarimni ko'rish
+2090|Tanlash
+2091|Sahifadagilarning hammasini tanlash
+2092|Haqiqiy USDC'ga sotish
+2093|{net} tarmog'ida quyida saqlangan manzillardan biridan ushbu manzilga USDC yuboring. Bir necha tasdiqdan so'ng balansingizga qo'shiladi.
+2094|Narxni belgilash
+2095|Zaxirani belgilash
+2096|Do'kon toifasi
+2097|Do'kon toifasi nomi (bo'sh = yo'q)
+2098|Shopify: Products, Export.
+2099|Asosiy lentada ko'rsatish
+2100|O'lchamlar (vergul bilan ajratilgan)
+2101|O'tkazib yuborildi
+2102|Sotilib bo'lgan
+2103|Boshi
+2104|Zaxira
+2105|Zaxira (bo'sh = hisoblanmaydi)
+2106|Shu yerda to'xtash
+2107|Yordam
+2108|Shablon (ixtiyoriy)
+2109|Shablonlar va toifalar
+2110|Shablonlar va do'kon toifalari
+2111|Sinov USDC
+2112|Brauzerdagi Econarca manzilining balansi har doim barcha fuqarolarning haqiqiy USDC'sini qoplashi kerak; Shaffoflik sahifasidagi kitob tekshiruvi hisoblarning ichini ko'rsatadi.
+2113|Fuqaro qo'shilgan har safar muhr qayta chiziladi.
+2114|Bu import bekor qilindi.
+2115|Avval kamida bitta e'lonni belgilang.
+2116|Mening manzilimga
+2117|O'tkazmalar
+2118|Avval hisobingizda ikkinchi qadamni (autentifikator kodi) yoqing.
+2119|USDC brauzeri
+2120|Oldindan ko'rishni yangilash
+2121|Yangilandi
+2122|Boshqa do'koningizning mahsulot faylini yoki o'zingiz to'ldirgan jadvalni yuklang. Econarca ustunlarni o'zi taniydi; siz ularni tekshirasiz va biror narsa e'lon qilinishidan oldin oldindan ko'rasiz.
+2123|Barcha {n} natijani ishlatish
+2124|Shablonlarimdan birini ishlatish
+2125|Nima
+2126|Qachon
+2127|Qachon (UTC)
+2128|Fayl qayerdan kelishi mumkin
+2129|Ranglar yoki o'lchamlar bo'lsa, xaridor to'lashdan oldin bittasini tanlaydi. Zaxira bo'lsa, nolda e'lon Sotilib bo'lgan deb ko'rsatadi.
+2130|Jami yechib olingan
+2131|WooCommerce: Mahsulotlar, Eksport (CSV).
+2132|Har qatorga bitta maydon nomini yozing. Ro'yxat uchun ikki nuqta va vergul bilan ajratilgan variantlar, raqamlar uchun (raqam), majburiy bo'lsa oxiriga * qo'shing. Namuna: Rang: Qora, Oq *
+2133|Sizning kodingiz (SKU)
+2134|Sayt sizning tilingizda ochilishi uchun mamlakatingiz internet manzilingizdan taxmin qilinadi; ikkalasini ham istalgan vaqtda o'zgartirishingiz mumkin.
+2135|Do'kon sahifangizda ko'rinadigan o'z toifalaringiz. Econarca'ning asosiy toifalari qidiruv va asosiy lenta uchun o'zgarmaydi.
+2136|eBay: Seller Hub, Hisobotlar, Yuklab olishlar, faol e'lonlar (CSV) yoki File Exchange fayli.
+2137|maydon
+2138|e'lon
+2139|yaratgan
+2140|faylda yo'q
+2141|hali belgilanmagan
+2142|sahifa {p} / {n}
+2143|taklif qilgan
+2144|haqiqiy
+2145|haqiqiy USDC
+2146|bosqich
+2147|xodimlar
+2148|zaxira
+2149|sinov USDC
+2150|ha
+2151|{a} ta yangi e'lon, {b} ta yangilandi, {c} ta o'tkazib yuborildi.
+2152|{a} ta mahsulot tayyor, {b} ta qator o'tkazib yuboriladi.
+2153|{n} ta e'lon
+2154|{n} ta qator
+2155|Marketing va ijtimoiy tarmoqlar
+2156|Huquq va hujjatlar
+2157|Musiqa va audio
+2158|Ma'muriyat va mijozlarga xizmat
+2159|Ko'chish va transport
+2160|Texnika va telefon ta'miri
+2161|Soch va go'zallik
+2162|Parvarish va bola qarash
+2163|Tadbirlar va keytering
+2164|Kompyuter yordami
+2165|Avtomobil ta'miri
+2166|Telefonlar va aksessuarlar
+2167|Kompyuterlar va planshetlar
+2168|Maishiy texnika
+2169|Bog' va o'zing qil
+2170|Asboblar
+2171|Chaqaloqlar va bolalar
+2172|O'yinchoqlar va o'yinlar
+2173|Oyoq kiyim va sumkalar
+2174|Kitoblar, filmlar va musiqa
+2175|Ofis va maktab
+2176|Avtomobil qismlari va aksessuarlar
+2177|San'at va kolleksiya buyumlari
+2178|Sanoat va biznes
+2179|Bayramlar va sovg'alar
+2180|Uy va bog'
+2181|Ichimliklar
+2182|Go'sht va baliq
+2183|Mahalliy hunarmandchilik
+2184|Yangi, boshqa (ochilgan quti)
+2185|Qayta tiklangan
+2186|Ishlatilgan
+2187|Ehtiyot qism uchun yoki nosoz
+2188|Sizning ulushingiz
+2189|Hissa qo‘shuvchilar jamg‘armasidan ulushingizga hisoblanadigan va hisoblanmaydigan hamma narsa, sanalari bilan. To‘lovlar Econarca balansingizga tushadi.
+2190|Ulushingiz qanday hisoblanadi
+2191|O‘z sotuvlaringiz: xaridorning puli sizga bo‘shatilganda, Econarca o‘z komissiyasini oladi. Shu komissiyaning 70% i siz uchun ball hisoblanadi.
+2192|Siz taklif qilgan odamlar: siz taklif qilgan va sizning mamlakatingizda yashovchi fuqaro biror narsa sotganda, o‘sha fuqaroning dastlabki 24 oyida butun komissiya siz uchun ball hisoblanadi.
+2193|Sadoqat: ballaringiz fuqarolikning birinchi oyida 1,0 ga ko‘paytiriladi va 24 oy ichida bir tekis o‘sib 2,0 ga yetadi.
+2194|Mamlakat jamg‘armasi: har oy mamlakatingizda olingan foydaning {p}% i uning fuqarolari o‘rtasida ballariga qarab taqsimlanadi. Hissa qo‘shuvchilar 20 yoki undan ko‘p bo‘lsa, hech kim jamg‘armaning 5% idan ko‘pini olmaydi.
+2195|Qachon: sotuv pul sotuvchiga bo‘shatilgan oyda hisoblanadi. O‘sha oy tugaganidan {d} kun o‘tib, Econarca tekshirganidan keyin to‘lanadi. Qaytarilgan yoki bekor qilingan sotuvlar hech qachon hisoblanmaydi, hali omonatda yoki nizoda bo‘lgan sotuv esa faqat pul bo‘shatilganda hisoblanadi.
+2196|Boshidan oxirigacha misol
+2197|Martda siz mahsulotni 200 USDC ga sotasiz. Do‘konlarda komissiya {r}%, shuning uchun Econarca {f} USDC oladi: siz {p} ball olasiz (70%).
+2198|Siz taklif qilgan Ana martda 500 USDC lik sotuv qiladi. Econarca {f} USDC oladi: siz {f} ball olasiz (100%, bu uning 3-oyi).
+2199|Siz 12 oydan beri fuqarosiz, shuning uchun sadoqat 1,5: ({a} + {b}) x 1,5 = {c} ball.
+2200|Mamlakatingizdagi barcha fuqarolarda martda jami {t} ball bor va mamlakatning mart jamg‘armasi 1 000 USDC. Sizning qismingiz: {c} / {t} = 1%, ya’ni 10,00 USDC.
+2201|Mart 31-martda tugaydi; {d} kunlik kutishdan so‘ng oyni 30-apreldan to‘lash mumkin. Econarca tekshirgach, 10,00 USDC balansingizga tushadi. Agar Ananing xaridoriga pul qaytarilgan bo‘lsa, uning sotuvi hisoblanmas va siz kamroq olardingiz.
+2202|Econarca har bir to‘lovni amalga oshirishdan oldin tekshiradi va to‘lovni ushlab qolishi mumkin, masalan, bog‘liq hisoblar o‘rtasida soxta sotuvlarni ko‘rsa. Faqat ro‘yxatdan o‘tgani uchun hech narsa to‘lanmaydi.
+2203|Oyma-oy
+2204|Oy
+2205|Sotuvlaringiz: komissiya
+2206|Taklif qilingan fuqarolar: komissiya
+2207|Sadoqat
+2208|Ballar
+2209|To‘lov
+2210|bu oy hech narsa yo‘q
+2211|tekshirilmoqda
+2212|dan
+2213|Hali ball yo‘q. Ular birinchi bo‘shatilgan sotuvingizdan yoki siz taklif qilgan fuqaroning birinchi sotuvidan boshlanadi.
+2214|Siz uchun hisoblanadigan sotuvlar
+2215|Sotuv
+2216|Komissiya
+2217|Holat
+2218|Hisoblanadigan oy
+2219|siz
+2220|sinov
+2221|nizoda
+2222|to‘lov sanasi
+2223|hisoblanmaydi
+2224|pul bo‘shatilganda
+2225|Hali hech narsa yo‘q.
+2226|Qo‘shilgan
+2227|Siz uchun hisoblanadi
+2228|Yakunlangan sotuvlar
+2229|Ulardan komissiya
+2230|boshqa mamlakatda yashaydi: hisoblanmaydi
+2231|Olingan to‘lovlar
+2232|To‘langan
+2233|Tarmoq to‘lovlari va Econarca komissiyalari
+2234|Ikki xil xarajat bor va ular hech qachon aralashtirilmaydi.
+2235|Econarca komissiyasi
+2236|Har bir sotuvning foizi; Econarca uni pul sotuvchiga bo‘shatilganda oladi. Stavkalar Shaffoflik sahifasida ochiq. Komissiyalardan olingan foydaning bir qismi hissa qo‘shayotgan fuqarolar bilan bo‘lishiladi.
+2237|Tarmoq to‘lovi
+2238|USDC blokcheynda mavjud. Blokcheyndagi har bir o‘tkazma tarmoqqa (Econarca ga emas) to‘lanadigan kichik to‘lovga tushadi. Econarca foydalanadigan tarmoqda bu odatda sentning bir qismi; Econarca tasdiqlashingizdan oldin to‘lovni ko‘rsatadi.
+2239|Nima bo‘ladi
+2240|Blokcheynda?
+2241|Tarmoq to‘lovi
+2242|O‘z hamyoningizdan yoki birjadan Econarca manzilingizga USDC qo‘shasiz
+2243|Hamyoningiz yoki birjangiz manzilingizga o‘tkazmani to‘laydi. Uni Econarca omonat hamyoniga ko‘chirish ikkinchi kichik to‘lovga tushadi, u olingan summadan ayiriladi.
+2244|Biror narsa sotib olasiz: pul omonatga o‘tadi
+2245|yo‘q
+2246|yo‘q: USDC allaqachon Econarca omonat hamyonida; faqat yozuvlar o‘zgaradi
+2247|Pul sotuvchiga bo‘shatiladi
+2248|yo‘q
+2249|Xaridorga pul qaytariladi
+2250|Hissa qo‘shuvchilar jamg‘armasidan ulushingizni olasiz
+2251|yo‘q: Econarca balansingizga tushadi
+2252|USDC ni tashqariga yuborasiz: o‘z hamyoningizga, boshqa odamga yoki birjaga
+2253|siz to‘laysiz, tasdiqlashdan oldin ko‘rsatiladi va summaga qo‘shiladi
+2254|Econarca har bir fuqaroning USDC sini o‘z omonat hamyonida saqlaydi, shuning uchun Econarca ichidagi xaridlar, sotuvlar, qaytarishlar va to‘lovlar blokcheynda tanga ko‘chirmaydi va tarmoq to‘lovini talab qilmaydi. Blokcheyn faqat USDC kirganda yoki chiqqanda ishlatiladi. Har bir bunday o‘tkazma ochiq tadqiqotchida ko‘rsatiladi.
+2255|USDC qabul qilish
+2256|Shaxsiy USDC manzilingiz. Unga istalgan hamyon yoki birjadan USDC yuboring, faqat {net} tarmog‘ida.
+2257|Tarmoq to‘lovi: tarmoq bu manzilga o‘tkazma uchun yuboruvchidan haq oladi. So‘ng Econarca USDC ni o‘z omonat hamyoniga ko‘chiradi, bu hozir taxminan {f} USDC turadi; u olingan summadan ayiriladi. Econarca undan hech narsa olmaydi.
+2258|Istalgan hamyon yoki birjadan pul olish uchun o‘z USDC manzilingizni oling.
+2259|USDC manzilimni yaratish
+2260|USDC yuborish
+2261|Manzilga: o‘z hamyoningiz, boshqa odamning hamyoni yoki birja
+2262|Hozirgi tarmoq to‘lovi: {f} USDC, summaga qo‘shiladi va Econarca ga emas, tarmoqqa to‘lanadi.
+2263|Balansingizdan jami ayiriladi
+2264|tarmoq to‘lovi
+2265|Faqat ro‘yxatdan o‘tgani uchun hech narsa to‘lanmaydi.
+2266|Ulushingiz: qanday hisoblanadi, misol bilan
+2267|Tarmoq to‘lovlari
+2268|Shaxsiy USDC manzilingiz tayyor.
+2269|Shaxsiy manzillar hali tayyor emas. Keyinroq qayta urinib ko‘ring.
+2270|Bu Econarca ichidagi manzil. Fuqaroga to‘lash uchun Econarca ning o‘zidan foydalaning: tarmoq to‘lovi yo‘q.
+2271|Manzil 0x va undan keyin 40 ta harf va raqamdan iborat bo‘lishi kerak.
+2272|Omonat hamyoniga ko‘chirildi
+2273|Ko‘chirish uchun tarmoq to‘lovi to‘landi
+2274|Balansingiz summani va tarmoq to‘lovini qoplashi kerak.
+2275|Savdo xatlari qabul qilinmaydi.
+2276|Veb-xizmatlar, SEO, marketing va shunga o'xshash so'ralmagan takliflar avtomatik ravishda qora ro'yxatga kiritiladi va yuboruvchining pochta provayderiga spam sifatida xabar qilinadi.
+2277|Econarca bu xizmatlarni o'zi yaratadi va boshqaradi. SEO yoki marketingdagi mahoratingizni isbotlamoqchi bo'lsangiz, fuqaro bo'ling va bu yerda savdo qiladigan haqiqiy odamlarni olib keling: ularning bitimlaridan komissiya olasiz va Econarca'da xizmatlar faqat shu yo'l bilan to'lanadi.
+2278|Econarca — yaxshiroq hayot uchun qurishga yordam bera oladigan yangilik, yoki shunchaki o'tib ketishingiz mumkin.
+2279|Xabar va shikoyatlarni faqat Econarca hisobi bor fuqarolar yubora oladi. Avval kiring yoki fuqaro bo'ling.
+2280|Spam tekshiruvi: qo'shish natijasini yozing
+2281|Xabar avtomatik ko'rinadi va yuborilmadi.
+2282|Tekshiruv muddati tugadi. Yangi misolni yechib, qayta yuboring.
+2283|Shakl juda tez yuborildi. Biroz kuting va qayta yuboring.
+2284|Natija noto'g'ri. Yangi misolni sinab ko'ring.
+2285|Faqat haqiqiy odamlar.
+2286|Har bir hisob haqiqiy shaxsga ega haqiqiy odam yoki kompaniyaga tegishli. Tizimlarimizga spam yuborish uchun ochilgan hisoblar o'chiriladi, umrbod bloklanadi va hokimiyatga xabar qilinadi.
+2287|Shaxsingizni shaxsiy hujjat yoki kompaniya hujjatlari bilan tasdiqlamaguningizcha, lenta kabi umumiy sahifalarda faqat ikki kunda bir marta e'lon qila olasiz.
+2288|Men haqiqiy shaxsim bilan ro'yxatdan o'taman va ushbu qoidalarni qabul qilaman.
+2289|Haqiqiy shaxsingiz bilan ro'yxatdan o'tayotganingizni va spamga qarshi qoidalarni qabul qilishingizni tasdiqlang.
+2290|Veb-xizmatlar, SEO yoki marketing haqidagi spam xatlar qora ro'yxatga kiritiladi va avtomatik xabar qilinadi. Mahoratingizni isbotlamoqchimisiz? Fuqaro bo'ling, savdo qiladigan haqiqiy odamlarni olib keling va komissiya oling.
+2291|E'lonlar
+2292|Tarmoq ID
+2293|Econarca faqat {net} tarmog'ida yuboradi. Yuborayotgan hamyoningiz yoki birjangiz {net} tarmog'ida USDC qabul qilishini tekshiring; aks holda pul yo'qolishi mumkin.
+2294|Qabul qiluvchi manzil {net} tarmog'ida USDC qabul qiladi.
+2295|Qabul qiluvchi manzil ushbu tarmoqda USDC qabul qilishini tasdiqlang.
+2296|O'yindagi boj va haqiqiy bojxona — ikki xil narsa.
+2297|Econarca'ning import va eksport bojlari o'yinning bir qismi: har bir mamlakatning fuqarolar saylagan gubernatori stavkani belgilaydi, pul esa o'sha mamlakat xazinasiga tushadi va hamma manfaati uchun fuqarolar o'rtasida taqsimlanadi.
+2298|Haqiqiy mamlakatlar o'rtasida yuboriladigan jismoniy tovarlarning haqiqiy bojxona to'lovlari, QQS va qoidalari alohida. Ularni haqiqiy davlatlar Econarca'dan tashqarida belgilaydi va xaridor bilan sotuvchi ularga rioya qilishi shart. Econarca ularni undirmaydi va o'yindagi boj ularning o'rnini bosmaydi.
+2299|Import boji — xaridor mamlakatining o'yindagi boji. Jismoniy tovarlarni yuborishning haqiqiy bojxona to'lovlari va soliqlari alohida bo'lib, haqiqiy mamlakatlar qoidalariga bo'ysunadi.
+2300|Batafsil
+2301|Bu o'yindagi boj; u mamlakatingiz xazinasiga tushadi. Jismoniy tovarlarga haqiqiy bojxonani bu yerda emas, haqiqiy mamlakatlar belgilaydi.
+2302|o'yinda, xazinaga; haqiqiy bojxona alohida
+2303|Valyuta kurslari
+2304|1 USDC haqiqiy valyutalarda qancha turadi. USDC — raqamli dollar: 1 USDC'ni 1 AQSh dollariga almashtirish mumkin. Kurslar har kuni o'zgaradi; bankingiz yoki birjangiz biroz boshqacha kurs berishi mumkin.
+2305|Valyuta
+2306|mamlakatingiz
+2307|1 USDC yevro, dollar, iyena va boshqa barcha valyutalarda qancha turadi, har kuni yangilanadi.
+2308|Shaxsingizni tasdiqlang
+2309|Econarca haqiqiy odamlar va haqiqiy kompaniyalar uchun. Tasdiqlangan fuqarolar erkin e'lon qiladi; ungacha lenta va maydon kabi umumiy sahifalarda ikki kunda bir marta e'lon qila olasiz.
+2310|Shaxsingiz tasdiqlandi.
+2311|Hujjatlaringiz tekshiruvni kutmoqda.
+2312|Tekshirilgach, elektron xat olasiz.
+2313|Oxirgi hujjatlaringiz qabul qilinmadi.
+2314|Tasdiqlayman
+2315|o'zimni, shaxsiy hujjat bilan
+2316|kompaniyamni, uning ro'yxatdan o'tish hujjatlari bilan
+2317|To'liq rasmiy ism, yoki kompaniyaning ro'yxatdan o'tgan nomi
+2318|Hujjat
+2319|Shaxsiy guvohnoma
+2320|Haydovchilik guvohnomasi
+2321|Kompaniyani ro'yxatdan o'tkazish guvohnomasi
+2322|Kompaniyaning ro'yxat raqami (faqat kompaniyalar)
+2323|Hujjat suratlari: old tomoni, orqa tomoni va uni ushlab turgan suratingiz (3 tagacha)
+2324|Bu suratlarni faqat Econarca tekshiruv jamoasi ko'radi. Ular qarordan 30 kun o'tib o'chiriladi; faqat natija saqlanadi.
+2325|Tekshiruvga yuborish
+2326|Shaxs tasdiqlangan
+2327|Rahmat. Hujjatlaringiz tekshiruvni kutmoqda; tekshirilgach, xabar olasiz.
+2328|Shaxsingiz tasdiqlanmaguncha bu yerda ikki kunda bir marta e'lon qila olasiz. Ko'proq e'lon qilish uchun shaxsingizni tasdiqlang.
+2329|Shaxsingiz allaqachon tasdiqlangan.
+2330|Hujjatlaringiz allaqachon tekshiruvni kutmoqda.
+2331|To'liq rasmiy ismingizni, yoki kompaniyaning ro'yxatdan o'tgan nomini yozing.
+2332|Kompaniyaning ro'yxat raqamini yozing.
+2333|Hujjat suratini qo'shing.
+2334|Econarca hisobingizni tekshirayotganda pul yechish to'xtatildi. Yordam kerak bo'lsa, qo'llab-quvvatlashga yozing.
+2335|Yechish mumkin: {a} USDC. So'nggi sotuvlardan ushlab turilgan: {h} USDC, {d} kuni bo'shaydi.
+2336|Sotuvdan tushgan pulni xaridorning puli sizga o'tkazilganidan {n} kun o'tib yechish mumkin. Yangi sotuvchilar 14 kun kutadi; 90 kun va nizoda yutqazmasdan 10 ta sotuv yakunlangach, kutish 7 kun. Bu xaridorlar va halol sotuvchilarni firibgarlikdan himoya qiladi.
+2337|Balansingizning bir qismi so'nggi sotuvlardan va hali ushlab turilgan. Ushlab turish tugagach yecha olasiz; sanasi hamyoningizda.
+2338|To'langan, sotuvchini kutmoqda
+2339|Buyurtma tayyorlanmoqda
+2340|Jo'natildi
+2341|Yetkazildi
+2342|Qabul qilindi
+2343|Kuryerdagi holat
+2344|Buyurtmani tayyorlayapman
+2345|Posilkalar uchun kuryer yoki pochtaning kuzatuv raqamini kiriting. Econarca posilkani kuzatadi va kuryer yetkazganida buyurtmani yetkazildi deb belgilaydi.
+2346|Shaxsan topshirildi, kuryersiz
+2347|Jo'natildi deb belgilash
+2348|Bu buyurtmani hozir o'zgartirib bo'lmaydi.
+2349|Kuryer yoki pochtaning kuzatuv raqamini kiriting yoki shaxsan topshirishni tanlang.
+2350|Xaridor buyurtmani tayyorlayotganingizni ko'radi.
+2351|Jo'natildi deb belgilandi. Xaridor posilkani kuzatishi mumkin.
+2352|Hisob-faktura
+2353|Hisob-fakturalar
+2354|Biznes Econarca'da sotganda, sotuv yakunlanganda ikkala tomon ma'lumotlari va summa USDC'da hamda o'sha paytdagi har bir tomonning mahalliy valyutasida ko'rsatilgan hisob-faktura avtomatik yoziladi. Sotuvchi va xaridor uni shu yerdan topib, chop etishi yoki PDF sifatida saqlashi mumkin.
+2355|Hisob-faktura ma'lumotlaringiz
+2356|STIR yoki QQS raqami (ixtiyoriy)
+2357|Bo'sh qoldirsangiz, Econarca tasdiqlangan shaxsingiz, do'kon sahifangizdagi kompaniya ma'lumotlari hamda shahar va mamlakatingizdan foydalanadi.
+2358|Sana
+2359|Sinov
+2360|Hali hisob-faktura yo'q. Biznes sotuvi yakunlanganda paydo bo'ladi.
+2361|Sotuvlaringiz uchun hisob-faktura yozish uchun do'kon sahifasini oching.
+2362|Do'kon sahifasi
+2363|Chop etish yoki PDF sifatida saqlash
+2364|Sinov USDC: haqiqiy pul to'lanmadi. Bu soliq hujjati emas.
+2365|STIR yoki QQS raqami
+2366|Shaxs Econarca'da tasdiqlangan
+2367|Soni
+2368|Sotuv paytidagi mahalliy valyutadagi qiymat
+2369|USDC raqamli dollar (1 USDC = 1 AQSh dollari). Kurslar {at} qayd etilgan, manba: {src}. Soliq organingiz o'zining rasmiy kursini (masalan, o'sha kungi markaziy bank kursini) talab qilishi mumkin.
+2370|Sotuvchi va xaridor profillarida bergan ma'lumotlar asosida Econarca tomonidan avtomatik yozilgan. Sotuvchi o'z mamlakatining hisob-faktura va soliq qoidalariga, masalan milliy elektron hisob-faktura tizimlariga rioya qilish uchun javobgar.
+2371|O'yindagi import boji (Econarca'dagi mamlakat xazinasi, haqiqiy soliq emas)
+2372|Saqlandi. Yangi hisob-fakturalar shu ma'lumotlardan foydalanadi.
+2373|Summa taklifda soʻralganidan koʻp boʻlishi mumkin emas.
+2374|Summalar jami raund byudjetidan oshib ketdi.
+2375|Post oʻzgartirildi.
+2376|Izoh oʻzgartirildi.
+2377|Eʼlon oʻzgartirildi.
+2378|Bu eʼlonni faqat muallif oʻzgartira oladi.

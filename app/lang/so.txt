@@ -1,0 +1,2378 @@
+0|Suuqyo
+1|Jeeb
+2|Dalabyo
+3|Quruumo
+4|Daah-furnaan
+5|Gal
+6|Isdiiwaangeli
+7|Ka bax
+8|Boggayga
+9|Iibi
+10|Tijaabo: USDC tijaabo, lacag dhab ah ma jirto
+11|Adeegyo fogaan ah
+12|Shaqo goobta
+13|Dukaamo
+14|Alaab shakhsi ah
+15|Deegaan
+16|Xayeysiisyadii ugu dambeeyay
+17|Weli waxba ma jiraan.
+18|Iimayl
+19|Erayga sirta ah
+20|Magaca muuqda
+21|Quruunta
+22|Samee akoon
+23|Haraaga
+24|Qaado 1,000 USDC tijaabo
+25|Taariikh
+26|Xayeysiis cusub
+27|Suuq
+28|Cinwaan
+29|Faahfaahin
+30|Qiimaha (USDC)
+31|Daabac
+32|Hadda iibso
+33|Iibiyaha
+34|Qiimaha
+35|Khidmadda madal
+36|Canshuurta quruunta
+37|Iibiyuhu wuxuu helayaa
+38|Iibsadaha
+39|Xaalad
+40|Calaamadee la geeyay
+41|Xaqiiji inaad hesho
+42|Dib u celi lacagta iibsadaha
+43|Side
+44|Lambarka raadraaca
+45|Muwaadiniin
+46|Khasnadda
+47|Wax soo saar
+48|Canshuurta adeegyada
+49|Canshuurta alaabta
+50|Keydi
+51|Ku saabsan aniga
+52|Xirfado iyo shaqooyin
+53|Shahaadooyin
+54|Ku dar shahaado
+55|Bixiyaha
+56|Sannad
+57|Xiriirka caddaynta (https)
+58|la sheegay
+59|la hubiyay
+60|Dalabyada dhammaaday
+61|Xayeysiisyo
+62|Xidh xayeysiiska
+63|la bixiyay
+64|la geeyay
+65|dhammaaday
+66|dib loo celiyay
+67|muran ku jira
+68|Dal aad ku dhisto shaqo.
+69|Bixi adeeg, iibi wixii aad samaysid, kireyso dhise. Shaqadu waa dhab, mushaharku waa USDC, muwaadiniintuna waa maamulaan quruunta.
+71|Ku soo biir
+72|Aniga
+73|Dal
+74|Muwaadin laga bilaabo
+75|Naqshad, koodh, tarjumaad, waxbarasho: shaqo online ah.
+76|Dhisayaal, tubbayaal, korontoyaal, nadiifiyayaal: shaqo goobtaada lagu qabto.
+77|Alaab cusub oo ka timid dukaamada muwaadiniinta.
+78|Alaab la isticmaalay, muwaadin ilaa muwaadin la iibiyo.
+79|Cunto, wax soo saar iyo adeegyo agtaada ah.
+80|Weli xayeysiis halkan ma jiro. Kaaga ayaa noqon kara kii ugu horreeya.
+81|Weli dhaqdhaqaaq ma jiro. Qaado USDC tijaabo si aad u bilowdo.
+82|Weli dalab ma jiro. Wax iibso ama iibi, halkan ayuu ka muuqan doonaa.
+83|Weli shahaado lama darin.
+84|Eeg bogga dadweynaha ee aan leeyahay
+85|Gal si aad wax u iibsato
+86|caddayn
+87|Qasnad tijaabo
+88|Dalab la bixiyay
+89|Dalab la sii daayay
+90|Dalab dib loo celiyay
+91|Hubinta diiwaanka
+92|USDC tijaabo la bixiyay
+93|Lagu hayo dhammaan akoonnada
+94|Jeebabka muwaadiniinta
+95|Akoonka dammaanadda
+96|Khasnadaha quruumaha
+97|Khidmadaha madal la ururiyay
+98|Cutub kasta oo la bixiyay waa la xisaabiyay.
+99|Diiwaanku ma jaan-qaadayo. Maamulaha waa la ogeysiiyay.
+100|Adduunka
+101|Dooro halka aad gelayso
+102|dalal furan
+103|waa furmi doonaa
+104|Gal
+105|Caasimad
+106|Luqad
+107|Magaalooyin
+108|Dalal
+109|Beddel dalka
+110|Qaaradda oo dhan
+111|Taabo dal khariidadda ama liiska.
+112|Magaalo ama tuulo
+113|Maxaad qabataa?
+114|Xirfad
+115|Hay'ado
+116|Golaha shirka
+117|Yurub
+118|Waqooyiga Ameerika
+119|Koonfurta Ameerika
+120|Afrika
+121|Aasiya
+122|Oceania
+123|Muuji dalal kasta
+124|Muuji dalkayga oo keliya
+125|Muwaadiniintu halkan ayay ka dooran doonaan guddoomiye oo waxay codeyn doonaan canshuurta dalka.
+126|Waxay haysaa canshuurta dalab kasta oo dhammaaday. Muwaadiniintu ayaa go'aamiya sida loo isticmaalo.
+127|Dal kasta oo furan wuxuu leeyahay muwaadiniintiisa, khasnaddiisa iyo canshuurihiisa. Dalal dheeraad ah ayaa furmi doona markii tijaabadu kobocdo.
+128|Muwaadin
+129|Beeralay ama soo-saare
+130|Dhise
+131|Korontoyaal, tubbaale ama rakibe
+132|Farshaxan-yaqaan ama sameeye
+133|Naqshadeeye, barnaamijiye ama xirfadle online ah
+134|Dukaamayste
+135|Foornaale, kariye ama mulkiile makhaayad
+136|Side ama darawal
+137|Soo-dejiye ama dhoofiye
+138|Iibiye alaab la isticmaalay
+139|Akoonkayga
+140|Faahfaahinta baasaboorka
+141|Amni
+142|Erayga sirta ah ee hadda
+143|Erayga sirta ah ee cusub
+144|Beddel erayga sirta ah
+145|Ugu yaraan 8 xaraf.
+146|Ka saar
+147|Muuji
+148|Qari
+149|Horey muwaadin ma u tahay?
+150|Halkan cusub ma tahay?
+151|Dalkaaga lama beddeli karo kadib markaad ku biirto.
+152|Waxaad ku gashay sida
+153|Lambarka muwaadinka
+154|Ku dar shahaado
+155|Waxaad u biirtaa muwaadin dalka aad doorato. Tijaabadu waxay isticmaashaa USDC tijaabo kaliya.
+156|Iimayl ama erayga sirta ah waa khalad.
+157|Profile-ka waa la keydiyay.
+158|Erayga sirta ah waa la beddelay.
+159|Erayga sirta ah ee hadda waa khalad.
+160|Erayga sirta ahi waa inuu ahaadaa ugu yaraan 8 xaraf
+161|Isku day aad u badan. Sug 15 daqiiqo oo mar kale isku day.
+162|Soo dhawow, muwaadin. Qaado USDC tijaabo si aad u bilowdo.
+163|Dalkani weli ma furna.
+164|Dooro dal furan
+165|USDC ku filan jeebkaaga ma jiro.
+166|Shahaadada waa lagu daray sida la sheegay.
+167|Shahaadada waa la saaray.
+168|Iimaylkan horey ayaa loo diiwaangeliyay
+169|1,000 USDC tijaabo ah ayaa jeebkaaga lagu daray.
+170|Lacagta waxaa la geliyay akoon dammaanad ah. Iibiyaha waa la ogeysiiyay inuu geeyo.
+171|Waa la calaamadeeyay la geeyay.
+172|Waa la xaqiijiyay. Lacagta akoonka dammaanadda waxaa loo sii daayay iibiyaha.
+173|Waa la celiyay iibsadaha.
+174|Muranka waxaa go'aamiya dib-u-eegayaal khibrad leh.
+175|Kiisaska furan
+176|Kiisaska la dhegaystay
+177|Codadka dib-u-eegayaasha
+178|Kiisaska sugaya codkaaga
+179|Kiis
+180|La dalbay
+181|Iibsaduhu wuxuu leeyahay
+182|Iibiyuhu wuxuu ka jawaabaa
+183|Weli jawaab ma jirto.
+184|Go'aankaaga
+185|Lacagta ku celi iibsadaha
+186|Bixi iibiyaha
+187|Sababtaada
+188|Magacyada iibsadaha iyo iibiyaha waa laga qariyay dib-u-eegaha. Laba cod ayaa kiiska go'aamiya.
+189|Dir codkayga
+190|Kiis kuu sugaya ma jiro.
+191|Waxaad u shaqaysay
+192|Kiisaskaaga
+193|Dib-u-eegayaal ayaa go'aaminaya.
+194|way codeeyeen.
+195|Dib-u-eegayaal ku filan weli ma jiraan: maamuluhu ayaa go'aamin doona.
+196|Sida xukunku u shaqeeyo
+197|Iibsaduhu wuxuu furaa muran. Lacagtu waxay ku sugan tahay akoonka dammaanadda.
+198|Dib-u-eegayaal ka socda labada dal ayaa lagu doortaa saami-qaadasho. Dhinacyada iyo muwaadiniinta tijaabada ah ma noqon karaan dib-u-eegayaal.
+199|Iibiyuhu wuu jawaabi karaa. Dib-u-eegaha kasta wuxuu akhriyaa labada dhinac oo wuxuu ku codeeyaa sabab qoran.
+200|Laba cod ayaa go'aamiya: lacagtu waxay ku noqonaysaa iibsadaha, ama iibiyaha.
+201|Iibiyuhu wali wuu celin karaa lacagta, ama iibsaduhu wuu xaqiijin karaa.
+202|Ka jawaab muranka
+203|kiis ayaa sugaya codkaaga.
+204|Muran ay dib-u-eegayaal go'aamiyaan.
+205|Codkaaga waa la diiwaangeliyay. Mahadsanid adeeggaaga.
+206|Jawaabtaada waxay ku jirtaa faylka kiiska.
+207|Xafiiska tirakoobka
+208|Tirakoob
+209|Shaabado
+210|ugu sarreeya
+211|Tirooyinka dadweynaha ee dhaqaalaha oo dhan, laga tiriyay diiwaanka. Ganacsiga muwaadiniinta tijaabada ah waa lagu daray oo wuxuu isticmaalaa USDC tijaabo.
+212|Ganacsiga 30 maalmood
+213|Xawaaraha lacagta
+214|Qaybsiga hantida (Gini)
+215|Ganacsi maalintii
+216|Dalabyo dhammaaday maalintii
+217|Muwaadiniin cusub maalintii
+218|muwaadiniin
+219|muwaadiniin tijaabo
+220|Qiimaha celceliska ah ee suuq kasta
+221|Halka lacagtu ku sugan tahay
+222|Xawaaraha lacagta: ganacsiga 30 maalmood oo loo qaybiyay USDC wareegaysa. Gini: 0 waxay ka dhigan tahay in qof walba isku mid hayo, 1 waxay ka dhigan tahay in hal muwaadin wax walba hayo.
+223|Tirooyinka dadweynaha ee dhaqaalaha oo dhan.
+224|Iibkii ugu horreeyay
+225|Iibsigii ugu horreeyay
+226|Codeeye
+227|Toban dalab
+228|Aqoon leh
+229|Ganacsi leh
+230|Xil hayay
+231|Dib-u-eegaye
+232|Ganacsade
+233|Xayeysiisyadayda
+234|Wax ka beddel bogga ganacsiga
+235|dalabyo
+236|la xidhay
+237|Xidh
+238|Mar kale fur
+239|Tirtir
+240|Xayeysiiskan weligiis ma tirtiraa?
+241|Weli xayeysiis ma lihid.
+242|Wax ka beddel xayeysiiska
+243|Sawirro
+244|Muqaal
+245|Ku dar sawirro
+246|oo kale ayaa la ogol yahay
+247|Si aad sawir u beddesho, calaamadee Ka saar sawirka hore, kadibna ku dar kan cusub.
+248|Ma jebinaysaa dalabkan oo lacagta ma soo celinaysaa?
+249|Jebi dalabka
+250|Muran
+251|Lacagtu waxay ku sugan tahay akoonka dammaanadda. Iibiyuhu wuu celin karaa, ama iibsaduhu wuu xaqiijin karaa; inta kale waxaa go'aamin doona dib-u-eegayaal.
+252|Wax baa khaldan
+253|Maxaa khaldamay?
+254|Fur muran
+255|Ka saar sawirka
+256|Bogga ganacsiga ma tirtiraa? Xayeysiisyadaadu way sii jiraan.
+257|Tirtir bogga ganacsiga
+258|Ka saar sawirka
+259|la jebiyay
+260|Dalabka waa la jebiyay. USDC-gaaga waa ku soo noqotay jeebkaaga.
+261|Muranka waa la furay. Lacagtu waxay ku sugan tahay akoonka dammaanadda ilaa la xalliyo.
+262|Faallada waa la saaray.
+263|Xayeysiiska waa la cusboonaysiiyay.
+264|Xayeysiiska mar kale ayaa la furay.
+265|Xayeysiiska waa la xidhay. Wakhti kasta ayaad mar kale furi kartaa.
+266|Xayeysiiska waa la tirtiray.
+267|Sawirka waa la saaray.
+268|Sawirka waa la saaray.
+269|Bogga ganacsiga waa la tirtiray. Xayeysiisyadaadu waxay ku sii jiraan profile-kaaga.
+270|Dalabka waa la jebiyay
+271|Warbixin
+272|Darajooyin
+273|Farriimo
+274|Farriin
+275|Dhammaan dalalka
+276|Deegaanka
+277|Dalka oo dhan
+278|Wax kasta
+279|Dalab
+280|Ugu cusub
+281|Ugu jeclaaday
+282|Qiimaha ugu hooseeya
+283|Far kor
+284|Far hoos
+285|Faallooyin
+286|Weli faallo ma jirto. Kaliya iibsadayaasha dhammaystay dalab ayaa qori kara.
+287|Marka hore weydii iibiyaha
+288|Sawirro (ilaa 6)
+289|Sawirrada si toos ah ayaa loo yareeyaa. Midka ugu horreeya waa muqaalka.
+290|Samee bogga ganacsigaaga
+291|Side (si toos ah ayaa loo helay)
+292|Faalladaada
+293|Qor faallo
+294|Xiddigo
+295|Sidee ayay ahayd?
+296|Hubi waxa aan ka akhrinay CV-gaaga
+297|Waxba lama keydinayo ilaa aad xaqiijiso. Sax wixii khaldan. Faylka CV-ga lafteeda lama hayo.
+298|Cinwaanka sare
+299|Ku keydi profile-kayga
+300|Jooji
+301|Ku dar
+302|Bogga ganacsigaaga
+303|Magaca ganacsiga
+304|Maxaad bixisaa?
+305|Dukaan, bakhaar, xarun, beer ama miis iib: hal bog oo ururiya wixii aad bixiso. Magaca oo keliya ayaa loo baahan yahay; inta kale ku dar markaad rabto.
+306|Ku saabsan ganacsiga (ikhtiyaari)
+307|Sawir ama astaan (ikhtiyaari)
+308|Eeg bogga dadweynaha
+309|Alaab
+310|Adeegyo
+311|Alaab iyo adeegyo
+312|Cunto iyo wax soo saar deegaan
+313|Wax ka beddel
+314|La bixinayo
+315|Ganacsi
+316|ayaa sugaya jawaab
+317|wuxuu doonayaa inuu kula xiriiro
+318|Weli wada-hadal ma jiro. Isticmaal Weydii iibiyaha xayeysiis ama Farriin profile.
+319|Ku saabsan
+320|Dhammaan farriimaha
+321|Kanu waa muwaadin tijaabo ah oo ma jawaabi karo farriimo.
+322|Wada-hadalkan waa la xidhay.
+323|Codsigaagu wuu sugayaa. Mar kale ayaad qori kartaa markii la aqbalo.
+324|Is-barbar dhig. Farriinta ugu horreysa waa codsi xiriir.
+325|Qor farriin
+326|Dir
+327|Darajooyin iyo tirakoob
+328|USDC wareegaysa
+329|Booska
+330|Waxaa lagu helaa dalabyo dhammaaday, faallooyin wanaagsan, shahaado la hubiyay, codeyn iyo xil hayn. Celinta lacagtu way dhimaysaa.
+331|Weli cidina dhibco ma haysato.
+332|Wax-ku-biirin dadweyne
+333|Canshuurta lagu bixiyay khasnadda qaranka iibab dhammaaday awgood.
+334|Weli canshuur lama bixin.
+335|Horyaalka dalalka
+336|Ganacsiga suuq kasta
+337|Cusub
+338|Deggane
+339|Muwaadin la aamini karo
+340|Xirfadle
+341|Tiir quruun
+342|Sawirkaaga
+343|Soo geli sawir
+344|Ka buuxi profile-kayga CV-gayga
+345|Faylka CV (PDF, Word .docx ama qoraal)
+346|Akhri CV-gayga
+347|Waan akhrinaa, waxaan kuu muujinaa waxa aan helnay, adna waad xaqiijisaa. Faylka lama hayo.
+348|Xirfadle dhagax-dhise, 12 sano khibrad
+349|Xiriiriyeyaasha bogagga kale
+350|Bog u gaar ah dukaankaaga, bakhaarkaaga ama xarunta. Wuxuu ka muuqdaa profile-kaaga wuxuuna ururiyaa wixii aad bixiso.
+351|Sawirka waa la keydiyay.
+352|Bogga ganacsigaaga waa la keydiyay.
+353|Mahadsanid. Faalladaada waa dadweyne.
+354|Profile-ka waxaa laga buuxiyay CV-gaaga. Hubi oo sax wixii khaldan.
+355|Baasaboor
+356|Fur baasaboorkaaga
+357|Taabo si aad u furto
+358|Tijaabo
+359|Soo dhawow, muwaadin. Kani waa baasaboorkaaga. Fur.
+360|Wax ka beddel faahfaahintayda
+361|Guddoomiye
+362|Weli guddoomiye ma jiro
+363|Waad codaysay.
+364|Codee ama is-sharax.
+365|Dalkaaga, canshuurihiisa iyo wixii uu hayo.
+366|Diiwaan
+367|Faahfaahintaada iyo shahaadooyinkaaga.
+368|la keydiyay
+369|Iibso adeegyo, alaab iyo wax soo saar deegaan.
+370|Bakhaar
+371|Bixi adeeg ama alaab.
+372|la liisteeyay
+373|Xafiiska boostada
+374|Dalabyo, gaarsiin iyo lambarrada raadraaca.
+375|USDC-gaaga, iyo dhaqdhaqaaq kasta oo la qoray.
+376|Xarunta xallinta
+377|Muran ay dib-u-eegayaal go'aamiyaan. Waa furmi doonaa.
+378|Dhaqaalaha dibadda
+379|Ganacsiga u dhexeeya dalalka. Waa furmi doonaa.
+380|Tillaabooyinkaaga ugu horreeya
+381|Qaado USDC tijaabadaada
+382|Sheeg meesha aad ku nooshahay iyo waxa aad qabato
+383|Bixi adeeg ama alaab
+384|Codee guddoomiye
+385|Iibso ama iibi hal mar
+386|Muwaadin ayaa kuu soo bandhigay guddoomiye.
+387|Ka jawaab Golaha
+388|Muwaadiniintu waxay ku doortaan guddoomiyaha bil kasta. Guddoomiyuhu wuxuu dejiyaa canshuurta xadad go'an gudahood.
+389|Doorashada ugu horreysa ayaa go'aamisa.
+390|Beddel canshuurta
+391|Xadka: adeegyada 1 ilaa 5%, alaabta 0.5 ilaa 2%. Waxay khuseysaa dalabyada cusub oo keliya.
+392|Doorasho
+393|Waxay xidhmaysaa
+394|cod la dhiibay
+395|codad
+396|Soo bandhigay
+397|Codkaaga
+398|Codee
+399|Weli musharax ma jiro. Noqo kii ugu horreeyay.
+400|ayaa kuu soo bandhigay guddoomiye.
+401|Aqbal
+402|Diid
+403|Ka noqo musharaxnimada
+404|Is-sharax
+405|Maxaad samayn doontaa markaad guddoomiye noqoto?
+406|Soo bandhig muwaadin kale
+407|Lambarku wuxuu ku jiraa baasaboor kasta. Muwaadinku waa inuu aqbalaa ka hor inta aan liiska lagu muujin.
+408|Soo bandhig
+409|Muwaadiniinta dalkan oo keliya ayaa halkan codayn kara.
+410|Joornaalka rasmiga ah
+411|Weli waxba lama daabicin.
+412|Waxaad is-sharaxday guddoomiye.
+413|Soo-jeedinta waa la diray. Liiska ayay ka muuqanaysaa marka muwaadinku aqbalo.
+414|Soo-jeedinta waa la diiday.
+415|Mar dambe musharax maihid.
+416|Codkaaga waa la diiwaangeliyay. Waad beddeli kartaa ilaa doorashadu xidhmayso.
+417|Canshuurta waa la cusboonaysiiyay waxaana lagu daabacay joornaalka.
+418|la hakiyay
+419|Akoonkan waa la hakiyay. Ku qor support@econarca.com.
+420|Raadi
+421|Qayb
+422|Dhammaan qaybaha
+423|Raadi xayeysiisyo
+424|Naqshad
+425|Barnaamijyo
+426|Qoraal iyo tarjumaad
+427|Waxbarasho
+428|Ganacsi iyo xisaabaad
+429|Sawir iyo muuqaal
+430|Dhisme iyo dayactir
+431|Tubbooyin
+432|Korontada
+433|Rinjiyeyn
+434|Jikooyin iyo rakibaad
+435|Beer
+436|Nadiifin
+437|Guri
+438|Dhar
+439|Farshaxan gacmeed
+440|Cunto iyo cabitaan
+441|Elektaroonig
+442|Quruxda
+443|Baaskiillo iyo ciyaaro
+444|Muusig
+445|Buugaag
+446|Alaab guri
+447|Foorno
+448|Khudaar iyo miro
+449|Caano iyo ukun
+450|Cunto la kariyay
+451|Malab iyo cunto la kaydiyay
+452|Kale
+453|Casuun
+454|Xiriirkaaga casuumaadda
+455|La wadaag xiriirkan. Dadka ka soo galaya waa muwaadiniintii aad soo bandhigtay.
+456|Muwaadiniinta aad soo bandhigtay
+457|Weli cidina.
+458|Bil kasta, 49% faa'iidada madasha ayaa lagu qaybiyaa muwaadiniinta sida wax-ku-biirintooda: komishanka muwaadiniinta aad soo bandhigtay (24-kii bilood ee ugu horreeya) iyo 70% komishanka iibkaaga, oo ay kordhiso daacadnimo. Diiwaangelin keliya waxba lama bixiyo.
+459|ku biiray
+460|Canshuurta soo dejinta
+461|Alaabta laga iibsado dal kale waxay canshuur soo dejin ku bixisaa dalka iibsadaha. Dawlad kastaa waxay dejisaa heerkeeda, 0 ilaa 5%.
+462|Dhoofin
+463|Soo dejin
+464|Ganacsiga u dhexeeya dalalka
+465|Waxaa si toos ah loo siidaayaa iibiyaha
+466|haddii aadan muran furin.
+467|Tirtir akoonkayga
+468|Profile-kaaga, xayeysiisyadaada, farriimahaaga iyo bogga ganacsigaaga waa la saaraa. Dalabyada iyo faallooyinka way sii jiraan magacaaga la'aan. Tan lama soo celin karo.
+469|Marka hore dhammee ama jebi dalabyadaada furan.
+470|Akoonka waa la tirtiray.
+471|Canshuurta soo dejinta %
+472|iibab dhammaaday
+473|Koobi
+474|Lacag-bixin marxalado ah (ikhtiyaari)
+475|Shaqo marxalado ah. Iibsaduhu wuxuu wax walba geliyaa akoonka dammaanadda, marxalad kastana wuu siidaayaa markay dhammaato.
+476|Marxalad
+477|Saamiga %
+478|Marxalad kastaa waxay u baahan tahay magac iyo saami boqolkiiba ah.
+479|Marxaladuhu waa adeegyada iyo shaqada goobta oo keliya.
+480|Isticmaal laba ilaa afar marxaladood, mid kastaa ugu yaraan 5%, isku-darkooduna yahay 100%.
+481|Marxaladdan lama siidayn karo.
+482|Marxaladaha u sii daa si isku xigta.
+483|Lagu bixiyay marxalado
+484|Sii daa marxaladdan
+485|la sii daayay
+486|akoonka dammaanadda
+487|Marxaladda waa loo sii daayay iibiyaha.
+488|Waa lagu celiyay iibsadaha
+489|Wargeys
+490|Ogeysiisyo iyo shaqooyin ka timid muwaadiniinta, agtiisa joornaalka rasmiga ah.
+491|Ogeysiis
+492|Shaqo la bixinayo
+493|La doonayo
+494|Dhacdo
+495|Dhammaan
+496|Soo dhig ogeysiis
+497|Nooca
+498|Qoraal
+499|Muwaadiniinta dalkan oo keliya ayaa ku qori kara wargeyskiisa.
+500|Ogeysiiska u samee cinwaan.
+501|Dooro nooca ogeysiiska.
+502|Saddex ogeysiis maalintii ayaa xadka ah.
+503|Ogeysiiskaaga wuxuu ku jiraa wargeyska.
+504|Ogeysiiska waa la saaray.
+505|Weli ogeysiis ma jiro. Noqo kii ugu horreeyay.
+506|Akhri wargeyska
+507|Joornaalka rasmiga ah
+508|Shirkad
+509|Shirkaddu waa magac dadweyne iyo koox. Qof walba wuxuu weli ku mushaaharaa xayeysiisyadiisa.
+510|Casuumaado
+511|ayaa kugu casuumay inaad ku biirto
+512|Aasaas shirkad
+513|Magaca shirkadda
+514|Ku saabsan shirkadda
+515|Aasaas shirkadda
+516|Dad
+517|Aasaasaha
+518|Xubin
+519|la casuumay
+520|Casuun muwaadin
+521|Wax ka beddel shirkadda
+522|Shirkaddan ma xidhaysaa? Xayeysiisyadeedu way la jiraan iibiyayaashooda.
+523|Xidh shirkadda
+524|Ka bax shirkadda
+525|Magacan hoostiisa weli waxba lama bixin.
+526|Ku bixi tan magaca shirkadda
+527|La bixiyay
+528|Wuxuu ka shaqeeyaa
+529|U casuun shirkaddayda
+530|casuumaad ayaa sugaya jawaabtaada.
+531|La shaqee dad kale hal magac hoostiisa.
+532|Shirkadda waa la aasaasay. Casuun dadka aad la shaqeyso.
+533|La keydiyay.
+534|Casuumaadda waa la diray. Waxay ka muuqanaysaa baasaboorkooda.
+535|Soo dhawow shirkadda.
+536|Casuumaadda waa la diiday.
+537|Shirkaddii waad ka baxday.
+538|Shirkadda laga saaray.
+539|Shirkadda waa la xidhay.
+540|Shirkadda u samee magac.
+541|Horey shirkad ayaad ugu jirtaa. Marka hore ka bax.
+542|Shirkad magacan leh horey ayay u jirtaa.
+543|Aasaaha oo keliya ayaa tan samayn kara.
+544|Muwaadin lambarkaas leh ma jiro.
+545|Shirkaddu waxay haysan kartaa ilaa 50 qof hadda.
+546|Casuumaaddan mar dambe ma furna.
+547|Aasaasuhu ka bixi karo. Taa baddalkeeda xidh shirkadda.
+548|Duqa magaalada
+549|Weli duqa magaalo ma jiro
+550|Duqa magaaladu wuxuu u hadlaa magaalada. Waxaa bil kasta doorta muwaadiniinta halkan degan.
+551|Duqa waxaa la dooranayaa marka saddex muwaadin halkan degan yihiin.
+552|muwaadiniin halkan degan
+553|Maxaad samayn doontaa markaad duq noqoto?
+554|Faahfaahintaada ku dar magaaladaada si aad halkan uga qayb qaadato.
+555|Halkan cidina ma degna.
+556|Xayeysiisyada magaaladan
+557|Magaaladan weli waxba laga ma bixin.
+558|Muwaadiniinta magaaladan deggan oo keliya ayaa tan samayn kara.
+559|Waxaad ku jirtaa liiska musharaxiinta.
+560|Musharaxnimada waa laga noqday.
+561|Codkaaga waa la diiwaangeliyay.
+562|Musharaxkan liiska kuma jiro.
+563|Beddelka komishanka la ogeysiiyay
+564|Heerarka cusub waxay khuseeyaan dalabyada laga iibsaday
+565|Maanta
+566|Magaalo, tuulo ama degmo
+567|Qor magaaladaada, tuulada ama degmadaada. Ku dar degmo ama gobol si liiska loo yareeyo.
+568|Magacyada goobaha: GeoNames, CC BY 4.0.
+569|Kooxo
+570|Isugu soo wada tuur xirfad, xiise ama goob. Qor, faallee oo la kulan xubnaha kale.
+571|codsi ku biirid ah ayaa sugaya jawaabtaada.
+572|Raadi kooxo
+573|Mawduuc
+574|Dhammaan mawduucyada
+575|Dalkayga oo keliya
+576|Kooxahayga
+577|Adduunka oo dhan
+578|koox xidhan
+579|xubnood
+580|la codsaday
+581|Koox ku habboon ma jirto. Bilow tii ugu horreysay.
+582|Bilow koox
+583|Magaca kooxda
+584|Maxay kooxdu ku saabsan tahay?
+585|Yaa loogu talagalay?
+586|Koox xidhan: dadku way codsadaan inay ku biiraan, xubnuhuna keliya ayaa akhriya qoraalada
+587|Bilow kooxda
+588|Bilaabay
+589|Gal si aad ugu biirto
+590|Codso inaad ku biirto
+591|Ku biir kooxda
+592|Ka noqo codsiga
+593|Ka bax kooxda
+594|Dhammaan kooxaha
+595|La wadaag kooxda wax
+596|Sawir (ikhtiyaari)
+597|Daabac
+598|Tani waa koox xidhan. Qoraaladeeda xubnuhu keliya ayaa akhriya.
+599|Qor faallo
+600|Qoraalkan ma saaraa?
+601|Saar qoraalka
+602|Weli waxba lama qorin. Noqo kii ugu horreeyay.
+603|Xubno
+604|Mulkiile
+605|Wax ka beddel kooxda
+606|Kooxdan iyo qoraaladeeda ma tirtiraa?
+607|Tirtir kooxda
+608|koox oo aad ku jirto.
+609|La kulan dadka xirfaddaada ama xiisahaaga la wadaaga.
+610|Xirfado iyo dhisme
+611|Beeraha iyo beerashada
+612|Cunto iyo karis
+613|Teknoolajiyad
+614|Farshaxan gacmeed iyo samayn
+615|Nolosha deegaanka
+616|Dhaqan iyo farshaxan
+617|Ciyaaro iyo hawlo bannaan
+618|Barasho iyo luqado
+619|Kooxda waa la sameeyay. La wadaag bogga si dad loogu soo jiito.
+620|Kooxda ayaad ku jirtaa.
+621|Codsiga waa la diray. Mulkiilaha kooxda ayaa go'aamiya.
+622|Kooxdii waad ka baxday.
+623|Kooxda laga saaray.
+624|Kooxda waa la tirtiray.
+625|Kooxda u samee magac.
+626|Koox magacan leh horey ayay u jirtaa.
+627|Waxaad maamuli kartaa ilaa shan koox.
+628|Mulkiilaha kooxda oo keliya ayaa tan samayn kara.
+629|Marka hore ku biir kooxda.
+630|Kooxdan mar dambe ma jirto.
+631|Mulkiiluhu ka bixi karo. Taa baddalkeeda tirtir kooxda.
+632|Wax qor ama sawir ku dar.
+633|Labaatan qoraal maalintii ayaa xadka ah.
+634|Qoraalkan mar dambe ma jiro.
+635|Marka hore qor faallo.
+636|Qoraalkan ma saari kartid.
+637|Faalladan ma saari kartid.
+638|Iibso oo iibi
+639|Dalkayga
+640|Dhaqaalaha oo dhan
+641|Caawimaad
+642|Iibso
+643|Bogga ganacsigayga
+644|Guriga dalka
+645|Magaaladayda
+646|Menu
+647|Sida ay u shaqayso
+648|I tus
+649|Wax kasta oo la bixiyo: adeegyo, shaqo goobta, alaab dukaan, alaab la isticmaalay iyo cunto deegaan. U shaandhee dal, magaalo, suuq ama qayb.
+650|Bixi adeeg, shaqo aad qaban kartid, alaab ama wax aadan u baahnayn. Adigaa qiimaha dejisa; iibsadayaashu waxay lacagta geliyaan akoon dammaanad ah.
+651|Wax ka beddel, hakii ama tirtir wixii aad bixiso, oo bedel sawirradooda.
+652|Wixii aad iibsatay iyo wixii aad iibisay. Halkan ka calaamadee la geeyay, xaqiiji, sii deji marxalad, jebi, celi ama fur muran.
+653|Haraagaaga iyo lacag-bixin kasta oo gashay ama baxday. Tijaabada gudaheeda halkan ka qaado USDC tijaabo bilaash ah.
+654|Wada-hadallo gaar ah. Xiriir cusub marka hore wuu weydiiyaa; adigu waad aqbashaa ama diidaa.
+655|Bog dadweyne oo u gaar ah dukaankaaga, bakhaarkaaga ama adeegaaga, oo xayeysiisyadaadu ku jiraan.
+656|La shaqee dad kale hal magac hoostiisa. Casuun dad; qof walba wuxuu weli ku mushaaharaa xayeysiisyadiisa.
+657|Shanta suuq ee dalkaaga, khasnaddiisa, guddoomiyihiisa iyo xayeysiisyadii ugu dambeeyay.
+658|Bil kasta dooro guddoomiyaha, is-sharax, oo arag canshuurta uu dejiyo.
+659|Ogeysiisyo, shaqooyin iyo dhacdooyin ay soo dhigeen muwaadiniinta, agtiisa joornaalka rasmiga ah.
+660|Dadka iyo xayeysiisyada magaaladaada ama tuuladaada, iyo duqeeda la doortay.
+661|Muranka u dhexeeya iibsade iyo iibiye waxaa go'aamiya dib-u-eegayaal khibrad leh. Waxaa laga yaabaa in lagugu yeedho inaad shaqayso.
+662|Canshuurta soo dejinta ee dal kastaa ka qaado alaabta dibadda laga iibsado, iyo ganacsiga u dhexeeya dalalka.
+663|Muwaadiniinta ugu sarreeya, kuwa wax-ku-biirinta ugu badan, iyo sida dalalku isu barbar dhigmaan.
+664|Xiriirkaaga casuumaadda, iyo bonuska bishii ee lala qaybsado muwaadiniinta keena ganacsi dhab ah.
+665|Gurigaaga: aqoonsi, darajo, shaabadaha aad ku guulaysatay iyo albaabada hay'ad kasta.
+666|Sawir, goob, xirfad, shahaadooyin, CV, xiriirinta bulshada iyo erayga sirta ah.
+667|Sida muwaadiniinta kale kuu arkaan.
+668|Khariidadda: qaaradaha, dalalka iyo magaalooyinka. Gal dal kasta oo furan si aad u eegto.
+669|Dhammaan dalalka iyo muwaadiniintooda, wax soo saarkooda iyo heerarka canshuurta.
+670|Caddayn ah in cutub lacageed kastaa la xisaabiyay, iyo beddel kasta oo komishan oo la ogeysiiyay.
+671|Wax kasta oo ku jira Econarca, iyo waxa qayb kastaa u adeegto.
+672|Waxa Econarca yahay, toddobadii daqiiqo ee ugu horreeyay, iyo sida iibsigu u shaqeeyo.
+673|Dalxiis gaaban oo menu-ga ah. Wuxuu qaadanayaa nus daqiiqo.
+674|Noo qor marka wax aan cadayn ama aanay shaqeynayn.
+675|Sida Econarca u shaqeeyo
+676|Econarca waa quruun dad ah oo isku ganacsada waxyaabo dhab ah: adeegyo, shaqo goobta, alaab dukaan, alaab la isticmaalay iyo cunto deegaan.
+677|Waxaad tahay muwaadin dalkaaga. Muwaadiniintu waxay doortaan guddoomiye, waxay bixiyaan canshuur yar oo wixii ay iibiyaan ah, waxayna muranka ku xalliyaan dib-u-eegayaal ka mid ah muwaadiniinta.
+678|Tijaabada gudaheeda lacagta oo dhan waa USDC tijaabo. Halkan waxba kuma kacayaan ama kuma kasbanayaan lacag dhab ah.
+679|Toban daqiiqadaadii ugu horreeyay
+680|Hel baasaboorkaaga
+681|Isdiiwaangeli, dooro dalkaaga iyo magaaladaada, tuulada ama degmadaada.
+682|Fur Jeebka oo qaado lacagta tijaabada bilaashka ah, si aad isugu daydo iibsiga.
+683|Sheeg waxa aad qabato
+684|Ku dar xirfadaada, awoodahaaga, sawir iyo shahaadooyinkaaga, ama soo geli CV-gaaga.
+685|Bixi wax
+686|Fur Iibi oo liisteey adeeg, shaqo, alaab ama shay, oo ku dar sawirro iyo qiime.
+687|Iibso wax
+688|Ka hel Iibso oo bixi. Lacagtu waxay ku sugan tahay akoonka dammaanadda ilaa aad hesho wixii aad bixisay.
+689|Kaqayb qaado
+690|Codee guddoomiyahaaga, ku biir koox, akhri wargeyska.
+691|Sida iibsigu u shaqeeyo
+692|Waad bixisaa. Lacagtu jeebkaaga ayay ka baxdaa oo waxay ku sugan tahay akoonka dammaanadda. Iibiyuhu weli ma taaban karo.
+693|Iibiyuhu wuu geeyaa oo wuxuu dalabka ku calaamadeeyaa la geeyay, isagoo lambar raadraac ku daraya xirmooyinka.
+694|Waad xaqiijisaa oo iibiyaha waa la bixiyaa. Haddii aadan waxba samayn 7 maalmood, dalabka si toos ah ayaa loo siidaayaa.
+695|Haddii wax khaldan yihiin, fur muran. Iibiyuhu wuu ku celin karaa, ama dib-u-eegayaal ayaa go'aamiya.
+696|Halka lacagtu aadayso
+697|Iibsaduhu wuxuu bixiyaa qiimaha la liisteeyay. Iibiyuhu wuxuu helaa isaga oo laga jaray komishanka madasha iyo canshuurta dalka; labaduba waxay ka muuqdaan xayeysiis kasta ka hor inta aadan iibsan.
+698|Canshuurtu waxay aadaa khasnadda dalka iibiyaha. Heerarku waa dadweyne, guddoomiyuhuna wuxuu beddeli karaa xadad go'an gudahood oo keliya.
+699|Waxa menu kastaa qabto
+700|Su'aalo? Noo qor
+701|Ku soo dhawow Econarca
+702|Wax kasta oo muwaadiniintu bixiyaan, agtaada ama meel kasta.
+703|Bixi shaqadaada, alaabtaada ama waxyaabaha aadan u baahnayn.
+704|Raac wixii aad iibsatay iyo iibisay. Xaqiiji, ama fur muran.
+705|Aqoonsigaaga iyo albaabada hay'adaha dalkaaga.
+706|Kani waa haraagaaga. Taabo si aad jeebka u furto.
+707|Qayb kasta oo Econarca ka mid ah, iyo hal sadar ku saabsan waxa loogu talagalay. Hagaha ayaa sidoo kale halkaas ku jira.
+708|Xiga
+709|Ka bood
+710|Dhammaad
+711|Bogagani waa maxay?
+712|Ganacsiyo
+713|Ganacsiyo iyo xirfadleyaal
+714|Dukaamo, bakhaaro, beero iyo xirfadleyaal sida dal, magaalo iyo xirfad.
+715|Xirfadleyaal
+716|Qaybta
+717|Dhammaan qaybaha
+718|Xirfad
+719|Dhammaan xirfadaha
+720|Magac ama adeeg
+721|bixiya
+722|Weli cidina ma habboona. Beddel shaandhooyinka.
+723|Ganacsi ku habboon ma jiro. Beddel shaandhooyinka ama samee kaaga.
+724|Xirfad ama warshad
+725|Dooro tan ugu dhow
+726|Adeegyo ama alaab, lagu kala saaray hakad (ikhtiyaari)
+727|Marka aad xirfad leedahay, bogaagu wuxuu ka muuqdaa tusaha ganacsiyada xirfaddaas hoosteeda iyo magaaladaada.
+728|Dhisme iyo dayactir weyn
+729|Dhise guud
+730|Dhise bulukeeto iyo dhagax
+731|Nijaar
+732|Saqafleeye
+733|Dhagax-dhise dhulka
+734|Dhise gabbaldhiska iyo derbiga
+735|Rinjiyeeye iyo qurxiye
+736|Rakibe dabaqa
+737|Rakibe daaqad iyo albaab
+738|Rakibe isgaarsiin iyo wejiga dhismaha
+739|Shubka iyo aasaaska
+740|Dhise jiir-jiir
+741|Burburin iyo qodis
+742|Qandaraasle dhulka iyo beerta
+743|Naqshadeeye dhismeed
+744|Injineer dhismeed
+745|Cabbiraha dhulka
+746|Maamule goobta
+747|Naqshadeeye gudaha
+748|Rakibaad iyo dayactir guri
+749|Tubbaale
+750|Korontoyaal
+751|Injineer kulayl
+752|Rakibe gaas
+753|Qaboojiye hawo iyo hawo-marin
+754|Rakibe cadceed-qaade
+755|Qufulle
+756|Dayactiraha qalabka guriga
+757|Gacan-yaqaan guud
+758|Nadiifiye qiiq-marinta
+759|Ka hortagga cayayaanka
+760|Rakibe digniin iyo kamarad
+761|Godista ceelasha iyo nidaamka biyaha
+762|Farsamayaqaan wiishka
+763|Nadiifin, beer iyo guri
+764|Nadiifinta guriga
+765|Nadiifinta xafiis iyo goobaha ganacsiga
+766|Nadiifinta daaqadaha
+767|Nadiifinta roogga iyo alaabta guriga
+768|Dharka maydhis iyo gogol-dhigid
+769|Beerley
+770|Gooyaha geedaha
+771|Guri-xanaaniye
+772|Guuris
+773|Qashin iyo burbur ka qaadis
+774|Qaadista barafka
+775|Gaadiid iyo gaadiid-qaad
+776|Makaanik baabuur
+777|Korontoyaal baabuur
+778|Bakhaarka jidhka iyo rinjiga baabuurta
+779|Adeega taayirrada
+780|Maydhidda iyo nadiifinta baabuurta
+781|Hubinta gaadiidka
+782|Dayactir mootooyin
+783|Dayactir baaskiil
+784|Taksi iyo darawal gaar ah
+785|Side iyo gaarsiin
+786|Qaadista rarka iyo gaadiidka culus
+787|Darawal bas
+788|Jiidid iyo gargaar jidka
+789|Macallinka wadista
+790|Kireynta baabuur iyo faan
+791|Dayactirka mashiinnada beeraha
+792|Dayactirka doomaha iyo adeegyada
+793|Beer, kaymo iyo kalluumeysi
+794|Beerley dalagyo
+795|Beerley khudaar
+796|Beerley miro
+797|Xoolo-dhaqato
+798|Xoolo-dhaqato caano
+799|Digaag iyo ukun
+800|Malab-yaqaan
+801|Beerley canab
+802|Adhijir
+803|Kalluumeysato iyo beeraha kalluunka
+804|Kaymaale iyo gooye geedo
+805|Beerta nasasha
+806|Qandaraasle beero
+807|Beerley boqoshaado
+808|Beerley dhir iyo ubax
+809|Khabiir beeraha
+810|Macmacaan iyo keegag
+811|Hilibley
+812|Samayste farmaajo
+813|Makhaayad
+814|Makhaayad qaxwo
+815|Cunto degdeg ah iyo qaadasho
+816|Cunto-bixin
+817|Kariye
+818|Cabitaan-sameeye iyo qaxwo-sameeye
+819|Waiter
+820|Cunto la kaydiyay iyo cunto guri
+821|Birra, khamri ama distillery
+822|Dukaan raashin
+823|Miis suuq
+824|Sibraare
+825|Jalaato iyo macmacaan
+826|Dukaamo iyo alaab
+827|Dhar iyo kabo
+828|Elektaroonig iyo taleefanno
+829|Kombuyuutarro iyo qalabka dheeraadka ah
+830|Alaab guri iyo beer
+831|Alaabta dhismaha
+832|Qalab iyo bir-alaab
+833|Buugaag iyo qalab qoraal
+834|Ciyaaraha iyo alaabta carruurta
+835|Alaabta ciyaaraha
+836|Qurxin iyo caatir
+837|Dahab-fiidiyo iyo saacado
+838|Ubax iyo dhir
+839|Alaabta xayawaanka guriga
+840|Farmasi iyo alaab caafimaad
+841|Alaab hore iyo la ururiyo
+842|Qaybaha baabuurta
+843|Dukaan alaab la isticmaalay
+844|Hadiyado iyo xusuus
+845|Aalado muusig
+846|Dukaan online ah
+847|Farsamo gacmeed iyo wax-soo-saar
+848|Dhaqaaqe dhar
+849|Kabo-yaqaan
+850|Samayste alaab guri
+851|Bir-yaqaan iyo shaqaale macdan
+852|Weelder
+853|Dhoobo-yaqaan iyo ceramics
+854|Shaqaale muraayad
+855|Dahab-yaqaan iyo foolxumeeye
+856|Shaqaale harag
+857|Xirxire kuraasta
+858|Bakhaarka daabacaadda
+859|Dhagax-gooye
+860|Tummaatiga iyo dharka
+861|Samayste shumac iyo saabuun
+862|Samayste ciyaaraha
+863|Makaanik iyo hawl-gale CNC
+864|Daabacaadda 3D
+865|Samayste baakado
+866|Shaqaale warshad
+867|Dayactir saacado
+868|Dayactir taleefan iyo elektaroonig
+869|Teknoolajiyad iyo software
+870|Horumariyaha software
+871|Horumariyaha mareegaha
+872|Horumariyaha app mobile
+873|Horumariyaha ciyaaraha
+874|Falanqeeye xog
+875|Injineer AI iyo barashada mashiinka
+876|Maamule nidaam
+877|Khabiir amniga internetka
+878|Taageerada IT iyo dayactirka kombuyuutarka
+879|Rakibe shabakad
+880|Maamule kaydka xogta
+881|Tijaabiyaha software
+882|Naqshadeeye UX iyo UI
+883|Injineer elektaroonig iyo embedded
+884|Injineer robotics
+885|Adeegyada cloud iyo hosting
+886|Naqshad, warbaahin iyo farshaxan
+887|Naqshadeeye garaafik
+888|Sawirqaade
+889|Sawir-qaade
+890|Muuqaal-qaade iyo tafatiraha muuqaalka
+891|Animeyshan iyo farshaxan 3D
+892|Muusikiiste
+893|Heeso-yaqaan
+894|DJ iyo farsamayaqaan codka
+895|Majaajilooyin iyo fanaan
+896|Rinjiyeeye iyo farshaxan-xardho
+897|Qoraa iyo qoraa xayeysiis
+898|Joornaalis
+899|Tarjubaan iyo turjumaan afka
+900|Cod-bixiye
+901|Naqshadeeye dharka
+902|Farshaxan-yaqaan tatoo
+903|Tafatiraha iyo hubiyaha qoraalka
+904|Suuqgeyn iyo iib
+905|Suuqgeyn dijitaal
+906|Maamule baraha bulshada
+907|Khabiir SEO
+908|Xayeysiin
+909|Xiriirka dadweynaha
+910|Wakiil iib
+911|Cilmi-baadhis suuq
+912|Dallaal dhacdooyin
+913|La-taliyaha astaanta
+914|Xarunta wicitaanka iyo taageerada macaamiisha
+915|Ganacsi, maaliyad iyo sharci
+916|Xisaabiye
+917|Xisaab-haye
+918|La-taliyaha canshuurta
+919|Hubiye xisaabaadka
+920|Qareen
+921|Nootaayo
+922|La-taliyaha maaliyadda
+923|Wakiilka caymiska
+924|La-taliyaha ganacsiga
+925|Shaqaaleysiin iyo kheyraadka aadanaha
+926|Maamule mashruuc
+927|Caawiye farsamo
+928|Xoghaye iyo maamulka xafiiska
+929|Wakiilka guryaha
+930|Maamule hantida
+931|Dallaalka dhaqaalaha dibadda
+932|Dallaalka amaahda iyo rahmadda
+933|Aasaasaha ama maamulaha shirkadda
+934|Waxbarasho iyo tababar
+935|Macallinka dugsiga
+936|Macallin gaar ah
+937|Macallinka luqadda
+938|Macallinka muusigga
+939|Macallinka dugsiga barbaarinta
+940|Barasaabka jaamacadda
+941|Tababaraha xirfadaha
+942|Tababaraha ciyaaraha
+943|Macallinka qoob-ka-ciyaarka
+944|Diyaarinta imtixaanka
+945|Waxbarahaha baahida gaarka ah
+946|Maktabadle
+947|Sameeyaha koorsooyinka online
+948|Caafimaad iyo daryeel
+949|Dhakhtar
+950|Dhakhtarka ilkaha
+951|Kalkaaliye
+952|Farmasiiste
+953|Physiotherapist
+954|Cilmi-nafsi yaqaan iyo daaweeye
+955|Indho-yaqaan
+956|Khabiir cuntada
+957|Umulisada
+958|Daryeelka waayeelka
+959|Daryeele carruur
+960|Daaweeye jidhka
+961|Dhakhtarka xoolaha
+962|Farsamayaqaan ilkaha
+963|Gargaare caafimaad
+964|Daaweeye hadalka
+965|Farsamayaqaan shaybaar caafimaad
+966|Quruxda iyo wanaagga
+967|Timo-jaare
+968|Timo-jaare ragga
+969|Khabiir quruxda
+970|Cidiyaha gacanta iyo cagaha
+971|Make-up
+972|Spa iyo sauna
+973|Tababare shaqsi
+974|Macallin yoga iyo pilates
+975|Dalxiis, martigelin iyo dhacdooyin
+976|Hoteel ama guri martiyeed
+977|Dalxiis miyiga
+978|Hage dalxiis
+979|Wakiilka safarka
+980|Habeeyaha dhacdooyinka
+981|Adeegyada arooska
+982|Madaxbanaan carruurta
+983|Kireynta xaruntii
+984|Teendhooyin
+985|Hage buuraha iyo baraf-sibiqeysiga
+986|Soo-dhaweeye
+987|Tamar, warshado iyo deegaan
+988|Injineer korontada
+989|Injineer makaanikada
+990|Injineer kimikada
+991|Injineer dhismaha
+992|Farsamayaqaan warshadeed
+993|Macdan-qodis iyo dhagax-qodis
+994|Saliid iyo gaas
+995|Tamar dib-loo-cusboonaysiin karta
+996|Biyaha iyo bullaacadaha
+997|Dib-u-warshadeyn iyo maareynta qashinka
+998|La-taliyaha deegaanka
+999|Farsamayaqaan shaybaar
+1000|Hubiye tayada
+1001|Sarkaalka badbaadada iyo caafimaadka shaqada
+1002|Raashin-gaarsiin iyo ganacsi
+1003|Shaqaale bakhaar
+1004|Wakiilka rarka
+1005|Ganacsade jumlo
+1006|Baakadeeye
+1007|Diyaariyaha rarka
+1008|Adeegyada boostada
+1009|Adeegyada maraakiibta iyo dekedda
+1010|Adeegyada duullimaadka
+1011|Adeegyada tareenka
+1012|Hawl-gale forklift
+1013|Adeegga dadweynaha iyo bulshada
+1014|Shaqaale dawladeed
+1015|Shaqaale bulsho
+1016|Ilaaliye amni
+1017|Dab-demiye iyo samatabbixin
+1018|Sarkaal booliis
+1019|Ciidan
+1020|Diin-yaqaan
+1021|Shaqaale samafal iyo NGO
+1022|Adeegyada aaska
+1023|Abaabule bulsho
+1024|Xayawaanka iyo xayawaanka guriga
+1025|Tababaraha eeyaha
+1026|Qurxiyaha xayawaanka guriga
+1027|Daryeele xayawaan iyo kaadiye eey
+1028|Dhaliyaha xayawaanka
+1029|Dugsiga fardooleynta iyo xerooyinka
+1030|Fardo-kabo-yaqaan
+1031|Sayniska iyo cilmi-baadhista
+1032|Cilmi-baare
+1033|Bayoolajiste
+1034|Kimiko-yaqaan
+1035|Fiisigis-yaqaan
+1036|Xisaab-yaqaan iyo tirakoobe
+1037|Juqraafi-yaqaan dhulka
+1038|Dhaqaale-yaqaan
+1039|Taariikh-yaqaan iyo qadiimi-yaqaan
+1040|Cimilo-yaqaan
+1041|Arday
+1042|Hawl-gab ah
+1043|Haweeney guri
+1044|Shaqo-doon
+1045|Shaqaale guud
+1046|Shaqaale xilli ah
+1047|Madaxbanaan
+1048|Shaqo kale
+1049|Ka muuji bogga ganacsigayga Google iyo mashiinnada raadinta kale
+1050|Ka muuji profile-kayga Google iyo mashiinnada raadinta kale
+1051|Ka muuji xayeysiisyadayga Google iyo mashiinnada raadinta kale
+1052|Adigaa go'aamiya. Wakhti kasta labadaba damci; mashiinnada raadintu bogga way ka saaraan booqashadooda xigta.
+1053|Waa la dirayaa…
+1054|Waa la soo gelinayaa
+1055|Sawirku waa ka weyn yahay 20 MB. Dooro mid ka yar.
+1056|Lama dirin. Hubi isku xirkaaga oo mar kale isku day.
+1057|waxa hay'addani tahay
+1058|Waxa loogu talagalay
+1059|Yaa maamula
+1060|Waxa aad halkan ka samayn karto
+1061|Lacagta
+1062|Guriga quruuntaada: suuqyadeeda, hay'adaheeda iyo dadkeeda.
+1063|Muwaadiniinta. Waxay doortaan guddoomiye bil kasta; cidina ma leh dal.
+1064|Daalacasho shanta suuq, fur hay'adaha, kula kulan ganacsiyo iyo kooxo, akhri wargeyska.
+1065|Canshuur yar oo iib kasta ah ayaa aada khasnadda dalka. Muwaadiniintu ayaa go'aamiya sida loo isticmaalo.
+1066|Halka dalka lagu maamulo: doorashooyin, canshuur iyo joornaalka rasmiga ah.
+1067|Guddoomiyaha, ee muwaadiniintu doortaan hal bil, hal cod qofkiiba.
+1068|Codee, is-sharax, soo bandhig muwaadin kale, oo akhri go'aan kasta joornaalka.
+1069|Guddoomiyuhu wuxuu dejiyaa canshuurta iibka (adeegyada 1 ilaa 5%, alaabta 0.5 ilaa 2%) iyo canshuurta soo dejinta (0 ilaa 5%). Lacagtu waxay aadaa khasnadda, weligeed guddoomiyaha.
+1070|Lacagta dadweynaha ee dalka: cutub kasta oo la ururiyay iyo mid kasta oo la bixiyay, si furan.
+1071|Guddoomiyuhu wuxuu soo jeediyaa lacag-bixin kasta; muwaadiniintu waxay ku oggolaadaan ama ku diidaan cod.
+1072|Arag halka lacagtu ka timid, ku codee soo-jeedinta kharashka, oo hubi lacag-bixin kasta.
+1073|Shan ujeeddo oo keliya ayaa la oggol yahay: deeqaha dadka cusub, kobcinta iibiyayaasha deegaanka, tababar, abaalmarinta tartamada iyo shaqooyinka dadweynaha. Guddoomiyaha lagama bixin karo.
+1074|Halka khilaafka u dhexeeya iibsade iyo iibiye lagu xalliyo.
+1075|Dib-u-eegayaal ay khibrad leeyihiin ayaa kiis kasta lagu doortaa. Maamulaha ma aha, guddoomiyaha ma aha.
+1076|Haddii lagugu yeedho, akhri labada dhinac oo codee. Haddii aad muran ku jirto, sheeg kiiskaaga dalabka.
+1077|Lacagta muranka ku jirta waxay ku sugan tahay akoonka dammaanadda ilaa dib-u-eegayaashu go'aaminayaan cidda helaysa. Dib-u-eegayaasha weli lacag lama siiyo.
+1078|Xadka u dhexeeya dalalka: waxa mid kastaa ka qaado alaabta dibadda laga iibsado.
+1079|Guddoomiyaha dal kastaa wuxuu dejiyaa canshuurta soo dejinta, 0 ilaa 5% u dhexaysa.
+1080|Is barbar dhig canshuurta oo arag inta dal kastaa ka iibiyo oo ka iibsado kuwa kale.
+1081|Canshuurta waxaa bixiya iibsaduhu qiimaha dusiisa wuxuuna aadaa khasnadda dalka iibsadaha. Adeegyadu xuduudaha way ka gudbaan lacag la'aan.
+1082|Looxa ogeysiisyada dalka: ogeysiisyo, shaqooyin, la-doonayo iyo dhacdooyin.
+1083|Muwaadin kasta wuu qori karaa, ilaa saddex ogeysiis maalintii. Joornaalka rasmiga ah ee agtooda ah waa diiwaanka rasmiga ah.
+1084|Soo dhig ogeysiis, ku jawaab farriin, oo raac wixii dawladdu go'aansatay.
+1085|Qoristu waa bilaash.
+1086|Tirooyinka dadweynaha ee dhaqaalaha oo dhan, qof walbana isku mid.
+1087|Cidina ma wax-ka-beddesho: waxaa laga tiriyaa diiwaanka iyo dalabyada.
+1088|Arag inta la soo saaray iyo la ganacsaday, halka, iyo sida dalalku isu barbar dhigmaan.
+1089|Qaddar kasta oo la muujiyay waa USDC tijaabo inta tijaabadu socoto.
+1090|Magaaladaada, tuulada ama degmadaada: dadkeeda, ganacsiyadeeda iyo xayeysiisyadeeda.
+1091|Duq la doorto bil kasta, marka saddex muwaadin halkan degan yihiin.
+1092|Hel ganacsiyo deegaan iyo deriska, is-sharax duq, codee.
+1093|Magaaladu weli miisaaniyad u gaar ah ma lahan; lacagta dadweynaha waxaa haysa khasnadda dalka.
+1094|Caddaynta in lacagtu isku xisaabsanayso.
+1095|Diiwaanka laftiisa: lacag-bixin kastaa laba jeer ayaa la qoraa, wadarrada waa inay is le'eg yihiin.
+1096|Hubi in lacagta la bixiyay le'eg tahay tan la haysto, oo arag beddel komishan oo la ogeysiiyay.
+1097|Komishanka madasha (1.5 ilaa 5% sida suuqa) wuxuu bixiyaa adeegayaasha, horumarinta iyo taageerada; 49% faa'iidada ayaa lala qaybsadaa muwaadiniinta bonuska wax-ku-biirinta.
+1098|Dal kastaa khasnaddiisa wuxuu ku bixiyaa cod dadweyne oo keliya: guddoomiyuhu wuxuu soo jeediyaa lacag-bixin muwaadiniintuna way oggolaadaan ama diidaan.
+1099|Lacagta dadweynaha ee dalka: halka ay ka timid, iyo kharashka ay muwaadiniintu ku codeeyaan.
+1100|Sugaya cod
+1101|Dakhli sida isha
+1102|Canshuurta
+1103|Wadarta la ururiyay
+1104|La bixiyay
+1105|Soo-jeedinta kharashka
+1106|Soo-jeedintu waa gudbaysaa markay haysato haa ka badan maya iyo ugu yaraan saddex codeeye. Kadib lacagtu si toos ah ayaa loo bixiyaa.
+1107|ilaa
+1108|Codeyntu waxay xidhmaysaa
+1109|Haa
+1110|Maya
+1111|Ka noqo soo-jeedinta
+1112|Weli soo-jeedin ma jirto.
+1113|Soo jeedi lacag-bixin
+1114|Ujeeddo
+1115|Qaddarka (USDC)
+1116|Qofka helaya (lambarka muwaadinka)
+1117|Muxuu lacag-bixintani u baahan yahay?
+1118|Hal lacag-bixin waxay noqon kartaa ugu badnaan 30% khasnadda.
+1119|Guddoomiyuhu ma noqon karo qofka helaya.
+1120|Soo-jeedimo la go'aamiyay
+1121|Weli lacag lama bixin.
+1122|Dhaqdhaqaaqyadii ugu dambeeyay
+1123|Weli waxba ma dhaqaaqin.
+1124|Deeqaha dadka cusub
+1125|Kobcinta iibiyayaasha deegaanka
+1126|Tababar
+1127|Abaalmarinta tartamada
+1128|Shaqooyinka dadweynaha
+1129|la diiday
+1130|dhacay
+1131|laga noqday
+1132|Guddoomiyaha oo keliya ayaa soo jeedin kara lacag-bixin.
+1133|Dooro ujeeddo.
+1134|Qofka helaya waa inuu ahaadaa muwaadin dalkan.
+1135|Sharax lacag-bixinta hal ama laba jumladood.
+1136|Gali qaddar khasnaddu qaadi karto.
+1137|Ilaa saddex soo-jeedin ayaa isla mar furmi kara.
+1138|Soo-jeedintan waa xidhan tahay.
+1139|Qofka helaya ma codayn karo lacag-bixintan.
+1140|Soo-jeedinta waa la daabacay. Muwaadiniintu waxay codayn karaan saddex maalmood.
+1141|Soo-jeedinta waa laga noqday.
+1142|Cinwaanka bogga dadweynaha ee aan leeyahay
+1143|Cinwaanka bogga ganacsigayga
+1144|Xaraf, tiro iyo xariijimo. Kani waa xiriirka aad la wadaagto.
+1145|Xiriirka lala wadaago
+1146|Ku dar alaab ama adeeg
+1147|Isticmaal 3 ilaa 30 xaraf, tiro ama xariijimo cinwaankaaga.
+1148|Cinwaankan waa la qaatay. Dooro mid kale.
+1149|Isticmaal 3 ilaa 40 xaraf, tiro ama xariijimo cinwaanka ganacsigaaga.
+1150|Ameerika Dhexe iyo Kariibiyaan
+1151|Waan heli karaa shaqo
+1152|Shaqo noocee ah, goorma iyo meeshee
+1153|Dhagax-dhis iyo rinjiyeyn, dhammaadka usbuuca, 30 km gudahood Cluj
+1154|Bog ganacsi uma baahnid. Muwaadiniinta shaqaale raadinaya waxay ku arkaan Ganacsiyada, Xirfadleyaasha, Heli kara shaqo.
+1155|Ka muuji CV-gayga bogga dadweynaha
+1156|Ka muuji profile-kayga iyo CV-gayga Google iyo mashiinnada raadinta kale
+1157|CV-gayga
+1158|Khibrad shaqo, waxbarasho iyo luqado. Ku dar gacanta ama ka akhri faylka CV-gaaga Faahfaahinta baasaboorka.
+1159|Khibrad shaqo
+1160|Waxbarasho
+1161|Luqado
+1162|Ku dar khibrad shaqo
+1163|Ku dar waxbarasho
+1164|Ku dar luqad
+1165|Heer
+1166|hooyo, si fiican, B2
+1167|Magaca shaqada
+1168|Koorso ama shahaado
+1169|Shaqo-bixiye
+1170|Iskuul ama jaamacad
+1171|Magaalo iyo dal
+1172|Laga bilaabo sannadka
+1173|Ilaa sannadka
+1174|madhan = ilaa hadda
+1175|Waxa aad qabatay
+1176|Waxa aad bartay
+1177|Ku dar CV-gayga
+1178|hadda
+1179|Heli kara shaqo
+1180|Adiga oo keliya ayaa halkan ka arka CV-gaaga. Ka daar Faahfaahintayda si qof walba ugu muujiso.
+1181|Faylkan kuma helin sadarro shaqo ama waxbarasho oo taariikh leh. Gacanta ku dar CV-gayga hoostiisa.
+1182|Qor ugu yaraan magaca.
+1183|CV-gaagu horey ayuu 60 sadar u gaaray. Marka hore mid ka saar.
+1184|CV-gaaga lagu daray.
+1185|Sadarka CV waa la keydiyay.
+1186|CV-gaaga laga saaray.
+1187|Khasnadda ku jirta
+1188|Dalab kasta oo dhammaaday wuxuu dalka siiyaa canshuur yar, iibsadayaasha dibadda ka timina waxay bixiyaan canshuur soo dejin. Lacagtaas halkan ayay ku sugan tahay ilaa muwaadiniintu go'aamiyaan sida loo isticmaalo.
+1189|Halka ay ka timid
+1190|La bixiyay go'aanka muwaadiniinta
+1191|Sida lacagta loo isticmaalo
+1192|Cidina khasnadda keligeed ma isticmaasho. Wareeg kastaa wuxuu maraa shan tillaabo, mid walba wakhti kooban leh, oo mid walba waa dadweyne.
+1193|Hadda, ilaa
+1194|Wareeg
+1195|Akhri soo-jeedinta hoose oo taageer kuwa aad rabto. Marka maalmaha soo-jeedinta dhammaadaan, shanta taageerada ugu badan waa sii socdaan.
+1196|Miisaaniyadda wareegan
+1197|nus khasnadda
+1198|Guddoomiyaha iyo Golaha ayaa go'aamiya inta miisaaniyadda wareegga ah ee mid kasta oo shanta ka mid ah helo. Qaddarka waxaa loo gudbiyaa codka muwaadiniinta marka guddoomiyaha iyo inta badan Golaha saxiixaan. Haddii aanay wakhtiga ku go'aamin, qaddarka waxaa loo dejiyaa si waafaqsan taageerada soo-jeedin kastaa heshay.
+1199|La dejiyay ilaa hadda
+1200|la weydiistay
+1201|Keydi oo saxiix qaddarka
+1202|Saxiix qaybinta
+1203|Saxiixay
+1204|/
+1205|Waa sida guddoomiyaha iyo Golaha u soo jeediyaan inay lacagta u qaybiyaan. Codee haa si loo bixiyo, maya si lacagta khasnadda looga reebo. Ugu yaraan 51% codadka miisaaman ayaa go'aamiya; ugu yaraan shan muwaadin waa inay codeeyaan.
+1206|Guddoomiyuhu wakhtiga ku go'aamin, sidaa darteed qaddarka waxaa loo dejiyay si waafaqsan taageerada.
+1207|Wadar
+1208|codeyeyaal
+1209|Haa, bixi
+1210|Maya, lacagta ha hadho
+1211|Waad beddeli kartaa ilaa codku xidhmayo.
+1212|Codkaagu wuu tirsan yahay
+1213|Wuxuu kordhaa darajadaada, ilaa saddex jeer.
+1214|Soo-jeedimo
+1215|Shanta ugu dambeysa
+1216|Lacagtu waxay aadaa
+1217|taageero
+1218|Ka noqo
+1219|La taageeray
+1220|Wareeggan weli soo-jeedin ma jirto. Muwaadin kasta oo darajadiisu tahay Deggane ayaa samayn kara tii ugu horreysay.
+1221|Soo jeedi sida lacagta loo isticmaalo
+1222|Maxay lacagtu u tahay?
+1223|Maxay lacagtu bixinaysaa, muwaadiniintuna maxay helayaan?
+1224|Yaa lacagta helaya?
+1225|Ganacsi dalkan ah
+1226|Muwaadin
+1227|Qaddarka la weydiistay (USDC)
+1228|Ilaa miisaaniyadda wareegga
+1229|Hal soo-jeedin muwaadin kasta wareeg kasta. Guddoomiyaha iyo Golaha ma helaan lacag.
+1230|Daabac soo-jeedinta
+1231|Si aad u soo jeediso, waxaad u baahan tahay darajada Deggane (20 dhibic oo darajo ah) iyo 14 maalmood oo muwaadin ah. Ilaa markaas waad taageeri kartaa soo-jeedinta.
+1232|Guddoomiyaha iyo Golaha
+1233|Guddoomiyaha la doortay wuxuu magacaabaa ilaa afar la-taliye. Si wadajir ah ayay u dejiyaan qaddarka tillaabada 3; midkoodna ma heli karo lacag wareegga ama ma codayn karo.
+1234|arag profile-ka
+1235|Weli guddoomiye ma jiro: qaddarka waxaa loo dejiyaa si waafaqsan taageerada.
+1236|la-taliye
+1237|La-taliyayaal lama magacaabin.
+1238|Magacaab la-taliye
+1239|Ka hortagga akoonno been ah
+1240|Codkii kasta wuxuu la tirsan yahay darajada muwaadinka, 1 ilaa 3 jeer. Akoon cusub oo aan lahayn dalab dhammaaday, cod ama shaqo dib-u-eegis wuxuu tirsanayaa 0.
+1241|Akoonnadu waxay tirsanayaan maalinta 14-aad.
+1242|Akoonno badan oo isla shabakad ka diiwaangashan waxay tirsamaan hal mar wadajir.
+1243|Qofka lacagta heli lahaa ma taageeri karo ama ma codayn karo, akoonnada shabakaddiisuna sidoo kale.
+1244|Guddoomiyaha iyo Golaha ma heli karaan lacag wareegyada ay go'aamiyaan.
+1245|Lacag-bixin kastaa waa qoraal dadweyne oo ku jira diiwaanka, oo ay la socoto magaca qofka helay.
+1246|Waxa ujeeddo kastaa ka dhigan tahay
+1247|Halka lacagtu tagtay
+1248|Wareegyadii hore
+1249|Dhaqdhaqaaqyadii ugu dambeeyay ee akoonka khasnadda
+1250|Foorno cusub oo foornada tuulada
+1251|Lambarka muwaadinka ama cinwaanka dadweynaha, tusaale EA00000012
+1252|Lambarka muwaadinka ama cinwaanka dadweynaha
+1253|Deeqaha ganacsiyada
+1254|Lacag lagu bilaabo ama lagu kobciyo ganacsiga muwaadin: qalab, alaab, bakhaar, mareeg.
+1255|Gargaarka dadka cusub
+1256|Riix hore oo ku socda muwaadiniinta hadda yimid: qalabkoodii ugu horreeyay ama xayeysiiskoodii ugu horreeyay.
+1257|Shaqo qof walba ku wanaagsan magaalo ama tuulo, oo la siiyo muwaadinka qabta: nadiifin, dayactir, beerid.
+1258|Tababar iyo koorsooyin
+1259|Koorso, casharo ama shahaado muwaadiniinta doonaya inay barato xirfad.
+1260|Xayeysiin keenta iibsadayaal iibiyayaasha dalka.
+1261|Tartamo iyo abaalmarinno
+1262|Tartan abaalmarino leh: dukaanka ugu fiican, sawirka ugu fiican, faalladda bisha ugu fiican.
+1263|Bulsho iyo dhaqan
+1264|Dhacdooyin, kooxo, wargeysyo deegaan iyo wax kale oo muwaadiniinta isu keena.
+1265|Muwaadin kasta wuxuu soo jeedin karaa sida lacagta loo isticmaalo iyo cidda helaysa. Muwaadiniintu waxay taageeraan soo-jeedinta ay jecel yihiin.
+1266|Shanta ugu dambeysa
+1267|Shanta soo-jeedin ee taageerada ugu badan ayaa sii socota.
+1268|Qaddarro
+1269|Guddoomiyaha iyo Golaha ayaa go'aamiya inta mid kasta oo shanta ka mid ah helo.
+1270|Codka muwaadiniinta
+1271|Muwaadin kastaa wuxuu ku codeeyaa qaybinta. Ugu yaraan 51% codadka miisaaman ayaa go'aamiya.
+1272|Lacag-bixin
+1273|Lacagtu waxay ka socotaa khasnadda una socotaa qof kasta oo la magacaabay, diiwaanka dadweynaha.
+1274|Guddoomiyaha oo keliya ayaa magacaaba Golaha.
+1275|Guddoomiyuhu horey ayuu Golaha u hoggaamiyaa.
+1276|Golaha waxay ku jiraan ugu badnaan afar la-taliye.
+1277|La-taliyuhu waa inuu noqdaa muwaadin dalkan ah oo darajo leh.
+1278|La-taliye lagama diiwaangelin karo shabakadda guddoomiyaha.
+1279|Guddoomiyaha ama la-taliyaha oo keliya ayaa tan samayn kara.
+1280|Soo-jeedinta wareeggan waa xidhan tahay. Wareegga xiga wuxuu furmayaa kadib codka.
+1281|Si aad u soo jeediso, waxaad u baahan tahay darajada Deggane (20 dhibic oo darajo ah) iyo 14 maalmood oo muwaadin ah.
+1282|Dooro waxa lacagtu u tahay.
+1283|U samee soo-jeedinta cinwaan oo sharax dhowr jumladood waxa lacagtu bixinayso iyo waxa muwaadiniintu helayaan.
+1284|Wareeggan horey ayaad soo-jeedin ugu leedahay.
+1285|Bogga ganacsigaas ma jiro.
+1286|Lacagtu waa inay aaddaa muwaadin ama ganacsi dalkan ah.
+1287|Guddoomiyaha iyo Golaha ma heli karaan lacag wareeg ay go'aamiyaan.
+1288|Taageerada soo-jeedintan waa xidhan tahay.
+1289|Ma taageeri kartid soo-jeedin ku bixisa adiga ama shabakaddaada.
+1290|Qoraagu oo keliya ayaa ka noqon kara, iyo marka soo-jeedintu furan tahay oo keliya.
+1291|Qaddarka waxaa la dejiyaa tillaabada 3 ee wareegga oo keliya.
+1292|Guddoomiyaha oo keliya ayaa dejiya qaddarka.
+1293|Siiso ugu yaraan hal soo-jeedin qaddar.
+1294|Weli qaybin saxiixid ah ma jirto.
+1295|Xubnaha Golaha oo keliya ayaa saxiixa qaybinta.
+1296|Hadda qaybin lagu codeeyo ma jirto.
+1297|Guddoomiyaha iyo Golaha ayaa dejiya qaddarka; codku waa muwaadiniinta kale.
+1298|Waxaad ka heli lahayd lacag qaybintan, sidaa darteed kuma codayn kartid.
+1299|Muwaadiniinta dalkan oo keliya ayaa kaqayb qaata.
+1300|Akoonkani kaqayb ma qaato.
+1301|Codkaagu wuu tirsanayaa laga bilaabo maalintaada 14-aad ee muwaadin.
+1302|Codkaagu wuu tirsanayaa markaad leedahay darajo: dalab dhammaaday, cod ama shaqo dib-u-eegis.
+1303|Soo-jeedinta waa la daabacay. Muwaadiniintu way taageeri karaan ilaa maalmaha soo-jeedintu dhammaadaan.
+1304|Taageeradii waa la celiyay.
+1305|Qaddarka waa la keydiyay oo la saxiixay. Waxay aadayaan codka muwaadiniinta marka inta badan Golaha saxiixaan.
+1306|Waad saxiixday qaybinta.
+1307|Codkaaga waa la diiwaangeliyay. Waad beddeli kartaa ilaa codku xidhmayo.
+1308|La-taliye waa la magacaabay.
+1309|Golaha laga saaray.
+1310|Muwaadiniinta. Qof kasta wuxuu soo jeedin karaa isticmaal, shanta ugu taageerada badan ayaa sii socda, guddoomiyaha iyo Golihiisu waxay dejiyaan qaddarka, muwaadiniinta oo dhanna waxay ku codeeyaan qaybinta.
+1311|Soo jeedi isticmaal (deeq ganacsi, shaqooyin dadweyne, tababar iyo wax kale), taageer soo-jeedinta, ku codee qaybinta, oo hubi lacag-bixin kasta.
+1312|Toddoba ujeeddo, laga bilaabo deeqaha ganacsiyada ilaa bulshada iyo dhaqanka. Guddoomiyaha iyo Golaha ma heli karaan lacag, codadkuna waxay la miisaamaan darajada si akoonnada been ahi waxba u tirsamin.
+1313|Lacagta dadweynaha ee dalka: halka ay ka timaado, sida muwaadiniintu u go'aamiyaan kharashkeeda, iyo halka ay tagtay.
+1314|Waxa maanta ku dhowaaday, lacagtaada iyo dalkaaga.
+1315|Salaan
+1316|Wuxuu kuu baahan yahay
+1317|ilaa
+1318|Lacagtaada
+1319|Bixintaada
+1320|Dalabyo furan
+1321|Waxba kuma sugayo. Bixi wax, ama arag waxa deriskaagu iibiyaan.
+1322|Dalabyo la geeyo
+1323|Gaarsiin la xaqiijiyo
+1324|Kiisas sugaya go'aankaaga
+1325|Farriimo aan la akhrin
+1326|Ku codee qaybinta khasnadda
+1327|Taageer soo-jeedinta khasnadda
+1328|Weli sawirro ma jiraan. Xayeysiisyada sawirrada leh si fiican ayay u iibsamaan.
+1329|Iibiyuhu sawirro ma dhigin.
+1330|Sida iibintu u shaqayso
+1331|Waad daabacdaa
+1332|Bixintaadu waxay ka muuqataa suuqa aad doorato, dalkaaga iyo bogga ganacsigaaga.
+1333|Iibsaduhu wuxuu lacagta geliyaa akoonka dammaanadda
+1334|Lacagta si ammaan ah ayaa loo hayaa ilaa shaqada ama alaabta la geeyo. Cidina inta u dhexaysa ma isticmaali karto.
+1335|Waad geysaa
+1336|Dalabka ku calaamadee la geeyay. Shaqooyin waaweyn, qiimaha u kala qaybi marxalado; marxalad kastaa waxay bixisaa markay dhammaato.
+1337|Waa lagu bixiyaa
+1338|Marka iibsaduhu xaqiijiyo, ama si toos ah 7 maalmood kadib haddii cabasho jirin.
+1339|Khidmadaha, sida suuqa
+1340|Dalkaaga waxa kale oo uu qaataa canshuur yar iib kasta oo dhammaaday, oo uu dejiyo guddoomiyaha la doortay. Waxay aadaa khasnadda.
+1341|Bogga hore
+1342|Econarca waa dayactir wakhti gaaban. Waad eegi kartaa; beddelka waa hakad.
+1343|Magaalo
+1344|Fagaare
+1345|Naqshad hore
+1346|Waa la dirayaa.
+1347|Magaalada
+1348|Taabo dhis si aad u gasho.
+1349|Fagaaraha magaalada
+1350|Goobaha magaalada
+1351|Dooro dalkaaga
+1352|Hel dal
+1353|Khariidadda adduunka. Jiid si aad u dhaqaajiso, wareeji ama soo ururi si aad u weyneyso, taabo dal.
+1354|Khariidadda ayaa soo dhacaysa
+1355|Weyneey
+1356|Yaree
+1357|Adduunka oo dhan
+1358|Dhammaan dalalka liis ahaan
+1359|Maxaa cusub shaqadaada ama magaaladaada?
+1360|Sawir
+1361|Ku qor sida
+1362|si aad u qorto, jeclaato oo faallo bixiso.
+1363|faallooyin
+1364|Fagaaruhu waa aamusan yahay. Noqo kii ugu horreeyay ee wax qora.
+1365|Qoraalo hore
+1366|Magaalada
+1367|Sidoo kale ku ogeysii fagaaraha magaalada
+1368|Dhawr eray oo fagaaraha ah (ikhtiyaari)
+1369|Hoolka magaalada
+1370|Dooro guddoomiyaha, arag Golaha oo shaqeynaya iyo canshuurta ay dejiyaan.
+1371|Lacagta dalka: waxa soo galay iyo waxa muwaadiniintu go'aansadeen inay ku bixiyaan.
+1372|Xarunta xallinta
+1373|Dib-u-eegayaal ay khibrad leeyihiin ayaa ku xalliya khilaafka u dhexeeya iibsade iyo iibiye.
+1374|Shan miis: shaqo online ah, shaqo cinwaankaaga, dukaamo, alaab la isticmaalay, cunto deegaan.
+1375|Hoolka urur-ganacsiga
+1376|Ganacsi kasta iyo xirfadle kasta oo dalka ah, sida xirfad iyo magaalo.
+1377|Fagaaraha magaalada
+1378|Waxa muwaadiniinta iyo ganacsiyadu maanta qoreen. Wax dheh, jeclaado, faallee.
+1379|Dalabyadaada: geey, xaqiiji, sii deji marxalad, fur muran.
+1380|Bangi
+1381|Jeebkaaga: haraag, lacag-bixin kasta, lacag tijaabo bilaash ah tijaabada gudaheeda.
+1382|Ogeysiisyo, shaqooyin iyo dhacdooyin, agtiisa joornaalka rasmiga ah.
+1383|Guryaha kooxaha
+1384|Kooxo ku wareegsan xirfad, hiwaayad ama goob.
+1385|Deked
+1386|Ganacsiga dalalka kale iyo canshuurta mid kastaa ka qaado.
+1387|Goobta indha-indaynta
+1388|Tirooyinka dhaqaalaha oo dhan, laga tiriyay diiwaanka.
+1389|Akoonkan wax ma qori karo.
+1390|Kursi madhan
+1391|Guddoomiyuhu wuxuu magacaabaa ilaa afar la-taliye oo ka mid ah muwaadiniinta darajada wanaagsan leh. Si wadajir ah ayay u dejiyaan inta ay isticmaalka miisaaniyadda kasta helayso; muwaadiniintu kadib way codeeyaan.
+1392|Doorashada Golaha
+1393|Afar kursi. Muwaadin kasta wuxuu leeyahay hal cod Golaha; afarta codadka ugu badan helay ayaa la doortaa.
+1394|Is-sharax Golaha
+1395|Yaad ku hadli doontaa Golaha?
+1396|Doorasho kasta hal xil ayaad is-sharaxi kartaa. Is-sharaxa Golaha wuxuu kaa saarayaa liiska guddoomiyaha.
+1397|Xubin Golaha
+1398|Muwaadiniintu waxay doortaan afarta xubnood ee Golaha, hal cod qofkiiba, si Golaha uga hadlo wax ka badan inta badan. Guddoomiyaha la socda ayay dejiyaan inta isticmaalka miisaaniyadda kasta helayso; muwaadiniintu kadib way codeeyaan.
+1399|Muwaadiniintu waxay doortaan guddoomiyaha iyo afarta xubnood ee Golaha bil kasta. Si wadajir ah ayay u dejiyaan qaddarka tillaabada 3; midkoodna ma heli karo lacag wareegga ama ma codayn karo.
+1400|Iska casil
+1401|Weli Golaha lama dooran. Doorashada xigta ayaa buuxinaysa kuraasta.
+1402|Waxaad is-sharaxday Golaha.
+1403|Waad iska casishay Golaha.
+1404|Xubnaha Golaha waxaa doora muwaadiniinta. Xubinta oo keliya ayaa iska casili karta.
+1405|Dal kale
+1406|Waxaad ku qoraysaa fagaaraha dal kale. Tan waxaad samayn kartaa saddex jeer maalintii.
+1407|Naxariis yeelo oo ku sii mawduuca. Erayo xun, qoraalo soo noqnoqda iyo xiriiro badan si toos ah ayaa loo joojiyaa.
+1408|la tafatiray
+1409|Doorashooyin
+1410|Falcelin
+1411|La wadaag
+1412|Xiriirka waa la koobiyeeyay.
+1413|Waad joogtaa halkan
+1414|Sawirkii hore
+1415|Sawirka xiga
+1416|Shaashad buuxda
+1417|bil
+1418|Tijaabo: qiimaha waa USDC tijaabo. Lacag dhab ah halkan lama gudbiyo; haddii aad ku kulantaan gacanta, waxaad kale oo isku raacaysaan inaad ku bixisaan lacagta deegaanka.
+1419|shirkad:
+1420|faahfaahin
+1421|La wadaag mid ka mid ah kooxahaaga
+1422|Koox
+1423|Dhawr eray (ikhtiyaari)
+1424|La wadaag kooxda
+1425|Wax dheeraad ah oo iibiyahan ka yimid
+1426|Koobi xiriirka
+1427|Halka shaqada lagu qabto ama shayga lagu arki karo. Iibsadayaashu waxay ku raadiyaan magaalo.
+1428|Qor intaad u baahan tahay. Sadar madhan wuxuu bilaabaa qodob cusub; sadar ku bilaabma - wuxuu noqdaa shay liis ah.
+1429|Sawirro (ilaa 12)
+1430|Erayo qaar lama aqbalin. Nooc dejinaya ayaa sanduuqa ku jira: hubi oo mar kale qor.
+1431|Xiriirro aad u badan hal qoraal. Ku hay ugu badnaan saddex.
+1432|Fadlan wax kasta ha ku qorin xarfo waaweyn.
+1433|Fadlan ha ku celin isla xaraf ama eray marar badan.
+1434|Qoraalkan horey ayaad u qortay. Beddel ama qor wax cusub.
+1435|Waxaad ku qori kartaa fagaaraha dal kale saddex jeer maalintii.
+1436|Qoraagu oo keliya ayaa beddeli kara qoraalkan.
+1437|Faalladan horey ayaad halkan u qortay.
+1438|Faallooyin aad u badan wakhti gaaban gudahood. Sug wax yar oo mar kale isku day.
+1439|Qoraagu oo keliya ayaa beddeli kara faalladan.
+1440|Qoraalkan horey ayaad ugu qortay kooxdan.
+1441|Bixintan waxaa kooxdan lagu wadaagay toddobadii maalmood ee la soo dhaafay.
+1442|Gali qaddar sax ah
+1443|Qaddarku waa inuu u dhexeeyaa 0.01 iyo 1,000,000
+1444|Gali cinwaan iimayl oo sax ah
+1445|Gali magac muuqda
+1446|Dalabkan muran ku jirin.
+1447|Miiska USDC tijaabada waa xidhan yahay hadda.
+1448|USDC tijaabo horey ayaa loo qaatay akoonkan
+1449|Akoonka maamulka lama tirtiri karo mareegta.
+1450|Xayeysiiska lama helin
+1451|Ma iibsan kartid xayeysiiskaaga
+1452|Dalabkan lama calaamadeyn karo la geeyay
+1453|Dalabkan lama xaqiijin karo
+1454|Dalabkan lama celin karo
+1455|Dalab aan wali la geyn oo keliya ayaa la jebin karaa.
+1456|Sheeg waxa khaldamay, hal ama laba jumladood.
+1457|Dalabkan muran lagama furi karo.
+1458|Dooro suuq
+1459|Gali cinwaan
+1460|Gali magaalada, tuulada ama degmada halka lagu bixiyo.
+1461|Erayo qaar oo cinwaanka ama faahfaahinta ah lama aqbalin. Fadlan dib u qor.
+1462|Bixintan mar dambe ma jirto.
+1463|Gali lambarka muwaadinka ee qofka aad soo jeedinayso.
+1464|Fal aan la aqoon.
+1465|Marka hore dooro faylka CV-gaaga.
+1466|CV-gan waxba lagama helin. Gacanta ku buuxi meelaha, ama isku day PDF leh qoraal dhab ah.
+1467|Erayga sirta ah waa khalad. Waxba lama beddelin.
+1468|Qor sababta beddelkan. Waxba lama beddelin.
+1469|Tani ma eka koodh xaqiijin Google.
+1470|Guryo iyo gabbaldhisyo
+1471|Baabuur iyo gaadiid
+1472|Gabbaldhisyo, guryo, dhul iyo xafiisyo, iib ama kiro, ka timid mulkiilayaasha iyo wakaaladaha.
+1473|Baabuur, mootooyin, faanno iyo qaybo, ka timid mulkiilayaasha iyo ganacsatada.
+1474|Software iyo apps
+1475|Rukhsadaha software
+1476|Gabbaldhisyo
+1477|Guryo
+1478|Dhul
+1479|Xafiisyo iyo dukaamo
+1480|Qolal
+1481|Guryaha fasaxa
+1482|Baabuur
+1483|Mootooyin
+1484|Faanno iyo gaadiid culus
+1485|Mashiinnada beeraha
+1486|Qaybo iyo qalab dheeraad ah
+1487|Doomo
+1488|Iib ama kiro
+1489|Aagga (m²)
+1490|Dabaqa
+1491|Sannadka la dhisay
+1492|Kulaylka
+1493|Nooca
+1494|Moodal
+1495|Kiilomitir
+1496|Shidaal
+1497|Gearbox
+1498|Iib
+1499|Kiro, bishiiba
+1500|Baanshiin
+1501|Diisel
+1502|Hybrid
+1503|Korontada
+1504|LPG
+1505|Gacan
+1506|Otomaatig
+1507|Jeclaaday
+1508|Jeceshahay
+1509|Majaajilo
+1510|La yaab leh
+1511|Murugo
+1512|Hambalyo
+1513|Xarunta xallinta
+1514|Halka kiisku marayo
+1515|Shaqaale
+1516|Tillaabada xigta, taariikhda
+1517|Haddii iibiyuhu aanu jawaabin wakhtigaas, lacagta si toos ah ayaa loogu celinayaa iibsadaha.
+1518|Haddii cidina rafcaan u gudbin wakhtigaas, go'aanku wuu dhaqan galayaa.
+1519|Haddii dib-u-eegayaashu aanay dhammaystirin wakhtigaas, shaqaalaha Econarca ayaa go'aamiya.
+1520|Fur kiis
+1521|Marka hore u qor iibiyaha: dhibaatooyin badan halkaas ayay ku dhammaadaan. Fur kiis marka hadalku wax tarin. Lacagtu waxay ku sugan tahay akoonka dammaanadda ilaa kiiska la xalliyo.
+1522|Dhibaato noocee ah?
+1523|Waxa la isku raacay
+1524|Bixinta, qiimaha, taariikhda, waxa ku jiray.
+1525|Waxa dambe la weydiistay ama la beddelay
+1526|Waxa khaldamay
+1527|Caddayn: sawirro alaabta ama shaqada, sawirro farriimaha (ilaa 8)
+1528|Fur kiiska
+1529|Bixinta, sidii ay ahayd
+1530|Dhibaato
+1531|Faylka kiiska
+1532|Shaqaalaha Econarca
+1533|Caddayn
+1534|Weli faylka waxba kuma jiraan.
+1535|Jawaabtaada
+1536|Qaddarka la celinayo (celin qayb ah oo keliya)
+1537|Sharax
+1538|Caddayn (ilaa 8 sawir)
+1539|Dir jawaabtayda
+1540|Bixinta iibiyaha
+1541|Celi qayb ka mid ah lacagta
+1542|Hagaaji dhibaatada taariikh la gaarsiiyo
+1543|Weydii go'aan
+1544|Waa suurtagal kadib markii iibiyuhu jawaabo, ama kadib saddex maalmood.
+1545|Rafcaan ka qaado go'aanka
+1546|Xaqiiqooyin cusub oo keliya. Shaqaalaha Econarca ayaa dib u eegaya kiiska oo dhan.
+1547|Rafcaan
+1548|Ku dar caddayn
+1549|Ku dar faylka kiiska
+1550|Ku go'aami caddaynta iyo waxa la isku raacay. Magacyada iibsadaha iyo iibiyaha waa laga qariyay.
+1551|Sida kiisaska loo go'aamiyo, iyo sharciyada ku ilaaliya
+1552|Kiisas xidhan
+1553|La xalliyay labada dhinac dhexdooda
+1554|Dib-u-eegayaal aqoon leh
+1555|Sida dhibaato loo xalliyo
+1556|Marka hore hadal
+1557|U qor dhinaca kale dalabka. Dhibaatooyin badan halkaas ayay ku dhammaadaan.
+1558|Fur kiis caddayn leh
+1559|Sheeg waxa la isku raacay, waxa dambe la weydiistay iyo waxa khaldamay; ku dar sawirro. Lacagtu waxay ku sugan tahay akoonka dammaanadda.
+1560|Iibiyuhu wuxuu haystaa saddex maalmood
+1561|Celin, celin qayb ah, hagaajin taariikh la gaarsiiyo, ama dhinacooda oo caddayn leh. Jawaab la'aan waxay la mid tahay celin toos ah.
+1562|Dib-u-eegayaal aqoon leh ayaa go'aamiya
+1563|Haddii aad weli isku raacin, saddex dib-u-eegayaal oo diiwaan dheer oo nadiif ah leh ayaa go'aamiya: celin, bixi iibiyaha, ama kala qaybi. Saami-qaadasho ma aha.
+1564|Rafcaan ka qaad shaqaalaha
+1565|Laba maalmood gudahood, iyadoo xaqiiqooyin cusub la keenayo. Dalabyada qiimaha sare leh had iyo jeer waxay aadaan shaqaalaha Econarca.
+1566|Kiisaskaaga
+1567|Noqo dib-u-eegaye
+1568|Dib-u-eegayaashu waa muwaadiniin leh diiwaan dheer oo nadiif ah. Waxaa loo doortaa kiis kasta khibradooda suuqa isku midka ah iyo sida yar ee ay kiisas u lahaayeen dhawaan, weligeed saami-qaadasho, mana jiro marka ay la ganacsadeen mid ka mid ah dhinacyada.
+1569|Muwaadin ugu yaraan 90 maalmood
+1570|Ugu yaraan 10 dalab oo dhammaaday
+1571|Kiis lama lumin sannadkii hore
+1572|Waxaad ku jirtaa liiska dib-u-eegayaasha.
+1573|Ka bax liiska
+1574|Hagaha dib-u-eegaha
+1575|Ku go'aami kaliya waxa la isku raacay iyo caddaynta faylka ku jirta.
+1576|Caddayn gaarsiin la'aan ayaa ka dhan ah iibiyaha; caddayn cilad la'aan ayaa ka dhan ah iibsadaha.
+1577|Dooro kala qaybin marka labada dhinac qayb ahaan xaq yihiin.
+1578|Weligaa ha la xiriirin dhinacyada. Soo sheeg khilaaf mashaalix ah oo ha codayn.
+1579|Hagaha waan akhriyay oo waan raacayaa.
+1580|Ku biir dib-u-eegayaasha
+1581|Weli kiisas ma dib-u-eegi kartid: arag waxa weli maqan.
+1582|Econarca wuxuu isku xiraa iibsadayaasha iyo iibiyayaasha. Qandaraaska dalab kasta waa u dhexeeya iibsadaha iyo iibiyaha; Econarca dhinac kama aha, mana ka masuul aha alaabta ama shaqada. Waxa Econarca sameeyo waa inuu lacagta ku hayo akoonka dammaanadda oo uu wado habraac cadaalad ah oo la diiwaangeliyay oo lagu go'aamiyo cidda helaysa.
+1583|Tillaabooyinka iyo wakhtiyadooda
+1584|Iibsaduhu wuxuu furaa kiis caddayn leh. Bixinta sidii ay ahayd marka dalabka la bixiyay ayaa lagu hayaa faylka.
+1585|Iibiyuhu wuxuu haystaa 3 maalmood inuu jawaabo. Jawaab la'aan iibsadaha si toos ah ayaa loo celinayaa.
+1586|Haddii aan heshiis jirin, saddex dib-u-eegayaal aqoon leh ayaa go'aamiya 3 maalmood gudahood: celin, bixi iibiyaha, ama kala qaybi.
+1587|Go'aanku wuxuu dhaqan galaa 2 maalmood kadib haddii dhinac uusan rafcaan ka qaadan xaqiiqooyin cusub; kadib shaqaalaha Econarca ayaa go'aamiya.
+1588|Dalabyada 500 USDC ama ka badan, iyo kiisaska aan lahayn dib-u-eegayaal aqoon leh oo ku filan, waxaa go'aamiya shaqaalaha Econarca.
+1589|Yaa dib-u-eegi kara
+1590|Muwaadin ugu yaraan 90 maalmood ah, oo leh ugu yaraan 10 dalab oo dhammaaday, oo aan lumin kiis sannadkii hore, oo akhriyay hagaha dib-u-eegaha. Weligeed qof la ganacsaday mid ka mid ah dhinacyada ama ka diiwaangashan isla shabakadda. Dib-u-eegayaashu waxay arkaan kiiska iyagoon aqoon magacyada dhinacyada.
+1591|Sharciyada khuseeya
+1592|Awaamiirta Xuquuqda Macaamiisha ee EU 2011/83/EU: marka aad si fog uga iibsato ganacsade, caadi ahaan waxaad leedahay 14 maalmood inaad ka noqoto.
+1593|Awaamiirta Iibinta Alaabta ee EU (EU) 2019/771: alaabta laga iibsado ganacsade waa inay waafaqdaa qandaraaska, iyo dammaanad sharci ah oo ugu yaraan laba sano ah.
+1594|Sharciga Adeegyada Dijitaalka ee EU (EU) 2022/2065: suuqyadu waa inay aqoonsadaan iibiyayaasha ganacsiga (Art. 30) oo bixiyaan nidaam cabasho (Art. 20) iyo helitaanka xallinta khilaafka ee la xaqiijiyay ee maxkamadda ka baxsan go'aannada madasha (Art. 21).
+1595|Iibka u dhexeeya laba qof oo gaar ah caadi ahaan sharciga macaamiisha ma khuseeyo; heshiiska ka dhexeeya iyo caddaynta ayaa go'aamiya.
+1596|Sharciga macaamiisha qaranka ayaa sidoo kale khuseeya: Romania, ANPC iyo Xeerka Madaniga; dal kasta, hay'adiisa macaamiisha iyo maxkamadihiisa.
+1597|Madasha EU ee xallinta khilaafka online waa la xidhay 20 Luulyo 2025. Khilaafka macaamiisha oo iibiye ganacsi ah, weli waxaad isticmaali kartaa hay'ad xallinta khilaafka kale oo la oggol yahay dalkaaga, ama Xarunta Macaamiisha Yurub iibiye dal kale oo EU ah.
+1598|Go'aan Econarca laga qaado kuma qaadayo xaqa aad u leedahay inaad aado maxkamad ama hay'ad macaamiisha.
+1599|Tijaabada gudaheeda lacagta oo dhan waa USDC tijaabo. Sharcigaan waxaa dib u eegi doona qareen ka hor intaan lacag dhab ah la furin.
+1600|Fur faylka kiiska
+1601|U qor iibiyaha
+1602|Wax baa khaldan: fur kiis
+1603|Maxaa ah Econarca?
+1604|Econarca waa suuq iyo quruun muwaadiniin ah: dadka {country} waxay bixiyaan adeegyo, shaqo cinwaan gaar ah, alaab, guryo iyo baabuur, waxayna maamulaan khasnaddooda, hoolka magaalada iyo xarunta xallinta.
+1605|Sidee u helaa shaqo ama macaamiil {country}?
+1606|Noqo muwaadin, dooro xirfaddaada iyo magaaladaada, oo daabac waxaad bixiso. Iibsadayaashu waxay ku raadiyaan suuq, xirfad iyo magaalo; bogga ganacsigaaga iyo CV-gaagu waxay caawiyaan inay ku doortaan.
+1607|Sidee lacagtaydu u ilaalaysaa?
+1608|Iibsaduhu wuxuu lacagta geliyaa akoonka dammaanadda. Lacagtu waxay gaartaa iibiyaha marka iibsaduhu xaqiijiyo, kadib wakhtiga sii deynta, ama kadib go'aanka xarunta xallinta.
+1609|Maxay ku kacdaa?
+1610|Daabacaadu waa bilaash. Komishan yar ayaa laga qaataa iibab dhammaaday oo keliya, canshuurta dalkana, ee uu dejiyo guddoomiyihiisa la doortay, waxay aadaa khasnadda. Heerarka oo dhan waa dadweyne bogga daah-furnaanta.
+1611|Lacag dhab ah ma tahay?
+1612|Weli maaha: tijaabadu waxay ku shaqaysaa USDC tijaabo. USDC dhab ah waxaa la shidi doonaa marka Econarca ay yeelato muwaadiniin ku filan si ay macno u yeelato. Haddii aad ku kulantaan gacanta, waxaad kale oo isku raacaysaan inaad ku bixisaan lacagta deegaanka madasha dibaddeeda.
+1613|Yaa maamula {country} Econarca?
+1614|Muwaadiniinteeda: bil kasta waxay doortaan guddoomiye iyo afar xubnood oo Golaha ah, waxayna ku codeeyaan sida khasnadda loo isticmaalo.
+1615|Su'aalo ku saabsan Econarca {country}
+1616|USDC dhab ah: weli ma jiro
+1617|Maanta haraag kasta oo Econarca ku jira waa USDC tijaabo: qiimo ma leh lamana bixin karo. Weli waad daabici kartaa, iibsan kartaa, iibin kartaa oo adeeg kasta isticmaali kartaa. Haddii aad iibsade ama iibiye ku kulanto gacanta, waxaad isku raaci kartaan inaad ku bixisaan lacagta deegaanka madasha dibaddeeda; Econarca lacagtaas ma maamulo.
+1618|USDC dhab ah waxaa la shidi doonaa marka Econarca ay yeelato muwaadiniin ku filan si ay macno u yeelato. Kadib waxaad heli kartaa lacag-bixin jeebabkaaga. Hadda halkan waxaad ku hayn kartaa cinwaannada USDC-gaaga, dhowr haddii aad rabto, oo wakhti kasta ka saari kartaa. Econarca weligiis ma weydiiyo furayaasha gaarka ah ama erayada soo celinta.
+1619|Ku dar cinwaan USDC
+1620|Shabakad
+1621|Cinwaan
+1622|Magac (ikhtiyaari)
+1623|Tusaale: jeebka taleefankayga
+1624|Keydi cinwaanka
+1625|Xogta sharciga
+1626|Shirkadaha iyo ganacsatada diiwaangashan waxay muujin karaan xogtooda rasmiga ah. Isla markiiba waxaa lagu hubiyaa diiwaanka dadweynaha: ANAF Romania, VIES lambarrada VAT ee EU.
+1627|Lagu xaqiijiyay
+1628|taariikhda
+1629|Magaca sharciga
+1630|Lambarka shirkadda (CUI, lambarka diiwaangelinta)
+1631|Lambarka VAT
+1632|Keydi oo hubi
+1633|Shirkad la xaqiijiyay
+1634|Lambarka shirkadda
+1635|VAT
+1636|lama hubin
+1637|Furay kiiska
+1638|Ku daray caddayn
+1639|Celiyay lacagta
+1640|Bixiyay celin qayb ah
+1641|Bixiyay inuu hagaajiyo
+1642|Jawaabay oo diiday
+1643|Aqbalay bixinta
+1644|Diiday bixinta
+1645|Weydiisay go'aan
+1646|Dib-u-eegayaasha la doortay
+1647|La diray shaqaalaha Econarca
+1648|Dib-u-eegayaashu go'aamiyeen
+1649|Rafcaan ka qaaday
+1650|Shaqaaluhu go'aamiyeen
+1651|Go'aan toos ah
+1652|Kiiska waa la xidhay
+1653|Kiis la furay
+1654|Iibsade iyo iibiye ayaa hadlaya
+1655|Dib-u-eegayaashu go'aamiyaan
+1656|Wakhtiga rafcaanka
+1657|Xidhan
+1658|Celi lacagta oo dhan
+1659|Waan diiday: tani waa dhinacayga
+1660|Shaqaalaha Econarca ayaa go'aamiya
+1661|Kiiskan horey ayaa loo xidhay.
+1662|Iibsadaha iyo iibiyaha oo keliya ayaa ku dari kara faylka kiiska.
+1663|Iibiyaha oo keliya ayaa ka jawaabi kara kiiskan.
+1664|Kiiska horey ayuu u gaaray dib-u-eegayaasha.
+1665|Bixi qayb ka mid ah qiimaha: wax ka badan eber iyo wax ka yar dhammaan.
+1666|Sheeg waxa aad hagaajinayso iyo goorma.
+1667|Sharax dhinacaaga hal ama laba jumladood.
+1668|Iibsadaha oo keliya ayaa ka jawaabi kara bixinta iibiyaha.
+1669|Bixin sugaysa jawaab ma jirto.
+1670|Marka hore akhri hagaha dib-u-eegaha oo calaamadee sanduuqa.
+1671|Iibsadaha iyo iibiyaha oo keliya ayaa weydiisan kara go'aan.
+1672|Iibiyuhu wuxuu haystaa saddex maalmood inuu jawaabo ka hor intaan go'aan la weydiisan.
+1673|Dooro mid ka mid ah go'aannada.
+1674|Sheeg sababtaada hal ama laba jumladood.
+1675|Kiiskan ma sugayo dib-u-eegayaal.
+1676|Ma tihid dib-u-eegaha kiiskan, ama horey ayaad u codaysay.
+1677|Iibsadaha iyo iibiyaha oo keliya ayaa rafcaan ka qaadan kara.
+1678|Go'aan lagu rafcaan qaado ma jiro.
+1679|Rafcaanku wuxuu u baahan yahay xaqiiqooyin cusub: ku sharax dhowr jumladood.
+1680|Shirkad CUI-gan leh diiwaanka ANAF kuma jirto.
+1681|Canshuur-bixiye aan firfircoonayn diiwaanka ANAF.
+1682|Diiwaanka VAT ee dalkan hadda ma jawaabayo. Mar dambe isku day.
+1683|Diiwaanka lama gaari karin. Mar dambe isku day.
+1684|Diiwaan dadweyne oo bilaash ah oo dalkan loo xiray weli ma jiro. Lambarrada waxaa la tusayaa sidaad u gelisay.
+1685|Marka hore samee bogga ganacsigaaga.
+1686|Gali lambarka shirkadda ama lambarka VAT.
+1687|Dooro shabakadda cinwaanka.
+1688|Tani ma eka cinwaan shabakaddaas ah. Mar kale ka koobi app-ka jeebkaaga.
+1689|Ugu badnaan toban cinwaan. Marka hore mid ka saar.
+1690|Cinwaankan horey ayuu liiskaaga ugu jiray.
+1691|Cinwaankan liiskaaga kuma jiro.
+1692|Waa lagu qoray fagaaraha magaalada.
+1693|Waa lagu wadaagay kooxda.
+1694|Lama geynin
+1695|Sida lagu sharaxay maaha
+1696|Shaqada lama dhammaystirin
+1697|Tayo xun
+1698|Wax kale
+1699|Lacagta kala badh
+1700|Waxa iibiyuhu bixiyay, sidii ay ahayd markii kiiska la furay (xayeysiisku wuu beddeli karaa mar dambe).
+1701|Todobo suuq: shaqo online ah, shaqo cinwaankaaga, dukaamo, alaab la isticmaalay, cunto deegaan, guryo iyo baabuur.
+1702|Dib-u-eegaye
+1703|Khilaafka u dhexeeya iibsade iyo iibiye waxaa marka hore lagu xalliyaa hadal, kadib saddex dib-u-eegayaal aqoon leh oo diiwaan dheer oo nadiif ah leh. Weligeed saami-qaadasho.
+1704|Haddii wax khaldan yihiin, fur kiis. Iibiyuhu wuu ku celin karaa, ama saddex dib-u-eegayaal aqoon leh ayaa go'aamiya.
+1705|Saddex dib-u-eegayaal aqoon leh oo diiwaan dheer oo nadiif ah leh kiis kasta. Saami-qaadasho ma aha, maamulaha ma aha, guddoomiyaha ma aha.
+1706|Lacagta muranka ku jirta waxay ku sugan tahay akoonka dammaanadda ilaa kiiska la go'aamiyo. Dib-u-eegayaasha weli lacag lama siiyo.
+1707|Dib-u-eegayaal aqoon leh ayaa ku xalliya khilaafka u dhexeeya iibsade iyo iibiyaha, iyagoo ku saleysan caddaynta.
+1708|Ma ilowday erayga sirta ah?
+1709|Hubi iimaylkaaga.
+1710|Haddii akoon u isticmaalo cinwaankan, waxaan u dirnay link aad ku dooranayso erayga sirta ah ee cusub. Wuxuu shaqeeyaa hal saac.
+1711|Haddii aanu yimaadin dhawr daqiiqo gudahood, hubi galka spam-ka.
+1712|Geli iimaylka akoonkaaga. Waxaan kuu soo diri doonaa link aad ku doorato erayga sirta ah ee cusub.
+1713|Dir linkiga
+1714|Dooro erayga sirta ah ee cusub
+1715|Linkigan wuu dhacay ama horay ayaa loo isticmaalay. Weydiiso mid cusub.
+1716|Dir link cusub
+1717|Aaladaha kale ee ku jira akoonkan waa laga saaray.
+1718|Keydi erayga sirta ah ee cusub
+1719|Koodhka authenticator-ka
+1720|Koodh 6-god ah oo ka yimaada app-ka authenticator-kaaga
+1721|Shan koodh oo khaldan waxay xiraan tallaabadan 15 daqiiqo. Taleefankaagii ma luntay? U qor support@econarca.com.
+1722|Xiriir iyo warbixinta cilladaha
+1723|Mahadsanid. Fariintaada waan helnay.
+1724|Lambar
+1725|Warbixin kasta waan akhrinnaa. Haddii faahfaahin dheeraad ah u baahanno, iimaylkaaga ayaan ka jawaabi doonnaa; hubi galka spam-ka sidoo kale.
+1726|Ma helday wax aan shaqeynayn, ama qaldan oo muuqda? Noo sheeg wixii aad samaysay iyo wixii dhacay. Sawirrada shaashadda aad bay waxtar u leeyihiin.
+1727|Maxay ku saabsan tahay?
+1728|Wax ma shaqeynayaan (cillad)
+1729|Su'aal
+1730|Fikrad
+1731|Iimaylkaaga
+1732|Bogga ay ka dhacday (ikhtiyaari)
+1733|Maxaa dhacay?
+1734|Sawirrada shaashadda ama sawirro (ilaa 4)
+1735|Kooxdayada oo kaliya ayaa arki karta. Qari erayada sirta ah iyo xogta gaarka ah intaanad dirin.
+1736|la xaqiijiyay
+1737|Xaqiiji iimaylkaaga: waxaan link u dirnay
+1738|Haddii aanu yimaadin, hubi galka spam-ka.
+1739|Dir mar kale
+1740|Koodhka authenticator-ka (ikhtiyaari)
+1741|Shidan
+1742|Gelitaanku wuxuu weydiisanayaa koodh 6-god ah oo ka yimaada app-ka authenticator-kaaga kadib erayga sirta ah.
+1743|Demi authenticator-ka
+1744|Koodhka 6-godka ah ee hadda
+1745|Demi
+1746|Tallaabo labaad ayaa akoonkaaga ilaalisa xitaa haddii qof uu ogaado erayga sirtaada. Ku dar furahan app-ka authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), kadibna ku xaqiiji koodh.
+1747|Fure
+1748|Ku fur app-ka authenticator ee taleefankan
+1749|Koodhka 6-godka ah ee app-ku muujiyo
+1750|Meel ammaan ah ku hay nuqul ka mid ah furaha. Haddii taleefankaaga lumo, u qor support@econarca.com, annaguna waan dib u dejin doonnaa kadib markaan hubinno inay tahay adiga.
+1751|Shid
+1752|Soo sheeg cillad
+1753|Saacaddan waxaan horay u dirnay saddex iimayl. Yar sug, oo hubi galka spam-ka.
+1754|Marka hore xaqiiji iimaylkaaga. Waxaan kuu dirnay link; haddii aanu yimaadin, hubi galka spam-ka ama mar kale ka dir profile-kaaga.
+1755|Isku day badan. Sug hal saac oo mar kale isku day.
+1756|Authenticator-ku horay ayuu u shidanaa.
+1757|Authenticator-ku horay ayuu u demanaa.
+1758|Ku sharax wixii dhacay in yar oo erayo ah.
+1759|Maanta warbixino badan ayaad dirtay. Mahadsanid; waan akhrin doonnaa kahor intaysan kuwa kale iman.
+1760|Mar kale gal: tallaabada koodhka waxay dhacday 10 daqiiqo kadib.
+1761|Iimaylkaaga waa la xaqiijiyay. Mahadsanid.
+1762|Iimaylka mar kale ayaan dirnay. Haddii aanu yimaadin dhawr daqiiqo gudahood, hubi galka spam-ka.
+1763|Erayga sirta ah ee cusub waa la keydiyay. Ku gal.
+1764|Authenticator-ku waa shidan yahay. Hadda ka dib gelitaanku wuxuu weydiin doonaa koodh.
+1765|Authenticator-ku waa la demiyay.
+1766|U qor Econarca, ama soo sheeg cillad leh sawirro shaashadeed.
+1767|Waxaan kuu dirnay iimayl aad ku xaqiijiso cinwaankaaga. Haddii aanu yimaadin dhawr daqiiqo gudahood, hubi galka spam-ka.
+1768|Xaqiiji iimaylkaaga Econarca
+1769|Dib u deji erayga sirta ah ee Econarca
+1770|Noo qor, ama soo sheeg cillad leh sawirro shaashadeed si aan u saxno.
+1771|Salaan {name},
+1772|Xaqiiji cinwaanka iimaylkaaga ee Econarca adigoo furaya linkigan:
+1773|Linku wuxuu shaqeeyaa 48 saac. Haddii aadan akoon furan, iska dhaaf iimaylkan.
+1774|Qof ayaa codsaday in dib loo dejiyo erayga sirta ah ee akoonkaaga Econarca. Si aad u doorato erayga sirta ah ee cusub, fur linkigan:
+1775|Linku wuxuu shaqeeyaa hal saac wuxuuna la isticmaali karaa hal mar. Haddii aanay ahayn adiga, iska dhaaf iimaylkan; erayga sirtaadu ma beddelmayo.
+1776|{country} Econarca: adeegyo, shaqo goobta, dukaamo, alaab la isticmaalay iyo cunto deegaan oo muwaadiniintu bixiyaan.
+1777|{country} Econarca: magaalo aad ku dhisto shaqo.
+1778|{country}: waxa muwaadiniinta iyo ganacsiyadu ku dhigaan Econarca.
+1779|{country}: adeegyo, shaqo iyo alaab laga bixiyo Econarca.
+1780|{city}, {country}: muwaadiniin, ganacsiyo iyo xayeysiisyo Econarca.
+1781|{country}: lacagta dadweynaha ee Econarca, halka ay ka timaaddo, sida muwaadiniintu u go'aamiyaan inay isticmaalaan iyo meesha ay gashay.
+1782|Sida Econarca u xalliyo dhibaatooyinka u dhexeeya iibsadayaasha iyo iibiyayaasha, iyo sharciyada labadaba ilaaliya.
+1784|suuq online ah, adeegyo, shaqo xor ah, shaqo deegaan, iibso oo iibi, alaab la isticmaalay, cunto deegaan, dukaamo, ciyaar dhaqaale, muwaadiniin, doorashooyin
+1785|{country}: adeegyo, shaqo iyo alaab
+1786|Bogga ganacsigaagu waa diyaar. Ku dar waxa aad bixiso: xayeysiis kasta halkan ayuu ka muuqdaa oo waxaa laga heli karaa Google.
+1787|Bogga ganacsigaagu hadda waa shirkad. Casuun dadka aad la shaqeyso.
+1788|Shirkadda waa la xidhay. Bogga ganacsigaagu wuu hadhayaa.
+1789|Sidoo kale ku muuji suuqa, ee ha ahaado bogga ganacsigayga oo keliya
+1790|Si kasta ha ahaato, wuxuu ku jiraa bogga ganacsigaaga waxaana laga heli karaa Google.
+1791|Waxaa lagu daabacay bogga ganacsigaaga
+1792|Koox
+1793|Wax la bixiyo weli ma jiraan. Ku dar alaabtaada ama adeeggaaga ugu horreeya: halkan ayuu ka muuqan doonaa oo waxaa laga heli karaa Google.
+1794|Ma la shaqeysaa dad kale magacan hoostiisa? Bogga ka dhig shirkad oo casuun. Qof kastaa wuxuu weli lacag u helaa xayeysiisyadiisa.
+1795|Ka dhig shirkad
+1796|Shirkaddu waa bogga ganacsigaaga oo koox leh. Uma baahnid inaad wax ku iibiso: bogga ganacsigaagu waa ku filan yahay. Ka dhig shirkad marka aad dad kale la shaqeyso magac mid ah hoostiisa.
+1797|Bogga ganacsigeeda ayaa la abuuraa isla markaas.
+1798|Bogga aad ugu talagashay waxa aad iibiso ama bixiso, laga heli karo Google. Ku dar koox si aad shirkad uga dhigto.
+1799|bogga ganacsigaaga oo keliya
+1800|Xannib
+1801|Ka qaad xannibaadda
+1802|Muwaadiniinta la xannibay
+1803|Fariinta waa la tirtiray
+1804|Waxaad xannibtay muwaadinkan. Kuuma qori karo.
+1805|Cidna lama xannibin.
+1806|Waa la xannibay. Mar dambe kuuma qori karo.
+1807|Xannibaadda waa laga qaaday.
+1808|Kaliya qofka diray ayaa beddeli kara fariinta.
+1809|Fariintan waa la tirtiray.
+1810|{name} waxaa loo doortay guddoomiye.
+1811|Doorashadu waxay ku xirantay cod la'aan. Xilku sidiisii ayuu ahaanayaa.
+1812|Musharrax gole midna cod ma helin. Goluhu sidiisii ayuu ahaanayaa.
+1813|Loo doortay golaha: {names}.
+1814|{name} wuxuu u tartamayaa guddoomiyenimada.
+1815|{name} wuxuu u tartamayaa golaha.
+1816|{name} wuxuu aqbalay soo jeedin wuxuuna u tartamayaa guddoomiyenimada.
+1817|Canshuurta soo dejinta waxaa loo dhigay {duty}% alaabta laga soo iibsado dalal kale. Dalabaadka cusub oo keliya.
+1818|Canshuuraha waxaa loo dhigay {services}% adeegyada iyo {goods}% alaabta. Dalabaadka cusub oo keliya.
+1819|Hawl-wadeenka ayaa canshuuraha u dhigay {services}% adeegyada iyo {goods}% alaabta. Dalabaadka cusub oo keliya.
+1820|{name} waxaa loo doortay duqa {city}.
+1821|{name} wuxuu u tartamayaa duqnimada {city}.
+1822|Kiiska {case} waa la xiray: lacagta waxaa loo celiyay iibsadaha.
+1823|Kiiska {case} waa la xiray: iibiyaha waa la siiyay lacagta.
+1824|Kiiska {case} waa la xiray: lacagta waxaa loo qaybiyay iibsadaha iyo iibiyaha.
+1825|{name} waxaa loo doortay guddoomiye (dowlad tusaale ah).
+1826|{name} wuxuu ka tagay golaha.
+1827|Soo jeedin cusub wareegga miisaaniyadda {round}: "{title}", {amount} USDC oo loogu talagalay {name}.
+1828|Wareegga miisaaniyadda {round}: qaybinta {amount} USDC waxaa si toos ah loo go'aamiyay iyadoo la eegayo taageerada. Muwaadiniintu waxay codeynayaan {days} maalmood.
+1829|Wareegga miisaaniyadda {round}: qaybinta {amount} USDC waxaa go'aamiyay guddoomiyaha iyo golaha. Muwaadiniintu waxay codeynayaan {days} maalmood.
+1830|Wareegga miisaaniyadda {round} wuxuu ku xirmay go'aan la'aan: soo jeedin taageero heshay ma jirto. Wareeg cusub ayaa furan.
+1831|Wareegga miisaaniyadda {round}: {count} soo jeedin ayaa horay u socda. Guddoomiyaha iyo goluhu waxay go'aamiyaan qadarrada gudaha {amount} USDC.
+1832|Wareegga miisaaniyadda {round} wuu dhacay: waxaa codeeyay wax ka yar {min} muwaadin. Lacagtu khasnadda ayay ku jirtaa.
+1833|Wareegga miisaaniyadda {round} waa la diiday: {pct}% haa. Lacagtu khasnadda ayay ku jirtaa.
+1834|Wareegga miisaaniyadda {round} wuxuu ku ansaxay {pct}% haa: {amount} USDC ayaa laga bixiyay khasnadda.
+1835|Dhaqaalaha oo dhan
+1836|Qiimaha waqti ka dib
+1837|Tusaha qiimaha: qiimaha celceliska ah ee suuq kasta marka la barbardhigo toddobaadkiisii ugu horreeyay ee ganacsiga (= 100), 12-kii toddobaad ee ugu dambeeyay.
+1838|Weli ganacsi ku filan ma jiro si loo muujiyo qiimaha waqti ka dib.
+1839|Boggan ma jiro
+1840|Cinwaanka waxaa laga yaabaa in si khaldan loo qoray, ama milkiiluhu wuu ka saaray boggan.
+1841|Wax baa dhinaceena ka khaldamay
+1842|Waxba ma lumin lacagna ma dhaqaaqin. Dib u noqo oo mar kale isku day; haddii aad sawir dirayso, isku day mid ka yar.
+1843|Faylku aad buu u weyn yahay
+1844|Sawiradu waxay noqon karaan ilaa 20 MB. Dooro mid ka yar oo mar kale isku day.
+1845|Foomku wuu dhacay
+1846|Dib u noqo, bogga dib u soo rar oo mar kale dir. Waxba isma beddelin.
+1847|Tan lama samayn karo
+1848|Dib u noqo oo mar kale isku day.
+1849|Dib u noqo
+1850|Haddii ay sii socoto, u qor {email} oo sheeg waxaad samaynaysay. Koodh {code}.
+1851|Dib-u-eegaha waa la beddelay
+1852|Faa'iidada waxaa loo xisaabiyaa dal-dal: waxa dalkaaga lagu kasbado waxaa loo qaybiyaa muwaadiniintiisa oo keliya, adigana waxaa laguu tiriyaa oo keliya muwaadiniinta aad ku martiqaaday dalkaaga.
+1853|wuxuu kuu soo jeediyay golaha.
+1854|Lambarka muwaadinka ama magaca oo buuxa
+1855|Ma jiro muwaadin dalkan ah oo leh magacaas ama lambarkaas.
+1985|Codsiyo aad u badan
+1986|Sug hal daqiiqo oo mar kale isku day.
+1856|Warqadda cad
+1857|Su'aalo iyo jawaabo
+1858|Sida loo isticmaalo Econarca
+1859|Guddoonka madasha ee suuq kasta
+1860|Cusboonaysiintii ugu dambaysay
+1861|Su'aalaha dadku ka weydiiyaan Econarca: amniga, khidmadaha, gunnada bishii, doorashooyinka, khilaafaadka, sir-celinta iyo USDC dhab ah.
+1862|Tallaabo tallaabo: noqo muwaadin, iibi, si ammaan ah u iibso, fur bog ganacsi, xalli dhibaato, codee, isticmaal khasnadda, casuun dadka oo ilaali akoonkaaga.
+1863|Waa maxay Econarca, dhibaatooyinkee ayay xalisaa, sida dhaqaalaheeda, qaybinta faa'iidada iyo maamulkeedu u shaqeeyaan, amnigeeda iyo qorshaha USDC dhabta ah.
+1864|Waa maxay Econarca
+1865|Econarca waa suuq iyo qaran muwaadiniin ah oo ku jira dal kasta oo adduunka ah.
+1866|Dadku waxay bixiyaan adeegyo, shaqo cinwaan lagu qabto, alaab dukaan, alaab la isticmaalay, cunto deegaan, guryo iyo gaadiid, iibsadayaashuna waxay ku bixiyaan xisaab dammaanad oo dhexdhexaad ah.
+1867|Dal kasta oo Econarca ku jira waxaa maamula muwaadiniintiisa: bil kasta waxay doortaan guddoomiye iyo gole, waxay u codeeyaan sida khasnadda loo isticmaalo, khilaafaadkana waxay ku xalliyaan khubaro aqoon leh.
+1868|Waxaa dhisay oo maamula Qubitpage. Inta tijaabadu socoto, haraa kasta waa USDC tijaabo ah: hadda waxba lacag dhab ah kama baxaan, lacag dhab ahna ma keenaan.
+1869|Dhibaatooyinka dadku maanta la kulmaan
+1870|Way adag tahay in la helo shaqo daacad ah iyo macaamiil daacad ah. Farsamayaqaannada deegaanka, beeralayda iyo dukaamada yaryar waxay ku tiirsan yihiin madal waaweyn oo qaada khidmad sare, qariya xeerarkooda, akoonkana xiri kara iyagoo aan sharxin.
+1871|Iibsadayaasha iyo iibiyeyaasha aan is aqoon ma laha hab ammaan ah oo lacag lagu bixiyo: dhinac ayaa had iyo jeer khatar qaada isagoo marka hore diraya lacagta ama alaabta.
+1872|Lacag bixinta u dhaxaysa dalalka waa gaabis oo qaali, dad badanna ma haystaan xisaab bangi ama kaar dibadda ka shaqeeya.
+1873|Faallooyin been ah, akoonno been ah iyo khilaafaad aan caddayn ayaa ka dhiga ganacsiga onlaynka mid aan ammaan ahayn.
+1874|Muwaadiniintu marar dhif ah ayay arkaan sida lacagta dadweynaha loo ururiyo loona isticmaalo, saameyn yarna way ku leeyihiin.
+1875|Waxa Econarca xalliso
+1876|Dammaanad dalab kasta: lacagta iibsadaha waxay ku sugtaa xisaab dhexdhexaad ah, waxayna gaartaa iibiyaha oo keliya marka iibsaduhu xaqiijiyo, marka muddada sii deynta dhammaato ama go'aanka khilaafka kadib.
+1877|Khidmado hooseeya oo furan: guddoon yar ayaa laga qaadaa iibka dhammaaday oo keliya, heerka suuq kastana waa la muujiyaa ka hor intaadan iibsan ama iibin.
+1878|Hal lacag oo dhammaan loogu talagalay: qiimaha iyo lacag bixintu waa USDC, oo ah doollar dijitaal ah, sidaa darteed dhisme Romania jooga iyo macmiil Brazil jooga waxay ku ganacsan karaan iyagoo aan lacag sarrifin.
+1879|Khilaaf caddaalad ah: marka hore labada dhinac ayaa wada hadla; kadib khubaro leh taariikh dheer oo nadiif ah ayaa go'aamiya; kiisaska qiimaha sare leh iyo racfaannadu waxay u gudbaan shaqaalaha. Weligaa bakhtiyaanasiib ma aha.
+1880|Lacag dadweyne oo daah-furan: canshuur iib yar oo dal kasta waxay gashaa khasnaddiisa, muwaadiniintuna waxay go'aamiyaan sida loo isticmaalo wareegyo miisaaniyadeed oo furan oo qof kastaa ka raaci karo buugga.
+1881|Qayb faa'iido ah kuwa dhisa: 49% faa'iidada madasha waxaa bil kasta lala qaybsadaa muwaadiniinta keena ganacsi dhab ah, dal-dal.
+1882|Sida dhaqaaluhu u shaqeeyo
+1883|Lacag bixin kasta waxaa labo jeer lagu qoraa buug diiwaan labo-geesood ah, sidaa darteed wadarta dhammaan xisaabaadku had iyo jeer way isu dheellitirmaan. Qof kastaa wuxuu tan ku hubin karaa bogga Daah-furnaanta.
+1884|Marka dalab dhammaado, iibiyuhu wuxuu helaa qiimaha laga jaray guddoonka madasha iyo canshuurta dalka.
+1885|Guddoonka madashu wuxuu bixiyaa kharashka adeegayaasha, horumarinta iyo taageerada. Waxa ka haray kharashaadka kadib waa faa'iido.
+1886|Xisaabaadka waxaa loo hayaa dal-dal. 49% faa'iidada dal kasta waxaa loo qaybiyaa oo keliya muwaadiniinta dalkaas; hawlwadeenku wuxuu hayaa 51%.
+1887|Qaybtaadu waxay ku xiran tahay guddoonnada muwaadiniinta aad dalkaaga keentay (24-kooda bilood ee ugu horreeya) iyo 70% guddoonnada iibkaaga, oo lagu dhuftay daacadnimo ka korta 1.0 ilaa 2.0 muddo 24 bilood ah.
+1888|Marka ay ka qaybgalayaal badan jiraan qofna kama helo wax ka badan 5% sanduuqa dalka; waxa muwaadinka xadka gaaray aanu qaadan karin waxay u tagaan kuwa kale. Diiwaangelinta keligeed waxba ma bixiso.
+1889|Sida dalku isu maamulo
+1890|Bil kasta muwaadiniintu waxay doortaan guddoomiye iyo gole afar qof ah. Qof kastaa wuu tartami karaa, qof kastana wuxuu magacaabi karaa muwaadin kale, kaas oo liiska ka muuqda oo keliya marka uu aqbalo.
+1891|Codadka waxaa lagu tiriyaa hal qof hal cod: akoonnada isku shabakad ka diiwaangashan waxaa la wada tiriyaa hal mar.
+1892|Guddoomiyuhu wuxuu dejiyaa canshuuraha dalka xad go'an gudihiis: adeegyada 1 ilaa 5%, alaabta 0.5 ilaa 2%, cashuurta soo dejinta 0 ilaa 5%. Isbeddelladu waxay khuseeyaan oo keliya dalabaadka cusub, waxaana lagu daabacaa warsidaha.
+1893|Khasnadda waxaa lagu isticmaalaa wareegyo miisaaniyadeed: muwaadiniintu waxay soo jeediyaan yoolal, shanta ugu taageerada badan ayaa horay u socda, guddoomiyaha iyo goluhu waxay dejiyaan qaddarrada, dhammaan muwaadiniintuna waxay u codeeyaan qaybinta oo dhan.
+1894|Codadka khasnadda waxaa lagu miisaamaa sumcadda, 1.0 ilaa 3.0, sidaa darteed akoonnada been abuurka ahi qiimo ma leh, qofna uma codeyn karo danta naftiisa.
+1895|Amniga iyo tignoolajiyada
+1896|Econarca waxay ku shaqaysaa adeegayaal u gaar ah oo leh Python (FastAPI) iyo kaydka xogta PostgreSQL oo ka dambeeya adeegaha shabakadda Caddy.
+1897|Dhammaan isku xirnaanshaha waxay isticmaalaan TLS 1.3 oo leh is-weydaarsi fure isku-dhafan oo ka dambeeya kuwaanta (X25519 iyo ML-KEM-768), sidaa darteed taraafikada la duubay way ilaalsan tahay xitaa kombiyuutarrada kuwaanta ee mustaqbalka.
+1898|Adeegayaasha waxaa lagu geli karaa oo keliya furayaasha Ed25519 iyadoo la marayo SSH, kaas oo marka hore bixiya is-weydaarsi fure ka dambeeya kuwaanta; erey-sir lagama geli karo.
+1899|Ereyada sirta waxaa lagu kaydiyaa scrypt kharash sare leh, weligoodna qaab la akhrin karo kuma jiraan. Gelitaanka waa la xiraa isku dayo khaldan oo soo noqnoqda kadib, waxaana la shidi karaa tallaabo labaad oo leh barnaamij xaqiijiye; maamulayaashu way isticmaalaan.
+1900|Foom kasta waa laga ilaaliyaa been abuurka, sawirrada la soo geliyay dib ayaa loo koodeeyaa, cinwaannada amni ee adag ma oggolaadaan in goobta la geliyo qaab ama la raro qoraallo shisheeye.
+1901|Heerarka khidmadaha furan, hubinta buugga iyo tirakoobka waa u furan yihiin qof kasta.
+1902|USDC dhab ah: qorshaha
+1903|USDC dhab ah waa la shidi doonaa marka Econarca ay hesho muwaadiniin ku filan oo ay macno ku yeelato. Ilaa markaas wax walba waa lacag tijaabo ah.
+1904|Markaas muwaadin kastaa wuxuu Econarca ku yeelan doonaa boorso shakhsi ah. Waxaad ku shubaysaa adigoo USDC ka diraya boorsadaada ama sarrifka mid ka mid ah shabakadaha la taageero.
+1905|Waxaad Econarca ku isticmaalaysaa sida maanta: qiimuhu wuxuu galaa dammaanadda wuxuuna gaaraa iibiyaha marka dalabku dhammaado.
+1906|Waqti kasta waxaad u bixin kartaa cinwaannada USDC ee boorsadaada lagu kaydiyay. Halkaas waad ku haysan kartaa, u diri kartaa qof kasta, ama ku beddeli kartaa lacag deegaan sarrif ama kaar aqbala USDC meesha loo oggol yahay.
+1907|Qaddarrada dammaanadda waaweyn waxaa lagu hayn doonaa xisaabaad labo-ka-mid-ah-saddex ah oo blockchain-ka ku jira, hubinta aqoonsiguna waxay raaci doontaa sharciga dal kasta, Econarca-na weligeed ma weydiin doonto furayaashaada gaarka ah ama ereyadaada soo celinta.
+1908|Econarca ma ammaan baa?
+1909|Lacag bixintu waxay ku sugtaa dammaanadda ilaa dalabku dhammaado, haraa kasta waxaa lagu hubiyaa buug diiwaan labo-geesood ah, isku xirnaanshuhu wuxuu isticmaalaa sir-celin ka dambeysa kuwaanta, khilaafaadkana waxaa xalliya khubaro aqoon leh ama shaqaale. Inta tijaabadu socoto waxaa la isticmaalaa oo keliya USDC tijaabo ah, sidaa darteed lacag dhab ahi khatar kuma jirto.
+1910|Econarca ma bilaash baa?
+1911|Ku biirista, dhejinta iyo baadhistu waa bilaash. Guddoon yar ayaa laga qaadaa iibka dhammaaday oo keliya; heerka suuq kastaa waa furan yahay.
+1912|Waa maxay USDC?
+1913|USDC waa doollar dijitaal ah: hal USDC waa inuu u dhigmaa hal doollar Maraykan. Econarca waxay u isticmaashaa si dadka dalal kala duwan joogaa ugu ganacsadaan hal lacag. Tijaabada dhexdeeda dhammaan USDC waa lacag tijaabo ah.
+1914|Sideen ugu kasbadaa Econarca?
+1915|Iibi adeegyo, shaqo, alaab ama waxyaabo aanad mar dambe u baahnayn; u shaqee shirkad Econarca ku jirta; ku guulayso deeqaha khasnadda; hel gunnada ka qaybgalka bishii marka aad dalkaaga keento ganacsi dhab ah.
+1916|Sidee bay gunnada bishii u shaqaysaa?
+1917|Bil kasta 49% faa'iidada madasha ee dalkaaga waxaa loo qaybiyaa muwaadiniintiisa iyadoo loo eegayo ka qaybgalka: guddoonnada iibkaagu waxay ku tirsan yihiin 70%, guddoonnada muwaadiniinta aad dalkaaga keentayna si buuxda ayaa loo tiriyaa 24-kooda bilood ee ugu horreeya. Daacadnimadu waxay qaybtaada kor u qaadaa ilaa labanlaab labo sano gudahood.
+1918|Maxaa faa'iidada dal-dal loogu qaybiyaa?
+1919|Si waxa dal laga kasbaday ay ugu haraan dadkii abuuray. Dal xubno badan leh ma qaadan karo qaybta dal ka yar.
+1920|Khidmadee ayaan bixin doonaa?
+1921|Iibsaduhu wuxuu bixiyaa qiimaha la muujiyay. Iibiyuhu wuxuu helaa isagoo laga jaray guddoonka madasha ee suuqa iyo canshuurta dalka. Labada qaddarba waxaa lagu muujiyaa xayeysiis kasta ka hor iibsashada.
+1922|Sidee lacagtayda loo ilaaliyaa marka aan iibsado?
+1923|Lacag bixintaadu waxay ku sugtaa dammaanadda. Iibiyuhu wuxuu helaa marka aad xaqiijiso gaarsiinta, marka muddada sii deyntu dhammaato iyadoo aan cabasho la keenin, ama go'aanka khilaafka kadib.
+1924|Maxaa dhaca haddii wax ku qaldamaan dalab?
+1925|Ka fur kiis dalabkaaga. Iibiyuhu wuxuu haystaa saddex maalmood oo uu ku jawaabo; haddii aadan ku raacin, saddex khabiir oo aqoon leh ayaa go'aamiya; xaqiiqooyin cusub waxaad ugu racfaan qaadan kartaa shaqaalaha.
+1926|Yaa maamula dalkayga Econarca?
+1927|Muwaadiniintiisa. Bil kasta waxay doortaan guddoomiye iyo gole afar qof ah, kuwaas oo canshuuraha ku dejiya xad go'an, kadibna go'aamiya qaddarrada khasnadda ee dhammaan muwaadiniintu u codeeyaan.
+1928|Ma magacaabi karaa qof kale oo guddoomiye ama gole ah?
+1929|Haa. Shirka ku magacaab muwaadin kale lambarka baasaboorkiisa ama magaciisa oo buuxa. Wuxuu liiska ka muuqdaa oo keliya marka uu aqbalo.
+1930|Akoonno been abuur ahi ma ku guulaysan karaan doorasho ama cod?
+1931|Maya. Codadka waxaa lagu tiriyaa hal qof hal cod, akoonnada isku shabakadda ah waxaa la wada tiriyaa hal mar, codaynta khasnadduna waxay u baahan tahay akoon ugu yaraan 14 maalmood jira oo leh sumcad dhab ah.
+1932|Sideen si ammaan badan ugu galaa?
+1933|Akoonkaaga ka shid tallaabada labaad: erey-sirta kadib waxaad gelisaa kood ka yimid barnaamijka xaqiijiyaha.
+1934|Econarca ma isticmaashaa sir-celin ka dambeysa kuwaanta?
+1935|Haa. Goobtu waxay ku heshiisaa is-weydaarsi fure isku-dhafan oo X25519 iyo ML-KEM-768 ah, SSH-ka adeegayaashuna wuxuu marka hore bixiyaa is-weydaarsi fure ka dambeeya kuwaanta.
+1936|Tignoolajiyadee ayaa Econarca shaqaysiisa?
+1937|Python iyo FastAPI, kaydka xogta PostgreSQL oo leh buug diiwaan labo-geesood ah, iyo adeegaha shabakadda Caddy oo ku jira adeegayaasha Ubuntu Linux.
+1938|Ma ku isticmaali karaa Econarca luqaddayda?
+1939|Haa. Econarca waxay ku jirtaa 77 luqadood, waxayna ku furantaa luqadda dalkaaga; waad ka beddeli kartaa bog kasta hoostiisa.
+1940|Ma la ganacsan karaa dadka dalal kale jooga?
+1941|Haa. Adeegyada meel kasta waa laga iibsan karaa. Alaabta dal kale ka timaada waxaa laga yaabaa inay saaran tahay cashuur soo dejin oo uu dejiyay dalka iibsadaha, taas oo la muujiyo ka hor lacag bixinta.
+1942|Sidee buu USDC dhab ahi u shaqayn doonaa?
+1943|USDC dhab ah waa la shidi doonaa marka Econarca ay hesho muwaadiniin ku filan oo ay macno ku yeelato. Markaas waxaad boorsadaada Econarca ku shubaysaa boorsadaada USDC ama sarrif, waxaad ku bixinaysaa dammaanad sida maanta, waxaadna u bixinaysaa cinwaannada la kaydiyay waqtiga aad rabto.
+1944|Sideen USDC dhab ah ugu isticmaalaa Econarca dibaddeeda?
+1945|U bixi boorsadaada, kadib u dir qof kasta, hayso, ama ku beddel lacag deegaan sarrif ama kaar aqbala USDC meesha sharcigu oggol yahay.
+1946|Econarca weligeed ma i weydiin doontaa furayaashayda gaarka ah?
+1947|Weligeed. Econarca weligeed ma weydiiso furayaashaada gaarka ah ama ereyadaada soo celinta.
+1948|Yaa ka dambeeya Econarca?
+1949|Econarca waxaa dhisay oo maamula Qubitpage. La xiriir: support@econarca.com.
+70|Noqo muwaadin
+1950|Riix Noqo muwaadin.
+1951|Geli magacaaga, iimaylkaaga iyo erey-sir, dooro dalkaaga iyo magaaladaada, magaalo yar ama tuuladaada.
+1952|Ka hel USDC tijaabo bilaash ah Boorsada.
+1953|Iibi adeeg ama badeeco
+1954|Fur Iibi.
+1955|Dooro suuq, qor cinwaan iyo sharraxaad cad, ku dar sawirro oo deji qiime.
+1956|Dhaji. Xayeysiiskaagu wuxuu ka muuqdaa suuqa dalkaaga iyo boggaaga ganacsiga.
+1957|Si ammaan ah u iibso
+1958|Ka hel waxaad u baahan tahay Suuqa ama Tusaha ganacsiyada.
+1959|Akhri khidmadaha lagu muujiyay xayeysiiska oo riix Iibso.
+1960|Lacagtaadu waxay ku sugtaa dammaanadda. Xaqiiji marka aad hesho waxaad bixisay.
+1961|Fur bog ganacsi
+1962|Fur Boggayga ganacsiga oo ku dar xirfaddaada, magaaladaada, adeegyadaada iyo sawirro.
+1963|Ku dar lambarka diiwaangelinta shirkadda si loo hubiyo oo loo muujiyo shirkad la xaqiijiyay.
+1964|Casuun kooxdaada si aad uga dhigto shirkad.
+1965|Xalli dhibaato
+1966|Fur dalabka oo dooro Fur kiis.
+1967|Qor waxa lagu heshiiyay iyo waxa qaldamay, kuna dar sawirro.
+1968|Sug jawaabta iibiyaha; haddii aadan ku raacin, codso go'aan.
+1969|Codee oo tartan
+1970|Fur Shirka dalkaaga.
+1971|U codee hal guddoomiye iyo hal xubin gole; codkaaga waad beddeli kartaa ilaa doorashadu xirmayso.
+1972|Adigu tartan ama magacaab muwaadin kale lambarka baasaboorkiisa ama magaciisa.
+1973|Ka qaybgal khasnadda
+1974|Fur Khasnadda.
+1975|Soo jeedi yool: deeq ganacsi, hawlo dadweyne, tababar ama abaalmarino, leh qaataha iyo qaddarka.
+1976|Taageer soo jeedinnada aad jeceshahay oo u codee qaybinta kama dambaysta ah.
+1977|Casuun dadka oo kasbo gunno
+1978|Fur Casuun oo koobiyee xiriirkaaga.
+1979|La wadaag dadka dalkaaga ku iibiya waxyaabo dhab ah.
+1980|Bil kasta waxaad heshaa qaybtaada sanduuqa 49% ee dalkaaga, oo lagu muujiyo Boorsadaada.
+1981|Ilaali akoonkaaga
+1982|Fur dejinta akoonka.
+1983|Shid tallaabada labaad oo ku iskaan koodka barnaamijka xaqiijiyaha.
+1984|Laga bilaabo markaas gelitaanku wuxuu u baahan yahay kood lix god ah erey-sirta kadib.
+1987|Qaab-dhismeedku wuxuu foomka xayeysiiska ku daraa meelo adiga kuu gaar ah, tusaale ahaan tilmaamaha taleefannada ama xogta gaadiidka. CSV-giisu wuxuu meel kasta u leeyahay tiir, si aad alaab badan ugu buuxiso jadwal oo aad u soo geliso.
+1988|Akoon
+1989|Ku dar USDC dhab ah
+1990|Wadarta lagu daray
+1991|AliExpress iyo Alibaba: dhoofinta liiska alaabta ee xarunta iibiyaha.
+1992|Dhammaan dhaqdhaqaaqa USDC dhabta ah ee Econarca
+1993|Alaabta cusub sidoo kale ku tus quudinta weyn (xadka maalinlaha gudihiis)
+1994|Amazon: Kayd, Warbixinnada kaydka, warbixinta Dhammaan xayeysiisyada ama fayl kayd.
+1995|Qaddar
+1996|Xaalad kasta
+1997|Jadwal kasta oo leh tiir cinwaan iyo tiir qiimo.
+1998|Codso
+1999|Dib
+2000|Blockchain
+2001|Dukaamada CarphaCom: Alaab, U dhoofi CSV, kadibna halkan ku soo geli.
+2002|Ku beddel boqolley, tusaale 10 ama -15
+2003|Beddel qaybta weyn
+2004|Qiimaha ku beddel %
+2005|Hubi tiirarka
+2006|Dooro
+2007|Dooro inta aad rabto inaad ku darto. Isla boggaas foom kasta ayaad mid mid u buuxisaa: sawirro, cinwaan, sharraxaad, qiimo iyo meesha lagu muujinayo. Kaydi, kan xiga wuxuu ku furmayaa isla suuqa, qaybta iyo goobta.
+2008|Goor dambe ayaan dooran doonaa
+2009|Dooro waxa la sameynayo
+2010|Kood
+2011|Midab / cabbir
+2012|Midabyo (lagu kala soocay koma)
+2013|Xaalad
+2014|Samee dhowr
+2015|Samee dhowr xayeysiis
+2016|Ma la tirtiraa qaab-dhismeedkan?
+2017|Ma si joogto ah loo tirtiraa {n} xayeysiis?
+2018|Faahfaahin
+2019|Soo deji CSV-giisa
+2020|Soo deji CSV tusaalaha
+2021|Soo gelinnadii hore
+2022|Cinwaanka Econarca
+2023|Econarca waxay tiirarkaaga la jaanqaadisay meelaheeda. Beddel kuwa khaldan; cinwaanka iyo qiimaha oo keliya ayaa waajib ah.
+2024|Mid mid u tafatir
+2025|Tafatir qaab-dhismeedka
+2026|Wareejin kasta oo USDC dhab ah oo u dhaxaysa Econarca iyo blockchain-ka, oo leh xiriir lagu hubiyo baadhaha guud.
+2027|Tusaale qaab-dhismeedka
+2028|U dhoofi CSV
+2029|Meelaha, mid sadar kasta
+2030|Fayl
+2031|Fayl (CSV, TSV, Excel .xlsx, JSON ama XML, ilaa 5000 alaab)
+2032|Dhammee
+2033|Ka
+2034|Quudinta alaabta Google Merchant (XML) sidoo kale way shaqeysaa.
+2035|Horay miyay jadwal ugu jireen?
+2036|Qiimaha ugu sarreeya
+2037|Immisa xayeysiis
+2038|Waxaan u isticmaalaa caadi ahaan
+2039|Ka soo geli fayl
+2040|Soo geli xayeysiisyo
+2041|Ka soo geli xayeysiisyo fayl
+2042|Soo geli {n} alaab
+2043|Haddii aad mar kale soo geliso isla faylka, waxaa la cusboonaysiinayaa qiimaha, kaydka iyo qoraalka alaabta isku koodka ah halkii nuqullo la samayn lahaa.
+2044|Qaab-dhismeedyada xayeysiiska
+2045|Soo rar wax badan
+2046|Qaybta weyn ee alaabtan (raadinta iyo quudinta weyn)
+2047|Quudinta weyn maanta: {n} ka mid ah {max} ayaa la isticmaalay. Xayeysiisyada xadka dhaafa waxay ku jiraan dukaankaaga iyo raadinta.
+2048|Cinwaannadayda USDC
+2049|Wareejimahayga blockchain
+2050|Qaybaha dukaankayga
+2051|Magac
+2052|Cusub
+2053|Qayb cusub
+2054|Qiime cusub oo USDC ah
+2055|Qaab-dhismeed cusub
+2056|Weli wareejin ma jirto.
+2057|Waxba ma helin. Isku day ereyo kale ama qayb kale.
+2058|Kuwa ugu da'da weyn
+2059|USDC oo keliya shabakaddan. Lacagaha ama shabakadaha kale way lumaan. Wareejimaha blockchain lama celin karo.
+2060|Dukaankayga oo keliya
+2061|Kuwayga oo keliya
+2062|Furan
+2063|Bogag
+2064|La dhigay
+2065|Taleefanno
+2066|Sawirro
+2067|Sawirrada faylka gadaal ayaa lagu soo dejiyaa; daqiiqado gudahood ayay xayeysiisyada ka muuqan doonaan.
+2068|PrestaShop iyo OpenCart: dhoofinta liiska alaabta ee CSV.
+2069|Horudhac
+2070|Hore
+2071|Qiimayaasha faylka waa {c}. 1 {c} waa immisa USDC?
+2072|Faahfaahinta alaabta: kood, kayd, xaalad, midabyo, cabbirro
+2073|Alaabtu had iyo jeer waxay ka muuqataa dukaankaaga iyo raadinta. Qaybaha faylku waxay noqdaan qaybaha dukaankaaga.
+2074|Geli qaybta dukaanka
+2075|Tafatir degdeg ah
+2076|Akhri faylka
+2077|USDC dhab ah
+2078|USDC dhab ah weli lama shidin. Hadda wax walba oo Econarca ah waa USDC tijaabo; boggan wuu buuxsami doonaa marka USDC dhab ahi bilaabmo.
+2079|Xeerarka xarunta xallinta
+2080|Saf
+2081|Safaf
+2082|Safafka la booday
+2083|Safafka la boodi doono
+2084|Kaydi oo dhammee
+2085|Kaydi oo xiga
+2086|Marka hore hoos ku kaydi mid ka mid ah cinwaannadaada USDC.
+2087|Kaydi qaab-dhismeedka
+2088|Ku raadi magac ama kood
+2089|Eeg xayeysiisyadayda
+2090|Dooro
+2091|Dooro dhammaan boggan
+2092|Ku iibi USDC dhab ah
+2093|U dir USDC shabakadda {net} cinwaankan, mid ka mid ah cinwaannada hoos ku kaydsan. Waxaa lagu darayaa haraagaaga kadib dhowr xaqiijin.
+2094|Deji qiimaha
+2095|Deji kaydka
+2096|Qaybta dukaanka
+2097|Magaca qaybta dukaanka (madhan = midna)
+2098|Shopify: Products, Export.
+2099|Ku tus quudinta weyn
+2100|Cabbirro (lagu kala soocay koma)
+2101|La booday
+2102|Waa dhammaaday
+2103|Bilow
+2104|Kayd
+2105|Kayd (madhan = lama tiriyo)
+2106|Halkan ku joogso
+2107|Taageero
+2108|Qaab-dhismeed (ikhtiyaari)
+2109|Qaab-dhismeedyo iyo qaybo
+2110|Qaab-dhismeedyo iyo qaybaha dukaanka
+2111|USDC tijaabo
+2112|Haraaga cinwaanka Econarca ee baadhaha waa inuu had iyo jeer daboolaa USDC dhabta ah ee muwaadiniinta oo dhan; hubinta buugga ee bogga Daah-furnaanta waxay muujisaa gudaha xisaabaadka.
+2113|Shaambada dib ayaa loo sawiraa mar kasta oo muwaadin ku biiro.
+2114|Soo gelintan waa la joojiyay.
+2115|Marka hore calaamadee ugu yaraan hal xayeysiis.
+2116|Cinwaankayga
+2117|Wareejimo
+2118|Marka hore akoonkaaga ka shid tallaabada labaad (koodka xaqiijinta).
+2119|Baadhaha USDC
+2120|Cusboonaysii horudhaca
+2121|La cusboonaysiiyay
+2122|Soo geli faylka alaabta ee dukaankaaga kale ama jadwal aad adigu buuxisay. Econarca tiirarka keligeed ayay garataa; adiga ayaa hubiya oo arka horudhac ka hor inta aan wax la daabicin.
+2123|Isticmaal dhammaan {n} natiijo
+2124|Isticmaal mid ka mid ah qaab-dhismeedyadayda
+2125|Maxay
+2126|Goorma
+2127|Goorma (UTC)
+2128|Meesha faylku ka iman karo
+2129|Midab ama cabbir haddii uu jiro, iibsaduhu mid ayuu doortaa ka hor inta uusan bixin. Kayd haddii uu jiro, xayeysiisku eber ayuu ku muujiyaa Waa dhammaaday.
+2130|Wadarta la saaray
+2131|WooCommerce: Alaab, Dhoofi (CSV).
+2132|Sadar kasta ku qor magaca hal meel. Liis ahaan ku dar laba dhibcood iyo doorashooyin koma lagu kala sooco, tirooyinka (tiro), haddii waajib yahayna dhammaadka *. Tusaale: Midab: Madow, Cad *
+2133|Koodkaaga (SKU)
+2134|Dalkaaga waxaa laga qiyaasaa cinwaankaaga internetka si goobtu ugu furanto luqaddaada; labadaba waad beddeli kartaa goor kasta.
+2135|Qaybahaaga gaarka ah, oo ka muuqda bogga dukaankaaga. Qaybaha waaweyn ee Econarca isma beddelaan raadinta iyo quudinta weyn.
+2136|eBay: Seller Hub, Warbixinno, Soo dejin, xayeysiisyo firfircoon (CSV) ama fayl File Exchange.
+2137|meelo
+2138|xayeysiisyo
+2139|waxaa sameeyay
+2140|kuma jiro faylka
+2141|weli lama dejin
+2142|bog {p} ee {n}
+2143|waxaa soo jeediyay
+2144|dhab ah
+2145|USDC dhab ah
+2146|wareeg
+2147|shaqaale
+2148|kayd
+2149|USDC tijaabo
+2150|haa
+2151|{a} xayeysiis cusub, {b} la cusboonaysiiyay, {c} la booday.
+2152|{a} alaab ayaa diyaar ah, {b} saf ayaa la boodi doonaa.
+2153|{n} xayeysiis
+2154|{n} saf
+2155|Suuqgeyn iyo baraha bulshada
+2156|Sharci iyo waraaqo
+2157|Muusig iyo cod
+2158|Maamul iyo taageerada macaamiisha
+2159|Guuritaan iyo gaadiid
+2160|Dayactirka qalabka iyo taleefannada
+2161|Timo iyo qurux
+2162|Daryeel iyo ilaalinta carruurta
+2163|Munaasabado iyo cunto bixin
+2164|Caawimaad kombiyuutar
+2165|Dayactirka baabuurta
+2166|Taleefanno iyo qalab dheeraad ah
+2167|Kombiyuutarro iyo tablet
+2168|Qalabka guriga
+2169|Beer iyo adigu samee
+2170|Qalab
+2171|Ilmo yaryar iyo carruur
+2172|Alaab carruureed iyo ciyaaro
+2173|Kabo iyo boorsooyin
+2174|Buugaag, filimo iyo muusig
+2175|Xafiis iyo dugsi
+2176|Qaybaha iyo qalabka baabuurta
+2177|Farshaxan iyo alaab la ururiyo
+2178|Warshado iyo ganacsi
+2179|Xaflado iyo hadiyado
+2180|Guri iyo beer
+2181|Cabitaanno
+2182|Hilib iyo kalluun
+2183|Farsamada gacanta ee deegaanka
+2184|Cusub, kale (sanduuq furan)
+2185|Dib loo habeeyay
+2186|La isticmaalay
+2187|Qaybo ahaan ama jaban
+2188|Qaybtaada
+2189|Wax kasta oo lagu tiriyo qaybtaada sanduuqa ka-qaybgalayaasha, iyo wax kasta oo aan lagu tirin, taariikhahooda. Lacag-bixintu waxay gashaa haraagaaga Econarca.
+2190|Sida qaybtaada loo xisaabiyo
+2191|Iibkaaga gaarka ah: marka lacagta iibsadaha laguu sii daayo, Econarca waxay haysataa komishankeeda. 70% komishankaas waxaa loo tiriyaa dhibco adiga kuu ah.
+2192|Dadka aad martiqaadday: marka muwaadin aad martiqaadday oo ku nool dalkaaga uu wax iibiyo, komishanka oo dhan waxaa loo tiriyaa dhibco adiga kuu ah 24-ka bilood ee ugu horreeya ee muwaadinkaas.
+2193|Daacadnimo: dhibcahaaga waxaa lagu dhuftaa 1.0 bisha kowaad ee aad muwaadin noqoto, waxayna si siman u kordhaan ilaa 2.0 kadib 24 bilood.
+2194|Sanduuqa dalka: bil kasta, {p}% faa'iidada laga sameeyay dalkaaga waxaa loo qaybiyaa muwaadiniintiisa iyadoo loo eegayo dhibcahooda. Marka ka-qaybgalayaashu ay yihiin 20 ama ka badan, qofna ma helo wax ka badan 5% sanduuqa.
+2195|Goorma: iib waxaa lagu tiriyaa bisha lacagta loo sii daayay iibiyaha. Bishaas waxaa la bixiyaa {d} maalmood kadib markay dhammaato, kadib marka Econarca hubiso. Iibka lacagtiisa la celiyay ama la joojiyay weligiis lama tiriyo, iibka weli ku jira kaydka ama muranka waxaa la tiriyaa oo keliya marka lacagta la sii daayo.
+2196|Tusaale bilow ilaa dhammaad
+2197|Bisha Maarso waxaad iibisaa alaab 200 USDC ah. Komishanka dukaamadu waa {r}%, sidaas darteed Econarca waxay haysataa {f} USDC: waxaad heshaa {p} dhibcood (70%).
+2198|Ana, oo aad martiqaadday, waxay iibisaa 500 USDC bisha Maarso. Econarca waxay haysataa {f} USDC: waxaad heshaa {f} dhibcood (100%, waa bisheeda 3aad).
+2199|Waxaad muwaadin ahayd 12 bilood, sidaas darteed daacadnimadu waa 1.5: ({a} + {b}) x 1.5 = {c} dhibcood.
+2200|Dhammaan muwaadiniinta dalkaaga waxay wadajir u leeyihiin {t} dhibcood bisha Maarso, sanduuqa dalka ee Maarso waa 1,000 USDC. Qaybtaada: {c} / {t} = 1%, taas oo ah 10.00 USDC.
+2201|Maarso waxay dhammaataa 31 Maarso; kadib sugitaan {d} maalmood ah, bisha waxaa la bixin karaa laga bilaabo 30 Abriil. Marka Econarca hubiso, 10.00 USDC ayaa gala haraagaaga. Haddii iibsadaha Ana lacagtiisa loo celin lahaa, iibkeeda lama tirin lahaa, adiguna waad heli lahayd wax ka yar.
+2202|Econarca waxay hubisaa lacag-bixin kasta ka hor inta aysan samayn, waxayna joojin kartaa lacag-bixin, tusaale ahaan marka ay aragto iib been ah oo u dhexeeya akoonno isku xiran. Wax lagama bixiyo is-diiwaangelinta oo keliya.
+2203|Bil bil
+2204|Bil
+2205|Iibkaaga: komishan
+2206|Muwaadiniinta la martiqaaday: komishan
+2207|Daacadnimo
+2208|Dhibco
+2209|Lacag-bixin
+2210|waxba bishan
+2211|waa la hubinayaa
+2212|laga bilaabo
+2213|Weli dhibco ma lihid. Waxay ka bilaabmaan iibkaaga ugu horreeya ee la sii daayay ama iibka ugu horreeya ee muwaadin aad martiqaadday.
+2214|Iibka laguu tiriyo
+2215|Iib
+2216|Komishan
+2217|Xaalad
+2218|Lagu tiriyaa
+2219|adiga
+2220|tijaabo
+2221|muran ku jira
+2222|la bixiyaa laga bilaabo
+2223|lama tiriyo
+2224|marka lacagta la sii daayo
+2225|Weli waxba.
+2226|Ku biiray
+2227|Laguu tiriyaa ilaa
+2228|Iibka la dhammaystiray
+2229|Komishanka ka yimid
+2230|wuxuu ku nool yahay dal kale: lama tiriyo
+2231|Lacag-bixinnada la helay
+2232|La bixiyay
+2233|Khidmadaha shabakadda iyo komishannada Econarca
+2234|Waxaa jira laba kharash oo kala duwan, weligoodna lama isku daro.
+2235|Komishanka Econarca
+2236|Boqolley iib kasta oo Econarca ay haysato marka lacagta loo sii daayo iibiyaha. Heerarku waa kuwo bannaan bogga Daahfurnaanta. Qayb ka mid ah faa'iidada komishannada waxaa la wadaagaa muwaadiniinta wax ku biiriya.
+2237|Khidmadda shabakadda
+2238|USDC wuxuu ku jiraa blockchain. Wareejin kasta oo blockchain ah waxay ku kacdaa khidmad yar oo la siiyo shabakadda (ma aha Econarca). Shabakadda Econarca isticmaasho badanaa waa qayb yar oo sent ah; Econarca waxay tustaa khidmadda ka hor intaadan xaqiijin.
+2239|Waxa dhaca
+2240|Blockchain-ka?
+2241|Khidmadda shabakadda
+2242|Waxaad USDC ka soo gelisaa boorsadaada ama suuq sarrifka ah cinwaankaaga Econarca
+2243|Boorsadaada ama suuqaagu wuxuu bixiyaa wareejinta cinwaankaaga. U guurinteeda boorsada kaydka Econarca waxay ku kacdaa khidmad yar oo labaad, oo laga jaro qaddarka la helay.
+2244|Wax baad iibsataa: lacagtu waxay gashaa kaydka
+2245|maya
+2246|midna: USDC horeba wuxuu ku jiraa boorsada kaydka Econarca; diiwaannada oo keliya ayaa isbedela
+2247|Lacagta waxaa loo sii daayaa iibiyaha
+2248|midna
+2249|Iibsadaha lacagtiisa waa loo celiyaa
+2250|Waxaad heshaa qaybtaada sanduuqa ka-qaybgalayaasha
+2251|midna: waxay gashaa haraagaaga Econarca
+2252|Waxaad USDC dibadda u dirtaa: boorsadaada, qof kale ama suuq sarrif
+2253|adigaa bixiya, waa la tusaa ka hor xaqiijinta waxaana lagu daraa qaddarka
+2254|Econarca waxay USDC-ga muwaadin kasta ku haysaa boorsadeeda kaydka, sidaas darteed iibsashada, iibinta, lacag-celinta iyo lacag-bixinta gudaha Econarca ma dhaqaajiyaan lacag blockchain-ka, khidmad shabakadna ma leh. Blockchain-ka waxaa la isticmaalaa oo keliya marka USDC soo galo ama baxo. Wareejin kasta oo noocaas ah waxaa lagu qoraa sahamiyaha dadweynaha.
+2255|Hel USDC
+2256|Cinwaankaaga gaarka ah ee USDC. U dir USDC boorsad ama suuq kasta, shabakadda {net} oo keliya.
+2257|Khidmadda shabakadda: shabakaddu waxay ka qaadaa diraha khidmadda wareejinta cinwaankan. Kadib Econarca waxay USDC u guurisaa boorsadeeda kaydka, taas oo hadda ku kacda qiyaastii {f} USDC; waxaa laga jaraa qaddarka la helay. Econarca waxba kama qaadato.
+2258|Hel cinwaankaaga USDC si aad lacag uga hesho boorsad ama suuq kasta.
+2259|Samee cinwaankayga USDC
+2260|Dir USDC
+2261|Cinwaanka: boorsadaada, boorsada qof kale ama suuq sarrif
+2262|Khidmadda shabakadda hadda: {f} USDC, waxaa lagu daraa qaddarka waxaana la siiyaa shabakadda, ma aha Econarca.
+2263|Wadarta laga jarayo haraagaaga
+2264|khidmadda shabakadda
+2265|Wax lagama bixiyo is-diiwaangelinta oo keliya.
+2266|Qaybtaada: sida loo xisaabiyo, tusaale leh
+2267|Khidmadaha shabakadda
+2268|Cinwaankaaga gaarka ah ee USDC waa diyaar.
+2269|Cinwaannada gaarka ah weli diyaar ma aha. Mar kale isku day goor dambe.
+2270|Kani waa cinwaan ku dhex jira Econarca. Si aad u bixiso muwaadin, isticmaal Econarca lafteeda: khidmad shabakad ma leh.
+2271|Cinwaanku waa inuu noqdaa 0x oo ay ku xigaan 40 xaraf iyo tiro.
+2272|Loo guuriyay boorsada kaydka
+2273|Khidmadda shabakadda ee guurinta waa la bixiyay
+2274|Haraagaagu waa inuu daboolaa qaddarka iyo khidmadda shabakadda.
+2275|Iimayllada iibka lama aqbalo.
+2276|Dalabyada aan la codsan ee adeegyada shabakadda, SEO, suuq-geynta iyo wixii la mid ah si toos ah ayaa liiska madow loogu daraa, waxaana loo soo sheegaa sida spam bixiyaha iimaylka ee diraha.
+2277|Econarca adeegyadan iyadaa dhisa oo maamusha. Haddii aad rabto inaad caddeyso xirfaddaada SEO ama suuq-geynta, noqo muwaadin oo keen dad dhab ah oo halkan ka ganacsada: waxaad ka helaysaa guddi macaamilooyinkooda, taasina waa habka kaliya ee adeegyada loogu bixiyo Econarca.
+2278|Econarca waa hal-abuur aad ka caawin karto dhisiddiisa nolol ka wanaagsan, ama si fudud ayaad u gudbi kartaa.
+2279|Kaliya muwaadiniinta leh akoon Econarca ayaa diri kara fariimo iyo warbixinno. Marka hore gal ama noqo muwaadin.
+2280|Hubinta spam: qor natiijada isku-darka
+2281|Fariintu waxay u egtahay mid toos ah lamana dirin.
+2282|Hubintu way dhacday. Xalli isku-darka cusub oo mar kale dir.
+2283|Foomka si aad u degdeg ah ayaa loo diray. Wax yar sug oo mar kale dir.
+2284|Natiijadu sax ma aha. Isku day isku-darka cusub.
+2285|Dad dhab ah oo keliya.
+2286|Akoon kastaa waxaa iska leh qof ama shirkad dhab ah oo leh aqoonsi dhab ah. Akoonnada loo sameeyo in nidaamyadeena lagu buuxiyo spam waa la tirtiraa, weligood waa la mamnuucaa, waxaana loo soo sheegaa mas'uuliyiinta.
+2287|Ilaa aad ku xaqiijiso aqoonsigaaga dukumenti aqoonsi ama waraaqaha shirkadda, waxaad ku dhejin kartaa bogagga guud sida quudinta hal mar oo keliya labadii maalmoodba.
+2288|Waxaan isku diiwaangelinayaa aqoonsigayga dhabta ah waxaanan aqbalayaa xeerarkan.
+2289|Xaqiiji inaad isku diiwaangelinayso aqoonsigaaga dhabta ah oo aad aqbashay xeerarka ka hortagga spam.
+2290|Iimaylada spam ee ku saabsan adeegyada shabakadda, SEO ama suuq-geynta waxaa lagu daraa liiska madow waxaana si toos ah loo soo sheegaa. Ma rabtaa inaad caddeyso xirfaddaada? Noqo muwaadin, keen dad dhab ah oo ganacsada, oo kasbo guddi.
+2291|Ogeysiisyo
+2292|Aqoonsiga silsiladda
+2293|Econarca waxay ku dirtaa shabakadda {net} oo keliya. Hubi in boorsada ama suuqa sarrifka aad u dirayso uu aqbalo USDC ee {net}; haddii kale lacagtu way lumi kartaa.
+2294|Cinwaanka qaataha wuxuu aqbalaa USDC ee {net}.
+2295|Xaqiiji in cinwaanka qaataha uu aqbalo USDC ee shabakaddan.
+2296|Cashuurta ciyaarta iyo kastamka dhabta ah waa laba shay oo kala duwan.
+2297|Cashuuraha soo dejinta iyo dhoofinta ee Econarca waa qayb ka mid ah ciyaarta: guddoomiyaha dal kasta, oo ay doorteen muwaadiniintu, ayaa go'aamiya heerka, lacagtuna waxay gashaa khasnadda dalkaas, taas oo loo qaybiyo muwaadiniinta danta qof walba.
+2298|Cashuuraha kastamka dhabta ah, VAT iyo xeerarka alaabta jirka ah ee loo diro dalal dhab ah dhexdooda waa kuwo gooni ah. Dalalka dhabta ah ayaa dejiya iyaga oo ka baxsan Econarca, iibsadaha iyo iibiyahana waa inay raacaan. Econarca ma uruuriso, cashuurta ciyaartuna ma beddesho.
+2299|Cashuurta soo dejinta waa cashuurta ciyaarta ee dalka iibsadaha. Cashuuraha kastamka iyo canshuuraha dhabta ah ee dirista alaabta jirka ah waa gooni waxayna raacaan xeerarka dalalka dhabta ah.
+2300|Wax badan
+2301|Tani waa cashuurta ciyaarta; waxay gashaa khasnadda dalkaaga. Kastamka dhabta ah ee alaabta jirka ah waxaa dejiya dalalka dhabta ah, ma aha halkan.
+2302|ciyaarta, khasnadda; kastamka dhabta ah waa gooni
+2303|Sicirka sarrifka
+2304|Inta uu 1 USDC u qiimaysan yahay lacagaha dhabta ah. USDC waa doollar dhijitaal ah: 1 USDC waxaa lagu beddeli karaa 1 doollar Mareykan ah. Sicirradu maalin kasta way isbeddelaan; bangigaaga ama suuqaaga sarrifku wuxuu bixin karaa sicir yar oo kala duwan.
+2305|Lacag
+2306|dalkaaga
+2307|Inta uu 1 USDC u qiimaysan yahay euro, doollar, yen iyo dhammaan lacagaha kale, maalin kasta la cusboonaysiiyo.
+2308|Xaqiiji aqoonsigaaga
+2309|Econarca waxay u taal dad dhab ah iyo shirkado dhab ah. Muwaadiniinta la xaqiijiyay si xor ah ayay u dhejiyaan; ilaa markaas waxaad ku dhejin kartaa bogagga guud sida quudinta iyo fagaaraha hal mar labadii maalmoodba.
+2310|Aqoonsigaaga waa la xaqiijiyay.
+2311|Dukumentiyadaadu waxay sugayaan dib-u-eegis.
+2312|Waxaad heli doontaa iimayl marka la hubiyo.
+2313|Dukumentiyadaadii ugu dambeeyay lama aqbalin.
+2314|Waxaan xaqiijinayaa
+2315|naftayda, dukumenti aqoonsi
+2316|shirkaddayda, waraaqaheeda diiwaangelinta
+2317|Magaca sharciga ah oo buuxa, ama magaca diiwaangashan ee shirkadda
+2318|Dukumenti
+2319|Kaarka aqoonsiga
+2320|Liisanka darawalnimada
+2321|Shahaadada diiwaangelinta shirkadda
+2322|Lambarka diiwaangelinta shirkadda (shirkadaha oo keliya)
+2323|Sawirrada dukumentiga: hore, gadaal iyo sawir adiga oo haysta (ilaa 3)
+2324|Kaliya kooxda dib-u-eegista ee Econarca ayaa arka sawirradan. Waa la tirtiraa 30 maalmood kadib go'aanka; natiijada oo keliya ayaa la hayaa.
+2325|U dir dib-u-eegis
+2326|Aqoonsi la xaqiijiyay
+2327|Mahadsanid. Dukumentiyadaadu waxay sugayaan dib-u-eegis; waxaad heli doontaa fariin marka la hubiyo.
+2328|Ilaa aqoonsigaaga la xaqiijiyo, halkan waxaad ku dhejin kartaa hal mar labadii maalmoodba. Xaqiiji aqoonsigaaga si aad wax badan u dhejiso.
+2329|Aqoonsigaaga hore ayaa loo xaqiijiyay.
+2330|Dukumentiyadaadu hore ayay u sugayaan dib-u-eegis.
+2331|Qor magacaaga sharciga ah oo buuxa, ama magaca diiwaangashan ee shirkadda.
+2332|Qor lambarka diiwaangelinta shirkadda.
+2333|Ku dar sawirka dukumentiga.
+2334|Lacag la bixidda akoonkaaga waa la joojiyay inta Econarca hubinayso. U qor taageerada haddii aad caawimaad u baahato.
+2335|La bixi karo: {a} USDC. Laga hayo iibyo dhowaan: {h} USDC, xor ah {d}.
+2336|Lacagta iibka waa la bixi karaa {n} maalmood kadib marka lacagta iibsadaha laguu sii daayo. Iibiyeyaasha cusub waxay sugaan 14 maalmood; kadib 90 maalmood iyo 10 iib oo dhammaystiran iyagoon khilaaf ku guul darraysan, sugitaanku waa 7 maalmood. Tani waxay ka ilaalisaa iibsadayaasha iyo iibiyeyaasha daacadda ah khiyaanada.
+2337|Qayb ka mid ah haraagaaga waxay ka timid iibyo dhowaan wali waa la hayaa. Waad bixin kartaa marka hayntu dhammaato; taariikhda waxay ku jirtaa boorsadaada.
+2338|La bixiyay, wuxuu sugayaa iibiyaha
+2339|Dalabka waa la diyaarinayaa
+2340|La diray
+2341|La gaarsiiyay
+2342|La helay
+2343|Xaaladda gaarsiiyaha
+2344|Dalabka waan diyaarinayaa
+2345|Xirmooyinka, geli lambarka raadraaca ee gaarsiiyaha ama boosta. Econarca waxay raacdaa xirmada waxayna dalabka u calaamadisaa la gaarsiiyay marka gaarsiiyuhu sidaas sameeyo.
+2346|Gacanta lagu dhiibay, gaarsiiye la'aan
+2347|U calaamadi la diray
+2348|Dalabkan hadda lama beddeli karo.
+2349|Geli lambarka raadraaca ee gaarsiiyaha ama boosta, ama dooro gacan ku dhiib.
+2350|Iibsaduhu wuxuu arkaa inaad diyaarinayso dalabka.
+2351|Waxaa loo calaamadiyay la diray. Iibsaduhu wuu raaci karaa xirmada.
+2352|Qaansheeg
+2353|Qaansheegyo
+2354|Marka ganacsi ka iibiyo Econarca, qaansheeg ayaa si toos ah loo bixiyaa marka iibku dhammaado, oo leh xogta labada dhinac iyo lacagta USDC iyo lacagta maxalliga ah ee dhinac kasta waqtigaas. Iibiyaha iyo iibsaduhu halkan ayay ka helaan, way daabici karaan ama PDF ahaan u kaydin karaan.
+2355|Xogtaada qaansheegga
+2356|Lambarka canshuurta ama VAT (ikhtiyaari)
+2357|Haddii aad madhan ka tagto, Econarca waxay isticmaashaa aqoonsigaaga la xaqiijiyay, xogta shirkadda ee bogga dukaankaaga iyo magaaladaada iyo dalkaaga.
+2358|Taariikh
+2359|Tijaabo
+2360|Weli qaansheeg ma jiro. Waxay soo baxaan marka iibka ganacsi dhammaado.
+2361|Si aad qaansheegyo ugu bixiso iibkaaga, fur bog dukaan.
+2362|Bogga dukaanka
+2363|Daabac ama u kaydi PDF
+2364|USDC tijaabo ah: lacag dhab ah lama bixin. Kani ma aha dukumenti canshuureed.
+2365|Lambarka canshuurta ama VAT
+2366|Aqoonsi lagu xaqiijiyay Econarca
+2367|Tirada
+2368|Qiimaha lacagta maxalliga ah waqtiga iibka
+2369|USDC waa doollar dhijitaal ah (1 USDC = 1 doollar Mareykan). Sicirrada waxaa la diiwaangeliyay {at}, isha: {src}. Hay'adda canshuurtaadu waxay codsan kartaa sicirkeeda rasmiga ah (tusaale sicirka bangiga dhexe ee maalintaas).
+2370|Si toos ah ayay Econarca u bixisay iyadoo laga duulayo xogta iibiyaha iyo iibsaduhu ku bixiyeen astaantooda. Iibiyaha ayaa mas'uul ka ah raacidda xeerarka qaansheegga iyo canshuurta ee dalkiisa, sida nidaamyada qaansheegga elektaroonigga ah ee qaranka.
+2371|Cashuurta soo dejinta ee ciyaarta (khasnadda dalka ee Econarca, ma aha canshuur dhab ah)
+2372|La kaydiyay. Qaansheegyada cusub waxay isticmaalaan xogtan.
+2373|Lacagtu kama badnaan karto inta soo-jeedintu codsatay.
+2374|Wadarta lacagaha ayaa ka badan miisaaniyadda wareeggan.
+2375|Qoraalka waa la beddelay.
+2376|Faallada waa la beddelay.
+2377|Ogeysiiska waa la beddelay.
+2378|Qoraaga oo keliya ayaa beddeli kara ogeysiiskan.

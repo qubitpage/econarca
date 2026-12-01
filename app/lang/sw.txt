@@ -1,0 +1,2378 @@
+0|Masoko
+1|Pochi
+2|Oda
+3|Nchi
+4|Uwazi
+5|Ingia
+6|Jisajili
+7|Toka
+8|Wasifu wangu
+9|Uza
+10|Majaribio: USDC ya majaribio tu. Hakuna pesa halisi inayohusika.
+11|Huduma za mbali
+12|Kazi ya eneo husika
+13|Maduka
+14|Vitu binafsi
+15|Za karibu
+16|Matangazo mapya
+17|Bado hakuna kitu hapa.
+18|Barua pepe
+19|Nenosiri
+20|Jina la kuonyesha
+21|Nchi
+22|Fungua akaunti
+23|Salio
+24|Pokea USDC 1,000 za majaribio
+25|Historia
+26|Tangazo jipya
+27|Soko
+28|Kichwa
+29|Maelezo
+30|Bei (USDC)
+31|Chapisha
+32|Nunua sasa
+33|Muuzaji
+34|Bei
+35|Ada ya jukwaa
+36|Kodi ya nchi
+37|Muuzaji anapokea
+38|Mnunuzi
+39|Hali
+40|Weka alama imefikishwa
+41|Thibitisha umepokea
+42|Mrudishie mnunuzi pesa
+43|Msafirishaji
+44|Namba ya ufuatiliaji
+45|Raia
+46|Hazina
+47|Uzalishaji
+48|Kodi ya huduma
+49|Kodi ya bidhaa
+50|Hifadhi
+51|Kuhusu mimi
+52|Ujuzi na fani
+53|Sifa
+54|Ongeza sifa
+55|Mtoaji
+56|Mwaka
+57|Kiungo cha ushahidi (https)
+58|imetajwa
+59|imehakikiwa
+60|Oda zilizokamilika
+61|Matangazo
+62|Funga tangazo
+63|imelipwa
+64|imefikishwa
+65|imekamilika
+66|imerejeshwa
+67|ina mgogoro
+68|Nchi unayoijenga kwa kufanya kazi.
+69|Toa huduma, uza unachotengeneza, mwajiri fundi. Kazi ni halisi, malipo ni kwa USDC, na raia ndio wanaoongoza taifa.
+71|Jiunge
+72|Mimi
+73|Nchi
+74|Raia tangu
+75|Usanifu, programu, tafsiri, ufundishaji: kazi inayowasilishwa mtandaoni.
+76|Mafundi ujenzi, mafundi bomba, mafundi umeme, wasafishaji: kazi inayofanywa kwenye anwani yako.
+77|Bidhaa mpya kutoka maduka ya raia wenyewe.
+78|Vitu vya mtumba, kutoka raia kwa raia.
+79|Chakula, mazao na huduma karibu nawe.
+80|Bado hakuna matangazo hapa. Lako linaweza kuwa la kwanza.
+81|Bado hakuna miamala. Pokea USDC yako ya majaribio kuanza.
+82|Bado hakuna oda. Nunua au uza kitu na kitaonekana hapa.
+83|Bado hakuna sifa zilizoongezwa.
+84|Ona ukurasa wangu wa umma
+85|Ingia ili ununue
+86|ushahidi
+87|Bomba la majaribio
+88|Oda imelipwa
+89|Oda imeachiliwa
+90|Oda imerejeshwa
+91|Ukaguzi wa leja
+92|USDC ya majaribio iliyotolewa
+93|Iliyo katika akaunti zote
+94|Katika pochi za raia
+95|Katika akaunti ya dhamana
+96|Katika hazina za nchi
+97|Ada za jukwaa zilizokusanywa
+98|Kila kipimo kilichotolewa kimehesabiwa.
+99|Leja hailingani. Msimamizi amearifiwa.
+100|Dunia
+101|Chagua unapoingia
+102|nchi zilizo wazi
+103|itafunguliwa baadaye
+104|Ingia
+105|Mji mkuu
+106|Lugha
+107|Miji
+108|Nchi
+109|Badili nchi
+110|Bara zima
+111|Gusa nchi kwenye ramani au orodha.
+112|Mji au kijiji
+113|Unafanya nini?
+114|Kazi
+115|Taasisi
+116|Bunge
+117|Ulaya
+118|Amerika Kaskazini
+119|Amerika Kusini
+120|Afrika
+121|Asia
+122|Oceania
+123|Onyesha nchi zote
+124|Onyesha nchi yangu tu
+125|Raia watamchagua gavana hapa na kupiga kura kuhusu kodi za nchi.
+126|Huhifadhi kodi ya kila oda iliyokamilika. Raia huamua jinsi inavyotumika.
+127|Kila nchi iliyo wazi ina raia, hazina na kodi zake. Nchi zaidi zitafunguliwa kadiri majaribio yanavyokua.
+128|Raia
+129|Mkulima
+130|Fundi ujenzi
+131|Fundi umeme, fundi bomba au mfungaji
+132|Fundi mkono au mtengenezaji
+133|Msanifu, mwanaprogramu au mtaalamu wa mtandaoni
+134|Mwenye duka
+135|Mwokaji, mpishi au mmiliki wa mgahawa
+136|Msambazaji au dereva
+137|Mwagizaji au msafirishaji nje
+138|Muuzaji wa mitumba
+139|Akaunti yangu
+140|Maelezo ya pasipoti
+141|Usalama
+142|Nenosiri la sasa
+143|Nenosiri jipya
+144|Badili nenosiri
+145|Angalau herufi 8.
+146|Ondoa
+147|Onyesha
+148|Ficha
+149|Tayari ni raia?
+150|Mgeni hapa?
+151|Nchi yako haiwezi kubadilishwa baada ya kujiunga.
+152|Umeingia kama
+153|Namba ya uraia
+154|Ongeza sifa
+155|Unakuwa raia wa nchi unayochagua. Majaribio hutumia USDC ya majaribio tu.
+156|Barua pepe au nenosiri si sahihi.
+157|Wasifu umehifadhiwa.
+158|Nenosiri limebadilishwa.
+159|Nenosiri la sasa si sahihi.
+160|Nenosiri lazima liwe na angalau herufi 8
+161|Majaribio mengi mno. Subiri dakika 15 ujaribu tena.
+162|Karibu, raia. Pokea USDC yako ya majaribio kuanza.
+163|Nchi hii bado haijafunguliwa.
+164|Chagua nchi iliyo wazi
+165|Huna USDC ya kutosha kwenye pochi.
+166|Sifa imeongezwa kama ilivyotajwa.
+167|Sifa imeondolewa.
+168|Barua pepe hii imeshasajiliwa
+169|USDC 1,000 za majaribio zimeongezwa kwenye pochi yako.
+170|Imelipwa kwenye akaunti ya dhamana. Muuzaji ameambiwa afikishe.
+171|Imewekwa alama imefikishwa.
+172|Imethibitishwa. Pesa ya akaunti ya dhamana imeachiliwa kwa muuzaji.
+173|Mnunuzi amerudishiwa pesa.
+174|Migogoro huamuliwa na baraza la raia watatu wanaochaguliwa kwa kura ya bahati.
+175|Kesi zilizo wazi
+176|Kesi zilizosikilizwa na mabaraza
+177|Kura za baraza
+178|Kesi zinazosubiri kura yako
+179|Kesi
+180|Iliagizwa
+181|Mnunuzi anasema
+182|Muuzaji anajibu
+183|Bado hakuna jibu.
+184|Uamuzi wako
+185|Mrudishie mnunuzi pesa
+186|Mlipe muuzaji
+187|Sababu yako
+188|Majina ya mnunuzi na muuzaji yamefichwa kwa baraza. Kura mbili huamua kesi.
+189|Piga kura yangu
+190|Hakuna kesi inayokusubiri.
+191|Umehudumu katika
+192|Kesi zako mwenyewe
+193|Baraza la raia watatu linaamua.
+194|wamepiga kura.
+195|Bado hakuna raia wa kutosha kwa baraza: msimamizi ataamua.
+196|Jinsi mahakama inavyofanya kazi
+197|Mnunuzi hufungua mgogoro. Pesa hubaki kwenye akaunti ya dhamana.
+198|Raia watatu kutoka nchi hizo mbili huchaguliwa kwa kura ya bahati. Wahusika na raia wa maonyesho hawawezi kuwa wajumbe.
+199|Muuzaji anaweza kujibu. Kila mjumbe husoma pande zote na kupiga kura kwa sababu iliyoandikwa.
+200|Kura mbili huamua: pesa inarudi kwa mnunuzi, au inaenda kwa muuzaji.
+201|Muuzaji bado anaweza kurudisha pesa, au mnunuzi anaweza kuthibitisha.
+202|Jibu mgogoro
+203|kesi zinasubiri kura yako.
+204|Migogoro huamuliwa na mabaraza ya raia.
+205|Kura yako imerekodiwa. Asante kwa kuhudumu.
+206|Jibu lako liko kwenye jalada la kesi.
+207|Ofisi ya takwimu
+208|Takwimu
+209|Mihuri
+210|juu zaidi
+211|Takwimu za umma za uchumi wote, zinazohesabiwa kutoka leja. Biashara za raia wa maonyesho zimejumuishwa na hutumia USDC ya majaribio.
+212|Biashara kwa siku 30
+213|Kasi ya pesa
+214|Mgawanyo wa utajiri (Gini)
+215|Biashara kwa siku
+216|Oda zilizokamilika kwa siku
+217|Raia wapya kwa siku
+218|raia
+219|raia wa maonyesho
+220|Bei ya wastani kwa soko
+221|Pesa ziko wapi
+222|Kasi ya pesa: biashara ya siku 30 ikigawanywa kwa USDC inayozunguka. Gini: 0 ina maana kila mtu ana sawa, 1 ina maana raia mmoja ana kila kitu.
+223|Takwimu za umma za uchumi wote.
+224|Mauzo ya kwanza
+225|Ununuzi wa kwanza
+226|Mpiga kura
+227|Oda kumi
+228|Mwenye sifa
+229|Katika biashara
+230|Ameshika wadhifa
+231|Mjumbe wa baraza
+232|Mmiliki wa biashara
+233|Matangazo yangu
+234|Hariri ukurasa wa biashara
+235|oda
+236|imefungwa
+237|Funga
+238|Fungua tena
+239|Futa
+240|Futa tangazo hili kabisa?
+241|Bado huna matangazo.
+242|Hariri tangazo
+243|Picha
+244|Jalada
+245|Ongeza picha
+246|zaidi zinaruhusiwa
+247|Kubadili picha, weka alama Ondoa kwenye ya zamani na uongeze mpya.
+248|Ghairi oda hii na urudishiwe pesa?
+249|Ghairi oda
+250|Mgogoro
+251|Pesa hubaki kwenye akaunti ya dhamana. Muuzaji anaweza kurudisha, au mnunuzi anaweza kuthibitisha; mahakama ya raia itaamua yaliyobaki.
+252|Kuna tatizo
+253|Nini kilienda vibaya?
+254|Fungua mgogoro
+255|Ondoa picha
+256|Futa ukurasa wa biashara? Matangazo yako yatabaki.
+257|Futa ukurasa wa biashara
+258|Ondoa picha
+259|imeghairiwa
+260|Oda imeghairiwa. USDC yako imerudi kwenye pochi.
+261|Mgogoro umefunguliwa. Pesa itabaki kwenye akaunti ya dhamana hadi utatuliwe.
+262|Maoni yameondolewa.
+263|Tangazo limesasishwa.
+264|Tangazo limefunguliwa tena.
+265|Tangazo limefungwa. Unaweza kulifungua tena wakati wowote.
+266|Tangazo limefutwa.
+267|Picha imeondolewa.
+268|Picha imeondolewa.
+269|Ukurasa wa biashara umefutwa. Matangazo yako yanabaki kwenye wasifu wako.
+270|Oda imeghairiwa
+271|Mlisho
+272|Viwango
+273|Ujumbe
+274|Tuma ujumbe
+275|Nchi zote
+276|Eneo la karibu
+277|Nchi nzima
+278|Kila kitu
+279|Mpangilio
+280|Mpya zaidi
+281|Zilizopendwa zaidi
+282|Bei ya chini zaidi
+283|Kidole juu
+284|Kidole chini
+285|Maoni
+286|Bado hakuna maoni. Wanunuzi waliokamilisha oda pekee ndio wanaweza kuandika.
+287|Muulize muuzaji kwanza
+288|Picha (hadi 6)
+289|Picha hubadilishwa ukubwa kiotomatiki. Ya kwanza ni jalada.
+290|Tengeneza ukurasa wako wa biashara
+291|Msafirishaji (amegunduliwa kiotomatiki)
+292|Maoni yako
+293|Andika maoni
+294|Nyota
+295|Ilikuwaje?
+296|Kagua tulichosoma kwenye CV yako
+297|Hakuna kinachohifadhiwa hadi uthibitishe. Sahihisha chochote kilicho kosa. Faili ya CV yenyewe haihifadhiwi.
+298|Kichwa cha wasifu
+299|Hifadhi kwenye wasifu wangu
+300|Ghairi
+301|Ongeza
+302|Ukurasa wako wa biashara
+303|Jina la biashara
+304|Unatoa nini?
+305|Duka, karakana, ofisi, kibanda cha shamba: ukurasa mmoja unaokusanya unachotoa. Jina tu linahitajika; ongeza mengine unapotaka.
+306|Kuhusu biashara (hiari)
+307|Picha au nembo (hiari)
+308|Ona ukurasa wa umma
+309|Bidhaa
+310|Huduma
+311|Bidhaa na huduma
+312|Chakula na mazao ya karibu
+313|Hariri
+314|Inayotolewa
+315|Biashara
+316|inasubiri jibu
+317|anataka kuwasiliana nawe
+318|Bado hakuna mazungumzo. Tumia Muulize muuzaji kwenye tangazo, au Tuma ujumbe kwenye wasifu.
+319|Kuhusu
+320|Ujumbe wote
+321|Huyu ni raia wa maonyesho na hawezi kujibu ujumbe.
+322|Mazungumzo haya yamefungwa.
+323|Ombi lako linasubiri. Unaweza kuandika tena likikubaliwa.
+324|Jitambulishe. Ujumbe wa kwanza ni ombi la mawasiliano.
+325|Andika ujumbe
+326|Tuma
+327|Viwango na takwimu
+328|USDC inayozunguka
+329|Hadhi
+330|Hupatikana kwa oda zilizokamilika, maoni mazuri, sifa zilizohakikiwa, kupiga kura na kushika wadhifa. Marejesho huishusha.
+331|Bado hakuna mwenye pointi.
+332|Mchango wa umma
+333|Kodi iliyolipwa kwenye hazina ya taifa kupitia mauzo yaliyokamilika.
+334|Bado hakuna kodi iliyolipwa.
+335|Ligi ya nchi
+336|Biashara kwa soko
+337|Mgeni
+338|Mkazi
+339|Raia wa kuaminika
+340|Bingwa
+341|Nguzo ya taifa
+342|Picha yako
+343|Pakia picha
+344|Jaza wasifu wangu kutoka CV yangu
+345|Faili ya CV (PDF, Word .docx au maandishi)
+346|Soma CV yangu
+347|Tunaisoma, tunakuonyesha tulichopata na wewe unathibitisha. Faili haihifadhiwi.
+348|Fundi mkuu wa vigae, uzoefu wa miaka 12
+349|Viungo vya kurasa zako nyingine
+350|Ukurasa wa duka, karakana au ofisi yako. Unaonekana kwenye wasifu wako na unakusanya unachotoa.
+351|Picha imehifadhiwa.
+352|Ukurasa wako wa biashara umehifadhiwa.
+353|Asante. Maoni yako ni ya umma.
+354|Wasifu umejazwa kutoka CV yako. Ukague na usahihishe chochote kilicho kosa.
+355|Pasipoti
+356|Fungua pasipoti yako
+357|Gusa kufungua
+358|Maonyesho
+359|Karibu, raia. Hii ni pasipoti yako. Ifungue.
+360|Hariri maelezo yangu
+361|Gavana
+362|Bado hakuna gavana
+363|Umepiga kura.
+364|Piga kura au gombea.
+365|Nchi yako, kodi zake na inachomiliki.
+366|Usajili
+367|Maelezo na sifa zako.
+368|kwenye kumbukumbu
+369|Nunua huduma, bidhaa na mazao ya karibu.
+370|Karakana
+371|Toa huduma au bidhaa.
+372|yaliyotangazwa
+373|Posta
+374|Oda, uwasilishaji na namba za ufuatiliaji.
+375|USDC yako, na kila muamala.
+376|Mahakama
+377|Migogoro huamuliwa na mabaraza ya raia. Itafunguliwa baadaye.
+378|Forodha
+379|Biashara kati ya nchi. Itafunguliwa baadaye.
+380|Hatua zako za kwanza
+381|Pokea USDC yako ya majaribio
+382|Sema unapoishi na unachofanya
+383|Toa huduma au bidhaa
+384|Mpigie gavana kura
+385|Nunua au uza mara moja
+386|Raia mmoja amekupendekeza kuwa gavana.
+387|Jibu Bungeni
+388|Raia humchagua gavana kila mwezi. Gavana huweka kodi ndani ya mipaka maalum.
+389|Uchaguzi wa kwanza utaamua.
+390|Badili kodi
+391|Mipaka: huduma 1 hadi 5%, bidhaa 0.5 hadi 2%. Inahusu oda mpya tu.
+392|Uchaguzi
+393|Unafungwa tarehe
+394|kura zilizopigwa
+395|kura
+396|Amependekezwa na
+397|Kura yako
+398|Piga kura
+399|Bado hakuna wagombea. Kuwa wa kwanza.
+400|amekupendekeza kuwa gavana.
+401|Kubali
+402|Kataa
+403|Jitoe kwenye ugombea
+404|Gombea
+405|Utafanya nini ukiwa gavana?
+406|Pendekeza raia mwingine
+407|Namba iko kwenye kila pasipoti. Raia lazima akubali kabla ya kuonekana kwenye orodha.
+408|Pendekeza
+409|Raia wa nchi hii pekee ndio wanaweza kupiga kura hapa.
+410|Gazeti la serikali
+411|Bado hakuna kilichochapishwa.
+412|Unagombea ugavana.
+413|Pendekezo limetumwa. Litaonekana kwenye orodha raia akikubali.
+414|Pendekezo limekataliwa.
+415|Wewe si mgombea tena.
+416|Kura yako imerekodiwa. Unaweza kuibadili hadi uchaguzi ufungwe.
+417|Kodi zimesasishwa na kuchapishwa kwenye gazeti la serikali.
+418|imesimamishwa
+419|Akaunti hii imesimamishwa. Andika kwa support@econarca.com.
+420|Tafuta
+421|Kundi
+422|Makundi yote
+423|Tafuta matangazo
+424|Usanifu
+425|Uprogramu
+426|Uandishi na tafsiri
+427|Ufundishaji
+428|Biashara na uhasibu
+429|Picha na video
+430|Ujenzi na matengenezo
+431|Kazi za bomba
+432|Kazi za umeme
+433|Upakaji rangi
+434|Jikoni na ufungaji
+435|Bustani
+436|Usafi
+437|Nyumbani
+438|Mavazi
+439|Kazi za mikono
+440|Chakula na vinywaji
+441|Elektroniki
+442|Urembo
+443|Baiskeli na michezo
+444|Muziki
+445|Vitabu
+446|Samani
+447|Mikate
+448|Matunda na mboga
+449|Maziwa na mayai
+450|Milo
+451|Asali na hifadhi
+452|Mengineyo
+453|Alika
+454|Kiungo chako cha mwaliko
+455|Shiriki kiungo hiki. Wanaojiunga kupitia kiungo ni raia uliowaleta.
+456|Raia uliowaleta
+457|Bado hakuna.
+458|Kila mwezi, 49% ya faida ya jukwaa hugawanywa kwa raia kulingana na mchango: kamisheni za raia uliowaleta (miezi yao 24 ya kwanza) pamoja na 70% ya kamisheni za mauzo yako mwenyewe, zikiongezwa na uaminifu. Hakuna kinacholipwa kwa usajili peke yake.
+459|alijiunga
+460|Ushuru wa forodha
+461|Bidhaa zinazonunuliwa kutoka nchi nyingine hulipa ushuru wa forodha kwa nchi ya mnunuzi. Kila serikali huweka kiwango chake, kutoka 0 hadi 5%.
+462|Mauzo nje
+463|Uagizaji
+464|Biashara kati ya nchi
+465|Itaachiliwa kwa muuzaji kiotomatiki tarehe
+466|isipokuwa ukifungua mgogoro.
+467|Futa akaunti yangu
+468|Wasifu, matangazo, ujumbe na ukurasa wako wa biashara vinaondolewa. Oda na maoni hubaki bila jina lako. Hii haiwezi kutenduliwa.
+469|Maliza au ghairi oda zako zilizo wazi kwanza.
+470|Akaunti imefutwa.
+471|Ushuru wa forodha %
+472|mauzo yaliyokamilika
+473|Nakili
+474|Malipo kwa awamu (hiari)
+475|Kwa kazi inayofanywa kwa hatua. Mnunuzi hulipa kila kitu kwenye akaunti ya dhamana na kuachilia kila awamu ikikamilika.
+476|Awamu
+477|Sehemu %
+478|Kila awamu inahitaji jina na sehemu kwa asilimia.
+479|Awamu ni kwa huduma na kazi ya eneo husika tu.
+480|Tumia awamu mbili hadi nne, kila moja angalau 5%, zinazojumlisha 100%.
+481|Awamu hii haiwezi kuachiliwa.
+482|Achilia awamu kwa mpangilio.
+483|Imelipwa kwa awamu
+484|Achilia awamu hii
+485|imeachiliwa
+486|katika akaunti ya dhamana
+487|Awamu imeachiliwa kwa muuzaji.
+488|Imerudishwa kwa mnunuzi
+489|Gazeti
+490|Matangazo na nafasi za kazi kutoka kwa raia, kando ya gazeti la serikali.
+491|Tangazo
+492|Nafasi ya kazi
+493|Inatafutwa
+494|Tukio
+495|Zote
+496|Weka tangazo
+497|Aina
+498|Maandishi
+499|Raia wa nchi hii pekee ndio wanaweza kuweka kwenye gazeti lake.
+500|Lipe tangazo kichwa.
+501|Chagua aina ya tangazo.
+502|Kikomo ni matangazo matatu kwa siku.
+503|Tangazo lako liko kwenye gazeti.
+504|Tangazo limeondolewa.
+505|Bado hakuna matangazo. Kuwa wa kwanza kuweka.
+506|Soma gazeti
+507|Gazeti rasmi la serikali
+508|Kampuni
+509|Kampuni ni jina la umma na timu. Kila mtu bado analipwa kwa matangazo yake mwenyewe.
+510|Mialiko
+511|anakualika ujiunge
+512|Anzisha kampuni
+513|Jina la kampuni
+514|Kuhusu kampuni
+515|Anzisha kampuni
+516|Watu
+517|Mwanzilishi
+518|Mwanachama
+519|amealikwa
+520|Alika raia
+521|Hariri kampuni
+522|Funga kampuni hii? Matangazo yake yanabaki kwa wauzaji wake.
+523|Funga kampuni
+524|Ondoka kwenye kampuni
+525|Bado hakuna kinachotolewa kwa jina hili.
+526|Toa hiki kwa jina la kampuni
+527|Inatolewa na
+528|Anafanya kazi
+529|Alika kwenye kampuni yangu
+530|mialiko inasubiri jibu lako.
+531|Fanya kazi na wengine chini ya jina moja.
+532|Kampuni imeanzishwa. Alika watu unaofanya nao kazi.
+533|Imehifadhiwa.
+534|Mwaliko umetumwa. Utaonekana kwenye pasipoti yao.
+535|Karibu kwenye kampuni.
+536|Mwaliko umekataliwa.
+537|Umeondoka kwenye kampuni.
+538|Ameondolewa kwenye kampuni.
+539|Kampuni imefungwa.
+540|Ipe kampuni jina.
+541|Tayari uko kwenye kampuni. Ondoka kwanza.
+542|Kampuni yenye jina hili tayari ipo.
+543|Mwanzilishi pekee ndiye anaweza kufanya hivyo.
+544|Hakuna raia mwenye namba hiyo.
+545|Kampuni inaweza kuwa na watu hadi 50 kwa sasa.
+546|Mwaliko huu haupo wazi tena.
+547|Mwanzilishi hawezi kuondoka. Funga kampuni badala yake.
+548|Meya
+549|Bado hakuna meya
+550|Meya huzungumza kwa niaba ya mji. Huchaguliwa kila mwezi na raia wanaoishi hapa.
+551|Meya huchaguliwa raia watatu wakiishi hapa.
+552|raia wanaishi hapa
+553|Utafanya nini ukiwa meya?
+554|Weka mji wako kwenye maelezo yako ili ushiriki hapa.
+555|Bado hakuna anayeishi hapa.
+556|Matangazo kutoka mji huu
+557|Bado hakuna kinachotolewa kutoka mji huu.
+558|Raia wanaoishi mji huu pekee ndio wanaweza kufanya hivyo.
+559|Uko kwenye orodha ya wagombea.
+560|Ugombea umeondolewa.
+561|Kura yako imerekodiwa.
+562|Mgombea huyu hayuko kwenye orodha.
+563|Mabadiliko ya kamisheni yaliyotangazwa
+564|Viwango vipya vinahusu oda zinazonunuliwa kuanzia
+565|Leo
+566|Mji, mji mdogo au kijiji
+567|Andika mji au kijiji chako. Ongeza wilaya au mkoa kupunguza orodha.
+568|Majina ya maeneo: GeoNames, CC BY 4.0.
+569|Vikundi
+570|Kusanyikeni kuzunguka fani, shauku au mahali. Chapisha, toa maoni na ukutane na wanachama wengine.
+571|maombi ya kujiunga yanasubiri jibu lako.
+572|Tafuta vikundi
+573|Mada
+574|Mada zote
+575|Nchi yangu tu
+576|Vikundi vyangu
+577|Duniani kote
+578|kikundi kilichofungwa
+579|wanachama
+580|imeombwa
+581|Hakuna kikundi kinacholingana. Anzisha cha kwanza.
+582|Anzisha kikundi
+583|Jina la kikundi
+584|Kikundi kinahusu nini?
+585|Ni kwa ajili ya nani?
+586|Kikundi kilichofungwa: watu huomba kujiunga na wanachama pekee husoma machapisho
+587|Anzisha kikundi
+588|Kilianzishwa na
+589|Ingia ili ujiunge
+590|Omba kujiunga
+591|Jiunge na kikundi
+592|Ondoa ombi
+593|Ondoka kwenye kikundi
+594|Vikundi vyote
+595|Shiriki kitu na kikundi
+596|Picha (hiari)
+597|Chapisha
+598|Hiki ni kikundi kilichofungwa. Machapisho yake husomwa na wanachama pekee.
+599|Andika maoni
+600|Ondoa chapisho hili?
+601|Ondoa chapisho
+602|Bado hakuna kilichochapishwa. Kuwa wa kwanza.
+603|Wanachama
+604|Mmiliki
+605|Hariri kikundi
+606|Futa kikundi hiki na machapisho yake?
+607|Futa kikundi
+608|vikundi unavyovishiriki.
+609|Kutana na watu wenye fani au shauku kama yako.
+610|Fani na ujenzi
+611|Kilimo na bustani
+612|Chakula na upishi
+613|Teknolojia
+614|Kazi za mikono na utengenezaji
+615|Maisha ya mtaani
+616|Utamaduni na sanaa
+617|Michezo na nje
+618|Kujifunza na lugha
+619|Kikundi kimeanzishwa. Shiriki ukurasa wake kuwaleta watu.
+620|Uko kwenye kikundi.
+621|Ombi limetumwa. Mmiliki wa kikundi ataamua.
+622|Umeondoka kwenye kikundi.
+623|Ameondolewa kwenye kikundi.
+624|Kikundi kimefutwa.
+625|Kipe kikundi jina.
+626|Kikundi chenye jina hili tayari kipo.
+627|Unaweza kuendesha hadi vikundi vitano.
+628|Mmiliki wa kikundi pekee ndiye anaweza kufanya hivyo.
+629|Jiunge na kikundi kwanza.
+630|Kikundi hiki hakipo tena.
+631|Mmiliki hawezi kuondoka. Futa kikundi badala yake.
+632|Andika kitu au ongeza picha.
+633|Kikomo ni machapisho ishirini kwa siku.
+634|Chapisho hili halipo tena.
+635|Andika maoni kwanza.
+636|Huwezi kuondoa chapisho hili.
+637|Huwezi kuondoa maoni haya.
+638|Nunua na uza
+639|Nchi yangu
+640|Uchumi wote
+641|Msaada
+642|Nunua
+643|Ukurasa wangu wa biashara
+644|Nyumbani mwa nchi
+645|Mji wangu
+646|Menyu
+647|Jinsi inavyofanya kazi
+648|Nitembeze
+649|Kila kinachotolewa: huduma, kazi ya eneo husika, bidhaa za duka, vitu vya mtumba na chakula cha karibu. Chuja kwa nchi, mji, soko au kundi.
+650|Toa huduma, kazi unayoweza kufanya, bidhaa au kitu usichohitaji tena. Wewe unaweka bei; wanunuzi hulipa kwenye akaunti ya dhamana.
+651|Hariri, sitisha au futa unachotoa, na ubadili picha zake.
+652|Ulichonunua na ulichouza. Weka alama imefikishwa, thibitisha, achilia awamu, ghairi, rudisha pesa au fungua mgogoro hapa.
+653|Salio lako na kila malipo yanayoingia na kutoka. Katika majaribio unapokea USDC ya majaribio bure hapa.
+654|Mazungumzo ya faragha. Mtu mpya huomba kwanza; wewe unakubali au unakataa.
+655|Ukurasa wa umma wa duka, karakana au huduma yako, pamoja na matangazo yako.
+656|Fanya kazi na wengine chini ya jina moja. Alika watu; kila mmoja bado analipwa kwa matangazo yake.
+657|Masoko matano ya nchi yako, hazina, gavana na matangazo mapya.
+658|Mchague gavana kila mwezi, gombea, na uone kodi anazoweka gavana.
+659|Matangazo, nafasi za kazi na matukio ya raia, kando ya gazeti la serikali.
+660|Watu na matangazo ya mji au kijiji chako, na meya aliyechaguliwa.
+661|Migogoro kati ya mnunuzi na muuzaji huamuliwa na raia watatu waliochaguliwa kwa kura ya bahati. Unaweza kuitwa kuhudumu.
+662|Ushuru wa forodha kila nchi inaotoza kwa bidhaa zinazonunuliwa nje, na biashara kati ya nchi.
+663|Raia wenye hadhi bora, wachangiaji wakubwa, na jinsi nchi zinavyolinganishwa.
+664|Kiungo chako cha mwaliko, na bonasi ya kila mwezi inayogawanywa kwa raia wanaoleta biashara halisi.
+665|Nyumbani kwako: utambulisho, hadhi, mihuri uliyopata na milango ya kila taasisi.
+666|Picha, mahali, kazi, sifa, CV, viungo vya mitandao ya kijamii na nenosiri.
+667|Jinsi raia wengine wanavyokuona.
+668|Ramani: mabara, nchi na miji. Ingia nchi yoyote iliyo wazi kuangalia.
+669|Nchi zote pamoja na raia, uzalishaji na viwango vya kodi.
+670|Uthibitisho kwamba kila kipimo cha pesa kimehesabiwa, na kila mabadiliko ya kamisheni yaliyotangazwa.
+671|Kila kitu katika Econarca, na kila sehemu ni ya nini.
+672|Econarca ni nini, dakika zako kumi za kwanza, na jinsi ununuzi unavyofanyika.
+673|Ziara fupi ya menyu. Inachukua nusu dakika.
+674|Tuandikie jambo likiwa halieleweki au halifanyi kazi.
+675|Jinsi Econarca inavyofanya kazi
+676|Econarca ni taifa la watu wanaofanya biashara ya vitu halisi wao kwa wao: huduma, kazi ya eneo husika, bidhaa za duka, vitu vya mtumba na chakula cha karibu.
+677|Wewe ni raia wa nchi yako. Raia humchagua gavana, hulipa kodi ndogo kwa wanachouza, na kutatua migogoro kupitia mahakama yao wenyewe.
+678|Wakati wa majaribio pesa zote ni USDC ya majaribio. Hakuna hapa kinachogharimu wala kuleta pesa halisi bado.
+679|Dakika zako kumi za kwanza
+680|Pata pasipoti yako
+681|Jisajili, chagua nchi yako na mji au kijiji chako.
+682|Fungua Pochi upokee pesa za majaribio bure, ili ujaribu kununua.
+683|Sema unachofanya
+684|Ongeza kazi yako, ujuzi, picha na sifa zako, au pakia CV yako.
+685|Toa kitu
+686|Fungua Uza na utangaze huduma, kazi, bidhaa au kitu, pamoja na picha na bei.
+687|Nunua kitu
+688|Kitafute kwenye Nunua na ulipe. Pesa husubiri kwenye akaunti ya dhamana hadi upokee ulicholipia.
+689|Shiriki
+690|Mpigie gavana wako kura, jiunge na kikundi, soma gazeti.
+691|Jinsi ununuzi unavyofanyika
+692|Unalipa. Pesa inatoka kwenye pochi yako na kusubiri kwenye akaunti ya dhamana. Muuzaji bado hawezi kuigusa.
+693|Muuzaji anafikisha na kuweka alama oda imefikishwa, pamoja na namba ya ufuatiliaji kwa vifurushi.
+694|Unathibitisha na muuzaji analipwa. Usipofanya chochote kwa siku 7, oda huachiliwa yenyewe.
+695|Kama kuna tatizo, fungua mgogoro. Muuzaji anaweza kukurudishia pesa, au baraza la raia watatu litaamua.
+696|Pesa inakwenda wapi
+697|Mnunuzi hulipa bei iliyotangazwa. Muuzaji hupokea baada ya kamisheni ya jukwaa na kodi ya nchi; zote zinaonyeshwa kwenye kila tangazo kabla ya kununua.
+698|Kodi huenda kwenye hazina ya nchi ya muuzaji. Viwango ni vya umma, na gavana anaweza kuvibadili ndani ya mipaka maalum tu.
+699|Kila menyu inafanya nini
+700|Maswali? Andika kwa
+701|Karibu Econarca
+702|Kila kitu raia wanachotoa, karibu nawe au popote.
+703|Toa kazi yako, bidhaa zako au vitu usivyohitaji tena.
+704|Fuatilia ulichonunua na kuuza. Thibitisha au fungua mgogoro.
+705|Utambulisho wako na milango ya taasisi za nchi yako.
+706|Hili ni salio lako. Gusa kufungua pochi.
+707|Kila sehemu ya Econarca, na mstari kuhusu kazi yake. Mwongozo pia uko hapo.
+708|Ifuatayo
+709|Ruka
+710|Imekamilika
+711|Ukurasa huu ni nini?
+712|Biashara
+713|Biashara na wataalamu
+714|Maduka, karakana, mashamba na wataalamu kwa nchi, mji na fani.
+715|Wataalamu
+716|Uwanja
+717|Nyanja zote
+718|Fani
+719|Fani zote
+720|Jina au huduma
+721|matoleo
+722|Bado hakuna anayelingana. Badili vichujio.
+723|Hakuna biashara inayolingana. Badili vichujio au tengeneza yako.
+724|Fani au sekta
+725|Chagua iliyo karibu zaidi
+726|Huduma au bidhaa, zikitenganishwa kwa koma (hiari)
+727|Ukiwa na fani, ukurasa wako unaonekana kwenye saraka ya biashara chini ya fani hiyo na mji wako.
+728|Ujenzi na ukarabati
+729|Mkandarasi wa jumla
+730|Mwashi
+731|Seremala
+732|Fundi paa
+733|Fundi vigae
+734|Fundi lipu na gypsum
+735|Mpaka rangi na mpambaji
+736|Fundi sakafu
+737|Fundi madirisha na milango
+738|Fundi insulesheni na kuta za nje
+739|Zege na misingi
+740|Fundi jukwaa
+741|Ubomoaji na uchimbaji
+742|Mkandarasi wa njia na mandhari
+743|Mbunifu majengo
+744|Mhandisi wa miundo
+745|Mpima ardhi
+746|Msimamizi wa eneo la ujenzi
+747|Msanifu wa ndani
+748|Mifumo na matengenezo ya nyumba
+749|Fundi bomba
+750|Fundi umeme
+751|Fundi mifumo ya joto
+752|Fundi gesi
+753|Viyoyozi na upitishaji hewa
+754|Fundi paneli za jua
+755|Fundi kufuli
+756|Matengenezo ya vifaa vya nyumbani
+757|Fundi wa kila kitu
+758|Msafishaji wa bomba la moshi
+759|Udhibiti wa wadudu
+760|Fundi kengele na kamera
+761|Uchimbaji visima na mifumo ya maji
+762|Fundi lifti
+763|Usafi, bustani na kazi za nyumbani
+764|Usafi wa nyumba
+765|Usafi wa ofisi na biashara
+766|Usafi wa madirisha
+767|Usafi wa mazulia na viti
+768|Kufua na kupiga pasi
+769|Mtunza bustani
+770|Mtaalamu wa miti
+771|Mfanyakazi wa nyumbani
+772|Kuhamisha mizigo
+773|Kuondoa taka na kifusi
+774|Kuondoa theluji
+775|Magari na usafiri
+776|Fundi magari
+777|Fundi umeme wa magari
+778|Fundi bodi na rangi ya magari
+779|Huduma ya matairi
+780|Kuosha na kung'arisha magari
+781|Ukaguzi wa magari
+782|Matengenezo ya pikipiki
+783|Matengenezo ya baiskeli
+784|Teksi na dereva binafsi
+785|Msambazaji na uwasilishaji
+786|Usafirishaji wa mizigo na malori
+787|Dereva wa basi
+788|Kuvuta magari na msaada barabarani
+789|Mkufunzi wa udereva
+790|Kukodisha magari na vani
+791|Matengenezo ya mashine za kilimo
+792|Matengenezo na huduma za boti
+793|Kilimo, misitu na uvuvi
+794|Mkulima wa mazao
+795|Mkulima wa mboga
+796|Mkulima wa matunda
+797|Mfugaji
+798|Mfugaji wa ng'ombe wa maziwa
+799|Kuku na mayai
+800|Mfugaji nyuki
+801|Mkulima wa zabibu
+802|Mchungaji
+803|Mvuvi na mfugaji samaki
+804|Mtunza misitu na mkata miti
+805|Kitalu cha miche
+806|Mkandarasi wa kilimo
+807|Mkulima wa uyoga
+808|Mkulima wa mitishamba na maua
+809|Mtaalamu wa kilimo
+810|Keki na vitafunio
+811|Bucha
+812|Mtengenezaji jibini
+813|Mgahawa
+814|Mkahawa
+815|Vyakula vya haraka na vya kuchukua
+816|Huduma ya chakula kwa sherehe
+817|Mpishi
+818|Mhudumu wa baa na barista
+819|Mhudumu
+820|Hifadhi na chakula cha kujitengenezea
+821|Kiwanda cha bia, divai au pombe kali
+822|Duka la vyakula
+823|Kibanda sokoni
+824|Mwenye kinu
+825|Aiskrimu na peremende
+826|Maduka na bidhaa
+827|Nguo na viatu
+828|Elektroniki na simu
+829|Kompyuta na vifaa
+830|Vifaa vya nyumbani na bustani
+831|Vifaa vya ujenzi
+832|Zana na vifaa vya chuma
+833|Vitabu na vifaa vya ofisi
+834|Vitu vya kuchezea na vya watoto
+835|Vifaa vya michezo
+836|Vipodozi na manukato
+837|Vito na saa
+838|Maua na mimea
+839|Vifaa vya wanyama vipenzi
+840|Duka la dawa na bidhaa za afya
+841|Vitu vya kale na vya kukusanya
+842|Vipuri vya magari
+843|Duka la mitumba
+844|Zawadi na kumbukumbu
+845|Ala za muziki
+846|Duka la mtandaoni
+847|Kazi za mikono na uzalishaji
+848|Fundi cherehani
+849|Fundi viatu
+850|Fundi samani
+851|Mhunzi na fundi chuma
+852|Fundi kuchomelea
+853|Mfinyanzi na kauri
+854|Fundi vioo
+855|Sonara
+856|Fundi ngozi
+857|Fundi kufunika viti
+858|Kiwanda cha uchapishaji
+859|Mchonga mawe
+860|Ufumaji na nguo
+861|Mtengenezaji mishumaa na sabuni
+862|Mtengenezaji vitu vya kuchezea
+863|Fundi mashine na mwendeshaji CNC
+864|Uchapishaji wa 3D
+865|Mtengenezaji vifungashio
+866|Mfanyakazi wa kiwanda
+867|Matengenezo ya saa
+868|Matengenezo ya simu na elektroniki
+869|Teknolojia na programu
+870|Mtengenezaji programu
+871|Mtengenezaji tovuti
+872|Mtengenezaji programu za simu
+873|Mtengenezaji michezo ya kompyuta
+874|Mchambuzi wa data
+875|Mhandisi wa AI na ujifunzaji wa mashine
+876|Msimamizi wa mifumo
+877|Mtaalamu wa usalama wa mtandao
+878|Msaada wa TEHAMA na matengenezo ya kompyuta
+879|Fundi mitandao
+880|Msimamizi wa hifadhidata
+881|Mjaribu programu
+882|Msanifu wa UX na UI
+883|Mhandisi wa elektroniki na mifumo iliyopachikwa
+884|Mhandisi wa roboti
+885|Huduma za wingu na upangishaji
+886|Usanifu, vyombo vya habari na sanaa
+887|Msanifu michoro
+888|Mchoraji vielelezo
+889|Mpiga picha
+890|Mpiga video na mhariri wa video
+891|Mchora katuni na msanii wa 3D
+892|Mwanamuziki
+893|Mwimbaji
+894|DJ na fundi sauti
+895|Mwigizaji na msanii wa jukwaa
+896|Mchoraji na mchongaji
+897|Mwandishi na mwandishi wa matangazo
+898|Mwanahabari
+899|Mfasiri na mkalimani
+900|Msanii wa sauti
+901|Msanifu wa mitindo
+902|Msanii wa chale
+903|Mhariri na msahihishaji
+904|Masoko na mauzo
+905|Masoko ya kidijitali
+906|Meneja wa mitandao ya kijamii
+907|Mtaalamu wa SEO
+908|Matangazo
+909|Mahusiano ya umma
+910|Wakala wa mauzo
+911|Utafiti wa soko
+912|Mwandaaji wa matukio
+913|Mshauri wa chapa
+914|Kituo cha simu na huduma kwa wateja
+915|Biashara, fedha na sheria
+916|Mhasibu
+917|Mtunza hesabu
+918|Mshauri wa kodi
+919|Mkaguzi wa hesabu
+920|Wakili
+921|Mthibitishaji wa nyaraka
+922|Mshauri wa fedha
+923|Wakala wa bima
+924|Mshauri wa biashara
+925|Uajiri na rasilimali watu
+926|Meneja wa mradi
+927|Msaidizi wa mtandaoni
+928|Katibu na utawala wa ofisi
+929|Dalali wa nyumba
+930|Msimamizi wa mali
+931|Wakala wa forodha
+932|Dalali wa mikopo na rehani
+933|Mwanzilishi au meneja wa kampuni
+934|Elimu na mafunzo
+935|Mwalimu wa shule
+936|Mwalimu binafsi
+937|Mwalimu wa lugha
+938|Mwalimu wa muziki
+939|Mwalimu wa chekechea
+940|Mhadhiri wa chuo kikuu
+941|Mkufunzi wa ufundi
+942|Kocha wa michezo
+943|Mwalimu wa densi
+944|Maandalizi ya mitihani
+945|Mwalimu wa elimu maalum
+946|Mtunza maktaba
+947|Mtengenezaji kozi za mtandaoni
+948|Afya na huduma
+949|Daktari
+950|Daktari wa meno
+951|Muuguzi
+952|Mfamasia
+953|Mtaalamu wa tiba ya viungo
+954|Mwanasaikolojia na mtaalamu wa tiba
+955|Mtaalamu wa miwani
+956|Mtaalamu wa lishe
+957|Mkunga
+958|Huduma kwa wazee
+959|Mlezi wa watoto
+960|Mtaalamu wa masaji
+961|Daktari wa mifugo
+962|Fundi meno bandia
+963|Mhudumu wa afya ya dharura
+964|Mtaalamu wa tiba ya usemi
+965|Fundi maabara ya afya
+966|Urembo na ustawi
+967|Msusi
+968|Kinyozi
+969|Mtaalamu wa urembo
+970|Utunzaji wa kucha
+971|Msanii wa vipodozi
+972|Spa na sauna
+973|Mkufunzi binafsi
+974|Mkufunzi wa yoga na pilates
+975|Utalii, ukarimu na matukio
+976|Hoteli au nyumba ya wageni
+977|Utalii wa vijijini
+978|Mwongoza watalii
+979|Wakala wa usafiri
+980|Mpangaji wa matukio
+981|Huduma za harusi
+982|Mburudishaji wa watoto
+983|Kukodisha ukumbi
+984|Kambi
+985|Mwongozaji wa milima na skii
+986|Mpokezi
+987|Nishati, viwanda na mazingira
+988|Mhandisi wa umeme
+989|Mhandisi wa mitambo
+990|Mhandisi wa kemikali
+991|Mhandisi wa ujenzi
+992|Fundi wa viwanda
+993|Uchimbaji madini na machimbo
+994|Mafuta na gesi
+995|Nishati jadidifu
+996|Maji na majitaka
+997|Urejelezaji na udhibiti wa taka
+998|Mshauri wa mazingira
+999|Fundi maabara
+1000|Mkaguzi wa ubora
+1001|Afisa afya na usalama
+1002|Usafirishaji na biashara
+1003|Mfanyakazi wa ghala
+1004|Wakala wa usafirishaji mizigo
+1005|Mfanyabiashara wa jumla
+1006|Mfungashaji
+1007|Mratibu wa usafirishaji
+1008|Huduma za posta
+1009|Huduma za meli na bandari
+1010|Huduma za anga
+1011|Huduma za reli
+1012|Dereva wa forklift
+1013|Huduma ya umma na jamii
+1014|Mtumishi wa umma
+1015|Mfanyakazi wa ustawi wa jamii
+1016|Mlinzi
+1017|Zimamoto na uokoaji
+1018|Afisa polisi
+1019|Mwanajeshi
+1020|Kiongozi wa dini
+1021|Mfanyakazi wa hisani na asasi za kiraia
+1022|Huduma za mazishi
+1023|Mratibu wa jamii
+1024|Wanyama na wanyama vipenzi
+1025|Mkufunzi wa mbwa
+1026|Mtunzaji wa wanyama vipenzi
+1027|Mlezi wa wanyama na mtembeza mbwa
+1028|Mfugaji wa wanyama
+1029|Shule ya kupanda farasi na zizi
+1030|Fundi kwato za farasi
+1031|Sayansi na utafiti
+1032|Mtafiti
+1033|Mwanabiolojia
+1034|Mwanakemia
+1035|Mwanafizikia
+1036|Mwanahisabati na mwanatakwimu
+1037|Mwanajiolojia
+1038|Mchumi
+1039|Mwanahistoria na mwanaakiolojia
+1040|Mtaalamu wa hali ya hewa
+1041|Mwanafunzi
+1042|Mstaafu
+1043|Mtunza nyumba
+1044|Mtafuta kazi
+1045|Kibarua
+1046|Mfanyakazi wa msimu
+1047|Mfanyakazi huru
+1048|Kazi nyingine
+1049|Onyesha ukurasa wangu wa biashara kwenye Google na injini nyingine za utafutaji
+1050|Onyesha wasifu wangu kwenye Google na injini nyingine za utafutaji
+1051|Onyesha matangazo yangu kwenye Google na injini nyingine za utafutaji
+1052|Uamuzi ni wako. Zima wakati wowote; injini za utafutaji huondoa ukurasa zikitembelea tena.
+1053|Inatuma…
+1054|Inapakia
+1055|Picha ni kubwa kuliko MB 20. Chagua ndogo zaidi.
+1056|Haikutumwa. Angalia muunganisho wako ujaribu tena.
+1057|taasisi hii ni nini
+1058|Ni kwa ajili ya nini
+1059|Nani anaiendesha
+1060|Unachoweza kufanya hapa
+1061|Pesa
+1062|Nyumbani kwa taifa lako: masoko, taasisi na watu wake.
+1063|Raia. Wanamchagua gavana kila mwezi; hakuna anayemiliki nchi.
+1064|Pitia masoko matano, fungua taasisi, kutana na biashara na vikundi, soma gazeti.
+1065|Kodi ndogo kwa kila mauzo huenda kwenye hazina ya nchi. Raia huamua jinsi inavyotumika.
+1066|Mahali nchi inapoongozwa: uchaguzi, kodi na gazeti la serikali.
+1067|Gavana, anayechaguliwa kwa mwezi mmoja na raia, kura moja kila mmoja.
+1068|Piga kura, gombea, pendekeza raia mwingine, na usome kila uamuzi kwenye gazeti la serikali.
+1069|Gavana huweka kodi ya mauzo (huduma 1 hadi 5%, bidhaa 0.5 hadi 2%) na ushuru wa forodha (0 hadi 5%). Pesa huenda kwenye hazina, kamwe si kwa gavana.
+1070|Pesa za umma za nchi: kila kipimo kilichokusanywa na kila kilichotumika, wazi.
+1071|Gavana hupendekeza kila malipo; raia huyakubali au kuyakataa kwa kura.
+1072|Ona pesa zilikotoka, piga kura kwenye mapendekezo ya matumizi, na kagua kila malipo.
+1073|Malengo matano tu yanaruhusiwa: ruzuku kwa wageni, kutangaza wauzaji wa karibu, mafunzo, zawadi za mashindano na kazi za umma. Gavana hawezi kulipwa kutoka humo.
+1074|Mahali mzozo kati ya mnunuzi na muuzaji unapotatuliwa.
+1075|Raia watatu wanaochaguliwa kwa kura ya bahati kwa kila kesi. Si msimamizi, si gavana.
+1076|Ukiitwa, soma pande zote na upige kura. Ukiwa kwenye mgogoro, eleza upande wako kwenye oda.
+1077|Malipo yenye mgogoro hubaki kwenye akaunti ya dhamana hadi baraza liamue nani ayapokee. Wajumbe bado hawalipwi.
+1078|Mpaka kati ya nchi: kila moja inatoza nini kwa bidhaa zinazonunuliwa nje.
+1079|Gavana wa kila nchi huweka ushuru wa forodha, kati ya 0 na 5%.
+1080|Linganisha ushuru na uone kila nchi inauza na kununua kiasi gani kutoka kwa nyingine.
+1081|Ushuru hulipwa na mnunuzi juu ya bei na huenda kwenye hazina ya nchi ya mnunuzi. Huduma huvuka mipaka bure.
+1082|Ubao wa matangazo wa nchi: matangazo, nafasi za kazi, vinavyotafutwa na matukio.
+1083|Raia yeyote anaweza kuweka, hadi matangazo matatu kwa siku. Gazeti la serikali kando yake ndilo kumbukumbu rasmi.
+1084|Weka tangazo, jibu moja kwa ujumbe, na fuatilia kile serikali iliamua.
+1085|Kuweka ni bure.
+1086|Takwimu za umma za uchumi wote, sawa kwa kila mtu.
+1087|Hakuna anayezihariri: huhesabiwa kutoka leja na oda.
+1088|Ona kiasi kinachozalishwa na kuuzwa, wapi, na jinsi nchi zinavyolinganishwa.
+1089|Kila kiasi kinachoonyeshwa ni USDC ya majaribio wakati wa majaribio.
+1090|Mji au kijiji chako: watu, biashara na matangazo yake.
+1091|Meya anayechaguliwa kila mwezi, raia watatu wakiishi hapa.
+1092|Tafuta biashara za karibu na majirani, gombea umeya, piga kura.
+1093|Mji bado hauna bajeti yake; pesa za umma zinahifadhiwa kwenye hazina ya nchi.
+1094|Uthibitisho kwamba hesabu ya pesa ni sahihi.
+1095|Leja yenyewe: kila malipo huandikwa mara mbili, na jumla lazima zilingane.
+1096|Kagua kwamba pesa iliyotolewa ni sawa na pesa iliyopo, na uone mabadiliko yoyote ya kamisheni yaliyotangazwa.
+1097|Kamisheni ya jukwaa (1.5 hadi 5% kwa soko) hulipia seva, maendeleo na msaada; 49% ya faida hugawanywa kwa raia kupitia bonasi ya mchango.
+1098|Kila nchi hutumia hazina yake kwa kura ya umma tu: gavana hupendekeza malipo na raia huyakubali au kuyakataa.
+1099|Pesa za umma za nchi: zilikotoka, na matumizi ambayo raia hupigia kura.
+1100|Inasubiri kura
+1101|Mapato kwa chanzo
+1102|Kodi ya
+1103|Jumla iliyokusanywa
+1104|Iliyolipwa
+1105|Mapendekezo ya matumizi
+1106|Pendekezo hupita likiwa na ndiyo zaidi ya hapana na angalau wapiga kura watatu. Kisha malipo hufanywa kiotomatiki.
+1107|kwa
+1108|Kura zinafungwa tarehe
+1109|Ndiyo
+1110|Hapana
+1111|Ondoa pendekezo
+1112|Bado hakuna mapendekezo.
+1113|Pendekeza malipo
+1114|Lengo
+1115|Kiasi (USDC)
+1116|Mpokeaji (namba ya uraia)
+1117|Kwa nini malipo haya?
+1118|Malipo moja yanaweza kuwa hadi 30% ya hazina.
+1119|Gavana hawezi kuwa mpokeaji.
+1120|Mapendekezo yaliyoamuliwa
+1121|Bado hakuna malipo yaliyofanywa.
+1122|Miamala ya karibuni
+1123|Bado hakuna kilichosogea.
+1124|Ruzuku kwa wageni
+1125|Kutangaza wauzaji wa karibu
+1126|Mafunzo
+1127|Zawadi za mashindano
+1128|Kazi za umma
+1129|limekataliwa
+1130|limepitwa na muda
+1131|limeondolewa
+1132|Gavana pekee ndiye anaweza kupendekeza malipo.
+1133|Chagua lengo.
+1134|Mpokeaji lazima awe raia wa nchi hii.
+1135|Eleza malipo kwa sentensi moja au mbili.
+1136|Weka kiasi ambacho hazina inaweza kulipa.
+1137|Hadi mapendekezo matatu yanaweza kuwa wazi kwa wakati mmoja.
+1138|Pendekezo hili limefungwa.
+1139|Mpokeaji hawezi kupiga kura kuhusu malipo haya.
+1140|Pendekezo limechapishwa. Raia wanaweza kupiga kura kwa siku tatu.
+1141|Pendekezo limeondolewa.
+1142|Anwani ya ukurasa wangu wa umma
+1143|Anwani ya ukurasa wangu wa biashara
+1144|Herufi, tarakimu na vistari. Hiki ni kiungo unachoshiriki.
+1145|Kiungo cha kushiriki
+1146|Ongeza bidhaa au huduma
+1147|Tumia herufi, tarakimu au vistari 3 hadi 30 kwa anwani yako.
+1148|Anwani hii imechukuliwa. Chagua nyingine.
+1149|Tumia herufi, tarakimu au vistari 3 hadi 40 kwa anwani ya biashara yako.
+1150|Amerika ya Kati na Karibiani
+1151|Nipo tayari kwa kazi
+1152|Kazi gani, lini na wapi
+1153|Vigae na rangi, wikendi, ndani ya km 30 kutoka Cluj
+1154|Huhitaji ukurasa wa biashara. Raia wanaotafuta wafanyakazi wanakuona chini ya Biashara, Wataalamu, Tayari kwa kazi.
+1155|Onyesha CV yangu kwenye ukurasa wangu wa umma
+1156|Onyesha wasifu na CV yangu kwenye Google na injini nyingine za utafutaji
+1157|CV yangu
+1158|Uzoefu wa kazi, elimu na lugha. Ziongeze kwa mkono au zisomwe kutoka faili ya CV yako kwenye Maelezo ya pasipoti.
+1159|Uzoefu wa kazi
+1160|Elimu
+1161|Lugha
+1162|Ongeza uzoefu wa kazi
+1163|Ongeza elimu
+1164|Ongeza lugha
+1165|Kiwango
+1166|lugha ya kwanza, fasaha, B2
+1167|Cheo cha kazi
+1168|Kozi au shahada
+1169|Mwajiri
+1170|Shule au chuo kikuu
+1171|Mji na nchi
+1172|Kuanzia mwaka
+1173|Hadi mwaka
+1174|tupu = hadi sasa
+1175|Ulichofanya
+1176|Ulichosoma
+1177|Ongeza kwenye CV yangu
+1178|sasa
+1179|Tayari kwa kazi
+1180|Wewe tu unaona CV yako hapa. Iwashe kwenye Maelezo yangu ili kila mtu aione.
+1181|Hatukupata mistari ya kazi au elimu yenye tarehe kwenye faili hii. Unaweza kuiongeza kwa mkono chini ya CV yangu.
+1182|Andika angalau kichwa.
+1183|CV yako tayari ina mistari 60. Ondoa mmoja kwanza.
+1184|Imeongezwa kwenye CV yako.
+1185|Mstari wa CV umehifadhiwa.
+1186|Imeondolewa kwenye CV yako.
+1187|Katika hazina
+1188|Kila oda iliyokamilika hulipa kodi ndogo kwa nchi, na wanunuzi wa nje hulipa ushuru wa forodha. Pesa hiyo husubiri hapa hadi raia waamue jinsi ya kuitumia.
+1189|Inakotoka
+1190|Iliyolipwa kwa uamuzi wa raia
+1191|Jinsi pesa inavyotumika
+1192|Hakuna anayetumia hazina peke yake. Kila mzunguko hupitia hatua tano, kila moja na tarehe ya mwisho, na kila hatua ni ya umma.
+1193|Sasa, hadi
+1194|Mzunguko
+1195|Soma mapendekezo hapa chini na uyaunge mkono unayoyataka. Siku za mapendekezo zikiisha, matano yenye uungwaji mkono mkubwa zaidi yanaendelea.
+1196|Bajeti ya mzunguko huu
+1197|nusu ya hazina
+1198|Gavana na baraza huamua kila moja kati ya matano inapata kiasi gani cha bajeti ya mzunguko. Viwango huenda kwenye kura ya raia gavana na wingi wa baraza wakisaini. Wasipoamua kwa wakati, viwango huwekwa kwa uwiano wa uungwaji mkono wa kila pendekezo.
+1199|Vilivyowekwa hadi sasa
+1200|kilichoombwa
+1201|Hifadhi na usaini viwango
+1202|Saini mgawanyo
+1203|Imesainiwa na
+1204|kati ya
+1205|Hivi ndivyo gavana na baraza wanavyopendekeza kugawa pesa. Piga ndiyo ili ilipwe, hapana ili pesa ibaki hazinani. Angalau 51% ya kura zenye uzito huamua; angalau raia watano lazima wapige kura.
+1206|Gavana hakuamua kwa wakati, hivyo viwango viliwekwa kwa uwiano wa uungwaji mkono.
+1207|Jumla
+1208|wapiga kura
+1209|Ndiyo, ilipwe
+1210|Hapana, pesa ibaki
+1211|Unaweza kuibadili hadi kura zifungwe.
+1212|Sauti yako ina uzito
+1213|Inakua pamoja na hadhi yako, hadi mara tatu.
+1214|Mapendekezo
+1215|Matano ya mwisho
+1216|Pesa inakwenda kwa
+1217|uungwaji mkono
+1218|Ondoa
+1219|Imeungwa mkono
+1220|Bado hakuna pendekezo katika mzunguko huu. Raia yeyote mwenye cheo cha Mkazi anaweza kutoa la kwanza.
+1221|Pendekeza jinsi ya kutumia pesa
+1222|Pesa ni kwa ajili ya nini?
+1223|Pesa italipia nini, na raia watapata nini?
+1224|Nani anapokea pesa?
+1225|Biashara ya nchi hii
+1226|Raia
+1227|Kiasi kinachoombwa (USDC)
+1228|Hadi bajeti ya mzunguko
+1229|Pendekezo moja kwa raia kwa mzunguko. Gavana na baraza hawawezi kupokea pesa.
+1230|Chapisha pendekezo
+1231|Ili kupendekeza, unahitaji cheo cha Mkazi (pointi 20 za hadhi) na siku 14 za uraia. Hadi hapo unaweza kuunga mkono mapendekezo.
+1232|Gavana na baraza
+1233|Gavana aliyechaguliwa huteua washauri hadi wanne. Pamoja huweka viwango katika hatua ya 3; hakuna kati yao anayeweza kupokea pesa kutoka mzunguko au kuupigia kura.
+1234|ona wasifu
+1235|Bado hakuna gavana: viwango huwekwa kwa uwiano wa uungwaji mkono.
+1236|mshauri
+1237|Hakuna washauri walioteuliwa.
+1238|Teua mshauri
+1239|Dhidi ya akaunti bandia
+1240|Kila sauti huhesabiwa kwa hadhi ya raia, kutoka mara 1 hadi 3. Akaunti mpya bila oda iliyokamilika, kura au kazi ya baraza huhesabiwa 0.
+1241|Akaunti huhesabiwa kuanzia siku yao ya 14.
+1242|Akaunti kadhaa zilizosajiliwa kutoka mtandao mmoja huhesabiwa mara moja kwa pamoja.
+1243|Atakayepokea pesa hawezi kuunga mkono wala kupigia kura, wala akaunti za mtandao wake.
+1244|Gavana na baraza hawawezi kupokea pesa kutoka mizunguko wanayoiamua.
+1245|Kila malipo ni ingizo la umma kwenye leja, pamoja na jina la aliyeyapokea.
+1246|Kila lengo lina maana gani
+1247|Pesa ilikokwenda
+1248|Mizunguko iliyopita
+1249|Miamala ya karibuni ya akaunti ya hazina
+1250|Oveni mpya kwa mkate wa kijijini
+1251|Namba ya uraia au anwani ya umma, mfano EA00000012
+1252|Namba ya uraia au anwani ya umma
+1253|Ruzuku kwa biashara
+1254|Pesa ya kuanzisha au kukuza biashara ya raia: zana, bidhaa, karakana, tovuti.
+1255|Msaada kwa wageni
+1256|Msukumo wa kwanza kwa raia waliowasili karibuni: zana zao za kwanza au tangazo lao la kwanza.
+1257|Kazi iliyofanywa kwa ajili ya wote katika mji au kijiji, ikilipwa kwa raia anayeifanya: usafi, matengenezo, upandaji miti.
+1258|Mafunzo na kozi
+1259|Kozi, somo au cheti kwa raia wanaotaka kujifunza fani.
+1260|Matangazo yanayoleta wanunuzi kwa wauzaji wa nchi.
+1261|Mashindano na zawadi
+1262|Shindano lenye zawadi: duka bora, picha bora, maoni bora ya mwezi.
+1263|Jamii na utamaduni
+1264|Matukio, vikundi, magazeti ya mtaani na vitu vingine vinavyowaleta raia pamoja.
+1265|Raia yeyote hupendekeza jinsi ya kutumia pesa na nani aipokee. Raia huunga mkono mapendekezo wanayoyapenda.
+1266|Matano ya mwisho
+1267|Mapendekezo matano yenye uungwaji mkono mkubwa zaidi yanaendelea.
+1268|Viwango
+1269|Gavana na baraza huamua kila moja kati ya matano inapata kiasi gani.
+1270|Kura ya raia
+1271|Kila raia hupiga kura kuhusu mgawanyo. Angalau 51% ya kura zenye uzito huamua.
+1272|Malipo
+1273|Pesa hutoka hazinani kwenda kwa kila aliyetajwa, kwenye leja ya umma.
+1274|Gavana pekee ndiye huteua baraza.
+1275|Gavana tayari anaongoza baraza.
+1276|Baraza lina washauri wanne zaidi.
+1277|Mshauri lazima awe raia wa nchi hii mwenye hadhi.
+1278|Mshauri hawezi kuwa amesajiliwa kutoka mtandao wa gavana mwenyewe.
+1279|Gavana au mshauri pekee ndiye anaweza kufanya hivi.
+1280|Mapendekezo yamefungwa kwa mzunguko huu. Mzunguko unaofuata unafunguliwa baada ya kura.
+1281|Ili kupendekeza, unahitaji cheo cha Mkazi (pointi 20 za hadhi) na siku 14 za uraia.
+1282|Chagua pesa ni kwa ajili ya nini.
+1283|Lipe pendekezo kichwa na ueleze kwa sentensi chache pesa italipia nini na raia watapata nini.
+1284|Tayari una pendekezo katika mzunguko huu.
+1285|Ukurasa huo wa biashara haupo.
+1286|Pesa lazima iende kwa raia au biashara ya nchi hii.
+1287|Gavana na baraza hawawezi kupokea pesa kutoka mzunguko wanaouamua.
+1288|Uungwaji mkono umefungwa kwa pendekezo hili.
+1289|Huwezi kuunga mkono pendekezo linalokulipa wewe au mtandao wako.
+1290|Mwandishi pekee ndiye anaweza kuliondoa, na tu wakati mapendekezo yako wazi.
+1291|Viwango huwekwa katika hatua ya 3 ya mzunguko tu.
+1292|Gavana pekee ndiye huweka viwango.
+1293|Lipe angalau pendekezo moja kiasi.
+1294|Bado hakuna mgawanyo wa kusaini.
+1295|Wajumbe wa baraza pekee ndio husaini mgawanyo.
+1296|Hakuna mgawanyo wa kupigia kura sasa.
+1297|Gavana na baraza huweka viwango; kura ni ya raia wengine.
+1298|Ungepokea pesa kutoka mgawanyo huu, hivyo hupigi kura.
+1299|Raia wa nchi hii pekee ndio hushiriki.
+1300|Akaunti hii haishiriki.
+1301|Sauti yako inahesabiwa kuanzia siku yako ya 14 ukiwa raia.
+1302|Sauti yako inahesabiwa ukiwa na hadhi: oda iliyokamilika, kura au kazi ya baraza.
+1303|Pendekezo limechapishwa. Raia wanaweza kuliunga mkono hadi siku za mapendekezo ziishe.
+1304|Uungwaji mkono umeondolewa.
+1305|Viwango vimehifadhiwa na kusainiwa. Vitaenda kwenye kura ya raia wingi wa baraza ukisaini.
+1306|Umesaini mgawanyo.
+1307|Kura yako imerekodiwa. Unaweza kuibadili hadi kura zifungwe.
+1308|Mshauri ameteuliwa.
+1309|Ameondolewa kwenye baraza.
+1310|Raia. Yeyote hupendekeza matumizi, matano yenye uungwaji mkono zaidi yanaendelea, gavana na baraza lake huweka viwango, na raia wote hupigia kura mgawanyo.
+1311|Pendekeza matumizi (ruzuku kwa biashara, kazi za umma, mafunzo na zaidi), unga mkono mapendekezo, pigia kura mgawanyo, na kagua kila malipo.
+1312|Malengo saba, kuanzia ruzuku kwa biashara hadi jamii na utamaduni. Gavana na baraza hawawezi kupokea pesa, na kura zina uzito kwa hadhi hivyo akaunti bandia hazina thamani.
+1313|Pesa za umma za nchi: zinakotoka, jinsi raia wanavyoamua kuzitumia, na zilikokwenda.
+1314|Kinachokusubiri leo, pesa yako na nchi yako.
+1315|Habari
+1316|Kinakusubiri
+1317|hadi
+1318|Pesa yako
+1319|Matoleo yako
+1320|Oda zilizo wazi
+1321|Hakuna kinachokusubiri. Toa kitu, au ona majirani wako wanauza nini.
+1322|Oda za kufikisha
+1323|Uwasilishaji wa kuthibitisha
+1324|Kesi zinazosubiri uamuzi wako
+1325|Ujumbe usiosomwa
+1326|Pigia kura mgawanyo wa hazina
+1327|Unga mkono pendekezo la hazina
+1328|Bado hakuna picha. Matangazo yenye picha huuzika zaidi.
+1329|Muuzaji hajaongeza picha.
+1330|Jinsi kuuza kunavyofanya kazi
+1331|Unachapisha
+1332|Toleo lako linaonekana katika soko unalochagua, nchini kwako na kwenye ukurasa wako wa biashara.
+1333|Mnunuzi analipa kwenye akaunti ya dhamana
+1334|Pesa huhifadhiwa salama hadi kazi au bidhaa ifikishwe. Hakuna anayeweza kuitumia katikati.
+1335|Unafikisha
+1336|Weka alama oda imefikishwa. Kwa kazi kubwa, gawa bei kwa awamu; kila awamu hulipwa ikikamilika.
+1337|Unalipwa
+1338|Mnunuzi akithibitisha, au kiotomatiki baada ya siku 7 bila malalamiko.
+1339|Ada, kwa soko
+1340|Nchi yako pia huchukua kodi ndogo kwa kila mauzo yaliyokamilika, inayowekwa na gavana aliyechaguliwa. Huenda kwenye hazina.
+1341|Ukurasa wa nyumbani
+1342|Econarca iko kwenye matengenezo kwa muda mfupi. Unaweza kuangalia; mabadiliko yamesitishwa.
+1343|Mji
+1344|Uwanja
+1345|Muundo wa zamani
+1346|Inatuma.
+1347|Mji wa
+1348|Gusa jengo kuingia.
+1349|Kwenye uwanja wa mji
+1350|Maeneo mjini
+1351|Chagua nchi yako
+1352|Tafuta nchi
+1353|Ramani ya dunia. Buruta kusogeza, sogeza au bana kukuza, gusa nchi.
+1354|Inapakia ramani
+1355|Kuza
+1356|Punguza
+1357|Dunia nzima
+1358|Nchi zote kama orodha
+1359|Kuna jipya gani kazini kwako au mjini kwako?
+1360|Picha
+1361|Chapisha kama
+1362|ili kuchapisha, kupenda na kutoa maoni.
+1363|maoni
+1364|Uwanja uko kimya. Kuwa wa kwanza kuchapisha.
+1365|Machapisho ya zamani
+1366|Mjini
+1367|Tangaza pia kwenye uwanja wa mji
+1368|Maneno machache kwa uwanja (hiari)
+1369|Ukumbi wa mji
+1370|Mchague gavana, ona baraza likifanya kazi na kodi wanazoweka.
+1371|Pesa ya nchi: kilichoingia, na raia waliamua kukitumia kwa nini.
+1372|Mahakama
+1373|Raia watatu waliochaguliwa kwa kura ya bahati hutatua migogoro kati ya mnunuzi na muuzaji.
+1374|Vibanda vitano: kazi ya mtandaoni, kazi kwenye anwani yako, maduka, mitumba, chakula cha karibu.
+1375|Ukumbi wa mafundi
+1376|Kila biashara na mtaalamu wa nchi, kwa fani na mji.
+1377|Uwanja wa mji
+1378|Kile raia na biashara wanachochapisha leo. Sema kitu, penda, toa maoni.
+1379|Oda zako: fikisha, thibitisha, achilia awamu, fungua mgogoro.
+1380|Benki
+1381|Pochi yako: salio, kila malipo, pesa za majaribio bure wakati wa majaribio.
+1382|Matangazo, kazi na matukio, kando ya gazeti la serikali.
+1383|Nyumba za vilabu
+1384|Vikundi kuzunguka fani, burudani au mahali.
+1385|Bandari
+1386|Biashara na nchi nyingine na ushuru kila moja inaotoza.
+1387|Kituo cha uchunguzi
+1388|Takwimu za uchumi wote, zinazohesabiwa kutoka leja.
+1389|Akaunti hii haiwezi kuchapisha.
+1390|Kiti kitupu
+1391|Gavana huteua washauri hadi wanne kutoka raia wenye hadhi nzuri. Pamoja huweka kiasi kila matumizi ya bajeti yanapata; kisha raia hupiga kura.
+1392|Uchaguzi wa baraza
+1393|Viti vinne. Kila raia ana kura moja ya baraza; wanne wenye kura nyingi zaidi huchaguliwa.
+1394|Gombea baraza
+1395|Utazungumza kwa niaba ya nani barazani?
+1396|Unaweza kugombea wadhifa mmoja katika kila uchaguzi. Kugombea baraza kunakuondoa kwenye orodha ya ugavana.
+1397|Mjumbe wa baraza
+1398|Raia huchagua wajumbe wanne wa baraza, kura moja kila mmoja, ili baraza lizungumze kwa niaba ya zaidi ya wengi. Pamoja na gavana huweka kiasi kila matumizi ya bajeti yanapata; kisha raia hupiga kura.
+1399|Raia humchagua gavana na wajumbe wanne wa baraza kila mwezi. Pamoja huweka viwango katika hatua ya 3; hakuna kati yao anayeweza kupokea pesa kutoka mzunguko au kuupigia kura.
+1400|Jiuzulu
+1401|Bado hakuna baraza lililochaguliwa. Uchaguzi ujao utajaza viti.
+1402|Unagombea baraza.
+1403|Umejiuzulu kutoka baraza.
+1404|Wajumbe wa baraza huchaguliwa na raia. Mjumbe mwenyewe pekee ndiye anaweza kujiuzulu.
+1405|Nchi nyingine
+1406|Unachapisha kwenye uwanja wa nchi nyingine. Unaweza kufanya hivi mara tatu kwa siku.
+1407|Kuwa mwema na usitoke nje ya mada. Maneno machafu, machapisho yanayorudiwa na mafuriko ya viungo husimamishwa kiotomatiki.
+1408|limehaririwa
+1409|Chaguo
+1410|Hisia
+1411|Shiriki
+1412|Kiungo kimenakiliwa.
+1413|Uko hapa
+1414|Picha iliyotangulia
+1415|Picha inayofuata
+1416|Skrini nzima
+1417|mwezi
+1418|Majaribio: bei ziko kwa USDC ya majaribio. Hakuna pesa halisi inayobadilishana mikono hapa; mkikutana ana kwa ana mnaweza pia kukubaliana kulipa kwa pesa za nchi.
+1419|kwa
+1420|maelezo
+1421|Shiriki katika kimoja cha vikundi vyako
+1422|Kikundi
+1423|Maneno machache (hiari)
+1424|Shiriki kwenye kikundi
+1425|Zaidi kutoka kwa muuzaji huyu
+1426|Nakili kiungo
+1427|Mahali kazi inapofanywa au kitu kinapoweza kuonekana. Wanunuzi hutafuta kwa mji.
+1428|Andika kadiri unavyohitaji. Mstari mtupu huanza aya mpya; mstari unaoanza na - huwa kipengele cha orodha.
+1429|Picha (hadi 12)
+1430|Baadhi ya maneno hayakukubaliwa. Toleo tulivu zaidi liko kwenye kisanduku: likague uchapishe tena.
+1431|Viungo vingi mno katika chapisho moja. Weka visizidi vitatu.
+1432|Tafadhali usiandike kila kitu kwa herufi kubwa.
+1433|Tafadhali usirudie herufi au neno moja mara nyingi.
+1434|Tayari umechapisha maandishi haya. Yabadili au chapisha kitu kipya.
+1435|Unaweza kuchapisha kwenye uwanja wa nchi nyingine mara tatu kwa siku.
+1436|Mwandishi pekee ndiye anaweza kubadili chapisho hili.
+1437|Tayari umeandika maoni haya hapa.
+1438|Maoni mengi mno kwa muda mfupi. Subiri kidogo ujaribu tena.
+1439|Mwandishi pekee ndiye anaweza kubadili maoni haya.
+1440|Tayari umechapisha maandishi haya kwenye kikundi hiki.
+1441|Toleo hili limeshirikishwa kwenye kikundi hiki ndani ya siku saba zilizopita.
+1442|Weka kiasi halali
+1443|Kiasi lazima kiwe kati ya 0.01 na 1,000,000
+1444|Weka anwani halali ya barua pepe
+1445|Weka jina la kuonyesha
+1446|Oda hii haina mgogoro.
+1447|Dirisha la USDC ya majaribio limefungwa kwa sasa.
+1448|USDC ya majaribio tayari imepokelewa kwa akaunti hii
+1449|Akaunti ya msimamizi haiwezi kufutwa kutoka tovuti.
+1450|Tangazo halikupatikana
+1451|Huwezi kununua tangazo lako mwenyewe
+1452|Oda hii haiwezi kuwekwa alama imefikishwa
+1453|Oda hii haiwezi kuthibitishwa
+1454|Oda hii haiwezi kurejeshewa pesa
+1455|Oda ambayo bado haijafikishwa pekee ndiyo inaweza kughairiwa.
+1456|Sema kilichoenda vibaya, kwa sentensi moja au mbili.
+1457|Oda hii haiwezi kuwekewa mgogoro.
+1458|Chagua soko
+1459|Weka kichwa
+1460|Weka mji au kijiji ambapo hiki kinatolewa.
+1461|Baadhi ya maneno katika kichwa au maelezo hayakukubaliwa. Tafadhali yaandike upya.
+1462|Toleo hili halipatikani tena.
+1463|Weka namba ya uraia ya mtu unayempendekeza.
+1464|Kitendo kisichojulikana.
+1465|Chagua faili ya CV yako kwanza.
+1466|Hakuna kinachoweza kutumika kilichopatikana kwenye CV hii. Jaza sehemu kwa mkono, au jaribu PDF yenye maandishi halisi.
+1467|Nenosiri si sahihi. Hakuna kilichobadilika.
+1468|Andika sababu ya mabadiliko haya. Hakuna kilichobadilika.
+1469|Hii haionekani kama msimbo wa uthibitisho wa Google.
+1470|Nyumba na fleti
+1471|Magari na vyombo vya usafiri
+1472|Fleti, nyumba, ardhi na ofisi, za kuuza au kupangisha, kutoka kwa wamiliki na madalali.
+1473|Magari, pikipiki, vani na vipuri, kutoka kwa wamiliki na wauzaji.
+1474|Programu na apu
+1475|Leseni za programu
+1476|Fleti
+1477|Nyumba
+1478|Ardhi
+1479|Ofisi na maduka
+1480|Vyumba
+1481|Nyumba za likizo
+1482|Magari
+1483|Pikipiki
+1484|Vani na malori
+1485|Mashine za kilimo
+1486|Vipuri na vifaa
+1487|Boti
+1488|Kuuza au kupangisha
+1489|Eneo (m²)
+1490|Ghorofa
+1491|Mwaka wa ujenzi
+1492|Mfumo wa joto
+1493|Chapa
+1494|Modeli
+1495|Kilomita
+1496|Mafuta
+1497|Gia
+1498|Inauzwa
+1499|Inapangishwa, kwa mwezi
+1500|Petroli
+1501|Dizeli
+1502|Mseto
+1503|Umeme
+1504|Gesi LPG
+1505|Ya mkono
+1506|Ya otomatiki
+1507|Penda
+1508|Napenda sana
+1509|Kuchekesha
+1510|Kushangaza
+1511|Huzuni
+1512|Hongera
+1513|Kituo cha utatuzi
+1514|Kesi iko wapi
+1515|Wafanyakazi
+1516|Hatua inayofuata tarehe
+1517|Muuzaji asipojibu kufikia wakati huo, pesa hurudi kwa mnunuzi kiotomatiki.
+1518|Kama hakuna atakayekata rufaa kufikia wakati huo, uamuzi unaanza kutumika.
+1519|Wakaguzi wasipomaliza kufikia wakati huo, wafanyakazi wa Econarca huamua.
+1520|Fungua kesi
+1521|Kwanza mwandikie muuzaji: matatizo mengi huishia hapo. Fungua kesi mazungumzo yasiposaidia. Pesa hubaki kwenye akaunti ya dhamana hadi kesi itatuliwe.
+1522|Tatizo la aina gani?
+1523|Kilichokubaliwa
+1524|Toleo, bei, tarehe, kilichojumuishwa.
+1525|Kilichoombwa au kubadilishwa baadaye
+1526|Kilichoenda vibaya
+1527|Ushahidi: picha za bidhaa au kazi, picha za skrini za ujumbe (hadi 8)
+1528|Fungua kesi
+1529|Toleo, kama lilivyokuwa
+1530|Tatizo
+1531|Jalada la kesi
+1532|Wafanyakazi wa Econarca
+1533|Ushahidi
+1534|Bado hakuna kitu kwenye jalada.
+1535|Jibu lako
+1536|Kiasi cha kurudisha (kwa marejesho ya sehemu tu)
+1537|Eleza
+1538|Ushahidi (hadi picha 8)
+1539|Tuma jibu langu
+1540|Toleo la muuzaji
+1541|Rudisha sehemu ya pesa
+1542|Rekebisha tatizo kufikia tarehe
+1543|Omba uamuzi
+1544|Inawezekana baada ya muuzaji kujibu, au baada ya siku tatu.
+1545|Kata rufaa dhidi ya uamuzi
+1546|Kwa ukweli mpya tu. Wafanyakazi wa Econarca watapitia kesi nzima.
+1547|Rufaa
+1548|Ongeza ushahidi
+1549|Ongeza kwenye jalada la kesi
+1550|Amua kwa ushahidi na kilichokubaliwa. Majina ya mnunuzi na muuzaji yamefichwa kwako.
+1551|Jinsi kesi zinavyoamuliwa, na sheria zinazokulinda
+1552|Kesi zilizofungwa
+1553|Zilizotatuliwa kati ya pande mbili
+1554|Wakaguzi wenye sifa
+1555|Jinsi tatizo linavyotatuliwa
+1556|Zungumzeni kwanza
+1557|Mwandikie upande mwingine kutoka kwenye oda. Matatizo mengi huishia hapo.
+1558|Fungua kesi yenye ushahidi
+1559|Sema kilichokubaliwa, kilichoombwa baadaye na kilichoenda vibaya; ongeza picha. Pesa hubaki kwenye akaunti ya dhamana.
+1560|Muuzaji ana siku tatu
+1561|Marejesho, marejesho ya sehemu, marekebisho kufikia tarehe, au upande wake pamoja na ushahidi. Kutojibu kunamaanisha marejesho ya kiotomatiki.
+1562|Wakaguzi wenye sifa huamua
+1563|Ukiendelea kutokubaliana, wakaguzi watatu wenye rekodi ndefu na safi huamua: marejesho, kumlipa muuzaji, au kugawa. Si kwa kura ya bahati.
+1564|Rufaa kwa wafanyakazi
+1565|Ndani ya siku mbili, kwa ukweli mpya. Oda za thamani kubwa huenda kwa wafanyakazi wa Econarca kila mara.
+1566|Kesi zako
+1567|Kuwa mkaguzi
+1568|Wakaguzi ni raia wenye rekodi ndefu na safi. Huchaguliwa kwa kila kesi kwa uzoefu katika soko hilo hilo na kwa jinsi walivyokuwa na kesi chache karibuni, kamwe si kwa kura ya bahati, na kamwe kama wamefanya biashara na upande wowote.
+1569|Raia kwa angalau siku 90
+1570|Angalau oda 10 zilizokamilika
+1571|Hakuna kesi iliyopotezwa mwaka uliopita
+1572|Uko kwenye orodha ya wakaguzi.
+1573|Ondoka kwenye orodha
+1574|Mwongozo wa mkaguzi
+1575|Amua kwa kilichokubaliwa na ushahidi uliopo kwenye jalada tu.
+1576|Kukosa uthibitisho wa kufikisha ni hasara kwa muuzaji; kukosa ushahidi wa kasoro ni hasara kwa mnunuzi.
+1577|Chagua kugawa pande zote mbili zikiwa sahihi kwa sehemu.
+1578|Kamwe usiwasiliane na wahusika. Ripoti mgongano wowote wa maslahi na usipige kura.
+1579|Nimesoma mwongozo na nitaufuata.
+1580|Jiunge na wakaguzi
+1581|Bado huwezi kukagua kesi: ona kinachokosekana.
+1582|Econarca huunganisha wanunuzi na wauzaji. Mkataba wa kila oda ni kati ya mnunuzi na muuzaji; Econarca si mhusika wake na haiwajibiki kwa bidhaa au kazi. Econarca hushikilia pesa kwenye akaunti ya dhamana na kuendesha mchakato wa haki na wenye kumbukumbu kuamua nani aipate.
+1583|Hatua na tarehe zake za mwisho
+1584|Mnunuzi hufungua kesi yenye ushahidi. Toleo kama lilivyokuwa oda ilipolipwa huhifadhiwa kwenye jalada.
+1585|Muuzaji ana siku 3 kujibu. Bila jibu, mnunuzi hurejeshewa pesa kiotomatiki.
+1586|Kama hakuna makubaliano, wakaguzi watatu wenye sifa huamua ndani ya siku 3: marejesho, kumlipa muuzaji, au kugawa.
+1587|Uamuzi unaanza kutumika baada ya siku 2 isipokuwa upande mmoja ukate rufaa kwa ukweli mpya; kisha wafanyakazi wa Econarca huamua.
+1588|Oda za USDC 500 au zaidi, na kesi zisizo na wakaguzi wenye sifa wa kutosha, huamuliwa na wafanyakazi wa Econarca.
+1589|Nani anaweza kukagua
+1590|Raia kwa angalau siku 90, mwenye angalau oda 10 zilizokamilika na asiyepoteza kesi mwaka uliopita, aliyesoma mwongozo wa mkaguzi. Kamwe mtu aliyefanya biashara na upande wowote au aliyesajiliwa kutoka mtandao huo huo. Wakaguzi huona kesi bila majina ya wahusika.
+1591|Sheria zinazohusika
+1592|Agizo la EU la Haki za Mtumiaji 2011/83/EU: unaponunua kwa mbali kutoka kwa biashara, kwa kawaida una siku 14 za kujitoa.
+1593|Agizo la EU la Mauzo ya Bidhaa (EU) 2019/771: bidhaa zinazonunuliwa kutoka kwa biashara lazima zilingane na mkataba, na dhamana ya kisheria ya angalau miaka miwili.
+1594|Sheria ya EU ya Huduma za Kidijitali (EU) 2022/2065: masoko ya mtandaoni lazima yawatambue wauzaji wa kibiashara (Kif. 30) na yatoe mfumo wa malalamiko (Kif. 20) na ufikiaji wa utatuzi wa migogoro nje ya mahakama uliothibitishwa kwa maamuzi ya jukwaa (Kif. 21).
+1595|Mauzo kati ya watu wawili binafsi kwa kawaida hayahusiki na sheria ya mtumiaji; makubaliano yao na ushahidi huamua.
+1596|Sheria ya kitaifa ya mtumiaji pia inahusika: nchini Romania, mamlaka ya mtumiaji ANPC na Sheria ya Kiraia; katika kila nchi, chombo chake cha mtumiaji na mahakama zake.
+1597|Jukwaa la EU la utatuzi wa migogoro mtandaoni lilifungwa tarehe 20 Julai 2025. Kwa mgogoro wa mtumiaji na muuzaji wa kibiashara bado unaweza kutumia chombo kilichoidhinishwa cha utatuzi mbadala wa migogoro katika nchi yako, au Kituo cha Mtumiaji cha Ulaya kwa muuzaji katika nchi nyingine ya EU.
+1598|Uamuzi kwenye Econarca hauondoi haki yako ya kwenda mahakamani au kwa mamlaka ya mtumiaji.
+1599|Wakati wa majaribio pesa zote ni USDC ya majaribio. Sheria hizi zitapitiwa na wakili kabla pesa halisi haijawashwa.
+1600|Fungua jalada la kesi
+1601|Mwandikie muuzaji
+1602|Kuna tatizo: fungua kesi
+1603|Econarca ni nini?
+1604|Econarca ni soko na taifa la raia: watu wa {country} hutoa huduma, kazi kwenye anwani, bidhaa, nyumba na magari, na huendesha hazina, ukumbi wa mji na kituo cha utatuzi wao wenyewe.
+1605|Nitapataje kazi au wateja {country}?
+1606|Kuwa raia, chagua fani na mji wako, na uchapishe unachotoa. Wanunuzi hutafuta kwa soko, fani na mji; ukurasa wako wa biashara na CV huwasaidia kukuchagua.
+1607|Pesa yangu inalindwaje?
+1608|Mnunuzi hulipa kwenye akaunti ya dhamana. Pesa humfikia muuzaji mnunuzi akithibitisha, baada ya muda wa kuachilia, au baada ya uamuzi wa kituo cha utatuzi.
+1609|Inagharimu kiasi gani?
+1610|Kuchapisha ni bure. Kamisheni ndogo huchukuliwa kwenye mauzo yaliyokamilika tu, na kodi ya nchi, inayowekwa na gavana aliyechaguliwa, huenda kwenye hazina yake. Viwango vyote ni vya umma kwenye ukurasa wa uwazi.
+1611|Je, ni pesa halisi?
+1612|Bado: majaribio yanaendeshwa kwa USDC ya majaribio. USDC halisi itawashwa Econarca itakapokuwa na raia wa kutosha ili iwe na maana. Mkikutana ana kwa ana, mnaweza pia kukubaliana kulipa kwa pesa za nchi nje ya jukwaa.
+1613|Nani anaendesha {country} kwenye Econarca?
+1614|Raia wake: kila mwezi huchagua gavana na wajumbe wanne wa baraza, na hupiga kura jinsi hazina inavyotumika.
+1615|Maswali kuhusu Econarca {country}
+1616|USDC halisi: bado
+1617|Leo kila salio kwenye Econarca ni USDC ya majaribio: haina thamani na haiwezi kutolewa. Bado unaweza kuchapisha, kununua, kuuza na kutumia kila huduma nayo. Ukikutana na mnunuzi au muuzaji ana kwa ana, mnaweza kukubaliana kulipa kwa pesa za nchi nje ya jukwaa; Econarca haishughulikii pesa hiyo.
+1618|USDC halisi itawashwa Econarca itakapokuwa na raia wa kutosha ili iwe na maana. Kisha utaweza kupokea malipo kwenye pochi zako mwenyewe. Unaweza kuhifadhi anwani zako za USDC hapa sasa, kadhaa ukitaka, na kuziondoa wakati wowote. Econarca kamwe haiulizi funguo zako za siri au maneno ya urejeshaji.
+1619|Ongeza anwani ya USDC
+1620|Mtandao
+1621|Anwani
+1622|Jina (hiari)
+1623|Mfano: pochi ya simu yangu
+1624|Hifadhi anwani
+1625|Taarifa za kisheria
+1626|Kampuni na wafanyabiashara binafsi waliosajiliwa wanaweza kuonyesha taarifa zao rasmi. Hukaguliwa mara moja dhidi ya sajili ya umma: ANAF nchini Romania, VIES kwa namba za VAT za EU.
+1627|Imethibitishwa na
+1628|tarehe
+1629|Jina la kisheria
+1630|Namba ya kampuni (CUI, namba ya usajili)
+1631|Namba ya VAT
+1632|Hifadhi na ukague
+1633|Kampuni iliyothibitishwa
+1634|Namba ya kampuni
+1635|VAT
+1636|haijakaguliwa
+1637|Alifungua kesi
+1638|Aliongeza ushahidi
+1639|Alirudisha pesa
+1640|Alitoa marejesho ya sehemu
+1641|Alitoa kurekebisha
+1642|Alijibu na kupinga
+1643|Alikubali toleo
+1644|Alikataa toleo
+1645|Aliomba uamuzi
+1646|Wakaguzi wamechaguliwa
+1647|Imetumwa kwa wafanyakazi wa Econarca
+1648|Wakaguzi wameamua
+1649|Alikata rufaa
+1650|Wafanyakazi wameamua
+1651|Uamuzi wa kiotomatiki
+1652|Kesi imefungwa
+1653|Kesi imefunguliwa
+1654|Mnunuzi na muuzaji wanazungumza
+1655|Wakaguzi wanaamua
+1656|Muda wa kukata rufaa
+1657|Imefungwa
+1658|Rudisha pesa yote
+1659|Sikubaliani: huu ni upande wangu
+1660|Wafanyakazi wa Econarca wanaamua
+1661|Kesi hii imeshafungwa.
+1662|Mnunuzi na muuzaji pekee ndio wanaweza kuongeza kwenye jalada la kesi.
+1663|Muuzaji pekee ndiye anaweza kujibu kesi hii.
+1664|Kesi tayari iko kwa wakaguzi.
+1665|Toa sehemu ya bei: zaidi ya sifuri na chini ya yote.
+1666|Sema utarekebisha nini na lini.
+1667|Eleza upande wako kwa sentensi moja au mbili.
+1668|Mnunuzi pekee ndiye anaweza kujibu toleo la muuzaji.
+1669|Hakuna toleo linalosubiri jibu.
+1670|Soma mwongozo wa mkaguzi na uweke alama kwenye kisanduku kwanza.
+1671|Mnunuzi na muuzaji pekee ndio wanaweza kuomba uamuzi.
+1672|Muuzaji ana siku tatu kujibu kabla uamuzi haujaombwa.
+1673|Chagua mojawapo ya maamuzi.
+1674|Toa sababu yako kwa sentensi moja au mbili.
+1675|Kesi hii haisubiri wakaguzi.
+1676|Wewe si mkaguzi wa kesi hii, au tayari umepiga kura.
+1677|Mnunuzi na muuzaji pekee ndio wanaweza kukata rufaa.
+1678|Hakuna uamuzi wa kukatia rufaa.
+1679|Rufaa inahitaji ukweli mpya: ueleze kwa sentensi chache.
+1680|Hakuna kampuni yenye CUI hii kwenye sajili ya ANAF.
+1681|Mlipakodi asiye hai kwenye sajili ya ANAF.
+1682|Sajili ya VAT ya nchi hii haijibu sasa. Jaribu tena baadaye.
+1683|Sajili haikufikiwa. Jaribu tena baadaye.
+1684|Bado hakuna sajili ya umma ya bure iliyounganishwa kwa nchi hii. Namba zinaonyeshwa kama ulivyoziweka.
+1685|Tengeneza ukurasa wako wa biashara kwanza.
+1686|Weka namba ya kampuni au namba ya VAT.
+1687|Chagua mtandao wa anwani.
+1688|Hii haionekani kama anwani kwenye mtandao huo. Inakili tena kutoka apu ya pochi yako.
+1689|Anwani kumi zaidi. Ondoa moja kwanza.
+1690|Anwani hii tayari iko kwenye orodha yako.
+1691|Anwani hii haiko kwenye orodha yako.
+1692|Imechapishwa kwenye uwanja wa mji.
+1693|Imeshirikishwa kwenye kikundi.
+1694|Haikufikishwa
+1695|Si kama ilivyoelezwa
+1696|Kazi haijakamilika
+1697|Ubora duni
+1698|Kitu kingine
+1699|Gawa pesa nusu kwa nusu
+1700|Kile muuzaji alichotoa, kama kilivyokuwa kesi ilipofunguliwa (tangazo linaweza kubadilika baadaye).
+1701|Masoko saba: kazi ya mtandaoni, kazi kwenye anwani yako, maduka, mitumba, chakula cha karibu, nyumba na magari.
+1702|Mkaguzi
+1703|Migogoro kati ya mnunuzi na muuzaji hutatuliwa kwanza kwa mazungumzo, kisha na wakaguzi watatu wenye sifa na rekodi ndefu na safi. Kamwe si kwa kura ya bahati.
+1704|Kama kuna tatizo, fungua kesi. Muuzaji anaweza kukurudishia pesa, au wakaguzi watatu wenye sifa wataamua.
+1705|Wakaguzi watatu wenye sifa na rekodi ndefu na safi kwa kila kesi. Si kwa kura ya bahati, si msimamizi, si gavana.
+1706|Malipo yenye mgogoro hubaki kwenye akaunti ya dhamana hadi kesi iamuliwe. Wakaguzi bado hawalipwi.
+1707|Wakaguzi wenye sifa hutatua migogoro kati ya mnunuzi na muuzaji, kwa ushahidi.
+1708|Umesahau nenosiri lako?
+1709|Angalia barua pepe yako.
+1710|Ikiwa kuna akaunti inayotumia anwani hii, tumetuma kiungo cha kuchagua nenosiri jipya. Kinafanya kazi kwa saa moja.
+1711|Isipofika baada ya dakika chache, angalia folda ya barua taka (spam).
+1712|Weka barua pepe ya akaunti yako. Tutakutumia kiungo cha kuchagua nenosiri jipya.
+1713|Tuma kiungo
+1714|Chagua nenosiri jipya
+1715|Kiungo hiki kimeisha muda au kimeshatumika. Omba kipya.
+1716|Tuma kiungo kipya
+1717|Vifaa vingine vilivyoingia kwenye akaunti hii vitatolewa.
+1718|Hifadhi nenosiri jipya
+1719|Msimbo wa authenticator
+1720|Msimbo wa tarakimu 6 kutoka kwenye programu yako ya authenticator
+1721|Misimbo mitano isiyo sahihi inafunga hatua hii kwa dakika 15. Umepoteza simu? Andika kwa support@econarca.com.
+1722|Mawasiliano na ripoti za hitilafu
+1723|Asante. Ujumbe wako umepokelewa.
+1724|Namba
+1725|Tunasoma kila ripoti. Tukihitaji maelezo zaidi, tutajibu kwenye barua pepe yako; angalia pia folda ya barua taka.
+1726|Umepata kitu kisichofanya kazi, au kinachoonekana vibaya? Tuambie ulichofanya na kilichotokea. Picha za skrini zinasaidia sana.
+1727|Inahusu nini?
+1728|Kitu hakifanyi kazi (hitilafu)
+1729|Swali
+1730|Wazo
+1731|Barua pepe yako
+1732|Ukurasa ambapo ilitokea (si lazima)
+1733|Nini kilitokea?
+1734|Picha za skrini au picha (hadi 4)
+1735|Ni timu yetu pekee inayoweza kuziona. Ficha nenosiri na taarifa za siri kabla ya kutuma.
+1736|imethibitishwa
+1737|Thibitisha barua pepe yako: tumetuma kiungo kwa
+1738|Isipofika, angalia folda ya barua taka.
+1739|Tuma tena
+1740|Msimbo wa authenticator (si lazima)
+1741|Imewashwa
+1742|Kuingia kunahitaji msimbo wa tarakimu 6 kutoka kwenye programu yako ya authenticator baada ya nenosiri.
+1743|Zima authenticator
+1744|Msimbo wa sasa wa tarakimu 6
+1745|Zima
+1746|Hatua ya pili hulinda akaunti yako hata mtu akijua nenosiri lako. Ongeza ufunguo huu kwenye programu ya authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), kisha thibitisha kwa msimbo.
+1747|Ufunguo
+1748|Fungua kwenye programu ya authenticator kwenye simu hii
+1749|Msimbo wa tarakimu 6 unaoonyeshwa na programu
+1750|Hifadhi nakala ya ufunguo mahali salama. Ukipoteza simu, andika kwa support@econarca.com nasi tutauweka upya baada ya kuthibitisha kuwa ni wewe.
+1751|Washa
+1752|Ripoti hitilafu
+1753|Tumeshatuma barua pepe tatu saa hii. Subiri kidogo, na angalia folda ya barua taka.
+1754|Thibitisha barua pepe yako kwanza. Tumekutumia kiungo; kikiwa hakijafika, angalia folda ya barua taka au kitume tena kutoka kwenye wasifu wako.
+1755|Majaribio mengi mno. Subiri saa moja kisha ujaribu tena.
+1756|Authenticator tayari imewashwa.
+1757|Authenticator tayari imezimwa.
+1758|Eleza kilichotokea kwa maneno machache.
+1759|Umetuma ripoti nyingi leo. Asante; tutazisoma kabla ya nyingine kufika.
+1760|Ingia tena: hatua ya msimbo imeisha muda baada ya dakika 10.
+1761|Barua pepe yako imethibitishwa. Asante.
+1762|Tumetuma barua pepe tena. Isipofika baada ya dakika chache, angalia folda ya barua taka.
+1763|Nenosiri lako jipya limehifadhiwa. Ingia nalo.
+1764|Authenticator imewashwa. Kuanzia sasa kuingia kutahitaji msimbo.
+1765|Authenticator imezimwa.
+1766|Andika kwa Econarca, au ripoti hitilafu kwa picha za skrini.
+1767|Tumekutumia barua pepe kuthibitisha anwani yako. Isipofika baada ya dakika chache, angalia folda ya barua taka.
+1768|Thibitisha barua pepe yako ya Econarca
+1769|Weka upya nenosiri lako la Econarca
+1770|Tuandikie, au ripoti hitilafu kwa picha za skrini ili tuirekebishe.
+1771|Habari {name},
+1772|Thibitisha anwani yako ya barua pepe ya Econarca kwa kufungua kiungo hiki:
+1773|Kiungo kinafanya kazi kwa saa 48. Kama hukufungua akaunti, puuza barua pepe hii.
+1774|Mtu aliomba kuweka upya nenosiri la akaunti yako ya Econarca. Ili kuchagua nenosiri jipya, fungua kiungo hiki:
+1775|Kiungo kinafanya kazi kwa saa moja na hutumika mara moja tu. Kama si wewe, puuza barua pepe hii; nenosiri lako halitabadilika.
+1776|{country}: huduma, kazi ya eneo husika, bidhaa za duka, vitu vya mtumba na chakula cha karibu vinavyotolewa na raia kwenye Econarca.
+1777|{country}: mji unaoujenga kwa kufanya kazi, kwenye Econarca.
+1778|{country}: yale raia na biashara wanayoweka kwenye Econarca.
+1779|{country}: huduma, kazi na bidhaa kwenye Econarca.
+1780|{city}, {country}: raia, biashara na matangazo kwenye Econarca.
+1781|{country}: fedha za umma kwenye Econarca. Zinatoka wapi, raia wanaamuaje kuzitumia na zilikwenda wapi.
+1782|Jinsi Econarca inavyotatua matatizo kati ya wanunuzi na wauzaji, na sheria zinazolinda pande zote mbili.
+1784|soko la mtandaoni, huduma, kazi za kujitegemea, kazi za karibu, nunua na uza, vitu vya mtumba, chakula cha karibu, maduka, mchezo wa uchumi, raia, uchaguzi
+1785|{country}: huduma, kazi na bidhaa
+1786|Ukurasa wako wa biashara uko tayari. Ongeza unachotoa: kila tangazo linaonekana hapa na linaweza kupatikana kwenye Google.
+1787|Ukurasa wako wa biashara sasa ni kampuni. Alika watu unaofanya nao kazi.
+1788|Kampuni imefungwa. Ukurasa wako wa biashara unabaki.
+1789|Onyesha pia sokoni, si kwenye ukurasa wangu wa biashara pekee
+1790|Vyovyote vile, kipo kwenye ukurasa wako wa biashara na kinaweza kupatikana kwenye Google.
+1791|Kimechapishwa kwenye ukurasa wako wa biashara
+1792|Timu
+1793|Bado hakuna kinachotolewa. Ongeza bidhaa au huduma yako ya kwanza: inaonekana hapa na inaweza kupatikana kwenye Google.
+1794|Unafanya kazi na wengine chini ya jina moja? Geuza ukurasa huu kuwa kampuni na uwaalike. Kila mtu bado analipwa kwa matangazo yake mwenyewe.
+1795|Fanya iwe kampuni
+1796|Kampuni ni ukurasa wako wa biashara wenye timu. Huhitaji kampuni ili kuuza: ukurasa wako wa biashara unatosha. Fanya iwe kampuni unapofanya kazi na wengine chini ya jina moja.
+1797|Ukurasa wake wa biashara unaundwa pamoja nayo.
+1798|Ukurasa wako wa unachouza au kutoa, unapatikana kwenye Google. Ongeza timu ili uwe kampuni.
+1799|kwenye ukurasa wako wa biashara pekee
+1800|Zuia
+1801|Ondoa kizuizi
+1802|Raia waliozuiwa
+1803|Ujumbe umefutwa
+1804|Umemzuia raia huyu. Hawezi kukuandikia.
+1805|Hakuna aliyezuiwa.
+1806|Amezuiwa. Hawezi kukuandikia tena.
+1807|Kizuizi kimeondolewa.
+1808|Ni mtumaji pekee anayeweza kubadilisha ujumbe.
+1809|Ujumbe huu umefutwa.
+1810|{name} amechaguliwa kuwa gavana.
+1811|Uchaguzi umefungwa bila kura. Nafasi inabaki kama ilivyokuwa.
+1812|Hakuna mgombea wa baraza aliyepata kura. Baraza linabaki kama lilivyokuwa.
+1813|Waliochaguliwa kwenye baraza: {names}.
+1814|{name} anagombea ugavana.
+1815|{name} anagombea baraza.
+1816|{name} amekubali pendekezo na anagombea ugavana.
+1817|Ushuru wa forodha umewekwa kuwa {duty}% kwa bidhaa zinazonunuliwa nchi nyingine. Oda mpya tu.
+1818|Kodi zimewekwa kuwa {services}% kwa huduma na {goods}% kwa bidhaa. Oda mpya tu.
+1819|Mwendeshaji ameweka kodi kuwa {services}% kwa huduma na {goods}% kwa bidhaa. Oda mpya tu.
+1820|{name} amechaguliwa kuwa meya wa {city}.
+1821|{name} anagombea umeya wa {city}.
+1822|Kesi {case} imefungwa: pesa zimerudishwa kwa mnunuzi.
+1823|Kesi {case} imefungwa: muuzaji amelipwa.
+1824|Kesi {case} imefungwa: pesa zimegawanywa kati ya mnunuzi na muuzaji.
+1825|{name} amechaguliwa kuwa gavana (serikali ya mfano).
+1826|{name} ameondoka kwenye baraza.
+1827|Pendekezo jipya katika mzunguko wa bajeti {round}: "{title}", USDC {amount} kwa {name}.
+1828|Mzunguko wa bajeti {round}: mgawanyo wa USDC {amount} umewekwa kiotomatiki kulingana na uungaji mkono. Raia wanapiga kura kwa siku {days}.
+1829|Mzunguko wa bajeti {round}: mgawanyo wa USDC {amount} umewekwa na gavana na baraza. Raia wanapiga kura kwa siku {days}.
+1830|Mzunguko wa bajeti {round} umefungwa bila uamuzi: hakuna pendekezo lililoungwa mkono. Mzunguko mpya umefunguliwa.
+1831|Mzunguko wa bajeti {round}: mapendekezo {count} yanaendelea. Gavana na baraza wanaweka kiasi ndani ya USDC {amount}.
+1832|Mzunguko wa bajeti {round} umekwisha muda: walipiga kura raia wachache kuliko {min}. Pesa zinabaki hazinani.
+1833|Mzunguko wa bajeti {round} umekataliwa: {pct}% ndiyo. Pesa zinabaki hazinani.
+1834|Mzunguko wa bajeti {round} umepita kwa {pct}% ndiyo: USDC {amount} zimelipwa kutoka hazina.
+1835|Uchumi wote
+1836|Bei kwa muda
+1837|Fahirisi ya bei: bei ya wastani ya kila soko ikilinganishwa na wiki yake ya kwanza ya biashara (= 100), wiki 12 zilizopita.
+1838|Bado hakuna biashara ya kutosha kuonyesha bei kwa muda.
+1839|Ukurasa huu haupo
+1840|Huenda anwani imeandikwa vibaya, au mmiliki ameuondoa ukurasa.
+1841|Kuna hitilafu upande wetu
+1842|Hakuna kilichopotea na hakuna pesa iliyohamishwa. Rudi ujaribu tena; kama ulikuwa unatuma picha, jaribu ndogo zaidi.
+1843|Faili ni kubwa mno
+1844|Picha zinaweza kuwa hadi MB 20. Chagua ndogo zaidi ujaribu tena.
+1845|Fomu imeisha muda
+1846|Rudi, pakia upya ukurasa na utume tena. Hakuna kilichobadilika.
+1847|Hili haliwezekani
+1848|Rudi ujaribu tena.
+1849|Rudi
+1850|Ikiendelea kutokea, mwandikie {email} na ueleze ulichokuwa ukifanya. Msimbo {code}.
+1851|Mkaguzi amebadilishwa
+1852|Faida huhesabiwa nchi kwa nchi: kinachopatikana katika nchi yako hugawanywa tu kati ya raia wake, na kwako huhesabiwa tu raia uliowaalika katika nchi yako mwenyewe.
+1853|amekupendekeza kwa baraza.
+1854|Namba ya raia au jina kamili
+1855|Hakuna raia wa nchi hii mwenye jina au namba hiyo.
+1856|Waraka mweupe
+1857|Maswali na majibu
+1858|Jinsi ya kutumia Econarca
+1859|Kamisheni ya jukwaa kwa kila soko
+1860|Ilisasishwa mwisho
+1861|Watu huuliza nini kuhusu Econarca: usalama, ada, bonasi ya kila mwezi, uchaguzi, migogoro, usimbaji fiche na USDC halisi.
+1862|Hatua kwa hatua: kuwa raia, uza, nunua kwa usalama, fungua ukurasa wa biashara, tatua tatizo, piga kura, shiriki hazina, alika watu na linda akaunti yako.
+1863|Econarca ni nini, inatatua matatizo gani, uchumi wake, ugawaji wa faida na utawala wake hufanyaje kazi, usalama wake na mpango wa USDC halisi.
+1864|Econarca ni nini
+1865|Econarca ni soko na taifa la raia katika kila nchi duniani.
+1866|Watu hutoa huduma, kazi za papo hapo, bidhaa za duka, vitu vilivyotumika, chakula cha kienyeji, nyumba na magari, na wanunuzi hulipa kupitia akaunti ya dhamana.
+1867|Kila nchi kwenye Econarca huendeshwa na raia wake wenyewe: kila mwezi huchagua gavana na baraza, hupiga kura juu ya matumizi ya hazina yao na hutatua migogoro kupitia wakaguzi wenye sifa.
+1868|Imejengwa na inaendeshwa na Qubitpage. Wakati wa majaribio kila salio ni USDC ya majaribio: hakuna kinachogharimu au kuleta pesa halisi bado.
+1869|Matatizo ambayo watu wanakabili leo
+1870|Ni vigumu kupata kazi ya uaminifu na wateja waaminifu. Mafundi wa kienyeji, wakulima na maduka madogo hutegemea majukwaa makubwa yanayotoza ada kubwa, kuficha sheria na yanayoweza kufunga akaunti bila maelezo.
+1871|Wanunuzi na wauzaji wasiojuana hawana njia salama ya kulipa: upande mmoja daima hubeba hatari ya kutuma pesa au bidhaa kwanza.
+1872|Malipo kati ya nchi ni ya polepole na ghali, na watu wengi hawana akaunti ya benki wala kadi inayofanya kazi nje ya nchi.
+1873|Maoni bandia, akaunti bandia na migogoro isiyo wazi hufanya biashara ya mtandaoni ionekane si salama.
+1874|Raia mara chache huona jinsi pesa za umma zinavyokusanywa na kutumiwa, na wana sauti ndogo juu yake.
+1875|Econarca inatatua nini
+1876|Dhamana kwa kila agizo: pesa za mnunuzi husubiri katika akaunti isiyoegemea upande wowote na hufika kwa muuzaji tu mnunuzi anapothibitisha, muda wa kutoa unapopita au baada ya uamuzi wa mgogoro.
+1877|Ada ndogo na za wazi: kamisheni ndogo huchukuliwa tu kutoka kwa mauzo yaliyokamilika, na kiwango cha kila soko huonyeshwa kabla ya kununua au kuuza.
+1878|Sarafu moja kwa wote: bei na malipo kwa USDC, dola ya kidijitali, ili fundi wa ujenzi wa Romania na mteja wa Brazil wafanye biashara bila maduka ya kubadilisha fedha.
+1879|Migogoro ya haki: kwanza pande mbili huzungumza; kisha wakaguzi wenye rekodi ndefu na safi huamua; kesi za thamani kubwa na rufaa huenda kwa wafanyakazi. Kamwe si kwa bahati nasibu.
+1880|Pesa za umma zilizo wazi: kodi ndogo ya mauzo ya kila nchi huenda kwenye hazina yake yenyewe, na raia huamua jinsi itakavyotumika katika duru za bajeti za wazi ambazo mtu yeyote anaweza kufuatilia kwenye daftari.
+1881|Sehemu ya faida kwa watu wanaoijenga: 49% ya faida ya jukwaa hugawanywa kila mwezi na raia wanaoleta biashara halisi, nchi kwa nchi.
+1882|Uchumi unavyofanya kazi
+1883|Kila malipo huandikwa mara mbili katika daftari la kuingiza pande mbili, hivyo jumla ya akaunti zote hulingana daima. Mtu yeyote anaweza kuangalia kwenye ukurasa wa Uwazi.
+1884|Agizo linapokamilika, muuzaji hupokea bei ukitoa kamisheni ya jukwaa na kodi ya nchi.
+1885|Kamisheni ya jukwaa hulipia seva, maendeleo na msaada. Kinachobaki baada ya gharama ni faida.
+1886|Hesabu hutunzwa nchi kwa nchi. 49% ya faida ya kila nchi hugawanywa tu kati ya raia wa nchi hiyo; mwendeshaji hubaki na 51%.
+1887|Sehemu yako inategemea kamisheni kutoka kwa raia uliowaalika katika nchi yako mwenyewe (katika miezi yao 24 ya kwanza) pamoja na 70% ya kamisheni za mauzo yako mwenyewe, zikizidishwa kwa uaminifu, unaopanda kutoka 1.0 hadi 2.0 katika miezi 24.
+1888|Hakuna anayepata zaidi ya 5% ya mfuko wa nchi wachangiaji wakiwa wengi; kile ambacho raia aliyefikia kikomo hawezi kupata huenda kwa wengine. Kujisajili peke yake hakuleti chochote.
+1889|Jinsi nchi inavyojitawala
+1890|Kila mwezi raia huchagua gavana na baraza la watu wanne. Yeyote anaweza kugombea na yeyote anaweza kupendekeza raia mwingine, ambaye huonekana kwenye orodha tu baada ya kukubali.
+1891|Kura huhesabiwa moja kwa kila mtu: akaunti zilizosajiliwa kutoka mtandao mmoja huhesabiwa pamoja mara moja.
+1892|Gavana huweka kodi za nchi ndani ya mipaka maalum: huduma 1 hadi 5%, bidhaa 0.5 hadi 2%, ushuru wa kuagiza 0 hadi 5%. Mabadiliko yanahusu maagizo mapya tu na huchapishwa katika gazeti rasmi.
+1893|Hazina hutumika katika duru za bajeti: raia hupendekeza matumizi, matano yenye uungwaji mkono zaidi huendelea, gavana na baraza huweka kiasi, na raia wote hupiga kura juu ya mgawanyo mzima.
+1894|Kura za hazina hupimwa kwa sifa, kutoka 1.0 hadi 3.0, hivyo akaunti bandia hazina thamani, na hakuna anayeweza kupiga kura kwa manufaa yake mwenyewe.
+1895|Usalama na teknolojia
+1896|Econarca huendeshwa kwenye seva zake maalum, kwa Python (FastAPI) na hifadhidata ya PostgreSQL nyuma ya seva ya wavuti ya Caddy.
+1897|Miunganisho yote hutumia TLS 1.3 yenye ubadilishanaji wa funguo mseto unaostahimili kompyuta za kwanta (X25519 pamoja na ML-KEM-768), hivyo trafiki iliyorekodiwa hubaki salama hata dhidi ya kompyuta za kwanta za baadaye.
+1898|Seva hufikiwa tu kwa funguo za Ed25519 kupitia SSH inayotoa kwanza ubadilishanaji wa funguo unaostahimili kwanta; nywila haziwezi kutumika kuingia ndani yake.
+1899|Nywila huhifadhiwa kwa scrypt kwa gharama kubwa na kamwe si katika umbo linalosomeka. Kuingia hufungwa baada ya majaribio mabaya yanayorudiwa, na hatua ya pili kwa programu ya uthibitishaji inaweza kuwashwa; wasimamizi huitumia.
+1900|Kila fomu inalindwa dhidi ya kughushiwa, picha zilizopakiwa husimbwa upya, na vichwa vikali vya usalama huzuia tovuti kuwekwa ndani ya kurasa nyingine au kupakia hati za nje.
+1901|Viwango vya kamisheni, ukaguzi wa daftari na takwimu ni wazi kwa wote.
+1902|USDC halisi: mpango
+1903|USDC halisi itawashwa Econarca itakapokuwa na raia wa kutosha ili iwe na maana. Mpaka hapo kila kitu ni pesa za majaribio.
+1904|Kisha kila raia atakuwa na pochi binafsi kwenye Econarca. Unaijaza kwa kutuma USDC kutoka pochi yako mwenyewe au soko la kubadilishana, kwenye moja ya mitandao inayokubaliwa.
+1905|Unaitumia kwenye Econarca kama leo: bei huingia kwenye dhamana na hufika kwa muuzaji agizo linapokamilika.
+1906|Unaweza kutoa wakati wowote kwenda kwenye anwani za USDC ulizohifadhi kwenye pochi yako. Kutoka hapo unaweza kuzihifadhi, kumtumia yeyote au kuzibadilisha kuwa pesa za ndani kwenye soko la kubadilishana au kwa kadi inayokubali USDC, mahali inaporuhusiwa.
+1907|Dhamana kubwa zitahifadhiwa katika akaunti za blockchain zinazohitaji saini mbili kati ya tatu, ukaguzi wa utambulisho utafuata sheria ya kila nchi, na Econarca haitakuomba kamwe funguo zako za siri au maneno ya urejeshaji.
+1908|Je, Econarca ni salama?
+1909|Malipo husubiri kwenye dhamana mpaka agizo likamilike, kila salio hukaguliwa kwa daftari la kuingiza pande mbili, miunganisho hutumia usimbaji fiche unaostahimili kwanta, na migogoro huamuliwa na wakaguzi wenye sifa au wafanyakazi. Wakati wa majaribio ni USDC ya majaribio tu inayotumika, hivyo hakuna pesa halisi iliyo hatarini.
+1910|Je, Econarca ni bure?
+1911|Kujiunga, kuchapisha na kuvinjari ni bure. Kamisheni ndogo huchukuliwa tu kutoka kwa mauzo yaliyokamilika; kiwango cha kila soko ni wazi.
+1912|USDC ni nini?
+1913|USDC ni dola ya kidijitali: USDC moja inakusudiwa kuwa na thamani ya dola moja ya Marekani. Econarca huitumia ili watu wa nchi tofauti wafanye biashara kwa sarafu moja. Wakati wa majaribio USDC yote ni pesa za majaribio.
+1914|Ninapataje pesa kwenye Econarca?
+1915|Uza huduma, kazi, bidhaa au vitu usivyovihitaji tena; fanya kazi kwa kampuni kwenye Econarca; shinda ruzuku kutoka hazina; na pokea bonasi ya mchango ya kila mwezi unapoleta biashara halisi katika nchi yako.
+1916|Bonasi ya kila mwezi inafanyaje kazi?
+1917|Kila mwezi 49% ya faida ya jukwaa katika nchi yako hugawanywa kati ya raia wake kulingana na mchango: kamisheni za mauzo yako mwenyewe huhesabiwa kwa 70%, na kamisheni za raia uliowaalika katika nchi yako huhesabiwa kikamilifu katika miezi yao 24 ya kwanza. Uaminifu huongeza sehemu yako hadi mara mbili katika miaka miwili.
+1918|Kwa nini faida hugawanywa nchi kwa nchi?
+1919|Ili kinachopatikana katika nchi kibaki kwa watu waliokiunda. Nchi yenye wanachama wengi haiwezi kuchukua sehemu ya nchi ndogo.
+1920|Nitalipa ada gani?
+1921|Mnunuzi hulipa bei iliyoorodheshwa. Muuzaji huipokea ukitoa kamisheni ya jukwaa ya soko hilo na kodi ya nchi. Kiasi zote mbili huonyeshwa kwenye kila tangazo kabla ya kununua.
+1922|Pesa zangu zinalindwaje ninaponunua?
+1923|Malipo yako husubiri kwenye dhamana. Muuzaji huyapokea unapothibitisha kupokea, muda wa kutoa unapopita bila malalamiko, au baada ya uamuzi wa mgogoro.
+1924|Nini hutokea kitu kikienda vibaya na agizo?
+1925|Fungua kesi kutoka kwa agizo lako. Muuzaji ana siku tatu kujibu; msipokubaliana, wakaguzi watatu wenye sifa huamua; unaweza kukata rufaa kwa wafanyakazi ukiwa na ukweli mpya.
+1926|Nani anaendesha nchi yangu kwenye Econarca?
+1927|Raia wake. Kila mwezi huchagua gavana na baraza la watu wanne, wanaoweka kodi ndani ya mipaka maalum na kuamua kiasi cha hazina, ambacho kisha raia wote hupigia kura.
+1928|Je, ninaweza kupendekeza mtu mwingine kuwa gavana au mjumbe wa baraza?
+1929|Ndiyo. Katika Bunge, pendekeza raia mwingine kwa namba ya pasipoti au jina kamili. Huonekana kwenye orodha tu baada ya kukubali.
+1930|Je, akaunti bandia zinaweza kushinda uchaguzi au kura?
+1931|Hapana. Kura huhesabiwa moja kwa kila mtu, akaunti za mtandao mmoja huhesabiwa pamoja mara moja, na kura za hazina zinahitaji akaunti ya angalau siku 14 yenye sifa halisi.
+1932|Ninaingiaje kwa usalama zaidi?
+1933|Washa hatua ya pili kwenye akaunti yako: baada ya nywila unaweka msimbo kutoka kwa programu ya uthibitishaji.
+1934|Je, Econarca hutumia usimbaji fiche unaostahimili kwanta?
+1935|Ndiyo. Tovuti hukubaliana ubadilishanaji wa funguo mseto wa X25519 pamoja na ML-KEM-768, na SSH ya seva hutoa kwanza ubadilishanaji wa funguo unaostahimili kwanta.
+1936|Econarca huendeshwa kwa teknolojia gani?
+1937|Python pamoja na FastAPI, hifadhidata ya PostgreSQL yenye daftari la kuingiza pande mbili, na seva ya wavuti ya Caddy kwenye seva za Ubuntu Linux.
+1938|Je, ninaweza kutumia Econarca kwa lugha yangu?
+1939|Ndiyo. Econarca inapatikana kwa lugha 77 na hufunguka kwa lugha ya nchi yako; unaweza kuibadilisha chini ya kila ukurasa.
+1940|Je, ninaweza kufanya biashara na watu wa nchi nyingine?
+1941|Ndiyo. Huduma zinaweza kununuliwa kutoka popote. Bidhaa kutoka nchi nyingine zinaweza kuwa na ushuru wa kuagiza uliowekwa na nchi ya mnunuzi, unaoonyeshwa kabla ya kulipa.
+1942|USDC halisi itafanyaje kazi?
+1943|USDC halisi itawashwa Econarca itakapokuwa na raia wa kutosha ili iwe na maana. utajaza pochi yako ya Econarca kutoka pochi yako ya USDC au soko la kubadilishana, utalipa kupitia dhamana kama leo, na utatoa kwenda kwenye anwani ulizohifadhi wakati wowote.
+1944|Ninawezaje kutumia USDC halisi nje ya Econarca?
+1945|Itoe kwenda pochi yako mwenyewe, kisha mtumie yeyote, ihifadhi, au ibadilishe kuwa pesa za ndani kwenye soko la kubadilishana au kwa kadi inayokubali USDC, mahali sheria inaporuhusu.
+1946|Je, Econarca itawahi kuniomba funguo zangu za siri?
+1947|Kamwe. Econarca haikuombi kamwe funguo zako za siri au maneno ya urejeshaji.
+1948|Nani yuko nyuma ya Econarca?
+1949|Econarca imejengwa na inaendeshwa na Qubitpage. Mawasiliano: support@econarca.com.
+70|Kuwa raia
+1950|Bonyeza Kuwa raia.
+1951|Weka jina, barua pepe na nywila, kisha chagua nchi yako na mji, mji mdogo au kijiji chako.
+1952|Dai USDC yako ya majaribio ya bure kwenye Pochi.
+1953|Uza huduma au bidhaa
+1954|Fungua Uza.
+1955|Chagua soko, andika kichwa na maelezo yaliyo wazi, ongeza picha na weka bei yako.
+1956|Chapisha. Tangazo lako huonekana kwenye soko la nchi yako na kwenye ukurasa wako wa biashara.
+1957|Nunua kwa usalama
+1958|Tafuta unachohitaji Sokoni au kwenye orodha ya Biashara.
+1959|Soma ada zilizoonyeshwa kwenye tangazo na bonyeza Nunua.
+1960|Pesa zako husubiri kwenye dhamana. Thibitisha unapopokea ulichokilipia.
+1961|Fungua ukurasa wa biashara
+1962|Fungua Ukurasa wangu wa biashara na ongeza kazi yako, mji, huduma na picha.
+1963|Ongeza namba ya kampuni yako ili ikaguliwe na ionyeshwe kama kampuni iliyothibitishwa.
+1964|Alika timu yako ili kuifanya kampuni.
+1965|Tatua tatizo
+1966|Fungua agizo na chagua Fungua kesi.
+1967|Eleza kilichokubaliwa na kilichoenda vibaya, na ongeza picha.
+1968|Subiri jibu la muuzaji; usipokubali, omba uamuzi.
+1969|Piga kura na gombea
+1970|Fungua Bunge la nchi yako.
+1971|Mpigie kura gavana mmoja na mjumbe mmoja wa baraza; unaweza kubadilisha kura yako mpaka uchaguzi ufungwe.
+1972|Gombea mwenyewe au pendekeza raia mwingine kwa namba ya pasipoti au jina.
+1973|Shiriki hazina
+1974|Fungua Hazina.
+1975|Pendekeza matumizi: ruzuku kwa biashara, kazi za umma, mafunzo au zawadi, pamoja na mpokeaji na kiasi.
+1976|Unga mkono mapendekezo unayoyapenda na piga kura juu ya mgawanyo wa mwisho.
+1977|Alika watu na pata bonasi
+1978|Fungua Alika na nakili kiungo chako.
+1979|Kishiriki na watu katika nchi yako wanaouza vitu halisi.
+1980|Kila mwezi unapokea sehemu yako ya mfuko wa 49% wa nchi yako, inayoonyeshwa kwenye Pochi.
+1981|Linda akaunti yako
+1982|Fungua mipangilio ya akaunti yako.
+1983|Washa hatua ya pili na changanua msimbo kwa programu ya uthibitishaji.
+1984|Tangu hapo, kuingia huomba msimbo wa tarakimu sita baada ya nywila yako.
+1985|Maombi mengi mno
+1986|Subiri dakika moja kisha ujaribu tena.
+1987|Kiolezo huongeza sehemu zako mwenyewe kwenye fomu ya tangazo, kwa mfano sifa za simu au maelezo ya magari. CSV yake ina safu moja kwa kila sehemu, hivyo unaweza kujaza bidhaa nyingi kwenye jedwali na kuziingiza.
+1988|Akaunti
+1989|Ongeza USDC halisi
+1990|Jumla iliyoongezwa
+1991|AliExpress na Alibaba: kuhamisha orodha ya bidhaa kutoka kituo cha muuzaji.
+1992|Miamala yote ya USDC halisi kwenye Econarca
+1993|Onyesha bidhaa mpya pia kwenye mlisho mkuu (ndani ya kikomo chako cha kila siku)
+1994|Amazon: Hesabu ya bidhaa, Ripoti za hesabu, ripoti ya Matangazo yote au faili ya hesabu.
+1995|Kiasi
+1996|Hali yoyote
+1997|Jedwali lolote lenye safu ya kichwa na safu ya bei.
+1998|Tumia
+1999|Rudi
+2000|Blockchain
+2001|Maduka ya CarphaCom: Bidhaa, Hamisha kwa CSV, kisha upakie hapa.
+2002|Badilisha kwa asilimia, kwa mfano 10 au -15
+2003|Badilisha aina kuu
+2004|Badilisha bei kwa %
+2005|Kagua safu
+2006|Chagua
+2007|Chagua ni ngapi unataka kuongeza. Unajaza fomu moja baada ya nyingine kwenye ukurasa mmoja: picha, kichwa, maelezo, bei na mahali panapoonyeshwa. Hifadhi, na inayofuata itafunguka ikiwa na soko, aina na mahali palepale.
+2008|Nitachagua baadaye
+2009|Chagua cha kufanya
+2010|Msimbo
+2011|Rangi / saizi
+2012|Rangi (zikitenganishwa kwa koma)
+2013|Hali
+2014|Unda kadhaa
+2015|Unda matangazo kadhaa
+2016|Futa kiolezo hiki?
+2017|Futa matangazo {n} kabisa?
+2018|Maelezo
+2019|Pakua CSV yake
+2020|Pakua CSV ya mfano
+2021|Uingizaji wa awali
+2022|Anwani ya Econarca
+2023|Econarca imelinganisha safu zako na sehemu zake. Badilisha zilizokosewa; kichwa na bei pekee ndizo lazima.
+2024|Hariri moja baada ya nyingine
+2025|Hariri kiolezo
+2026|Kila uhamisho wa USDC halisi kati ya Econarca na blockchain, pamoja na kiungo cha kuukagua kwenye kivinjari cha umma.
+2027|Mfano wa kiolezo
+2028|Hamisha kwa CSV
+2029|Sehemu, moja kwa kila mstari
+2030|Faili
+2031|Faili (CSV, TSV, Excel .xlsx, JSON au XML, hadi bidhaa 5000)
+2032|Maliza
+2033|Kutoka
+2034|Milisho ya bidhaa ya Google Merchant (XML) pia inafanya kazi.
+2035|Tayari ziko kwenye jedwali?
+2036|Bei ya juu zaidi
+2037|Matangazo mangapi
+2038|Ninatumia kwa chaguo-msingi
+2039|Ingiza kutoka faili
+2040|Ingiza matangazo
+2041|Ingiza matangazo kutoka faili
+2042|Ingiza bidhaa {n}
+2043|Kuingiza tena faili lilelile husasisha bei, hisa na maandishi ya bidhaa zenye msimbo uleule badala ya kutengeneza nakala.
+2044|Violezo vya matangazo
+2045|Pakia zaidi
+2046|Aina kuu ya bidhaa hizi (kwa utafutaji na mlisho mkuu)
+2047|Mlisho mkuu leo: {n} kati ya {max} zimetumika. Matangazo yanayozidi kikomo yanabaki kwenye duka lako na kwenye utafutaji.
+2048|Anwani zangu za USDC
+2049|Uhamisho wangu kwenye blockchain
+2050|Aina za duka langu
+2051|Jina
+2052|Mpya
+2053|Aina mpya
+2054|Bei mpya kwa USDC
+2055|Kiolezo kipya
+2056|Bado hakuna uhamisho.
+2057|Hakuna kinacholingana. Jaribu maneno mengine au aina nyingine.
+2058|Za zamani zaidi
+2059|USDC pekee kwenye mtandao huu. Sarafu au mitandao mingine hupotea. Uhamisho kwenye blockchain hauwezi kurudishwa.
+2060|Kwenye duka langu pekee
+2061|Zangu pekee
+2062|Wazi
+2063|Kurasa
+2064|Imewekwa
+2065|Simu
+2066|Picha
+2067|Picha za faili hupakuliwa chinichini; zitaonekana kwenye matangazo baada ya dakika chache.
+2068|PrestaShop na OpenCart: kuhamisha katalogi kwa CSV.
+2069|Onyesho la awali
+2070|Iliyotangulia
+2071|Bei kwenye faili ziko kwa {c}. 1 {c} ni USDC ngapi?
+2072|Maelezo ya bidhaa: msimbo, hisa, hali, rangi, saizi
+2073|Bidhaa huonekana kila wakati kwenye duka lako na kwenye utafutaji. Aina kutoka faili zinakuwa aina za duka lako.
+2074|Weka kwenye aina ya duka
+2075|Hariri haraka
+2076|Soma faili
+2077|USDC halisi
+2078|USDC halisi bado haijawashwa. Kwa sasa kila kitu kwenye Econarca ni USDC ya majaribio; ukurasa huu utajaa USDC halisi itakapoanza.
+2079|Kanuni za kituo cha utatuzi
+2080|Mstari
+2081|Mistari
+2082|Mistari iliyorukwa
+2083|Mistari itakayorukwa
+2084|Hifadhi na umalize
+2085|Hifadhi na inayofuata
+2086|Kwanza hifadhi hapa chini mojawapo ya anwani zako za USDC.
+2087|Hifadhi kiolezo
+2088|Tafuta kwa jina au msimbo
+2089|Ona matangazo yangu
+2090|Chagua
+2091|Chagua yote kwenye ukurasa huu
+2092|Uza kwa USDC halisi
+2093|Tuma USDC kwenye mtandao wa {net} kwa anwani hii, kutoka mojawapo ya anwani zilizohifadhiwa hapa chini. Itaongezwa kwenye salio lako baada ya uthibitisho kadhaa.
+2094|Weka bei
+2095|Weka hisa
+2096|Aina ya duka
+2097|Jina la aina ya duka (tupu = hakuna)
+2098|Shopify: Products, Export.
+2099|Onyesha kwenye mlisho mkuu
+2100|Saizi (zikitenganishwa kwa koma)
+2101|Zimerukwa
+2102|Imeisha
+2103|Mwanzo
+2104|Hisa
+2105|Hisa (tupu = haihesabiwi)
+2106|Simama hapa
+2107|Msaada
+2108|Kiolezo (si lazima)
+2109|Violezo na aina
+2110|Violezo na aina za duka
+2111|USDC ya majaribio
+2112|Salio la anwani ya Econarca kwenye kivinjari lazima kila wakati litoshe USDC halisi ya raia wote; ukaguzi wa leja kwenye ukurasa wa Uwazi unaonyesha ndani ya hesabu.
+2113|Muhuri huchorwa upya kila raia anapojiunga.
+2114|Uingizaji huu umeghairiwa.
+2115|Weka alama angalau tangazo moja kwanza.
+2116|Kwa anwani yangu
+2117|Uhamisho
+2118|Kwanza washa hatua ya pili (msimbo wa kithibitishaji) kwenye akaunti yako.
+2119|Kivinjari cha USDC
+2120|Sasisha onyesho la awali
+2121|Imesasishwa
+2122|Pakia faili ya bidhaa kutoka duka lako jingine au jedwali ulilojaza. Econarca hutambua safu yenyewe; unazikagua na kuona onyesho la awali kabla chochote hakijachapishwa.
+2123|Tumia matokeo yote {n}
+2124|Tumia mojawapo ya violezo vyangu
+2125|Nini
+2126|Lini
+2127|Lini (UTC)
+2128|Faili inaweza kutoka wapi
+2129|Ikiwa na rangi au saizi, mnunuzi huchagua moja kabla ya kulipa. Ikiwa na hisa, tangazo huonyesha Imeisha inapofika sifuri.
+2130|Jumla iliyotolewa
+2131|WooCommerce: Bidhaa, Hamisha (CSV).
+2132|Andika jina la sehemu moja kila mstari. Ongeza nukta mbili na chaguo zilizotenganishwa kwa koma kwa orodha, (namba) kwa namba, na * mwishoni ikiwa ni lazima. Mfano: Rangi: Nyeusi, Nyeupe *
+2133|Msimbo wako (SKU)
+2134|Nchi yako inakisiwa kutoka anwani yako ya intaneti ili tovuti ifunguke kwa lugha yako; unaweza kubadilisha vyote viwili wakati wowote.
+2135|Aina zako mwenyewe, zinazoonyeshwa kwenye ukurasa wa duka lako. Aina kuu za Econarca zinabaki vilevile kwa utafutaji na mlisho mkuu.
+2136|eBay: Seller Hub, Ripoti, Vipakuliwa, matangazo hai (CSV) au faili ya File Exchange.
+2137|sehemu
+2138|matangazo
+2139|imeundwa na
+2140|haipo kwenye faili
+2141|bado haijawekwa
+2142|ukurasa {p} wa {n}
+2143|imependekezwa na
+2144|halisi
+2145|USDC halisi
+2146|raundi
+2147|wafanyakazi
+2148|hisa
+2149|USDC ya majaribio
+2150|ndiyo
+2151|Matangazo mapya {a}, {b} yamesasishwa, {c} yamerukwa.
+2152|Bidhaa {a} ziko tayari, mistari {b} itarukwa.
+2153|Matangazo {n}
+2154|Mistari {n}
+2155|Masoko na mitandao ya kijamii
+2156|Sheria na makaratasi
+2157|Muziki na sauti
+2158|Utawala na huduma kwa wateja
+2159|Kuhamisha na usafiri
+2160|Ukarabati wa vifaa na simu
+2161|Nywele na urembo
+2162|Malezi na kulea watoto
+2163|Matukio na upishi
+2164|Msaada wa kompyuta
+2165|Ukarabati wa magari
+2166|Simu na vifaa
+2167|Kompyuta na tablet
+2168|Vifaa vya nyumbani
+2169|Bustani na jifanyie mwenyewe
+2170|Zana
+2171|Watoto wachanga na watoto
+2172|Vinyago na michezo
+2173|Viatu na mikoba
+2174|Vitabu, filamu na muziki
+2175|Ofisi na shule
+2176|Vipuri na vifaa vya magari
+2177|Sanaa na vitu vya kukusanya
+2178|Viwanda na biashara
+2179|Sherehe na zawadi
+2180|Nyumba na bustani
+2181|Vinywaji
+2182|Nyama na samaki
+2183|Kazi za mikono za kienyeji
+2184|Mpya, nyingine (sanduku limefunguliwa)
+2185|Imekarabatiwa
+2186|Imetumika
+2187|Kwa vipuri au haifanyi kazi
+2188|Sehemu yako
+2189|Kila kinachohesabiwa kwa sehemu yako ya mfuko wa wachangiaji, na kila kisichohesabiwa, pamoja na tarehe. Malipo huingia kwenye salio lako la Econarca.
+2190|Jinsi sehemu yako inavyohesabiwa
+2191|Mauzo yako mwenyewe: pesa za mnunuzi zinapotolewa kwako, Econarca huchukua kamisheni yake. Asilimia 70 ya kamisheni hiyo huhesabiwa kama pointi zako.
+2192|Watu uliowaalika: raia uliyemwalika, anayeishi katika nchi yako, anapouza kitu, kamisheni yote huhesabiwa kama pointi zako katika miezi 24 ya kwanza ya raia huyo.
+2193|Uaminifu: pointi zako huzidishwa kwa 1.0 katika mwezi wako wa kwanza kama raia na hupanda polepole hadi 2.0 baada ya miezi 24.
+2194|Mfuko wa nchi: kila mwezi, {p}% ya faida iliyopatikana katika nchi yako hugawanywa kwa raia wake kulingana na pointi zao. Wachangiaji wakiwa 20 au zaidi, hakuna anayepata zaidi ya 5% ya mfuko.
+2195|Lini: mauzo huhesabiwa katika mwezi ambao pesa zilitolewa kwa muuzaji. Mwezi huo hulipwa siku {d} baada ya kuisha, baada ya Econarca kuukagua. Mauzo yaliyorejeshewa pesa au kughairiwa hayahesabiwi kamwe, na mauzo ambayo bado yako kwenye amana au mzozo huhesabiwa tu pesa zinapotolewa.
+2196|Mfano kuanzia mwanzo hadi mwisho
+2197|Mwezi Machi unauza bidhaa kwa USDC 200. Kamisheni ya maduka ni {r}%, kwa hiyo Econarca huchukua USDC {f}: unapata pointi {p} (70%).
+2198|Ana, uliyemwalika, anauza kwa USDC 500 mwezi Machi. Econarca huchukua USDC {f}: unapata pointi {f} (100%, ni mwezi wake wa 3).
+2199|Umekuwa raia kwa miezi 12, kwa hiyo uaminifu ni 1.5: ({a} + {b}) x 1.5 = pointi {c}.
+2200|Raia wote wa nchi yako kwa pamoja wana pointi {t} mwezi Machi na mfuko wa nchi kwa Machi ni USDC 1,000. Sehemu yako: {c} / {t} = 1%, yaani USDC 10.00.
+2201|Machi huisha tarehe 31 Machi; baada ya kusubiri siku {d}, mwezi unaweza kulipwa kuanzia 30 Aprili. Econarca ikishaukagua, USDC 10.00 huingia kwenye salio lako. Kama mnunuzi wa Ana angerejeshewa pesa, mauzo yake yasingehesabiwa na ungepata kidogo.
+2202|Econarca hukagua kila malipo kabla ya kuyafanya na inaweza kuzuia malipo, kwa mfano inapoona mauzo bandia kati ya akaunti zilizounganishwa. Hakuna kinacholipwa kwa kujisajili peke yake.
+2203|Mwezi kwa mwezi
+2204|Mwezi
+2205|Mauzo yako: kamisheni
+2206|Raia walioalikwa: kamisheni
+2207|Uaminifu
+2208|Pointi
+2209|Malipo
+2210|hakuna mwezi huu
+2211|inakaguliwa
+2212|kuanzia
+2213|Bado huna pointi. Huanza na mauzo yako ya kwanza yaliyotolewa au mauzo ya kwanza ya raia uliyemwalika.
+2214|Mauzo yanayohesabiwa kwako
+2215|Mauzo
+2216|Kamisheni
+2217|Hali
+2218|Huhesabiwa katika
+2219|wewe
+2220|majaribio
+2221|katika mzozo
+2222|hulipwa kuanzia
+2223|haihesabiwi
+2224|pesa zinapotolewa
+2225|Bado hakuna kitu.
+2226|Alijiunga
+2227|Huhesabiwa kwako hadi
+2228|Mauzo yaliyokamilika
+2229|Kamisheni kutoka kwao
+2230|anaishi nchi nyingine: haihesabiwi
+2231|Malipo yaliyopokelewa
+2232|Ililipwa
+2233|Ada za mtandao na kamisheni za Econarca
+2234|Kuna gharama mbili tofauti, na hazichanganywi kamwe.
+2235|Kamisheni ya Econarca
+2236|Asilimia ya kila mauzo ambayo Econarca huchukua pesa zinapotolewa kwa muuzaji. Viwango viko wazi kwenye ukurasa wa Uwazi. Sehemu ya faida ya kamisheni hugawanywa na raia wanaochangia.
+2237|Ada ya mtandao
+2238|USDC iko kwenye blockchain. Kila uhamisho kwenye blockchain hugharimu ada ndogo inayolipwa kwa mtandao (si kwa Econarca). Kwenye mtandao unaotumiwa na Econarca, kwa kawaida ni sehemu ndogo ya senti; Econarca huonyesha ada kabla hujathibitisha.
+2239|Kinachotokea
+2240|Kwenye blockchain?
+2241|Ada ya mtandao
+2242|Unaweka USDC kutoka kwenye pochi yako au soko la ubadilishaji kwenda anwani yako ya Econarca
+2243|Pochi yako au soko lako hulipia uhamisho kwenda anwani yako. Kuuhamishia kwenye pochi ya amana ya Econarca kunagharimu ada ndogo ya pili, inayokatwa kutoka kiasi kilichopokelewa.
+2244|Unanunua kitu: pesa huenda kwenye amana
+2245|hapana
+2246|hakuna: USDC tayari iko kwenye pochi ya amana ya Econarca; kumbukumbu tu hubadilika
+2247|Pesa hutolewa kwa muuzaji
+2248|hakuna
+2249|Mnunuzi anarejeshewa pesa
+2250|Unapokea sehemu yako ya mfuko wa wachangiaji
+2251|hakuna: huingia kwenye salio lako la Econarca
+2252|Unatuma USDC nje: kwenye pochi yako, kwa mtu mwingine au soko la ubadilishaji
+2253|unalipa wewe, huonyeshwa kabla ya kuthibitisha na huongezwa kwenye kiasi
+2254|Econarca huhifadhi USDC ya kila raia kwenye pochi yake ya amana, kwa hiyo ununuzi, mauzo, marejesho na malipo ndani ya Econarca hayasogezi sarafu kwenye blockchain na hayana ada ya mtandao. Blockchain hutumika tu USDC inapoingia au kutoka. Kila uhamisho wa namna hiyo umeorodheshwa kwenye kichunguzi cha umma.
+2255|Pokea USDC
+2256|Anwani yako binafsi ya USDC. Tuma USDC kwake kutoka pochi au soko lolote, kwenye mtandao wa {net} pekee.
+2257|Ada ya mtandao: mtandao humtoza mtumaji kwa uhamisho kwenda anwani hii. Kisha Econarca huhamisha USDC kwenda pochi yake ya amana, jambo linalogharimu sasa takriban USDC {f}; hukatwa kutoka kiasi kilichopokelewa. Econarca haichukui chochote.
+2258|Pata anwani yako ya USDC ili kupokea pesa kutoka pochi au soko lolote.
+2259|Unda anwani yangu ya USDC
+2260|Tuma USDC
+2261|Kwenda anwani: pochi yako, pochi ya mtu mwingine au soko la ubadilishaji
+2262|Ada ya mtandao sasa: USDC {f}, huongezwa kwenye kiasi na kulipwa kwa mtandao, si kwa Econarca.
+2263|Jumla inayokatwa kwenye salio lako
+2264|ada ya mtandao
+2265|Hakuna kinacholipwa kwa kujisajili peke yake.
+2266|Sehemu yako: jinsi inavyohesabiwa, pamoja na mfano
+2267|Ada za mtandao
+2268|Anwani yako binafsi ya USDC iko tayari.
+2269|Anwani binafsi bado hazijawa tayari. Jaribu tena baadaye.
+2270|Hiyo ni anwani ndani ya Econarca. Kumlipa raia, tumia Econarca yenyewe: haina ada ya mtandao.
+2271|Anwani lazima iwe 0x ikifuatwa na herufi na tarakimu 40.
+2272|Imehamishiwa kwenye pochi ya amana
+2273|Ada ya mtandao imelipwa kwa uhamisho
+2274|Salio lako lazima litoshe kiasi na ada ya mtandao.
+2275|Hakuna barua pepe za mauzo.
+2276|Matoleo yasiyoombwa ya huduma za wavuti, SEO, masoko na mengine kama hayo huwekwa kiotomatiki kwenye orodha nyeusi na kuripotiwa kama barua taka kwa mtoa huduma wa barua pepe wa mtumaji.
+2277|Econarca hujenga na kuendesha huduma hizi yenyewe. Ukitaka kuthibitisha ujuzi wako wa SEO au masoko, kuwa raia na ulete watu halisi wanaofanya biashara hapa: unapata kamisheni kwenye miamala yao, na hiyo ndiyo njia pekee huduma zinavyolipwa kwenye Econarca.
+2278|Econarca ni ubunifu unaoweza kusaidia kuujenga kwa maisha bora, au unaweza kupita tu.
+2279|Ni raia wenye akaunti ya Econarca pekee wanaoweza kutuma ujumbe na ripoti. Ingia au kuwa raia kwanza.
+2280|Ukaguzi wa barua taka: andika jibu la kujumlisha
+2281|Ujumbe unaonekana kuwa wa kiotomatiki na haukutumwa.
+2282|Ukaguzi umeisha muda. Tatua hesabu mpya na utume tena.
+2283|Fomu ilitumwa haraka mno. Subiri kidogo na utume tena.
+2284|Jibu si sahihi. Jaribu hesabu mpya.
+2285|Watu halisi pekee.
+2286|Kila akaunti ni ya mtu au kampuni halisi yenye utambulisho halisi. Akaunti zilizofunguliwa kutuma barua taka kwenye mifumo yetu hufutwa, hupigwa marufuku maisha yote na huripotiwa kwa mamlaka.
+2287|Mpaka uthibitishe utambulisho wako kwa kitambulisho au hati za kampuni, unaweza kuchapisha kwenye kurasa za pamoja kama mlisho mara moja tu kila siku mbili.
+2288|Ninajisajili kwa utambulisho wangu halisi na ninakubali sheria hizi.
+2289|Thibitisha kwamba unajisajili kwa utambulisho wako halisi na unakubali sheria za kupinga barua taka.
+2290|Barua taka kuhusu huduma za wavuti, SEO au masoko huwekwa kwenye orodha nyeusi na kuripotiwa kiotomatiki. Unataka kuthibitisha ujuzi wako? Kuwa raia, leta watu halisi wanaofanya biashara, na upate kamisheni.
+2291|Matangazo
+2292|Kitambulisho cha mnyororo
+2293|Econarca hutuma kwenye mtandao wa {net} pekee. Hakikisha pochi au soko unalotumia linapokea USDC kwenye {net}; vinginevyo pesa zinaweza kupotea.
+2294|Anwani inayopokea inakubali USDC kwenye {net}.
+2295|Thibitisha kwamba anwani inayopokea inakubali USDC kwenye mtandao huu.
+2296|Ushuru wa mchezoni na forodha halisi ni vitu viwili tofauti.
+2297|Ushuru wa kuingiza na kusafirisha nje wa Econarca ni sehemu ya mchezo: gavana wa kila nchi, aliyechaguliwa na raia wake, huweka kiwango, na pesa huingia kwenye hazina ya nchi hiyo, ambayo hugawanywa kwa raia kwa manufaa ya wote.
+2298|Ushuru halisi wa forodha, VAT na sheria za bidhaa halisi zinazotumwa kati ya nchi halisi ni jambo tofauti. Nchi halisi huziweka nje ya Econarca, na mnunuzi na muuzaji lazima wazifuate. Econarca haizikusanyi, na ushuru wa mchezoni hauzibadilishi.
+2299|Ushuru wa kuingiza ni ushuru wa mchezoni wa nchi ya mnunuzi. Ushuru halisi wa forodha na kodi za kusafirisha bidhaa halisi ni tofauti na hufuata sheria za nchi halisi.
+2300|Zaidi
+2301|Huu ni ushuru wa mchezoni; huingia kwenye hazina ya nchi yako. Forodha halisi kwa bidhaa halisi huwekwa na nchi halisi, si hapa.
+2302|mchezoni, kwenye hazina; forodha halisi ni tofauti
+2303|Viwango vya kubadilisha fedha
+2304|Thamani ya USDC 1 kwa sarafu halisi. USDC ni dola ya kidijitali: USDC 1 inaweza kubadilishwa kwa dola 1 ya Marekani. Viwango hubadilika kila siku; benki au soko lako linaweza kutoa kiwango tofauti kidogo.
+2305|Sarafu
+2306|nchi yako
+2307|Thamani ya USDC 1 kwa euro, dola, yen na sarafu nyingine zote, husasishwa kila siku.
+2308|Thibitisha utambulisho wako
+2309|Econarca ni kwa watu halisi na kampuni halisi. Raia waliothibitishwa huchapisha bila kizuizi; mpaka hapo unaweza kuchapisha kwenye kurasa za pamoja kama mlisho na uwanja mara moja kila siku mbili.
+2310|Utambulisho wako umethibitishwa.
+2311|Hati zako zinasubiri kukaguliwa.
+2312|Utapokea barua pepe zikishakaguliwa.
+2313|Hati zako za mwisho hazikukubaliwa.
+2314|Ninathibitisha
+2315|mimi mwenyewe, kwa kitambulisho
+2316|kampuni yangu, kwa hati zake za usajili
+2317|Jina kamili la kisheria, au jina lililosajiliwa la kampuni
+2318|Hati
+2319|Kitambulisho
+2320|Leseni ya udereva
+2321|Cheti cha usajili wa kampuni
+2322|Nambari ya usajili wa kampuni (kampuni pekee)
+2323|Picha za hati: mbele, nyuma, na picha yako ukiishika (hadi 3)
+2324|Timu ya ukaguzi ya Econarca pekee ndiyo huona picha hizi. Hufutwa siku 30 baada ya uamuzi; matokeo pekee ndiyo huhifadhiwa.
+2325|Tuma kwa ukaguzi
+2326|Utambulisho umethibitishwa
+2327|Asante. Hati zako zinasubiri kukaguliwa; utapokea ujumbe zikishakaguliwa.
+2328|Mpaka utambulisho wako uthibitishwe unaweza kuchapisha hapa mara moja kila siku mbili. Thibitisha utambulisho wako ili uchapishe zaidi.
+2329|Utambulisho wako umeshathibitishwa.
+2330|Hati zako tayari zinasubiri kukaguliwa.
+2331|Andika jina lako kamili la kisheria, au jina lililosajiliwa la kampuni.
+2332|Andika nambari ya usajili wa kampuni.
+2333|Ongeza picha ya hati.
+2334|Kutoa pesa kwenye akaunti yako kumesimamishwa wakati Econarca inaikagua. Andikia msaada ukihitaji usaidizi.
+2335|Inayoweza kutolewa: USDC {a}. Imeshikiliwa kutoka mauzo ya karibuni: USDC {h}, huru tarehe {d}.
+2336|Pesa za mauzo zinaweza kutolewa siku {n} baada ya pesa za mnunuzi kuachiliwa kwako. Wauzaji wapya husubiri siku 14; baada ya siku 90 na mauzo 10 yaliyokamilika bila kushindwa mgogoro, ni siku 7. Hii huwalinda wanunuzi na wauzaji waaminifu dhidi ya ulaghai.
+2337|Sehemu ya salio lako inatokana na mauzo ya karibuni na bado imeshikiliwa. Utaweza kuitoa muda wa kushikilia ukiisha; tarehe iko kwenye pochi yako.
+2338|Imelipwa, inasubiri muuzaji
+2339|Agizo linaandaliwa
+2340|Imetumwa
+2341|Imefikishwa
+2342|Imepokelewa
+2343|Hali kwa msafirishaji
+2344|Ninaandaa agizo
+2345|Kwa vifurushi, weka nambari ya ufuatiliaji kutoka kwa msafirishaji au posta. Econarca hufuatilia kifurushi na huweka agizo kama limefikishwa msafirishaji anapofanya hivyo.
+2346|Imekabidhiwa ana kwa ana, bila msafirishaji
+2347|Weka alama imetumwa
+2348|Agizo hili haliwezi kubadilishwa sasa.
+2349|Weka nambari ya ufuatiliaji kutoka kwa msafirishaji au posta, au chagua kukabidhi ana kwa ana.
+2350|Mnunuzi anaona kwamba unaandaa agizo.
+2351|Imewekwa alama imetumwa. Mnunuzi anaweza kufuatilia kifurushi.
+2352|Ankara
+2353|Ankara
+2354|Biashara inapouza kwenye Econarca, ankara hutolewa kiotomatiki mauzo yanapokamilika, ikiwa na taarifa za pande zote mbili na kiasi kwa USDC na kwa sarafu ya ndani ya kila upande wakati huo. Muuzaji na mnunuzi huipata hapa na wanaweza kuichapisha au kuihifadhi kama PDF.
+2355|Taarifa zako za ankara
+2356|Nambari ya kodi au VAT (si lazima)
+2357|Ukiacha wazi, Econarca hutumia utambulisho wako uliothibitishwa, taarifa za kampuni kwenye ukurasa wa duka lako, na mji na nchi yako.
+2358|Tarehe
+2359|Jaribio
+2360|Bado hakuna ankara. Zinaonekana mauzo ya biashara yanapokamilika.
+2361|Ili kutoa ankara kwa mauzo yako, fungua ukurasa wa duka.
+2362|Ukurasa wa duka
+2363|Chapisha au hifadhi kama PDF
+2364|USDC ya majaribio: hakuna pesa halisi iliyolipwa. Hii si hati ya kodi.
+2365|Nambari ya kodi au VAT
+2366|Utambulisho umethibitishwa kwenye Econarca
+2367|Idadi
+2368|Thamani kwa sarafu ya ndani wakati wa mauzo
+2369|USDC ni dola ya kidijitali (USDC 1 = dola 1 ya Marekani). Viwango vilirekodiwa {at}, chanzo: {src}. Mamlaka yako ya kodi inaweza kutaka kiwango chake rasmi (kwa mfano kiwango cha benki kuu cha siku hiyo).
+2370|Imetolewa kiotomatiki na Econarca kutoka taarifa ambazo muuzaji na mnunuzi walitoa kwenye wasifu wao. Muuzaji anawajibika kufuata sheria za ankara na kodi za nchi yake, kama mifumo ya kitaifa ya ankara za kielektroniki.
+2371|Ushuru wa kuingiza wa mchezoni (hazina ya nchi kwenye Econarca, si kodi halisi)
+2372|Imehifadhiwa. Ankara mpya zitatumia taarifa hizi.
+2373|Kiasi hakiwezi kuzidi kile ambacho pendekezo liliomba.
+2374|Jumla ya viasi inazidi bajeti ya awamu hii.
+2375|Chapisho limebadilishwa.
+2376|Maoni yamebadilishwa.
+2377|Tangazo limebadilishwa.
+2378|Mwandishi pekee anaweza kubadilisha tangazo hili.

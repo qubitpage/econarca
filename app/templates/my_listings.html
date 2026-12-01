@@ -1,0 +1,53 @@
+{% extends layout %}{% block body %}
+<header class="chead"><div><h1>{{ t("My listings") }}</h1></div><a class="btn switch" href="/listings/new">{{ t("New listing") }}</a></header>
+<p class="mfilter">{% if shop %}<a href="/shop/{{ shop.id }}">{{ shop.name }}</a> · <a href="/shop/edit">{{ t("Edit business page") }}</a>{% else %}<a href="/shop">{{ t("Set up your business page") }}</a>{% endif %}
+ · <a href="/listings/many">{{ t("Create several") }}</a> · <a href="/listings/import">{{ t("Import from a file") }}</a> · <a href="/my/templates">{{ t("Templates and categories") }}</a> · <a href="/my/listings/export.csv">{{ t("Export to CSV") }}</a></p>
+<p class="soft">{{ t("Main feed today: {n} of {max} used. Listings over the limit stay in your shop and in search.").replace("{n}", quota[0]|string).replace("{max}", quota[1]|string) }}</p>
+<form class="browse" method="get" role="search">
+  <label class="b-q"><span class="sr">{{ t("Search") }}</span><input type="search" name="q" value="{{ q }}" placeholder="{{ t('Search by name or code') }}"></label>
+  <label><span class="sr">{{ t("Status") }}</span><select name="status" onchange="this.form.submit()"><option value="">{{ t("All") }}</option>
+    {% for k, v in [("open", "Open"), ("closed", "Closed"), ("feed", "In the main feed"), ("nostock", "Out of stock")] %}<option value="{{ k }}"{% if status == k %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select></label>
+  <label><span class="sr">{{ t("Category") }}</span><select name="cat" onchange="this.form.submit()"><option value="">{{ t("All categories") }}</option>
+    {% for c in scats %}<option value="s{{ c.id }}"{% if cat == 's' ~ c.id %} selected{% endif %}>{{ c.name }}</option>{% endfor %}
+    {% for k, v in MARKETS.items() %}<option value="{{ k }}"{% if cat == k %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select></label>
+  <button class="alt">{{ t("Search") }}</button>
+</form>
+<p class="soft b-count">{{ t("{n} listings").replace("{n}", m.total|string) }}{% if m.pages > 1 %} &middot; {{ t("page {p} of {n}").replace("{p}", m.page|string).replace("{n}", m.pages|string) }}{% endif %}</p>
+{% if rows %}
+<form id="bulk" method="post" action="/my/listings/bulk" class="bulkbar plate">
+  <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ request.url.path }}{% if request.url.query %}?{{ request.url.query }}{% endif %}">
+  <input type="hidden" name="all_ids" value="{{ m.ids_all|join(',') }}">
+  <label class="chk"><input type="checkbox" data-all> {{ t("Select all on this page") }}</label>
+  {% if m.total > rows|length %}<label class="chk"><input type="checkbox" name="scope" value="all"> {{ t("Use all {n} results").replace("{n}", m.total|string) }}</label>{% endif %}
+  <span class="soft" data-count>0</span>
+  <select name="action" required data-action><option value="">{{ t("Choose what to do") }}</option>
+    <option value="edit">{{ t("Edit one by one") }}</option>
+    <option value="price_pct" data-ask="{{ t('Change by percent, for example 10 or -15') }}">{{ t("Change price by %") }}</option>
+    <option value="price_set" data-ask="{{ t('New price in USDC') }}">{{ t("Set price") }}</option>
+    <option value="stock_set" data-ask="{{ t('Stock (empty = not counted)') }}">{{ t("Set stock") }}</option>
+    <option value="shop_cat" data-ask="{{ t('Shop category name (empty = none)') }}">{{ t("Put in shop category") }}</option>
+    <option value="category" data-pick="1">{{ t("Change main category") }}</option>
+    <option value="feed_on">{{ t("Show in the main feed") }}</option><option value="feed_off">{{ t("Only in my shop") }}</option>
+    <option value="close">{{ t("Close") }}</option><option value="reopen">{{ t("Reopen") }}</option>
+    {% if real %}<option value="convert_usdc">{{ t("Sell for real USDC") }}</option>{% endif %}
+    <option value="delete" data-danger="1">{{ t("Delete") }}</option></select>
+  <input name="value" data-value hidden maxlength="80">
+  <select name="value" data-pickval hidden disabled>{% for k, v in MARKETS.items() %}<option value="{{ k }}">{{ t(v) }}</option>{% for ck, cv in CATEGORIES[k].items() %}<option value="{{ k }}.{{ ck }}">&nbsp;&nbsp;{{ t(cv) }}</option>{% endfor %}{% endfor %}</select>
+  <button data-go>{{ t("Apply") }}</button>
+</form>
+<div class="mtable">
+{% for l in rows %}<article class="plate mrow{% if not l.active %} off{% endif %}">
+  <input type="checkbox" form="bulk" name="id" value="{{ l.id }}" aria-label="{{ t('Select') }} {{ l.title }}">
+  {% if l.photo %}<img src="{{ photo(l.photo) }}" alt="" width="96" height="72" loading="lazy">{% else %}<span class="mrow-seal" data-seal="listing-{{ l.id }}" data-layers="4" data-w="2"></span>{% endif %}
+  <div class="mrow-main"><a class="note-title" href="/listing/{{ l.id }}"><b>{{ l.title }}</b></a><br><small>{{ t(MARKETS[l.market]) }}{% if l.sku %} · {{ l.sku }}{% endif %} · {{ l.price|usdc }} {{ "USDC" if l.currency == "usdc" else t("test USDC") }} · {{ l.orders }} {{ t("orders") }}{% if l.stock is not none %} · {{ t("stock") }} {{ l.stock }}{% endif %}{% if not l.in_feed %} · {{ t("only on your business page") }}{% endif %}{% if not l.active %} · <span class="stamp stamp-refunded" style="transform:none;font-size:10.5px">{{ t("closed") }}</span>{% endif %}</small>
+  <details class="quick"><summary>{{ t("Quick edit") }}</summary><form method="post" action="/my/listings/quick/{{ l.id }}"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="back" value="{{ request.url.path }}{% if request.url.query %}?{{ request.url.query }}{% endif %}">
+    <input name="title" value="{{ l.title }}" maxlength="120" aria-label="{{ t('Title') }}"><input name="price" value="{{ '%.2f'|format(l.price / 1000000) }}" inputmode="decimal" aria-label="{{ t('Price') }}" style="max-width:110px"><input name="stock" value="{{ '' if l.stock is none else l.stock }}" inputmode="numeric" placeholder="{{ t('stock') }}" aria-label="{{ t('Stock') }}" style="max-width:90px"><button class="small">{{ t("Save") }}</button></form></details>
+  <div class="mrow-act"><a class="btn small" href="/listing/{{ l.id }}/edit">{{ t("Edit") }}</a>
+  <form class="inline" method="post" action="/listing/{{ l.id }}/{{ 'close' if l.active else 'reopen' }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small">{{ t("Close") if l.active else t("Reopen") }}</button></form>
+  <form class="inline" method="post" action="/listing/{{ l.id }}/delete" data-confirm="{{ t('Delete this listing for good?') }}"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt small danger">{{ t("Delete") }}</button></form></div></div>
+</article>{% endfor %}
+</div>{% include "_pages.html" %}
+{% elif q or status or cat %}<p class="empty">{{ t("Nothing matches. Try other words or another category.") }}</p>
+{% else %}<p class="empty">{{ t("You have no listings yet.") }}</p>{% endif %}
+<script type="application/json" id="bulk-words">{{ {"confirm": t("Delete {n} listings for good?"), "none": t("Tick at least one listing first.")}|tojson }}</script>
+{% endblock %}

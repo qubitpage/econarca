@@ -1,0 +1,25 @@
+{% extends layout %}{% block title %}{{ t("How Econarca works") }} - Econarca{% endblock %}{% block body %}
+<section class="w-hero" style="--art:url('/static/town/town-1920.webp')">
+<h1>{{ t("How Econarca works") }}</h1>
+<p>{{ t("Econarca is a nation of people who trade real things with each other: services, work on site, shop goods, second-hand items and local food.") }}</p>
+</section>
+<article class="plate guide">
+<p>{{ t("You are a citizen of your country. Citizens elect a governor, pay a small tax on what they sell, and settle disputes through their own court.") }}</p>
+<p class="gnote">{{ t("During the pilot all money is test USDC. Nothing here costs or earns real money yet.") }}</p>
+<p><a class="btn" href="?tour=1">{{ t("Show me around") }}</a>{% if not user %} <a class="btn ghost" style="color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--pline)" href="/register">{{ t("Become a citizen") }}</a>{% endif %}</p>
+<h2>{{ t("Your first ten minutes") }}</h2>
+<ol class="gsteps">{% for name, text, url in steps %}<li><b><a href="{{ url }}">{{ t(name) }}</a></b><span>{{ t(text) }}</span></li>{% endfor %}</ol>
+<h2>{{ t("How a purchase works") }}</h2>
+<ol class="gsteps">{% for text in purchase %}<li><span>{{ t(text) }}</span></li>{% endfor %}</ol>
+<h2>{{ t("Where the money goes") }}</h2>
+<p>{{ t("The buyer pays the listed price. The seller receives it less the platform commission and the country's tax; both are shown on every listing before you buy.") }}</p>
+<p>{{ t("The tax goes to the treasury of the seller's country. The rates are public, and the governor can change them only inside fixed limits.") }}</p>
+<p>{{ t("The platform commission (1.5 to 5% by market) pays for servers, development and support; 49% of the profit is shared with citizens through the contribution bonus.") }}</p>
+<p>{{ t("Each country spends its treasury only by public vote: the governor proposes a payment and the citizens approve or refuse it.") }}</p>
+<h2>{{ t("What each menu does") }}</h2>
+{% for title, rows in sections %}<h3>{{ t(title) }}</h3>
+<dl class="gmenu">{% for r in rows %}<div><dt><a href="{{ r.url }}">{{ t(r.name) }}</a></dt><dd>{{ t(r.what) }}</dd></div>{% endfor %}</dl>{% endfor %}
+<p class="soft" style="margin-top:22px;font-size:14px">{{ t("Your country is guessed from your internet address so the site opens in your language; you can change both at any time.") }} <a href="https://db-ip.com" rel="noopener nofollow" target="_blank">IP Geolocation by DB-IP</a>. {{ t("Place names: GeoNames, CC BY 4.0.") }}</p>
+<p style="margin-top:22px">{{ t("Questions? Write to") }} <a href="mailto:{{ SUPPORT_EMAIL }}">{{ SUPPORT_EMAIL }}</a>.</p>
+</article>
+{% endblock %}

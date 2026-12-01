@@ -1,0 +1,11 @@
+{% extends layout %}{% block title %}{{ t("Invite") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Invite") }}</h1>
+<section class="plate" style="max-width:680px;margin-top:20px"><h2>{{ t("Your invitation link") }}</h2>
+<div class="pwrow"><input id="inv" value="{{ link }}" readonly onfocus="this.select()" aria-label="{{ t('Your invitation link') }}"><button type="button" class="alt small" data-copy="inv">{{ t("Copy") }}</button></div>
+<p class="soft" style="color:#4A5296;margin:12px 0 0">{{ t("Share this link. People who join through it are your introduced citizens.") }}</p>
+<p style="margin:12px 0 0;color:#333C8C">{{ t("Profit is counted country by country: what is earned in your country is shared only among its citizens, and only citizens you introduced in your own country count for you.") }} {{ t("Nothing is paid for sign-ups alone.") }}</p>
+<p style="margin:12px 0 0"><a class="btn" href="/earnings">{{ t("Your share: how it is worked out, with an example") }}</a></p></section>
+<h2>{{ t("Citizens you introduced") }}</h2>
+{% if rows %}<table style="max-width:680px">{% for u in rows %}<tr><td><a href="/profile/{{ u.id }}">{{ u.display_name }}</a><br><small>{{ t("joined") }} {{ u.created_at.strftime("%Y-%m-%d") }}</small></td><td class="num">{{ u.sales }} {{ t("completed sales") }}</td></tr>{% endfor %}</table>
+{% else %}<p class="empty">{{ t("Nobody yet.") }}</p>{% endif %}
+{% endblock %}

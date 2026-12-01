@@ -1,0 +1,2378 @@
+0|Markaðir
+1|Veski
+2|Pantanir
+3|Ríki
+4|Gagnsæi
+5|Skrá inn
+6|Nýskrá
+7|Skrá út
+8|Prófíllinn minn
+9|Selja
+10|Tilraunaverkefni: aðeins prufu-USDC. Engir raunpeningar.
+11|Fjarþjónusta
+12|Vinna á staðnum
+13|Verslanir
+14|Notaðir hlutir
+15|Í heimabyggð
+16|Nýjustu auglýsingar
+17|Hér er ekkert enn.
+18|Netfang
+19|Lykilorð
+20|Birtingarnafn
+21|Ríki
+22|Stofna aðgang
+23|Staða
+24|Sækja 1.000 prufu-USDC
+25|Saga
+26|Ný auglýsing
+27|Markaður
+28|Titill
+29|Lýsing
+30|Verð (USDC)
+31|Birta
+32|Kaupa núna
+33|Seljandi
+34|Verð
+35|Þjónustugjald
+36|Skattur ríkisins
+37|Seljandi fær
+38|Kaupandi
+39|Staða
+40|Merkja sem afhent
+41|Staðfesta móttöku
+42|Endurgreiða kaupanda
+43|Flutningsaðili
+44|Rakningarnúmer
+45|Borgarar
+46|Ríkissjóður
+47|Velta
+48|Skattur á þjónustu
+49|Skattur á vörur
+50|Vista
+51|Um mig
+52|Hæfni og iðngreinar
+53|Menntun og réttindi
+54|Bæta við réttindum
+55|Útgefandi
+56|Ár
+57|Tengill á sönnun (https)
+58|uppgefið
+59|staðfest
+60|Lokið pantanir
+61|Auglýsingar
+62|Loka auglýsingu
+63|greitt
+64|afhent
+65|lokið
+66|endurgreitt
+67|í ágreiningi
+68|Land sem þú byggir með vinnu þinni.
+69|Bjóddu þjónustu, seldu það sem þú býrð til, ráddu smið. Vinnan er raunveruleg, greitt er í USDC og borgararnir stjórna ríkinu.
+71|Ganga í
+72|Ég
+73|Land
+74|Borgari síðan
+75|Hönnun, forritun, þýðingar, kennsla: vinna afhent á netinu.
+76|Smiðir, pípulagningamenn, rafvirkjar, ræstitæknar: vinna á heimilisfanginu þínu.
+77|Nýjar vörur úr verslunum borgaranna sjálfra.
+78|Notaðir hlutir, seldir milli borgara.
+79|Matur, afurðir og þjónusta nálægt þér.
+80|Engar auglýsingar hér enn. Þín getur orðið sú fyrsta.
+81|Engar færslur enn. Sæktu prufu-USDC til að byrja.
+82|Engar pantanir enn. Keyptu eða seldu eitthvað og það birtist hér.
+83|Engum réttindum bætt við enn.
+84|Sjá opinberu síðuna mína
+85|Skráðu þig inn til að kaupa
+86|sönnun
+87|Úthlutun prufu-USDC
+88|Pöntun greidd
+89|Pöntun greidd út
+90|Pöntun endurgreidd
+91|Afstemming höfuðbókar
+92|Útgefin prufu-USDC
+93|Á öllum reikningum
+94|Í veskjum borgara
+95|Á vörslureikningi
+96|Í ríkissjóðum
+97|Innheimt þjónustugjöld
+98|Gerð er grein fyrir hverri útgefinni einingu.
+99|Misræmi í höfuðbók. Rekstraraðili hefur verið látinn vita.
+100|Heimurinn
+101|Veldu hvar þú kemur inn
+102|lönd opin
+103|opnar síðar
+104|Fara inn
+105|Höfuðborg
+106|Tungumál
+107|Borgir
+108|Lönd
+109|Skipta um land
+110|Öll heimsálfan
+111|Pikkaðu á land á kortinu eða í listanum.
+112|Borg eða bær
+113|Við hvað starfar þú?
+114|Starfsgrein
+115|Stofnanir
+116|Þing
+117|Evrópa
+118|Norður-Ameríka
+119|Suður-Ameríka
+120|Afríka
+121|Asía
+122|Eyjaálfa
+123|Sýna öll lönd
+124|Sýna aðeins mitt land
+125|Hér munu borgararnir kjósa landstjóra og greiða atkvæði um skatta landsins.
+126|Geymir skattinn af hverri lokinni pöntun. Borgararnir ákveða hvernig honum er varið.
+127|Hvert opið land hefur sína eigin borgara, ríkissjóð og skatta. Fleiri lönd opna eftir því sem tilraunaverkefnið vex.
+128|Borgari
+129|Bóndi eða ræktandi
+130|Smiður
+131|Rafvirki, pípulagningamaður eða uppsetningarmaður
+132|Handverksmaður
+133|Hönnuður, forritari eða sérfræðingur á netinu
+134|Kaupmaður
+135|Bakari, kokkur eða veitingamaður
+136|Sendill eða bílstjóri
+137|Innflytjandi eða útflytjandi vöru
+138|Seljandi notaðra hluta
+139|Aðgangurinn minn
+140|Upplýsingar í vegabréfi
+141|Öryggi
+142|Núverandi lykilorð
+143|Nýtt lykilorð
+144|Breyta lykilorði
+145|Að minnsta kosti 8 stafir.
+146|Fjarlægja
+147|Sýna
+148|Fela
+149|Þegar borgari?
+150|Nýr hér?
+151|Ekki er hægt að skipta um land eftir að þú gengur í.
+152|Innskráð(ur) sem
+153|Borgaranúmer
+154|Bæta við réttindum
+155|Þú gerist borgari þess lands sem þú velur. Tilraunaverkefnið notar aðeins prufu-USDC.
+156|Rangt netfang eða lykilorð.
+157|Prófíll vistaður.
+158|Lykilorði breytt.
+159|Núverandi lykilorð er rangt.
+160|Lykilorð verður að vera að minnsta kosti 8 stafir
+161|Of margar tilraunir. Bíddu í 15 mínútur og reyndu aftur.
+162|Velkomin(n), borgari. Sæktu prufu-USDC til að byrja.
+163|Þetta land er ekki opið enn.
+164|Veldu land sem er opið
+165|Ekki nóg USDC í veskinu þínu.
+166|Réttindum bætt við sem uppgefnum.
+167|Réttindi fjarlægð.
+168|Þetta netfang er þegar skráð
+169|1.000 prufu-USDC bætt í veskið þitt.
+170|Greitt inn á vörslureikning. Seljanda hefur verið sagt að afhenda.
+171|Merkt sem afhent.
+172|Staðfest. Fé af vörslureikningi greitt seljanda.
+173|Endurgreitt kaupanda.
+174|Ágreiningur er dæmdur af kviðdómi þriggja borgara sem valdir eru með hlutkesti.
+175|Opin mál
+176|Mál dæmd af kviðdómum
+177|Greidd atkvæði kviðdóms
+178|Mál sem bíða atkvæðis þíns
+179|Mál
+180|Pantað
+181|Kaupandinn segir
+182|Seljandinn svarar
+183|Ekkert svar enn.
+184|Ákvörðun þín
+185|Skila peningunum til kaupanda
+186|Greiða seljanda
+187|Rökstuðningur þinn
+188|Nöfn kaupanda og seljanda eru falin kviðdómnum. Tvö atkvæði ráða málinu.
+189|Greiða atkvæði
+190|Ekkert mál bíður þín.
+191|Þú hefur setið í kviðdómi í
+192|Þín mál
+193|Kviðdómur þriggja borgara er að ákveða.
+194|hafa greitt atkvæði.
+195|Ekki nógu margir borgarar í kviðdóm enn: rekstraraðili ákveður.
+196|Hvernig dómstóllinn virkar
+197|Kaupandinn opnar ágreiningsmál. Peningarnir verða áfram á vörslureikningi.
+198|Þrír borgarar frá löndunum tveimur eru valdir með hlutkesti. Aðilar og sýniborgarar geta ekki verið kviðdómendur.
+199|Seljandinn getur svarað. Hver kviðdómandi les báðar hliðar og greiðir atkvæði með skriflegum rökstuðningi.
+200|Tvö atkvæði ráða: peningarnir fara aftur til kaupanda eða til seljanda.
+201|Seljandinn getur enn endurgreitt eða kaupandinn staðfest.
+202|Svara ágreiningsmáli
+203|mál bíða atkvæðis þíns.
+204|Ágreiningur dæmdur af kviðdómum borgara.
+205|Atkvæði þitt er skráð. Takk fyrir þátttökuna.
+206|Svar þitt er í málsgögnunum.
+207|Hagstofa
+208|Tölfræði
+209|Stimplar
+210|hæst
+211|Opinberar tölur alls hagkerfisins, reiknaðar úr höfuðbókinni. Viðskipti sýniborgara eru meðtalin og nota prufu-USDC.
+212|Viðskipti á 30 dögum
+213|Veltuhraði peninga
+214|Dreifing auðs (Gini)
+215|Viðskipti á dag
+216|Lokið pantanir á dag
+217|Nýir borgarar á dag
+218|borgarar
+219|sýniborgarar
+220|Meðalverð eftir markaði
+221|Hvar peningarnir eru
+222|Veltuhraði peninga: viðskipti á 30 dögum deilt með USDC í umferð. Gini: 0 þýðir að allir eiga jafnt, 1 þýðir að einn borgari á allt.
+223|Opinberar tölur alls hagkerfisins.
+224|Fyrsta sala
+225|Fyrstu kaup
+226|Kjósandi
+227|Tíu pantanir
+228|Með réttindi
+229|Í rekstri
+230|Gegndi embætti
+231|Kviðdómandi
+232|Fyrirtækjaeigandi
+233|Auglýsingarnar mínar
+234|Breyta fyrirtækjasíðu
+235|pantanir
+236|lokað
+237|Loka
+238|Opna aftur
+239|Eyða
+240|Eyða þessari auglýsingu fyrir fullt og allt?
+241|Þú hefur engar auglýsingar enn.
+242|Breyta auglýsingu
+243|Myndir
+244|Forsíðumynd
+245|Bæta við myndum
+246|í viðbót leyfðar
+247|Til að skipta um mynd skaltu haka við Fjarlægja á gömlu myndinni og bæta þeirri nýju við.
+248|Hætta við þessa pöntun og fá peningana til baka?
+249|Hætta við pöntun
+250|Ágreiningur
+251|Peningarnir verða áfram á vörslureikningi. Seljandinn getur endurgreitt eða kaupandinn staðfest; dómstóll borgaranna ákveður restina.
+252|Eitthvað er að
+253|Hvað fór úrskeiðis?
+254|Opna ágreiningsmál
+255|Fjarlægja mynd
+256|Eyða fyrirtækjasíðunni? Auglýsingarnar þínar haldast.
+257|Eyða fyrirtækjasíðu
+258|Fjarlægja ljósmynd
+259|hætt við
+260|Hætt við pöntun. USDC-ið þitt er komið aftur í veskið.
+261|Ágreiningsmál opnað. Peningarnir verða á vörslureikningi þar til það er leyst.
+262|Umsögn fjarlægð.
+263|Auglýsing uppfærð.
+264|Auglýsing opnuð aftur.
+265|Auglýsingu lokað. Þú getur opnað hana aftur hvenær sem er.
+266|Auglýsingu eytt.
+267|Ljósmynd fjarlægð.
+268|Mynd fjarlægð.
+269|Fyrirtækjasíðu eytt. Auglýsingarnar þínar verða áfram á prófílnum þínum.
+270|Hætt við pöntun
+271|Straumur
+272|Röðun
+273|Skilaboð
+274|Skilaboð
+275|Öll lönd
+276|Nærumhverfi
+277|Allt landið
+278|Allt
+279|Panta
+280|Nýjast
+281|Vinsælast
+282|Lægsta verð
+283|Líkar
+284|Líkar ekki
+285|Umsagnir
+286|Engar umsagnir enn. Aðeins kaupendur sem luku pöntun geta skrifað umsögn.
+287|Spyrðu seljandann fyrst
+288|Myndir (allt að 6)
+289|Stærð mynda er aðlöguð sjálfkrafa. Sú fyrsta er forsíðumyndin.
+290|Settu upp fyrirtækjasíðuna þína
+291|Flutningsaðili (fundinn sjálfkrafa)
+292|Umsögn þín
+293|Skrifa umsögn
+294|Stjörnur
+295|Hvernig var það?
+296|Athugaðu hvað við lásum úr ferilskránni þinni
+297|Ekkert er vistað fyrr en þú staðfestir. Leiðréttu allt sem er rangt. Ferilskráin sjálf er ekki geymd.
+298|Fyrirsögn
+299|Vista á prófílinn minn
+300|Hætta við
+301|Bæta við
+302|Fyrirtækjasíðan þín
+303|Heiti fyrirtækis
+304|Hvað býður þú?
+305|Verslun, verkstæði, stofa, bændamarkaður: ein síða sem safnar saman því sem þú býður. Aðeins nafnið þarf; bættu hinu við þegar þú vilt.
+306|Um fyrirtækið (valfrjálst)
+307|Mynd eða merki (valfrjálst)
+308|Sjá opinberu síðuna
+309|Vörur
+310|Þjónusta
+311|Vörur og þjónusta
+312|Matur og afurðir úr heimabyggð
+313|Breyta
+314|Í boði
+315|Fyrirtæki
+316|bíður svars
+317|vill hafa samband við þig
+318|Engin samtöl enn. Notaðu Spyrja seljanda á auglýsingu eða Skilaboð á prófíl.
+319|Um
+320|Öll skilaboð
+321|Þetta er sýniborgari og getur ekki svarað skilaboðum.
+322|Þessu samtali er lokið.
+323|Beiðnin þín bíður. Þú getur skrifað aftur þegar hún hefur verið samþykkt.
+324|Kynntu þig. Fyrstu skilaboðin eru beiðni um samband.
+325|Skrifa skilaboð
+326|Senda
+327|Röðun og tölfræði
+328|USDC í umferð
+329|Orðspor
+330|Fæst með loknum pöntunum, góðum umsögnum, staðfestum réttindum, atkvæðagreiðslum og embættum. Endurgreiðslur lækka það.
+331|Enginn hefur stig enn.
+332|Framlag til samfélagsins
+333|Skattur greiddur í ríkissjóð af loknum sölum.
+334|Engir skattar greiddir enn.
+335|Deild landanna
+336|Viðskipti eftir markaði
+337|Nýliði
+338|Íbúi
+339|Traustur borgari
+340|Meistari
+341|Máttarstoð þjóðarinnar
+342|Myndin þín
+343|Hlaða upp mynd
+344|Fylla út prófílinn úr ferilskránni minni
+345|Ferilskrá (PDF, Word .docx eða texti)
+346|Lesa ferilskrána mína
+347|Við lesum hana, sýnum þér það sem við fundum og þú staðfestir. Skráin er ekki geymd.
+348|Flísalagningameistari, 12 ára reynsla
+349|Tenglar á aðrar síður þínar
+350|Síða fyrir verslunina, verkstæðið eða stofuna þína. Hún birtist á prófílnum þínum og safnar saman því sem þú býður.
+351|Mynd vistuð.
+352|Fyrirtækjasíðan þín er vistuð.
+353|Takk. Umsögn þín er opinber.
+354|Prófíllinn var fylltur út úr ferilskránni. Farðu yfir hann og leiðréttu allt sem er rangt.
+355|Vegabréf
+356|Opna vegabréfið þitt
+357|Pikkaðu til að opna
+358|Sýnishorn
+359|Velkomin(n), borgari. Þetta er vegabréfið þitt. Opnaðu það.
+360|Breyta upplýsingunum mínum
+361|Landstjóri
+362|Enginn landstjóri enn
+363|Þú hefur kosið.
+364|Kjóstu eða bjóddu þig fram.
+365|Landið þitt, skattar þess og það sem það á.
+366|Þjóðskrá
+367|Upplýsingar þínar og réttindi.
+368|á skrá
+369|Keyptu þjónustu, vörur og afurðir úr heimabyggð.
+370|Verkstæði
+371|Bjóddu þjónustu eða vöru.
+372|auglýst
+373|Pósthús
+374|Pantanir, afhendingar og rakningarnúmer.
+375|USDC-ið þitt, með hverri færslu skráðri.
+376|Dómstóll
+377|Ágreiningur dæmdur af kviðdómum borgara. Opnar síðar.
+378|Tollur
+379|Viðskipti milli landa. Opnar síðar.
+380|Fyrstu skrefin þín
+381|Sæktu prufu-USDC
+382|Segðu hvar þú býrð og við hvað þú starfar
+383|Bjóddu þjónustu eða vöru
+384|Kjóstu landstjóra
+385|Keyptu eða seldu einu sinni
+386|Borgari stakk upp á þér sem landstjóra.
+387|Svara á þinginu
+388|Borgararnir kjósa landstjóra í hverjum mánuði. Landstjórinn ákveður skatta innan fastra marka.
+389|Fyrstu kosningarnar ráða.
+390|Breyta sköttum
+391|Mörk: þjónusta 1 til 5%, vörur 0,5 til 2%. Gildir aðeins um nýjar pantanir.
+392|Kosningar
+393|Lýkur
+394|greidd atkvæði
+395|atkvæði
+396|Tilnefnt af
+397|Atkvæði þitt
+398|Kjósa
+399|Engir frambjóðendur enn. Vertu fyrst(ur).
+400|stakk upp á þér sem landstjóra.
+401|Samþykkja
+402|Hafna
+403|Draga framboð mitt til baka
+404|Bjóða sig fram
+405|Hvað ætlar þú að gera sem landstjóri?
+406|Tilnefna annan borgara
+407|Númerið er í hverju vegabréfi. Borgarinn verður að samþykkja áður en hann birtist á listanum.
+408|Tilnefna
+409|Aðeins borgarar þessa lands geta kosið hér.
+410|Stjórnartíðindi
+411|Ekkert birt enn.
+412|Þú ert í framboði til landstjóra.
+413|Tilnefning send. Hún birtist á listanum þegar borgarinn samþykkir.
+414|Tilnefningu hafnað.
+415|Þú ert ekki lengur frambjóðandi.
+416|Atkvæði þitt er skráð. Þú getur breytt því þar til kosningum lýkur.
+417|Skattar uppfærðir og birtir í stjórnartíðindum.
+418|lokað tímabundið
+419|Þessum aðgangi hefur verið lokað tímabundið. Skrifaðu á support@econarca.com.
+420|Leita
+421|Flokkur
+422|Allir flokkar
+423|Leita í auglýsingum
+424|Hönnun
+425|Forritun
+426|Skrif og þýðingar
+427|Kennsla
+428|Viðskipti og bókhald
+429|Ljósmyndir og myndbönd
+430|Byggingar og viðgerðir
+431|Pípulagnir
+432|Rafmagn
+433|Málun
+434|Eldhús og innréttingar
+435|Garður
+436|Þrif
+437|Heimili
+438|Fatnaður
+439|Handverk
+440|Matur og drykkir
+441|Raftæki
+442|Snyrting
+443|Hjól og íþróttir
+444|Tónlist
+445|Bækur
+446|Húsgögn
+447|Bakarí
+448|Ávextir og grænmeti
+449|Mjólkurvörur og egg
+450|Máltíðir
+451|Hunang og niðursuða
+452|Annað
+453|Bjóða
+454|Boðstengillinn þinn
+455|Deildu þessum tengli. Þeir sem ganga í gegnum hann eru borgarar sem þú kynntir.
+456|Borgarar sem þú kynntir
+457|Enginn enn.
+458|Í hverjum mánuði er 49% af hagnaði þjónustunnar deilt meðal borgara eftir framlagi: þóknanir frá borgurum sem þú kynntir (fyrstu 24 mánuði þeirra) auk 70% af þóknunum af þinni eigin sölu, hækkað fyrir tryggð. Ekkert er greitt fyrir skráningar einar sér.
+459|gekk í
+460|Innflutningstollur
+461|Fyrir vörur keyptar frá öðru landi er greiddur innflutningstollur til lands kaupandans. Hver ríkisstjórn ákveður eigin taxta, frá 0 til 5%.
+462|Útflutningur
+463|Innflutningur
+464|Viðskipti milli landa
+465|Greitt sjálfkrafa til seljanda
+466|nema þú opnir ágreiningsmál.
+467|Eyða aðganginum mínum
+468|Prófíll þinn, auglýsingar, skilaboð og fyrirtækjasíða eru fjarlægð. Pantanir og umsagnir haldast án nafns þíns. Þetta er ekki hægt að afturkalla.
+469|Ljúktu við eða hættu við opnar pantanir fyrst.
+470|Aðgangi eytt.
+471|Innflutningstollur %
+472|lokið sölur
+473|Afrita
+474|Greiðsla í áföngum (valfrjálst)
+475|Fyrir vinnu sem unnin er í skrefum. Kaupandinn greiðir allt inn á vörslureikning og greiðir út hvern áfanga þegar honum er lokið.
+476|Áfangi
+477|Hlutur %
+478|Hver áfangi þarf heiti og hlut í prósentum.
+479|Áfangar eru aðeins fyrir þjónustu og vinnu á staðnum.
+480|Notaðu tvo til fjóra áfanga, hvern að minnsta kosti 5%, samtals 100%.
+481|Ekki er hægt að greiða út þennan áfanga.
+482|Greiddu áfangana út í réttri röð.
+483|Greitt í áföngum
+484|Greiða út þennan áfanga
+485|greitt út
+486|á vörslureikningi
+487|Áfangi greiddur seljanda.
+488|Skilað til kaupanda
+489|Dagblað
+490|Tilkynningar og atvinnutilboð borgara, við hlið stjórnartíðinda.
+491|Tilkynning
+492|Atvinnutilboð
+493|Óskast
+494|Viðburður
+495|Allt
+496|Birta tilkynningu
+497|Tegund
+498|Texti
+499|Aðeins borgarar þessa lands geta birt í dagblaði þess.
+500|Gefðu tilkynningunni titil.
+501|Veldu tegund tilkynningar.
+502|Hámarkið er þrjár tilkynningar á dag.
+503|Tilkynningin þín er í dagblaðinu.
+504|Tilkynning fjarlægð.
+505|Engar tilkynningar enn. Vertu fyrst(ur) til að birta.
+506|Lesa dagblaðið
+507|Stjórnartíðindi
+508|Fyrirtæki
+509|Fyrirtæki er opinbert nafn og teymi. Hver og einn fær áfram greitt fyrir eigin auglýsingar.
+510|Boð
+511|býður þér að ganga í
+512|Stofna fyrirtæki
+513|Heiti fyrirtækis
+514|Um fyrirtækið
+515|Stofna fyrirtækið
+516|Fólk
+517|Stofnandi
+518|Meðlimur
+519|boðið
+520|Bjóða borgara
+521|Breyta fyrirtækinu
+522|Loka þessu fyrirtæki? Auglýsingar þess haldast hjá seljendunum.
+523|Loka fyrirtækinu
+524|Yfirgefa fyrirtækið
+525|Ekkert í boði undir þessu nafni enn.
+526|Bjóða þetta undir nafni fyrirtækisins
+527|Í boði frá
+528|Starfar hjá
+529|Bjóða í fyrirtækið mitt
+530|boð bíða svars þíns.
+531|Vinndu með öðrum undir einu nafni.
+532|Fyrirtæki stofnað. Bjóddu fólkinu sem þú vinnur með.
+533|Vistað.
+534|Boð sent. Það birtist í vegabréfi viðkomandi.
+535|Velkomin(n) í fyrirtækið.
+536|Boði hafnað.
+537|Þú yfirgafst fyrirtækið.
+538|Fjarlægt úr fyrirtækinu.
+539|Fyrirtæki lokað.
+540|Gefðu fyrirtækinu nafn.
+541|Þú tilheyrir þegar fyrirtæki. Yfirgefðu það fyrst.
+542|Fyrirtæki með þessu nafni er þegar til.
+543|Aðeins stofnandinn getur gert þetta.
+544|Enginn borgari hefur þetta númer.
+545|Fyrirtæki getur haft allt að 50 manns í bili.
+546|Þetta boð er ekki lengur í gildi.
+547|Stofnandinn getur ekki farið. Lokaðu fyrirtækinu í staðinn.
+548|Borgarstjóri
+549|Enginn borgarstjóri enn
+550|Borgarstjórinn talar fyrir borgina. Kosinn í hverjum mánuði af borgurunum sem búa hér.
+551|Borgarstjóri er kosinn þegar þrír borgarar búa hér.
+552|borgarar búa hér
+553|Hvað ætlar þú að gera sem borgarstjóri?
+554|Settu borgina þína í upplýsingarnar þínar til að taka þátt hér.
+555|Enginn býr hér enn.
+556|Auglýsingar frá þessari borg
+557|Ekkert í boði frá þessari borg enn.
+558|Aðeins borgarar sem búa í þessari borg geta gert þetta.
+559|Þú ert á lista frambjóðenda.
+560|Framboð dregið til baka.
+561|Atkvæði þitt er skráð.
+562|Þessi frambjóðandi er ekki á listanum.
+563|Tilkynnt breyting á þóknun
+564|Nýir taxtar gilda um pantanir keyptar frá
+565|Í dag
+566|Borg, bær eða þorp
+567|Skrifaðu borgina, bæinn eða þorpið þitt. Bættu við sveitarfélagi eða sýslu til að þrengja listann.
+568|Staðarheiti: GeoNames, CC BY 4.0.
+569|Hópar
+570|Komdu saman með öðrum um iðngrein, áhugamál eða stað. Birtu færslur, skrifaðu athugasemdir og kynnstu hinum meðlimunum.
+571|beiðnir um aðild bíða svars þíns.
+572|Leita að hópum
+573|Efni
+574|Öll efni
+575|Aðeins mitt land
+576|Hóparnir mínir
+577|Um allan heim
+578|lokaður hópur
+579|meðlimir
+580|beðið um
+581|Enginn hópur passar. Stofnaðu þann fyrsta.
+582|Stofna hóp
+583|Heiti hópsins
+584|Um hvað er hópurinn?
+585|Fyrir hverja er hann?
+586|Lokaður hópur: fólk biður um aðild og aðeins meðlimir lesa færslurnar
+587|Stofna hópinn
+588|Stofnaður af
+589|Skráðu þig inn til að ganga í
+590|Biðja um aðild
+591|Ganga í hópinn
+592|Draga beiðnina til baka
+593|Yfirgefa hópinn
+594|Allir hópar
+595|Deildu einhverju með hópnum
+596|Mynd (valfrjálst)
+597|Birta
+598|Þetta er lokaður hópur. Aðeins meðlimir lesa færslur hans.
+599|Skrifa athugasemd
+600|Fjarlægja þessa færslu?
+601|Fjarlægja færslu
+602|Ekkert birt enn. Vertu fyrst(ur).
+603|Meðlimir
+604|Eigandi
+605|Breyta hópnum
+606|Eyða þessum hópi og færslum hans?
+607|Eyða hópnum
+608|hópar sem þú tilheyrir.
+609|Kynnstu fólki sem deilir iðngrein þinni eða áhugamáli.
+610|Iðngreinar og byggingar
+611|Landbúnaður og garðyrkja
+612|Matur og matreiðsla
+613|Tækni
+614|Handverk og smíði
+615|Lífið í heimabyggð
+616|Menning og listir
+617|Íþróttir og útivist
+618|Nám og tungumál
+619|Hópur stofnaður. Deildu síðu hans til að fá fólk inn.
+620|Þú ert í hópnum.
+621|Beiðni send. Eigandi hópsins ákveður.
+622|Þú yfirgafst hópinn.
+623|Fjarlægt úr hópnum.
+624|Hópi eytt.
+625|Gefðu hópnum nafn.
+626|Hópur með þessu nafni er þegar til.
+627|Þú getur stýrt allt að fimm hópum.
+628|Aðeins eigandi hópsins getur gert þetta.
+629|Gakktu fyrst í hópinn.
+630|Þessi hópur er ekki lengur til.
+631|Eigandinn getur ekki farið. Eyddu hópnum í staðinn.
+632|Skrifaðu eitthvað eða bættu við mynd.
+633|Hámarkið er tuttugu færslur á dag.
+634|Þessi færsla er ekki lengur til.
+635|Skrifaðu athugasemd fyrst.
+636|Þú getur ekki fjarlægt þessa færslu.
+637|Þú getur ekki fjarlægt þessa athugasemd.
+638|Kaupa og selja
+639|Landið mitt
+640|Allt hagkerfið
+641|Hjálp
+642|Kaupa
+643|Fyrirtækjasíðan mín
+644|Forsíða landsins
+645|Borgin mín
+646|Valmynd
+647|Hvernig þetta virkar
+648|Sýndu mér
+649|Allt sem er í boði: þjónusta, vinna á staðnum, verslunarvörur, notaðir hlutir og matur úr heimabyggð. Síaðu eftir landi, borg, markaði eða flokki.
+650|Bjóddu þjónustu, verk sem þú getur unnið, vöru eða eitthvað sem þú þarft ekki lengur. Þú ákveður verðið; kaupendur greiða inn á vörslureikning.
+651|Breyttu, gerðu hlé á eða eyddu því sem þú býður og skiptu um myndir.
+652|Það sem þú keyptir og seldir. Merktu afhent, staðfestu, greiddu út áfanga, hættu við, endurgreiddu eða opnaðu ágreiningsmál hér.
+653|Staðan þín og hver greiðsla inn og út. Í tilraunaverkefninu sækir þú ókeypis prufu-USDC hér.
+654|Einkasamtöl. Nýr tengiliður spyr fyrst; þú samþykkir eða hafnar.
+655|Opinber síða fyrir verslunina, verkstæðið eða þjónustuna þína, með auglýsingunum þínum.
+656|Vinndu með öðrum undir einu nafni. Bjóddu fólki; hver og einn fær áfram greitt fyrir eigin auglýsingar.
+657|Fimm markaðir landsins þíns, ríkissjóður þess, landstjóri og nýjustu auglýsingar.
+658|Kjóstu landstjóra í hverjum mánuði, bjóddu þig fram og sjáðu skattana sem landstjórinn ákveður.
+659|Tilkynningar, atvinnutilboð og viðburðir borgara, við hlið stjórnartíðinda.
+660|Fólk og auglýsingar borgarinnar eða þorpsins þíns og kjörinn borgarstjóri.
+661|Ágreiningur milli kaupanda og seljanda er dæmdur af þremur borgurum sem valdir eru með hlutkesti. Þú gætir verið kölluð/kallaður til.
+662|Innflutningstollurinn sem hvert land leggur á vörur keyptar erlendis og viðskipti milli landa.
+663|Borgarar með besta orðsporið, þeir sem leggja mest af mörkum og samanburður landa.
+664|Boðstengillinn þinn og mánaðarlegi bónusinn sem deilt er með borgurum sem koma með raunveruleg viðskipti.
+665|Heimilið þitt: auðkenni, orðspor, stimplarnir sem þú vannst þér inn og dyrnar að hverri stofnun.
+666|Mynd, staður, starfsgrein, réttindi, ferilskrá, tenglar á samfélagsmiðla og lykilorð.
+667|Hvernig aðrir borgarar sjá þig.
+668|Kortið: heimsálfur, lönd og borgir. Farðu inn í hvaða opið land sem er til að skoða þig um.
+669|Öll lönd með borgurum sínum, veltu og skattatöxtum.
+670|Sönnun þess að gerð sé grein fyrir hverri peningaeiningu og hvers kyns tilkynnt breyting á þóknun.
+671|Allt í Econarca og til hvers hver hluti er.
+672|Hvað Econarca er, fyrstu tíu mínúturnar þínar og hvernig kaup fara fram.
+673|Stutt yfirferð um valmyndina. Hún tekur hálfa mínútu.
+674|Skrifaðu okkur þegar eitthvað er óljóst eða virkar ekki.
+675|Hvernig Econarca virkar
+676|Econarca er þjóð fólks sem skiptist á raunverulegum hlutum: þjónustu, vinnu á staðnum, verslunarvörum, notuðum hlutum og mat úr heimabyggð.
+677|Þú ert borgari í þínu landi. Borgararnir kjósa landstjóra, greiða lítinn skatt af því sem þeir selja og leysa ágreining í eigin dómstól.
+678|Á meðan á tilraunaverkefninu stendur eru allir peningar prufu-USDC. Ekkert hér kostar eða skilar raunpeningum enn.
+679|Fyrstu tíu mínúturnar þínar
+680|Fáðu vegabréfið þitt
+681|Nýskráðu þig, veldu landið þitt og borg, bæ eða þorp.
+682|Opnaðu Veskið og taktu ókeypis prufupeningana svo þú getir prófað að kaupa.
+683|Segðu við hvað þú starfar
+684|Bættu við starfsgrein, hæfni, mynd og réttindum, eða hladdu upp ferilskránni.
+685|Bjóddu eitthvað
+686|Opnaðu Selja og auglýstu þjónustu, verk, vöru eða hlut, með myndum og verði.
+687|Keyptu eitthvað
+688|Finndu það í Kaupa og borgaðu. Peningarnir bíða á vörslureikningi þar til þú færð það sem þú borgaðir fyrir.
+689|Taktu þátt
+690|Kjóstu landstjóra, gakktu í hóp, lestu dagblaðið.
+691|Hvernig kaup fara fram
+692|Þú borgar. Peningarnir fara úr veskinu þínu og bíða á vörslureikningi. Seljandinn getur ekki snert þá enn.
+693|Seljandinn afhendir og merkir pöntunina sem afhenta, með rakningarnúmeri fyrir pakka.
+694|Þú staðfestir og seljandinn fær greitt. Ef þú gerir ekkert í 7 daga er pöntunin greidd út sjálfkrafa.
+695|Ef eitthvað er að skaltu opna ágreiningsmál. Seljandinn getur endurgreitt þér eða kviðdómur þriggja borgara ákveður.
+696|Hvert peningarnir fara
+697|Kaupandinn greiðir uppgefið verð. Seljandinn fær það að frádreginni þóknun þjónustunnar og skatti landsins; hvort tveggja er sýnt í hverri auglýsingu áður en þú kaupir.
+698|Skatturinn rennur í ríkissjóð lands seljandans. Taxtarnir eru opinberir og landstjórinn getur aðeins breytt þeim innan fastra marka.
+699|Hvað hver valmynd gerir
+700|Spurningar? Skrifaðu á
+701|Velkomin(n) í Econarca
+702|Allt sem borgarar bjóða, nálægt þér eða hvar sem er.
+703|Bjóddu vinnu þína, vörur eða hluti sem þú þarft ekki lengur.
+704|Fylgstu með því sem þú keyptir og seldir. Staðfestu eða opnaðu ágreiningsmál.
+705|Auðkenni þitt og dyrnar að stofnunum landsins þíns.
+706|Þetta er staðan þín. Pikkaðu á hana til að opna veskið.
+707|Hver hluti Econarca, með línu um til hvers hann er. Leiðarvísirinn er þar líka.
+708|Áfram
+709|Sleppa
+710|Lokið
+711|Hvað er þessi síða?
+712|Fyrirtæki
+713|Fyrirtæki og fagfólk
+714|Verslanir, verkstæði, býli og fagfólk eftir landi, borg og grein.
+715|Fagfólk
+716|Svið
+717|Öll svið
+718|Grein
+719|Allar greinar
+720|Nafn eða þjónusta
+721|býður
+722|Enginn passar enn. Breyttu síunum.
+723|Ekkert fyrirtæki passar. Breyttu síunum eða stofnaðu þitt.
+724|Grein eða atvinnuvegur
+725|Veldu það sem næst kemst
+726|Þjónusta eða vörur, aðskilið með kommum (valfrjálst)
+727|Með grein birtist síðan þín í fyrirtækjaskránni undir þeirri grein og borginni þinni.
+728|Byggingar og endurbætur
+729|Almennur verktaki
+730|Múrari
+731|Húsasmiður og trésmiður
+732|Þaklagningamaður
+733|Flísalagningamaður
+734|Pússari og gifsplötuuppsetning
+735|Málari og innréttingamaður
+736|Gólflagningamaður
+737|Uppsetning glugga og hurða
+738|Einangrun og klæðning
+739|Steypa og undirstöður
+740|Vinnupallauppsetning
+741|Niðurrif og jarðvinna
+742|Hellulögn og lóðafrágangur
+743|Arkitekt
+744|Burðarþolsverkfræðingur
+745|Landmælingamaður
+746|Verkstjóri á byggingarstað
+747|Innanhússhönnuður
+748|Lagnir og viðgerðir á heimilum
+749|Pípulagningamaður
+750|Rafvirki
+751|Hitalagnasérfræðingur
+752|Gaslagnamaður
+753|Loftræsting og kæling
+754|Uppsetning sólarsella
+755|Lásasmiður
+756|Viðgerðir heimilistækja
+757|Handlaginn viðgerðamaður
+758|Sótari
+759|Meindýraeyðir
+760|Uppsetning öryggiskerfa og myndavéla
+761|Borun brunna og vatnskerfi
+762|Lyftutæknir
+763|Þrif, garður og heimili
+764|Heimilisþrif
+765|Þrif á skrifstofum og atvinnuhúsnæði
+766|Gluggaþvottur
+767|Teppa- og húsgagnahreinsun
+768|Þvottur og strauning
+769|Garðyrkjumaður
+770|Trjáhirðir
+771|Ráðskona
+772|Búslóðaflutningar
+773|Förgun úrgangs og byggingarrusls
+774|Snjómokstur
+775|Ökutæki og flutningar
+776|Bifvélavirki
+777|Bílarafvirki
+778|Réttingar og bílamálun
+779|Dekkjaþjónusta
+780|Bílaþvottur og alþrif
+781|Bifreiðaskoðun
+782|Mótorhjólaviðgerðir
+783|Reiðhjólaviðgerðir
+784|Leigubíll og einkabílstjóri
+785|Sendill og heimsending
+786|Vöruflutningar
+787|Rútubílstjóri
+788|Dráttarbíll og vegaaðstoð
+789|Ökukennari
+790|Bíla- og sendibílaleiga
+791|Viðgerðir landbúnaðarvéla
+792|Bátaviðgerðir og þjónusta
+793|Landbúnaður, skógrækt og fiskveiðar
+794|Kornbóndi
+795|Grænmetisræktandi
+796|Ávaxtaræktandi
+797|Búfjárbóndi
+798|Kúabóndi
+799|Alifuglar og egg
+800|Býflugnabóndi
+801|Vínbóndi
+802|Fjárhirðir
+803|Sjómaður og fiskeldi
+804|Skógræktarmaður og skógarhöggsmaður
+805|Gróðrarstöð
+806|Verktaki í landbúnaði
+807|Svepparæktandi
+808|Kryddjurta- og blómaræktandi
+809|Búfræðingur
+810|Kökur og sætabrauð
+811|Kjötiðnaðarmaður
+812|Ostagerðarmaður
+813|Veitingastaður
+814|Kaffihús
+815|Skyndibiti og heimtaka
+816|Veisluþjónusta
+817|Kokkur
+818|Barþjónn og kaffibarþjónn
+819|Þjónn
+820|Niðursuða og heimagerður matur
+821|Brugghús, víngerð eða eimingarhús
+822|Matvöruverslun
+823|Markaðsbás
+824|Malari
+825|Ís og sælgæti
+826|Verslanir og vörur
+827|Fatnaður og skór
+828|Raftæki og símar
+829|Tölvur og fylgihlutir
+830|Heimilis- og garðvörur
+831|Byggingarefni
+832|Verkfæri og járnvörur
+833|Bækur og ritföng
+834|Leikföng og barnavörur
+835|Íþróttavörur
+836|Snyrtivörur og ilmvötn
+837|Skartgripir og úr
+838|Blóm og plöntur
+839|Gæludýravörur
+840|Apótek og heilsuvörur
+841|Antíkmunir og safngripir
+842|Varahlutir í bíla
+843|Nytjamarkaður
+844|Gjafir og minjagripir
+845|Hljóðfæri
+846|Netverslun
+847|Handverk og framleiðsla
+848|Klæðskeri og saumakona
+849|Skósmiður
+850|Húsgagnasmiður
+851|Járnsmiður og málmsmiður
+852|Logsuðumaður
+853|Leirkerasmiður og keramik
+854|Glerlistamaður
+855|Gullsmiður
+856|Leðursmiður
+857|Bólstrari
+858|Prentsmiðja
+859|Steinsmiður
+860|Prjón og textíll
+861|Kerta- og sápugerð
+862|Leikfangasmiður
+863|Vélvirki og CNC-stjórnandi
+864|Þrívíddarprentun
+865|Umbúðaframleiðandi
+866|Vélstjóri í verksmiðju
+867|Úra- og klukkuviðgerðir
+868|Viðgerðir síma og raftækja
+869|Tækni og hugbúnaður
+870|Hugbúnaðarforritari
+871|Vefforritari
+872|Forritari snjallforrita
+873|Leikjaforritari
+874|Gagnagreinandi
+875|Sérfræðingur í gervigreind og vélnámi
+876|Kerfisstjóri
+877|Sérfræðingur í netöryggi
+878|Tölvuaðstoð og tölvuviðgerðir
+879|Netlagnir
+880|Gagnagrunnsstjóri
+881|Hugbúnaðarprófari
+882|UX- og UI-hönnuður
+883|Verkfræðingur í rafeindatækni og innbyggðum kerfum
+884|Róbótaverkfræðingur
+885|Skýja- og hýsingarþjónusta
+886|Hönnun, miðlar og listir
+887|Grafískur hönnuður
+888|Myndskreytir
+889|Ljósmyndari
+890|Kvikmyndatökumaður og klippari
+891|Teiknimyndagerð og þrívíddarlist
+892|Tónlistarmaður
+893|Söngvari
+894|Plötusnúður og hljóðmaður
+895|Leikari og flytjandi
+896|Listmálari og myndhöggvari
+897|Rithöfundur og textahöfundur
+898|Blaðamaður
+899|Þýðandi og túlkur
+900|Raddleikari
+901|Fatahönnuður
+902|Húðflúrari
+903|Ritstjóri og prófarkalesari
+904|Markaðssetning og sala
+905|Stafræn markaðssetning
+906|Umsjón samfélagsmiðla
+907|Sérfræðingur í leitarvélabestun
+908|Auglýsingar
+909|Almannatengsl
+910|Sölufulltrúi
+911|Markaðsrannsóknir
+912|Viðburðahaldari
+913|Vörumerkjaráðgjafi
+914|Símaver og þjónustuver
+915|Viðskipti, fjármál og lögfræði
+916|Endurskoðandi og bókari
+917|Bókhaldari
+918|Skattaráðgjafi
+919|Endurskoðandi
+920|Lögfræðingur
+921|Lögbókandi
+922|Fjármálaráðgjafi
+923|Tryggingaráðgjafi
+924|Rekstrarráðgjafi
+925|Ráðningar og mannauðsmál
+926|Verkefnastjóri
+927|Fjaraðstoðarmaður
+928|Ritari og skrifstofustjórnun
+929|Fasteignasali
+930|Umsjón fasteigna
+931|Tollmiðlari
+932|Lána- og húsnæðislánamiðlari
+933|Stofnandi eða framkvæmdastjóri fyrirtækis
+934|Menntun og þjálfun
+935|Grunnskólakennari
+936|Einkakennari
+937|Tungumálakennari
+938|Tónlistarkennari
+939|Leikskólakennari
+940|Háskólakennari
+941|Starfsþjálfari
+942|Íþróttaþjálfari
+943|Danskennari
+944|Undirbúningur fyrir próf
+945|Sérkennari
+946|Bókasafnsfræðingur
+947|Höfundur netnámskeiða
+948|Heilsa og umönnun
+949|Læknir
+950|Tannlæknir
+951|Hjúkrunarfræðingur
+952|Lyfjafræðingur
+953|Sjúkraþjálfari
+954|Sálfræðingur og meðferðaraðili
+955|Sjóntækjafræðingur
+956|Næringarfræðingur
+957|Ljósmóðir
+958|Umönnun aldraðra
+959|Barnapía og dagforeldri
+960|Nuddari
+961|Dýralæknir
+962|Tannsmiður
+963|Sjúkraflutningamaður
+964|Talmeinafræðingur
+965|Lífeindafræðingur
+966|Fegurð og vellíðan
+967|Hárgreiðslumaður
+968|Rakari
+969|Snyrtifræðingur
+970|Hand- og fótsnyrting
+971|Förðunarfræðingur
+972|Heilsulind og gufubað
+973|Einkaþjálfari
+974|Jóga- og pilateskennari
+975|Ferðaþjónusta, gestrisni og viðburðir
+976|Hótel eða gistiheimili
+977|Ferðaþjónusta bænda
+978|Leiðsögumaður
+979|Ferðaskrifstofa
+980|Viðburðastjóri
+981|Brúðkaupsþjónusta
+982|Barnaskemmtikraftur
+983|Salaleiga
+984|Tjaldsvæði
+985|Fjalla- og skíðaleiðsögumaður
+986|Móttökuritari
+987|Orka, iðnaður og umhverfi
+988|Rafmagnsverkfræðingur
+989|Vélaverkfræðingur
+990|Efnaverkfræðingur
+991|Byggingarverkfræðingur
+992|Iðntæknir
+993|Námugröftur og efnistaka
+994|Olía og gas
+995|Endurnýjanleg orka
+996|Vatnsveita og fráveita
+997|Endurvinnsla og sorphirða
+998|Umhverfisráðgjafi
+999|Rannsóknartæknir
+1000|Gæðaeftirlitsmaður
+1001|Öryggis- og heilbrigðisfulltrúi
+1002|Vörustjórnun og viðskipti
+1003|Lagerstarfsmaður
+1004|Flutningsmiðlari
+1005|Heildsali
+1006|Pökkunarstarfsmaður
+1007|Afgreiðslustjóri
+1008|Póstþjónusta
+1009|Skipa- og hafnarþjónusta
+1010|Flugþjónusta
+1011|Járnbrautarþjónusta
+1012|Lyftarastjóri
+1013|Opinber þjónusta og samfélag
+1014|Opinber starfsmaður
+1015|Félagsráðgjafi
+1016|Öryggisvörður
+1017|Slökkviliðsmaður og björgunarsveit
+1018|Lögreglumaður
+1019|Her
+1020|Prestur
+1021|Starfsmaður góðgerðarfélags og frjálsra félagasamtaka
+1022|Útfararþjónusta
+1023|Skipuleggjandi í samfélaginu
+1024|Dýr og gæludýr
+1025|Hundaþjálfari
+1026|Gæludýrasnyrtir
+1027|Gæludýrapössun og hundagöngur
+1028|Dýraræktandi
+1029|Reiðskóli og hesthús
+1030|Járningamaður
+1031|Vísindi og rannsóknir
+1032|Rannsakandi
+1033|Líffræðingur
+1034|Efnafræðingur
+1035|Eðlisfræðingur
+1036|Stærðfræðingur og tölfræðingur
+1037|Jarðfræðingur
+1038|Hagfræðingur
+1039|Sagnfræðingur og fornleifafræðingur
+1040|Veðurfræðingur
+1041|Nemandi
+1042|Eftirlaunaþegi
+1043|Heimavinnandi
+1044|Í atvinnuleit
+1045|Almennur verkamaður
+1046|Árstíðabundinn starfsmaður
+1047|Sjálfstætt starfandi
+1048|Annað starf
+1049|Sýna fyrirtækjasíðuna mína í Google og öðrum leitarvélum
+1050|Sýna prófílinn minn í Google og öðrum leitarvélum
+1051|Sýna auglýsingarnar mínar í Google og öðrum leitarvélum
+1052|Þú ræður. Slökktu á hvoru sem er hvenær sem er; leitarvélar fjarlægja síðuna við næstu heimsókn.
+1053|Sendir…
+1054|Hleður upp
+1055|Myndin er stærri en 20 MB. Veldu minni mynd.
+1056|Þetta var ekki sent. Athugaðu tenginguna og reyndu aftur.
+1057|hvað þessi stofnun er
+1058|Til hvers hún er
+1059|Hver stjórnar henni
+1060|Hvað þú getur gert hér
+1061|Peningarnir
+1062|Heimili þjóðar þinnar: markaðir hennar, stofnanir og fólk.
+1063|Borgararnir. Þeir kjósa landstjóra í hverjum mánuði; enginn á land.
+1064|Skoðaðu fimm markaðina, opnaðu stofnanirnar, kynnstu fyrirtækjum og hópum, lestu dagblaðið.
+1065|Lítill skattur af hverri sölu rennur í ríkissjóð landsins. Borgararnir ákveða hvernig honum er varið.
+1066|Þar sem landinu er stjórnað: kosningar, skattar og stjórnartíðindi.
+1067|Landstjórinn, kosinn til eins mánaðar af borgurunum, eitt atkvæði á mann.
+1068|Kjóstu, bjóddu þig fram, tilnefndu annan borgara og lestu hverja ákvörðun í stjórnartíðindum.
+1069|Landstjórinn ákveður söluskattinn (þjónusta 1 til 5%, vörur 0,5 til 2%) og innflutningstollinn (0 til 5%). Peningarnir renna í ríkissjóð, aldrei til landstjórans.
+1070|Opinbert fé landsins: hver eining sem er innheimt og hver eining sem er eytt, fyrir opnum tjöldum.
+1071|Landstjórinn leggur til hverja greiðslu; borgararnir samþykkja eða hafna henni í atkvæðagreiðslu.
+1072|Sjáðu hvaðan peningarnir komu, greiddu atkvæði um útgjaldatillögur og athugaðu hverja greiðslu.
+1073|Aðeins fimm tilgangar eru leyfðir: styrkir til nýliða, kynning á seljendum í heimabyggð, þjálfun, verðlaun í keppnum og opinberar framkvæmdir. Ekki má greiða landstjóranum úr honum.
+1074|Þar sem ágreiningur milli kaupanda og seljanda er leystur.
+1075|Þrír borgarar valdir með hlutkesti fyrir hvert mál. Ekki rekstraraðilinn, ekki landstjórinn.
+1076|Ef þú ert kölluð/kallaður til skaltu lesa báðar hliðar og greiða atkvæði. Ef þú átt í ágreiningi skaltu gera grein fyrir máli þínu á pöntuninni.
+1077|Greiðslan sem deilt er um verður áfram á vörslureikningi þar til kviðdómurinn ákveður hver fær hana. Kviðdómendum er ekki greitt enn.
+1078|Landamærin milli landa: hvað hvert land leggur á vörur keyptar erlendis.
+1079|Landstjóri hvers lands ákveður innflutningstoll þess, á bilinu 0 til 5%.
+1080|Berðu saman tolla og sjáðu hversu mikið hvert land selur öðrum og kaupir af þeim.
+1081|Kaupandinn greiðir tollinn ofan á verðið og hann rennur í ríkissjóð lands kaupandans. Þjónusta fer tollfrjálst yfir landamæri.
+1082|Auglýsingatafla landsins: tilkynningar, atvinnutilboð, óskaauglýsingar og viðburðir.
+1083|Hver borgari getur birt allt að þrjár tilkynningar á dag. Stjórnartíðindin við hliðina eru hin opinbera skrá.
+1084|Birtu tilkynningu, svaraðu einni með skilaboðum og fylgstu með því sem ríkisstjórnin ákvað.
+1085|Það er ókeypis að birta.
+1086|Opinberar tölur alls hagkerfisins, þær sömu fyrir alla.
+1087|Enginn breytir þeim: þær eru reiknaðar úr höfuðbókinni og pöntununum.
+1088|Sjáðu hversu mikið er framleitt og verslað, hvar, og hvernig löndin standa í samanburði.
+1089|Hver upphæð sem sýnd er er prufu-USDC á meðan á tilraunaverkefninu stendur.
+1090|Borgin, bærinn eða þorpið þitt: fólkið, fyrirtækin og auglýsingarnar.
+1091|Borgarstjóri kosinn í hverjum mánuði, þegar þrír borgarar búa hér.
+1092|Finndu fyrirtæki og nágranna í heimabyggð, bjóddu þig fram til borgarstjóra, kjóstu.
+1093|Borgin hefur enn engin eigin fjárráð; opinbert fé er geymt í ríkissjóði landsins.
+1094|Sönnunin fyrir því að peningarnir stemmi.
+1095|Höfuðbókin sjálf: hver greiðsla er skráð tvisvar og samtölurnar verða að stemma.
+1096|Athugaðu að útgefið fé sé jafnt geymdu fé og sjáðu hvers kyns tilkynnta breytingu á þóknun.
+1097|Þóknun þjónustunnar (1,5 til 5% eftir markaði) greiðir fyrir netþjóna, þróun og aðstoð; 49% af hagnaðinum er deilt með borgurum í gegnum framlagsbónusinn.
+1098|Hvert land ver ríkissjóði sínum aðeins með opinberri atkvæðagreiðslu: landstjórinn leggur til greiðslu og borgararnir samþykkja eða hafna henni.
+1099|Opinbert fé landsins: hvaðan það kom og útgjöldin sem borgararnir greiða atkvæði um.
+1100|Bíður atkvæðagreiðslu
+1101|Tekjur eftir uppruna
+1102|Skattur á:
+1103|Innheimt samtals
+1104|Greitt út
+1105|Útgjaldatillögur
+1106|Tillaga er samþykkt ef fleiri segja já en nei og að minnsta kosti þrír kjósa. Þá er greiðslan innt af hendi sjálfkrafa.
+1107|til
+1108|Atkvæðagreiðslu lýkur
+1109|Já
+1110|Nei
+1111|Draga tillöguna til baka
+1112|Engar tillögur enn.
+1113|Leggja til greiðslu
+1114|Tilgangur
+1115|Upphæð (USDC)
+1116|Viðtakandi (borgaranúmer)
+1117|Hvers vegna þessi greiðsla?
+1118|Ein greiðsla má mest vera 30% af ríkissjóði.
+1119|Landstjórinn getur ekki verið viðtakandi.
+1120|Afgreiddar tillögur
+1121|Engin greiðsla hefur verið innt af hendi enn.
+1122|Nýjustu færslur
+1123|Ekkert hefur hreyfst enn.
+1124|Styrkir til nýliða
+1125|Kynning á seljendum í heimabyggð
+1126|Þjálfun
+1127|Verðlaun í keppnum
+1128|Opinberar framkvæmdir
+1129|hafnað
+1130|fallið úr gildi
+1131|dregið til baka
+1132|Aðeins landstjórinn getur lagt til greiðslu.
+1133|Veldu tilgang.
+1134|Viðtakandinn verður að vera borgari þessa lands.
+1135|Útskýrðu greiðsluna í einni eða tveimur setningum.
+1136|Sláðu inn upphæð sem ríkissjóður ræður við.
+1137|Allt að þrjár tillögur geta verið opnar í einu.
+1138|Þessari tillögu er lokið.
+1139|Viðtakandinn getur ekki greitt atkvæði um þessa greiðslu.
+1140|Tillaga birt. Borgarar geta kosið í þrjá daga.
+1141|Tillaga dregin til baka.
+1142|Slóð opinberu síðunnar minnar
+1143|Slóð fyrirtækjasíðunnar minnar
+1144|Bókstafir, tölustafir og bandstrik. Þetta er tengillinn sem þú deilir.
+1145|Tengill til að deila
+1146|Bæta við vöru eða þjónustu
+1147|Notaðu 3 til 30 bókstafi, tölustafi eða bandstrik í slóðina.
+1148|Þessi slóð er upptekin. Veldu aðra.
+1149|Notaðu 3 til 40 bókstafi, tölustafi eða bandstrik í slóð fyrirtækisins.
+1150|Mið-Ameríka og Karíbahaf
+1151|Ég er laus til vinnu
+1152|Hvaða vinna, hvenær og hvar
+1153|Flísalögn og málun, um helgar, innan 30 km frá Reykjavík
+1154|Þú þarft ekki fyrirtækjasíðu. Borgarar sem leita að starfsfólki sjá þig undir Fyrirtæki, Fagfólk, Laus til vinnu.
+1155|Sýna ferilskrána mína á opinberu síðunni minni
+1156|Sýna prófílinn minn og ferilskrána í Google og öðrum leitarvélum
+1157|Ferilskráin mín
+1158|Starfsreynsla, menntun og tungumál. Bættu þeim við handvirkt eða lestu þau úr ferilskránni þinni undir Upplýsingar í vegabréfi.
+1159|Starfsreynsla
+1160|Menntun
+1161|Tungumál
+1162|Bæta við starfsreynslu
+1163|Bæta við menntun
+1164|Bæta við tungumáli
+1165|Stig
+1166|móðurmál, reiprennandi, B2
+1167|Starfsheiti
+1168|Námskeið eða gráða
+1169|Vinnuveitandi
+1170|Skóli eða háskóli
+1171|Borg og land
+1172|Frá ári
+1173|Til árs
+1174|autt = til dagsins í dag
+1175|Hvað þú gerðir
+1176|Hvað þú lærðir
+1177|Bæta við ferilskrána mína
+1178|núna
+1179|Laus til vinnu
+1180|Aðeins þú sérð ferilskrána þína hér. Kveiktu á henni í Upplýsingunum mínum til að sýna hana öllum.
+1181|Við fundum engar dagsettar línur um starf eða menntun í þessari skrá. Þú getur bætt þeim við handvirkt undir Ferilskráin mín.
+1182|Skrifaðu að minnsta kosti titilinn.
+1183|Ferilskráin þín hefur þegar 60 línur. Fjarlægðu eina fyrst.
+1184|Bætt við ferilskrána þína.
+1185|Lína í ferilskrá vistuð.
+1186|Fjarlægt úr ferilskránni þinni.
+1187|Í ríkissjóði
+1188|Hver lokin pöntun greiðir landinu lítinn skatt og kaupendur erlendis frá greiða innflutningstoll. Þeir peningar bíða hér þar til borgararnir ákveða hvernig þeim skal varið.
+1189|Hvaðan þeir koma
+1190|Greitt út samkvæmt ákvörðun borgaranna
+1191|Hvernig peningunum er varið
+1192|Enginn ver ríkissjóði einn. Hver umferð fer í gegnum fimm skref, hvert með fresti, og hvert skref er opinbert.
+1193|Núna, til
+1194|Umferð
+1195|Lestu tillögurnar hér að neðan og styddu þær sem þú vilt. Þegar tillögudögunum lýkur fara þær fimm sem mest eru studdar áfram.
+1196|Fjárhæð þessarar umferðar
+1197|helmingur ríkissjóðs
+1198|Landstjórinn og ráðið ákveða hversu mikið af fjárhæð umferðarinnar hver hinna fimm fær. Upphæðirnar fara í atkvæðagreiðslu borgaranna þegar landstjórinn og meirihluti ráðsins hafa undirritað. Ef þeir ákveða ekki í tæka tíð eru upphæðirnar ákveðnar í hlutfalli við stuðninginn sem hver tillaga fékk.
+1199|Ákveðið hingað til
+1200|beðið um
+1201|Vista og undirrita upphæðirnar
+1202|Undirrita skiptinguna
+1203|Undirritað af
+1204|/
+1205|Svona leggja landstjórinn og ráðið til að peningunum verði skipt. Kjóstu já til að greiða þá út, nei til að halda peningunum í ríkissjóði. Að minnsta kosti 51% vegnu atkvæðanna ráða; að minnsta kosti fimm borgarar verða að kjósa.
+1206|Landstjórinn ákvað ekki í tæka tíð, svo upphæðirnar voru ákveðnar í hlutfalli við stuðning.
+1207|Samtals
+1208|kjósendur
+1209|Já, greiða út
+1210|Nei, halda peningunum
+1211|Þú getur breytt því þar til atkvæðagreiðslu lýkur.
+1212|Rödd þín skiptir máli
+1213|Hún vex með orðspori þínu, allt að þrefalt.
+1214|Tillögur
+1215|Lokafimm
+1216|Peningarnir fara til
+1217|stuðningur
+1218|Draga til baka
+1219|Stutt
+1220|Engin tillaga enn í þessari umferð. Hver borgari með stöðuna Íbúi getur lagt fram þá fyrstu.
+1221|Leggðu til hvernig nota skuli peningana
+1222|Til hvers eru peningarnir?
+1223|Fyrir hvað munu peningarnir greiða og hvað fá borgararnir?
+1224|Hver fær peningana?
+1225|Fyrirtæki í þessu landi
+1226|Borgari
+1227|Umbeðin upphæð (USDC)
+1228|Upp að fjárhæð umferðarinnar
+1229|Ein tillaga á borgara í hverri umferð. Landstjórinn og ráðið geta ekki fengið peninga.
+1230|Birta tillöguna
+1231|Til að leggja fram tillögu þarftu stöðuna Íbúi (20 orðsporsstig) og 14 daga sem borgari. Þangað til geturðu stutt tillögur.
+1232|Landstjóri og ráð
+1233|Kjörni landstjórinn skipar allt að fjóra ráðgjafa. Saman ákveða þeir upphæðirnar í 3. skrefi; enginn þeirra má fá peninga úr umferð eða kjósa um hana.
+1234|sjá prófílinn
+1235|Enginn landstjóri enn: upphæðirnar eru ákveðnar í hlutfalli við stuðning.
+1236|ráðgjafi
+1237|Engir ráðgjafar skipaðir.
+1238|Skipa ráðgjafa
+1239|Gegn fölskum aðgöngum
+1240|Hver rödd telur með orðspori borgarans, frá 1 til 3 sinnum. Nýr aðgangur án lokinnar pöntunar, atkvæðis eða setu í kviðdómi telur 0.
+1241|Aðgangar telja frá 14. degi sínum.
+1242|Nokkrir aðgangar skráðir af sama neti telja saman sem einn.
+1243|Sá sem fengi peningana getur hvorki stutt þá né kosið um þá, né heldur aðgangar af neti hans.
+1244|Landstjórinn og ráðið geta ekki fengið peninga úr umferðunum sem þeir ákveða.
+1245|Hver greiðsla er opinber færsla í höfuðbókinni, með nafni viðtakandans.
+1246|Hvað hver tilgangur þýðir
+1247|Hvert peningarnir fóru
+1248|Fyrri umferðir
+1249|Nýjustu færslur á reikningi ríkissjóðs
+1250|Nýr ofn fyrir bakaríið í þorpinu
+1251|Borgaranúmer eða opinber slóð, til dæmis EA00000012
+1252|Borgaranúmer eða opinber slóð
+1253|Styrkir til fyrirtækja
+1254|Peningar til að stofna eða efla fyrirtæki borgara: verkfæri, lager, verkstæði, vefsíða.
+1255|Aðstoð við nýliða
+1256|Fyrsta ýtan fyrir borgara sem eru nýkomnir: fyrstu verkfærin eða fyrsta auglýsingin.
+1257|Verk unnið fyrir alla í bæ eða þorpi, greitt borgaranum sem vinnur það: hreinsun, viðgerðir, gróðursetning.
+1258|Þjálfun og námskeið
+1259|Námskeið, kennslustund eða skírteini fyrir borgara sem vilja læra iðn.
+1260|Auglýsingar sem færa seljendum landsins kaupendur.
+1261|Keppnir og verðlaun
+1262|Keppni með verðlaunum: besta verslunin, besta myndin, besta umsögn mánaðarins.
+1263|Samfélag og menning
+1264|Viðburðir, hópar, staðbundin dagblöð og annað sem færir borgara saman.
+1265|Hver borgari leggur til hvernig nota skuli peningana og hver fær þá. Borgararnir styðja tillögurnar sem þeim líkar.
+1266|Lokafimm
+1267|Þær fimm tillögur sem mest eru studdar fara áfram.
+1268|Upphæðir
+1269|Landstjórinn og ráðið ákveða hversu mikið hver hinna fimm fær.
+1270|Atkvæðagreiðsla borgaranna
+1271|Hver borgari kýs um skiptinguna. Að minnsta kosti 51% vegnu atkvæðanna ráða.
+1272|Greiðsla
+1273|Peningarnir fara úr ríkissjóði til hvers nafngreinds aðila, í opinberu höfuðbókinni.
+1274|Aðeins landstjórinn skipar ráðið.
+1275|Landstjórinn leiðir þegar ráðið.
+1276|Í ráðinu eru í mesta lagi fjórir ráðgjafar.
+1277|Ráðgjafi verður að vera borgari þessa lands með orðspor.
+1278|Ráðgjafi má ekki vera skráður af eigin neti landstjórans.
+1279|Aðeins landstjórinn eða ráðgjafinn getur gert þetta.
+1280|Tillögum er lokað í þessari umferð. Næsta umferð opnar eftir atkvæðagreiðsluna.
+1281|Til að leggja fram tillögu þarftu stöðuna Íbúi (20 orðsporsstig) og 14 daga sem borgari.
+1282|Veldu til hvers peningarnir eru.
+1283|Gefðu tillögunni titil og útskýrðu í nokkrum setningum fyrir hvað peningarnir greiða og hvað borgararnir fá.
+1284|Þú ert þegar með tillögu í þessari umferð.
+1285|Sú fyrirtækjasíða er ekki til.
+1286|Peningarnir verða að fara til borgara eða fyrirtækis í þessu landi.
+1287|Landstjórinn og ráðið geta ekki fengið peninga úr umferð sem þeir ákveða.
+1288|Lokað er fyrir stuðning við þessa tillögu.
+1289|Þú getur ekki stutt tillögu sem greiðir þér eða þínu eigin neti.
+1290|Aðeins höfundurinn getur dregið til baka, og aðeins meðan tillögur eru opnar.
+1291|Upphæðir eru aðeins ákveðnar í 3. skrefi umferðar.
+1292|Aðeins landstjórinn ákveður upphæðirnar.
+1293|Gefðu að minnsta kosti einni tillögu upphæð.
+1294|Það er engin skipting til að undirrita enn.
+1295|Aðeins ráðsmenn undirrita skiptinguna.
+1296|Það er engin skipting til að kjósa um núna.
+1297|Landstjórinn og ráðið ákveða upphæðirnar; atkvæðagreiðslan tilheyrir hinum borgurunum.
+1298|Þú myndir fá peninga úr þessari skiptingu, svo þú kýst ekki um hana.
+1299|Aðeins borgarar þessa lands taka þátt.
+1300|Þessi aðgangur tekur ekki þátt.
+1301|Rödd þín telur frá 14. degi þínum sem borgari.
+1302|Rödd þín telur þegar þú hefur orðspor: lokna pöntun, atkvæði eða setu í kviðdómi.
+1303|Tillaga birt. Borgarar geta stutt hana þar til tillögudögunum lýkur.
+1304|Stuðningur dreginn til baka.
+1305|Upphæðir vistaðar og undirritaðar. Þær fara í atkvæðagreiðslu borgaranna þegar meirihluti ráðsins hefur undirritað.
+1306|Þú undirritaðir skiptinguna.
+1307|Atkvæði þitt er skráð. Þú getur breytt því þar til atkvæðagreiðslu lýkur.
+1308|Ráðgjafi skipaður.
+1309|Fjarlægt úr ráðinu.
+1310|Borgararnir. Hver sem er leggur til notkun, þær fimm sem mest eru studdar fara áfram, landstjórinn og ráð hans ákveða upphæðirnar og allir borgarar kjósa um skiptinguna.
+1311|Leggðu til notkun (styrk til fyrirtækis, opinberar framkvæmdir, þjálfun og fleira), styddu tillögur, kjóstu um skiptinguna og athugaðu hverja greiðslu.
+1312|Sjö tilgangar, frá styrkjum til fyrirtækja til samfélags og menningar. Landstjórinn og ráðið geta ekki fengið peninga og atkvæði eru vegin eftir orðspori svo falskir aðgangar telja ekkert.
+1313|Opinbert fé landsins: hvaðan það kemur, hvernig borgararnir ákveða að verja því og hvert það fór.
+1314|Það sem bíður þín í dag, peningarnir þínir og landið þitt.
+1315|Halló
+1316|Bíður þín
+1317|til
+1318|Peningarnir þínir
+1319|Tilboðin þín
+1320|Opnar pantanir
+1321|Ekkert bíður þín. Bjóddu eitthvað eða sjáðu hvað nágrannarnir selja.
+1322|Pantanir til afhendingar
+1323|Afhendingar til staðfestingar
+1324|Mál sem bíða úrskurðar þíns
+1325|Ólesin skilaboð
+1326|Kjóstu um skiptingu ríkissjóðs
+1327|Styddu tillögu um ríkissjóð
+1328|Engar myndir enn. Auglýsingar með myndum seljast betur.
+1329|Seljandinn hefur ekki bætt við myndum.
+1330|Hvernig sala fer fram
+1331|Þú birtir
+1332|Tilboðið þitt birtist á markaðnum sem þú velur, í landinu þínu og á fyrirtækjasíðunni þinni.
+1333|Kaupandinn greiðir inn á vörslureikning
+1334|Peningarnir eru geymdir örugglega þar til verkið eða vörurnar eru afhentar. Enginn getur eytt þeim á meðan.
+1335|Þú afhendir
+1336|Merktu pöntunina sem afhenta. Fyrir stór verk skaltu skipta verðinu í áfanga; hver áfangi er greiddur þegar honum er lokið.
+1337|Þú færð greitt
+1338|Þegar kaupandinn staðfestir eða sjálfkrafa eftir 7 daga án kvörtunar.
+1339|Gjöld eftir markaði
+1340|Landið þitt tekur líka lítinn skatt af hverri lokinni sölu, ákveðinn af kjörnum landstjóra. Hann rennur í ríkissjóð.
+1341|Forsíða
+1342|Econarca er í viðhaldi í stutta stund. Þú getur skoðað þig um; breytingar eru stöðvaðar.
+1343|Bær
+1344|Torg
+1345|Gamla útlitið
+1346|Sendir.
+1347|Bærinn:
+1348|Pikkaðu á byggingu til að fara inn.
+1349|Á bæjartorginu
+1350|Staðir í bænum
+1351|Veldu landið þitt
+1352|Finna land
+1353|Heimskort. Dragðu til að færa, skrunaðu eða klíptu til að stækka, pikkaðu á land.
+1354|Hleður kortinu
+1355|Stækka
+1356|Minnka
+1357|Allur heimurinn
+1358|Öll lönd sem listi
+1359|Hvað er nýtt í vinnunni þinni eða í bænum þínum?
+1360|Mynd
+1361|Birta sem
+1362|til að birta, líka við og skrifa athugasemdir.
+1363|athugasemdir
+1364|Það er rólegt á torginu. Vertu fyrst(ur) til að birta.
+1365|Eldri færslur
+1366|Um bæinn
+1367|Tilkynna þetta líka á bæjartorginu
+1368|Nokkur orð fyrir torgið (valfrjálst)
+1369|Ráðhús
+1370|Kjóstu landstjóra, sjáðu ráðið að störfum og skattana sem það ákveður.
+1371|Fé landsins: hvað kom inn og í hvað borgararnir ákváðu að verja því.
+1372|Dómhús
+1373|Þrír borgarar valdir með hlutkesti leysa ágreining milli kaupanda og seljanda.
+1374|Fimm básar: vinna á netinu, vinna á heimilisfanginu þínu, verslanir, notaðir hlutir, matur úr heimabyggð.
+1375|Gildishús
+1376|Öll fyrirtæki og allt fagfólk landsins, eftir grein og bæ.
+1377|Bæjartorg
+1378|Það sem borgarar og fyrirtæki birta í dag. Segðu eitthvað, líkaðu við, skrifaðu athugasemd.
+1379|Pantanirnar þínar: afhentu, staðfestu, greiddu út áfanga, opnaðu ágreiningsmál.
+1380|Banki
+1381|Veskið þitt: staða, hver greiðsla, ókeypis prufupeningar í tilraunaverkefninu.
+1382|Tilkynningar, störf og viðburðir, við hlið stjórnartíðinda.
+1383|Klúbbhús
+1384|Hópar um iðngrein, áhugamál eða stað.
+1385|Höfn
+1386|Viðskipti við önnur lönd og tollurinn sem hvert þeirra leggur á.
+1387|Stjörnuathugunarstöð
+1388|Tölur alls hagkerfisins, reiknaðar úr höfuðbókinni.
+1389|Þessi aðgangur getur ekki birt.
+1390|Autt sæti
+1391|Landstjórinn skipar allt að fjóra ráðgjafa úr hópi borgara með gott orðspor. Saman ákveða þeir hversu mikið hver notkun fjárheimildarinnar fær; síðan kjósa borgararnir.
+1392|Ráðskosningar
+1393|Fjögur sæti. Hver borgari hefur eitt atkvæði í ráðskosningunum; þeir fjórir sem fá flest atkvæði eru kjörnir.
+1394|Bjóða sig fram í ráðið
+1395|Fyrir hverja ætlar þú að tala í ráðinu?
+1396|Þú getur boðið þig fram í eitt embætti í hverjum kosningum. Framboð í ráðið tekur þig af lista landstjóraframbjóðenda.
+1397|Ráðsmaður
+1398|Borgararnir kjósa fjóra ráðsmenn, eitt atkvæði á mann, svo ráðið tali fyrir fleiri en meirihlutann. Ásamt landstjóranum ákveða þeir hversu mikið hver notkun fjárheimildarinnar fær; síðan kjósa borgararnir.
+1399|Borgararnir kjósa landstjóra og fjóra ráðsmenn í hverjum mánuði. Saman ákveða þeir upphæðirnar í 3. skrefi; enginn þeirra má fá peninga úr umferð eða kjósa um hana.
+1400|Stíga til hliðar
+1401|Ekkert ráð kosið enn. Næstu kosningar fylla sætin.
+1402|Þú ert í framboði til ráðsins.
+1403|Þú steigst til hliðar úr ráðinu.
+1404|Ráðsmenn eru kjörnir af borgurunum. Aðeins ráðsmaðurinn sjálfur getur stigið til hliðar.
+1405|Annað land
+1406|Þú ert að birta á torgi annars lands. Þú getur gert það þrisvar á dag.
+1407|Vertu kurteis og haltu þig við efnið. Dónaleg orð, endurteknar færslur og tenglaflóð eru stöðvuð sjálfkrafa.
+1408|breytt
+1409|Valkostir
+1410|Viðbrögð
+1411|Deila
+1412|Tengill afritaður.
+1413|Þú ert hér
+1414|Fyrri mynd
+1415|Næsta mynd
+1416|Allur skjárinn
+1417|mánuður
+1418|Tilraunaverkefni: verð eru í prufu-USDC. Engir raunpeningar skipta um hendur hér; ef þið hittist í eigin persónu getið þið líka samið um greiðslu í gjaldmiðli landsins.
+1419|fyrir
+1420|nánar
+1421|Deila í einum af hópunum þínum
+1422|Hópur
+1423|Nokkur orð (valfrjálst)
+1424|Deila í hópnum
+1425|Meira frá þessum seljanda
+1426|Afrita tengil
+1427|Hvar vinnan er unnin eða hvar hægt er að skoða hlutinn. Kaupendur leita eftir borg.
+1428|Skrifaðu eins mikið og þú þarft. Auð lína byrjar nýja málsgrein; lína sem byrjar á - verður að punkti í lista.
+1429|Myndir (allt að 12)
+1430|Sum orð voru ekki samþykkt. Rólegri útgáfa er í reitnum: farðu yfir hana og birtu aftur.
+1431|Of margir tenglar í einni færslu. Hafðu þá í mesta lagi þrjá.
+1432|Vinsamlegast skrifaðu ekki allt með hástöfum.
+1433|Vinsamlegast endurtaktu ekki sama staf eða orð mörgum sinnum.
+1434|Þú hefur þegar birt þennan texta. Breyttu honum eða birtu eitthvað nýtt.
+1435|Þú getur birt á torgi annars lands þrisvar á dag.
+1436|Aðeins höfundurinn getur breytt þessari færslu.
+1437|Þú hefur þegar skrifað þessa athugasemd hér.
+1438|Of margar athugasemdir á stuttum tíma. Bíddu aðeins og reyndu aftur.
+1439|Aðeins höfundurinn getur breytt þessari athugasemd.
+1440|Þú hefur þegar birt þennan texta í þessum hópi.
+1441|Þessu tilboði var deilt í þessum hópi á síðustu sjö dögum.
+1442|Sláðu inn gilda upphæð
+1443|Upphæðin verður að vera á bilinu 0,01 til 1.000.000
+1444|Sláðu inn gilt netfang
+1445|Sláðu inn birtingarnafn
+1446|Þessi pöntun er ekki í ágreiningi.
+1447|Úthlutun prufu-USDC er lokuð í bili.
+1448|Prufu-USDC hefur þegar verið sótt fyrir þennan aðgang
+1449|Ekki er hægt að eyða stjórnandaaðgangi af vefsíðunni.
+1450|Auglýsing fannst ekki
+1451|Þú getur ekki keypt þína eigin auglýsingu
+1452|Ekki er hægt að merkja þessa pöntun sem afhenta
+1453|Ekki er hægt að staðfesta þessa pöntun
+1454|Ekki er hægt að endurgreiða þessa pöntun
+1455|Aðeins er hægt að hætta við pöntun sem hefur ekki verið afhent enn.
+1456|Segðu hvað fór úrskeiðis, í einni eða tveimur setningum.
+1457|Ekki er hægt að opna ágreiningsmál vegna þessarar pöntunar.
+1458|Veldu markað
+1459|Sláðu inn titil
+1460|Sláðu inn borgina, bæinn eða þorpið þar sem þetta er í boði.
+1461|Sum orð í titlinum eða lýsingunni voru ekki samþykkt. Vinsamlegast endurorðaðu þau.
+1462|Þetta tilboð er ekki lengur í boði.
+1463|Sláðu inn borgaranúmer þess sem þú tilnefnir.
+1464|Óþekkt aðgerð.
+1465|Veldu fyrst ferilskrána þína.
+1466|Ekkert nothæft fannst í þessari ferilskrá. Fylltu reitina út handvirkt eða prófaðu PDF með raunverulegum texta.
+1467|Rangt lykilorð. Engu var breytt.
+1468|Skrifaðu ástæðuna fyrir þessari breytingu. Engu var breytt.
+1469|Þetta lítur ekki út eins og staðfestingarkóði frá Google.
+1470|Hús og íbúðir
+1471|Bílar og ökutæki
+1472|Íbúðir, hús, lóðir og skrifstofur til sölu eða leigu, frá eigendum og fasteignasölum.
+1473|Bílar, mótorhjól, sendibílar og varahlutir, frá eigendum og söluaðilum.
+1474|Hugbúnaður og öpp
+1475|Hugbúnaðarleyfi
+1476|Íbúðir
+1477|Hús
+1478|Lóðir og land
+1479|Skrifstofur og verslunarrými
+1480|Herbergi
+1481|Sumarhús
+1482|Bílar
+1483|Mótorhjól
+1484|Sendibílar og vörubílar
+1485|Landbúnaðarvélar
+1486|Varahlutir og aukahlutir
+1487|Bátar
+1488|Til sölu eða leigu
+1489|Flatarmál (m²)
+1490|Hæð
+1491|Byggingarár
+1492|Hitun
+1493|Tegund
+1494|Gerð
+1495|Kílómetrar
+1496|Eldsneyti
+1497|Gírkassi
+1498|Til sölu
+1499|Til leigu, á mánuði
+1500|Bensín
+1501|Dísil
+1502|Tvinn
+1503|Rafmagn
+1504|Gas (LPG)
+1505|Beinskiptur
+1506|Sjálfskiptur
+1507|Líkar
+1508|Elska
+1509|Fyndið
+1510|Kemur á óvart
+1511|Leiðinlegt
+1512|Vel gert
+1513|Úrlausnarmiðstöð ágreiningsmála
+1514|Hvar málið stendur
+1515|Starfsfólk
+1516|Næsta skref
+1517|Ef seljandinn svarar ekki fyrir þann tíma fara peningarnir sjálfkrafa aftur til kaupandans.
+1518|Ef enginn áfrýjar fyrir þann tíma tekur úrskurðurinn gildi.
+1519|Ef matsmennirnir ljúka ekki fyrir þann tíma ákveður starfsfólk Econarca.
+1520|Opna mál
+1521|Skrifaðu seljandanum fyrst: flest vandamál leysast þar. Opnaðu mál ef samtalið hjálpaði ekki. Peningarnir verða á vörslureikningi þar til málið er leyst.
+1522|Hvers konar vandamál?
+1523|Hvað var samið um
+1524|Tilboðið, verðið, dagsetningin, hvað var innifalið í verðinu.
+1525|Hvers var síðar óskað eða hverju var breytt
+1526|Hvað fór úrskeiðis
+1527|Sönnunargögn: myndir af vörunni eða verkinu, skjáskot af skilaboðum (allt að 8)
+1528|Opna málið
+1529|Tilboðið eins og það var
+1530|Vandamálið
+1531|Málsgögn
+1532|Starfsfólk Econarca
+1533|Sönnunargögn
+1534|Ekkert í málsgögnunum enn.
+1535|Svar þitt
+1536|Upphæð til endurgreiðslu (aðeins fyrir hlutaendurgreiðslu)
+1537|Útskýrðu
+1538|Sönnunargögn (allt að 8 myndir)
+1539|Senda svar
+1540|Tilboð seljandans
+1541|Endurgreiða hluta peninganna
+1542|Laga vandamálið fyrir tiltekinn dag
+1543|Biðja um úrskurð
+1544|Mögulegt eftir svar seljandans eða eftir þrjá daga.
+1545|Áfrýja úrskurðinum
+1546|Aðeins með nýjum staðreyndum. Starfsfólk Econarca fer yfir allt málið.
+1547|Áfrýja
+1548|Bæta við sönnunargögnum
+1549|Bæta í málsgögnin
+1550|Úrskurðaðu út frá sönnunargögnunum og því sem samið var um. Nöfn kaupanda og seljanda eru falin þér.
+1551|Hvernig mál eru úrskurðuð og lögin sem vernda þig
+1552|Lokuð mál
+1553|Leyst milli aðila
+1554|Hæfir matsmenn
+1555|Hvernig vandamál er leyst
+1556|Fyrst samtal
+1557|Skrifaðu hinum aðilanum úr pöntuninni. Flest vandamál leysast þar.
+1558|Opnaðu mál með sönnunargögnum
+1559|Segðu hvað var samið um, hvers var síðar óskað og hvað fór úrskeiðis; bættu við myndum. Peningarnir verða á vörslureikningi.
+1560|Seljandinn hefur þrjá daga
+1561|Endurgreiðsla, hlutaendurgreiðsla, lagfæring fyrir tiltekinn dag eða eigin afstaða með sönnunargögnum. Ekkert svar þýðir sjálfvirka endurgreiðslu.
+1562|Hæfir matsmenn úrskurða
+1563|Ef þið eruð enn ósammála úrskurða þrír matsmenn með langa og flekklausa sögu: endurgreiðsla, greiðsla til seljanda eða skipting. Ekki með hlutkesti.
+1564|Áfrýjun til starfsfólks
+1565|Innan tveggja daga, með nýjum staðreyndum. Pantanir af háu verðmæti fara alltaf til starfsfólks Econarca.
+1566|Málin þín
+1567|Gerast matsmaður
+1568|Matsmenn eru borgarar með langa og flekklausa sögu. Þeir eru valdir fyrir hvert mál eftir reynslu á sama markaði og eftir því hversu fá mál þeir hafa haft nýlega, aldrei með hlutkesti og aldrei ef þeir hafa átt viðskipti við annan hvorn aðilann.
+1569|Borgari í að minnsta kosti 90 daga
+1570|Að minnsta kosti 10 loknar pantanir
+1571|Ekkert tapað mál síðasta árið
+1572|Þú ert á lista matsmanna.
+1573|Fara af listanum
+1574|Leiðbeiningar fyrir matsmenn
+1575|Úrskurðaðu aðeins út frá því sem samið var um og sönnunargögnunum í málsgögnunum.
+1576|Skortur á sönnun um afhendingu er seljandanum í óhag; skortur á sönnun um galla er kaupandanum í óhag.
+1577|Veldu skiptingu þegar báðir aðilar hafa að hluta rétt fyrir sér.
+1578|Hafðu aldrei samband við aðilana. Tilkynntu um hvers kyns hagsmunaárekstur og greiddu ekki atkvæði.
+1579|Ég hef lesið leiðbeiningarnar og mun fylgja þeim.
+1580|Ganga í hóp matsmanna
+1581|Þú getur ekki metið mál enn: sjáðu hvað vantar.
+1582|Econarca leiðir saman kaupendur og seljendur. Samningurinn um hverja pöntun er milli kaupanda og seljanda; Econarca er ekki aðili að honum og ber ekki ábyrgð á vörunum eða vinnunni. Econarca geymir peningana á vörslureikningi og rekur sanngjarnt, skjalfest ferli til að ákveða hver fær þá.
+1583|Skrefin og frestir þeirra
+1584|Kaupandinn opnar mál með sönnunargögnum. Tilboðið, eins og það var þegar pöntunin var greidd, er varðveitt í málsgögnunum.
+1585|Seljandinn hefur 3 daga til að svara. Ef ekkert svar berst fær kaupandinn endurgreitt sjálfkrafa.
+1586|Ef ekki næst samkomulag úrskurða þrír hæfir matsmenn innan 3 daga: endurgreiðsla, greiðsla til seljanda eða skipting.
+1587|Úrskurðurinn tekur gildi eftir 2 daga nema annar hvor aðilinn áfrýi með nýjum staðreyndum; þá ákveður starfsfólk Econarca.
+1588|Pantanir frá 500 USDC og mál þar sem ekki eru nógu margir hæfir matsmenn eru úrskurðuð af starfsfólki Econarca.
+1589|Hver getur metið
+1590|Borgari í að minnsta kosti 90 daga, með að minnsta kosti 10 loknar pantanir og ekkert tapað mál síðasta árið, sem hefur lesið leiðbeiningarnar fyrir matsmenn. Aldrei neinn sem hefur átt viðskipti við annan hvorn aðilann eða skráð sig af sama neti. Matsmenn sjá málið án nafna aðilanna.
+1591|Lög sem gilda
+1592|Tilskipun ESB um réttindi neytenda 2011/83/ESB: þegar þú kaupir af seljanda í fjarsölu hefur þú yfirleitt 14 daga til að falla frá samningnum.
+1593|Tilskipun ESB um sölu á vörum (ESB) 2019/771: vörur keyptar af seljanda verða að vera í samræmi við samninginn, með lögbundinni ábyrgð í að minnsta kosti tvö ár.
+1594|Lög ESB um stafræna þjónustu (ESB) 2022/2065: markaðstorg verða að auðkenna seljendur (30. gr.) og bjóða upp á kvörtunarkerfi (20. gr.) og aðgang að vottaðri lausn ágreinings utan dómstóla vegna ákvarðana markaðstorgsins (21. gr.).
+1595|Sala milli tveggja einstaklinga fellur yfirleitt ekki undir neytendarétt; samkomulag þeirra og sönnunargögnin ráða.
+1596|Neytendaréttur hvers lands gildir einnig: í Rúmeníu neytendastofnunin ANPC og einkamálalögin; í hverju landi neytendastofnun þess og dómstólar.
+1597|Netvettvangi ESB til lausnar deilumála var lokað 20. júlí 2025. Í neytendadeilu við seljanda getur þú enn leitað til viðurkennds úrskurðaraðila utan dómstóla í þínu landi eða til Evrópsku neytendaaðstoðarinnar ef seljandinn er í öðru ESB-landi.
+1598|Úrskurður Econarca tekur ekki frá þér réttinn til að leita til dómstóla eða neytendayfirvalda.
+1599|Á meðan á tilraunaverkefninu stendur eru allir peningar prufu-USDC. Lögfræðingur mun fara yfir þessar reglur áður en raunpeningar verða teknir í notkun.
+1600|Opna málsgögnin
+1601|Skrifa seljandanum
+1602|Eitthvað er að: opna mál
+1603|Hvað er Econarca?
+1604|Econarca er markaðstorg og þjóð borgara: fólk í landinu {country} býður þjónustu, vinnu á heimilisfangi, vörur, fasteignir og bíla og stýrir eigin ríkissjóði, ráðhúsi og úrlausnarmiðstöð ágreiningsmála.
+1605|Hvernig finn ég vinnu eða viðskiptavini í landinu {country}?
+1606|Gerstu borgari, veldu starfsgrein og borg og birtu það sem þú býður. Kaupendur leita eftir markaði, starfsgrein og borg; fyrirtækjasíðan þín og ferilskráin hjálpa þeim að velja þig.
+1607|Hvernig eru peningarnir mínir verndaðir?
+1608|Kaupandinn greiðir inn á vörslureikning. Peningarnir berast seljandanum þegar kaupandinn staðfestir, eftir útgreiðslufrestinn eða eftir úrskurð úrlausnarmiðstöðvarinnar.
+1609|Hvað kostar þetta?
+1610|Það er ókeypis að birta. Lítil þóknun er aðeins tekin af loknum sölum og skattur landsins, sem kjörinn landstjóri þess ákveður, rennur í ríkissjóð þess. Allir taxtar eru opinberir á gagnsæissíðunni.
+1611|Eru þetta raunpeningar?
+1612|Ekki enn: tilraunaverkefnið notar prufu-USDC. Kveikt verður á raunverulegu USDC þegar Econarca hefur nógu marga borgara til að það sé skynsamlegt. Ef þið hittist í eigin persónu getið þið líka samið um greiðslu í gjaldmiðli landsins utan vettvangsins.
+1613|Hver stjórnar landinu {country} á Econarca?
+1614|Borgarar þess: í hverjum mánuði kjósa þeir landstjóra og fjóra ráðsmenn og greiða atkvæði um hvernig ríkissjóði skuli varið.
+1615|Spurningar um Econarca í landinu {country}
+1616|Raunveruleg USDC: ekki enn
+1617|Í dag er hver staða á Econarca í prufu-USDC: þau hafa ekkert verðgildi og ekki er hægt að taka þau út. Samt getur þú birt, keypt, selt og notað alla þjónustu með þeim. Ef þú hittir kaupanda eða seljanda í eigin persónu getið þið samið um greiðslu í gjaldmiðli landsins utan vettvangsins; Econarca meðhöndlar ekki þá peninga.
+1618|Kveikt verður á raunverulegu USDC þegar Econarca hefur nógu marga borgara til að það sé skynsamlegt. Þá getur þú fengið útborganir í veskin þín. Nú þegar getur þú vistað USDC-slóðirnar þínar hér, jafnvel nokkrar, og fjarlægt þær hvenær sem er. Econarca biður aldrei um einkalykla þína eða endurheimtarorð.
+1619|Bæta við USDC-slóð
+1620|Net
+1621|Slóð
+1622|Heiti (valfrjálst)
+1623|Til dæmis: veskið í símanum
+1624|Vista slóð
+1625|Lagalegar upplýsingar
+1626|Fyrirtæki og skráðir einyrkjar geta sýnt opinberar upplýsingar sínar. Þær eru staðfestar strax í opinberri skrá: ANAF í Rúmeníu, VIES fyrir virðisaukaskattsnúmer í ESB.
+1627|Staðfest af
+1628|þann
+1629|Lögheiti
+1630|Skráningarnúmer (CUI, kennitala fyrirtækis)
+1631|Virðisaukaskattsnúmer
+1632|Vista og staðfesta
+1633|Staðfest fyrirtæki
+1634|Kt.
+1635|VSK-nr.
+1636|óstaðfest
+1637|Opnaði málið
+1638|Bætti við sönnunargögnum
+1639|Endurgreiddi peningana
+1640|Bauð hlutaendurgreiðslu
+1641|Bauð lagfæringu
+1642|Svaraði og var ósammála
+1643|Samþykkti tilboðið
+1644|Hafnaði tilboðinu
+1645|Bað um úrskurð
+1646|Matsmenn valdir
+1647|Sent til starfsfólks Econarca
+1648|Matsmenn úrskurðuðu
+1649|Áfrýjaði
+1650|Starfsfólk úrskurðaði
+1651|Sjálfvirkur úrskurður
+1652|Málinu lokið
+1653|Mál opið
+1654|Kaupandi og seljandi ræða saman
+1655|Matsmenn úrskurða
+1656|Áfrýjunarfrestur
+1657|Lokið
+1658|Endurgreiða alla peningana
+1659|Ég er ósammála: hér er mín afstaða
+1660|Starfsfólk Econarca úrskurðar
+1661|Þessu máli er þegar lokið.
+1662|Aðeins kaupandinn og seljandinn geta bætt í málsgögnin.
+1663|Aðeins seljandinn getur svarað þessu máli.
+1664|Málið er þegar hjá matsmönnunum.
+1665|Bjóddu hluta verðsins: meira en ekkert og minna en allt verðið.
+1666|Segðu hvað þú lagar og fyrir hvaða dag.
+1667|Útskýrðu afstöðu þína í einni eða tveimur setningum.
+1668|Aðeins kaupandinn getur svarað tilboði seljandans.
+1669|Ekkert tilboð bíður svars.
+1670|Lestu fyrst leiðbeiningarnar fyrir matsmenn og hakaðu í reitinn.
+1671|Aðeins kaupandinn og seljandinn geta beðið um úrskurð.
+1672|Seljandinn hefur þrjá daga til að svara áður en hægt er að biðja um úrskurð.
+1673|Veldu einn af úrskurðunum.
+1674|Rökstyddu í einni eða tveimur setningum.
+1675|Þetta mál bíður ekki eftir matsmönnum.
+1676|Þú ert ekki matsmaður í þessu máli eða hefur þegar greitt atkvæði.
+1677|Aðeins kaupandinn og seljandinn geta áfrýjað.
+1678|Það er enginn úrskurður til að áfrýja.
+1679|Áfrýjun þarf nýjar staðreyndir: útskýrðu þær í nokkrum setningum.
+1680|Ekkert fyrirtæki með þetta CUI er í skrá ANAF.
+1681|Óvirkur skattgreiðandi í skrá ANAF.
+1682|Virðisaukaskattsskrá þessa lands svarar ekki núna. Reyndu aftur síðar.
+1683|Ekki náðist samband við skrána. Reyndu aftur síðar.
+1684|Engin ókeypis opinber skrá er enn tengd fyrir þetta land. Númerin eru sýnd eins og þú slóst þau inn.
+1685|Stofnaðu fyrst fyrirtækjasíðuna þína.
+1686|Sláðu inn skráningarnúmer eða virðisaukaskattsnúmer.
+1687|Veldu net slóðarinnar.
+1688|Þetta lítur ekki út eins og slóð á þessu neti. Afritaðu hana aftur úr veskisappinu þínu.
+1689|Allt að tíu slóðir. Fjarlægðu eina fyrst.
+1690|Þessi slóð er þegar á listanum þínum.
+1691|Þessi slóð er ekki á listanum þínum.
+1692|Birt á bæjartorginu.
+1693|Deilt í hópnum.
+1694|Ekki afhent
+1695|Ekki eins og lýst var
+1696|Verki ekki lokið
+1697|Léleg gæði
+1698|Eitthvað annað
+1699|Skipta peningunum til helminga
+1700|Það sem seljandinn bauð, eins og það var þegar málið var opnað (auglýsingin getur breyst síðar).
+1701|Sjö markaðir: vinna á netinu, vinna á heimilisfanginu þínu, verslanir, notaðir hlutir, matur úr heimabyggð, fasteignir og bílar.
+1702|Matsmaður
+1703|Ágreiningur milli kaupanda og seljanda er fyrst leystur með samtali, síðan af þremur hæfum matsmönnum með langa og flekklausa sögu. Aldrei með hlutkesti.
+1704|Ef eitthvað er að skaltu opna mál. Seljandinn getur endurgreitt peningana eða þrír hæfir matsmenn úrskurða.
+1705|Þrír hæfir matsmenn með langa og flekklausa sögu fyrir hvert mál. Ekki með hlutkesti, ekki rekstraraðilinn, ekki landstjórinn.
+1706|Greiðslan sem deilt er um verður á vörslureikningi þar til úrskurðað er í málinu. Matsmönnum er ekki greitt enn.
+1707|Hæfir matsmenn leysa ágreining milli kaupanda og seljanda út frá sönnunargögnum.
+1708|Gleymdirðu lykilorðinu?
+1709|Athugaðu tölvupóstinn þinn.
+1710|Ef aðgangur er tengdur þessu netfangi sendum við tengil til að velja nýtt lykilorð. Hann gildir í eina klukkustund.
+1711|Ef hann hefur ekki borist eftir nokkrar mínútur skaltu athuga ruslpóstmöppuna.
+1712|Sláðu inn netfang aðgangsins þíns. Við sendum þér tengil til að velja nýtt lykilorð.
+1713|Senda tengilinn
+1714|Veldu nýtt lykilorð
+1715|Þessi tengill er útrunninn eða hefur þegar verið notaður. Biddu um nýjan.
+1716|Senda nýjan tengil
+1717|Öðrum tækjum sem eru skráð inn á þennan aðgang er skráð út.
+1718|Vista nýja lykilorðið
+1719|Auðkenningarkóði
+1720|6 stafa kóði úr auðkenningarforritinu þínu
+1721|Fimm rangir kóðar loka á þetta skref í 15 mínútur. Týndirðu símanum? Skrifaðu á support@econarca.com.
+1722|Samband og villutilkynningar
+1723|Takk. Skilaboðin þín hafa borist.
+1724|Númer
+1725|Við lesum allar tilkynningar. Ef við þurfum frekari upplýsingar svörum við á netfangið þitt; athugaðu líka ruslpóstmöppuna.
+1726|Fannstu eitthvað sem virkar ekki eða lítur rangt út? Segðu okkur hvað þú gerðir og hvað gerðist. Skjámyndir hjálpa mikið.
+1727|Um hvað er málið?
+1728|Eitthvað virkar ekki (villa)
+1729|Spurning
+1730|Hugmynd
+1731|Netfangið þitt
+1732|Síðan þar sem þetta gerðist (valfrjálst)
+1733|Hvað gerðist?
+1734|Skjámyndir eða ljósmyndir (allt að 4)
+1735|Aðeins teymið okkar sér þær. Feldu lykilorð og persónuupplýsingar áður en þú sendir.
+1736|staðfest
+1737|Staðfestu netfangið þitt: við sendum tengil á
+1738|Ef hann hefur ekki borist skaltu athuga ruslpóstmöppuna.
+1739|Senda aftur
+1740|Auðkenningarkóði (valfrjálst)
+1741|Kveikt
+1742|Innskráning biður um 6 stafa kóða úr auðkenningarforritinu þínu á eftir lykilorðinu.
+1743|Slökkva á auðkenningarforritinu
+1744|Núverandi 6 stafa kóði
+1745|Slökkva
+1746|Annað skref verndar aðganginn þinn jafnvel þótt einhver komist að lykilorðinu þínu. Bættu þessum lykli við auðkenningarforrit (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) og staðfestu með kóða.
+1747|Lykill
+1748|Opna í auðkenningarforriti í þessum síma
+1749|6 stafa kóði sem forritið sýnir
+1750|Geymdu afrit af lyklinum á öruggum stað. Ef þú týnir símanum skaltu skrifa á support@econarca.com og við endurstillum hann þegar við höfum athugað að þetta sért þú.
+1751|Kveikja
+1752|Tilkynna villu
+1753|Við höfum þegar sent þrjá tölvupósta á þessari klukkustund. Bíddu aðeins og athugaðu ruslpóstmöppuna.
+1754|Staðfestu fyrst netfangið þitt. Við sendum þér tengil; ef hann hefur ekki borist skaltu athuga ruslpóstmöppuna eða senda hann aftur úr prófílnum þínum.
+1755|Of margar tilraunir. Bíddu í eina klukkustund og reyndu aftur.
+1756|Kveikt er nú þegar á auðkenningarforritinu.
+1757|Slökkt er nú þegar á auðkenningarforritinu.
+1758|Lýstu í fáum orðum hvað gerðist.
+1759|Þú hefur sent margar tilkynningar í dag. Takk; við lesum þær áður en fleiri berast.
+1760|Skráðu þig inn aftur: kóðaskrefið rann út eftir 10 mínútur.
+1761|Netfangið þitt er staðfest. Takk.
+1762|Við sendum tölvupóstinn aftur. Ef hann hefur ekki borist eftir nokkrar mínútur skaltu athuga ruslpóstmöppuna.
+1763|Nýja lykilorðið þitt er vistað. Skráðu þig inn með því.
+1764|Kveikt er á auðkenningarforritinu. Innskráning biður um kóða héðan í frá.
+1765|Slökkt er á auðkenningarforritinu.
+1766|Skrifaðu til Econarca eða tilkynntu villu með skjámyndum.
+1767|Við sendum þér tölvupóst til að staðfesta netfangið þitt. Ef hann hefur ekki borist eftir nokkrar mínútur skaltu athuga ruslpóstmöppuna.
+1768|Staðfestu netfangið þitt fyrir Econarca
+1769|Endurstilltu Econarca lykilorðið þitt
+1770|Skrifaðu til okkar eða tilkynntu villu með skjámyndum svo við getum lagað hana.
+1771|Halló {name},
+1772|Staðfestu netfangið þitt fyrir Econarca með því að opna þennan tengil:
+1773|Tengillinn gildir í 48 klukkustundir. Ef þú stofnaðir ekki aðgang skaltu hunsa þennan tölvupóst.
+1774|Einhver bað um að lykilorð Econarca aðgangsins þíns yrði endurstillt. Opnaðu þennan tengil til að velja nýtt lykilorð:
+1775|Tengillinn gildir í eina klukkustund og aðeins er hægt að nota hann einu sinni. Ef þetta varst ekki þú skaltu hunsa þennan tölvupóst; lykilorðið þitt helst óbreytt.
+1776|{country} á Econarca: þjónusta, vinna á staðnum, verslanir, notaðir hlutir og matur úr heimabyggð frá borgurunum.
+1777|{country} á Econarca: bær sem þú byggir með vinnu.
+1778|Econarca, {country}: það sem borgarar og fyrirtæki birta.
+1779|{country} á Econarca: þjónusta, vinna og vörur í boði.
+1780|{city}, {country}: borgarar, fyrirtæki og auglýsingar á Econarca.
+1781|Opinbert fé, {country} á Econarca: hvaðan það kemur, hvernig borgarar ákveða að verja því og hvert það fór.
+1782|Hvernig Econarca leysir ágreining kaupenda og seljenda og lögin sem vernda báða aðila.
+1784|netmarkaður, þjónusta, sjálfstæð vinna, störf í nágrenninu, kaupa og selja, notað, matur úr heimabyggð, verslanir, efnahagsleikur, borgarar, kosningar
+1785|Þjónusta, vinna og vörur: {country}
+1786|Fyrirtækjasíðan þín er tilbúin. Bættu við því sem þú býður: hver auglýsing birtist hér og finnst á Google.
+1787|Fyrirtækjasíðan þín er nú fyrirtæki. Bjóddu fólkinu sem þú vinnur með.
+1788|Fyrirtækinu var lokað. Fyrirtækjasíðan þín helst.
+1789|Sýna líka á markaðnum, ekki bara á fyrirtækjasíðunni minni
+1790|Í báðum tilvikum er hún á fyrirtækjasíðunni þinni og finnst á Google.
+1791|Hún er birt á fyrirtækjasíðunni þinni
+1792|Teymi
+1793|Ekkert er í boði enn. Bættu við fyrstu vörunni þinni eða þjónustu: hún birtist hér og finnst á Google.
+1794|Vinnur þú með öðrum undir þessu nafni? Gerðu þessa síðu að fyrirtæki og bjóddu þeim. Hver og einn fær áfram greitt fyrir sínar eigin auglýsingar.
+1795|Gera að fyrirtæki
+1796|Fyrirtæki er fyrirtækjasíðan þín með teymi. Þú þarft það ekki til að selja: fyrirtækjasíðan þín nægir. Gerðu hana að fyrirtæki þegar þú vinnur með öðrum undir einu nafni.
+1797|Fyrirtækjasíða þess er búin til með því.
+1798|Síðan þín fyrir það sem þú selur eða býður, finnst á Google. Bættu við teymi til að gera hana að fyrirtæki.
+1799|aðeins á fyrirtækjasíðunni þinni
+1800|Útiloka
+1801|Hætta að útiloka
+1802|Útilokaðir borgarar
+1803|Skilaboðum eytt
+1804|Þú hefur útilokað þennan borgara. Hann getur ekki skrifað þér.
+1805|Enginn er útilokaður.
+1806|Útilokað. Hann getur ekki lengur skrifað þér.
+1807|Útilokun aflétt.
+1808|Aðeins sendandinn getur breytt skilaboðum.
+1809|Þessum skilaboðum var eytt.
+1810|{name} var kjörinn landstjóri.
+1811|Kosningunni lauk án atkvæða. Embættið helst óbreytt.
+1812|Enginn frambjóðandi til ráðsins fékk atkvæði. Ráðið helst óbreytt.
+1813|Kjörin í ráðið: {names}.
+1814|{name} býður sig fram sem landstjóri.
+1815|{name} býður sig fram til ráðsins.
+1816|{name} þáði tillögu og býður sig fram sem landstjóri.
+1817|Innflutningstollur ákveðinn {duty}% á vörur keyptar frá öðrum löndum. Aðeins nýjar pantanir.
+1818|Skattar ákveðnir {services}% á þjónustu og {goods}% á vörur. Aðeins nýjar pantanir.
+1819|Rekstraraðili ákvað skatta {services}% á þjónustu og {goods}% á vörur. Aðeins nýjar pantanir.
+1820|{name} var kjörinn bæjarstjóri í {city}.
+1821|{name} býður sig fram sem bæjarstjóri í {city}.
+1822|Máli {case} lokið: peningarnir endurgreiddir kaupanda.
+1823|Máli {case} lokið: seljanda greitt.
+1824|Máli {case} lokið: peningunum skipt milli kaupanda og seljanda.
+1825|{name} var kjörinn landstjóri (sýnisstjórn).
+1826|{name} hætti í ráðinu.
+1827|Ný tillaga í fjárlagalotu {round}: „{title}“, {amount} USDC til {name}.
+1828|Fjárlagalota {round}: skipting {amount} USDC var ákveðin sjálfkrafa eftir stuðningi. Borgarar kjósa í {days} daga.
+1829|Fjárlagalota {round}: landstjórinn og ráðið ákváðu skiptingu {amount} USDC. Borgarar kjósa í {days} daga.
+1830|Fjárlagalotu {round} lauk án ákvörðunar: engin tillaga hlaut stuðning. Ný lota er opin.
+1831|Fjárlagalota {round}: {count} tillögur halda áfram. Landstjórinn og ráðið ákveða fjárhæðirnar innan {amount} USDC.
+1832|Fjárlagalota {round} féll niður: færri en {min} borgarar kusu. Peningarnir verða áfram í ríkissjóði.
+1833|Fjárlagalotu {round} var hafnað: {pct}% já. Peningarnir verða áfram í ríkissjóði.
+1834|Fjárlagalota {round} samþykkt með {pct}% já: {amount} USDC greiddir úr ríkissjóði.
+1835|Allt hagkerfið
+1836|Verð yfir tíma
+1837|Verðvísitala: meðalverð hvers markaðar miðað við fyrstu viðskiptaviku hans (= 100), síðustu 12 vikur.
+1838|Ekki enn nægileg viðskipti til að sýna verð yfir tíma.
+1839|Þessi síða er ekki til
+1840|Heimilisfangið gæti verið rangt slegið inn, eða eigandinn fjarlægði síðuna.
+1841|Eitthvað fór úrskeiðis hjá okkur
+1842|Ekkert tapaðist og engir peningar færðust. Farðu til baka og reyndu aftur; ef þú varst að senda mynd, prófaðu minni mynd.
+1843|Skráin er of stór
+1844|Myndir mega vera allt að 20 MB. Veldu minni mynd og reyndu aftur.
+1845|Eyðublaðið rann út
+1846|Farðu til baka, endurhlaðaðu síðuna og sendu aftur. Engu var breytt.
+1847|Þetta er ekki hægt
+1848|Farðu til baka og reyndu aftur.
+1849|Til baka
+1850|Ef þetta heldur áfram, skrifaðu á {email} og segðu hvað þú varst að gera. Kóði {code}.
+1851|Matsmanni skipt út
+1852|Hagnaður er reiknaður land fyrir land: það sem aflast í þínu landi skiptist aðeins milli borgara þess, og fyrir þig telja aðeins borgarar sem þú bauðst í þínu eigin landi.
+1853|stakk upp á þér í ráðið.
+1854|Borgaranúmer eða fullt nafn
+1855|Enginn borgari þessa lands ber þetta nafn eða númer.
+1985|Of margar beiðnir
+1986|Bíddu í mínútu og reyndu aftur.
+1856|Hvítbók
+1857|Spurningar og svör
+1858|Hvernig á að nota Econarca
+1859|Þóknun vettvangsins eftir markaði
+1860|Síðast uppfært
+1861|Spurningar sem fólk spyr um Econarca: öryggi, gjöld, mánaðarlegi bónusinn, kosningar, ágreiningur, dulkóðun og raunverulegt USDC.
+1862|Skref fyrir skref: gerstu borgari, seldu, keyptu örugglega, opnaðu fyrirtækjasíðu, leystu vandamál, kjóstu, notaðu ríkissjóðinn, bjóddu fólki og verndaðu aðganginn þinn.
+1863|Hvað Econarca er, hvaða vandamál það leysir, hvernig hagkerfið, skipting hagnaðar og stjórnin virka, öryggið og áætlunin um raunverulegt USDC.
+1864|Hvað Econarca er
+1865|Econarca er markaður og þjóð borgara í hverju landi heims.
+1866|Fólk býður þjónustu, vinnu á staðnum, búðarvörur, notaða hluti, staðbundinn mat, heimili og farartæki, og kaupendur greiða í gegnum vörslureikning.
+1867|Hverju landi á Econarca stjórna borgarar þess: í hverjum mánuði kjósa þeir landstjóra og ráð, greiða atkvæði um hvernig ríkissjóðnum er varið og leysa ágreining með hæfum matsmönnum.
+1868|Qubitpage byggði það og rekur það. Á tilraunatímanum er hver staða prufu-USDC: ekkert kostar eða gefur raunverulega peninga enn.
+1869|Vandamálin sem fólk stendur frammi fyrir í dag
+1870|Það er erfitt að finna heiðarlega vinnu og heiðarlega viðskiptavini. Handverksfólk, bændur og litlar verslanir eru háð stórum vettvöngum sem taka há gjöld, fela reglurnar og geta lokað aðgangi án skýringar.
+1871|Kaupendur og seljendur sem þekkjast ekki hafa enga örugga leið til að greiða: annar aðilinn tekur alltaf áhættuna af því að senda peninga eða vörur fyrst.
+1872|Greiðslur milli landa eru hægar og dýrar, og margir eiga ekki bankareikning eða kort sem virkar erlendis.
+1873|Falskar umsagnir, falskir aðgangar og óljós ágreiningsmál gera netviðskipti óörugg.
+1874|Borgarar sjá sjaldan hvernig opinberu fé er safnað og varið, og hafa lítið um það að segja.
+1875|Hvað Econarca leysir
+1876|Varsla fyrir hverja pöntun: peningar kaupandans bíða á hlutlausum reikningi og berast seljandanum aðeins þegar kaupandinn staðfestir, þegar losunartíminn líður eða eftir úrskurð í ágreiningi.
+1877|Lág, opinber gjöld: lítil þóknun er aðeins tekin af kláruðum sölum, og hlutfall hvers markaðar er sýnt áður en þú kaupir eða selur.
+1878|Einn gjaldmiðill fyrir alla: verð og greiðslur í USDC, stafrænum dollara, svo að smiður í Rúmeníu og viðskiptavinur í Brasilíu geti átt viðskipti án gjaldeyrisskrifstofa.
+1879|Sanngjarn ágreiningur: fyrst tala aðilarnir saman; síðan úrskurða matsmenn með langa og hreina sögu; mál af miklu virði og áfrýjanir fara til starfsfólks. Aldrei með hlutkesti.
+1880|Gagnsætt opinbert fé: lítill söluskattur hvers lands fer í eigin ríkissjóð þess, og borgararnir ákveða hvernig honum er varið í opinberum fjárlagalotum sem hver sem er getur fylgst með í höfuðbókinni.
+1881|Hlutur í hagnaðinum fyrir fólkið sem byggir það: 49% af hagnaði vettvangsins er skipt í hverjum mánuði milli borgara sem skapa raunveruleg viðskipti, land fyrir land.
+1882|Hvernig hagkerfið virkar
+1883|Hver greiðsla er skráð tvisvar í tvíhliða bókhald, svo samtala allra reikninga stemmir alltaf. Hver sem er getur athugað það á síðunni Gagnsæi.
+1884|Þegar pöntun lýkur fær seljandinn verðið að frádreginni þóknun vettvangsins og skatti landsins.
+1885|Þóknun vettvangsins greiðir fyrir netþjóna, þróun og þjónustu. Það sem eftir er eftir kostnað er hagnaðurinn.
+1886|Reikningar eru haldnir land fyrir land. 49% af hagnaði hvers lands er aðeins skipt milli borgara þess lands; rekstraraðilinn heldur 51%.
+1887|Hlutur þinn ræðst af þóknunum frá borgurum sem þú kynntir í þínu eigin landi (fyrstu 24 mánuði þeirra) auk 70% af þóknunum af eigin sölu, margfaldað með tryggð, sem vex úr 1,0 í 2,0 á 24 mánuðum.
+1888|Enginn fær meira en 5% af sjóði lands þegar margir leggja til; það sem borgari við þakið getur ekki fengið fer til hinna. Skráningar einar gefa ekkert.
+1889|Hvernig land stjórnar sér sjálft
+1890|Í hverjum mánuði kjósa borgararnir landstjóra og fjögurra manna ráð. Hver sem er getur boðið sig fram og hver sem er getur tilnefnt annan borgara, sem birtist á listanum aðeins eftir að hafa samþykkt.
+1891|Atkvæði eru talin eitt á mann: aðgangar sem skráðir eru af sama neti teljast saman einu sinni.
+1892|Landstjórinn ákveður skatta landsins innan fastra marka: þjónusta 1 til 5%, vörur 0,5 til 2%, innflutningstollur 0 til 5%. Breytingar gilda aðeins um nýjar pantanir og eru birtar í stjórnartíðindum.
+1893|Ríkissjóðnum er varið í fjárlagalotum: borgarar leggja til notkun, þær fimm með mestan stuðning halda áfram, landstjórinn og ráðið ákveða upphæðirnar og allir borgarar kjósa um alla skiptinguna.
+1894|Atkvæði um ríkissjóðinn eru vegin eftir orðspori, frá 1,0 til 3,0, svo falskir aðgangar eru einskis virði og enginn getur kosið sér í hag.
+1895|Öryggi og tækni
+1896|Econarca keyrir á eigin sérhæfðum netþjónum, með Python (FastAPI) og PostgreSQL gagnagrunni á bak við vefþjóninn Caddy.
+1897|Allar tengingar nota TLS 1.3 með blönduðum eftir-skammtafræðilegum lyklaskiptum (X25519 með ML-KEM-768), svo skráð umferð er áfram varin jafnvel gegn framtíðar skammtatölvum.
+1898|Aðeins er hægt að komast á netþjónana með Ed25519 lyklum yfir SSH sem býður fyrst eftir-skammtafræðileg lyklaskipti; ekki er hægt að nota lykilorð til að skrá sig inn á þá.
+1899|Lykilorð eru geymd með scrypt með háum kostnaði og aldrei á læsilegu formi. Innskráning læsist eftir endurteknar rangar tilraunir, og hægt er að kveikja á öðru skrefi með auðkenningarforriti; stjórnendur nota það.
+1900|Hvert eyðublað er varið gegn fölsun, upphlaðnar myndir eru endurkóðaðar og strangir öryggishausar koma í veg fyrir að síðan sé sett í ramma eða hlaði framandi forskriftum.
+1901|Opinber gjaldahlutföll, athugun höfuðbókarinnar og tölfræði eru opin öllum.
+1902|Raunverulegt USDC: áætlunin
+1903|Kveikt verður á raunverulegu USDC þegar Econarca hefur nógu marga borgara til að það sé skynsamlegt. Þangað til er allt prufufé.
+1904|Þá mun hver borgari hafa persónulegt veski á Econarca. Þú fyllir það á með því að senda USDC úr eigin veski eða frá kauphöll, á einu af studdu netunum.
+1905|Þú eyðir því á Econarca eins og í dag: verðið fer í vörslu og berst seljandanum þegar pöntuninni lýkur.
+1906|Þú getur tekið út hvenær sem er á USDC-vistföngin sem þú vistaðir í veskinu. Þaðan geturðu geymt það, sent það hverjum sem er eða skipt því í staðbundna peninga í kauphöll eða með korti sem tekur við USDC, þar sem það er leyft.
+1907|Stórar vörslur verða geymdar á tveir-af-þremur reikningum á bálkakeðjunni, auðkenning fylgir lögum hvers lands, og Econarca mun aldrei biðja um einkalyklana þína eða endurheimtarorð.
+1908|Er Econarca öruggt?
+1909|Greiðslur bíða í vörslu þar til pöntuninni er lokið, hver staða er athuguð með tvíhliða bókhaldi, tengingar nota eftir-skammtafræðilega dulkóðun og ágreiningur er úrskurðaður af hæfum matsmönnum eða starfsfólki. Á tilraunatímanum er aðeins notað prufu-USDC, svo engir raunverulegir peningar eru í hættu.
+1910|Er Econarca ókeypis?
+1911|Að skrá sig, birta og vafra er ókeypis. Lítil þóknun er aðeins tekin af kláruðum sölum; hlutfall hvers markaðar er opinbert.
+1912|Hvað er USDC?
+1913|USDC er stafrænn dollari: eitt USDC á að vera eins dollara virði. Econarca notar það svo fólk í mismunandi löndum geti átt viðskipti í einum gjaldmiðli. Á tilraunatímanum er allt USDC prufufé.
+1914|Hvernig þéna ég peninga á Econarca?
+1915|Seldu þjónustu, vinnu, vörur eða hluti sem þú þarft ekki lengur; vinndu fyrir fyrirtæki á Econarca; fáðu styrki úr ríkissjóði; og fáðu mánaðarlegan framlagsbónus þegar þú skapar raunveruleg viðskipti í landinu þínu.
+1916|Hvernig virkar mánaðarlegi bónusinn?
+1917|Í hverjum mánuði er 49% af hagnaði vettvangsins í landinu þínu skipt milli borgara þess eftir framlagi: þóknanir af eigin sölu teljast 70%, og þóknanir frá borgurum sem þú kynntir í landinu þínu teljast að fullu fyrstu 24 mánuði þeirra. Tryggð eykur hlut þinn upp í tvöfaldan á tveimur árum.
+1918|Hvers vegna er hagnaði skipt land fyrir land?
+1919|Svo að það sem aflað er í landi verði eftir hjá fólkinu sem skapaði það. Land með marga meðlimi getur ekki tekið hlut minna lands.
+1920|Hvaða gjöld greiði ég?
+1921|Kaupandinn greiðir uppgefið verð. Seljandinn fær það að frádreginni þóknun vettvangsins fyrir markaðinn og skatti landsins. Báðar upphæðir eru sýndar í hverri auglýsingu áður en þú kaupir.
+1922|Hvernig eru peningarnir mínir varðir þegar ég kaupi?
+1923|Greiðslan þín bíður í vörslu. Seljandinn fær hana þegar þú staðfestir afhendingu, þegar losunartíminn líður án kvörtunar eða eftir úrskurð í ágreiningi.
+1924|Hvað gerist ef eitthvað fer úrskeiðis með pöntun?
+1925|Opnaðu mál úr pöntuninni. Seljandinn hefur þrjá daga til að svara; ef þið eruð ósammála úrskurða þrír hæfir matsmenn; þú getur áfrýjað til starfsfólks með nýjum staðreyndum.
+1926|Hver stjórnar landinu mínu á Econarca?
+1927|Borgarar þess. Í hverjum mánuði kjósa þeir landstjóra og fjögurra manna ráð, sem ákveða skatta innan fastra marka og upphæðir úr ríkissjóði sem allir borgarar kjósa síðan um.
+1928|Get ég tilnefnt einhvern annan sem landstjóra eða í ráðið?
+1929|Já. Tilnefndu annan borgara á Þinginu með vegabréfsnúmeri eða fullu nafni. Hann birtist á listanum aðeins eftir að hafa samþykkt.
+1930|Geta falskir aðgangar unnið kosningar eða atkvæðagreiðslur?
+1931|Nei. Atkvæði eru talin eitt á mann, aðgangar af sama neti teljast saman einu sinni og atkvæðagreiðslur um ríkissjóð krefjast aðgangs sem er að minnsta kosti 14 daga gamall með raunverulegt orðspor.
+1932|Hvernig skrái ég mig inn á öruggari hátt?
+1933|Kveiktu á öðru skrefi í aðganginum: eftir lykilorðið slærðu inn kóða úr auðkenningarforriti.
+1934|Notar Econarca eftir-skammtafræðilega dulkóðun?
+1935|Já. Vefurinn semur um blönduð lyklaskipti X25519 með ML-KEM-768, og SSH netþjónanna býður fyrst eftir-skammtafræðileg lyklaskipti.
+1936|Hvaða tækni knýr Econarca?
+1937|Python með FastAPI, PostgreSQL gagnagrunnur með tvíhliða bókhaldi og vefþjónninn Caddy á Ubuntu Linux netþjónum.
+1938|Get ég notað Econarca á mínu tungumáli?
+1939|Já. Econarca er fáanlegt á 77 tungumálum og opnast á tungumáli landsins þíns; þú getur breytt því neðst á hverri síðu.
+1940|Get ég átt viðskipti við fólk í öðrum löndum?
+1941|Já. Þjónustu má kaupa hvaðan sem er. Á vörur frá öðru landi getur lagst innflutningstollur sem land kaupandans ákveður, og hann er sýndur áður en þú greiðir.
+1942|Hvernig mun raunverulegt USDC virka?
+1944|Hvernig get ég eytt raunverulegu USDC utan Econarca?
+1945|Taktu það út í eigið veski og sendu það síðan hverjum sem er, geymdu það eða skiptu því í staðbundna peninga í kauphöll eða með korti sem tekur við USDC, þar sem lög leyfa.
+1946|Mun Econarca einhvern tímann biðja um einkalyklana mína?
+1947|Aldrei. Econarca biður aldrei um einkalyklana þína eða endurheimtarorð.
+1948|Hver stendur á bak við Econarca?
+1949|Qubitpage byggði Econarca og rekur það. Samband: support@econarca.com.
+70|Gerstu borgari
+1950|Ýttu á Gerast borgari.
+1951|Sláðu inn nafn, netfang og lykilorð, og veldu landið þitt og borg, bæ eða þorp.
+1952|Sæktu ókeypis prufu-USDC í Veskinu.
+1953|Seldu þjónustu eða vöru
+1954|Opnaðu Selja.
+1955|Veldu markað, skrifaðu skýran titil og lýsingu, bættu við myndum og settu verð.
+1956|Birtu. Auglýsingin birtist á markaði landsins þíns og á fyrirtækjasíðunni þinni.
+1957|Keyptu örugglega
+1958|Finndu það sem þú þarft á Markaðnum eða í Fyrirtækjaskránni.
+1959|Lestu gjöldin sem sýnd eru í auglýsingunni og ýttu á Kaupa.
+1960|Peningarnir þínir bíða í vörslu. Staðfestu þegar þú hefur fengið það sem þú greiddir fyrir.
+1961|Opnaðu fyrirtækjasíðu
+1962|Opnaðu Fyrirtækjasíðan mín og bættu við iðn þinni, borg, þjónustu og myndum.
+1963|Bættu við kennitölu fyrirtækisins svo það sé athugað og sýnt sem staðfest fyrirtæki.
+1964|Bjóddu teyminu þínu svo það verði fyrirtæki.
+1965|Leystu vandamál
+1966|Opnaðu pöntunina og veldu Opna mál.
+1967|Segðu hvað var samið um og hvað fór úrskeiðis, og bættu við myndum.
+1968|Bíddu eftir svari seljandans; ef þú ert ósammála skaltu biðja um úrskurð.
+1969|Kjóstu og bjóddu þig fram
+1970|Opnaðu Þing landsins þíns.
+1971|Kjóstu einn landstjóra og einn ráðsmann; þú getur breytt atkvæðinu þar til kosningum lýkur.
+1972|Bjóddu þig fram eða tilnefndu annan borgara með vegabréfsnúmeri eða nafni.
+1973|Taktu þátt í ríkissjóðnum
+1974|Opnaðu Ríkissjóð.
+1975|Leggðu til notkun: styrk til fyrirtækis, opinberar framkvæmdir, þjálfun eða verðlaun, með viðtakanda og upphæð.
+1976|Styddu tillögur sem þér líkar og kjóstu um endanlega skiptingu.
+1977|Bjóddu fólki og þénaðu bónusinn
+1978|Opnaðu Bjóða og afritaðu tengilinn þinn.
+1979|Deildu honum með fólki í landinu þínu sem selur raunverulega hluti.
+1980|Í hverjum mánuði færðu hlut þinn úr 49% sjóði landsins, sýndan í Veskinu.
+1981|Verndaðu aðganginn þinn
+1982|Opnaðu stillingar aðgangsins.
+1983|Kveiktu á öðru skrefi og skannaðu kóðann með auðkenningarforriti.
+1984|Upp frá því biður innskráning um sex stafa kóðann á eftir lykilorðinu.
+1943|Kveikt verður á raunverulegu USDC þegar Econarca hefur nógu marga borgara til að það sé skynsamlegt. Þá fyllirðu á Econarca-veskið þitt úr eigin USDC-veski eða frá kauphöll, greiðir í gegnum vörslu eins og í dag og tekur út á vistuð vistföng hvenær sem þú vilt.
+1987|Sniðmát bætir þínum eigin reitum við auglýsingaformið, til dæmis tæknilýsingu síma eða upplýsingum um bíla. CSV-skrá þess er með dálk fyrir hvern reit, svo þú getur fyllt út margar vörur í töflureikni og flutt þær inn.
+1988|Aðgangur
+1989|Leggja inn alvöru USDC
+1990|Lagt inn samtals
+1991|AliExpress og Alibaba: útflutningur vörulista úr seljendamiðstöð.
+1992|Allar færslur með alvöru USDC á Econarca
+1993|Sýna nýjar vörur líka í aðalstraumnum (innan daglegra marka)
+1994|Amazon: Birgðir, Birgðaskýrslur, skýrslan Allar auglýsingar eða birgðaskrá.
+1995|Upphæð
+1996|Hvaða ástand sem er
+1997|Hvaða töflureiknir sem er með dálki fyrir titil og verð.
+1998|Nota
+1999|Til baka
+2000|Bálkakeðja
+2001|CarphaCom-verslanir: Vörur, Flytja út í CSV, hlaðið henni svo upp hér.
+2002|Breyta um prósentu, til dæmis 10 eða -15
+2003|Breyta aðalflokki
+2004|Breyta verði um %
+2005|Athugaðu dálkana
+2006|Velja
+2007|Veldu hve margar þú vilt bæta við. Þú fyllir út eitt form á eftir öðru á sömu síðu: myndir, titil, lýsingu, verð og hvar það birtist. Vistaðu og það næsta opnast með sama markaði, flokki og stað.
+2008|Velja seinna
+2009|Veldu aðgerð
+2010|Kóði
+2011|Litur / stærð
+2012|Litir (aðskildir með kommu)
+2013|Ástand
+2014|Búa til nokkrar
+2015|Búa til nokkrar auglýsingar
+2016|Eyða þessu sniðmáti?
+2017|Eyða {n} auglýsingum varanlega?
+2018|Nánar
+2019|Sækja CSV-skrá þess
+2020|Sækja sýnishorn af CSV
+2021|Fyrri innflutningar
+2022|Heimilisfang Econarca
+2023|Econarca tengdi dálkana þína við reiti sína. Breyttu þeim sem eru rangir; aðeins titill og verð eru nauðsynleg.
+2024|Breyta einni í einu
+2025|Breyta sniðmáti
+2026|Hver millifærsla alvöru USDC milli Econarca og bálkakeðjunnar, með tengli til að athuga hana í opinbera vafranum.
+2027|Dæmi fyrir sniðmátið
+2028|Flytja út í CSV
+2029|Reitir, einn í hverri línu
+2030|Skrá
+2031|Skrá (CSV, TSV, Excel .xlsx, JSON eða XML, allt að 5000 vörur)
+2032|Ljúka
+2033|Frá
+2034|Vörustraumar Google Merchant (XML) virka líka.
+2035|Ertu þegar með þær í töflureikni?
+2036|Hæsta verð
+2037|Hve margar auglýsingar
+2038|Ég nota sjálfgefið
+2039|Flytja inn úr skrá
+2040|Flytja inn auglýsingar
+2041|Flytja inn auglýsingar úr skrá
+2042|Flytja inn {n} vörur
+2043|Ef sama skrá er flutt inn aftur uppfærast verð, birgðir og texti vara með sama kóða í stað þess að búa til afrit.
+2044|Auglýsingasniðmát
+2045|Hlaða fleiri
+2046|Aðalflokkur þessara vara (fyrir leit og aðalstraum)
+2047|Aðalstraumur í dag: {n} af {max} notaðar. Auglýsingar umfram mörkin verða áfram í versluninni þinni og í leit.
+2048|USDC-heimilisföngin mín
+2049|Millifærslur mínar á bálkakeðju
+2050|Flokkar verslunarinnar minnar
+2051|Heiti
+2052|Nýtt
+2053|Nýr flokkur
+2054|Nýtt verð í USDC
+2055|Nýtt sniðmát
+2056|Engar millifærslur enn.
+2057|Ekkert fannst. Prófaðu önnur orð eða annan flokk.
+2058|Elstu
+2059|Aðeins USDC á þessu neti. Aðrar myntir eða net glatast. Ekki er hægt að afturkalla millifærslur á bálkakeðju.
+2060|Aðeins í versluninni minni
+2061|Aðeins mínar
+2062|Virkar
+2063|Síður
+2064|Lagt inn
+2065|Símar
+2066|Myndir
+2067|Myndir úr skránni eru sóttar í bakgrunni; þær birtast á auglýsingunum eftir nokkrar mínútur.
+2068|PrestaShop og OpenCart: útflutningur vörulista í CSV.
+2069|Forskoðun
+2070|Fyrri
+2071|Verð í skránni eru í {c}. Hve margir USDC eru 1 {c}?
+2072|Vöruupplýsingar: kóði, birgðir, ástand, litir, stærðir
+2073|Vörur birtast alltaf í versluninni þinni og í leit. Flokkar úr skránni verða flokkar verslunarinnar þinnar.
+2074|Setja í verslunarflokk
+2075|Fljótleg breyting
+2076|Lesa skrána
+2077|Alvöru USDC
+2078|Alvöru USDC er ekki komið í gang. Í bili er allt á Econarca prufu-USDC; þessi síða fyllist þegar alvöru USDC hefst.
+2079|Reglur úrlausnarmiðstöðvar
+2080|Röð
+2081|Raðir
+2082|Raðir sem var sleppt
+2083|Raðir sem verður sleppt
+2084|Vista og ljúka
+2085|Vista og næsta
+2086|Vistaðu fyrst eitt af þínum eigin USDC-heimilisföngum hér fyrir neðan.
+2087|Vista sniðmát
+2088|Leita eftir heiti eða kóða
+2089|Sjá auglýsingarnar mínar
+2090|Velja
+2091|Velja allt á síðunni
+2092|Selja fyrir alvöru USDC
+2093|Sendu USDC á {net}-netinu á þetta heimilisfang frá einu af heimilisföngunum sem vistuð eru hér fyrir neðan. Það bætist við inneignina eftir nokkrar staðfestingar.
+2094|Setja verð
+2095|Setja birgðir
+2096|Verslunarflokkur
+2097|Heiti verslunarflokks (autt = enginn)
+2098|Shopify: Products, Export.
+2099|Sýna í aðalstraumi
+2100|Stærðir (aðskildar með kommu)
+2101|Sleppt
+2102|Uppselt
+2103|Byrjun
+2104|Birgðir
+2105|Birgðir (autt = ekki talið)
+2106|Stoppa hér
+2107|Aðstoð
+2108|Sniðmát (valfrjálst)
+2109|Sniðmát og flokkar
+2110|Sniðmát og verslunarflokkar
+2111|Prufu-USDC
+2112|Inneign heimilisfangs Econarca í vafranum verður alltaf að dekka alvöru USDC allra borgara; höfuðbókarathugunin á síðunni Gagnsæi sýnir innviði bókhaldsins.
+2113|Innsiglið er teiknað upp á nýtt í hvert sinn sem borgari bætist við.
+2114|Hætt var við þennan innflutning.
+2115|Merktu fyrst við að minnsta kosti eina auglýsingu.
+2116|Á mitt heimilisfang
+2117|Millifærslur
+2118|Kveiktu fyrst á öðru skrefi (auðkenningarkóða) í aðganginum þínum.
+2119|USDC-vafri
+2120|Uppfæra forskoðun
+2121|Uppfært
+2122|Hladdu upp vöruskránni úr hinni versluninni þinni eða töflu sem þú fylltir út. Econarca þekkir dálkana sjálft; þú athugar þá og sérð forskoðun áður en nokkuð er birt.
+2123|Nota allar {n} niðurstöður
+2124|Nota eitt af sniðmátunum mínum
+2125|Hvað
+2126|Hvenær
+2127|Hvenær (UTC)
+2128|Hvaðan skráin getur komið
+2129|Með litum eða stærðum velur kaupandinn eitt áður en hann greiðir. Með birgðum sýnir auglýsingin Uppselt við núll.
+2130|Tekið út samtals
+2131|WooCommerce: Vörur, Flytja út (CSV).
+2132|Skrifaðu eitt reitarheiti í hverja línu. Bættu við tvípunkti og valkostum aðskildum með kommu fyrir lista, (tala) fyrir tölur og * í lokin ef það er skylda. Dæmi: Litur: Svartur, Hvítur *
+2133|Kóðinn þinn (SKU)
+2134|Landið þitt er giskað út frá netfanginu svo síðan opnist á þínu tungumáli; þú getur breytt hvoru tveggja hvenær sem er.
+2135|Þínir eigin flokkar, sýndir á verslunarsíðunni þinni. Aðalflokkar Econarca haldast óbreyttir fyrir leit og aðalstraum.
+2136|eBay: Seller Hub, Skýrslur, Niðurhal, virkar auglýsingar (CSV) eða File Exchange-skrá.
+2137|reitir
+2138|auglýsingar
+2139|búið til af
+2140|ekki í skránni
+2141|ekki stillt enn
+2142|síða {p} af {n}
+2143|lagt til af
+2144|alvöru
+2145|alvöru USDC
+2146|umferð
+2147|starfsfólk
+2148|birgðir
+2149|prufu-USDC
+2150|já
+2151|{a} nýjar auglýsingar, {b} uppfærðar, {c} sleppt.
+2152|{a} vörur eru tilbúnar, {b} röðum verður sleppt.
+2153|{n} auglýsingar
+2154|{n} raðir
+2155|Markaðssetning og samfélagsmiðlar
+2156|Lögfræði og pappírsvinna
+2157|Tónlist og hljóð
+2158|Stjórnun og þjónusta við viðskiptavini
+2159|Flutningar
+2160|Viðgerðir á tækjum og símum
+2161|Hár og fegurð
+2162|Umönnun og barnagæsla
+2163|Viðburðir og veitingar
+2164|Tölvuaðstoð
+2165|Bílaviðgerðir
+2166|Símar og fylgihlutir
+2167|Tölvur og spjaldtölvur
+2168|Heimilistæki
+2169|Garður og gerðu það sjálf
+2170|Verkfæri
+2171|Ungbörn og börn
+2172|Leikföng og spil
+2173|Skór og töskur
+2174|Bækur, kvikmyndir og tónlist
+2175|Skrifstofa og skóli
+2176|Bílavarahlutir og fylgihlutir
+2177|List og safngripir
+2178|Iðnaður og fyrirtæki
+2179|Veislur og gjafir
+2180|Heimili og garður
+2181|Drykkir
+2182|Kjöt og fiskur
+2183|Handverk úr héraði
+2184|Nýtt, annað (opnaður pakki)
+2185|Endurgert
+2186|Notað
+2187|Í varahluti eða bilað
+2188|Þinn hlutur
+2189|Allt sem telur í þinn hlut úr sjóði þátttakenda, og allt sem telur ekki, með dagsetningum. Greiðslur fara á innstæðu þína hjá Econarca.
+2190|Hvernig hlutur þinn er reiknaður
+2191|Þín eigin sala: þegar peningar kaupandans eru losaðir til þín heldur Econarca þóknun sinni. 70% af þeirri þóknun telja sem stig fyrir þig.
+2192|Fólk sem þú bauðst: þegar borgari sem þú bauðst og býr í þínu landi selur eitthvað telur öll þóknunin sem stig fyrir þig fyrstu 24 mánuði þess borgara.
+2193|Tryggð: stig þín eru margfölduð með 1,0 fyrsta mánuðinn þinn sem borgari og hækka jafnt upp í 2,0 eftir 24 mánuði.
+2194|Sjóður landsins: í hverjum mánuði er {p}% af hagnaðinum í þínu landi skipt milli borgara þess eftir stigum þeirra. Þegar þátttakendur eru 20 eða fleiri fær enginn meira en 5% sjóðsins.
+2195|Hvenær: sala telur í mánuðinum þegar peningarnir voru losaðir til seljandans. Sá mánuður er greiddur {d} dögum eftir að honum lýkur, þegar Econarca hefur yfirfarið hann. Endurgreidd eða hætt sala telur aldrei, og sala sem er enn í vörslu eða ágreiningi telur ekki fyrr en peningarnir eru losaðir.
+2196|Dæmi frá upphafi til enda
+2197|Í mars selur þú vöru á 200 USDC. Þóknun í verslunum er {r}%, svo Econarca heldur {f} USDC: þú færð {p} stig (70%).
+2198|Ana, sem þú bauðst, selur fyrir 500 USDC í mars. Econarca heldur {f} USDC: þú færð {f} stig (100%, þetta er 3. mánuður hennar).
+2199|Þú hefur verið borgari í 12 mánuði, svo tryggðin er 1,5: ({a} + {b}) x 1,5 = {c} stig.
+2200|Allir borgarar landsins þíns hafa samtals {t} stig í mars og sjóður landsins fyrir mars er 1.000 USDC. Þinn hluti: {c} / {t} = 1%, það er 10,00 USDC.
+2201|Mars lýkur 31. mars; eftir {d} daga bið má greiða mánuðinn frá 30. apríl. Þegar Econarca hefur yfirfarið hann koma 10,00 USDC á innstæðuna þína. Hefði kaupandi Önu fengið endurgreitt myndi sala hennar ekki telja og þú fengir minna.
+2202|Econarca yfirfer hverja greiðslu áður en hún er innt af hendi og getur haldið greiðslu eftir, til dæmis þegar hún sér falska sölu milli tengdra reikninga. Ekkert er greitt fyrir skráningu eina saman.
+2203|Mánuð fyrir mánuð
+2204|Mánuður
+2205|Þín sala: þóknun
+2206|Boðnir borgarar: þóknun
+2207|Tryggð
+2208|Stig
+2209|Greiðsla
+2210|ekkert í þessum mánuði
+2211|í skoðun
+2212|frá
+2213|Engin stig enn. Þau byrja með fyrstu losuðu sölunni þinni eða fyrstu sölu borgara sem þú bauðst.
+2214|Sala sem telur fyrir þig
+2215|Sala
+2216|Þóknun
+2217|Staða
+2218|Telur í
+2219|þú
+2220|prufa
+2221|í ágreiningi
+2222|greitt frá
+2223|telur ekki
+2224|þegar peningarnir eru losaðir
+2225|Ekkert enn.
+2226|Gekk í
+2227|Telur fyrir þig til
+2228|Lokið sala
+2229|Þóknun frá þeim
+2230|býr í öðru landi: telur ekki
+2231|Mótteknar greiðslur
+2232|Greitt
+2233|Netgjöld og þóknanir Econarca
+2234|Það eru tveir ólíkir kostnaðarliðir og þeim er aldrei blandað saman.
+2235|Þóknun Econarca
+2236|Hlutfall af hverri sölu sem Econarca heldur þegar peningarnir eru losaðir til seljandans. Gjöldin eru opinber á síðunni Gagnsæi. Hluta af hagnaði þóknana er deilt með borgurum sem leggja sitt af mörkum.
+2237|Netgjaldið
+2238|USDC er á bálkakeðju. Hver millifærsla á bálkakeðjunni kostar lítið gjald sem greitt er netinu (ekki Econarca). Á netinu sem Econarca notar er það yfirleitt brot úr senti; Econarca sýnir gjaldið áður en þú staðfestir.
+2239|Hvað gerist
+2240|Á bálkakeðjunni?
+2241|Netgjald
+2242|Þú leggur USDC úr veskinu þínu eða af kauphöll inn á Econarca-heimilisfangið þitt
+2243|Veskið þitt eða kauphöllin greiðir millifærsluna á heimilisfangið þitt. Að færa það í vörsluveski Econarca kostar annað lítið gjald, sem dregið er frá upphæðinni sem berst.
+2244|Þú kaupir eitthvað: peningarnir fara í vörslu
+2245|nei
+2246|ekkert: USDC er þegar í vörsluveski Econarca; aðeins bókhaldið breytist
+2247|Peningarnir eru losaðir til seljandans
+2248|ekkert
+2249|Kaupandinn fær endurgreitt
+2250|Þú færð þinn hlut úr sjóði þátttakenda
+2251|ekkert: hann kemur á innstæðu þína hjá Econarca
+2252|Þú sendir USDC út: í þitt eigið veski, til annars aðila eða á kauphöll
+2253|greitt af þér, sýnt áður en þú staðfestir og bætt við upphæðina
+2254|Econarca geymir USDC hvers borgara í eigin vörsluveski, svo kaup, sala, endurgreiðslur og greiðslur innan Econarca færa enga mynt á bálkakeðjunni og kosta ekkert netgjald. Bálkakeðjan er aðeins notuð þegar USDC kemur inn eða fer út. Hver slík millifærsla er skráð í opinbera vafranum.
+2255|Taka á móti USDC
+2256|Þitt persónulega USDC-heimilisfang. Sendu USDC þangað úr hvaða veski eða kauphöll sem er, aðeins á {net}-netinu.
+2257|Netgjald: netið rukkar sendandann fyrir millifærsluna á þetta heimilisfang. Síðan færir Econarca USDC í vörsluveskið sitt, sem kostar núna um {f} USDC; það er dregið frá upphæðinni sem berst. Econarca heldur engu af því.
+2258|Fáðu þitt eigið USDC-heimilisfang til að taka á móti peningum úr hvaða veski eða kauphöll sem er.
+2259|Búa til USDC-heimilisfangið mitt
+2260|Senda USDC
+2261|Á heimilisfang: þitt eigið veski, veski annars aðila eða kauphöll
+2262|Netgjald núna: {f} USDC, bætt við upphæðina og greitt netinu, ekki Econarca.
+2263|Samtals dregið af innstæðunni þinni
+2264|netgjald
+2265|Ekkert er greitt fyrir skráningu eina saman.
+2266|Þinn hlutur: hvernig hann er reiknaður, með dæmi
+2267|Netgjöld
+2268|Persónulega USDC-heimilisfangið þitt er tilbúið.
+2269|Persónuleg heimilisföng eru ekki tilbúin enn. Reyndu aftur síðar.
+2270|Þetta er heimilisfang innan Econarca. Til að greiða borgara skaltu nota Econarca sjálfa: það kostar ekkert netgjald.
+2271|Heimilisfangið verður að vera 0x og síðan 40 stafir og tölur.
+2272|Fært í vörsluveskið
+2273|Netgjald greitt fyrir flutninginn
+2274|Innstæðan þín verður að duga fyrir upphæðinni og netgjaldinu.
+2275|Engan sölupóst.
+2276|Óumbeðin tilboð um vefþjónustu, leitarvélabestun, markaðssetningu og þess háttar fara sjálfkrafa á bannlista og eru tilkynnt sem ruslpóstur til tölvupóstþjónustu sendandans.
+2277|Econarca byggir og rekur þessa þjónustu sjálft. Ef þú vilt sanna kunnáttu þína í leitarvélabestun eða markaðssetningu, gerstu borgari og komdu með raunverulegt fólk sem verslar hér: þú færð þóknun af viðskiptum þess, og aðeins þannig er greitt fyrir þjónustu á Econarca.
+2278|Econarca er nýjung sem þú getur hjálpað til við að byggja upp fyrir betra líf, eða þú getur einfaldlega haldið áfram.
+2279|Aðeins borgarar með Econarca-aðgang geta sent skilaboð og tilkynningar. Skráðu þig fyrst inn eða gerstu borgari.
+2280|Ruslpóstsvörn: skrifaðu útkomu samlagningarinnar
+2281|Skilaboðin virðast sjálfvirk og voru ekki send.
+2282|Prófið rann út. Leystu nýju samlagninguna og sendu aftur.
+2283|Eyðublaðið var sent of hratt. Bíddu augnablik og sendu aftur.
+2284|Útkoman er röng. Prófaðu nýju samlagninguna.
+2285|Aðeins raunverulegt fólk.
+2286|Hver aðgangur tilheyrir raunverulegri manneskju eða fyrirtæki með raunverulegt auðkenni. Aðgangar sem stofnaðir eru til að senda ruslpóst í kerfin okkar eru eyddir, bannaðir ævilangt og tilkynntir yfirvöldum.
+2287|Þar til þú staðfestir auðkenni þitt með skilríkjum eða skjölum fyrirtækis getur þú aðeins birt á sameiginlegum síðum eins og straumnum einu sinni á tveggja daga fresti.
+2288|Ég skrái mig með raunverulegu auðkenni mínu og samþykki þessar reglur.
+2289|Staðfestu að þú skráir þig með raunverulegu auðkenni þínu og samþykkir reglurnar gegn ruslpósti.
+2290|Ruslpóstur um vefþjónustu, leitarvélabestun eða markaðssetningu fer á bannlista og er tilkynntur sjálfkrafa. Viltu sanna kunnáttu þína? Gerstu borgari, komdu með raunverulegt fólk sem verslar og fáðu þóknun.
+2291|Tilkynningar
+2292|Keðjuauðkenni
+2293|Econarca sendir aðeins á {net}-netinu. Gakktu úr skugga um að veskið eða kauphöllin sem þú sendir til taki við USDC á {net}; annars geta peningarnir tapast.
+2294|Móttökuheimilisfangið tekur við USDC á {net}.
+2295|Staðfestu að móttökuheimilisfangið taki við USDC á þessu neti.
+2296|Tollur í leiknum og raunverulegur tollur eru tvennt ólíkt.
+2297|Inn- og útflutningsgjöld Econarca eru hluti af leiknum: landstjóri hvers lands, kjörinn af borgurunum, ákveður hlutfallið og peningarnir fara í ríkissjóð landsins, sem er skipt á milli borgaranna öllum til góðs.
+2298|Raunverulegir tollar, virðisaukaskattur og reglur um efnislegar vörur sem sendar eru milli raunverulegra landa eru annað mál. Raunveruleg ríki setja þær utan Econarca og kaupandi og seljandi verða að fara eftir þeim. Econarca innheimtir þær ekki og tollurinn í leiknum kemur ekki í stað þeirra.
+2299|Innflutningsgjaldið er leikjagjald lands kaupandans. Raunverulegir tollar og skattar vegna sendingar efnislegra vara eru aðskildir og fylgja reglum raunverulegra landa.
+2300|Meira
+2301|Þetta er leikjagjaldið; það fer í ríkissjóð lands þíns. Raunverulegan toll á efnislegar vörur ákveða raunveruleg ríki, ekki hér.
+2302|í leiknum, í ríkissjóð; raunverulegur tollur er sér
+2303|Gengi
+2304|Hvers virði 1 USDC er í raunverulegum gjaldmiðlum. USDC er stafrænn dollari: skipta má 1 USDC fyrir 1 Bandaríkjadal. Gengið breytist daglega; bankinn þinn eða kauphöll getur gefið örlítið annað gengi.
+2305|Gjaldmiðill
+2306|landið þitt
+2307|Hvers virði 1 USDC er í evrum, dollurum, jenum og öllum öðrum gjaldmiðlum, uppfært daglega.
+2308|Staðfestu auðkenni þitt
+2309|Econarca er fyrir raunverulegt fólk og raunveruleg fyrirtæki. Staðfestir borgarar birta frjálst; þangað til getur þú birt á sameiginlegum síðum eins og straumnum og torginu einu sinni á tveggja daga fresti.
+2310|Auðkenni þitt er staðfest.
+2311|Skjölin þín bíða yfirferðar.
+2312|Þú færð tölvupóst þegar búið er að yfirfara þau.
+2313|Síðustu skjölum þínum var hafnað.
+2314|Ég staðfesti
+2315|sjálfan mig, með skilríkjum
+2316|fyrirtækið mitt, með skráningarskjölum þess
+2317|Fullt löglegt nafn, eða skráð nafn fyrirtækisins
+2318|Skjal
+2319|Persónuskilríki
+2320|Ökuskírteini
+2321|Skráningarvottorð fyrirtækis
+2322|Kennitala fyrirtækis (aðeins fyrirtæki)
+2323|Myndir af skjalinu: framhlið, bakhlið og mynd af þér að halda á því (allt að 3)
+2324|Aðeins yfirferðarteymi Econarca sér þessar myndir. Þeim er eytt 30 dögum eftir ákvörðun; aðeins niðurstaðan er geymd.
+2325|Senda til yfirferðar
+2326|Staðfest auðkenni
+2327|Takk. Skjölin þín bíða yfirferðar; þú færð skilaboð þegar búið er að yfirfara þau.
+2328|Þar til auðkenni þitt er staðfest getur þú birt hér einu sinni á tveggja daga fresti. Staðfestu auðkenni þitt til að birta meira.
+2329|Auðkenni þitt er þegar staðfest.
+2330|Skjölin þín bíða þegar yfirferðar.
+2331|Skrifaðu fullt löglegt nafn þitt, eða skráð nafn fyrirtækisins.
+2332|Skrifaðu kennitölu fyrirtækisins.
+2333|Bættu við mynd af skjalinu.
+2334|Úttektir af reikningnum þínum eru stöðvaðar á meðan Econarca fer yfir hann. Skrifaðu þjónustunni ef þú þarft aðstoð.
+2335|Tiltækt til úttektar: {a} USDC. Haldið eftir af nýlegri sölu: {h} USDC, laust {d}.
+2336|Peninga af sölu má taka út {n} dögum eftir að peningar kaupandans eru losaðir til þín. Nýir seljendur bíða í 14 daga; eftir 90 daga og 10 lokna sölu án tapaðs ágreinings er biðin 7 dagar. Þetta verndar kaupendur og heiðarlega seljendur gegn svikum.
+2337|Hluti af inneign þinni kemur úr nýlegri sölu og er enn haldið eftir. Þú getur tekið hann út þegar biðinni lýkur; dagsetningin er í veskinu þínu.
+2338|Greitt, bíður eftir seljanda
+2339|Verið er að undirbúa pöntunina
+2340|Sent
+2341|Afhent
+2342|Móttekið
+2343|Staða hjá flutningsaðila
+2344|Ég er að undirbúa pöntunina
+2345|Fyrir pakka skaltu slá inn rakningarnúmer frá flutningsaðila eða póstinum. Econarca fylgist með pakkanum og merkir pöntunina afhenta þegar flutningsaðilinn gerir það.
+2346|Afhent í eigin persónu, án flutningsaðila
+2347|Merkja sem sent
+2348|Ekki er hægt að breyta þessari pöntun núna.
+2349|Sláðu inn rakningarnúmer frá flutningsaðila eða póstinum, eða veldu afhendingu í eigin persónu.
+2350|Kaupandinn sér að þú ert að undirbúa pöntunina.
+2351|Merkt sem sent. Kaupandinn getur fylgst með pakkanum.
+2352|Reikningur
+2353|Reikningar
+2354|Þegar fyrirtæki selur á Econarca er reikningur gefinn út sjálfkrafa þegar salan klárast, með upplýsingum beggja aðila og upphæðinni í USDC og í gjaldmiðli hvors aðila á þeirri stundu. Seljandi og kaupandi finna hann hér og geta prentað hann eða vistað sem PDF.
+2355|Reikningsupplýsingar þínar
+2356|Kennitala eða VSK-númer (valfrjálst)
+2357|Ef þú skilur eftir autt notar Econarca staðfest auðkenni þitt, fyrirtækisupplýsingarnar af verslunarsíðunni þinni og borgina þína og landið.
+2358|Dagsetning
+2359|Prófun
+2360|Engir reikningar enn. Þeir birtast þegar sala fyrirtækis klárast.
+2361|Opnaðu verslunarsíðu til að gefa út reikninga fyrir söluna þína.
+2362|Verslunarsíða
+2363|Prenta eða vista sem PDF
+2364|Prófunar-USDC: engir raunverulegir peningar voru greiddir. Þetta er ekki skattskjal.
+2365|Kennitala eða VSK-númer
+2366|Auðkenni staðfest á Econarca
+2367|Magn
+2368|Virði í staðbundnum gjaldmiðli við söluna
+2369|USDC er stafrænn dollari (1 USDC = 1 Bandaríkjadalur). Gengi skráð {at}, heimild: {src}. Skattyfirvöld kunna að krefjast eigin opinbers gengis (til dæmis gengis seðlabankans þann dag).
+2370|Gefinn út sjálfkrafa af Econarca út frá upplýsingum sem seljandi og kaupandi gáfu í prófílum sínum. Seljandinn ber ábyrgð á að fara eftir reglum lands síns um reikningagerð og skatta, svo sem rafrænum reikningakerfum.
+2371|Innflutningsgjald í leiknum (ríkissjóður landsins á Econarca, ekki raunverulegur skattur)
+2372|Vistað. Nýir reikningar nota þessar upplýsingar.
+2373|Upphæð getur ekki verið hærri en tillagan bað um.
+2374|Upphæðirnar samanlagt eru hærri en fjárhagsáætlun umferðarinnar.
+2375|Færslu breytt.
+2376|Athugasemd breytt.
+2377|Tilkynningu breytt.
+2378|Aðeins höfundurinn getur breytt þessari tilkynningu.

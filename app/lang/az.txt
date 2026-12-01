@@ -1,0 +1,2378 @@
+0|Bazarlar
+1|Pul kisəsi
+2|Sifarişlər
+3|Millətlər
+4|Şəffaflıq
+5|Daxil ol
+6|Qeydiyyatdan keç
+7|Çıxış
+8|Profilim
+9|Sat
+10|Pilot: yalnız test USDC. Real pul istifadə olunmur.
+11|Uzaqdan xidmətlər
+12|Yerində iş
+13|Mağazalar
+14|İşlənmiş əşyalar
+15|Yerli
+16|Son elanlar
+17|Burada hələ heç nə yoxdur.
+18|E-poçt
+19|Şifrə
+20|Görünən ad
+21|Millət
+22|Hesab yarat
+23|Balans
+24|1.000 test USDC al
+25|Tarixçə
+26|Yeni elan
+27|Bazar
+28|Başlıq
+29|Təsvir
+30|Qiymət (USDC)
+31|Dərc et
+32|İndi al
+33|Satıcı
+34|Qiymət
+35|Platforma haqqı
+36|Millət vergisi
+37|Satıcı alır
+38|Alıcı
+39|Status
+40|Çatdırılmış kimi qeyd et
+41|Alındığını təsdiqlə
+42|Alıcıya pulu qaytar
+43|Daşıyıcı
+44|İzləmə nömrəsi
+45|Vətəndaşlar
+46|Xəzinə
+47|İstehsal
+48|Xidmətlərə vergi
+49|Mallara vergi
+50|Yadda saxla
+51|Haqqımda
+52|Bacarıqlar və peşələr
+53|İxtisaslar
+54|İxtisas əlavə et
+55|Verən qurum
+56|İl
+57|Sübut linki (https)
+58|bəyan edilmiş
+59|yoxlanılmış
+60|Tamamlanmış sifarişlər
+61|Elanlar
+62|Elanı bağla
+63|ödənilib
+64|çatdırılıb
+65|tamamlanıb
+66|geri qaytarılıb
+67|mübahisəli
+68|Əməyinlə qurduğun ölkə.
+69|Xidmət təklif et, düzəltdiyini sat, usta tut. İş realdır, ödəniş USDC ilədir və milləti vətəndaşlar idarə edir.
+71|Qoşul
+72|Mən
+73|Ölkə
+74|Vətəndaşdır, tarixdən
+75|Dizayn, kod, tərcümə, tədris: onlayn təhvil verilən iş.
+76|İnşaatçılar, santexniklər, elektriklər, təmizlikçilər: sənin ünvanında görülən iş.
+77|Vətəndaşların öz mağazalarından yeni mallar.
+78|Vətəndaşların bir-birinə satdığı işlənmiş əşyalar.
+79|Yaxınlığında ərzaq, məhsul və xidmətlər.
+80|Burada hələ elan yoxdur. Səninki birinci ola bilər.
+81|Hələ hərəkət yoxdur. Başlamaq üçün test USDC-ni al.
+82|Hələ sifariş yoxdur. Nəsə al və ya sat, burada görünəcək.
+83|Hələ ixtisas əlavə edilməyib.
+84|İctimai səhifəmə bax
+85|Almaq üçün daxil ol
+86|sübut
+87|Test USDC paylanması
+88|Sifariş ödənildi
+89|Sifariş pulu ötürüldü
+90|Sifariş pulu qaytarıldı
+91|Kitab yoxlaması
+92|Buraxılmış test USDC
+93|Bütün hesablarda
+94|Vətəndaşların pul kisələrində
+95|Təminat hesabında
+96|Millətlərin xəzinələrində
+97|Yığılmış platforma haqları
+98|Buraxılan hər vahid uçota alınıb.
+99|Kitabda uyğunsuzluq var. Operator xəbərdar edilib.
+100|Dünya
+101|Haradan daxil olacağını seç
+102|açıq ölkə
+103|sonra açılacaq
+104|Daxil ol
+105|Paytaxt
+106|Dil
+107|Şəhərlər
+108|Ölkələr
+109|Ölkəni dəyiş
+110|Bütün qitə
+111|Xəritədə və ya siyahıda ölkəyə toxun.
+112|Şəhər və ya kənd
+113|Nə işlə məşğulsan?
+114|Peşə
+115|Qurumlar
+116|Assambleya
+117|Avropa
+118|Şimali Amerika
+119|Cənubi Amerika
+120|Afrika
+121|Asiya
+122|Okeaniya
+123|Bütün ölkələri göstər
+124|Yalnız mənim ölkəmi göstər
+125|Burada vətəndaşlar qubernator seçəcək və ölkənin vergiləri barədə səs verəcək.
+126|Hər tamamlanmış sifarişin vergisini saxlayır. Necə xərclənəcəyinə vətəndaşlar qərar verir.
+127|Hər açıq ölkənin öz vətəndaşları, xəzinəsi və vergiləri var. Pilot böyüdükcə daha çox ölkə açılır.
+128|Vətəndaş
+129|Fermer və ya becərən
+130|İnşaatçı
+131|Elektrik, santexnik və ya quraşdırıcı
+132|Sənətkar və ya usta
+133|Dizayner, proqramçı və ya onlayn mütəxəssis
+134|Mağaza sahibi
+135|Çörəkçi, aşpaz və ya restoran sahibi
+136|Kuryer və ya sürücü
+137|İdxalçı və ya ixracatçı
+138|İşlənmiş əşya satıcısı
+139|Hesabım
+140|Pasport məlumatları
+141|Təhlükəsizlik
+142|Cari şifrə
+143|Yeni şifrə
+144|Şifrəni dəyiş
+145|Ən azı 8 simvol.
+146|Sil
+147|Göstər
+148|Gizlət
+149|Artıq vətəndaşsan?
+150|Burada yenisən?
+151|Qoşulduqdan sonra ölkəni dəyişmək olmaz.
+152|Daxil olan
+153|Vətəndaş nömrəsi
+154|İxtisas əlavə et
+155|Seçdiyin ölkənin vətəndaşı kimi qoşulursan. Pilot yalnız test USDC istifadə edir.
+156|Yanlış e-poçt və ya şifrə.
+157|Profil yadda saxlanıldı.
+158|Şifrə dəyişdirildi.
+159|Cari şifrə yanlışdır.
+160|Şifrə ən azı 8 simvol olmalıdır
+161|Həddən çox cəhd. 15 dəqiqə gözlə və yenidən cəhd et.
+162|Xoş gəldin, vətəndaş. Başlamaq üçün test USDC-ni al.
+163|Bu ölkə hələ açıq deyil.
+164|Açıq olan ölkəni seç
+165|Pul kisəndə kifayət qədər USDC yoxdur.
+166|İxtisas bəyan edilmiş kimi əlavə olundu.
+167|İxtisas silindi.
+168|Bu e-poçt artıq qeydiyyatdadır
+169|Pul kisənə 1.000 test USDC əlavə olundu.
+170|Təminat hesabına ödənildi. Satıcıya çatdırmaq tapşırıldı.
+171|Çatdırılmış kimi qeyd olundu.
+172|Təsdiqləndi. Təminat hesabındakı pul satıcıya ötürüldü.
+173|Pul alıcıya qaytarıldı.
+174|Mübahisələri püşklə seçilmiş üç vətəndaşdan ibarət münsiflər heyəti həll edir.
+175|Açıq işlər
+176|Münsiflərin baxdığı işlər
+177|Verilmiş səslər
+178|Səsini gözləyən işlər
+179|İş
+180|Sifariş edilib
+181|Alıcı deyir
+182|Satıcı cavab verir
+183|Hələ cavab yoxdur.
+184|Qərarın
+185|Pulu alıcıya qaytar
+186|Satıcıya ödə
+187|Əsaslandırman
+188|Alıcı və satıcının adları münsiflərdən gizlədilib. İşi iki səs həll edir.
+189|Səs ver
+190|Səni gözləyən iş yoxdur.
+191|Münsif olmusan
+192|Öz işlərin
+193|Üç vətəndaşdan ibarət münsiflər heyəti qərar verir.
+194|səs verib.
+195|Münsiflər üçün hələ kifayət qədər vətəndaş yoxdur: operator qərar verəcək.
+196|Məhkəmə necə işləyir
+197|Alıcı mübahisə açır. Pul təminat hesabında qalır.
+198|İki ölkədən püşklə üç vətəndaş seçilir. Tərəflər və nümayiş vətəndaşları münsif ola bilməz.
+199|Satıcı cavab verə bilər. Hər münsif hər iki tərəfi oxuyur və yazılı əsaslandırma ilə səs verir.
+200|İki səs həll edir: pul alıcıya qayıdır və ya satıcıya keçir.
+201|Satıcı hələ də pulu qaytara bilər, alıcı isə təsdiqləyə bilər.
+202|Mübahisəyə cavab ver
+203|iş səsini gözləyir.
+204|Mübahisələri vətəndaş münsifləri həll edir.
+205|Səsin qeydə alındı. İştirakına görə təşəkkür edirik.
+206|Cavabın işin materiallarındadır.
+207|Statistika idarəsi
+208|Statistika
+209|Möhürlər
+210|ən yüksək
+211|Bütün iqtisadiyyatın kitabdan hesablanan ictimai göstəriciləri. Nümayiş vətəndaşlarının ticarəti daxildir və test USDC istifadə edir.
+212|30 gündə ticarət
+213|Pulun dövriyyə sürəti
+214|Sərvətin bölgüsü (Cini)
+215|Gündəlik ticarət
+216|Gündəlik tamamlanmış sifarişlər
+217|Gündəlik yeni vətəndaşlar
+218|vətəndaş
+219|nümayiş vətəndaşı
+220|Bazarlar üzrə orta qiymət
+221|Pul haradadır
+222|Pulun dövriyyə sürəti: 30 gündəki ticarətin dövriyyədəki USDC-yə bölünməsi. Cini: 0 hamının bərabər sahib olduğunu, 1 hər şeyin bir vətəndaşa məxsus olduğunu bildirir.
+223|Bütün iqtisadiyyatın ictimai göstəriciləri.
+224|İlk satış
+225|İlk alış
+226|Seçici
+227|On sifariş
+228|İxtisaslı
+229|Biznesdə
+230|Vəzifə tutub
+231|Münsif
+232|Biznes sahibi
+233|Elanlarım
+234|Biznes səhifəsini redaktə et
+235|sifariş
+236|bağlı
+237|Bağla
+238|Yenidən aç
+239|Sil
+240|Bu elan həmişəlik silinsin?
+241|Hələ elanın yoxdur.
+242|Elanı redaktə et
+243|Fotolar
+244|Üz qabığı
+245|Foto əlavə et
+246|daha icazə verilir
+247|Fotonu əvəz etmək üçün köhnədə Sil işarələ və yenisini əlavə et.
+248|Bu sifariş ləğv edilsin və pul geri alınsın?
+249|Sifarişi ləğv et
+250|Mübahisə
+251|Pul təminat hesabında qalır. Satıcı pulu qaytara, alıcı isə təsdiqləyə bilər; qalanına vətəndaş məhkəməsi qərar verəcək.
+252|Nəsə düz deyil
+253|Nə səhv getdi?
+254|Mübahisə aç
+255|Şəkli sil
+256|Biznes səhifəsi silinsin? Elanların qalacaq.
+257|Biznes səhifəsini sil
+258|Fotonu sil
+259|ləğv edilib
+260|Sifariş ləğv edildi. USDC-n pul kisənə qayıtdı.
+261|Mübahisə açıldı. Pul həll olunana qədər təminat hesabında qalır.
+262|Rəy silindi.
+263|Elan yeniləndi.
+264|Elan yenidən açıldı.
+265|Elan bağlandı. Onu istənilən vaxt yenidən aça bilərsən.
+266|Elan silindi.
+267|Foto silindi.
+268|Şəkil silindi.
+269|Biznes səhifəsi silindi. Elanların profilində qalır.
+270|Sifariş ləğv edildi
+271|Lent
+272|Reytinqlər
+273|Mesajlar
+274|Mesaj
+275|Bütün ölkələr
+276|Yerli ərazi
+277|Bütün ölkə
+278|Hamısı
+279|Sifariş et
+280|Ən yenilər
+281|Ən çox bəyənilənlər
+282|Ən aşağı qiymət
+283|Bəyən
+284|Bəyənmə
+285|Rəylər
+286|Hələ rəy yoxdur. Rəyi yalnız sifarişi tamamlamış alıcılar yaza bilər.
+287|Əvvəlcə satıcıdan soruş
+288|Fotolar (6-ya qədər)
+289|Fotoların ölçüsü avtomatik dəyişdirilir. Birincisi üz qabığıdır.
+290|Biznes səhifəni yarat
+291|Daşıyıcı (avtomatik tapılıb)
+292|Rəyin
+293|Rəy yaz
+294|Ulduzlar
+295|Necə idi?
+296|CV-ndən nə oxuduğumuzu yoxla
+297|Təsdiqləyənə qədər heç nə yadda saxlanmır. Səhv olan hər şeyi düzəlt. CV faylının özü saxlanmır.
+298|Başlıq
+299|Profilimdə saxla
+300|Ləğv et
+301|Əlavə et
+302|Biznes səhifən
+303|Biznesin adı
+304|Nə təklif edirsən?
+305|Mağaza, emalatxana, kabinet, ferma piştaxtası: təklif etdiyin hər şeyi toplayan bir səhifə. Yalnız ad lazımdır; qalanını istədiyin vaxt əlavə et.
+306|Biznes haqqında (istəyə bağlı)
+307|Şəkil və ya loqo (istəyə bağlı)
+308|İctimai səhifəyə bax
+309|Məhsullar
+310|Xidmətlər
+311|Məhsullar və xidmətlər
+312|Ərzaq və yerli məhsullar
+313|Redaktə et
+314|Təklifdə
+315|Biznes
+316|cavab gözləyir
+317|səninlə əlaqə saxlamaq istəyir
+318|Hələ söhbət yoxdur. Elanda Satıcıdan soruş, profildə isə Mesaj düyməsindən istifadə et.
+319|Haqqında
+320|Bütün mesajlar
+321|Bu nümayiş vətəndaşıdır və mesajlara cavab verə bilməz.
+322|Bu söhbət bağlıdır.
+323|Sorğun gözləyir. Qəbul edildikdən sonra yenidən yaza bilərsən.
+324|Özünü təqdim et. İlk mesaj əlaqə sorğusudur.
+325|Mesaj yaz
+326|Göndər
+327|Reytinqlər və statistika
+328|Dövriyyədə olan USDC
+329|Nüfuz
+330|Tamamlanmış sifarişlər, yaxşı rəylər, yoxlanılmış ixtisaslar, səsvermə və vəzifə ilə qazanılır. Geri qaytarmalar onu azaldır.
+331|Hələ heç kimin xalı yoxdur.
+332|İctimai töhfə
+333|Tamamlanmış satışlardan milli xəzinəyə ödənilmiş vergi.
+334|Hələ vergi ödənilməyib.
+335|Ölkələr liqası
+336|Bazarlar üzrə ticarət
+337|Yeni gələn
+338|Sakin
+339|Etibarlı vətəndaş
+340|Usta
+341|Millətin dayağı
+342|Fotun
+343|Foto yüklə
+344|Profilimi CV-dən doldur
+345|CV faylı (PDF, Word .docx və ya mətn)
+346|CV-mi oxu
+347|Onu oxuyuruq, tapdığımızı göstəririk, sən isə təsdiqləyirsən. Fayl saxlanmır.
+348|Kafel ustası, 12 illik təcrübə
+349|Digər səhifələrinə linklər
+350|Mağazan, emalatxanan və ya kabinetin üçün səhifə. Profilində görünür və təklif etdiyin hər şeyi toplayır.
+351|Foto yadda saxlanıldı.
+352|Biznes səhifən yadda saxlanıldı.
+353|Təşəkkürlər. Rəyin ictimaidir.
+354|Profil CV-ndən dolduruldu. Onu yoxla və səhv olan hər şeyi düzəlt.
+355|Pasport
+356|Pasportunu aç
+357|Açmaq üçün toxun
+358|Nümayiş
+359|Xoş gəldin, vətəndaş. Bu sənin pasportundur. Onu aç.
+360|Məlumatlarımı redaktə et
+361|Qubernator
+362|Hələ qubernator yoxdur
+363|Səs verdin.
+364|Səs ver və ya namizəd ol.
+365|Ölkən, onun vergiləri və sahib olduqları.
+366|Reyestr
+367|Məlumatların və ixtisasların.
+368|qeydiyyatda
+369|Xidmət, mal və yerli məhsul al.
+370|Emalatxana
+371|Xidmət və ya məhsul təklif et.
+372|elanda
+373|Poçt
+374|Sifarişlər, çatdırılmalar və izləmə nömrələri.
+375|USDC-n, hər hərəkəti ilə birlikdə.
+376|Məhkəmə
+377|Mübahisələri vətəndaş münsifləri həll edir. Sonra açılacaq.
+378|Gömrük
+379|Ölkələr arasında ticarət. Sonra açılacaq.
+380|İlk addımların
+381|Test USDC-ni al
+382|Harada yaşadığını və nə ilə məşğul olduğunu yaz
+383|Xidmət və ya məhsul təklif et
+384|Qubernatora səs ver
+385|Bir dəfə al və ya sat
+386|Bir vətəndaş səni qubernatorluğa namizəd göstərdi.
+387|Assambleyada cavab ver
+388|Vətəndaşlar hər ay qubernator seçir. Qubernator vergiləri sabit hədlər daxilində müəyyən edir.
+389|İlk seçki qərar verəcək.
+390|Vergiləri dəyiş
+391|Hədlər: xidmətlər 1-5%, mallar 0,5-2%. Yalnız yeni sifarişlərə tətbiq olunur.
+392|Seçki
+393|Bağlanır
+394|verilmiş səs
+395|səs
+396|Namizəd göstərən
+397|Səsin
+398|Səs ver
+399|Hələ namizəd yoxdur. Birinci ol.
+400|səni qubernatorluğa namizəd göstərdi.
+401|Qəbul et
+402|Rədd et
+403|Namizədliyimi geri götür
+404|Namizəd ol
+405|Qubernator kimi nə edəcəksən?
+406|Başqa vətəndaşı namizəd göstər
+407|Nömrə hər pasportda var. Vətəndaş siyahıda görünməzdən əvvəl razılıq verməlidir.
+408|Namizəd göstər
+409|Burada yalnız bu ölkənin vətəndaşları səs verə bilər.
+410|Rəsmi bülleten
+411|Hələ heç nə dərc olunmayıb.
+412|Qubernatorluğa namizədsən.
+413|Namizədlik göndərildi. Vətəndaş razılaşdıqda siyahıda görünəcək.
+414|Namizədlik rədd edildi.
+415|Artıq namizəd deyilsən.
+416|Səsin qeydə alındı. Seçki bağlanana qədər onu dəyişə bilərsən.
+417|Vergilər yeniləndi və bülletendə dərc olundu.
+418|dayandırılıb
+419|Bu hesab dayandırılıb. support@econarca.com ünvanına yaz.
+420|Axtar
+421|Kateqoriya
+422|Bütün kateqoriyalar
+423|Elanlarda axtar
+424|Dizayn
+425|Proqramlaşdırma
+426|Yazı və tərcümə
+427|Tədris
+428|Biznes və mühasibat
+429|Foto və video
+430|Tikinti və təmir
+431|Santexnika
+432|Elektrik işləri
+433|Rəngləmə
+434|Mətbəxlər və quraşdırma
+435|Bağ
+436|Təmizlik
+437|Ev
+438|Geyim
+439|Əl işləri
+440|Yemək və içki
+441|Elektronika
+442|Gözəllik
+443|Velosipedlər və idman
+444|Musiqi
+445|Kitablar
+446|Mebel
+447|Çörəkxana
+448|Meyvə və tərəvəz
+449|Süd məhsulları və yumurta
+450|Yeməklər
+451|Bal və mürəbbələr
+452|Digər
+453|Dəvət et
+454|Dəvət linkin
+455|Bu linki paylaş. Onunla qoşulanlar sənin təqdim etdiyin vətəndaşlardır.
+456|Təqdim etdiyin vətəndaşlar
+457|Hələ heç kim.
+458|Hər ay platforma mənfəətinin 49%-i töhfəyə görə vətəndaşlar arasında bölünür: təqdim etdiyin vətəndaşlardan gələn komissiyalar (onların ilk 24 ayı) üstəgəl öz satışlarının komissiyalarının 70%-i, sədaqətə görə artırılmış. Yalnız qeydiyyata görə heç nə ödənilmir.
+459|qoşulub
+460|İdxal rüsumu
+461|Başqa ölkədən alınan mallar üçün alıcının ölkəsinə idxal rüsumu ödənilir. Hər hökumət öz dərəcəsini 0-dan 5%-ə qədər müəyyən edir.
+462|İxrac
+463|İdxal
+464|Ölkələr arasında ticarət
+465|Satıcıya avtomatik ötürüləcək:
+466|əgər mübahisə açmasan.
+467|Hesabımı sil
+468|Profilin, elanların, mesajların və biznes səhifən silinir. Sifarişlər və rəylər adın olmadan qalır. Bunu geri qaytarmaq olmaz.
+469|Əvvəlcə açıq sifarişlərini tamamla və ya ləğv et.
+470|Hesab silindi.
+471|İdxal rüsumu %
+472|tamamlanmış satış
+473|Kopyala
+474|Mərhələlərlə ödəniş (istəyə bağlı)
+475|Mərhələlərlə görülən iş üçün. Alıcı hamısını təminat hesabına ödəyir və hər mərhələni bitdikdə ötürür.
+476|Mərhələ
+477|Pay %
+478|Hər mərhələyə ad və faizlə pay lazımdır.
+479|Mərhələlər yalnız xidmətlər və yerində iş üçündür.
+480|Hər biri ən azı 5% olan və cəmi 100% edən iki-dörd mərhələ istifadə et.
+481|Bu mərhələni ötürmək olmaz.
+482|Mərhələləri ardıcıllıqla ötür.
+483|Mərhələlərlə ödənilib
+484|Bu mərhələni ötür
+485|ötürülüb
+486|təminat hesabında
+487|Mərhələ satıcıya ötürüldü.
+488|Alıcıya qaytarıldı
+489|Qəzet
+490|Rəsmi bülletenin yanında vətəndaşların elan və iş təklifləri.
+491|Elan
+492|İş təklifi
+493|Axtarılır
+494|Tədbir
+495|Hamısı
+496|Elan yerləşdir
+497|Növ
+498|Mətn
+499|Bu ölkənin qəzetində yalnız onun vətəndaşları elan yerləşdirə bilər.
+500|Elana başlıq ver.
+501|Elan növünü seç.
+502|Gündə üç elan limitdir.
+503|Elanın qəzetdədir.
+504|Elan silindi.
+505|Hələ elan yoxdur. Birinci yerləşdirən sən ol.
+506|Qəzeti oxu
+507|Rəsmi bülleten
+508|Şirkət
+509|Şirkət ictimai ad və komandadır. Hər kəs yenə də öz elanlarına görə ödəniş alır.
+510|Dəvətlər
+511|səni qoşulmağa dəvət edir:
+512|Şirkət qur
+513|Şirkətin adı
+514|Şirkət haqqında
+515|Şirkəti qur
+516|İnsanlar
+517|Təsisçi
+518|Üzv
+519|dəvət olunub
+520|Vətəndaşı dəvət et
+521|Şirkəti redaktə et
+522|Bu şirkət bağlansın? Onun elanları satıcılarda qalır.
+523|Şirkəti bağla
+524|Şirkəti tərk et
+525|Bu adla hələ heç nə təklif olunmur.
+526|Bunu şirkətin adı ilə təklif et
+527|Təklif edən
+528|İşlədiyi yer
+529|Şirkətimə dəvət et
+530|dəvət cavabını gözləyir.
+531|Başqaları ilə bir ad altında işlə.
+532|Şirkət quruldu. Birlikdə işlədiyin insanları dəvət et.
+533|Yadda saxlanıldı.
+534|Dəvət göndərildi. Onların pasportunda görünür.
+535|Şirkətə xoş gəldin.
+536|Dəvət rədd edildi.
+537|Şirkəti tərk etdin.
+538|Şirkətdən çıxarıldı.
+539|Şirkət bağlandı.
+540|Şirkətə ad ver.
+541|Artıq bir şirkətə üzvsən. Əvvəlcə onu tərk et.
+542|Bu adda şirkət artıq mövcuddur.
+543|Bunu yalnız təsisçi edə bilər.
+544|Bu nömrəli vətəndaş yoxdur.
+545|Hələlik şirkətdə 50 nəfərə qədər ola bilər.
+546|Bu dəvət artıq qüvvədə deyil.
+547|Təsisçi tərk edə bilməz. Bunun əvəzinə şirkəti bağla.
+548|Mer
+549|Hələ mer yoxdur
+550|Mer şəhər adından danışır. Onu hər ay burada yaşayan vətəndaşlar seçir.
+551|Burada üç vətəndaş yaşadıqda mer seçilir.
+552|vətəndaş burada yaşayır
+553|Mer kimi nə edəcəksən?
+554|Burada iştirak etmək üçün məlumatlarında şəhərini göstər.
+555|Burada hələ heç kim yaşamır.
+556|Bu şəhərdən elanlar
+557|Bu şəhərdən hələ heç nə təklif olunmur.
+558|Bunu yalnız bu şəhərdə yaşayan vətəndaşlar edə bilər.
+559|Namizədlər siyahısındasan.
+560|Namizədlik geri götürüldü.
+561|Səsin qeydə alındı.
+562|Bu namizəd siyahıda yoxdur.
+563|Elan edilmiş komissiya dəyişikliyi
+564|Yeni dərəcələr bu tarixdən alınan sifarişlərə tətbiq olunur:
+565|Bu gün
+566|Şəhər, qəsəbə və ya kənd
+567|Şəhərini, qəsəbəni və ya kəndini yaz. Siyahını daraltmaq üçün rayonu əlavə et.
+568|Yer adları: GeoNames, CC BY 4.0.
+569|Qruplar
+570|Peşə, maraq və ya yer ətrafında başqaları ilə birləş. Paylaş, şərh yaz və digər üzvlərlə tanış ol.
+571|qoşulma sorğusu cavabını gözləyir.
+572|Qrup axtar
+573|Mövzu
+574|Bütün mövzular
+575|Yalnız mənim ölkəm
+576|Qruplarım
+577|Bütün dünyada
+578|qapalı qrup
+579|üzv
+580|sorğu göndərilib
+581|Uyğun qrup yoxdur. Birincisini yarat.
+582|Qrup yarat
+583|Qrupun adı
+584|Qrup nə haqqındadır?
+585|Kimin üçündür?
+586|Qapalı qrup: insanlar qoşulmaq üçün sorğu göndərir və paylaşımları yalnız üzvlər oxuyur
+587|Qrupu yarat
+588|Yaradan
+589|Qoşulmaq üçün daxil ol
+590|Qoşulmaq üçün sorğu göndər
+591|Qrupa qoşul
+592|Sorğunu geri götür
+593|Qrupu tərk et
+594|Bütün qruplar
+595|Qrupla nəsə paylaş
+596|Foto (istəyə bağlı)
+597|Paylaş
+598|Bu qapalı qrupdur. Paylaşımlarını yalnız üzvlər oxuyur.
+599|Şərh yaz
+600|Bu paylaşım silinsin?
+601|Paylaşımı sil
+602|Hələ heç nə paylaşılmayıb. Birinci ol.
+603|Üzvlər
+604|Sahib
+605|Qrupu redaktə et
+606|Bu qrup və paylaşımları silinsin?
+607|Qrupu sil
+608|üzv olduğun qrup.
+609|Peşən və ya marağın olan insanlarla tanış ol.
+610|Peşələr və tikinti
+611|Əkinçilik və bağçılıq
+612|Yemək və kulinariya
+613|Texnologiya
+614|Əl işləri və yaradıcılıq
+615|Yerli həyat
+616|Mədəniyyət və incəsənət
+617|İdman və təbiət
+618|Təhsil və dillər
+619|Qrup yaradıldı. İnsanları cəlb etmək üçün səhifəsini paylaş.
+620|Qrupdasan.
+621|Sorğu göndərildi. Qrupun sahibi qərar verir.
+622|Qrupu tərk etdin.
+623|Qrupdan çıxarıldı.
+624|Qrup silindi.
+625|Qrupa ad ver.
+626|Bu adda qrup artıq mövcuddur.
+627|Beşə qədər qrup idarə edə bilərsən.
+628|Bunu yalnız qrupun sahibi edə bilər.
+629|Əvvəlcə qrupa qoşul.
+630|Bu qrup artıq mövcud deyil.
+631|Sahib tərk edə bilməz. Bunun əvəzinə qrupu sil.
+632|Nəsə yaz və ya foto əlavə et.
+633|Gündə iyirmi paylaşım limitdir.
+634|Bu paylaşım artıq mövcud deyil.
+635|Əvvəlcə şərh yaz.
+636|Bu paylaşımı silə bilməzsən.
+637|Bu şərhi silə bilməzsən.
+638|Al və sat
+639|Ölkəm
+640|Bütün iqtisadiyyat
+641|Kömək
+642|Al
+643|Biznes səhifəm
+644|Ölkənin ana səhifəsi
+645|Şəhərim
+646|Menyu
+647|Necə işləyir
+648|Mənə göstər
+649|Təklif olunan hər şey: xidmətlər, yerində iş, mağaza malları, işlənmiş əşyalar və yerli ərzaq. Ölkə, şəhər, bazar və ya kateqoriyaya görə süz.
+650|Xidmət, görə biləcəyin iş, məhsul və ya artıq lazım olmayan bir şey təklif et. Qiyməti sən təyin edirsən; alıcılar təminat hesabına ödəyir.
+651|Təklifini redaktə et, dayandır və ya sil, fotolarını dəyiş.
+652|Nə aldığın və nə satdığın. Burada çatdırılmanı qeyd et, təsdiqlə, mərhələ ötür, ləğv et, pulu qaytar və ya mübahisə aç.
+653|Balansın və hər daxil olan və çıxan ödəniş. Pilotda burada pulsuz test USDC alırsan.
+654|Şəxsi söhbətlər. Yeni əlaqə əvvəlcə soruşur; sən qəbul və ya rədd edirsən.
+655|Mağazan, emalatxanan və ya xidmətin üçün elanlarının yer aldığı ictimai səhifə.
+656|Başqaları ilə bir ad altında işlə. İnsanları dəvət et; hər kəs yenə də öz elanlarına görə ödəniş alır.
+657|Ölkənin beş bazarı, xəzinəsi, qubernatoru və son elanları.
+658|Hər ay qubernator seç, namizəd ol və qubernatorun təyin etdiyi vergilərə bax.
+659|Rəsmi bülletenin yanında vətəndaşların elanları, iş təklifləri və tədbirləri.
+660|Şəhərinin və ya kəndinin insanları və elanları, eləcə də seçilmiş meri.
+661|Alıcı ilə satıcı arasındakı mübahisələri püşklə seçilmiş üç vətəndaş həll edir. Səni də dəvət edə bilərlər.
+662|Hər ölkənin xaricdən alınan mallara tətbiq etdiyi idxal rüsumu və ölkələr arasında ticarət.
+663|Ən yaxşı nüfuzlu vətəndaşlar, ən böyük töhfə verənlər və ölkələrin müqayisəsi.
+664|Dəvət linkin və real ticarət gətirən vətəndaşlar arasında bölünən aylıq bonus.
+665|Evin: şəxsiyyət, nüfuz, qazandığın möhürlər və hər qurumun qapıları.
+666|Foto, yer, peşə, ixtisaslar, CV, sosial linklər və şifrə.
+667|Digər vətəndaşlar səni necə görür.
+668|Xəritə: qitələr, ölkələr və şəhərlər. Ətrafa baxmaq üçün istənilən açıq ölkəyə daxil ol.
+669|Vətəndaşları, istehsalı və vergi dərəcələri ilə bütün ölkələr.
+670|Hər pul vahidinin uçota alındığına sübut və komissiyanın hər hansı elan edilmiş dəyişikliyi.
+671|Econarca-dakı hər şey və hər hissənin nə üçün olduğu.
+672|Econarca nədir, ilk on dəqiqən və alış necə baş verir.
+673|Menyu üzrə qısa tur. Yarım dəqiqə çəkir.
+674|Nəsə aydın deyilsə və ya işləmirsə, bizə yaz.
+675|Econarca necə işləyir
+676|Econarca bir-biri ilə real şeylər ticarəti edən insanların millətidir: xidmətlər, yerində iş, mağaza malları, işlənmiş əşyalar və yerli ərzaq.
+677|Sən öz ölkənin vətəndaşısan. Vətəndaşlar qubernator seçir, satdıqlarından kiçik vergi ödəyir və mübahisələri öz məhkəmələrində həll edir.
+678|Pilot dövründə bütün pul test USDC-dir. Burada hələ heç nə real pula başa gəlmir və real pul qazandırmır.
+679|İlk on dəqiqən
+680|Pasportunu al
+681|Qeydiyyatdan keç, ölkəni və şəhərini, qəsəbəni və ya kəndini seç.
+682|Pul kisəsini aç və almağı sınamaq üçün pulsuz test pulunu götür.
+683|Nə ilə məşğul olduğunu de
+684|Peşəni, bacarıqlarını, fotonu və ixtisaslarını əlavə et və ya CV-ni yüklə.
+685|Nəsə təklif et
+686|Sat bölməsini aç və xidmət, iş, məhsul və ya əşyanı foto və qiymətlə yerləşdir.
+687|Nəsə al
+688|Onu Al bölməsində tap və ödə. Pul, ödədiyini alana qədər təminat hesabında gözləyir.
+689|İştirak et
+690|Qubernatoruna səs ver, qrupa qoşul, qəzeti oxu.
+691|Alış necə baş verir
+692|Sən ödəyirsən. Pul pul kisəndən çıxır və təminat hesabında gözləyir. Satıcı hələ ona toxuna bilməz.
+693|Satıcı çatdırır və sifarişi çatdırılmış kimi qeyd edir, bağlamalar üçün izləmə nömrəsi ilə.
+694|Sən təsdiqləyirsən və satıcı ödəniş alır. 7 gün heç nə etməsən, sifariş pulu özü ötürülür.
+695|Nəsə düz deyilsə, mübahisə aç. Satıcı pulunu qaytara bilər və ya üç vətəndaşdan ibarət münsiflər qərar verir.
+696|Pul hara gedir
+697|Alıcı göstərilən qiyməti ödəyir. Satıcı onu platforma komissiyası və ölkə vergisi çıxılmaqla alır; hər ikisi almazdan əvvəl hər elanda göstərilir.
+698|Vergi satıcının ölkəsinin xəzinəsinə gedir. Dərəcələr ictimaidir və qubernator onları yalnız sabit hədlər daxilində dəyişə bilər.
+699|Hər menyu nə edir
+700|Sualın var? Bu ünvana yaz:
+701|Econarca-ya xoş gəlmisən
+702|Vətəndaşların təklif etdiyi hər şey, yaxınlığında və ya istənilən yerdə.
+703|İşini, məhsullarını və ya artıq lazım olmayan əşyaları təklif et.
+704|Aldığını və satdığını izlə. Təsdiqlə və ya mübahisə aç.
+705|Şəxsiyyətin və ölkənin qurumlarına açılan qapılar.
+706|Bu sənin balansındır. Pul kisəsini açmaq üçün ona toxun.
+707|Econarca-nın hər hissəsi, nə üçün olduğuna dair bir sətirlə. Bələdçi də buradadır.
+708|Növbəti
+709|Keç
+710|Hazırdır
+711|Bu səhifə nədir?
+712|Bizneslər
+713|Bizneslər və mütəxəssislər
+714|Ölkə, şəhər və peşəyə görə mağazalar, emalatxanalar, fermalar və mütəxəssislər.
+715|Mütəxəssislər
+716|Sahə
+717|Bütün sahələr
+718|Peşə
+719|Bütün peşələr
+720|Ad və ya xidmət
+721|təklif edir
+722|Hələ heç kim uyğun gəlmir. Süzgəcləri dəyiş.
+723|Heç bir biznes uyğun gəlmir. Süzgəcləri dəyiş və ya özününkünü yarat.
+724|Peşə və ya sahə
+725|Ən yaxınını seç
+726|Vergüllə ayrılmış xidmətlər və ya məhsullar (istəyə bağlı)
+727|Peşə göstərsən, səhifən biznes kataloqunda həmin peşə və şəhərin altında görünəcək.
+728|Tikinti və təmir
+729|Ümumi inşaatçı
+730|Bənna və daşyonan
+731|Dülgər və xarrat
+732|Dam ustası
+733|Kafelçi
+734|Suvaqçı və gips-karton quraşdırıcısı
+735|Rəngsaz və dekorator
+736|Döşəmə ustası
+737|Pəncərə və qapı quraşdırıcısı
+738|İstilik izolyasiyası və fasad quraşdırıcısı
+739|Beton və bünövrə
+740|İskələ quraşdırıcısı
+741|Söküntü və torpaq işləri
+742|Səki döşənməsi və landşaft podratçısı
+743|Memar
+744|Konstruktor mühəndis
+745|Torpaq ölçən
+746|Tikinti sahəsinin rəhbəri
+747|İnteryer dizayneri
+748|Kommunikasiyalar və ev təmiri
+749|Santexnik
+750|Elektrik
+751|İstilik mühəndisi
+752|Qaz quraşdırıcısı
+753|Kondisioner və ventilyasiya
+754|Günəş paneli quraşdırıcısı
+755|Çilingər
+756|Məişət texnikasının təmiri
+757|Hər işi bacaran usta
+758|Baca təmizləyən
+759|Zərərvericilərə qarşı mübarizə
+760|Siqnalizasiya və kamera quraşdırıcısı
+761|Quyu qazılması və su sistemləri
+762|Lift texniki
+763|Təmizlik, bağ və ev işləri
+764|Ev təmizliyi
+765|Ofis və kommersiya sahələrinin təmizliyi
+766|Pəncərə təmizliyi
+767|Xalça və yumşaq mebel təmizliyi
+768|Paltar yuma və ütüləmə
+769|Bağban
+770|Ağac baxıcısı
+771|Ev qulluqçusu
+772|Köçürmə
+773|Tullantı və tikinti qalıqlarının daşınması
+774|Qar təmizləmə
+775|Nəqliyyat vasitələri və daşıma
+776|Avtomexanik
+777|Avtoelektrik
+778|Kuzov təmiri və avtomobil rənglənməsi
+779|Təkər xidməti
+780|Avtoyuma və detallı təmizlik
+781|Texniki baxış
+782|Motosiklet təmiri
+783|Velosiped təmiri
+784|Taksi və şəxsi sürücü
+785|Kuryer və çatdırılma
+786|Yük daşımaları
+787|Avtobus sürücüsü
+788|Evakuator və yolda yardım
+789|Sürücülük təlimatçısı
+790|Avtomobil və mikroavtobus icarəsi
+791|Kənd təsərrüfatı texnikasının təmiri
+792|Qayıq təmiri və xidmətləri
+793|Kənd təsərrüfatı, meşəçilik və balıqçılıq
+794|Taxılçı fermer
+795|Tərəvəz becərən
+796|Meyvə becərən
+797|Heyvandar
+798|Süd fermeri
+799|Quşçuluq və yumurta
+800|Arıçı
+801|Üzümçü
+802|Çoban
+803|Balıqçı və balıq yetişdirən
+804|Meşəçi və ağac kəsən
+805|Tingçilik
+806|Kənd təsərrüfatı podratçısı
+807|Göbələk becərən
+808|Göyərti və gül becərən
+809|Aqronom
+810|Şirniyyat və tortlar
+811|Qəssab
+812|Pendir ustası
+813|Restoran
+814|Kafe
+815|Fast-fud və aparmaq üçün yemək
+816|Ketrinq
+817|Aşpaz
+818|Barmen və barista
+819|Ofisiant
+820|Mürəbbə və ev yeməkləri
+821|Pivə zavodu, şərab zavodu və ya spirt zavodu
+822|Ərzaq mağazası
+823|Bazar piştaxtası
+824|Dəyirmançı
+825|Dondurma və şirniyyat
+826|Mağazalar və mallar
+827|Geyim və ayaqqabı
+828|Elektronika və telefonlar
+829|Kompüterlər və aksesuarlar
+830|Ev və bağ malları
+831|Tikinti materialları
+832|Alətlər və təsərrüfat malları
+833|Kitablar və dəftərxana
+834|Oyuncaqlar və uşaq malları
+835|İdman malları
+836|Kosmetika və ətriyyat
+837|Zərgərlik və saatlar
+838|Güllər və bitkilər
+839|Ev heyvanları üçün mallar
+840|Aptek və sağlamlıq məhsulları
+841|Antikvar və kolleksiya əşyaları
+842|Avtomobil ehtiyat hissələri
+843|İşlənmiş əşyalar mağazası
+844|Hədiyyələr və suvenirlər
+845|Musiqi alətləri
+846|Onlayn mağaza
+847|Sənətkarlıq və istehsal
+848|Dərzi
+849|Çəkməçi
+850|Mebel ustası
+851|Dəmirçi və metal ustası
+852|Qaynaqçı
+853|Dulusçu və keramika
+854|Şüşə ustası
+855|Zərgər
+856|Dəri ustası
+857|Mebel üzlükçüsü
+858|Mətbəə
+859|Daşkəsən
+860|Toxuculuq və tekstil
+861|Şam və sabun ustası
+862|Oyuncaq ustası
+863|Tornaçı və CNC operatoru
+864|3D çap
+865|Qablaşdırma istehsalçısı
+866|Zavod operatoru
+867|Saat təmiri
+868|Telefon və elektronika təmiri
+869|Texnologiya və proqram təminatı
+870|Proqram təminatı tərtibatçısı
+871|Veb tərtibatçı
+872|Mobil tətbiq tərtibatçısı
+873|Oyun tərtibatçısı
+874|Data analitik
+875|Süni intellekt və maşın öyrənməsi mühəndisi
+876|Sistem administratoru
+877|Kibertəhlükəsizlik mütəxəssisi
+878|İT dəstəyi və kompüter təmiri
+879|Şəbəkə quraşdırıcısı
+880|Verilənlər bazası administratoru
+881|Proqram təminatı testçisi
+882|UX və UI dizayneri
+883|Elektronika və daxili sistemlər mühəndisi
+884|Robototexnika mühəndisi
+885|Bulud və hostinq xidmətləri
+886|Dizayn, media və incəsənət
+887|Qrafik dizayner
+888|İllüstrator
+889|Fotoqraf
+890|Videoqraf və video montajçı
+891|Animator və 3D rəssam
+892|Musiqiçi
+893|Müğənni
+894|DJ və səs mühəndisi
+895|Aktyor və ifaçı
+896|Rəssam və heykəltəraş
+897|Yazıçı və kopirayter
+898|Jurnalist
+899|Tərcüməçi və şifahi tərcüməçi
+900|Səsləndirmə aktyoru
+901|Moda dizayneri
+902|Tatu ustası
+903|Redaktor və korrektor
+904|Marketinq və satış
+905|Rəqəmsal marketinq
+906|Sosial media meneceri
+907|SEO mütəxəssisi
+908|Reklam
+909|İctimaiyyətlə əlaqələr
+910|Satış agenti
+911|Bazar araşdırması
+912|Tədbir promouteri
+913|Brend məsləhətçisi
+914|Zəng mərkəzi və müştəri dəstəyi
+915|Biznes, maliyyə və hüquq
+916|Mühasib
+917|Uçot mütəxəssisi
+918|Vergi məsləhətçisi
+919|Auditor
+920|Hüquqşünas
+921|Notarius
+922|Maliyyə məsləhətçisi
+923|Sığorta agenti
+924|Biznes məsləhətçisi
+925|İşə qəbul və insan resursları
+926|Layihə meneceri
+927|Virtual köməkçi
+928|Katib və ofis idarəçiliyi
+929|Daşınmaz əmlak agenti
+930|Əmlak meneceri
+931|Gömrük brokeri
+932|Kredit və ipoteka brokeri
+933|Şirkət təsisçisi və ya rəhbəri
+934|Təhsil və təlim
+935|Məktəb müəllimi
+936|Fərdi repetitor
+937|Dil müəllimi
+938|Musiqi müəllimi
+939|Uşaq bağçası tərbiyəçisi
+940|Universitet müəllimi
+941|Peşə təlimçisi
+942|İdman məşqçisi
+943|Rəqs müəllimi
+944|İmtahanlara hazırlıq
+945|Xüsusi ehtiyaclar üzrə pedaqoq
+946|Kitabxanaçı
+947|Onlayn kurs yaradıcısı
+948|Sağlamlıq və qayğı
+949|Həkim
+950|Diş həkimi
+951|Tibb bacısı
+952|Əczaçı
+953|Fizioterapevt
+954|Psixoloq və terapevt
+955|Optik
+956|Dietoloq
+957|Mama
+958|Yaşlılara qulluq
+959|Dayə
+960|Masajçı
+961|Baytar
+962|Diş texniki
+963|Təcili yardım feldşeri
+964|Loqoped
+965|Tibbi laboratoriya texniki
+966|Gözəllik və rifah
+967|Bərbər-stilist
+968|Bərbər
+969|Kosmetoloq
+970|Manikür və pedikür
+971|Vizajist
+972|Spa və sauna
+973|Fərdi məşqçi
+974|Yoqa və pilates təlimatçısı
+975|Turizm, qonaqpərvərlik və tədbirlər
+976|Otel və ya qonaq evi
+977|Kənd turizmi
+978|Bələdçi
+979|Səyahət agenti
+980|Tədbir planlayıcısı
+981|Toy xidmətləri
+982|Uşaq əyləncəçisi
+983|Məkan icarəsi
+984|Düşərgə
+985|Dağ və xizək bələdçisi
+986|Resepşnist
+987|Enerji, sənaye və ətraf mühit
+988|Elektrik mühəndisi
+989|Mexanika mühəndisi
+990|Kimya mühəndisi
+991|İnşaat mühəndisi
+992|Sənaye texniki
+993|Mədənçilik və karxanalar
+994|Neft və qaz
+995|Bərpa olunan enerji
+996|Su və kanalizasiya
+997|Təkrar emal və tullantıların idarə edilməsi
+998|Ekoloji məsləhətçi
+999|Laborant
+1000|Keyfiyyət müfəttişi
+1001|Əməyin mühafizəsi mütəxəssisi
+1002|Logistika və ticarət
+1003|Anbar işçisi
+1004|Yük ekspeditoru
+1005|Topdan satıcı
+1006|Qablaşdıran
+1007|Dispetçer
+1008|Poçt xidmətləri
+1009|Gəmiçilik və liman xidmətləri
+1010|Aviasiya xidmətləri
+1011|Dəmir yolu xidmətləri
+1012|Yükləyici operatoru
+1013|Dövlət xidməti və icma
+1014|Dövlət qulluqçusu
+1015|Sosial işçi
+1016|Mühafizəçi
+1017|Yanğınsöndürən və xilasedici
+1018|Polis
+1019|Hərbçi
+1020|Din xadimi
+1021|Xeyriyyə və QHT işçisi
+1022|Dəfn xidmətləri
+1023|İcma təşkilatçısı
+1024|Heyvanlar və ev heyvanları
+1025|İt təlimçisi
+1026|Heyvan bərbəri
+1027|Ev heyvanlarına baxan və it gəzdirən
+1028|Heyvan yetişdirən
+1029|Atçılıq məktəbi və tövlələr
+1030|Nalbənd
+1031|Elm və tədqiqat
+1032|Tədqiqatçı
+1033|Bioloq
+1034|Kimyaçı
+1035|Fizik
+1036|Riyaziyyatçı və statistik
+1037|Geoloq
+1038|İqtisadçı
+1039|Tarixçi və arxeoloq
+1040|Meteoroloq
+1041|Tələbə
+1042|Təqaüdçü
+1043|Evdar
+1044|İş axtaran
+1045|Fəhlə
+1046|Mövsümi işçi
+1047|Frilanser
+1048|Digər məşğuliyyət
+1049|Biznes səhifəmi Google və digər axtarış sistemlərində göstər
+1050|Profilimi Google və digər axtarış sistemlərində göstər
+1051|Elanlarımı Google və digər axtarış sistemlərində göstər
+1052|Qərar sənindir. İstənilən vaxt hər birini söndür; axtarış sistemləri səhifəni növbəti ziyarətlərində çıxarır.
+1053|Göndərilir…
+1054|Yüklənir
+1055|Foto 20 MB-dan böyükdür. Daha kiçiyini seç.
+1056|Göndərilmədi. Bağlantını yoxla və yenidən cəhd et.
+1057|bu qurum nədir
+1058|Nə üçündür
+1059|Kim idarə edir
+1060|Burada nə edə bilərsən
+1061|Pul
+1062|Millətinin evi: onun bazarları, qurumları və insanları.
+1063|Vətəndaşlar. Onlar hər ay qubernator seçir; ölkə heç kimə məxsus deyil.
+1064|Beş bazara bax, qurumları aç, bizneslər və qruplarla tanış ol, qəzeti oxu.
+1065|Hər satışdan kiçik vergi ölkənin xəzinəsinə gedir. Necə xərclənəcəyinə vətəndaşlar qərar verir.
+1066|Ölkənin idarə olunduğu yer: seçkilər, vergilər və rəsmi bülleten.
+1067|Vətəndaşların bir aylığa seçdiyi qubernator, hər kəsə bir səs.
+1068|Səs ver, namizəd ol, başqa vətəndaşı namizəd göstər və hər qərarı bülletendə oxu.
+1069|Qubernator satış vergisini (xidmətlər 1-5%, mallar 0,5-2%) və idxal rüsumunu (0-5%) müəyyən edir. Pul xəzinəyə gedir, heç vaxt qubernatora yox.
+1070|Ölkənin ictimai pulu: yığılan və xərclənən hər vahid, açıq şəkildə.
+1071|Qubernator hər ödənişi təklif edir; vətəndaşlar səsvermə ilə onu təsdiqləyir və ya rədd edir.
+1072|Pulun haradan gəldiyinə bax, xərc təkliflərinə səs ver və hər ödənişi yoxla.
+1073|Yalnız beş məqsədə icazə var: yeni gələnlərə qrantlar, yerli satıcıların təşviqi, təlim, müsabiqə mükafatları və ictimai işlər. Qubernatora ondan ödəniş edilə bilməz.
+1074|Alıcı ilə satıcı arasındakı fikir ayrılığının həll olunduğu yer.
+1075|Hər iş üçün püşklə seçilmiş üç vətəndaş. Nə operator, nə də qubernator.
+1076|Səni çağırsalar, hər iki tərəfi oxu və səs ver. Mübahisədəsənsə, mövqeyini sifarişdə bildir.
+1077|Mübahisəli ödəniş münsiflər onu kimin alacağına qərar verənə qədər təminat hesabında qalır. Münsiflərə hələ ödəniş edilmir.
+1078|Ölkələr arasındakı sərhəd: hər birinin xaricdən alınan mallara tətbiq etdiyi rüsum.
+1079|Hər ölkənin qubernatoru idxal rüsumunu 0 ilə 5% arasında müəyyən edir.
+1080|Rüsumları müqayisə et və hər ölkənin başqalarına nə qədər satdığına və onlardan nə qədər aldığına bax.
+1081|Rüsumu alıcı qiymətin üstündən ödəyir və o, alıcının ölkəsinin xəzinəsinə gedir. Xidmətlər sərhədləri pulsuz keçir.
+1082|Ölkənin elan lövhəsi: elanlar, iş təklifləri, axtarışlar və tədbirlər.
+1083|İstənilən vətəndaş gündə üç elana qədər yerləşdirə bilər. Onların yanındakı bülleten rəsmi qeyddir.
+1084|Elan yerləşdir, birinə mesajla cavab ver və hökumətin nə qərar verdiyini izlə.
+1085|Yerləşdirmə pulsuzdur.
+1086|Bütün iqtisadiyyatın ictimai göstəriciləri, hamı üçün eyni.
+1087|Onları heç kim redaktə etmir: kitabdan və sifarişlərdən hesablanır.
+1088|Nə qədər istehsal edilib satıldığına, harada olduğuna və ölkələrin müqayisəsinə bax.
+1089|Pilot dövründə göstərilən hər məbləğ test USDC-dir.
+1090|Şəhərin, qəsəbən və ya kəndin: onun insanları, biznesləri və elanları.
+1091|Burada üç vətəndaş yaşadıqda hər ay seçilən mer.
+1092|Yerli biznesləri və qonşuları tap, merliyə namizəd ol, səs ver.
+1093|Şəhərin hələ öz büdcəsi yoxdur; ictimai pul ölkənin xəzinəsində saxlanılır.
+1094|Pulun düz gəldiyinə sübut.
+1095|Kitabın özü: hər ödəniş iki dəfə yazılır və yekunlar üst-üstə düşməlidir.
+1096|Buraxılan pulun saxlanılan pula bərabər olduğunu yoxla və komissiyanın hər hansı elan edilmiş dəyişikliyinə bax.
+1097|Platforma komissiyası (bazardan asılı olaraq 1,5-5%) serverləri, inkişafı və dəstəyi ödəyir; mənfəətin 49%-i töhfə bonusu vasitəsilə vətəndaşlarla bölüşdürülür.
+1098|Hər ölkə xəzinəsini yalnız ictimai səsvermə ilə xərcləyir: qubernator ödəniş təklif edir, vətəndaşlar isə təsdiqləyir və ya rədd edir.
+1099|Ölkənin ictimai pulu: haradan gəldiyi və vətəndaşların səs verdiyi xərclər.
+1100|Səsvermə gözlənilir
+1101|Mənbəyə görə gəlir
+1102|Vergi:
+1103|Cəmi yığılıb
+1104|Ödənilib
+1105|Xərc təklifləri
+1106|Təklif "bəli" səsləri "xeyr"dən çox olduqda və ən azı üç nəfər səs verdikdə qəbul edilir. Sonra ödəniş avtomatik edilir.
+1107|alan:
+1108|Səsvermə bağlanır
+1109|Bəli
+1110|Xeyr
+1111|Təklifi geri götür
+1112|Hələ təklif yoxdur.
+1113|Ödəniş təklif et
+1114|Məqsəd
+1115|Məbləğ (USDC)
+1116|Alan (vətəndaş nömrəsi)
+1117|Niyə bu ödəniş?
+1118|Bir ödəniş xəzinənin ən çoxu 30%-i ola bilər.
+1119|Qubernator alan ola bilməz.
+1120|Qərar verilmiş təkliflər
+1121|Hələ heç bir ödəniş edilməyib.
+1122|Son hərəkətlər
+1123|Hələ heç nə hərəkət etməyib.
+1124|Yeni gələnlərə qrantlar
+1125|Yerli satıcıların təşviqi
+1126|Təlim
+1127|Müsabiqə mükafatları
+1128|İctimai işlər
+1129|rədd edilib
+1130|müddəti bitib
+1131|geri götürülüb
+1132|Ödənişi yalnız qubernator təklif edə bilər.
+1133|Məqsəd seç.
+1134|Alan bu ölkənin vətəndaşı olmalıdır.
+1135|Ödənişi bir-iki cümlə ilə izah et.
+1136|Xəzinənin ödəyə biləcəyi məbləğ daxil et.
+1137|Eyni anda üç təklifə qədər açıq ola bilər.
+1138|Bu təklif bağlıdır.
+1139|Alan bu ödəniş barədə səs verə bilməz.
+1140|Təklif dərc olundu. Vətəndaşlar üç gün səs verə bilər.
+1141|Təklif geri götürüldü.
+1142|İctimai səhifəmin ünvanı
+1143|Biznes səhifəmin ünvanı
+1144|Hərflər, rəqəmlər və defislər. Bu, paylaşdığın linkdir.
+1145|Paylaşmaq üçün link
+1146|Məhsul və ya xidmət əlavə et
+1147|Ünvan üçün 3-dən 30-a qədər hərf, rəqəm və ya defis istifadə et.
+1148|Bu ünvan tutulub. Başqasını seç.
+1149|Biznesinin ünvanı üçün 3-dən 40-a qədər hərf, rəqəm və ya defis istifadə et.
+1150|Mərkəzi Amerika və Karib hövzəsi
+1151|İşləməyə hazıram
+1152|Hansı iş, nə vaxt və harada
+1153|Kafel və rəngləmə, həftə sonları, Bakıdan 30 km-ə qədər
+1154|Biznes səhifəsinə ehtiyacın yoxdur. İşçi axtaran vətəndaşlar səni Bizneslər, Mütəxəssislər, İşləməyə hazır bölməsində görür.
+1155|CV-mi ictimai səhifəmdə göstər
+1156|Profilimi və CV-mi Google və digər axtarış sistemlərində göstər
+1157|CV-m
+1158|İş təcrübəsi, təhsil və dillər. Onları əllə əlavə et və ya Pasport məlumatları bölməsində CV faylından oxu.
+1159|İş təcrübəsi
+1160|Təhsil
+1161|Dillər
+1162|İş təcrübəsi əlavə et
+1163|Təhsil əlavə et
+1164|Dil əlavə et
+1165|Səviyyə
+1166|ana dili, sərbəst, B2
+1167|Vəzifə
+1168|Kurs və ya dərəcə
+1169|İşəgötürən
+1170|Məktəb və ya universitet
+1171|Şəhər və ölkə
+1172|İldən
+1173|İlədək
+1174|boş = indiyədək
+1175|Nə etdin
+1176|Nə oxudun
+1177|CV-mə əlavə et
+1178|indi
+1179|İşləməyə hazır
+1180|CV-ni burada yalnız sən görürsən. Hamıya göstərmək üçün onu Məlumatlarım bölməsində aktivləşdir.
+1181|Bu faylda tarixli iş və ya təhsil sətirləri tapmadıq. Onları CV-m bölməsində əllə əlavə edə bilərsən.
+1182|Ən azı başlığı yaz.
+1183|CV-ndə artıq 60 sətir var. Əvvəlcə birini sil.
+1184|CV-nə əlavə olundu.
+1185|CV sətri yadda saxlanıldı.
+1186|CV-ndən silindi.
+1187|Xəzinədə
+1188|Hər tamamlanmış sifariş ölkəyə kiçik vergi ödəyir, xaricdən olan alıcılar isə idxal rüsumu ödəyir. Bu pul vətəndaşlar onu necə xərcləyəcəklərinə qərar verənə qədər burada gözləyir.
+1189|Haradan gəlir
+1190|Vətəndaşların qərarı ilə ödənilib
+1191|Pul necə xərclənir
+1192|Heç kim xəzinəni tək xərcləmir. Hər raund hər birinin öz müddəti olan beş addımdan keçir və hər addım ictimaidir.
+1193|İndi, bu tarixədək:
+1194|Raund
+1195|Aşağıdakı təklifləri oxu və istədiklərini dəstəklə. Təklif günləri bitəndə ən çox dəstək alan beşi irəli keçir.
+1196|Bu raundun büdcəsi
+1197|xəzinənin yarısı
+1198|Qubernator və şura raund büdcəsindən beşinin hər birinin nə qədər alacağına qərar verir. Məbləğlər qubernator və şuranın əksəriyyəti imzaladıqda vətəndaşların səsverməsinə çıxarılır. Vaxtında qərar verməsələr, məbləğlər hər təklifin aldığı dəstəyə mütənasib müəyyən edilir.
+1199|İndiyədək müəyyən edilib
+1200|istənilib
+1201|Məbləğləri saxla və imzala
+1202|Bölgünü imzala
+1203|İmzalayan
+1204|/
+1205|Qubernator və şura pulu belə bölməyi təklif edir. Ödənilməsi üçün "bəli", pulun xəzinədə qalması üçün "xeyr" səs ver. Çəkili səslərin ən azı 51%-i qərar verir; ən azı beş vətəndaş səs verməlidir.
+1206|Qubernator vaxtında qərar vermədi, ona görə məbləğlər dəstəyə mütənasib müəyyən edildi.
+1207|Cəmi
+1208|səs verən
+1209|Bəli, ödə
+1210|Xeyr, pulu saxla
+1211|Səsvermə bağlanana qədər onu dəyişə bilərsən.
+1212|Səsin önəmlidir
+1213|O, nüfuzunla birlikdə üç dəfəyədək artır.
+1214|Təkliflər
+1215|Son beşlik
+1216|Pulun gedəcəyi yer
+1217|dəstək
+1218|Geri götür
+1219|Dəstəklənib
+1220|Bu raundda hələ təklif yoxdur. Birincisini Sakin rütbəsi olan istənilən vətəndaş verə bilər.
+1221|Pulun necə istifadə olunacağını təklif et
+1222|Pul nə üçündür?
+1223|Pul nəyə xərclənəcək və vətəndaşlar nə əldə edəcək?
+1224|Pulu kim alır?
+1225|Bu ölkənin biznesi
+1226|Vətəndaş
+1227|İstənilən məbləğ (USDC)
+1228|Raund büdcəsinədək
+1229|Hər raundda bir vətəndaşa bir təklif. Qubernator və şura pul ala bilməz.
+1230|Təklifi dərc et
+1231|Təklif vermək üçün Sakin rütbəsi (20 nüfuz xalı) və 14 günlük vətəndaşlıq lazımdır. O vaxta qədər təklifləri dəstəkləyə bilərsən.
+1232|Qubernator və şura
+1233|Seçilmiş qubernator dördə qədər məsləhətçi təyin edir. Birlikdə onlar 3-cü addımda məbləğləri müəyyən edir; onlardan heç biri raunddan pul ala və ya onun barədə səs verə bilməz.
+1234|profilə bax
+1235|Hələ qubernator yoxdur: məbləğlər dəstəyə mütənasib müəyyən edilir.
+1236|məsləhətçi
+1237|Məsləhətçi təyin edilməyib.
+1238|Məsləhətçi təyin et
+1239|Saxta hesablara qarşı
+1240|Hər səs vətəndaşın nüfuzu ilə 1-dən 3 dəfəyədək hesablanır. Tamamlanmış sifarişi, səsi və ya münsiflik vəzifəsi olmayan yeni hesab 0 hesablanır.
+1241|Hesablar 14-cü gündən hesablanır.
+1242|Eyni şəbəkədən qeydiyyatdan keçmiş bir neçə hesab birlikdə bir dəfə hesablanır.
+1243|Pulu alacaq şəxs onu dəstəkləyə və ya ona səs verə bilməz, onun şəbəkəsindəki hesablar da.
+1244|Qubernator və şura qərar verdikləri raundlardan pul ala bilməz.
+1245|Hər ödəniş alanın adı ilə kitabda ictimai qeyddir.
+1246|Hər məqsəd nə deməkdir
+1247|Pul hara getdi
+1248|Əvvəlki raundlar
+1249|Xəzinə hesabının son hərəkətləri
+1250|Kənd çörəkxanası üçün yeni soba
+1251|Vətəndaş nömrəsi və ya ictimai ünvan, məsələn EA00000012
+1252|Vətəndaş nömrəsi və ya ictimai ünvan
+1253|Bizneslərə qrantlar
+1254|Vətəndaşın biznesini başlatmaq və ya böyütmək üçün pul: alətlər, ehtiyat, emalatxana, veb sayt.
+1255|Yeni gələnlərə kömək
+1256|Yeni gəlmiş vətəndaşlar üçün ilk təkan: onların ilk alətləri və ya ilk elanı.
+1257|Şəhərdə və ya kənddə hamı üçün görülən, onu görən vətəndaşa ödənilən iş: təmizlik, təmir, ağac əkmə.
+1258|Təlim və kurslar
+1259|Peşə öyrənmək istəyən vətəndaşlar üçün kurs, dərs və ya sertifikat.
+1260|Ölkənin satıcılarına alıcı gətirən reklam.
+1261|Müsabiqələr və mükafatlar
+1262|Mükafatlı müsabiqə: ən yaxşı mağaza, ən yaxşı foto, ayın ən yaxşı rəyi.
+1263|İcma və mədəniyyət
+1264|Tədbirlər, qruplar, yerli qəzetlər və vətəndaşları bir araya gətirən digər şeylər.
+1265|İstənilən vətəndaş pulun necə istifadə olunacağını və kimin alacağını təklif edir. Vətəndaşlar bəyəndikləri təklifləri dəstəkləyir.
+1266|Son beşlik
+1267|Ən çox dəstək alan beş təklif irəli keçir.
+1268|Məbləğlər
+1269|Qubernator və şura beşinin hər birinin nə qədər alacağını müəyyən edir.
+1270|Vətəndaşların səsverməsi
+1271|Hər vətəndaş bölgü barədə səs verir. Çəkili səslərin ən azı 51%-i qərar verir.
+1272|Ödəniş
+1273|Pul xəzinədən adı çəkilən hər şəxsə ictimai kitabda gedir.
+1274|Şuranı yalnız qubernator təyin edir.
+1275|Qubernator artıq şuraya rəhbərlik edir.
+1276|Şurada ən çoxu dörd məsləhətçi var.
+1277|Məsləhətçi bu ölkənin nüfuzlu vətəndaşı olmalıdır.
+1278|Məsləhətçi qubernatorun öz şəbəkəsindən qeydiyyatdan keçmiş ola bilməz.
+1279|Bunu yalnız qubernator və ya məsləhətçi edə bilər.
+1280|Bu raund üçün təkliflər bağlıdır. Növbəti raund səsvermədən sonra açılır.
+1281|Təklif vermək üçün Sakin rütbəsi (20 nüfuz xalı) və 14 günlük vətəndaşlıq lazımdır.
+1282|Pulun nə üçün olduğunu seç.
+1283|Təklifə başlıq ver və bir neçə cümlə ilə pulun nəyə xərclənəcəyini və vətəndaşların nə əldə edəcəyini izah et.
+1284|Bu raundda artıq təklifin var.
+1285|Belə biznes səhifəsi yoxdur.
+1286|Pul bu ölkənin vətəndaşına və ya biznesinə getməlidir.
+1287|Qubernator və şura qərar verdikləri raunddan pul ala bilməz.
+1288|Bu təklif üçün dəstək bağlıdır.
+1289|Sənə və ya şəbəkənə ödəyən təklifi dəstəkləyə bilməzsən.
+1290|Yalnız müəllif və yalnız təkliflər açıq olarkən geri götürə bilər.
+1291|Məbləğlər yalnız raundun 3-cü addımında müəyyən edilir.
+1292|Məbləğləri yalnız qubernator müəyyən edir.
+1293|Ən azı bir təklifə məbləğ ver.
+1294|Hələ imzalanacaq bölgü yoxdur.
+1295|Bölgünü yalnız şura üzvləri imzalayır.
+1296|İndi səs veriləcək bölgü yoxdur.
+1297|Məbləğləri qubernator və şura müəyyən edir; səsvermə digər vətəndaşlara aiddir.
+1298|Bu bölgüdən pul alacaqsan, ona görə onun barədə səs vermirsən.
+1299|Yalnız bu ölkənin vətəndaşları iştirak edir.
+1300|Bu hesab iştirak etmir.
+1301|Səsin vətəndaşlığının 14-cü günündən hesablanır.
+1302|Səsin nüfuzun olduqda hesablanır: tamamlanmış sifariş, səs və ya münsiflik vəzifəsi.
+1303|Təklif dərc olundu. Vətəndaşlar təklif günləri bitənə qədər onu dəstəkləyə bilər.
+1304|Dəstək geri götürüldü.
+1305|Məbləğlər saxlanıldı və imzalandı. Şuranın əksəriyyəti imzaladıqda vətəndaşların səsverməsinə çıxarılacaq.
+1306|Bölgünü imzaladın.
+1307|Səsin qeydə alındı. Səsvermə bağlanana qədər onu dəyişə bilərsən.
+1308|Məsləhətçi təyin edildi.
+1309|Şuradan çıxarıldı.
+1310|Vətəndaşlar. İstənilən kəs istifadə təklif edir, ən çox dəstək alan beşi irəli keçir, qubernator və onun şurası məbləğləri müəyyən edir, bütün vətəndaşlar isə bölgü barədə səs verir.
+1311|İstifadə təklif et (biznesə qrant, ictimai işlər, təlim və s.), təklifləri dəstəklə, bölgü barədə səs ver və hər ödənişi yoxla.
+1312|Bizneslərə qrantlardan icma və mədəniyyətə qədər yeddi məqsəd. Qubernator və şura pul ala bilməz, səslər isə nüfuza görə çəkilir, buna görə saxta hesablar heç nəyə sayılmır.
+1313|Ölkənin ictimai pulu: haradan gəldiyi, vətəndaşların onu necə xərcləməyə qərar verdiyi və hara getdiyi.
+1314|Bu gün səni nə gözləyir, pulun və ölkən.
+1315|Salam
+1316|Səni gözləyir
+1317|bu tarixədək:
+1318|Pulun
+1319|Təkliflərin
+1320|Açıq sifarişlər
+1321|Səni heç nə gözləmir. Nəsə təklif et və ya qonşularının nə satdığına bax.
+1322|Çatdırılacaq sifarişlər
+1323|Təsdiqlənəcək çatdırılmalar
+1324|Hökmünü gözləyən işlər
+1325|Oxunmamış mesajlar
+1326|Xəzinə bölgüsü barədə səs ver
+1327|Xəzinə təklifini dəstəklə
+1328|Hələ foto yoxdur. Fotolu elanlar daha yaxşı satılır.
+1329|Satıcı foto əlavə etməyib.
+1330|Satış necə baş verir
+1331|Sən dərc edirsən
+1332|Təklifin seçdiyin bazarda, ölkəndə və biznes səhifəndə görünür.
+1333|Alıcı təminat hesabına ödəyir
+1334|Pul iş və ya mallar çatdırılana qədər təhlükəsiz saxlanılır. Bu müddətdə heç kim onu xərcləyə bilməz.
+1335|Sən çatdırırsan
+1336|Sifarişi çatdırılmış kimi qeyd et. Böyük işlər üçün qiyməti mərhələlərə böl; hər mərhələ bitdikdə ödənilir.
+1337|Sənə ödənilir
+1338|Alıcı təsdiqlədikdə və ya şikayət olmadan 7 gündən sonra avtomatik.
+1339|Bazarlar üzrə haqlar
+1340|Ölkən də hər tamamlanmış satışdan seçilmiş qubernatorun təyin etdiyi kiçik vergi alır. O, xəzinəyə gedir.
+1341|Ana səhifə
+1342|Econarca qısa müddətə texniki xidmətdədir. Ətrafa baxa bilərsən; dəyişikliklər dayandırılıb.
+1343|Şəhər
+1344|Meydan
+1345|Köhnə dizayn
+1346|Göndərilir.
+1347|Şəhər:
+1348|İçəri girmək üçün binaya toxun.
+1349|Şəhər meydanında
+1350|Şəhərdəki yerlər
+1351|Ölkəni seç
+1352|Ölkə tap
+1353|Dünya xəritəsi. Hərəkət etdirmək üçün sürüşdür, böyütmək üçün fırlat və ya sıx, ölkəyə toxun.
+1354|Xəritə yüklənir
+1355|Böyüt
+1356|Kiçilt
+1357|Bütün dünya
+1358|Bütün ölkələr siyahı şəklində
+1359|İşində və ya şəhərində nə yenilik var?
+1360|Foto
+1361|Bu adla paylaş:
+1362|paylaşmaq, bəyənmək və şərh yazmaq üçün.
+1363|şərh
+1364|Meydan sakitdir. Birinci paylaşan sən ol.
+1365|Köhnə paylaşımlar
+1366|Şəhərdə
+1367|Bunu şəhər meydanında da elan et
+1368|Meydan üçün bir neçə söz (istəyə bağlı)
+1369|Bələdiyyə binası
+1370|Qubernator seç, şuranın işinə və təyin etdiyi vergilərə bax.
+1371|Ölkənin pulu: nə daxil olub və vətəndaşlar onu nəyə xərcləməyə qərar verib.
+1372|Məhkəmə binası
+1373|Püşklə seçilmiş üç vətəndaş alıcı ilə satıcı arasındakı mübahisələri həll edir.
+1374|Beş piştaxta: onlayn iş, ünvanında iş, mağazalar, işlənmiş əşyalar, yerli ərzaq.
+1375|Sənətkarlar evi
+1376|Ölkənin bütün biznesləri və mütəxəssisləri, peşə və şəhərə görə.
+1377|Şəhər meydanı
+1378|Vətəndaşların və bizneslərin bu gün paylaşdıqları. Nəsə de, bəyən, şərh yaz.
+1379|Sifarişlərin: çatdır, təsdiqlə, mərhələ ötür, mübahisə aç.
+1380|Bank
+1381|Pul kisən: balans, hər ödəniş, pilotda pulsuz test pulu.
+1382|Rəsmi bülletenin yanında elanlar, iş yerləri və tədbirlər.
+1383|Klub evləri
+1384|Peşə, hobbi və ya yer ətrafında qruplar.
+1385|Liman
+1386|Digər ölkələrlə ticarət və hər birinin tətbiq etdiyi rüsum.
+1387|Rəsədxana
+1388|Bütün iqtisadiyyatın kitabdan hesablanan göstəriciləri.
+1389|Bu hesab paylaşa bilməz.
+1390|Boş yer
+1391|Qubernator yaxşı nüfuzlu vətəndaşlar arasından dördə qədər məsləhətçi təyin edir. Birlikdə onlar büdcənin hər istifadəsinin nə qədər alacağını müəyyən edir; sonra vətəndaşlar səs verir.
+1392|Şura seçkisi
+1393|Dörd yer. Hər vətəndaşın şura seçkisində bir səsi var; ən çox səs alan dörd nəfər seçilir.
+1394|Şuraya namizəd ol
+1395|Şurada kimin adından danışacaqsan?
+1396|Hər seçkidə bir vəzifəyə namizəd ola bilərsən. Şuraya namizəd olmaq səni qubernator siyahısından çıxarır.
+1397|Şura üzvü
+1398|Vətəndaşlar dörd şura üzvünü hər kəsə bir səslə seçir ki, şura yalnız əksəriyyətin adından danışmasın. Qubernatorla birlikdə onlar büdcənin hər istifadəsinin nə qədər alacağını müəyyən edir; sonra vətəndaşlar səs verir.
+1399|Vətəndaşlar hər ay qubernatoru və dörd şura üzvünü seçir. Birlikdə onlar 3-cü addımda məbləğləri müəyyən edir; onlardan heç biri raunddan pul ala və ya onun barədə səs verə bilməz.
+1400|İstefa ver
+1401|Hələ şura seçilməyib. Növbəti seçki yerləri dolduracaq.
+1402|Şuraya namizədsən.
+1403|Şuradan istefa verdin.
+1404|Şura üzvlərini vətəndaşlar seçir. Yalnız üzvün özü istefa verə bilər.
+1405|Başqa ölkə
+1406|Başqa ölkənin meydanında paylaşırsan. Bunu gündə üç dəfə edə bilərsən.
+1407|Nəzakətli ol və mövzudan kənara çıxma. Kobud sözlər, təkrar paylaşımlar və link selləri avtomatik dayandırılır.
+1408|redaktə edilib
+1409|Seçimlər
+1410|Reaksiyalar
+1411|Paylaş
+1412|Link kopyalandı.
+1413|Sən buradasan
+1414|Əvvəlki foto
+1415|Növbəti foto
+1416|Tam ekran
+1417|ay
+1418|Pilot: qiymətlər test USDC ilədir. Burada real pul əldən-ələ keçmir; şəxsən görüşsəniz, yerli pulla ödəməyə də razılaşa bilərsiniz.
+1419|şirkət:
+1420|ətraflı
+1421|Qruplarından birində paylaş
+1422|Qrup
+1423|Bir neçə söz (istəyə bağlı)
+1424|Qrupda paylaş
+1425|Bu satıcıdan daha çox
+1426|Linki kopyala
+1427|İşin görüldüyü və ya əşyaya baxıla biləcəyi yer. Alıcılar şəhərə görə axtarır.
+1428|Lazım olduğu qədər yaz. Boş sətir yeni abzas başladır; - ilə başlayan sətir siyahı bəndinə çevrilir.
+1429|Fotolar (12-yə qədər)
+1430|Bəzi sözlər qəbul edilmədi. Daha sakit variant xanadadır: onu yoxla və yenidən paylaş.
+1431|Bir paylaşımda həddən çox link var. Ən çoxu üçünü saxla.
+1432|Zəhmət olmasa hər şeyi böyük hərflərlə yazma.
+1433|Zəhmət olmasa eyni simvolu və ya sözü dəfələrlə təkrarlama.
+1434|Bu mətni artıq paylaşmısan. Onu dəyiş və ya yeni bir şey paylaş.
+1435|Başqa ölkənin meydanında gündə üç dəfə paylaşa bilərsən.
+1436|Bu paylaşımı yalnız müəllif dəyişə bilər.
+1437|Bu şərhi artıq burada yazmısan.
+1438|Qısa müddətdə həddən çox şərh. Bir az gözlə və yenidən cəhd et.
+1439|Bu şərhi yalnız müəllif dəyişə bilər.
+1440|Bu mətni artıq bu qrupda paylaşmısan.
+1441|Bu təklif son yeddi gündə bu qrupda artıq paylaşılıb.
+1442|Düzgün məbləğ daxil et
+1443|Məbləğ 0,01 ilə 1.000.000 arasında olmalıdır
+1444|Düzgün e-poçt ünvanı daxil et
+1445|Görünən ad daxil et
+1446|Bu sifariş mübahisəli deyil.
+1447|Test USDC paylanması hələlik bağlıdır.
+1448|Bu hesab üçün test USDC artıq alınıb
+1449|Administrator hesabını saytdan silmək olmaz.
+1450|Elan tapılmadı
+1451|Öz elanını ala bilməzsən
+1452|Bu sifarişi çatdırılmış kimi qeyd etmək olmaz
+1453|Bu sifarişi təsdiqləmək olmaz
+1454|Bu sifarişin pulunu qaytarmaq olmaz
+1455|Yalnız hələ çatdırılmamış sifarişi ləğv etmək olar.
+1456|Nəyin səhv getdiyini bir-iki cümlə ilə de.
+1457|Bu sifariş üzrə mübahisə açmaq olmaz.
+1458|Bazar seç
+1459|Başlıq daxil et
+1460|Bunun təklif olunduğu şəhəri, qəsəbəni və ya kəndi daxil et.
+1461|Başlıqda və ya təsvirdə bəzi sözlər qəbul edilmədi. Zəhmət olmasa onları yenidən yaz.
+1462|Bu təklif artıq mövcud deyil.
+1463|Namizəd göstərdiyin şəxsin vətəndaş nömrəsini daxil et.
+1464|Naməlum əməliyyat.
+1465|Əvvəlcə CV faylını seç.
+1466|Bu CV-də istifadəyə yararlı heç nə tapılmadı. Sahələri əllə doldur və ya real mətnli PDF sına.
+1467|Yanlış şifrə. Heç nə dəyişdirilmədi.
+1468|Bu dəyişikliyin səbəbini yaz. Heç nə dəyişdirilmədi.
+1469|Bu, Google təsdiq koduna oxşamır.
+1470|Evlər və mənzillər
+1471|Avtomobillər və nəqliyyat vasitələri
+1472|Mülkiyyətçilərdən və agentliklərdən satılıq və ya kirayə mənzillər, evlər, torpaq və ofislər.
+1473|Sahiblərdən və dilerlərdən avtomobillər, motosikletlər, mikroavtobuslar və ehtiyat hissələri.
+1474|Proqramlar və tətbiqlər
+1475|Proqram təminatı lisenziyaları
+1476|Mənzillər
+1477|Evlər
+1478|Torpaq
+1479|Ofislər və mağazalar
+1480|Otaqlar
+1481|Bağ evləri
+1482|Avtomobillər
+1483|Motosikletlər
+1484|Mikroavtobuslar və yük maşınları
+1485|Kənd təsərrüfatı texnikası
+1486|Ehtiyat hissələri və aksesuarlar
+1487|Qayıqlar
+1488|Satılıq və ya kirayə
+1489|Sahə (m²)
+1490|Mərtəbə
+1491|Tikinti ili
+1492|İstilik
+1493|Marka
+1494|Model
+1495|Yürüş (km)
+1496|Yanacaq
+1497|Sürətlər qutusu
+1498|Satılır
+1499|Kirayə, aylıq
+1500|Benzin
+1501|Dizel
+1502|Hibrid
+1503|Elektrik
+1504|Qaz (LPG)
+1505|Mexaniki
+1506|Avtomatik
+1507|Bəyənirəm
+1508|Sevirəm
+1509|Gülməli
+1510|Təəccüblü
+1511|Kədərli
+1512|Afərin
+1513|Mübahisələrin həlli mərkəzi
+1514|İş hansı mərhələdədir
+1515|Heyət
+1516|Növbəti addım
+1517|Satıcı bu vaxta qədər cavab verməsə, pul avtomatik olaraq alıcıya qayıdır.
+1518|Bu vaxta qədər heç kim şikayət etməsə, qərar qüvvəyə minir.
+1519|Qiymətləndiricilər bu vaxta qədər bitirməsə, Econarca heyəti qərar verir.
+1520|İş aç
+1521|Əvvəlcə satıcıya yaz: problemlərin çoxu orada həll olunur. Söhbət kömək etmədisə, iş aç. Pul iş həll olunana qədər təminat hesabında qalır.
+1522|Problem nə növdür?
+1523|Nə barədə razılaşmışdınız
+1524|Təklif, qiymət, tarix, qiymətə nələrin daxil olduğu.
+1525|Sonradan nə istənildi və ya dəyişdirildi
+1526|Nə səhv getdi
+1527|Sübutlar: əşyanın və ya işin fotoları, mesajların ekran görüntüləri (8-ə qədər)
+1528|İşi aç
+1529|Təklif, olduğu kimi
+1530|Problem
+1531|İşin materialları
+1532|Econarca heyəti
+1533|Sübutlar
+1534|İşin materiallarında hələ heç nə yoxdur.
+1535|Cavabın
+1536|Qaytarılacaq məbləğ (yalnız qismən qaytarma üçün)
+1537|İzah et
+1538|Sübutlar (8 fotoya qədər)
+1539|Cavabı göndər
+1540|Satıcının təklifi
+1541|Pulun bir hissəsini qaytar
+1542|Problemi müəyyən tarixədək düzəlt
+1543|Qərar istə
+1544|Satıcının cavabından sonra və ya üç gün keçdikdən sonra mümkündür.
+1545|Qərardan şikayət et
+1546|Yalnız yeni faktlarla. Econarca heyəti bütün işə yenidən baxır.
+1547|Şikayət et
+1548|Sübut əlavə et
+1549|İşin materiallarına əlavə et
+1550|Sübutlara və razılaşdırılana əsasən qərar ver. Alıcı və satıcının adları səndən gizlədilib.
+1551|İşlərə necə qərar verilir və səni qoruyan qanunlar
+1552|Bağlanmış işlər
+1553|Tərəflər arasında həll olunub
+1554|İxtisaslı qiymətləndiricilər
+1555|Problem necə həll olunur
+1556|Əvvəlcə söhbət
+1557|Sifarişdən digər tərəfə yaz. Problemlərin çoxu orada həll olunur.
+1558|Sübutlarla iş aç
+1559|Nə barədə razılaşdığınızı, sonradan nə istənildiyini və nəyin səhv getdiyini de; foto əlavə et. Pul təminat hesabında qalır.
+1560|Satıcının üç günü var
+1561|Pulun qaytarılması, qismən qaytarma, müəyyən tarixədək düzəliş və ya sübutlarla öz mövqeyi. Cavabın olmaması avtomatik qaytarma deməkdir.
+1562|İxtisaslı qiymətləndiricilər qərar verir
+1563|Hələ də razılaşmırsınızsa, uzun və təmiz tarixçəsi olan üç qiymətləndirici qərar verir: qaytarma, satıcıya ödəniş və ya bölgü. Püşklə yox.
+1564|Heyətə şikayət
+1565|İki gün ərzində, yeni faktlarla. Yüksək dəyərli sifarişlər həmişə Econarca heyətinə gedir.
+1566|İşlərin
+1567|Qiymətləndirici ol
+1568|Qiymətləndiricilər uzun və təmiz tarixçəsi olan vətəndaşlardır. Hər iş üçün onlar eyni bazardakı təcrübəyə və son vaxtlar nə qədər az işləri olduğuna görə seçilir; heç vaxt püşklə və heç vaxt tərəflərdən biri ilə ticarət ediblərsə.
+1569|Ən azı 90 gün vətəndaş
+1570|Ən azı 10 tamamlanmış sifariş
+1571|Son ildə uduzulmuş iş yoxdur
+1572|Qiymətləndiricilər siyahısındasan.
+1573|Siyahıdan çıx
+1574|Qiymətləndirici bələdçisi
+1575|Yalnız razılaşdırılana və işin materiallarındakı sübutlara əsasən qərar ver.
+1576|Çatdırılma sübutunun olmaması satıcının əleyhinədir; qüsur sübutunun olmaması alıcının əleyhinədir.
+1577|Hər iki tərəf qismən haqlı olduqda bölgünü seç.
+1578|Heç vaxt tərəflərlə əlaqə saxlama. İstənilən maraqlar toqquşmasını bildir və səs vermə.
+1579|Bələdçini oxudum və ona əməl edəcəyəm.
+1580|Qiymətləndiricilərə qoşul
+1581|Hələ işləri qiymətləndirə bilməzsən: nəyin çatışmadığına bax.
+1582|Econarca alıcıları və satıcıları birləşdirir. Hər sifarişin müqaviləsi alıcı ilə satıcı arasındadır; Econarca onun tərəfi deyil və mallara və ya işə görə məsuliyyət daşımır. Econarca pulu təminat hesabında saxlayır və onu kimin alacağına qərar vermək üçün ədalətli, sənədləşdirilmiş proses aparır.
+1583|Addımlar və onların müddətləri
+1584|Alıcı sübutlarla iş açır. Sifarişin ödənildiyi andakı təklif işin materiallarında saxlanılır.
+1585|Satıcının cavab vermək üçün 3 günü var. Cavab olmadıqda alıcıya pul avtomatik qaytarılır.
+1586|Razılığa gəlinməsə, üç ixtisaslı qiymətləndirici 3 gün ərzində qərar verir: qaytarma, satıcıya ödəniş və ya bölgü.
+1587|Tərəflərdən heç biri yeni faktlarla şikayət etməsə, qərar 2 gündən sonra qüvvəyə minir; şikayət olarsa Econarca heyəti qərar verir.
+1588|500 USDC-dən başlayan sifarişlərə və kifayət qədər ixtisaslı qiymətləndiricisi olmayan işlərə Econarca heyəti qərar verir.
+1589|Kim qiymətləndirə bilər
+1590|Ən azı 90 gün vətəndaş olan, ən azı 10 tamamlanmış sifarişi olan və son ildə uduzulmuş işi olmayan, qiymətləndirici bələdçisini oxumuş şəxs. Tərəflərdən biri ilə ticarət etmiş və ya eyni şəbəkədən qeydiyyatdan keçmiş kəs heç vaxt. Qiymətləndiricilər işi tərəflərin adları olmadan görür.
+1591|Tətbiq olunan qanunlar
+1592|AB İstehlakçı Hüquqları Direktivi 2011/83/AB: tacirdən məsafədən alanda adətən müqavilədən imtina etmək üçün 14 günün olur.
+1593|AB Malların Satışı Direktivi (AB) 2019/771: tacirdən alınan mallar müqaviləyə uyğun olmalıdır, ən azı iki illik qanuni zəmanətlə.
+1594|AB Rəqəmsal Xidmətlər Aktı (AB) 2022/2065: ticarət platformaları tacirləri müəyyən etməli (maddə 30), şikayət sistemi (maddə 20) və platforma qərarları üzrə sertifikatlı məhkəmədənkənar mübahisə həllinə çıxış (maddə 21) təmin etməlidir.
+1595|İki fərdi şəxs arasındakı satışlar adətən istehlakçı hüququ ilə tənzimlənmir; onların razılaşması və sübutlar həlledicidir.
+1596|Milli istehlakçı hüququ da tətbiq olunur: Rumıniyada istehlakçı hüquqlarının müdafiəsi orqanı ANPC və Mülki Məcəllə; hər ölkədə onun istehlakçı müdafiə orqanı və məhkəmələri.
+1597|AB-nin onlayn mübahisə həlli platforması 20 iyul 2025-ci ildə bağlanıb. Tacirlə istehlakçı mübahisəsində hələ də ölkənin təsdiq edilmiş məhkəmədənkənar mübahisə həlli orqanına və ya satıcı başqa AB ölkəsindədirsə, Avropa İstehlakçı Mərkəzinə müraciət edə bilərsən.
+1598|Econarca-nın qərarı səni məhkəməyə və ya istehlakçı orqanına müraciət etmək hüququndan məhrum etmir.
+1599|Pilot dövründə bütün pul test USDC-dir. Real pul işə salınmazdan əvvəl hüquqşünas bu qaydalara baxacaq.
+1600|İşin materiallarını aç
+1601|Satıcıya yaz
+1602|Nəsə düz deyil: iş aç
+1603|Econarca nədir?
+1604|Econarca bazar və vətəndaşlar millətidir: {country} ölkəsində insanlar xidmətlər, ünvanda iş, mallar, daşınmaz əmlak və avtomobillər təklif edir, öz xəzinələrini, bələdiyyələrini və mübahisələrin həlli mərkəzini idarə edir.
+1605|{country} ölkəsində iş və ya müştəri necə tapmaq olar?
+1606|Vətəndaş ol, peşəni və şəhərini seç və nə təklif etdiyini dərc et. Alıcılar bazara, peşəyə və şəhərə görə axtarır; biznes səhifən və CV-n onlara səni seçməyə kömək edir.
+1607|Pulum necə qorunur?
+1608|Alıcı təminat hesabına ödəyir. Pul satıcıya alıcı təsdiqlədikdə, ötürmə müddətindən sonra və ya mübahisələrin həlli mərkəzinin qərarından sonra çatır.
+1609|Bu nə qədərə başa gəlir?
+1610|Dərc etmək pulsuzdur. Kiçik komissiya yalnız tamamlanmış satışlardan alınır, ölkənin seçilmiş qubernatorunun təyin etdiyi vergi isə onun xəzinəsinə gedir. Bütün dərəcələr şəffaflıq səhifəsində ictimaidir.
+1611|Bu real puldurmu?
+1612|Hələ yox: pilot test USDC istifadə edir. Real USDC, Econarca-da bunun mənalı olması üçün kifayət qədər vətəndaş olduqda işə salınacaq. Şəxsən görüşsəniz, platformadan kənarda yerli pulla ödəməyə də razılaşa bilərsiniz.
+1613|Econarca-da {country} ölkəsini kim idarə edir?
+1614|Onun vətəndaşları: hər ay qubernator və dörd şura üzvü seçir və xəzinənin necə xərclənəcəyinə səs verirlər.
+1615|{country} ölkəsində Econarca haqqında suallar
+1616|Real USDC: hələ yox
+1617|Bu gün Econarca-dakı hər balans test USDC-dədir: dəyəri yoxdur və çıxarıla bilməz. Bununla belə, onunla dərc edə, ala, sata və bütün xidmətlərdən istifadə edə bilərsən. Alıcı və ya satıcı ilə şəxsən görüşsən, platformadan kənarda yerli pulla ödəməyə razılaşa bilərsiniz; Econarca bu pulu idarə etmir.
+1618|Real USDC, Econarca-da bunun mənalı olması üçün kifayət qədər vətəndaş olduqda işə salınacaq. O zaman pul kisələrinə ödəniş ala biləcəksən. Artıq indi USDC ünvanlarını, hətta bir neçəsini, burada saxlaya və istənilən vaxt silə bilərsən. Econarca heç vaxt şəxsi açarlarını və ya bərpa ifadələrini istəməyəcək.
+1619|USDC ünvanı əlavə et
+1620|Şəbəkə
+1621|Ünvan
+1622|Ad (istəyə bağlı)
+1623|Məsələn: telefon pul kisəsi
+1624|Ünvanı saxla
+1625|Hüquqi məlumatlar
+1626|Şirkətlər və qeydiyyatdan keçmiş fərdi sahibkarlar rəsmi məlumatlarını göstərə bilər. Onlar dərhal ictimai reyestrdə yoxlanılır: Rumıniyada ANAF, AB ƏDV nömrələri üçün VIES.
+1627|Təsdiqləyən
+1628|tarix
+1629|Hüquqi ad
+1630|Qeydiyyat nömrəsi (CUI, VÖEN)
+1631|ƏDV nömrəsi
+1632|Saxla və yoxla
+1633|Yoxlanılmış şirkət
+1634|Qeyd. №
+1635|ƏDV
+1636|yoxlanılmayıb
+1637|İşi açdı
+1638|Sübut əlavə etdi
+1639|Pulu qaytardı
+1640|Qismən qaytarma təklif etdi
+1641|Düzəliş təklif etdi
+1642|Cavab verdi və razılaşmadı
+1643|Təklifi qəbul etdi
+1644|Təklifi rədd etdi
+1645|Qərar istədi
+1646|Qiymətləndiricilər seçildi
+1647|Econarca heyətinə göndərildi
+1648|Qiymətləndiricilər qərar verdi
+1649|Şikayət etdi
+1650|Heyət qərar verdi
+1651|Avtomatik qərar
+1652|İş bağlandı
+1653|İş açıldı
+1654|Alıcı və satıcı danışır
+1655|Qiymətləndiricilər qərar verir
+1656|Şikayət müddəti
+1657|Bağlıdır
+1658|Bütün pulu qaytar
+1659|Razı deyiləm: mövqeyim budur
+1660|Econarca heyəti qərar verir
+1661|Bu iş artıq bağlanıb.
+1662|İşin materiallarına yalnız alıcı və satıcı əlavə edə bilər.
+1663|Bu işə yalnız satıcı cavab verə bilər.
+1664|İş artıq qiymətləndiricilərdədir.
+1665|Qiymətin bir hissəsini təklif et: heç nədən çox və tam qiymətdən az.
+1666|Nəyi və hansı tarixədək düzəldəcəyini de.
+1667|Mövqeyini bir-iki cümlə ilə izah et.
+1668|Satıcının təklifinə yalnız alıcı cavab verə bilər.
+1669|Heç bir təklif cavab gözləmir.
+1670|Əvvəlcə qiymətləndirici bələdçisini oxu və xananı işarələ.
+1671|Qərarı yalnız alıcı və satıcı istəyə bilər.
+1672|Qərar istəməzdən əvvəl satıcının cavab vermək üçün üç günü var.
+1673|Qərarlardan birini seç.
+1674|Bir-iki cümlə ilə əsaslandır.
+1675|Bu iş qiymətləndiriciləri gözləmir.
+1676|Bu işin qiymətləndiricisi deyilsən və ya artıq səs vermisən.
+1677|Yalnız alıcı və satıcı şikayət edə bilər.
+1678|Şikayət ediləcək qərar yoxdur.
+1679|Şikayət üçün yeni faktlar lazımdır: onları bir neçə cümlə ilə izah et.
+1680|ANAF reyestrində bu CUI ilə şirkət yoxdur.
+1681|ANAF reyestrində qeyri-aktiv vergi ödəyicisi.
+1682|Bu ölkənin ƏDV reyestri hazırda cavab vermir. Sonra yenidən cəhd et.
+1683|Reyestrə qoşulmaq mümkün olmadı. Sonra yenidən cəhd et.
+1684|Bu ölkə üçün hələ pulsuz ictimai reyestr qoşulmayıb. Nömrələr daxil etdiyin kimi göstərilir.
+1685|Əvvəlcə biznes səhifəni yarat.
+1686|Qeydiyyat nömrəsi və ya ƏDV nömrəsi daxil et.
+1687|Ünvanın şəbəkəsini seç.
+1688|Bu, həmin şəbəkənin ünvanına oxşamır. Onu pul kisəsi tətbiqindən yenidən kopyala.
+1689|On ünvana qədər. Əvvəlcə birini sil.
+1690|Bu ünvan artıq siyahındadır.
+1691|Bu ünvan siyahında deyil.
+1692|Şəhər meydanında paylaşıldı.
+1693|Qrupda paylaşıldı.
+1694|Çatdırılmayıb
+1695|Təsvirə uyğun deyil
+1696|İş bitirilməyib
+1697|Pis keyfiyyət
+1698|Başqa bir şey
+1699|Pulu yarı bölmək
+1700|İş açılarkən satıcının təklif etdiyi, olduğu kimi (elan sonradan dəyişə bilər).
+1701|Yeddi bazar: onlayn iş, ünvanında iş, mağazalar, işlənmiş əşyalar, yerli ərzaq, daşınmaz əmlak və avtomobillər.
+1702|Qiymətləndirici
+1703|Alıcı ilə satıcı arasındakı mübahisələr əvvəlcə söhbətlə, sonra uzun və təmiz tarixçəsi olan üç ixtisaslı qiymətləndirici tərəfindən həll olunur. Heç vaxt püşklə.
+1704|Nəsə düz deyilsə, iş aç. Satıcı pulu qaytara bilər və ya üç ixtisaslı qiymətləndirici qərar verir.
+1705|Hər iş üçün uzun və təmiz tarixçəsi olan üç ixtisaslı qiymətləndirici. Nə püşklə, nə operator, nə də qubernator.
+1706|Mübahisəli ödəniş iş həll olunana qədər təminat hesabında qalır. Qiymətləndiricilərə hələ ödəniş edilmir.
+1707|İxtisaslı qiymətləndiricilər alıcı ilə satıcı arasındakı mübahisələri sübutlara əsasən həll edir.
+1708|Şifrəni unutmusunuz?
+1709|E-poçtunuzu yoxlayın.
+1710|Bu ünvanla hesab varsa, yeni şifrə seçmək üçün keçid göndərdik. Keçid bir saat işləyir.
+1711|Bir neçə dəqiqəyə gəlməsə, spam qovluğuna baxın.
+1712|Hesabınızın e-poçtunu yazın. Yeni şifrə seçmək üçün sizə keçid göndərəcəyik.
+1713|Keçidi göndər
+1714|Yeni şifrə seçin
+1715|Bu keçidin vaxtı bitib və ya artıq istifadə olunub. Yenisini istəyin.
+1716|Yeni keçid göndər
+1717|Bu hesaba daxil olmuş digər cihazlardan çıxış edilir.
+1718|Yeni şifrəni yadda saxla
+1719|Authenticator kodu
+1720|Authenticator tətbiqindəki 6 rəqəmli kod
+1721|Beş yanlış kod bu addımı 15 dəqiqəlik bloklayır. Telefonunuzu itirmisiniz? support@econarca.com ünvanına yazın.
+1722|Əlaqə və xəta bildirişi
+1723|Təşəkkür edirik. Mesajınız alındı.
+1724|Nömrə
+1725|Hər bildirişi oxuyuruq. Əlavə məlumat lazım olsa, e-poçtunuza cavab yazırıq; spam qovluğuna da baxın.
+1726|İşləməyən və ya səhv görünən bir şey tapmısınız? Nə etdiyinizi və nə baş verdiyini bizə yazın. Ekran görüntüləri çox kömək edir.
+1727|Nə barədədir?
+1728|Nəsə işləmir (xəta)
+1729|Sual
+1730|İdeya
+1731|E-poçtunuz
+1732|Problemin olduğu səhifə (ixtiyari)
+1733|Nə baş verdi?
+1734|Ekran görüntüləri və ya fotolar (4-ə qədər)
+1735|Yalnız komandamız görə bilər. Göndərməzdən əvvəl şifrələri və şəxsi məlumatları gizlədin.
+1736|təsdiqləndi
+1737|E-poçtunuzu təsdiqləyin: keçidi bu ünvana göndərdik:
+1738|Gəlməyibsə, spam qovluğuna baxın.
+1739|Yenidən göndər
+1740|Authenticator kodu (ixtiyari)
+1741|Aktivdir
+1742|Daxil olarkən şifrədən sonra authenticator tətbiqindəki 6 rəqəmli kod istənilir.
+1743|Authenticator-u söndür
+1744|Hazırkı 6 rəqəmli kod
+1745|Söndür
+1746|İkinci addım, kimsə şifrənizi öyrənsə belə hesabınızı qoruyur. Bu açarı authenticator tətbiqinə əlavə edin (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), sonra kodla təsdiqləyin.
+1747|Açar
+1748|Bu telefondakı authenticator tətbiqində aç
+1749|Tətbiqin göstərdiyi 6 rəqəmli kod
+1750|Açarın surətini təhlükəsiz yerdə saxlayın. Telefonu itirsəniz, support@econarca.com ünvanına yazın; sizin olduğunuzu yoxladıqdan sonra sıfırlayacağıq.
+1751|Aktivləşdir
+1752|Xəta bildir
+1753|Bu saat artıq üç e-poçt göndərmişik. Bir az gözləyin və spam qovluğuna baxın.
+1754|Əvvəlcə e-poçtunuzu təsdiqləyin. Sizə keçid göndərdik; gəlməyibsə, spam qovluğuna baxın və ya profilinizdən yenidən göndərin.
+1755|Çox cəhd edilib. Bir saat gözləyib yenidən cəhd edin.
+1756|Authenticator artıq aktivdir.
+1757|Authenticator artıq söndürülüb.
+1758|Nə baş verdiyini bir neçə sözlə yazın.
+1759|Bu gün çoxlu bildiriş göndərmisiniz. Təşəkkür edirik; yenilər gəlməmiş bunları oxuyacağıq.
+1760|Yenidən daxil olun: kod addımının vaxtı 10 dəqiqədən sonra bitdi.
+1761|E-poçtunuz təsdiqləndi. Təşəkkür edirik.
+1762|E-poçtu yenidən göndərdik. Bir neçə dəqiqəyə gəlməsə, spam qovluğuna baxın.
+1763|Yeni şifrəniz yadda saxlanıldı. Onunla daxil olun.
+1764|Authenticator aktivdir. Bundan sonra daxil olarkən kod istəniləcək.
+1765|Authenticator söndürülüb.
+1766|Econarca-ya yazın və ya ekran görüntüləri ilə xəta bildirin.
+1767|Ünvanınızı təsdiqləmək üçün sizə e-poçt göndərdik. Bir neçə dəqiqəyə gəlməsə, spam qovluğuna baxın.
+1768|Econarca üçün e-poçtunuzu təsdiqləyin
+1769|Econarca şifrənizi sıfırlayın
+1770|Bizə yazın və ya düzəldə bilməyimiz üçün ekran görüntüləri ilə xəta bildirin.
+1771|Salam, {name},
+1772|Bu keçidi açaraq Econarca üçün e-poçt ünvanınızı təsdiqləyin:
+1773|Keçid 48 saat işləyir. Hesab yaratmamısınızsa, bu e-poçta məhəl qoymayın.
+1774|Kimsə Econarca hesabınızın şifrəsini sıfırlamaq istədi. Yeni şifrə seçmək üçün bu keçidi açın:
+1775|Keçid bir saat işləyir və yalnız bir dəfə istifadə olunur. Bu siz deyildinizsə, bu e-poçta məhəl qoymayın; şifrəniz dəyişməz qalır.
+1776|{country} Econarca-da: vətəndaşların təklif etdiyi xidmətlər, yerində iş, mağazalar, işlənmiş əşyalar və yerli ərzaq.
+1777|{country} Econarca-da: işləyərək qurduğun şəhər.
+1778|Econarca, {country}: vətəndaşlar və bizneslər nələr yerləşdirir.
+1779|{country} Econarca-da: təklif olunan xidmətlər, iş və mallar.
+1780|{city}, {country}: Econarca-da vətəndaşlar, bizneslər və elanlar.
+1781|{country} dövlət maliyyəsi Econarca-da: pul haradan gəlir, vətəndaşlar necə xərcləməyə qərar verir və hara getdi.
+1782|Econarca alıcı ilə satıcı arasındakı mübahisələri necə həll edir və hər iki tərəfi qoruyan qanunlar.
+1784|onlayn bazar, xidmətlər, frilans iş, yerli iş elanları, alqı-satqı, ikinci əl, yerli ərzaq, mağazalar, iqtisadiyyat oyunu, vətəndaşlar, seçkilər
+1785|Xidmətlər, iş və mallar: {country}
+1786|Biznes səhifən hazırdır. Təklif etdiyin şeyləri əlavə et: hər elan burada görünür və Google-da tapıla bilər.
+1787|Biznes səhifən artıq şirkətdir. Birlikdə işlədiyin insanları dəvət et.
+1788|Şirkət bağlandı. Biznes səhifən qalır.
+1789|Yalnız biznes səhifəmdə yox, bazarda da göstər
+1790|Hər halda biznes səhifəndə görünür və Google-da tapıla bilər.
+1791|Biznes səhifəndə dərc olunub
+1792|Komanda
+1793|Hələ təklif olunan bir şey yoxdur. İlk məhsulunu və ya xidmətini əlavə et: burada görünür və Google-da tapıla bilər.
+1794|Bu ad altında başqaları ilə işləyirsən? Bu səhifəni şirkətə çevir və onları dəvət et. Hər kəs öz elanlarına görə yenə də ödəniş alır.
+1795|Şirkətə çevir
+1796|Şirkət komandası olan biznes səhifəsidir. Satmaq üçün ona ehtiyacın yoxdur: biznes səhifən kifayətdir. Bir ad altında başqaları ilə işləyəndə onu şirkətə çevir.
+1797|Onun biznes səhifəsi onunla birlikdə yaradılır.
+1798|Satdığın və ya təklif etdiyin şeylər üçün səhifən, Google-da tapılır. Şirkətə çevirmək üçün komanda əlavə et.
+1799|yalnız biznes səhifəndə
+1800|Blokla
+1801|Blokdan çıxar
+1802|Bloklanmış vətəndaşlar
+1803|Mesaj silindi
+1804|Bu vətəndaşı blokladınız. O sizə yaza bilməz.
+1805|Heç kim bloklanmayıb.
+1806|Bloklandı. O artıq sizə yaza bilməz.
+1807|Blokdan çıxarıldı.
+1808|Mesajı yalnız göndərən dəyişə bilər.
+1809|Bu mesaj silindi.
+1810|{name} qubernator seçildi.
+1811|Seçki səssiz bağlandı. Vəzifə olduğu kimi qalır.
+1812|Heç bir şura namizədi səs almadı. Şura olduğu kimi qalır.
+1813|Şuraya seçilənlər: {names}.
+1814|{name} qubernatorluğa namizəddir.
+1815|{name} şuraya namizəddir.
+1816|{name} təklifi qəbul etdi və qubernatorluğa namizəddir.
+1817|Başqa ölkələrdən alınan mallar üçün idxal rüsumu {duty}% müəyyən edildi. Yalnız yeni sifarişlər.
+1818|Vergilər xidmətlərə {services}%, mallara {goods}% müəyyən edildi. Yalnız yeni sifarişlər.
+1819|Operator vergiləri xidmətlərə {services}%, mallara {goods}% müəyyən etdi. Yalnız yeni sifarişlər.
+1820|{name} {city} şəhərinin meri seçildi.
+1821|{name} {city} şəhərinin merliyinə namizəddir.
+1822|{case} saylı iş bağlandı: pul alıcıya qaytarıldı.
+1823|{case} saylı iş bağlandı: satıcıya ödəniş edildi.
+1824|{case} saylı iş bağlandı: pul alıcı ilə satıcı arasında bölündü.
+1825|{name} qubernator seçildi (nümayiş hökuməti).
+1826|{name} şuranı tərk etdi.
+1827|{round} saylı büdcə turunda yeni təklif: "{title}", {name} üçün {amount} USDC.
+1828|{round} saylı büdcə turu: {amount} USDC-nin bölgüsü dəstəyə görə avtomatik müəyyən edildi. Vətəndaşlar {days} gün səs verir.
+1829|{round} saylı büdcə turu: {amount} USDC-nin bölgüsünü qubernator və şura müəyyən etdi. Vətəndaşlar {days} gün səs verir.
+1830|{round} saylı büdcə turu qərarsız bağlandı: heç bir təklif dəstək almadı. Yeni tur açıldı.
+1831|{round} saylı büdcə turu: {count} təklif irəliləyir. Qubernator və şura məbləğləri {amount} USDC daxilində müəyyən edir.
+1832|{round} saylı büdcə turu qüvvədən düşdü: {min} vətəndaşdan az səs verdi. Pul xəzinədə qalır.
+1833|{round} saylı büdcə turu rədd edildi: {pct}% hə. Pul xəzinədə qalır.
+1834|{round} saylı büdcə turu {pct}% hə ilə qəbul edildi: xəzinədən {amount} USDC ödənildi.
+1835|Bütün iqtisadiyyat
+1836|Zamanla qiymətlər
+1837|Qiymət indeksi: hər bazarın orta qiyməti ilk ticarət həftəsinə nisbətən (= 100), son 12 həftə.
+1838|Zamanla qiymətləri göstərmək üçün hələ kifayət qədər ticarət yoxdur.
+1839|Bu səhifə mövcud deyil
+1840|Ünvan səhv yazıla bilər, ya da sahibi səhifəni silib.
+1841|Bizim tərəfdə nəsə səhv getdi
+1842|Heç nə itmədi və pul hərəkət etmədi. Geri qayıdın və bir daha cəhd edin; foto göndərirdinizsə, daha kiçiyini sınayın.
+1843|Fayl çox böyükdür
+1844|Fotolar 20 MB-a qədər ola bilər. Daha kiçiyini seçib yenidən cəhd edin.
+1845|Formanın vaxtı bitib
+1846|Geri qayıdın, səhifəni yeniləyin və yenidən göndərin. Heç nə dəyişmədi.
+1847|Bunu etmək olmaz
+1848|Geri qayıdıb yenidən cəhd edin.
+1849|Geri
+1850|Təkrarlanarsa, {email} ünvanına yazın və nə etdiyinizi deyin. Kod {code}.
+1851|Rəyçi əvəz edildi
+1852|Mənfəət ölkə-ölkə hesablanır: ölkənizdə qazanılan yalnız onun vətəndaşları arasında bölünür və sizin üçün yalnız öz ölkənizdə dəvət etdiyiniz vətəndaşlar sayılır.
+1853|sizi şura üçün təklif etdi.
+1854|Vətəndaş nömrəsi və ya tam ad
+1855|Bu ölkənin heç bir vətəndaşının belə adı və ya nömrəsi yoxdur.
+1985|Həddindən çox sorğu
+1986|Bir dəqiqə gözləyin və yenidən cəhd edin.
+1856|Ağ kitab
+1857|Suallar və cavablar
+1858|Econarca-dan necə istifadə etməli
+1859|Bazarlar üzrə platforma komissiyası
+1860|Son yenilənmə
+1861|İnsanların Econarca haqqında verdiyi suallar: təhlükəsizlik, ödənişlər, aylıq bonus, seçkilər, mübahisələr, şifrələmə və real USDC.
+1862|Addım-addım: vətəndaş olun, satın, təhlükəsiz alın, biznes səhifəsi açın, problemi həll edin, səs verin, xəzinədən istifadə edin, insanları dəvət edin və hesabınızı qoruyun.
+1863|Econarca nədir, hansı problemləri həll edir, iqtisadiyyatı, mənfəət bölgüsü və idarəetməsi necə işləyir, təhlükəsizliyi və real USDC planı.
+1864|Econarca nədir
+1865|Econarca dünyanın hər ölkəsində bir bazar və vətəndaşlar millətidir.
+1866|İnsanlar xidmətlər, ünvanda iş, mağaza malları, işlənmiş əşyalar, yerli qida, evlər və nəqliyyat vasitələri təklif edir, alıcılar isə neytral əmanət hesabı vasitəsilə ödəyir.
+1867|Econarca-da hər ölkəni öz vətəndaşları idarə edir: hər ay qubernator və şura seçir, xəzinənin necə xərclənəcəyinə səs verir və mübahisələri ixtisaslı rəyçilər vasitəsilə həll edirlər.
+1868|Onu Qubitpage yaradıb və idarə edir. Sınaq dövründə hər balans sınaq USDC-dir: hələ heç nə real pula başa gəlmir və real pul gətirmir.
+1869|Bu gün insanların üzləşdiyi problemlər
+1870|Dürüst iş və dürüst müştəri tapmaq çətindir. Yerli ustalar, fermerlər və kiçik mağazalar yüksək haqq alan, qaydaları gizlədən və izahatsız hesabı bağlaya bilən böyük platformalardan asılıdır.
+1871|Bir-birini tanımayan alıcı və satıcıların təhlükəsiz ödəmə yolu yoxdur: bir tərəf həmişə pulu və ya malı birinci göndərmək riskini götürür.
+1872|Sərhədlərarası ödənişlər yavaş və bahalıdır, bir çox insanın xaricdə işləyən bank hesabı və ya kartı yoxdur.
+1873|Saxta rəylər, saxta hesablar və qeyri-müəyyən mübahisələr onlayn ticarəti təhlükəli göstərir.
+1874|Vətəndaşlar dövlət pulunun necə toplanıb xərcləndiyini nadir hallarda görür və bu barədə sözləri azdır.
+1875|Econarca nəyi həll edir
+1876|Hər sifariş üçün əmanət: alıcının pulu neytral hesabda gözləyir və yalnız alıcı təsdiqləyəndə, buraxılma vaxtı keçəndə və ya mübahisə qərarından sonra satıcıya çatır.
+1877|Aşağı, açıq ödənişlər: yalnız tamamlanmış satışlardan kiçik komissiya alınır və hər bazarın dərəcəsi almadan və ya satmadan əvvəl göstərilir.
+1878|Hamı üçün bir valyuta: qiymətlər və ödənişlər rəqəmsal dollar olan USDC ilə, beləliklə Rumıniyadakı inşaatçı ilə Braziliyadakı müştəri valyuta mübadiləsi olmadan ticarət edə bilər.
+1879|Ədalətli mübahisələr: əvvəlcə iki tərəf danışır; sonra uzun və təmiz keçmişi olan rəyçilər qərar verir; yüksək dəyərli işlər və şikayətlər işçilərə gedir. Heç vaxt püşklə yox.
+1880|Şəffaf dövlət pulu: hər ölkənin kiçik satış vergisi öz xəzinəsinə gedir və vətəndaşlar onun necə xərclənəcəyini hər kəsin kitabda izləyə biləcəyi açıq büdcə mərhələlərində həll edir.
+1881|Onu quranlara mənfəətdən pay: platforma mənfəətinin 49%-i hər ay real ticarət gətirən vətəndaşlarla ölkə-ölkə bölüşdürülür.
+1882|İqtisadiyyat necə işləyir
+1883|Hər ödəniş ikili yazılı kitaba iki dəfə yazılır, buna görə bütün hesabların cəmi həmişə uyğun gəlir. Hər kəs bunu Şəffaflıq səhifəsində yoxlaya bilər.
+1884|Sifariş tamamlananda satıcı qiymətdən platforma komissiyası və ölkə vergisi çıxılmış məbləği alır.
+1885|Platforma komissiyası serverlər, inkişaf və dəstək üçün ödənilir. Xərclərdən sonra qalan mənfəətdir.
+1886|Hesablar ölkə-ölkə aparılır. Hər ölkənin mənfəətinin 49%-i yalnız həmin ölkənin vətəndaşları arasında bölünür; operator 51%-ni saxlayır.
+1887|Payınız öz ölkənizə gətirdiyiniz vətəndaşların komissiyalarından (ilk 24 ayı) və öz satışlarınızın komissiyalarının 70%-dən asılıdır və 24 ayda 1,0-dən 2,0-ə qədər artan sadiqliklə vurulur.
+1888|Töhfə verənlər çox olduqda heç kim ölkə fondunun 5%-dən çoxunu almır; həddə çatan vətəndaşın ala bilmədiyi başqalarına gedir. Yalnız qeydiyyat heç nə qazandırmır.
+1889|Ölkə özünü necə idarə edir
+1890|Hər ay vətəndaşlar qubernator və dörd nəfərlik şura seçirlər. Hər kəs namizəd ola bilər və hər kəs başqa vətəndaşı təklif edə bilər, o, yalnız razılıq verdikdən sonra siyahıda görünür.
+1891|Səslər hər nəfərə bir hesablanır: eyni şəbəkədən qeydiyyatdan keçən hesablar birlikdə bir dəfə hesablanır.
+1892|Qubernator ölkə vergilərini sabit hədlər daxilində müəyyənləşdirir: xidmətlər 1-dən 5%-ə, mallar 0,5-dən 2%-ə, idxal rüsumu 0-dan 5%-ə qədər. Dəyişikliklər yalnız yeni sifarişlərə aiddir və rəsmi bülletendə dərc olunur.
+1893|Xəzinə büdcə mərhələlərində xərclənir: vətəndaşlar istifadələr təklif edir, ən çox dəstək alan beşi irəliləyir, qubernator və şura məbləğləri təyin edir, bütün vətəndaşlar bütün bölgüyə səs verir.
+1894|Xəzinə səsləri nüfuza görə 1,0-dən 3,0-ə qədər çəkilir, buna görə saxta hesablar dəyərsizdir və heç kim öz xeyrinə səs verə bilməz.
+1895|Təhlükəsizlik və texnologiya
+1896|Econarca öz xüsusi serverlərində Python (FastAPI) və Caddy veb-serverinin arxasında PostgreSQL verilənlər bazası ilə işləyir.
+1897|Bütün bağlantılar hibrid postkvant açar mübadiləsi (X25519 və ML-KEM-768) ilə TLS 1.3 istifadə edir, buna görə qeydə alınmış trafik gələcəyin kvant kompüterlərindən belə qorunur.
+1898|Serverlərə yalnız Ed25519 açarları ilə, əvvəlcə postkvant açar mübadiləsi təklif edən SSH vasitəsilə daxil olmaq olar; parolla daxil olmaq mümkün deyil.
+1899|Parollar yüksək xərclə scrypt ilə saxlanılır və heç vaxt oxunaqlı formada deyil. Təkrarlanan səhv cəhdlərdən sonra giriş bloklanır və autentifikator tətbiqi ilə ikinci addımı aktivləşdirmək olar; administratorlar ondan istifadə edir.
+1900|Hər forma saxtakarlıqdan qorunur, yüklənən şəkillər yenidən kodlanır, sərt təhlükəsizlik başlıqları saytın çərçivəyə salınmasına və ya yad skriptlərin yüklənməsinə imkan vermir.
+1901|Açıq ödəniş dərəcələri, kitabın yoxlanışı və statistika hamı üçün açıqdır.
+1902|Real USDC: plan
+1903|Real USDC, Econarca-da bunun mənalı olması üçün kifayət qədər vətəndaş olduqda işə salınacaq. O vaxta qədər hər şey sınaq pulu.
+1904|O zaman hər vətəndaşın Econarca-da şəxsi pul kisəsi olacaq. Onu dəstəklənən şəbəkələrdən birində öz pul kisənizdən və ya birjadan USDC göndərməklə doldurursunuz.
+1905|Onu Econarca-da bu gün olduğu kimi xərcləyirsiniz: qiymət əmanətə gedir və sifariş tamamlananda satıcıya çatır.
+1906|İstənilən vaxt pul kisənizdə saxlanılan USDC ünvanlarına çıxara bilərsiniz. Oradan onu saxlaya, istənilən kəsə göndərə və ya icazə verilən yerdə birjada və ya USDC qəbul edən kartla yerli pula dəyişə bilərsiniz.
+1907|Böyük əmanətlər blokçeyndə üçdən iki hesablarda saxlanılacaq, şəxsiyyət yoxlamaları hər ölkənin qanununa uyğun olacaq və Econarca heç vaxt şəxsi açarlarınızı və ya bərpa sözlərinizi istəməyəcək.
+1908|Econarca təhlükəsizdirmi?
+1909|Ödənişlər sifariş bitənə qədər əmanətdə gözləyir, hər balans ikili yazılı kitabla yoxlanılır, bağlantılar postkvant şifrələmədən istifadə edir və mübahisələri ixtisaslı rəyçilər və ya işçilər həll edir. Sınaq dövründə yalnız sınaq USDC istifadə olunur, buna görə heç bir real pul risk altında deyil.
+1910|Econarca pulsuzdurmu?
+1911|Qoşulmaq, elan vermək və baxmaq pulsuzdur. Yalnız tamamlanmış satışlardan kiçik komissiya alınır; hər bazarın dərəcəsi açıqdır.
+1912|USDC nədir?
+1913|USDC rəqəmsal dollardır: bir USDC bir ABŞ dollarına bərabər olmalıdır. Econarca ondan müxtəlif ölkələrdəki insanların bir valyutada ticarət etməsi üçün istifadə edir. Sınaq dövründə bütün USDC sınaq puludur.
+1914|Econarca-da necə pul qazanım?
+1915|Xidmətlər, iş, mallar və ya artıq lazım olmayan əşyalar satın; Econarca-da bir şirkət üçün işləyin; xəzinə qrantları qazanın; və ölkənizə real ticarət gətirəndə aylıq töhfə bonusunu alın.
+1916|Aylıq bonus necə işləyir?
+1917|Hər ay ölkənizdəki platforma mənfəətinin 49%-i vətəndaşlar arasında töhfəyə görə bölünür: öz satışlarınızın komissiyaları 70% hesablanır, ölkənizə gətirdiyiniz vətəndaşların komissiyaları isə onların ilk 24 ayında tam hesablanır. Sadiqlik iki ildə payınızı iki qatına qədər artırır.
+1918|Mənfəət niyə ölkə-ölkə bölünür?
+1919|Bir ölkədə qazanılanın onu yaradan insanlarda qalması üçün. Çox üzvü olan ölkə kiçik ölkənin payını ala bilməz.
+1920|Hansı ödənişləri ödəyəcəyəm?
+1921|Alıcı göstərilən qiyməti ödəyir. Satıcı ondan bazarın platforma komissiyası və ölkə vergisi çıxılmış məbləği alır. Hər iki məbləğ almadan əvvəl hər elanda göstərilir.
+1922|Alanda pulum necə qorunur?
+1923|Ödənişiniz əmanətdə gözləyir. Satıcı onu siz çatdırılmanı təsdiqləyəndə, şikayətsiz buraxılma vaxtı keçəndə və ya mübahisə qərarından sonra alır.
+1924|Sifarişdə nəsə səhv getsə nə olur?
+1925|Sifarişinizdən iş açın. Satıcının cavab vermək üçün üç günü var; razılaşmasanız, üç ixtisaslı rəyçi qərar verir; yeni faktlarla işçilərə şikayət edə bilərsiniz.
+1926|Econarca-da ölkəmi kim idarə edir?
+1927|Onun vətəndaşları. Hər ay qubernator və dörd nəfərlik şura seçirlər, onlar sabit hədlər daxilində vergiləri müəyyənləşdirir və sonra bütün vətəndaşların səs verdiyi xəzinə məbləğlərini həll edir.
+1928|Qubernatorluğa və ya şuraya başqasını təklif edə bilərəmmi?
+1929|Bəli. Məclisdə başqa vətəndaşı pasport nömrəsi və ya tam adı ilə təklif edin. O, yalnız razılıq verdikdən sonra siyahıda görünür.
+1930|Saxta hesablar seçkilərdə və ya səsvermələrdə qalib gələ bilərmi?
+1931|Xeyr. Səslər hər nəfərə bir hesablanır, eyni şəbəkədəki hesablar birlikdə bir dəfə hesablanır, xəzinə səsvermələri üçün real nüfuzu olan ən azı 14 günlük hesab lazımdır.
+1932|Necə daha təhlükəsiz daxil olum?
+1933|Hesabınızda ikinci addımı aktivləşdirin: paroldan sonra autentifikator tətbiqindən kod daxil edirsiniz.
+1934|Econarca postkvant şifrələmədən istifadə edirmi?
+1935|Bəli. Sayt hibrid X25519 və ML-KEM-768 açar mübadiləsini razılaşdırır, serverlərin SSH-ı isə əvvəlcə postkvant açar mübadiləsini təklif edir.
+1936|Econarca-nı hansı texnologiya işlədir?
+1937|FastAPI ilə Python, ikili yazılı kitabı olan PostgreSQL verilənlər bazası və Ubuntu Linux serverlərində Caddy veb-serveri.
+1938|Econarca-dan öz dilimdə istifadə edə bilərəmmi?
+1939|Bəli. Econarca 77 dildə mövcuddur və ölkənizin dilində açılır; hər səhifənin aşağısında onu dəyişə bilərsiniz.
+1940|Başqa ölkələrdəki insanlarla ticarət edə bilərəmmi?
+1941|Bəli. Xidmətləri hər yerdən almaq olar. Başqa ölkədən gələn mallara alıcının ölkəsinin müəyyən etdiyi idxal rüsumu tətbiq oluna bilər, bu ödənişdən əvvəl göstərilir.
+1942|Real USDC necə işləyəcək?
+1943|Real USDC, Econarca-da bunun mənalı olması üçün kifayət qədər vətəndaş olduqda işə salınacaq. O zaman Econarca pul kisənizi öz USDC pul kisənizdən və ya birjadan doldurub, bu gün olduğu kimi əmanət vasitəsilə ödəyib, istədiyiniz vaxt saxlanılan ünvanlarınıza çıxaracaqsınız.
+1944|Econarca-dan kənarda real USDC-ni necə xərcləyə bilərəm?
+1945|Onu öz pul kisənizə çıxarın, sonra istənilən kəsə göndərin, saxlayın və ya qanunun icazə verdiyi yerdə birjada və ya USDC qəbul edən kartla yerli pula dəyişin.
+1946|Econarca nə vaxtsa şəxsi açarlarımı istəyəcəkmi?
+1947|Heç vaxt. Econarca heç vaxt şəxsi açarlarınızı və ya bərpa sözlərinizi istəmir.
+1948|Econarca-nın arxasında kim dayanır?
+1949|Econarca-nı Qubitpage yaradıb və idarə edir. Əlaqə: support@econarca.com.
+70|Vətəndaş olun
+1950|Vətəndaş ol düyməsini basın.
+1951|Adınızı, e-poçtunuzu və parolu daxil edin, ölkənizi və şəhərinizi, qəsəbənizi və ya kəndinizi seçin.
+1952|Pul kisəsində pulsuz sınaq USDC-nizi götürün.
+1953|Xidmət və ya məhsul satın
+1954|Sat bölməsini açın.
+1955|Bazarı seçin, aydın başlıq və təsvir yazın, şəkillər əlavə edin və qiymət qoyun.
+1956|Dərc edin. Elanınız ölkənizin bazarında və biznes səhifənizdə görünür.
+1957|Təhlükəsiz alın
+1958|Lazım olanı Bazarda və ya Biznes kataloqunda tapın.
+1959|Elanda göstərilən ödənişləri oxuyun və Al düyməsini basın.
+1960|Pulunuz əmanətdə gözləyir. Ödədiyinizi alanda təsdiqləyin.
+1961|Biznes səhifəsi açın
+1962|Mənim biznes səhifəm bölməsini açın və peşənizi, şəhərinizi, xidmətlərinizi və şəkillərinizi əlavə edin.
+1963|Yoxlanılıb təsdiqlənmiş şirkət kimi göstərilməsi üçün şirkətin qeydiyyat nömrəsini əlavə edin.
+1964|Onu şirkətə çevirmək üçün komandanızı dəvət edin.
+1965|Problemi həll edin
+1966|Sifarişi açın və İş aç seçin.
+1967|Nə razılaşdırıldığını və nəyin səhv getdiyini deyin, şəkillər əlavə edin.
+1968|Satıcının cavabını gözləyin; razı deyilsinizsə, qərar istəyin.
+1969|Səs verin və namizəd olun
+1970|Ölkənizin Məclisini açın.
+1971|Bir qubernatora və bir şura üzvünə səs verin; seçki bağlanana qədər səsinizi dəyişə bilərsiniz.
+1972|Namizəd olun və ya başqa vətəndaşı pasport nömrəsi və ya adı ilə təklif edin.
+1973|Xəzinədə iştirak edin
+1974|Xəzinəni açın.
+1975|İstifadə təklif edin: biznes üçün qrant, ictimai işlər, təlim və ya mükafatlar, alıcı və məbləğlə.
+1976|Bəyəndiyiniz təklifləri dəstəkləyin və son bölgüyə səs verin.
+1977|İnsanları dəvət edin və bonus qazanın
+1978|Dəvət et bölməsini açın və linkinizi kopyalayın.
+1979|Onu ölkənizdə real şeylər satan insanlarla paylaşın.
+1980|Hər ay ölkənizin 49% fondundan payınızı alırsınız, o, Pul kisənizdə göstərilir.
+1981|Hesabınızı qoruyun
+1982|Hesab parametrlərini açın.
+1983|İkinci addımı aktivləşdirin və kodu autentifikator tətbiqi ilə skan edin.
+1984|Bundan sonra giriş paroldan sonra altı rəqəmli kodu istəyir.
+1987|Şablon elan formasına öz sahələrinizi əlavə edir, məsələn telefonların xüsusiyyətlərini və ya avtomobillərin məlumatlarını. Onun CSV faylında hər sahə üçün bir sütun var, beləliklə cədvəldə çoxlu məhsul doldurub idxal edə bilərsiniz.
+1988|Hesab
+1989|Real USDC əlavə et
+1990|Cəmi əlavə edilib
+1991|AliExpress və Alibaba: satıcı mərkəzindən məhsul siyahısının ixracı.
+1992|Econarca-da real USDC ilə bütün əməliyyatlar
+1993|Yeni məhsulları əsas lentdə də göstər (gündəlik limit daxilində)
+1994|Amazon: İnventar, İnventar hesabatları, Bütün elanlar hesabatı və ya inventar faylı.
+1995|Məbləğ
+1996|İstənilən vəziyyət
+1997|Başlıq və qiymət sütunu olan istənilən cədvəl.
+1998|Tətbiq et
+1999|Geri
+2000|Blokçeyn
+2001|CarphaCom mağazaları: Məhsullar, CSV-yə ixrac, sonra buraya yükləyin.
+2002|Faizlə dəyiş, məsələn 10 və ya -15
+2003|Əsas kateqoriyanı dəyiş
+2004|Qiyməti % dəyiş
+2005|Sütunları yoxlayın
+2006|Seç
+2007|Neçə əlavə etmək istədiyinizi seçin. Eyni səhifədə formaları bir-birinin ardınca doldurursunuz: şəkillər, başlıq, təsvir, qiymət və harada göstərilməsi. Yadda saxlayın, növbəti eyni bazar, kateqoriya və yerlə açılır.
+2008|Sonra seçərəm
+2009|Nə edəcəyinizi seçin
+2010|Kod
+2011|Rəng / ölçü
+2012|Rənglər (vergüllə ayrılmış)
+2013|Vəziyyət
+2014|Bir neçə yarat
+2015|Bir neçə elan yarat
+2016|Bu şablon silinsin?
+2017|{n} elan həmişəlik silinsin?
+2018|Ətraflı
+2019|Onun CSV-sini yüklə
+2020|Nümunə CSV-ni yüklə
+2021|Əvvəlki idxallar
+2022|Econarca ünvanı
+2023|Econarca sütunlarınızı öz sahələri ilə uyğunlaşdırdı. Səhv olanları dəyişin; yalnız başlıq və qiymət məcburidir.
+2024|Bir-bir redaktə et
+2025|Şablonu redaktə et
+2026|Econarca ilə blokçeyn arasında real USDC-nin hər köçürməsi, ictimai kəşfiyyatçıda yoxlamaq üçün keçidlə.
+2027|Şablon üçün nümunə
+2028|CSV-yə ixrac
+2029|Sahələr, hər sətirdə bir
+2030|Fayl
+2031|Fayl (CSV, TSV, Excel .xlsx, JSON və ya XML, 5000 məhsula qədər)
+2032|Bitir
+2033|Kimdən
+2034|Google Merchant məhsul lentləri (XML) də işləyir.
+2035|Artıq cədvəldədirlər?
+2036|Ən yüksək qiymət
+2037|Neçə elan
+2038|Defolt olaraq istifadə edirəm
+2039|Fayldan idxal
+2040|Elanları idxal et
+2041|Elanları fayldan idxal et
+2042|{n} məhsulu idxal et
+2043|Eyni faylı yenidən idxal etmək eyni kodlu məhsulların qiymətini, stokunu və mətnini surət yaratmadan yeniləyir.
+2044|Elan şablonları
+2045|Daha çox yüklə
+2046|Bu məhsulların əsas kateqoriyası (axtarış və əsas lent üçün)
+2047|Bu gün əsas lent: {max} limitdən {n} istifadə olunub. Limitdən artıq elanlar mağazanızda və axtarışda qalır.
+2048|USDC ünvanlarım
+2049|Blokçeyn köçürmələrim
+2050|Mağazamın kateqoriyaları
+2051|Ad
+2052|Yeni
+2053|Yeni kateqoriya
+2054|USDC ilə yeni qiymət
+2055|Yeni şablon
+2056|Hələ köçürmə yoxdur.
+2057|Heç nə tapılmadı. Başqa sözlər və ya başqa kateqoriya yoxlayın.
+2058|Ən köhnə
+2059|Bu şəbəkədə yalnız USDC. Digər koinlər və ya şəbəkələr itir. Blokçeyn köçürmələri geri qaytarıla bilməz.
+2060|Yalnız mağazamda
+2061|Yalnız mənimkilər
+2062|Aktiv
+2063|Səhifələr
+2064|Yatırılıb
+2065|Telefonlar
+2066|Şəkillər
+2067|Fayldakı şəkillər arxa planda yüklənir; bir neçə dəqiqəyə elanlarda görünəcək.
+2068|PrestaShop və OpenCart: kataloqun CSV-yə ixracı.
+2069|Önizləmə
+2070|Əvvəlki
+2071|Fayldakı qiymətlər {c} ilədir. 1 {c} neçə USDC edir?
+2072|Məhsul məlumatı: kod, stok, vəziyyət, rənglər, ölçülər
+2073|Məhsullar həmişə mağazanızda və axtarışda görünür. Fayldakı kateqoriyalar mağazanızın kateqoriyaları olur.
+2074|Mağaza kateqoriyasına qoy
+2075|Sürətli redaktə
+2076|Faylı oxu
+2077|Real USDC
+2078|Real USDC hələ işə salınmayıb. Hələlik Econarca-da hər şey test USDC-dir; real USDC başlayanda bu səhifə dolacaq.
+2079|Mübahisələrin həlli mərkəzinin qaydaları
+2080|Sətir
+2081|Sətirlər
+2082|Ötürülən sətirlər
+2083|Ötürüləcək sətirlər
+2084|Yadda saxla və bitir
+2085|Yadda saxla və növbəti
+2086|Əvvəlcə aşağıda öz USDC ünvanlarınızdan birini yadda saxlayın.
+2087|Şablonu yadda saxla
+2088|Ad və ya kodla axtar
+2089|Elanlarıma bax
+2090|Seç
+2091|Bu səhifədəki hamısını seç
+2092|Real USDC ilə sat
+2093|{net} şəbəkəsində aşağıda saxlanmış ünvanlardan birindən bu ünvana USDC göndərin. Bir neçə təsdiqdən sonra balansınıza əlavə olunur.
+2094|Qiymət təyin et
+2095|Stok təyin et
+2096|Mağaza kateqoriyası
+2097|Mağaza kateqoriyasının adı (boş = yoxdur)
+2098|Shopify: Products, Export.
+2099|Əsas lentdə göstər
+2100|Ölçülər (vergüllə ayrılmış)
+2101|Ötürülüb
+2102|Satılıb qurtarıb
+2103|Başlanğıc
+2104|Stok
+2105|Stok (boş = sayılmır)
+2106|Burada dayan
+2107|Dəstək
+2108|Şablon (istəyə bağlı)
+2109|Şablonlar və kateqoriyalar
+2110|Şablonlar və mağaza kateqoriyaları
+2111|Test USDC
+2112|Kəşfiyyatçıda Econarca ünvanının balansı həmişə bütün vətəndaşların real USDC-sini örtməlidir; Şəffaflıq səhifəsində kitabın yoxlanışı hesabların içini göstərir.
+2113|Möhür hər dəfə vətəndaş qoşulanda yenidən çəkilir.
+2114|Bu idxal ləğv edildi.
+2115|Əvvəlcə ən azı bir elanı işarələyin.
+2116|Ünvanıma
+2117|Köçürmələr
+2118|Əvvəlcə hesabınızda ikinci addımı (autentifikator kodu) yandırın.
+2119|USDC kəşfiyyatçısı
+2120|Önizləməni yenilə
+2121|Yeniləndi
+2122|Digər mağazanızın məhsul faylını və ya özünüz doldurduğunuz cədvəli yükləyin. Econarca sütunları özü tanıyır; siz onları yoxlayır və nəsə dərc olunmazdan əvvəl önizləməni görürsünüz.
+2123|Bütün {n} nəticədən istifadə et
+2124|Şablonlarımdan birini istifadə et
+2125|Nə
+2126|Nə vaxt
+2127|Nə vaxt (UTC)
+2128|Fayl haradan gələ bilər
+2129|Rəng və ya ölçü varsa, alıcı ödəmədən əvvəl birini seçir. Stok varsa, elan sıfırda Satılıb qurtarıb göstərir.
+2130|Cəmi çıxarılıb
+2131|WooCommerce: Məhsullar, İxrac (CSV).
+2132|Hər sətirdə bir sahə adı yazın. Siyahı üçün iki nöqtə və vergüllə ayrılmış seçimlər, rəqəmlər üçün (rəqəm), məcburidirsə sonda * əlavə edin. Nümunə: Rəng: Qara, Ağ *
+2133|Kodunuz (SKU)
+2134|Ölkəniz internet ünvanınızdan təxmin edilir ki, sayt sizin dilinizdə açılsın; hər ikisini istənilən vaxt dəyişə bilərsiniz.
+2135|Mağaza səhifənizdə göstərilən öz kateqoriyalarınız. Econarca-nın əsas kateqoriyaları axtarış və əsas lent üçün dəyişmir.
+2136|eBay: Seller Hub, Hesabatlar, Yükləmələr, aktiv elanlar (CSV) və ya File Exchange faylı.
+2137|sahə
+2138|elan
+2139|yaradan
+2140|faylda yoxdur
+2141|hələ təyin edilməyib
+2142|səhifə {p} / {n}
+2143|təklif edən
+2144|real
+2145|real USDC
+2146|raund
+2147|heyət
+2148|stok
+2149|test USDC
+2150|bəli
+2151|{a} yeni elan, {b} yenilənib, {c} ötürülüb.
+2152|{a} məhsul hazırdır, {b} sətir ötürüləcək.
+2153|{n} elan
+2154|{n} sətir
+2155|Marketinq və sosial media
+2156|Hüquq və sənədlər
+2157|Musiqi və audio
+2158|İnzibati işlər və müştəri dəstəyi
+2159|Daşınma və nəqliyyat
+2160|Cihaz və telefon təmiri
+2161|Saç və gözəllik
+2162|Qulluq və uşaq baxımı
+2163|Tədbirlər və ketrinq
+2164|Kompüter yardımı
+2165|Avtomobil təmiri
+2166|Telefonlar və aksesuarlar
+2167|Kompüterlər və planşetlər
+2168|Məişət texnikası
+2169|Bağ və özün et
+2170|Alətlər
+2171|Körpələr və uşaqlar
+2172|Oyuncaqlar və oyunlar
+2173|Ayaqqabılar və çantalar
+2174|Kitablar, filmlər və musiqi
+2175|Ofis və məktəb
+2176|Avtomobil hissələri və aksesuarları
+2177|İncəsənət və kolleksiya əşyaları
+2178|Sənaye və biznes
+2179|Bayramlar və hədiyyələr
+2180|Ev və bağ
+2181|İçkilər
+2182|Ət və balıq
+2183|Yerli sənətkarlıq
+2184|Yeni, digər (açılmış qutu)
+2185|Bərpa olunmuş
+2186|İşlənmiş
+2187|Hissələr üçün və ya nasaz
+2188|Sənin payın
+2189|Töhfəçilər fondundan sənin payına sayılan və sayılmayan hər şey, tarixlərlə. Ödənişlər Econarca balansına daxil olur.
+2190|Payın necə hesablanır
+2191|Öz satışların: alıcının pulu sənə buraxılanda Econarca öz komissiyasını saxlayır. Bu komissiyanın 70%-i sənin üçün xal sayılır.
+2192|Dəvət etdiyin insanlar: dəvət etdiyin və sənin ölkəndə yaşayan vətəndaş nəsə satanda, həmin vətəndaşın ilk 24 ayı ərzində bütün komissiya sənin üçün xal sayılır.
+2193|Sədaqət: xalların vətəndaşlığının ilk ayında 1,0-a vurulur və 24 ay ərzində bərabər şəkildə 2,0-a qədər artır.
+2194|Ölkənin fondu: hər ay ölkəndə əldə edilən mənfəətin {p}%-i onun vətəndaşları arasında xallarına görə bölünür. 20 və daha çox töhfəçi olduqda heç kim fondun 5%-dən çoxunu almır.
+2195|Nə vaxt: satış pulun satıcıya buraxıldığı ayda sayılır. Həmin ay bitdikdən {d} gün sonra, Econarca yoxladıqdan sonra ödənilir. Geri qaytarılmış və ya ləğv edilmiş satışlar heç vaxt sayılmır, hələ əmanətdə və ya mübahisədə olan satış isə yalnız pul buraxılanda sayılır.
+2196|Əvvəldən sona qədər nümunə
+2197|Martda bir məhsulu 200 USDC-yə satırsan. Mağazalarda komissiya {r}%-dir, ona görə Econarca {f} USDC saxlayır: {p} xal alırsan (70%).
+2198|Dəvət etdiyin Ana martda 500 USDC-lik satış edir. Econarca {f} USDC saxlayır: {f} xal alırsan (100%, bu onun 3-cü ayıdır).
+2199|12 aydır vətəndaşsan, ona görə sədaqət 1,5-dir: ({a} + {b}) x 1,5 = {c} xal.
+2200|Ölkəndəki bütün vətəndaşların martda birlikdə {t} xalı var və ölkənin mart fondu 1 000 USDC-dir. Sənin hissən: {c} / {t} = 1%, yəni 10,00 USDC.
+2201|Mart 31 martda bitir; {d} günlük gözləmədən sonra ay 30 apreldən ödənilə bilər. Econarca yoxladıqdan sonra 10,00 USDC balansına daxil olur. Ananın alıcısına pul qaytarılsaydı, onun satışı sayılmazdı və daha az alardın.
+2202|Econarca hər ödənişi etməzdən əvvəl yoxlayır və ödənişi saxlaya bilər, məsələn, bağlı hesablar arasında saxta satışlar görəndə. Yalnız qeydiyyat üçün heç nə ödənilmir.
+2203|Ay-ay
+2204|Ay
+2205|Satışların: komissiya
+2206|Dəvət edilən vətəndaşlar: komissiya
+2207|Sədaqət
+2208|Xallar
+2209|Ödəniş
+2210|bu ay heç nə
+2211|yoxlanılır
+2212|-dən
+2213|Hələ xalın yoxdur. Onlar ilk buraxılmış satışınla və ya dəvət etdiyin vətəndaşın ilk satışı ilə başlayır.
+2214|Sənin üçün sayılan satışlar
+2215|Satış
+2216|Komissiya
+2217|Vəziyyət
+2218|Sayıldığı ay
+2219|sən
+2220|test
+2221|mübahisədə
+2222|ödəniş tarixi
+2223|sayılmır
+2224|pul buraxılanda
+2225|Hələ heç nə.
+2226|Qoşulub
+2227|Sənin üçün sayılır
+2228|Tamamlanmış satışlar
+2229|Onlardan komissiya
+2230|başqa ölkədə yaşayır: sayılmır
+2231|Alınan ödənişlər
+2232|Ödənilib
+2233|Şəbəkə haqları və Econarca komissiyaları
+2234|İki fərqli xərc var və onlar heç vaxt qarışdırılmır.
+2235|Econarca komissiyası
+2236|Hər satışın faizi; Econarca onu pul satıcıya buraxılanda saxlayır. Dərəcələr Şəffaflıq səhifəsində açıqdır. Komissiyalardan gələn mənfəətin bir hissəsi töhfə verən vətəndaşlarla bölüşdürülür.
+2237|Şəbəkə haqqı
+2238|USDC blokçeyndə mövcuddur. Blokçeyndə hər köçürmə şəbəkəyə (Econarca-ya yox) ödənilən kiçik bir haqqa başa gəlir. Econarca-nın istifadə etdiyi şəbəkədə bu adətən sentin bir hissəsidir; Econarca təsdiqləməzdən əvvəl haqqı göstərir.
+2239|Nə baş verir
+2240|Blokçeyndə?
+2241|Şəbəkə haqqı
+2242|Öz pul kisəndən və ya birjadan Econarca ünvanına USDC əlavə edirsən
+2243|Pul kisən və ya birjan ünvanına köçürməni ödəyir. Onu Econarca-nın əmanət pul kisəsinə keçirmək ikinci kiçik haqqa başa gəlir; bu, alınan məbləğdən çıxılır.
+2244|Nəsə alırsan: pul əmanətə gedir
+2245|xeyr
+2246|yoxdur: USDC artıq Econarca-nın əmanət pul kisəsindədir; yalnız qeydlər dəyişir
+2247|Pul satıcıya buraxılır
+2248|yoxdur
+2249|Alıcıya pul qaytarılır
+2250|Töhfəçilər fondundan payını alırsan
+2251|yoxdur: Econarca balansına daxil olur
+2252|USDC-ni çölə göndərirsən: öz pul kisənə, başqa birinə və ya birjaya
+2253|sən ödəyirsən, təsdiqləməzdən əvvəl göstərilir və məbləğə əlavə olunur
+2254|Econarca hər vətəndaşın USDC-sini öz əmanət pul kisəsində saxlayır, ona görə Econarca daxilində alışlar, satışlar, geri qaytarmalar və ödənişlər blokçeyndə heç bir sikkəni hərəkət etdirmir və şəbəkə haqqı tələb etmir. Blokçeyn yalnız USDC daxil olanda və ya çıxanda istifadə olunur. Hər belə köçürmə ictimai kəşfiyyatçıda göstərilir.
+2255|USDC qəbul et
+2256|Şəxsi USDC ünvanın. İstənilən pul kisəsindən və ya birjadan ona USDC göndər, yalnız {net} şəbəkəsində.
+2257|Şəbəkə haqqı: şəbəkə bu ünvana köçürmə üçün göndərəndən haqq alır. Sonra Econarca USDC-ni öz əmanət pul kisəsinə keçirir, bu indi təxminən {f} USDC tutur; bu, alınan məbləğdən çıxılır. Econarca bundan heç nə saxlamır.
+2258|İstənilən pul kisəsindən və ya birjadan pul almaq üçün öz USDC ünvanını əldə et.
+2259|USDC ünvanımı yarat
+2260|USDC göndər
+2261|Ünvana: öz pul kisən, başqasının pul kisəsi və ya birja
+2262|İndiki şəbəkə haqqı: {f} USDC, məbləğə əlavə olunur və Econarca-ya yox, şəbəkəyə ödənilir.
+2263|Balansından cəmi çıxılacaq
+2264|şəbəkə haqqı
+2265|Yalnız qeydiyyat üçün heç nə ödənilmir.
+2266|Payın: necə hesablanır, nümunə ilə
+2267|Şəbəkə haqları
+2268|Şəxsi USDC ünvanın hazırdır.
+2269|Şəxsi ünvanlar hələ hazır deyil. Sonra yenidən cəhd et.
+2270|Bu, Econarca daxilində bir ünvandır. Vətəndaşa ödəmək üçün Econarca-nın özündən istifadə et: şəbəkə haqqı yoxdur.
+2271|Ünvan 0x və ardınca 40 hərf və rəqəm olmalıdır.
+2272|Əmanət pul kisəsinə keçirildi
+2273|Keçirmə üçün şəbəkə haqqı ödənildi
+2274|Balansın məbləği və şəbəkə haqqını ödəməlidir.
+2275|Satış məktubları qəbul edilmir.
+2276|Veb xidmətləri, SEO, marketinq və bu kimi istənilməyən təkliflər avtomatik olaraq qara siyahıya salınır və göndərənin e-poçt provayderinə spam kimi bildirilir.
+2277|Econarca bu xidmətləri özü qurur və idarə edir. SEO və ya marketinq bacarığınızı sübut etmək istəyirsinizsə, vətəndaş olun və burada ticarət edən real insanlar gətirin: onların əməliyyatlarından komissiya qazanırsınız və Econarca-da xidmətlər yalnız bu yolla ödənilir.
+2278|Econarca daha yaxşı həyat üçün qurulmasına kömək edə biləcəyiniz bir yenilikdir, ya da sadəcə yolunuza davam edə bilərsiniz.
+2279|Mesaj və şikayətləri yalnız Econarca hesabı olan vətəndaşlar göndərə bilər. Əvvəlcə daxil olun və ya vətəndaş olun.
+2280|Spam yoxlaması: toplamanın nəticəsini yazın
+2281|Mesaj avtomatik görünür və göndərilmədi.
+2282|Yoxlamanın vaxtı bitdi. Yeni toplamanı həll edib yenidən göndərin.
+2283|Forma çox tez göndərildi. Bir az gözləyib yenidən göndərin.
+2284|Nəticə düzgün deyil. Yeni toplamanı yoxlayın.
+2285|Yalnız real insanlar.
+2286|Hər hesab real şəxsiyyəti olan real bir şəxsə və ya şirkətə məxsusdur. Sistemlərimizə spam göndərmək üçün açılan hesablar silinir, ömürlük qadağan edilir və hakimiyyət orqanlarına bildirilir.
+2287|Şəxsiyyətinizi şəxsiyyət vəsiqəsi və ya şirkət sənədləri ilə təsdiqləyənə qədər lent kimi ümumi səhifələrdə yalnız iki gündə bir dəfə paylaşım edə bilərsiniz.
+2288|Real şəxsiyyətimlə qeydiyyatdan keçirəm və bu qaydaları qəbul edirəm.
+2289|Real şəxsiyyətinizlə qeydiyyatdan keçdiyinizi və spam əleyhinə qaydaları qəbul etdiyinizi təsdiqləyin.
+2290|Veb xidmətləri, SEO və ya marketinq haqqında spam məktublar qara siyahıya salınır və avtomatik bildirilir. Bacarığınızı sübut etmək istəyirsiniz? Vətəndaş olun, ticarət edən real insanlar gətirin və komissiya qazanın.
+2291|Elanlar
+2292|Zəncir ID
+2293|Econarca yalnız {net} şəbəkəsində göndərir. Göndərdiyiniz pul kisəsinin və ya birjanın {net} üzərində USDC qəbul etdiyini yoxlayın; əks halda pul itə bilər.
+2294|Qəbul edən ünvan {net} üzərində USDC qəbul edir.
+2295|Qəbul edən ünvanın bu şəbəkədə USDC qəbul etdiyini təsdiqləyin.
+2296|Oyundaxili gömrük rüsumu ilə real gömrük iki fərqli şeydir.
+2297|Econarca-nın idxal və ixrac rüsumları oyunun bir hissəsidir: hər ölkənin vətəndaşların seçdiyi qubernatoru dərəcəni müəyyən edir, pul isə həmin ölkənin xəzinəsinə gedir və hamının xeyrinə vətəndaşlar arasında bölüşdürülür.
+2298|Real ölkələr arasında göndərilən fiziki mallar üçün real gömrük rüsumları, ƏDV və qaydalar ayrıdır. Onları real ölkələr Econarca-dan kənarda müəyyən edir və alıcı ilə satıcı onlara əməl etməlidir. Econarca onları toplamır və oyundaxili rüsum onları əvəz etmir.
+2299|İdxal rüsumu alıcının ölkəsinin oyundaxili rüsumudur. Fiziki malların göndərilməsi üçün real gömrük rüsumları və vergilər ayrıdır və real ölkələrin qaydalarına tabedir.
+2300|Daha çox
+2301|Bu oyundaxili rüsumdur; ölkənizin xəzinəsinə gedir. Fiziki mallar üçün real gömrüyü burada deyil, real ölkələr müəyyən edir.
+2302|oyunda, xəzinəyə; real gömrük ayrıdır
+2303|Valyuta məzənnələri
+2304|1 USDC-nin real valyutalarda dəyəri. USDC rəqəmsal dollardır: 1 USDC 1 ABŞ dollarına dəyişdirilə bilər. Məzənnələr hər gün dəyişir; bankınız və ya birjanız bir qədər fərqli məzənnə verə bilər.
+2305|Valyuta
+2306|ölkəniz
+2307|1 USDC-nin avro, dollar, yen və bütün digər valyutalarda dəyəri, hər gün yenilənir.
+2308|Şəxsiyyətinizi təsdiqləyin
+2309|Econarca real insanlar və real şirkətlər üçündür. Təsdiqlənmiş vətəndaşlar sərbəst paylaşım edir; o vaxta qədər lent və meydan kimi ümumi səhifələrdə iki gündə bir dəfə paylaşım edə bilərsiniz.
+2310|Şəxsiyyətiniz təsdiqləndi.
+2311|Sənədləriniz yoxlanılmağı gözləyir.
+2312|Yoxlanıldıqda e-poçt alacaqsınız.
+2313|Son sənədləriniz qəbul edilmədi.
+2314|Təsdiqləyirəm
+2315|özümü, şəxsiyyət vəsiqəsi ilə
+2316|şirkətimi, qeydiyyat sənədləri ilə
+2317|Tam hüquqi ad və ya şirkətin qeydiyyatdan keçmiş adı
+2318|Sənəd
+2319|Şəxsiyyət vəsiqəsi
+2320|Sürücülük vəsiqəsi
+2321|Şirkətin qeydiyyat şəhadətnaməsi
+2322|Şirkətin qeydiyyat nömrəsi (yalnız şirkətlər)
+2323|Sənədin fotoşəkilləri: ön tərəf, arxa tərəf və onu tutduğunuz bir şəkil (3-ə qədər)
+2324|Bu şəkilləri yalnız Econarca-nın yoxlama komandası görür. Qərardan 30 gün sonra silinir; yalnız nəticə saxlanılır.
+2325|Yoxlamaya göndər
+2326|Şəxsiyyət təsdiqləndi
+2327|Təşəkkür edirik. Sənədləriniz yoxlanılmağı gözləyir; yoxlanıldıqda mesaj alacaqsınız.
+2328|Şəxsiyyətiniz təsdiqlənənə qədər burada iki gündə bir dəfə paylaşım edə bilərsiniz. Daha çox paylaşım üçün şəxsiyyətinizi təsdiqləyin.
+2329|Şəxsiyyətiniz artıq təsdiqlənib.
+2330|Sənədləriniz artıq yoxlanılmağı gözləyir.
+2331|Tam hüquqi adınızı və ya şirkətin qeydiyyatdan keçmiş adını yazın.
+2332|Şirkətin qeydiyyat nömrəsini yazın.
+2333|Sənədin fotoşəklini əlavə edin.
+2334|Econarca hesabınızı yoxlayarkən pul çıxarılması dayandırılıb. Köməyə ehtiyacınız varsa dəstəyə yazın.
+2335|Çıxarıla bilən: {a} USDC. Son satışlardan saxlanılan: {h} USDC, {d} tarixində sərbəst.
+2336|Satışdan gələn pul alıcının pulu sizə buraxıldıqdan {n} gün sonra çıxarıla bilər. Yeni satıcılar 14 gün gözləyir; 90 gün və uduzulmuş mübahisə olmadan 10 tamamlanmış satışdan sonra gözləmə 7 gündür. Bu, alıcıları və dürüst satıcıları fırıldaqdan qoruyur.
+2337|Balansınızın bir hissəsi son satışlardandır və hələ saxlanılır. Saxlama bitəndə onu çıxara bilərsiniz; tarix pul kisənizdədir.
+2338|Ödənilib, satıcını gözləyir
+2339|Sifariş hazırlanır
+2340|Göndərilib
+2341|Çatdırılıb
+2342|Alınıb
+2343|Kuryerdəki status
+2344|Sifarişi hazırlayıram
+2345|Bağlamalar üçün kuryerin və ya poçtun izləmə nömrəsini daxil edin. Econarca bağlamanı izləyir və kuryer çatdırdıqda sifarişi çatdırılmış kimi işarələyir.
+2346|Şəxsən təhvil verilib, kuryersiz
+2347|Göndərilmiş kimi işarələ
+2348|Bu sifarişi indi dəyişmək olmaz.
+2349|Kuryerin və ya poçtun izləmə nömrəsini daxil edin, ya da şəxsən təhvili seçin.
+2350|Alıcı sifarişi hazırladığınızı görür.
+2351|Göndərilmiş kimi işarələndi. Alıcı bağlamanı izləyə bilər.
+2352|Faktura
+2353|Fakturalar
+2354|Bir biznes Econarca-da satış edəndə, satış tamamlanınca hər iki tərəfin məlumatları və məbləğin USDC ilə, həmçinin o andakı hər tərəfin yerli valyutası ilə göstərildiyi faktura avtomatik yazılır. Satıcı və alıcı onu burada tapır, çap edə və ya PDF kimi saxlaya bilər.
+2355|Faktura məlumatlarınız
+2356|VÖEN və ya ƏDV nömrəsi (istəyə bağlı)
+2357|Boş qoysanız, Econarca təsdiqlənmiş şəxsiyyətinizi, mağaza səhifənizdəki şirkət məlumatlarını və şəhər və ölkənizi istifadə edir.
+2358|Tarix
+2359|Test
+2360|Hələ faktura yoxdur. Biznesin satışı tamamlananda görünür.
+2361|Satışlarınız üçün faktura yazmaq üçün mağaza səhifəsi açın.
+2362|Mağaza səhifəsi
+2363|Çap et və ya PDF kimi saxla
+2364|Test USDC: real pul ödənilməyib. Bu, vergi sənədi deyil.
+2365|VÖEN və ya ƏDV nömrəsi
+2366|Şəxsiyyət Econarca-da təsdiqlənib
+2367|Say
+2368|Satış anında yerli valyutada dəyər
+2369|USDC rəqəmsal dollardır (1 USDC = 1 ABŞ dolları). Məzənnələr {at} tarixində qeydə alınıb, mənbə: {src}. Vergi orqanınız öz rəsmi məzənnəsini (məsələn, həmin günün mərkəzi bank məzənnəsini) tələb edə bilər.
+2370|Satıcı və alıcının profillərində verdiyi məlumatlar əsasında Econarca tərəfindən avtomatik yazılıb. Öz ölkəsinin faktura və vergi qaydalarına, məsələn milli elektron faktura sistemlərinə əməl etmək satıcının məsuliyyətidir.
+2371|Oyundaxili idxal rüsumu (Econarca-da ölkənin xəzinəsi, real vergi deyil)
+2372|Saxlanıldı. Yeni fakturalar bu məlumatlardan istifadə edir.
+2373|Məbləğ təklifin istədiyindən çox ola bilməz.
+2374|Məbləğlərin cəmi raundun büdcəsini aşır.
+2375|Paylaşım dəyişdirildi.
+2376|Şərh dəyişdirildi.
+2377|Elan dəyişdirildi.
+2378|Bu elanı yalnız müəllif dəyişə bilər.

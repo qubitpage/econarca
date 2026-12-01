@@ -1,0 +1,6 @@
+{% macro captcha_box() %}{% set cp = captcha_new() %}<div class="capbox">
+<input type="hidden" name="cap_t" value="{{ cp.t }}">
+<div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<label for="cap-a">{{ t("Spam check: write the result of the sum") }}</label>
+<div class="caprow">{{ cp.svg }}<input id="cap-a" name="cap" inputmode="numeric" maxlength="3" required autocomplete="off"></div>
+</div>{% endmacro %}

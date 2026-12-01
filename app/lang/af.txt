@@ -1,0 +1,2378 @@
+0|Markte
+1|Beursie
+2|Bestellings
+3|Lande
+4|Deursigtigheid
+5|Meld aan
+6|Registreer
+7|Meld af
+8|My profiel
+9|Verkoop
+10|Proef: slegs toets-USDC. Geen regte geld nie.
+11|Dienste op afstand
+12|Werk ter plaatse
+13|Winkels
+14|Persoonlike items
+15|Plaaslik
+16|Nuutste advertensies
+17|Nog niks hier nie.
+18|E-pos
+19|Wagwoord
+20|Vertoonnaam
+21|Land
+22|Skep rekening
+23|Saldo
+24|Eis 1,000 toets-USDC
+25|Geskiedenis
+26|Nuwe advertensie
+27|Mark
+28|Titel
+29|Beskrywing
+30|Prys (USDC)
+31|Publiseer
+32|Koop nou
+33|Verkoper
+34|Prys
+35|Platformfooi
+36|Landsbelasting
+37|Verkoper ontvang
+38|Koper
+39|Status
+40|Merk as afgelewer
+41|Bevestig ontvangs
+42|Betaal koper terug
+43|Vervoerder
+44|Spoornommer
+45|Burgers
+46|Skatkis
+47|Uitset
+48|Belasting op dienste
+49|Belasting op goedere
+50|Stoor
+51|Oor my
+52|Vaardighede en bedrywe
+53|Kwalifikasies
+54|Voeg kwalifikasie by
+55|Uitreiker
+56|Jaar
+57|Bewysskakel (https)
+58|verklaar
+59|nagegaan
+60|Voltooide bestellings
+61|Advertensies
+62|Sluit advertensie
+63|betaal
+64|afgelewer
+65|voltooi
+66|terugbetaal
+67|betwis
+68|'n Land wat jy bou deur te werk.
+69|Bied 'n diens aan, verkoop wat jy maak, huur 'n bouer. Die werk is werklik, die betaling is in USDC, en die burgers bestuur die land.
+71|Sluit aan
+72|Ek
+73|Land
+74|Burger sedert
+75|Ontwerp, kodering, vertaling, onderrig: werk wat aanlyn afgelewer word.
+76|Bouers, loodgieters, elektriesiëns, skoonmakers: werk by jou adres.
+77|Nuwe goedere uit burgers se eie winkels.
+78|Tweedehandse goed, van burger aan burger verkoop.
+79|Kos, produkte en dienste naby jou.
+80|Nog geen advertensies hier nie. Joune kan die eerste wees.
+81|Nog geen bewegings nie. Eis jou toets-USDC om te begin.
+82|Nog geen bestellings nie. Koop of verkoop iets en dit verskyn hier.
+83|Nog geen kwalifikasies bygevoeg nie.
+84|Sien my openbare bladsy
+85|Meld aan om te koop
+86|bewys
+87|Kraan
+88|Bestelling betaal
+89|Bestelling vrygestel
+90|Bestelling terugbetaal
+91|Grootboekkontrole
+92|Toets-USDC uitgereik
+93|Gehou in alle rekeninge
+94|In burgers se beursies
+95|In waarborgrekeninge
+96|In landskatkiste
+97|Platformfooie ingesamel
+98|Elke eenheid wat uitgereik is, word verantwoord.
+99|Grootboek stem nie ooreen nie. Die operateur is gewaarsku.
+100|Wêreld
+101|Kies waar jy ingaan
+102|lande oop
+103|maak later oop
+104|Gaan in
+105|Hoofstad
+106|Taal
+107|Stede
+108|Lande
+109|Verander land
+110|Hele kontinent
+111|Tik op 'n land op die kaart of in die lys.
+112|Stad of dorp
+113|Wat doen jy?
+114|Beroep
+115|Instellings
+116|Vergadering
+117|Europa
+118|Noord-Amerika
+119|Suid-Amerika
+120|Afrika
+121|Asië
+122|Oseanië
+123|Wys elke land
+124|Wys net my land
+125|Burgers sal hier 'n goewerneur kies en oor die land se belasting stem.
+126|Hou die belasting van elke voltooide bestelling. Burgers besluit hoe dit bestee word.
+127|Elke oop land het sy eie burgers, skatkis en belasting. Meer lande maak oop soos die proef groei.
+128|Burger
+129|Boer of kweker
+130|Bouer
+131|Elektrisiën, loodgieter of installeerder
+132|Ambagsman of maker
+133|Ontwerper, programmeerder of aanlyn professionele persoon
+134|Winkelier
+135|Bakker, kok of restaurant-eienaar
+136|Koerier of bestuurder
+137|Invoerder of uitvoerder
+138|Tweedehandse verkoper
+139|My rekening
+140|Paspoortbesonderhede
+141|Sekuriteit
+142|Huidige wagwoord
+143|Nuwe wagwoord
+144|Verander wagwoord
+145|Minstens 8 karakters.
+146|Verwyder
+147|Wys
+148|Versteek
+149|Reeds 'n burger?
+150|Nuut hier?
+151|Jou land kan nie verander word nadat jy aangesluit het nie.
+152|Aangemeld as
+153|Burgernommer
+154|Voeg 'n kwalifikasie by
+155|Jy sluit aan as 'n burger van die land wat jy kies. Die proef gebruik net toets-USDC.
+156|Verkeerde e-pos of wagwoord.
+157|Profiel gestoor.
+158|Wagwoord verander.
+159|Die huidige wagwoord is verkeerd.
+160|Wagwoord moet minstens 8 karakters wees
+161|Te veel pogings. Wag 15 minute en probeer weer.
+162|Welkom, burger. Eis jou toets-USDC om te begin.
+163|Hierdie land is nog nie oop nie.
+164|Kies 'n land wat oop is
+165|Nie genoeg USDC in jou beursie nie.
+166|Kwalifikasie bygevoeg as verklaar.
+167|Kwalifikasie verwyder.
+168|Hierdie e-pos is reeds geregistreer
+169|1,000 toets-USDC by jou beursie gevoeg.
+170|In die waarborgrekening betaal. Die verkoper is gesê om af te lewer.
+171|As afgelewer gemerk.
+172|Bevestig. Waarborggeld aan die verkoper vrygestel.
+173|Aan die koper terugbetaal.
+174|Geskille word deur drie beoordelaars beslis wat uit die burgers geloot word.
+175|Oop sake
+176|Sake deur beoordelaars gehoor
+177|Beoordelaarstemme uitgebring
+178|Sake wat op jou stem wag
+179|Saak
+180|Bestel
+181|Die koper sê
+182|Die verkoper antwoord
+183|Nog geen antwoord nie.
+184|Jou besluit
+185|Gee die geld terug aan die koper
+186|Betaal die verkoper
+187|Jou rede
+188|Die name van die koper en die verkoper is vir die beoordelaars versteek. Twee stemme beslis die saak.
+189|Bring my stem uit
+190|Geen saak wag vir jou nie.
+191|Jy het gedien in
+192|Jou eie sake
+193|Drie beoordelaars is besig om te besluit.
+194|het gestem.
+195|Nog nie genoeg burgers vir 'n beoordelaarspaneel nie: die operateur sal besluit.
+196|Hoe die geskilsentrum werk
+197|Die koper open 'n geskil. Die geld bly in die waarborgrekening.
+198|Drie burgers uit die twee lande word geloot. Die partye en demo-burgers kan nie beoordelaars wees nie.
+199|Die verkoper kan antwoord. Elke beoordelaar lees albei kante en stem met 'n geskrewe rede.
+200|Twee stemme beslis: die geld gaan terug na die koper, of na die verkoper.
+201|Die verkoper kan steeds terugbetaal, of die koper kan bevestig.
+202|Beantwoord die geskil
+203|saak/sake wag op jou stem.
+204|Geskille wat deur burgerbeoordelaars beslis word.
+205|Jou stem is aangeteken. Dankie vir jou diens.
+206|Jou antwoord is by die saaklêer gevoeg.
+207|Statistiekkantoor
+208|Statistiek
+209|Seëls
+210|hoogste
+211|Openbare syfers van die hele ekonomie, getel uit die grootboek. Handel van demo-burgers is ingesluit en gebruik toets-USDC.
+212|Handel in 30 dae
+213|Spoed van geld
+214|Verspreiding van rykdom (Gini)
+215|Handel per dag
+216|Voltooide bestellings per dag
+217|Nuwe burgers per dag
+218|burgers
+219|demo-burgers
+220|Gemiddelde prys per mark
+221|Waar die geld is
+222|Spoed van geld: handel in 30 dae gedeel deur die USDC in omloop. Gini: 0 beteken almal hou dieselfde, 1 beteken een burger hou alles.
+223|Openbare syfers van die hele ekonomie.
+224|Eerste verkoop
+225|Eerste aankoop
+226|Kieser
+227|Tien bestellings
+228|Gekwalifiseer
+229|In besigheid
+230|Amp beklee
+231|Beoordelaar
+232|Besigheidseienaar
+233|My advertensies
+234|Wysig besigheidsbladsy
+235|bestellings
+236|gesluit
+237|Sluit
+238|Heropen
+239|Vee uit
+240|Hierdie advertensie vir goed uitvee?
+241|Jy het nog geen advertensies nie.
+242|Wysig advertensie
+243|Foto's
+244|Voorblad
+245|Voeg foto's by
+246|meer toegelaat
+247|Om 'n foto te vervang, merk Verwyder by die ou een en voeg die nuwe by.
+248|Kanselleer hierdie bestelling en neem die geld terug?
+249|Kanselleer bestelling
+250|Geskil
+251|Die geld bly in die waarborgrekening. Die verkoper kan terugbetaal, of die koper kan bevestig; die beoordelaars sal oor die res besluit.
+252|Iets is fout
+253|Wat het verkeerd geloop?
+254|Open 'n geskil
+255|Verwyder prent
+256|Vee die besigheidsbladsy uit? Jou advertensies bly.
+257|Vee besigheidsbladsy uit
+258|Verwyder foto
+259|gekanselleer
+260|Bestelling gekanselleer. Jou USDC is terug in jou beursie.
+261|Geskil geopen. Die geld bly in die waarborgrekening totdat dit besleg is.
+262|Resensie verwyder.
+263|Advertensie opgedateer.
+264|Advertensie heropen.
+265|Advertensie gesluit. Jy kan dit enige tyd heropen.
+266|Advertensie uitgevee.
+267|Foto verwyder.
+268|Prent verwyder.
+269|Besigheidsbladsy uitgevee. Jou advertensies bly op jou profiel.
+270|Bestelling gekanselleer
+271|Stroom
+272|Range
+273|Boodskappe
+274|Boodskap
+275|Alle lande
+276|Plaaslike area
+277|Hele land
+278|Alles
+279|Bestelling
+280|Nuutste
+281|Meeste gelike
+282|Laagste prys
+283|Duim op
+284|Duim af
+285|Resensies
+286|Nog geen resensies nie. Net kopers wat 'n bestelling voltooi het, kan een skryf.
+287|Vra eers die verkoper
+288|Foto's (tot 6)
+289|Foto's word outomaties se grootte verander. Die eerste een is die voorblad.
+290|Stel jou besigheidsbladsy op
+291|Vervoerder (outomaties gevind)
+292|Jou resensie
+293|Skryf 'n resensie
+294|Sterre
+295|Hoe was dit?
+296|Kyk na wat ons uit jou CV gelees het
+297|Niks word gestoor voordat jy bevestig nie. Korrigeer enigiets wat verkeerd is. Die CV-lêer self word nie bewaar nie.
+298|Opskrif
+299|Stoor op my profiel
+300|Kanselleer
+301|Voeg by
+302|Jou besigheidsbladsy
+303|Besigheidsnaam
+304|Wat bied jy aan?
+305|'n Winkel, 'n werkswinkel, 'n praktyk, 'n plaasstalletjie: een bladsy wat saambring wat jy aanbied. Net die naam is nodig; voeg die res by wanneer jy wil.
+306|Oor die besigheid (opsioneel)
+307|Prent of logo (opsioneel)
+308|Sien die openbare bladsy
+309|Produkte
+310|Dienste
+311|Produkte en dienste
+312|Kos en plaaslike produkte
+313|Wysig
+314|Aangebied
+315|Besigheid
+316|wag vir 'n antwoord
+317|wil jou kontak
+318|Nog geen gesprekke nie. Gebruik Vra die verkoper op 'n advertensie, of Boodskap op 'n profiel.
+319|Oor
+320|Alle boodskappe
+321|Dit is 'n demo-burger en kan nie boodskappe beantwoord nie.
+322|Hierdie gesprek is gesluit.
+323|Jou versoek wag. Jy kan weer skryf sodra dit aanvaar is.
+324|Stel jouself voor. Die eerste boodskap is 'n kontakversoek.
+325|Skryf 'n boodskap
+326|Stuur
+327|Range en statistiek
+328|USDC in omloop
+329|Stand
+330|Verdien deur voltooide bestellings, goeie resensies, nagegaande kwalifikasies, stem en amp beklee. Terugbetalings verlaag dit.
+331|Niemand het nog punte nie.
+332|Openbare bydrae
+333|Belasting wat deur voltooide verkope in die nasionale skatkis betaal is.
+334|Nog geen belasting betaal nie.
+335|Ranglys van lande
+336|Handel per mark
+337|Nuweling
+338|Inwoner
+339|Vertroude burger
+340|Meester
+341|Pilaar van die land
+342|Jou foto
+343|Laai foto op
+344|Vul my profiel uit my CV in
+345|CV-lêer (PDF, Word .docx of teks)
+346|Lees my CV
+347|Ons lees dit, wys jou wat ons gevind het en jy bevestig. Die lêer word nie bewaar nie.
+348|Meester-teëlsetter, 12 jaar ondervinding
+349|Skakels na jou ander bladsye
+350|'n Bladsy vir jou winkel, werkswinkel of praktyk. Dit wys op jou profiel en bring saam wat jy aanbied.
+351|Foto gestoor.
+352|Jou besigheidsbladsy is gestoor.
+353|Dankie. Jou resensie is openbaar.
+354|Profiel uit jou CV ingevul. Gaan dit na en korrigeer enigiets wat verkeerd is.
+355|Paspoort
+356|Maak jou paspoort oop
+357|Tik om oop te maak
+358|Demo
+359|Welkom, burger. Dit is jou paspoort. Maak dit oop.
+360|Wysig my besonderhede
+361|Goewerneur
+362|Nog geen goewerneur nie
+363|Jy het gestem.
+364|Stem of stel jouself as kandidaat beskikbaar.
+365|Jou land, sy belasting en wat dit hou.
+366|Register
+367|Jou besonderhede en kwalifikasies.
+368|op lêer
+369|Koop dienste, goedere en plaaslike produkte.
+370|Werkswinkel
+371|Bied 'n diens of 'n produk aan.
+372|gelys
+373|Poskantoor
+374|Bestellings, aflewerings en spoornommers.
+375|Jou USDC, met elke beweging gelys.
+376|Geskilsentrum
+377|Geskille wat deur burgerbeoordelaars beslis word. Maak later oop.
+378|Doeane
+379|Handel tussen lande. Maak later oop.
+380|Jou eerste stappe
+381|Eis jou toets-USDC
+382|Sê waar jy woon en wat jy doen
+383|Bied 'n diens of 'n produk aan
+384|Stem vir 'n goewerneur
+385|Koop of verkoop een keer
+386|'n Burger het jou vir goewerneur voorgestel.
+387|Antwoord in die Vergadering
+388|Burgers kies elke maand die goewerneur. Die goewerneur stel die belasting binne vaste perke.
+389|Die eerste verkiesing beslis.
+390|Verander die belasting
+391|Perke: dienste 1 tot 5%, goedere 0.5 tot 2%. Geld net vir nuwe bestellings.
+392|Verkiesing
+393|Sluit op
+394|stemme uitgebring
+395|stemme
+396|Voorgestel deur
+397|Jou stem
+398|Stem
+399|Nog geen kandidate nie. Wees die eerste.
+400|het jou vir goewerneur voorgestel.
+401|Aanvaar
+402|Weier
+403|Trek my kandidaatskap terug
+404|Stel jouself as kandidaat beskikbaar
+405|Wat sal jy as goewerneur doen?
+406|Stel nog 'n burger voor
+407|Die nommer is op elke paspoort. Die burger moet aanvaar voordat hy of sy op die lys verskyn.
+408|Stel voor
+409|Net burgers van hierdie land kan hier stem.
+410|Staatskoerant
+411|Nog niks gepubliseer nie.
+412|Jy staan vir goewerneur.
+413|Voorstel gestuur. Dit verskyn op die lys sodra die burger aanvaar.
+414|Voorstel geweier.
+415|Jy is nie meer 'n kandidaat nie.
+416|Jou stem is aangeteken. Jy kan dit verander totdat die verkiesing sluit.
+417|Belasting opgedateer en in die staatskoerant gepubliseer.
+418|opgeskort
+419|Hierdie rekening is opgeskort. Skryf aan support@econarca.com.
+420|Soek
+421|Kategorie
+422|Alle kategorieë
+423|Soek advertensies
+424|Ontwerp
+425|Programmering
+426|Skryf en vertaling
+427|Onderrig
+428|Besigheid en rekeningkunde
+429|Foto en video
+430|Bou en herstelwerk
+431|Loodgieterswerk
+432|Elektries
+433|Verfwerk
+434|Kombuise en installasie
+435|Tuin
+436|Skoonmaak
+437|Huis
+438|Klere
+439|Ambagte
+440|Kos en drank
+441|Elektronika
+442|Skoonheid
+443|Fietse en sport
+444|Musiek
+445|Boeke
+446|Meubels
+447|Bakkery
+448|Vrugte en groente
+449|Suiwel en eiers
+450|Maaltye
+451|Heuning en preserwe
+452|Ander
+453|Nooi
+454|Jou uitnodigingskakel
+455|Deel hierdie skakel. Mense wat daardeur aansluit, is jou ingeleide burgers.
+456|Burgers wat jy ingelei het
+457|Nog niemand nie.
+458|Elke maand word 49% van die platform se wins onder burgers volgens bydrae gedeel: kommissie van burgers wat jy ingelei het (hul eerste 24 maande) plus 70% van die kommissie op jou eie verkope, verhoog deur lojaliteit. Niks word net vir aanmeldings betaal nie.
+459|aangesluit
+460|Invoerreg
+461|Goedere wat uit 'n ander land gekoop word, betaal 'n invoerreg aan die koper se land. Elke regering stel sy eie tarief, van 0 tot 5%.
+462|Uitvoer
+463|Invoer
+464|Handel tussen lande
+465|Word outomaties aan die verkoper vrygestel op
+466|tensy jy 'n geskil open.
+467|Vee my rekening uit
+468|Jou profiel, advertensies, boodskappe en besigheidsbladsy word verwyder. Bestellings en resensies bly sonder jou naam. Dit kan nie ongedaan gemaak word nie.
+469|Voltooi of kanselleer eers jou oop bestellings.
+470|Rekening uitgevee.
+471|Invoerreg %
+472|voltooide verkope
+473|Kopieer
+474|Betaling in fases (opsioneel)
+475|Vir werk wat in stappe gedoen word. Die koper betaal alles in die waarborgrekening en stel elke fase vry wanneer dit klaar is.
+476|Fase
+477|Aandeel %
+478|Elke fase het 'n naam en 'n aandeel in persent nodig.
+479|Fases is net vir dienste en werk ter plaatse.
+480|Gebruik twee tot vier fases van minstens 5% elk wat saam 100% maak.
+481|Hierdie fase kan nie vrygestel word nie.
+482|Stel die fases in volgorde vry.
+483|In fases betaal
+484|Stel hierdie fase vry
+485|vrygestel
+486|in waarborgrekening
+487|Fase aan die verkoper vrygestel.
+488|Aan die koper terugbetaal
+489|Koerant
+490|Kennisgewings en werkaanbiedinge van burgers, langs die amptelike staatskoerant.
+491|Kennisgewing
+492|Werkaanbod
+493|Gesoek
+494|Geleentheid
+495|Almal
+496|Plaas 'n kennisgewing
+497|Soort
+498|Teks
+499|Net burgers van hierdie land kan in sy koerant plaas.
+500|Gee die kennisgewing 'n titel.
+501|Kies 'n soort kennisgewing.
+502|Drie kennisgewings per dag is die limiet.
+503|Jou kennisgewing is in die koerant.
+504|Kennisgewing verwyder.
+505|Nog geen kennisgewings nie. Wees die eerste om een te plaas.
+506|Lees die koerant
+507|Amptelike staatskoerant
+508|Maatskappy
+509|'n Maatskappy is 'n openbare naam en 'n span. Elke persoon word steeds vir sy of haar eie advertensies betaal.
+510|Uitnodigings
+511|nooi jou om aan te sluit by
+512|Stig 'n maatskappy
+513|Maatskappynaam
+514|Oor die maatskappy
+515|Stig die maatskappy
+516|Mense
+517|Stigter
+518|Lid
+519|genooi
+520|Nooi 'n burger
+521|Wysig die maatskappy
+522|Maak hierdie maatskappy toe? Sy advertensies bly by hul verkopers.
+523|Maak die maatskappy toe
+524|Verlaat die maatskappy
+525|Nog niks onder hierdie naam aangebied nie.
+526|Bied dit onder die maatskappynaam aan
+527|Aangebied deur
+528|Werk by
+529|Nooi na my maatskappy
+530|uitnodiging(s) wag vir jou antwoord.
+531|Werk saam met ander onder een naam.
+532|Maatskappy gestig. Nooi die mense met wie jy werk.
+533|Gestoor.
+534|Uitnodiging gestuur. Dit verskyn op hul paspoort.
+535|Welkom by die maatskappy.
+536|Uitnodiging geweier.
+537|Jy het die maatskappy verlaat.
+538|Uit die maatskappy verwyder.
+539|Maatskappy toegemaak.
+540|Gee die maatskappy 'n naam.
+541|Jy behoort reeds aan 'n maatskappy. Verlaat dit eers.
+542|'n Maatskappy met hierdie naam bestaan reeds.
+543|Net die stigter kan dit doen.
+544|Geen burger het daardie nommer nie.
+545|'n Maatskappy kan vir eers tot 50 mense hê.
+546|Hierdie uitnodiging is nie meer oop nie.
+547|Die stigter kan nie weggaan nie. Maak eerder die maatskappy toe.
+548|Burgemeester
+549|Nog geen burgemeester nie
+550|Die burgemeester praat namens die stad. Elke maand verkies deur die burgers wat hier woon.
+551|'n Burgemeester word verkies sodra drie burgers hier woon.
+552|burgers woon hier
+553|Wat sal jy as burgemeester doen?
+554|Stel jou stad in jou besonderhede om hier deel te neem.
+555|Niemand woon nog hier nie.
+556|Advertensies uit hierdie stad
+557|Nog niks uit hierdie stad aangebied nie.
+558|Net burgers wat in hierdie stad woon, kan dit doen.
+559|Jy is op die lys van kandidate.
+560|Kandidaatskap teruggetrek.
+561|Jou stem is aangeteken.
+562|Hierdie kandidaat is nie op die lys nie.
+563|Aangekondigde kommissieverandering
+564|Nuwe tariewe geld vir bestellings wat gekoop is vanaf
+565|Vandag
+566|Stad, dorp of dorpie
+567|Tik jou stad, dorp of dorpie. Voeg die gemeente of distrik by om die lys te beperk.
+568|Plekname: GeoNames, CC BY 4.0.
+569|Groepe
+570|Kom bymekaar rondom 'n beroep, 'n belangstelling of 'n plek. Plaas, lewer kommentaar en ontmoet die ander lede.
+571|versoek(e) om aan te sluit wag vir jou antwoord.
+572|Soek groepe
+573|Onderwerp
+574|Alle onderwerpe
+575|Net my land
+576|My groepe
+577|Wêreldwyd
+578|geslote groep
+579|lede
+580|aangevra
+581|Geen groepe stem ooreen nie. Begin die eerste een.
+582|Begin 'n groep
+583|Naam van die groep
+584|Waaroor gaan die groep?
+585|Vir wie is dit?
+586|Geslote groep: mense vra om aan te sluit en net lede lees die plasings
+587|Begin die groep
+588|Begin deur
+589|Meld aan om aan te sluit
+590|Vra om aan te sluit
+591|Sluit by die groep aan
+592|Trek die versoek terug
+593|Verlaat die groep
+594|Alle groepe
+595|Deel iets met die groep
+596|Foto (opsioneel)
+597|Plaas
+598|Dit is 'n geslote groep. Sy plasings word net deur lede gelees.
+599|Skryf 'n kommentaar
+600|Hierdie plasing verwyder?
+601|Verwyder plasing
+602|Nog niks geplaas nie. Wees die eerste.
+603|Lede
+604|Eienaar
+605|Wysig die groep
+606|Vee hierdie groep en sy plasings uit?
+607|Vee die groep uit
+608|groep(e) waaraan jy behoort.
+609|Ontmoet mense wat jou beroep of belangstelling deel.
+610|Ambagte en konstruksie
+611|Boerdery en tuinmaak
+612|Kos en kook
+613|Tegnologie
+614|Ambagte en maak
+615|Plaaslike lewe
+616|Kultuur en kunste
+617|Sport en buitelewe
+618|Leer en tale
+619|Groep geskep. Deel sy bladsy om mense te lok.
+620|Jy is in die groep.
+621|Versoek gestuur. Die eienaar van die groep besluit.
+622|Jy het die groep verlaat.
+623|Uit die groep verwyder.
+624|Groep uitgevee.
+625|Gee die groep 'n naam.
+626|'n Groep met hierdie naam bestaan reeds.
+627|Jy kan tot vyf groepe bestuur.
+628|Net die eienaar van die groep kan dit doen.
+629|Sluit eers by die groep aan.
+630|Hierdie groep bestaan nie meer nie.
+631|Die eienaar kan nie weggaan nie. Vee eerder die groep uit.
+632|Skryf iets of voeg 'n foto by.
+633|Twintig plasings per dag is die limiet.
+634|Hierdie plasing bestaan nie meer nie.
+635|Skryf eers 'n kommentaar.
+636|Jy kan nie hierdie plasing verwyder nie.
+637|Jy kan nie hierdie kommentaar verwyder nie.
+638|Koop en verkoop
+639|My land
+640|Die hele ekonomie
+641|Hulp
+642|Koop
+643|My besigheidsbladsy
+644|Landsbladsy
+645|My stad
+646|Kieslys
+647|Hoe dit werk
+648|Wys my rond
+649|Alles wat aangebied word: dienste, werk ter plaatse, winkelgoedere, tweedehandse items en plaaslike kos. Filtreer volgens land, stad, mark of kategorie.
+650|Bied 'n diens, 'n werk wat jy kan doen, 'n produk of iets wat jy nie meer nodig het nie aan. Jy stel die prys; kopers betaal in 'n waarborgrekening.
+651|Wysig, onderbreek of vee uit wat jy aanbied, en vervang die foto's.
+652|Wat jy gekoop en wat jy verkoop het. Merk as afgelewer, bevestig, stel 'n fase vry, kanselleer, betaal terug of open hier 'n geskil.
+653|Jou saldo en elke betaling in en uit. In die proef eis jy hier gratis toets-USDC.
+654|Private gesprekke. 'n Nuwe kontak vra eers; jy aanvaar of weier.
+655|'n Openbare bladsy vir jou winkel, werkswinkel of diens, met jou advertensies daarop.
+656|Werk saam met ander onder een naam. Nooi mense; elkeen word steeds vir sy of haar eie advertensies betaal.
+657|Jou land se vyf markte, sy skatkis, sy goewerneur en die nuutste advertensies.
+658|Kies elke maand die goewerneur, stel jouself as kandidaat beskikbaar, en sien die belasting wat die goewerneur stel.
+659|Kennisgewings, werkaanbiedinge en geleenthede wat burgers plaas, langs die amptelike staatskoerant.
+660|Die mense en advertensies van jou stad of dorp, en sy verkose burgemeester.
+661|Geskille tussen koper en verkoper word deur drie burgers beslis wat geloot word. Jy kan opgeroep word om te dien.
+662|Die invoerreg wat elke land op goedere hef wat uit die buiteland gekoop word, en die handel tussen lande.
+663|Burgers met die beste stand, die grootste bydraers, en hoe lande vergelyk.
+664|Jou uitnodigingskakel, en die maandelikse bonus wat gedeel word met burgers wat werklike handel inbring.
+665|Jou tuiste: identiteit, stand, die seëls wat jy verdien het en die deure na elke instelling.
+666|Foto, plek, beroep, kwalifikasies, CV, sosiale skakels en wagwoord.
+667|Hoe ander burgers jou sien.
+668|Die kaart: kontinente, lande en stede. Gaan enige oop land in om rond te kyk.
+669|Alle lande met hul burgers, uitset en belastingkoerse.
+670|Bewys dat elke eenheid geld verantwoord word, en enige aangekondigde verandering van kommissie.
+671|Alles in Econarca, en waarvoor elke deel is.
+672|Wat Econarca is, jou eerste tien minute, en hoe 'n aankoop werk.
+673|'n Kort toer deur die kieslys. Dit neem 'n halwe minuut.
+674|Skryf aan ons wanneer iets onduidelik is of nie werk nie.
+675|Hoe Econarca werk
+676|Econarca is 'n land van mense wat werklike dinge met mekaar verhandel: dienste, werk ter plaatse, winkelgoedere, tweedehandse items en plaaslike kos.
+677|Jy is 'n burger van jou land. Burgers kies 'n goewerneur, betaal 'n klein belasting op wat hulle verkoop, en besleg geskille deur hul eie geskilsentrum.
+678|Tydens die proef is alle geld toets-USDC. Niks hier kos of verdien nog regte geld nie.
+679|Jou eerste tien minute
+680|Kry jou paspoort
+681|Registreer, kies jou land en jou stad, dorp of dorpie.
+682|Maak die Beursie oop en neem die gratis toetsgeld, sodat jy kan probeer koop.
+683|Sê wat jy doen
+684|Voeg jou beroep, vaardighede, 'n foto en jou kwalifikasies by, of laai jou CV op.
+685|Bied iets aan
+686|Maak Verkoop oop en lys 'n diens, 'n werk, 'n produk of 'n item, met foto's en 'n prys.
+687|Koop iets
+688|Vind dit onder Koop en betaal. Die geld wag in 'n waarborgrekening totdat jy ontvang wat jy voor betaal het.
+689|Neem deel
+690|Stem vir jou goewerneur, sluit by 'n groep aan, lees die koerant.
+691|Hoe 'n aankoop werk
+692|Jy betaal. Die geld verlaat jou beursie en wag in 'n waarborgrekening. Die verkoper kan dit nog nie aanraak nie.
+693|Die verkoper lewer af en merk die bestelling as afgelewer, met 'n spoornommer vir pakkette.
+694|Jy bevestig en die verkoper word betaal. As jy 7 dae lank niks doen nie, word die bestelling vanself vrygestel.
+695|As iets verkeerd is, open 'n geskil. Die verkoper kan jou terugbetaal, of drie beoordelaars uit die burgers besluit.
+696|Waarheen die geld gaan
+697|Die koper betaal die gelyste prys. Die verkoper ontvang dit min die platformkommissie en die land se belasting; albei word op elke advertensie gewys voordat jy koop.
+698|Die belasting gaan na die skatkis van die verkoper se land. Die tariewe is openbaar, en die goewerneur kan dit net binne vaste perke verander.
+699|Wat elke kieslys doen
+700|Vrae? Skryf aan
+701|Welkom by Econarca
+702|Alles wat burgers aanbied, naby jou of oral.
+703|Bied jou werk, jou produkte of dinge aan wat jy nie meer nodig het nie.
+704|Volg wat jy gekoop en verkoop het. Bevestig, of open 'n geskil.
+705|Jou identiteit en die deure na jou land se instellings.
+706|Dit is jou saldo. Tik daarop om die beursie oop te maak.
+707|Elke deel van Econarca, met 'n reël oor waarvoor dit is. Die gids is ook daar.
+708|Volgende
+709|Slaan oor
+710|Klaar
+711|Wat is hierdie bladsy?
+712|Besighede
+713|Besighede en professionele persone
+714|Winkels, werkswinkels, plase en professionele persone volgens land, stad en beroep.
+715|Professionele persone
+716|Veld
+717|Alle velde
+718|Beroep
+719|Alle beroepe
+720|Naam of diens
+721|bied aan
+722|Niemand stem nog ooreen nie. Verander die filters.
+723|Geen besigheid stem ooreen nie. Verander die filters of skep joune.
+724|Beroep of bedryf
+725|Kies die naaste een
+726|Dienste of produkte, deur kommas geskei (opsioneel)
+727|Met 'n beroep verskyn jou bladsy in die gids van besighede onder daardie beroep en jou stad.
+728|Konstruksie en opknapping
+729|Algemene bouer
+730|Messelaar en klipwerker
+731|Skrynwerker en timmerman
+732|Dakwerker
+733|Teëlsetter
+734|Pleisteraar en gipsplaatinstalleerder
+735|Verwer en dekorateur
+736|Vloerleier
+737|Venster- en deurpasser
+738|Isolasie- en fasadeinstalleerder
+739|Beton en fondamente
+740|Steierbouer
+741|Sloping en uitgrawing
+742|Bestrating- en landskapaannemer
+743|Argitek
+744|Struktuuringenieur
+745|Landmeter
+746|Terreinbestuurder
+747|Binneshuisontwerper
+748|Installasies en huisherstelwerk
+749|Loodgieter
+750|Elektrisiën
+751|Verwarmingsingenieur
+752|Gaspasser
+753|Lugversorging en ventilasie
+754|Sonpaneelinstalleerder
+755|Slotmaker
+756|Toestelherstel
+757|Handlanger
+758|Skoorsteenveër
+759|Plaagbeheer
+760|Alarm- en kamerainstalleerder
+761|Putboor en watersisteme
+762|Hysbak-tegnikus
+763|Skoonmaak, tuin en huishouding
+764|Huisskoonmaak
+765|Kantoor- en kommersiële skoonmaak
+766|Vensterskoonmaak
+767|Mat- en bekledingskoonmaak
+768|Wasgoed en stryk
+769|Tuinier
+770|Boomchirurg
+771|Huishulp
+772|Verhuising
+773|Afval- en puinverwydering
+774|Sneeuopruiming
+775|Voertuie en vervoer
+776|Motorwerktuigkundige
+777|Motorelektrisiën
+778|Panelklopper en motorverfwerk
+779|Bandediens
+780|Motorwas en skoonmaak
+781|Voertuiginspeksie
+782|Motorfietsherstel
+783|Fietsherstel
+784|Taxi en private bestuurder
+785|Koerier en aflewering
+786|Vragvervoer
+787|Bus- en touringbusbestuurder
+788|Sleep- en padhulp
+789|Rybestuurder-instrukteur
+790|Motor- en bakkieverhuring
+791|Plaasmasjinerieherstel
+792|Bootherstel en -dienste
+793|Boerdery, bosbou en visvangs
+794|Saaiboer
+795|Groentekweker
+796|Vrugtekweker
+797|Veeboer
+798|Melkboer
+799|Pluimvee en eiers
+800|Byeboer
+801|Wynboer
+802|Skaapwagter
+803|Visser en viskweker
+804|Bosbouer en houtkapper
+805|Plantkwekery
+806|Plaasaannemer
+807|Sampioenkweker
+808|Kruie- en blommekweker
+809|Landbou-ekonoom
+810|Gebak en koeke
+811|Slagter
+812|Kaasmaker
+813|Restaurant
+814|Kafee
+815|Kitskos en wegneemetes
+816|Spyseniering
+817|Kok
+818|Kroegman en barista
+819|Kelner
+820|Preserwe en tuisgemaakte kos
+821|Brouery, wynkelder of stokery
+822|Kruideniersware-winkel
+823|Markstalletjie
+824|Meul-eienaar
+825|Roomys en lekkers
+826|Winkels en goedere
+827|Klere en skoene
+828|Elektronika en foons
+829|Rekenaars en bykomstighede
+830|Huis- en tuingoedere
+831|Boumateriaal
+832|Gereedskap en hardeware
+833|Boeke en skryfbehoeftes
+834|Speelgoed en kindergoedere
+835|Sportgoedere
+836|Skoonheidsmiddels en parfuum
+837|Juweliersware en horlosies
+838|Blomme en plante
+839|Troeteldierbenodigdhede
+840|Apteek en gesondheidsprodukte
+841|Antiek en versamelstukke
+842|Motoronderdele
+843|Tweedehandse winkel
+844|Geskenke en aandenkings
+845|Musiekinstrumente
+846|Aanlynwinkel
+847|Ambagte en vervaardiging
+848|Kleremaker en naaister
+849|Skoenmaker
+850|Meubelmaker
+851|Smid en metaalwerker
+852|Sweiser
+853|Pottebakker en keramiek
+854|Glaswerker
+855|Goudsmid en juwelier
+856|Leerwerker
+857|Bekleder
+858|Drukkery
+859|Klipkapper
+860|Brei en tekstiele
+861|Kers- en seepmaker
+862|Speelgoedmaker
+863|Masjinis en CNC-operateur
+864|3D-druk
+865|Verpakkingmaker
+866|Fabrieksoperateur
+867|Horlosieherstel
+868|Foon- en elektronikaherstel
+869|Tegnologie en sagteware
+870|Sagteware-ontwikkelaar
+871|Webontwikkelaar
+872|Mobiele-toepassing-ontwikkelaar
+873|Speletjie-ontwikkelaar
+874|Data-ontleder
+875|KI- en masjienleer-ingenieur
+876|Stelseladministrateur
+877|Kuberveiligheidspesialis
+878|IT-ondersteuning en rekenaarherstel
+879|Netwerkinstalleerder
+880|Databasisadministrateur
+881|Sagteware-toetser
+882|UX- en UI-ontwerper
+883|Elektronika- en ingebedde ingenieur
+884|Robotika-ingenieur
+885|Wolk- en gasheerdienste
+886|Ontwerp, media en kunste
+887|Grafiese ontwerper
+888|Illustreerder
+889|Fotograaf
+890|Videograaf en video-redigeerder
+891|Animator en 3D-kunstenaar
+892|Musikant
+893|Sanger
+894|DJ en klanktegnikus
+895|Akteur en vertolker
+896|Skilder en beeldhouer
+897|Skrywer en kopieskrywer
+898|Joernalis
+899|Vertaler en tolk
+900|Stemkunstenaar
+901|Modeontwerper
+902|Tatoeëerder
+903|Redakteur en proefleser
+904|Bemarking en verkope
+905|Digitale bemarking
+906|Sosialemedia-bestuurder
+907|SEO-spesialis
+908|Advertering
+909|Skakeling met die publiek
+910|Verkoopsagent
+911|Marknavorsing
+912|Geleentheidspromotor
+913|Handelsmerk-konsultant
+914|Skakelsentrum en kliëntediens
+915|Besigheid, finansies en reg
+916|Rekenmeester
+917|Boekhouer
+918|Belastingadviseur
+919|Ouditeur
+920|Prokureur
+921|Notaris
+922|Finansiële konsultant
+923|Versekeringsagent
+924|Besigheidskonsultant
+925|Werwing en menslike hulpbronne
+926|Projekbestuurder
+927|Virtuele assistent
+928|Sekretaresse en kantooradministrasie
+929|Eiendomsagent
+930|Eiendomsbestuurder
+931|Doeane-agent
+932|Lenings- en verbandmakelaar
+933|Maatskappystigter of -bestuurder
+934|Onderwys en opleiding
+935|Skoolonderwyser
+936|Privaat tutor
+937|Taalonderwyser
+938|Musiekonderwyser
+939|Kleuterskoolonderwyser
+940|Universiteitsdosent
+941|Beroepsopleier
+942|Sportafrigter
+943|Dansonderwyser
+944|Eksamenvoorbereiding
+945|Spesiale-behoeftes-opvoeder
+946|Bibliotekaris
+947|Aanlynkursus-skepper
+948|Gesondheid en sorg
+949|Dokter
+950|Tandarts
+951|Verpleegster
+952|Apteker
+953|Fisioterapeut
+954|Sielkundige en terapeut
+955|Oogkundige
+956|Dieetkundige
+957|Vroedvrou
+958|Bejaardesorg
+959|Kinderoppasser
+960|Masseur
+961|Veearts
+962|Tandtegnikus
+963|Paramedikus
+964|Spraakterapeut
+965|Mediese laboratoriumtegnikus
+966|Skoonheid en welstand
+967|Haarkapper
+968|Barbier
+969|Skoonheidsterapeut
+970|Manikuur en pedikuur
+971|Grimeerkunstenaar
+972|Spa en sauna
+973|Persoonlike afrigter
+974|Joga- en pilates-instrukteur
+975|Toerisme, gasvryheid en geleenthede
+976|Hotel of gastehuis
+977|Plattelandse toerisme
+978|Toergids
+979|Reisagent
+980|Geleentheidsbeplanner
+981|Troudienste
+982|Kinderverdienaar
+983|Lokaalverhuring
+984|Kampeer
+985|Berg- en skigids
+986|Ontvangsdame
+987|Energie, nywerheid en omgewing
+988|Elektriese ingenieur
+989|Meganiese ingenieur
+990|Chemiese ingenieur
+991|Siviele ingenieur
+992|Nywerheidstegnikus
+993|Mynbou en steengroefwerk
+994|Olie en gas
+995|Hernubare energie
+996|Water en riool
+997|Herwinning en afvalbestuur
+998|Omgewingskonsultant
+999|Laboratoriumtegnikus
+1000|Gehalte-inspekteur
+1001|Gesondheid-en-veiligheid-beampte
+1002|Logistiek en handel
+1003|Pakhuiswerker
+1004|Vragagent
+1005|Groothandelaar
+1006|Pakker
+1007|Versender
+1008|Posdienste
+1009|Skeepvaart- en hawediens
+1010|Lugvaartdienste
+1011|Spoorwegdienste
+1012|Vurkhyserbestuurder
+1013|Openbare diens en gemeenskap
+1014|Staatsamptenaar
+1015|Maatskaplike werker
+1016|Sekuriteitswag
+1017|Brandweerman en redder
+1018|Polisiebeampte
+1019|Militêr
+1020|Geestelike
+1021|Liefdadigheids- en NRO-werker
+1022|Begrafnisdienste
+1023|Gemeenskapsorganiseerder
+1024|Diere en troeteldiere
+1025|Hondeafrigter
+1026|Troeteldierversorger
+1027|Troeteldieroppasser en hondeloper
+1028|Dieretelers
+1029|Rybasis en stalle
+1030|Hoefsmid
+1031|Wetenskap en navorsing
+1032|Navorser
+1033|Bioloog
+1034|Chemikus
+1035|Fisikus
+1036|Wiskundige en statistikus
+1037|Geoloog
+1038|Ekonoom
+1039|Historikus en argeoloog
+1040|Weerkundige
+1041|Student
+1042|Afgetree
+1043|Huisvrou of huisman
+1044|Werksoeker
+1045|Algemene arbeider
+1046|Seisoenwerker
+1047|Vryskut
+1048|Ander beroep
+1049|Wys my besigheidsbladsy in Google en ander soekenjins
+1050|Wys my profiel in Google en ander soekenjins
+1051|Wys my advertensies in Google en ander soekenjins
+1052|Jy besluit. Skakel enige van die twee enige tyd af; soekenjins laat die bladsy val met hul volgende besoek.
+1053|Besig om te stuur…
+1054|Besig om op te laai
+1055|Die foto is groter as 20 MB. Kies 'n kleiner een.
+1056|Dit is nie gestuur nie. Gaan jou verbinding na en probeer weer.
+1057|wat hierdie instelling is
+1058|Waarvoor dit is
+1059|Wie dit bestuur
+1060|Wat jy hier kan doen
+1061|Die geld
+1062|Die tuiste van jou land: sy markte, instellings en mense.
+1063|Die burgers. Hulle kies elke maand 'n goewerneur; niemand besit 'n land nie.
+1064|Blaai deur die vyf markte, maak die instellings oop, ontmoet besighede en groepe, lees die koerant.
+1065|'n Klein belasting op elke verkoop gaan na die land se skatkis. Burgers besluit hoe dit bestee word.
+1066|Waar die land regeer word: verkiesings, belasting en die amptelike staatskoerant.
+1067|Die goewerneur, vir een maand verkies deur die burgers, een stem elk.
+1068|Stem, stel jouself as kandidaat beskikbaar, stel nog 'n burger voor, en lees elke besluit in die staatskoerant.
+1069|Die goewerneur stel die belasting op verkope (dienste 1 tot 5%, goedere 0.5 tot 2%) en die invoerreg (0 tot 5%). Die geld gaan na die skatkis, nooit na die goewerneur nie.
+1070|Die land se openbare geld: elke eenheid wat ingesamel en elke eenheid wat bestee is, in die openbaar.
+1071|Die goewerneur stel elke betaling voor; die burgers keur dit goed of weier dit deur te stem.
+1072|Sien waar die geld vandaan gekom het, stem oor bestedingsvoorstelle, en gaan elke betaling na.
+1073|Net vyf doeleindes word toegelaat: toelaes vir nuwelinge, bevordering van plaaslike verkopers, opleiding, kompetisieprysie en openbare werke. Die goewerneur kan nie daaruit betaal word nie.
+1074|Waar 'n meningsverskil tussen 'n koper en 'n verkoper besleg word.
+1075|Drie burgers wat vir elke saak geloot word. Nie die operateur nie, nie die goewerneur nie.
+1076|As jy opgeroep word, lees albei kante en stem. As jy in 'n geskil is, stel jou saak op die bestelling.
+1077|Die betwiste betaling bly in die waarborgrekening totdat die beoordelaars besluit wie dit ontvang. Beoordelaars word nog nie betaal nie.
+1078|Die grens tussen lande: wat elkeen hef op goedere wat uit die buiteland gekoop word.
+1079|Elke land se goewerneur stel sy invoerreg, tussen 0 en 5%.
+1080|Vergelyk regte en sien hoeveel elke land aan die ander verkoop en by hulle koop.
+1081|Die reg word deur die koper bo-op die prys betaal en gaan na die skatkis van die koper se land. Dienste kruis grense gratis.
+1082|Die land se mededelingbord: kennisgewings, werkaanbiedinge, gesoek-advertensies en geleenthede.
+1083|Enige burger kan plaas, tot drie kennisgewings per dag. Die staatskoerant langsaan is die amptelike rekord.
+1084|Plaas 'n kennisgewing, antwoord een per boodskap, en volg wat die regering besluit het.
+1085|Plaas is gratis.
+1086|Die openbare syfers van die hele ekonomie, dieselfde vir almal.
+1087|Niemand wysig dit nie: dit word uit die grootboek en die bestellings getel.
+1088|Sien hoeveel geproduseer en verhandel word, waar, en hoe lande vergelyk.
+1089|Elke bedrag wat gewys word, is toets-USDC tydens die proef.
+1090|Jou stad, dorp of dorpie: sy mense, besighede en advertensies.
+1091|'n Burgemeester wat elke maand verkies word, sodra drie burgers hier woon.
+1092|Vind plaaslike besighede en bure, stel jouself vir burgemeester beskikbaar, stem.
+1093|'n Stad het nog nie sy eie begroting nie; openbare geld word deur die land se skatkis gehou.
+1094|Die bewys dat die geld klop.
+1095|Die grootboek self: elke betaling word twee keer neergeskryf, en die totale moet ooreenstem.
+1096|Gaan na dat die geld wat uitgereik is gelyk is aan die geld wat gehou word, en sien enige aangekondigde verandering van kommissie.
+1097|Die platformkommissie (1.5 tot 5% volgens mark) betaal vir bedieners, ontwikkeling en ondersteuning; 49% van die wins word deur die bydraebonus met burgers gedeel.
+1098|Elke land bestee sy skatkis slegs deur 'n openbare stemming: die goewerneur stel 'n betaling voor en die burgers keur dit goed of weier dit.
+1099|Die land se openbare geld: waar dit vandaan gekom het, en die uitgawes waaroor burgers stem.
+1100|Wag vir 'n stem
+1101|Inkomste volgens bron
+1102|Belasting op
+1103|Totaal ingesamel
+1104|Uitbetaal
+1105|Bestedingsvoorstelle
+1106|'n Voorstel slaag met meer ja as nee en minstens drie kiesers. Dan word die betaling outomaties gedoen.
+1107|aan
+1108|Stemming sluit op
+1109|Ja
+1110|Nee
+1111|Trek die voorstel terug
+1112|Nog geen voorstelle nie.
+1113|Stel 'n betaling voor
+1114|Doel
+1115|Bedrag (USDC)
+1116|Ontvanger (burgernommer)
+1117|Hoekom hierdie betaling?
+1118|Een betaling kan hoogstens 30% van die skatkis wees.
+1119|Die goewerneur kan nie die ontvanger wees nie.
+1120|Voorstelle waaroor besluit is
+1121|Nog geen betaling is gedoen nie.
+1122|Nuutste bewegings
+1123|Niks het nog beweeg nie.
+1124|Toelaes vir nuwelinge
+1125|Bevordering van plaaslike verkopers
+1126|Opleiding
+1127|Kompetisieprysie
+1128|Openbare werke
+1129|geweier
+1130|verval
+1131|teruggetrek
+1132|Net die goewerneur kan 'n betaling voorstel.
+1133|Kies 'n doel.
+1134|Die ontvanger moet 'n burger van hierdie land wees.
+1135|Verduidelik die betaling in 'n sin of twee.
+1136|Voer 'n bedrag in wat die skatkis kan dek.
+1137|Tot drie voorstelle kan tegelyk oop wees.
+1138|Hierdie voorstel is gesluit.
+1139|Die ontvanger kan nie oor hierdie betaling stem nie.
+1140|Voorstel gepubliseer. Burgers kan drie dae lank stem.
+1141|Voorstel teruggetrek.
+1142|Adres van my openbare bladsy
+1143|Adres van my besigheidsbladsy
+1144|Letters, syfers en koppeltekens. Dit is die skakel wat jy deel.
+1145|Skakel om te deel
+1146|Voeg 'n produk of diens by
+1147|Gebruik 3 tot 30 letters, syfers of koppeltekens vir jou adres.
+1148|Hierdie adres is geneem. Kies 'n ander.
+1149|Gebruik 3 tot 40 letters, syfers of koppeltekens vir die adres van jou besigheid.
+1150|Sentraal-Amerika en die Karibiese Eilande
+1151|Ek is beskikbaar vir werk
+1152|Watter werk, wanneer en waar
+1153|Teëlwerk en verfwerk, naweke, binne 30 km van Cluj
+1154|Jy het nie 'n besigheidsbladsy nodig nie. Burgers wat werkers soek, sien jou onder Besighede, Professionele persone, Beskikbaar vir werk.
+1155|Wys my CV op my openbare bladsy
+1156|Wys my profiel en my CV in Google en ander soekenjins
+1157|My CV
+1158|Werkservaring, opleiding en tale. Voeg dit met die hand by of lees dit uit jou CV-lêer in Paspoortbesonderhede.
+1159|Werkservaring
+1160|Opleiding
+1161|Tale
+1162|Voeg werkservaring by
+1163|Voeg opleiding by
+1164|Voeg 'n taal by
+1165|Vlak
+1166|moedertaal, vlot, B2
+1167|Posbenaming
+1168|Kursus of graad
+1169|Werkgewer
+1170|Skool of universiteit
+1171|Stad en land
+1172|Vanaf jaar
+1173|Tot jaar
+1174|leeg = tot nou
+1175|Wat jy gedoen het
+1176|Wat jy studeer het
+1177|Voeg by my CV
+1178|nou
+1179|Beskikbaar vir werk
+1180|Net jy sien jou CV hier. Skakel dit aan in My besonderhede om dit aan almal te wys.
+1181|Ons kon geen gedateerde werk- of opleidingsreëls in hierdie lêer vind nie. Jy kan dit met die hand byvoeg onder My CV.
+1182|Skryf ten minste die titel.
+1183|Jou CV het reeds 60 reëls. Verwyder eers een.
+1184|By jou CV gevoeg.
+1185|CV-reël gestoor.
+1186|Van jou CV verwyder.
+1187|In die skatkis
+1188|Elke voltooide bestelling betaal 'n klein belasting aan die land, en kopers uit die buiteland betaal invoerreg. Daardie geld wag hier totdat die burgers besluit hoe om dit te bestee.
+1189|Waar dit vandaan kom
+1190|Uitbetaal volgens burgers se besluit
+1191|Hoe die geld bestee word
+1192|Niemand bestee die skatkis alleen nie. Elke ronde gaan deur vyf stappe, elk met 'n sperdatum, en elke stap is openbaar.
+1193|Nou, tot
+1194|Ronde
+1195|Lees die voorstelle hieronder en ondersteun dié wat jy wil hê. Wanneer die voorstelle-dae eindig, gaan die vyf met die meeste steun vorentoe.
+1196|Begroting van hierdie ronde
+1197|die helfte van die skatkis
+1198|Die goewerneur en die raad besluit hoeveel van die ronde se begroting elk van die vyf ontvang. Die bedrae gaan na die burgers se stemming wanneer die goewerneur en 'n meerderheid van die raad geteken het. As hulle nie betyds besluit nie, word die bedrae bepaal in verhouding tot die steun wat elke voorstel ontvang het.
+1199|Tot dusver bepaal
+1200|gevra
+1201|Stoor en teken die bedrae
+1202|Teken die verdeling
+1203|Geteken deur
+1204|/
+1205|Dit is hoe die goewerneur en die raad voorstel om die geld te verdeel. Stem ja om dit te betaal, nee om die geld in die skatkis te hou. Minstens 51% van die geweegde stemme beslis; minstens vyf burgers moet stem.
+1206|Die goewerneur het nie betyds besluit nie, daarom is die bedrae in verhouding tot steun bepaal.
+1207|Totaal
+1208|kiesers
+1209|Ja, betaal dit
+1210|Nee, hou die geld
+1211|Jy kan dit verander totdat die stemming sluit.
+1212|Jou stem tel
+1213|Dit groei met jou stand, tot drie keer.
+1214|Voorstelle
+1215|Die finale vyf
+1216|Geld gaan na
+1217|steun
+1218|Trek terug
+1219|Ondersteun
+1220|Nog geen voorstel in hierdie ronde nie. Enige burger met die rang van Inwoner kan die eerste een maak.
+1221|Stel voor hoe om die geld te gebruik
+1222|Waarvoor is die geld?
+1223|Waarvoor sal die geld betaal, en wat kry burgers?
+1224|Wie ontvang die geld?
+1225|'n Besigheid van hierdie land
+1226|'n Burger
+1227|Bedrag gevra (USDC)
+1228|Tot die ronde se begroting
+1229|Een voorstel per burger per ronde. Die goewerneur en die raad kan nie geld ontvang nie.
+1230|Publiseer die voorstel
+1231|Om voor te stel, het jy die rang van Inwoner (20 punte stand) en 14 dae as burger nodig. Tot dan kan jy voorstelle ondersteun.
+1232|Goewerneur en raad
+1233|Die verkose goewerneur stel tot vier adviseurs aan. Saam stel hulle die bedrae in stap 3 vas; nie een van hulle mag geld uit 'n ronde ontvang of daaroor stem nie.
+1234|sien die profiel
+1235|Nog geen goewerneur nie: die bedrae word in verhouding tot steun bepaal.
+1236|adviseur
+1237|Geen adviseurs aangestel nie.
+1238|Stel 'n adviseur aan
+1239|Teen vals rekeninge
+1240|Elke stem tel met die burger se stand, van 1 tot 3 keer. 'n Nuwe rekening sonder voltooide bestelling, stem of beoordelaarsdiens tel 0.
+1241|Rekeninge tel vanaf hul 14de dag.
+1242|Verskeie rekeninge wat vanaf dieselfde netwerk geregistreer is, tel saam een keer.
+1243|Wie geld sou ontvang, kan dit nie ondersteun of daarvoor stem nie, en rekeninge uit hul netwerk ook nie.
+1244|Die goewerneur en die raad kan nie geld ontvang uit rondes wat hulle besluit nie.
+1245|Elke betaling is 'n openbare inskrywing in die grootboek, met die naam van wie dit ontvang het.
+1246|Wat elke doel beteken
+1247|Waarheen die geld gegaan het
+1248|Vorige rondes
+1249|Nuutste bewegings van die skatkisrekening
+1250|Nuwe oond vir die dorp se bakkery
+1251|Burgernommer of openbare adres, byvoorbeeld EA00000012
+1252|Burgernommer of openbare adres
+1253|Toelaes vir besighede
+1254|Geld om 'n burger se besigheid te begin of te laat groei: gereedskap, voorraad, 'n werkswinkel, 'n webwerf.
+1255|Hulp vir nuwelinge
+1256|'n Eerste hupstoot vir burgers wat pas aangekom het: hul eerste gereedskap of hul eerste advertensie.
+1257|'n Werk wat vir almal in 'n dorp of dorpie gedoen word, betaal aan die burger wat dit doen: skoonmaak, herstelwerk, plant.
+1258|Opleiding en kursusse
+1259|'n Kursus, 'n les of 'n sertifikaat vir burgers wat 'n ambag wil leer.
+1260|Advertering wat kopers na die land se verkopers bring.
+1261|Kompetisies en pryse
+1262|'n Kompetisie met pryse: beste winkel, beste foto, beste resensie van die maand.
+1263|Gemeenskap en kultuur
+1264|Geleenthede, groepe, plaaslike koerante en ander dinge wat burgers saambring.
+1265|Enige burger stel voor hoe om die geld te gebruik en wie dit ontvang. Burgers ondersteun die voorstelle wat hulle hou.
+1266|Finale vyf
+1267|Die vyf voorstelle met die meeste steun gaan vorentoe.
+1268|Bedrae
+1269|Die goewerneur en die raad bepaal hoeveel elkeen van die vyf ontvang.
+1270|Burgers se stemming
+1271|Elke burger stem oor die verdeling. Minstens 51% van die geweegde stemme beslis.
+1272|Betaling
+1273|Die geld gaan van die skatkis na elke persoon wat genoem word, in die openbare grootboek.
+1274|Net die goewerneur stel die raad aan.
+1275|Die goewerneur lei reeds die raad.
+1276|Die raad het hoogstens vier adviseurs.
+1277|'n Adviseur moet 'n burger van hierdie land met stand wees.
+1278|'n Adviseur kan nie vanaf die goewerneur se eie netwerk geregistreer wees nie.
+1279|Net die goewerneur of die adviseur kan dit doen.
+1280|Voorstelle is vir hierdie ronde gesluit. Die volgende ronde open ná die stemming.
+1281|Om voor te stel, het jy die rang van Inwoner (20 punte stand) en 14 dae as burger nodig.
+1282|Kies waarvoor die geld is.
+1283|Gee die voorstel 'n titel en verduidelik in 'n paar sinne waarvoor die geld betaal en wat burgers kry.
+1284|Jy het reeds 'n voorstel in hierdie ronde.
+1285|Daardie besigheidsbladsy bestaan nie.
+1286|Die geld moet na 'n burger of 'n besigheid van hierdie land gaan.
+1287|Die goewerneur en die raad kan nie geld ontvang uit 'n ronde wat hulle besluit nie.
+1288|Steun is vir hierdie voorstel gesluit.
+1289|Jy kan nie 'n voorstel ondersteun wat jou of jou eie netwerk betaal nie.
+1290|Net die skrywer kan terugtrek, en net terwyl voorstelle oop is.
+1291|Bedrae word net in stap 3 van 'n ronde bepaal.
+1292|Net die goewerneur bepaal die bedrae.
+1293|Gee ten minste een voorstel 'n bedrag.
+1294|Daar is nog geen verdeling om te teken nie.
+1295|Net raadslede teken die verdeling.
+1296|Daar is nou geen verdeling om oor te stem nie.
+1297|Die goewerneur en die raad bepaal die bedrae; die stemming behoort aan die ander burgers.
+1298|Jy sou geld uit hierdie verdeling ontvang, daarom stem jy nie daaroor nie.
+1299|Net burgers van hierdie land neem deel.
+1300|Hierdie rekening neem nie deel nie.
+1301|Jou stem tel vanaf jou 14de dag as burger.
+1302|Jou stem tel sodra jy stand het: 'n voltooide bestelling, 'n stem of beoordelaarsdiens.
+1303|Voorstel gepubliseer. Burgers kan dit ondersteun totdat die voorstelle-dae eindig.
+1304|Steun teruggetrek.
+1305|Bedrae gestoor en geteken. Dit gaan na die burgers se stemming wanneer 'n meerderheid van die raad geteken het.
+1306|Jy het die verdeling geteken.
+1307|Jou stem is aangeteken. Jy kan dit verander totdat die stemming sluit.
+1308|Adviseur aangestel.
+1309|Uit die raad verwyder.
+1310|Die burgers. Enigiemand stel 'n gebruik voor, die vyf mees ondersteunde gaan vorentoe, die goewerneur en sy raad bepaal die bedrae, en alle burgers stem oor die verdeling.
+1311|Stel 'n gebruik voor ('n toelae vir 'n besigheid, openbare werke, opleiding en meer), ondersteun voorstelle, stem oor die verdeling, en gaan elke betaling na.
+1312|Sewe doeleindes, van toelaes vir besighede tot gemeenskap en kultuur. Die goewerneur en die raad kan nie geld ontvang nie, en stemme word volgens stand geweeg sodat vals rekeninge niks tel nie.
+1313|Die land se openbare geld: waar dit vandaan kom, hoe burgers besluit om dit te bestee, en waarheen dit gegaan het.
+1314|Wat jou vandag nodig het, jou geld en jou land.
+1315|Hallo
+1316|Het jou nodig
+1317|tot
+1318|Jou geld
+1319|Jou aanbiedinge
+1320|Oop bestellings
+1321|Niks wag vir jou nie. Bied iets aan, of kyk wat jou bure verkoop.
+1322|Bestellings om af te lewer
+1323|Aflewerings om te bevestig
+1324|Sake wat op jou uitspraak wag
+1325|Ongelese boodskappe
+1326|Stem oor die skatkisverdeling
+1327|Ondersteun 'n skatkisvoorstel
+1328|Nog geen foto's nie. Advertensies met foto's verkoop beter.
+1329|Die verkoper het nog nie foto's bygevoeg nie.
+1330|Hoe verkoop werk
+1331|Jy publiseer
+1332|Jou aanbod verskyn in die mark wat jy kies, in jou land en op jou besigheidsbladsy.
+1333|Die koper betaal in 'n waarborgrekening
+1334|Die geld word veilig gehou totdat die werk of die goedere afgelewer is. Niemand kan dit intussen spandeer nie.
+1335|Jy lewer af
+1336|Merk die bestelling as afgelewer. Verdeel die prys vir groot take in fases; elke fase word betaal wanneer dit klaar is.
+1337|Jy word betaal
+1338|Wanneer die koper bevestig, of outomaties ná 7 dae sonder 'n klagte.
+1339|Fooie, volgens mark
+1340|Jou land neem ook 'n klein belasting op elke voltooide verkoop, bepaal deur die verkose goewerneur. Dit gaan na die skatkis.
+1341|Tuisblad
+1342|Econarca is 'n kort rukkie in onderhoud. Jy kan rondkyk; veranderinge is onderbreek.
+1343|Dorp
+1344|Plein
+1345|Ou ontwerp
+1346|Besig om te stuur.
+1347|Die dorp
+1348|Tik op 'n gebou om in te gaan.
+1349|Op die dorpsplein
+1350|Plekke in die dorp
+1351|Kies jou land
+1352|Vind 'n land
+1353|Wêreldkaart. Sleep om te beweeg, rol of knyp om in te zoem, tik op 'n land.
+1354|Laai die kaart
+1355|Zoem in
+1356|Zoem uit
+1357|Hele wêreld
+1358|Alle lande as 'n lys
+1359|Wat is nuut in jou werk of in jou dorp?
+1360|Foto
+1361|Plaas as
+1362|om te plaas, te hou van en kommentaar te lewer.
+1363|kommentaar
+1364|Die plein is stil. Wees die eerste om te plaas.
+1365|Ouer plasings
+1366|Rondom die dorp
+1367|Kondig dit ook op die dorpsplein aan
+1368|'n Paar woorde vir die plein (opsioneel)
+1369|Stadsaal
+1370|Kies die goewerneur, sien die raad aan die werk en die belasting wat hulle stel.
+1371|Die land se geld: wat ingekom het, waaraan burgers besluit het om dit te bestee.
+1372|Hofgebou
+1373|Drie burgers wat geloot word, besleg geskille tussen koper en verkoper.
+1374|Vyf stalletjies: aanlynwerk, werk by jou adres, winkels, tweedehands, plaaslike kos.
+1375|Gildesaal
+1376|Elke besigheid en professionele persoon van die land, volgens beroep en dorp.
+1377|Dorpsplein
+1378|Wat burgers en besighede vandag plaas. Sê iets, hou van, lewer kommentaar.
+1379|Jou bestellings: lewer af, bevestig, stel 'n fase vry, open 'n geskil.
+1380|Bank
+1381|Jou beursie: saldo, elke betaling, gratis toetsgeld in die proef.
+1382|Kennisgewings, werk en geleenthede, langs die amptelike staatskoerant.
+1383|Klubhuise
+1384|Groepe rondom 'n beroep, 'n stokperdjie of 'n plek.
+1385|Hawe
+1386|Handel met ander lande en die reg wat elkeen hef.
+1387|Sterrewag
+1388|Die syfers van die hele ekonomie, uit die grootboek getel.
+1389|Hierdie rekening kan nie plaas nie.
+1390|Leë setel
+1391|Die goewerneur noem tot vier adviseurs uit burgers met goeie stand. Saam bepaal hulle hoeveel elke begrotingsgebruik kry; burgers stem dan.
+1392|Raadsverkiesing
+1393|Vier setels. Elke burger het een raadstem; die vier met die meeste stemme word verkies.
+1394|Staan vir die raad
+1395|Vir wie sal jy in die raad praat?
+1396|Jy kan in elke verkiesing vir een amp staan. Om vir die raad te staan, haal jou van die goewerneur se lys af.
+1397|Raadslid
+1398|Burgers kies die vier raadslede, een stem elk, sodat die raad vir meer as die meerderheid praat. Saam met die goewerneur bepaal hulle hoeveel elke begrotingsgebruik kry; burgers stem dan.
+1399|Burgers kies elke maand die goewerneur en die vier raadslede. Saam bepaal hulle die bedrae in stap 3; nie een van hulle mag geld uit 'n ronde ontvang of daaroor stem nie.
+1400|Tree af
+1401|Nog geen raad verkies nie. Die volgende verkiesing vul die setels.
+1402|Jy staan vir die raad.
+1403|Jy het uit die raad getree.
+1404|Raadslede word deur die burgers verkies. Net die lid kan aftree.
+1405|Nog 'n land
+1406|Jy plaas op die plein van 'n ander land. Jy kan dit drie keer per dag doen.
+1407|Wees vriendelik en bly by die onderwerp. Growwe woorde, herhaalde plasings en skakelvloede word outomaties gestop.
+1408|gewysig
+1409|Opsies
+1410|Reaksies
+1411|Deel
+1412|Skakel gekopieer.
+1413|Jy is hier
+1414|Vorige foto
+1415|Volgende foto
+1416|Volskerm
+1417|maand
+1418|Proef: pryse is in toets-USDC. Geen regte geld verander hier van hande nie; as julle in persoon ontmoet, kan julle ook ooreenkom om in plaaslike geld te betaal.
+1419|maatskappy:
+1420|besonderhede
+1421|Deel in een van jou groepe
+1422|Groep
+1423|'n Paar woorde (opsioneel)
+1424|Deel in die groep
+1425|Meer van hierdie verkoper
+1426|Kopieer skakel
+1427|Waar die werk gedoen word of waar die item gesien kan word. Kopers soek volgens stad.
+1428|Skryf soveel as wat jy nodig het. 'n Leë reël begin 'n nuwe paragraaf; 'n reël wat met - begin, word 'n lysitem.
+1429|Foto's (tot 12)
+1430|Sommige woorde is nie aanvaar nie. 'n Kalmer weergawe is in die blokkie: gaan dit na en plaas weer.
+1431|Te veel skakels in een plasing. Hou dit by hoogstens drie.
+1432|Moet asseblief nie alles in hoofletters skryf nie.
+1433|Moet asseblief nie dieselfde karakter of woord baie keer herhaal nie.
+1434|Jy het hierdie teks reeds geplaas. Verander dit of plaas iets nuuts.
+1435|Jy kan drie keer per dag op die plein van 'n ander land plaas.
+1436|Net die skrywer kan hierdie plasing verander.
+1437|Jy het hierdie kommentaar reeds hier geskryf.
+1438|Te veel kommentaar in 'n kort tyd. Wag 'n bietjie en probeer weer.
+1439|Net die skrywer kan hierdie kommentaar verander.
+1440|Jy het hierdie teks reeds in hierdie groep geplaas.
+1441|Hierdie aanbod is die afgelope sewe dae in hierdie groep gedeel.
+1442|Voer 'n geldige bedrag in
+1443|Bedrag moet tussen 0.01 en 1,000,000 wees
+1444|Voer 'n geldige e-posadres in
+1445|Voer 'n vertoonnaam in
+1446|Hierdie bestelling is nie in geskil nie.
+1447|Die toets-USDC-toonbank is vir eers gesluit.
+1448|Toets-USDC is reeds vir hierdie rekening geëis
+1449|'n Admin-rekening kan nie van die webwerf af uitgevee word nie.
+1450|Advertensie nie gevind nie
+1451|Jy kan nie jou eie advertensie koop nie
+1452|Hierdie bestelling kan nie as afgelewer gemerk word nie
+1453|Hierdie bestelling kan nie bevestig word nie
+1454|Hierdie bestelling kan nie terugbetaal word nie
+1455|Net 'n bestelling wat nog nie afgelewer is nie, kan gekanselleer word.
+1456|Sê wat verkeerd geloop het, in 'n sin of twee.
+1457|Hierdie bestelling kan nie betwis word nie.
+1458|Kies 'n mark
+1459|Voer 'n titel in
+1460|Voer die stad, dorp of dorpie in waar dit aangebied word.
+1461|Sommige woorde in die titel of beskrywing is nie aanvaar nie. Skryf dit asseblief oor.
+1462|Hierdie aanbod is nie meer beskikbaar nie.
+1463|Voer die burgernommer in van die persoon wat jy voorstel.
+1464|Onbekende aksie.
+1465|Kies eers jou CV-lêer.
+1466|Niks bruikbaars is in hierdie CV gevind nie. Vul die velde met die hand in, of probeer 'n PDF met regte teks.
+1467|Verkeerde wagwoord. Niks is verander nie.
+1468|Skryf die rede vir hierdie verandering. Niks is verander nie.
+1469|Dit lyk nie soos 'n Google-verifikasiekode nie.
+1470|Huise en woonstelle
+1471|Motors en voertuie
+1472|Woonstelle, huise, grond en kantore, te koop of te huur, van eienaars en agentskappe.
+1473|Motors, motorfietse, bakkies en onderdele, van eienaars en handelaars.
+1474|Sagteware en toepassings
+1475|Sagtewarelisensies
+1476|Woonstelle
+1477|Huise
+1478|Grond
+1479|Kantore en winkels
+1480|Kamers
+1481|Vakansiehuise
+1482|Motors
+1483|Motorfietse
+1484|Bakkies en vragmotors
+1485|Plaasmasjiene
+1486|Onderdele en bykomstighede
+1487|Bote
+1488|Te koop of te huur
+1489|Oppervlakte (m²)
+1490|Verdieping
+1491|Boujaar
+1492|Verwarming
+1493|Fabrikaat
+1494|Model
+1495|Kilometers
+1496|Brandstof
+1497|Ratkas
+1498|Te koop
+1499|Te huur, per maand
+1500|Petrol
+1501|Diesel
+1502|Hibried
+1503|Elektries
+1504|LPG
+1505|Handrat
+1506|Outomaties
+1507|Hou van
+1508|Liefde
+1509|Snaaks
+1510|Verrassend
+1511|Hartseer
+1512|Mooi so
+1513|Geskilsentrum
+1514|Waar die saak is
+1515|Personeel
+1516|Volgende stap op:
+1517|As die verkoper nie teen dan antwoord nie, gaan die geld outomaties terug na die koper.
+1518|As niemand teen dan appelleer nie, tree die besluit in werking.
+1519|As die beoordelaars nie teen dan klaar is nie, besluit Econarca-personeel.
+1520|Open 'n saak
+1521|Skryf eers aan die verkoper: die meeste probleme eindig daar. Open 'n saak wanneer praat nie gehelp het nie. Die geld bly in die waarborgrekening totdat die saak besleg is.
+1522|Watter soort probleem?
+1523|Wat ooreengekom is
+1524|Die aanbod, die prys, die datum, wat ingesluit was.
+1525|Wat later gevra of verander is
+1526|Wat verkeerd geloop het
+1527|Bewyse: foto's van die goedere of die werk, skermkiekies van boodskappe (tot 8)
+1528|Open die saak
+1529|Die aanbod, soos dit was
+1530|Probleem
+1531|Saaklêer
+1532|Econarca-personeel
+1533|Bewyse
+1534|Nog niks op die lêer nie.
+1535|Jou antwoord
+1536|Bedrag om terug te gee (net vir 'n gedeeltelike terugbetaling)
+1537|Verduidelik
+1538|Bewyse (tot 8 foto's)
+1539|Stuur my antwoord
+1540|Die verkoper se aanbod
+1541|Gee 'n deel van die geld terug
+1542|Herstel die probleem teen 'n datum
+1543|Vra vir 'n besluit
+1544|Moontlik nadat die verkoper antwoord, of ná drie dae.
+1545|Appelleer teen die besluit
+1546|Net met nuwe feite. Econarca-personeel sal die hele saak hersien.
+1547|Appèl
+1548|Voeg bewyse by
+1549|Voeg by die saaklêer
+1550|Besluit volgens die bewyse en wat ooreengekom is. Die name van die koper en die verkoper is vir jou versteek.
+1551|Hoe sake besluit word, en die wette wat jou beskerm
+1552|Gesluite sake
+1553|Tussen die twee kante besleg
+1554|Gekwalifiseerde beoordelaars
+1555|Hoe 'n probleem opgelos word
+1556|Praat eers
+1557|Skryf aan die ander kant vanuit die bestelling. Die meeste probleme eindig daar.
+1558|Open 'n saak met bewyse
+1559|Sê wat ooreengekom is, wat later gevra is en wat verkeerd geloop het; voeg foto's by. Die geld bly in die waarborgrekening.
+1560|Die verkoper het drie dae
+1561|Terugbetaling, gedeeltelike terugbetaling, 'n herstel teen 'n datum, of hul kant met bewyse. Geen antwoord beteken 'n outomatiese terugbetaling.
+1562|Gekwalifiseerde beoordelaars besluit
+1563|As julle steeds verskil, besluit drie beoordelaars met 'n lang, skoon rekord: terugbetaling, betaal die verkoper, of verdeel. Nie deur loting nie.
+1564|Appelleer by personeel
+1565|Binne twee dae, met nuwe feite. Bestellings van hoë waarde gaan altyd na Econarca-personeel.
+1566|Jou sake
+1567|Word 'n beoordelaar
+1568|Beoordelaars is burgers met 'n lang, skoon rekord. Hulle word vir elke saak gekies volgens ervaring in dieselfde mark en volgens hoe min sake hulle onlangs gehad het, nooit deur loting nie, en nooit wanneer hulle met enige kant gehandel het nie.
+1569|Burger vir minstens 90 dae
+1570|Minstens 10 voltooide bestellings
+1571|Geen saak die afgelope jaar verloor nie
+1572|Jy is op die lys van beoordelaars.
+1573|Verlaat die lys
+1574|Beoordelaarsgids
+1575|Besluit net volgens wat ooreengekom is en die bewyse in die lêer.
+1576|Ontbrekende afleweringsbewys tel teen die verkoper; ontbrekende bewys van 'n gebrek tel teen die koper.
+1577|Kies 'n verdeling wanneer albei kante gedeeltelik reg het.
+1578|Moet nooit die partye kontak nie. Meld enige belangekonflik en moenie stem nie.
+1579|Ek het die gids gelees en sal dit volg.
+1580|Sluit by die beoordelaars aan
+1581|Jy kan nog nie sake beoordeel nie: sien wat nog ontbreek.
+1582|Econarca bring kopers en verkopers bymekaar. Die kontrak vir elke bestelling is tussen die koper en die verkoper; Econarca is nie 'n party daartoe nie en is nie aanspreeklik vir die goedere of die werk nie. Wat Econarca doen, is om die geld in 'n waarborgrekening te hou en 'n regverdige, gedokumenteerde proses te volg om te besluit wie dit kry.
+1583|Die stappe en hul sperdatums
+1584|Die koper open 'n saak met bewyse. Die aanbod soos dit was toe die bestelling betaal is, word op die lêer bewaar.
+1585|Die verkoper het 3 dae om te antwoord. Sonder 'n antwoord word die koper outomaties terugbetaal.
+1586|As daar nie ooreenkoms is nie, besluit drie gekwalifiseerde beoordelaars binne 3 dae: terugbetaling, betaal die verkoper, of verdeel.
+1587|Die besluit tree ná 2 dae in werking, tensy een kant met nuwe feite appelleer; dan besluit Econarca-personeel.
+1588|Bestellings van 500 USDC of meer, en sake sonder genoeg gekwalifiseerde beoordelaars, word deur Econarca-personeel besluit.
+1589|Wie kan beoordeel
+1590|'n Burger vir minstens 90 dae, met minstens 10 voltooide bestellings en geen saak die afgelope jaar verloor nie, wat die beoordelaarsgids gelees het. Nooit iemand wat met enige kant gehandel het of vanaf dieselfde netwerk geregistreer is nie. Beoordelaars sien die saak sonder die name van die partye.
+1591|Wette wat geld
+1592|EU-Verbruikersregtelyn 2011/83/EU: wanneer jy op afstand by 'n besigheid koop, het jy gewoonlik 14 dae om te onttrek.
+1593|EU-Goederekoop-richtlyn (EU) 2019/771: goedere wat by 'n besigheid gekoop word, moet met die kontrak ooreenstem, met minstens 'n twee jaar wettige waarborg.
+1594|EU-Wet op Digitale Dienste (EU) 2022/2065: markplekke moet besigheidsverkopers identifiseer (Art. 30) en 'n klagtestelsel (Art. 20) en toegang tot gesertifiseerde buitegeregtelike geskilbeslegting vir platformbesluite (Art. 21) bied.
+1595|Verkope tussen twee private persone word gewoonlik nie deur verbruikerswetgewing gedek nie; die ooreenkoms tussen hulle en die bewyse beslis.
+1596|Nasionale verbruikerswetgewing geld ook: in Roemenië, die verbruikersowerheid ANPC en die Burgerlike Wetboek; in elke land, sy eie verbruikersliggaam en howe.
+1597|Die EU-platform vir aanlyn geskilbeslegting het op 20 Julie 2025 gesluit. Vir 'n verbruikersgeskil met 'n besigheidsverkoper kan jy steeds 'n goedgekeurde alternatiewe geskilbeslegtingsliggaam in jou land gebruik, of die Europese Verbruikerssentrum vir 'n verkoper in 'n ander EU-land.
+1598|'n Besluit op Econarca neem nie jou reg weg om hof toe te gaan of na 'n verbruikersowerheid nie.
+1599|Tydens die proef is alle geld toets-USDC. Hierdie reëls sal deur 'n prokureur hersien word voordat regte geld geaktiveer word.
+1600|Maak die saaklêer oop
+1601|Skryf aan die verkoper
+1602|Iets is fout: open 'n saak
+1603|Wat is Econarca?
+1604|Econarca is 'n markplek en 'n burgerland: mense in {country} bied dienste, werk by 'n adres, goedere, huise en motors aan, en bestuur hul eie skatkis, stadsaal en geskilsentrum.
+1605|Hoe vind ek werk of kliënte in {country}?
+1606|Word 'n burger, kies jou beroep en stad, en publiseer wat jy aanbied. Kopers soek volgens mark, beroep en stad; jou besigheidsbladsy en CV help hulle om jou te kies.
+1607|Hoe word my geld beskerm?
+1608|Die koper betaal in 'n waarborgrekening. Die geld bereik die verkoper wanneer die koper bevestig, ná die vrystellingstyd, of ná 'n besluit van die geskilsentrum.
+1609|Wat kos dit?
+1610|Publiseer is gratis. 'n Klein kommissie word net van voltooide verkope afgetrek, en die land se belasting, deur sy verkose goewerneur bepaal, gaan na sy skatkis. Alle tariewe is openbaar op die deursigtigheidsbladsy.
+1611|Is dit regte geld?
+1612|Nog nie: die proef loop met toets-USDC. Regte USDC sal aangeskakel word sodra Econarca genoeg burgers het dat dit sin maak. As julle in persoon ontmoet, kan julle ook ooreenkom om buite die platform in plaaslike geld te betaal.
+1613|Wie bestuur {country} op Econarca?
+1614|Sy burgers: elke maand kies hulle 'n goewerneur en vier raadslede, en hulle stem oor hoe die skatkis bestee word.
+1615|Vrae oor Econarca in {country}
+1616|Regte USDC: nog nie
+1617|Vandag is elke saldo op Econarca toets-USDC: dit het geen waarde nie en kan nie onttrek word nie. Jy kan steeds publiseer, koop, verkoop en elke diens daarmee gebruik. As jy 'n koper of verkoper in persoon ontmoet, kan julle ooreenkom om buite die platform in plaaslike geld te betaal; Econarca hanteer nie daardie geld nie.
+1618|Regte USDC sal aangeskakel word sodra Econarca genoeg burgers het dat dit sin maak. Dan sal jy uitbetalings na jou eie beursies kan ontvang. Jy kan nou al jou USDC-adresse hier hou, verskeie as jy wil, en dit enige tyd verwyder. Econarca vra nooit vir jou private sleutels of herstelwoorde nie.
+1619|Voeg 'n USDC-adres by
+1620|Netwerk
+1621|Adres
+1622|Naam (opsioneel)
+1623|Byvoorbeeld: my foonbeursie
+1624|Stoor die adres
+1625|Regsdata
+1626|Maatskappye en geregistreerde alleenhandelaars kan hul amptelike data wys. Dit word dadelik teen die openbare register nagegaan: ANAF in Roemenië, VIES vir EU-VAT-nommers.
+1627|Bevestig deur
+1628|op
+1629|Regsnaam
+1630|Maatskappynommer (CUI, registrasienommer)
+1631|VAT-nommer
+1632|Stoor en gaan na
+1633|Geverifieerde maatskappy
+1634|Maatskappynr.
+1635|VAT
+1636|nie nagegaan nie
+1637|Het die saak geopen
+1638|Het bewyse bygevoeg
+1639|Het die geld teruggegee
+1640|Het 'n gedeeltelike terugbetaling aangebied
+1641|Het aangebied om dit reg te maak
+1642|Het geantwoord en verskil
+1643|Het die aanbod aanvaar
+1644|Het die aanbod van die hand gewys
+1645|Het vir 'n besluit gevra
+1646|Beoordelaars gekies
+1647|Na Econarca-personeel gestuur
+1648|Beoordelaars het besluit
+1649|Het geappelleer
+1650|Personeel het besluit
+1651|Outomatiese besluit
+1652|Saak gesluit
+1653|Saak geopen
+1654|Koper en verkoper praat
+1655|Beoordelaars besluit
+1656|Tyd om te appelleer
+1657|Gesluit
+1658|Gee al die geld terug
+1659|Ek verskil: hier is my kant
+1660|Econarca-personeel besluit
+1661|Hierdie saak is reeds gesluit.
+1662|Net die koper en die verkoper kan by die saaklêer byvoeg.
+1663|Net die verkoper kan hierdie saak beantwoord.
+1664|Die saak is reeds by die beoordelaars.
+1665|Bied 'n deel van die prys aan: meer as niks en minder as die geheel.
+1666|Sê wat jy sal regmaak en teen wanneer.
+1667|Verduidelik jou kant in 'n sin of twee.
+1668|Net die koper kan die verkoper se aanbod beantwoord.
+1669|Daar is geen aanbod wat op 'n antwoord wag nie.
+1670|Lees eers die beoordelaarsgids en merk die blokkie.
+1671|Net die koper en die verkoper kan vir 'n besluit vra.
+1672|Die verkoper het drie dae om te antwoord voordat vir 'n besluit gevra kan word.
+1673|Kies een van die besluite.
+1674|Gee jou rede in 'n sin of twee.
+1675|Hierdie saak wag nie vir beoordelaars nie.
+1676|Jy is nie 'n beoordelaar van hierdie saak nie, of jy het reeds gestem.
+1677|Net die koper en die verkoper kan appelleer.
+1678|Daar is geen besluit om teen te appelleer nie.
+1679|'n Appèl het nuwe feite nodig: verduidelik dit in 'n paar sinne.
+1680|Geen maatskappy met hierdie CUI in die ANAF-register nie.
+1681|Onaktiewe belastingbetaler in die ANAF-register.
+1682|Die VAT-register van hierdie land antwoord nou nie. Probeer later weer.
+1683|Die register kon nie bereik word nie. Probeer later weer.
+1684|Daar is nog geen gratis openbare register vir hierdie land gekoppel nie. Die nommers word gewys soos jy dit ingevoer het.
+1685|Stel eers jou besigheidsbladsy op.
+1686|Voer die maatskappynommer of die VAT-nommer in.
+1687|Kies die netwerk van die adres.
+1688|Dit lyk nie soos 'n adres op daardie netwerk nie. Kopieer dit weer uit jou beursie-toepassing.
+1689|Hoogstens tien adresse. Verwyder eers een.
+1690|Hierdie adres is reeds op jou lys.
+1691|Hierdie adres is nie op jou lys nie.
+1692|Op die dorpsplein geplaas.
+1693|In die groep gedeel.
+1694|Nie afgelewer nie
+1695|Nie soos beskryf nie
+1696|Werk nie klaar nie
+1697|Swak gehalte
+1698|Iets anders
+1699|Verdeel die geld in die helfte
+1700|Wat die verkoper aangebied het, soos dit was toe die saak geopen is (die advertensie kan later verander).
+1701|Sewe markte: aanlynwerk, werk by jou adres, winkels, tweedehands, plaaslike kos, huise en motors.
+1702|Beoordelaar
+1703|Geskille tussen koper en verkoper word eers deur te praat besleg, dan deur drie gekwalifiseerde beoordelaars met 'n lang, skoon rekord. Nooit deur loting nie.
+1704|As iets verkeerd is, open 'n saak. Die verkoper kan jou terugbetaal, of drie gekwalifiseerde beoordelaars besluit.
+1705|Drie gekwalifiseerde beoordelaars met 'n lang, skoon rekord vir elke saak. Nie deur loting nie, nie die operateur nie, nie die goewerneur nie.
+1706|Die betwiste betaling bly in die waarborgrekening totdat die saak besluit is. Beoordelaars word nog nie betaal nie.
+1707|Gekwalifiseerde beoordelaars besleg geskille tussen koper en verkoper, op grond van die bewyse.
+1708|Wagwoord vergeet?
+1709|Kyk in jou e-pos.
+1710|As daar 'n rekening met hierdie adres is, het ons 'n skakel gestuur om 'n nuwe wagwoord te kies. Dit werk een uur lank.
+1711|As dit nie binne 'n paar minute opdaag nie, kyk in jou strooipos-gids (spam).
+1712|Voer die e-pos van jou rekening in. Ons stuur vir jou 'n skakel om 'n nuwe wagwoord te kies.
+1713|Stuur die skakel
+1714|Kies 'n nuwe wagwoord
+1715|Hierdie skakel het verval of is reeds gebruik. Vra vir 'n nuwe een.
+1716|Stuur 'n nuwe skakel
+1717|Ander toestelle wat by hierdie rekening aangemeld is, word afgemeld.
+1718|Stoor die nuwe wagwoord
+1719|Authenticator-kode
+1720|6-syfer-kode van jou authenticator-toepassing
+1721|Vyf verkeerde kodes sluit hierdie stap vir 15 minute. Jou foon verloor? Skryf aan support@econarca.com.
+1722|Kontak en foutverslae
+1723|Dankie. Jou boodskap is ontvang.
+1724|Nommer
+1725|Ons lees elke verslag. As ons meer besonderhede nodig het, antwoord ons jou e-pos; kyk ook in jou strooipos-gids.
+1726|Iets gevind wat nie werk nie, of verkeerd lyk? Vertel ons wat jy gedoen het en wat gebeur het. Skermkiekies help baie.
+1727|Waaroor gaan dit?
+1728|Iets werk nie (fout)
+1729|'n Vraag
+1730|'n Idee
+1731|Jou e-pos
+1732|Bladsy waar dit gebeur het (opsioneel)
+1733|Wat het gebeur?
+1734|Skermkiekies of foto's (tot 4)
+1735|Net ons span kan dit sien. Versteek wagwoorde en private besonderhede voor jy stuur.
+1736|bevestig
+1737|Bevestig jou e-pos: ons het 'n skakel gestuur na
+1738|As dit nie opdaag nie, kyk in jou strooipos-gids.
+1739|Stuur weer
+1740|Authenticator-kode (opsioneel)
+1741|Aan
+1742|Aanmelding vra ná die wagwoord vir 'n 6-syfer-kode van jou authenticator-toepassing.
+1743|Skakel die authenticator af
+1744|Huidige 6-syfer-kode
+1745|Skakel af
+1746|'n Tweede stap hou jou rekening veilig selfs as iemand jou wagwoord ken. Voeg hierdie sleutel by 'n authenticator-toepassing (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), en bevestig dan met 'n kode.
+1747|Sleutel
+1748|Maak oop in 'n authenticator-toepassing op hierdie foon
+1749|6-syfer-kode wat die toepassing wys
+1750|Hou 'n kopie van die sleutel êrens veilig. As jy jou foon verloor, skryf aan support@econarca.com en ons stel dit terug nadat ons seker gemaak het dis jy.
+1751|Skakel aan
+1752|Rapporteer 'n fout
+1753|Ons het reeds drie e-posse hierdie uur gestuur. Wag 'n bietjie, en kyk in jou strooipos-gids.
+1754|Bevestig eers jou e-pos. Ons het vir jou 'n skakel gestuur; as dit nie opgedaag het nie, kyk in jou strooipos-gids of stuur dit weer vanaf jou profiel.
+1755|Te veel pogings. Wag 'n uur en probeer weer.
+1756|Die authenticator is reeds aan.
+1757|Die authenticator is reeds af.
+1758|Beskryf in 'n paar woorde wat gebeur het.
+1759|Jy het vandag baie verslae gestuur. Dankie; ons lees hulle voor meer aankom.
+1760|Meld weer aan: die kodestap het ná 10 minute verval.
+1761|Jou e-pos is bevestig. Dankie.
+1762|Ons het die e-pos weer gestuur. As dit nie binne 'n paar minute opdaag nie, kyk in jou strooipos-gids.
+1763|Jou nuwe wagwoord is gestoor. Meld daarmee aan.
+1764|Die authenticator is aan. Aanmelding sal van nou af vir 'n kode vra.
+1765|Die authenticator is af.
+1766|Skryf aan Econarca, of rapporteer 'n fout met skermkiekies.
+1767|Ons het vir jou 'n e-pos gestuur om jou adres te bevestig. As dit nie binne 'n paar minute opdaag nie, kyk in jou strooipos-gids.
+1768|Bevestig jou e-pos vir Econarca
+1769|Stel jou Econarca-wagwoord terug
+1770|Skryf aan ons, of rapporteer 'n fout met skermkiekies sodat ons dit kan regmaak.
+1771|Hallo {name},
+1772|Bevestig jou e-posadres vir Econarca deur hierdie skakel oop te maak:
+1773|Die skakel werk 48 uur lank. As jy nie 'n rekening geskep het nie, ignoreer hierdie e-pos.
+1774|Iemand het gevra om die wagwoord van jou Econarca-rekening terug te stel. Om 'n nuwe wagwoord te kies, maak hierdie skakel oop:
+1775|Die skakel werk een uur lank en kan net een keer gebruik word. As dit nie jy was nie, ignoreer hierdie e-pos; jou wagwoord bly dieselfde.
+1776|{country} op Econarca: dienste, werk ter plaatse, winkels, tweedehandse items en plaaslike kos wat burgers aanbied.
+1777|{country} op Econarca: 'n dorp wat jy bou deur te werk.
+1778|{country}: wat burgers en besighede op Econarca plaas.
+1779|{country}: dienste, werk en goedere wat op Econarca aangebied word.
+1780|{city}, {country}: burgers, besighede en advertensies op Econarca.
+1781|{country}: openbare geld op Econarca, waar dit vandaan kom, hoe burgers besluit om dit te bestee en waarheen dit gegaan het.
+1782|Hoe Econarca geskille tussen kopers en verkopers besleg, en die wette wat albei beskerm.
+1784|aanlyn mark, dienste, vryskut werk, plaaslike werk, koop en verkoop, tweedehands, plaaslike kos, winkels, ekonomiespel, burgers, verkiesings
+1785|{country}: dienste, werk en goedere
+1786|Jou besigheidsbladsy is gereed. Voeg by wat jy aanbied: elke advertensie verskyn hier en kan op Google gevind word.
+1787|Jou besigheidsbladsy is nou 'n maatskappy. Nooi die mense met wie jy saamwerk.
+1788|Maatskappy gesluit. Jou besigheidsbladsy bly.
+1789|Wys dit ook in die mark, nie net op my besigheidsbladsy nie
+1790|Hoe ook al, dit is op jou besigheidsbladsy en kan op Google gevind word.
+1791|Dit is op jou besigheidsbladsy gepubliseer
+1792|Span
+1793|Nog niks aangebied nie. Voeg jou eerste produk of diens by: dit verskyn hier en kan op Google gevind word.
+1794|Werk jy onder hierdie naam saam met ander? Maak hierdie bladsy 'n maatskappy en nooi hulle. Elke persoon word steeds vir sy eie advertensies betaal.
+1795|Maak dit 'n maatskappy
+1796|'n Maatskappy is jou besigheidsbladsy met 'n span. Jy het nie een nodig om te verkoop nie: jou besigheidsbladsy is genoeg. Maak dit 'n maatskappy wanneer jy met ander onder een naam saamwerk.
+1797|Die besigheidsbladsy word saam daarmee geskep.
+1798|Jou bladsy vir wat jy verkoop of aanbied, wat op Google gevind kan word. Voeg 'n span by om dit 'n maatskappy te maak.
+1799|net op jou besigheidsbladsy
+1800|Blokkeer
+1801|Ontblokkeer
+1802|Geblokkeerde burgers
+1803|Boodskap uitgevee
+1804|Jy het hierdie burger geblokkeer. Hulle kan nie vir jou skryf nie.
+1805|Niemand is geblokkeer nie.
+1806|Geblokkeer. Hulle kan nie meer vir jou skryf nie.
+1807|Ontblokkeer.
+1808|Net die sender kan 'n boodskap verander.
+1809|Hierdie boodskap is uitgevee.
+1810|{name} is as goewerneur verkies.
+1811|Die verkiesing het sonder stemme gesluit. Die amp bly soos dit was.
+1812|Geen raadskandidaat het stemme gekry nie. Die raad bly soos dit was.
+1813|Tot die raad verkies: {names}.
+1814|{name} staan as goewerneur.
+1815|{name} staan vir die raad.
+1816|{name} het 'n voorstel aanvaar en staan as goewerneur.
+1817|Invoerreg vasgestel op {duty}% op goedere wat uit ander lande gekoop word. Slegs nuwe bestellings.
+1818|Belasting vasgestel op {services}% op dienste en {goods}% op goedere. Slegs nuwe bestellings.
+1819|Die operateur het belasting op {services}% op dienste en {goods}% op goedere vasgestel. Slegs nuwe bestellings.
+1820|{name} is as burgemeester van {city} verkies.
+1821|{name} staan as burgemeester van {city}.
+1822|Saak {case} gesluit: geld aan die koper terugbetaal.
+1823|Saak {case} gesluit: verkoper betaal.
+1824|Saak {case} gesluit: geld tussen koper en verkoper verdeel.
+1825|{name} is as goewerneur verkies (demoregering).
+1826|{name} het die raad verlaat.
+1827|Nuwe voorstel in begrotingsronde {round}: "{title}", {amount} USDC aan {name}.
+1828|Begrotingsronde {round}: die verdeling van {amount} USDC is outomaties volgens steun vasgestel. Burgers stem {days} dae lank.
+1829|Begrotingsronde {round}: die verdeling van {amount} USDC is deur die goewerneur en die raad vasgestel. Burgers stem {days} dae lank.
+1830|Begrotingsronde {round} het sonder besluit gesluit: geen voorstel het steun gehad nie. 'n Nuwe ronde is oop.
+1831|Begrotingsronde {round}: {count} voorstelle gaan voort. Die goewerneur en die raad stel die bedrae binne {amount} USDC vas.
+1832|Begrotingsronde {round} het verval: minder as {min} burgers het gestem. Die geld bly in die tesourie.
+1833|Begrotingsronde {round} is verwerp: {pct}% ja. Die geld bly in die tesourie.
+1834|Begrotingsronde {round} aanvaar met {pct}% ja: {amount} USDC uit die tesourie betaal.
+1835|Die hele ekonomie
+1836|Pryse oor tyd
+1837|Prysindeks: gemiddelde prys van elke mark teenoor sy eerste handelsweek (= 100), laaste 12 weke.
+1838|Nog nie genoeg handel om pryse oor tyd te wys nie.
+1839|Hierdie bladsy bestaan nie
+1840|Die adres is dalk verkeerd getik, of die eienaar het die bladsy verwyder.
+1841|Iets het aan ons kant verkeerd geloop
+1842|Niks het verlore gegaan nie en geen geld het geskuif nie. Gaan terug en probeer weer; as jy 'n foto gestuur het, probeer 'n kleiner een.
+1843|Die lêer is te groot
+1844|Foto's kan tot 20 MB wees. Kies 'n kleiner een en probeer weer.
+1845|Die vorm het verval
+1846|Gaan terug, herlaai die bladsy en stuur dit weer. Niks is verander nie.
+1847|Dit kan nie gedoen word nie
+1848|Gaan terug en probeer weer.
+1849|Terug
+1850|As dit aanhou gebeur, skryf aan {email} en sê wat jy gedoen het. Kode {code}.
+1851|Beoordelaar vervang
+1852|Wins word land vir land getel: wat in jou land verdien word, word net onder sy burgers verdeel, en vir jou tel net burgers wat jy in jou eie land genooi het.
+1853|het jou vir die raad voorgestel.
+1854|Burgernommer of volle naam
+1855|Geen burger van hierdie land het daardie naam of nommer nie.
+1985|Te veel versoeke
+1986|Wag 'n minuut en probeer weer.
+1856|Witskrif
+1857|Vrae en antwoorde
+1858|Hoe om Econarca te gebruik
+1859|Platformkommissie per mark
+1860|Laas bygewerk
+1861|Vrae wat mense oor Econarca vra: veiligheid, fooie, die maandelikse bonus, verkiesings, geskille, enkripsie en regte USDC.
+1862|Stap vir stap: word 'n burger, verkoop, koop veilig, open 'n besigheidsblad, los 'n probleem op, stem, gebruik die tesourie, nooi mense en beskerm jou rekening.
+1863|Wat Econarca is, watter probleme dit oplos, hoe die ekonomie, winsdeling en regering werk, die veiligheid en die plan vir regte USDC.
+1864|Wat Econarca is
+1865|Econarca is 'n mark en 'n nasie van burgers in elke land van die wêreld.
+1866|Mense bied dienste, werk by 'n adres, winkelgoedere, tweedehandse items, plaaslike kos, huise en voertuie aan, en kopers betaal deur 'n trustrekening.
+1867|Elke land op Econarca word deur sy eie burgers bestuur: elke maand kies hulle 'n goewerneur en 'n raad, stem oor hoe hul tesourie bestee word en besleg geskille deur gekwalifiseerde beoordelaars.
+1868|Dit is gebou en word bedryf deur Qubitpage. Tydens die loodsfase is elke saldo toets-USDC: niks kos of verdien nog regte geld nie.
+1869|Die probleme wat mense vandag in die gesig staar
+1870|Dit is moeilik om eerlike werk en eerlike kliënte te vind. Plaaslike vakmanne, boere en klein winkels is afhanklik van groot platforms wat hoë fooie vra, die reëls wegsteek en 'n rekening sonder verduideliking kan sluit.
+1871|Kopers en verkopers wat mekaar nie ken nie, het geen veilige manier om te betaal nie: een kant neem altyd die risiko om eerste geld of goedere te stuur.
+1872|Betalings oor grense is stadig en duur, en baie mense het geen bankrekening of kaart wat in die buiteland werk nie.
+1873|Vals resensies, vals rekeninge en onduidelike geskille laat aanlynhandel onveilig voel.
+1874|Burgers sien selde hoe openbare geld ingevorder en bestee word, en het min seggenskap daaroor.
+1875|Wat Econarca oplos
+1876|Trust vir elke bestelling: die koper se geld wag in 'n neutrale rekening en bereik die verkoper eers wanneer die koper bevestig, wanneer die vrystellingstyd verstryk, of ná 'n besluit in 'n geskil.
+1877|Lae, openbare fooie: 'n klein kommissie word slegs van voltooide verkope geneem, en die koers van elke mark word gewys voordat jy koop of verkoop.
+1878|Een geldeenheid vir almal: pryse en betalings in USDC, 'n digitale dollar, sodat 'n bouer in Roemenië en 'n kliënt in Brasilië sonder wisselkantore kan handel dryf.
+1879|Regverdige geskille: eers praat die twee kante; dan besluit beoordelaars met 'n lang, skoon rekord; sake van hoë waarde en appèlle gaan na die personeel. Nooit deur loting nie.
+1880|Deursigtige openbare geld: elke land se klein verkoopbelasting gaan na sy eie tesourie, en burgers besluit hoe dit bestee word in openbare begrotingsrondtes wat enigiemand in die grootboek kan volg.
+1881|'n Deel van die wins vir die mense wat dit bou: 49% van die platform se wins word elke maand gedeel met burgers wat regte handel bring, land vir land.
+1882|Hoe die ekonomie werk
+1883|Elke betaling word twee keer in 'n dubbelinskrywing-grootboek geskryf, sodat die totaal van alle rekeninge altyd klop. Enigiemand kan dit op die Deursigtigheid-blad nagaan.
+1884|Wanneer 'n bestelling voltooi word, ontvang die verkoper die prys minus die platformkommissie en die land se belasting.
+1885|Die platformkommissie betaal vir bedieners, ontwikkeling en ondersteuning. Wat ná koste oorbly, is die wins.
+1886|Rekeninge word land vir land gehou. 49% van elke land se wins word slegs onder daardie land se burgers gedeel; die operateur hou 51%.
+1887|Jou deel hang af van die kommissies van burgers wat jy in jou eie land voorgestel het (hul eerste 24 maande) plus 70% van die kommissies op jou eie verkope, vermenigvuldig met lojaliteit, wat oor 24 maande van 1,0 tot 2,0 groei.
+1888|Niemand neem meer as 5% van 'n land se poel wanneer daar baie bydraers is nie; wat 'n burger by die plafon nie kan neem nie, gaan na die ander. Aanmeldings alleen verdien niks.
+1889|Hoe 'n land homself regeer
+1890|Elke maand kies burgers 'n goewerneur en 'n raad van vier. Enigiemand kan kandidaat staan, en enigiemand kan 'n ander burger voorstel, wat eers op die lys verskyn nadat hy aanvaar.
+1891|Stemme tel een per persoon: rekeninge wat van dieselfde netwerk geregistreer is, tel saam een keer.
+1892|Die goewerneur stel die land se belasting binne vaste perke: dienste 1 tot 5%, goedere 0,5 tot 2%, invoerreg 0 tot 5%. Veranderinge geld slegs vir nuwe bestellings en word in die koerant gepubliseer.
+1893|Die tesourie word in begrotingsrondtes bestee: burgers stel gebruike voor, die vyf met die meeste steun gaan voort, die goewerneur en raad stel die bedrae, en alle burgers stem oor die hele verdeling.
+1894|Tesouriestemme word volgens aansien geweeg, van 1,0 tot 3,0, sodat vals rekeninge waardeloos is, en niemand tot hul eie voordeel kan stem nie.
+1895|Veiligheid en tegnologie
+1896|Econarca loop op sy eie toegewyde bedieners, met Python (FastAPI) en 'n PostgreSQL-databasis agter die Caddy-webbediener.
+1897|Alle verbindings gebruik TLS 1.3 met hibriede post-kwantum-sleuteluitruiling (X25519 met ML-KEM-768), sodat opgeneemde verkeer beskerm bly selfs teen toekomstige kwantumrekenaars.
+1898|Die bedieners word slegs met Ed25519-sleutels bereik oor SSH wat eers post-kwantum-sleuteluitruiling aanbied; wagwoorde kan nie gebruik word om daarop aan te meld nie.
+1899|Wagwoorde word met scrypt teen 'n hoë koste gestoor en nooit in leesbare vorm nie. Aanmelding word gesluit ná herhaalde verkeerde pogings, en 'n tweede stap met 'n verifikasie-toep kan aangeskakel word; administrateurs gebruik dit.
+1900|Elke vorm is teen vervalsing beskerm, opgelaaide foto's word herkodeer, en streng sekuriteitsopskrifte keer dat die webwerf in 'n raam geplaas word of vreemde skripte laai.
+1901|Openbare fooikoerse, die grootboekkontrole en die statistiek is oop vir almal.
+1902|Regte USDC: die plan
+1903|Regte USDC sal aangeskakel word sodra Econarca genoeg burgers het dat dit sin maak. Tot dan is alles toetsgeld.
+1904|Dan sal elke burger 'n persoonlike beursie op Econarca hê. Jy laai dit op deur USDC van jou eie beursie of 'n beurs te stuur, op een van die ondersteunde netwerke.
+1905|Jy spandeer dit op Econarca soos vandag: die prys gaan in trust en bereik die verkoper wanneer die bestelling voltooi word.
+1906|Jy kan enige tyd onttrek na die USDC-adresse wat jy in jou beursie gestoor het. Van daar kan jy dit hou, aan enigiemand stuur of vir plaaslike geld omruil by 'n beurs of met 'n kaart wat USDC aanvaar, waar dit toegelaat word.
+1907|Groot trustbedrae sal in twee-uit-drie-rekeninge op die blokketting gehou word, identiteitskontroles sal die wet van elke land volg, en Econarca sal nooit jou privaat sleutels of herstelwoorde vra nie.
+1908|Is Econarca veilig?
+1909|Betalings wag in trust totdat die bestelling klaar is, elke saldo word deur 'n dubbelinskrywing-grootboek nagegaan, verbindings gebruik post-kwantum-enkripsie, en geskille word deur gekwalifiseerde beoordelaars of die personeel beslis. Tydens die loodsfase word slegs toets-USDC gebruik, so geen regte geld is in gevaar nie.
+1910|Is Econarca gratis?
+1911|Aansluit, publiseer en blaai is gratis. 'n Klein kommissie word slegs van voltooide verkope geneem; die koers van elke mark is openbaar.
+1912|Wat is USDC?
+1913|USDC is 'n digitale dollar: een USDC is bedoel om een Amerikaanse dollar werd te wees. Econarca gebruik dit sodat mense in verskillende lande in een geldeenheid kan handel dryf. In die loodsfase is alle USDC toetsgeld.
+1914|Hoe verdien ek geld op Econarca?
+1915|Verkoop dienste, werk, goedere of items wat jy nie meer nodig het nie; werk vir 'n maatskappy op Econarca; wen tesourietoelaes; en ontvang die maandelikse bydraebonus wanneer jy regte handel na jou land bring.
+1916|Hoe werk die maandelikse bonus?
+1917|Elke maand word 49% van die platform se wins in jou land onder sy burgers volgens bydrae gedeel: kommissies op jou eie verkope tel teen 70%, en kommissies van burgers wat jy in jou land voorgestel het, tel ten volle vir hul eerste 24 maande. Lojaliteit verhoog jou deel tot twee keer oor twee jaar.
+1918|Waarom word wins land vir land gedeel?
+1919|Sodat wat in 'n land verdien word, by die mense bly wat dit geskep het. 'n Land met baie lede kan nie 'n kleiner land se deel neem nie.
+1920|Watter fooie sal ek betaal?
+1921|Die koper betaal die gelyste prys. Die verkoper ontvang dit minus die platformkommissie van die mark en die land se belasting. Albei bedrae word op elke advertensie gewys voordat jy koop.
+1922|Hoe word my geld beskerm wanneer ek koop?
+1923|Jou betaling wag in trust. Die verkoper kry dit wanneer jy aflewering bevestig, wanneer die vrystellingstyd sonder klagte verstryk, of ná 'n besluit in 'n geskil.
+1924|Wat gebeur as iets met 'n bestelling verkeerd loop?
+1925|Open 'n saak vanuit jou bestelling. Die verkoper het drie dae om te antwoord; as julle nie saamstem nie, besluit drie gekwalifiseerde beoordelaars; jy kan met nuwe feite na die personeel appelleer.
+1926|Wie bestuur my land op Econarca?
+1927|Sy burgers. Elke maand kies hulle 'n goewerneur en 'n raad van vier, wat belasting binne vaste perke stel en tesouriebedrae bepaal waaroor alle burgers dan stem.
+1928|Kan ek iemand anders as goewerneur of vir die raad voorstel?
+1929|Ja. In die Vergadering, stel 'n ander burger voor met hul paspoortnommer of volle naam. Hulle verskyn eers op die lys nadat hulle aanvaar.
+1930|Kan vals rekeninge verkiesings of stemmings wen?
+1931|Nee. Stemme tel een per persoon, rekeninge van dieselfde netwerk tel saam een keer, en tesouriestemmings vereis 'n rekening van minstens 14 dae oud met regte aansien.
+1932|Hoe meld ek veiliger aan?
+1933|Skakel die tweede stap in jou rekening aan: ná jou wagwoord voer jy 'n kode van 'n verifikasie-toep in.
+1934|Gebruik Econarca post-kwantum-enkripsie?
+1935|Ja. Die webwerf onderhandel hibriede X25519 met ML-KEM-768-sleuteluitruiling, en die bedieners se SSH bied eers post-kwantum-sleuteluitruiling aan.
+1936|Watter tegnologie dryf Econarca?
+1937|Python met FastAPI, 'n PostgreSQL-databasis met 'n dubbelinskrywing-grootboek en die Caddy-webbediener op Ubuntu Linux-bedieners.
+1938|Kan ek Econarca in my taal gebruik?
+1939|Ja. Econarca is beskikbaar in 77 tale en open in jou land se taal; jy kan dit onderaan elke blad verander.
+1940|Kan ek met mense in ander lande handel dryf?
+1941|Ja. Dienste kan van enige plek gekoop word. Goedere uit 'n ander land kan die invoerreg dra wat die koper se land bepaal, en dit word gewys voordat jy betaal.
+1942|Hoe sal regte USDC werk?
+1944|Hoe kan ek regte USDC buite Econarca spandeer?
+1945|Onttrek dit na jou eie beursie en stuur dit dan aan enigiemand, hou dit, of ruil dit vir plaaslike geld by 'n beurs of met 'n kaart wat USDC aanvaar, waar die wet dit toelaat.
+1946|Sal Econarca ooit my privaat sleutels vra?
+1947|Nooit nie. Econarca vra nooit jou privaat sleutels of herstelwoorde nie.
+1948|Wie staan agter Econarca?
+1949|Econarca is gebou en word bedryf deur Qubitpage. Kontak: support@econarca.com.
+70|Word 'n burger
+1950|Druk Word 'n burger.
+1951|Vul jou naam, e-pos en 'n wagwoord in, en kies jou land en jou stad, dorp of nedersetting.
+1952|Eis jou gratis toets-USDC in die Beursie.
+1953|Verkoop 'n diens of 'n produk
+1954|Open Verkoop.
+1955|Kies die mark, skryf 'n duidelike titel en beskrywing, voeg foto's by en stel jou prys.
+1956|Publiseer. Jou advertensie verskyn in jou land se mark en op jou besigheidsblad.
+1957|Koop veilig
+1958|Vind wat jy nodig het in die Mark of die Besigheidsgids.
+1959|Lees die fooie wat op die advertensie gewys word en druk Koop.
+1960|Jou geld wag in trust. Bevestig wanneer jy ontvang waarvoor jy betaal het.
+1961|Open 'n besigheidsblad
+1962|Open My besigheidsblad en voeg jou ambag, stad, dienste en foto's by.
+1963|Voeg jou maatskappy se registrasienommer by sodat dit nagegaan en as 'n geverifieerde maatskappy gewys word.
+1964|Nooi jou span om dit 'n maatskappy te maak.
+1965|Los 'n probleem op
+1966|Open die bestelling en kies Open 'n saak.
+1967|Sê wat ooreengekom is en wat verkeerd geloop het, en voeg foto's by.
+1968|Wag vir die verkoper se antwoord; as jy nie saamstem nie, vra vir 'n besluit.
+1969|Stem en staan kandidaat
+1970|Open jou land se Vergadering.
+1971|Stem vir een goewerneur en een raadslid; jy kan jou stem verander totdat die verkiesing sluit.
+1972|Staan as kandidaat, of stel 'n ander burger voor met paspoortnommer of naam.
+1973|Neem deel aan die tesourie
+1974|Open die Tesourie.
+1975|Stel 'n gebruik voor: 'n toelae vir 'n besigheid, openbare werke, opleiding of pryse, met die ontvanger en die bedrag.
+1976|Steun voorstelle waarvan jy hou en stem oor die finale verdeling.
+1977|Nooi mense en verdien die bonus
+1978|Open Nooi en kopieer jou skakel.
+1979|Deel dit met mense in jou land wat regte dinge verkoop.
+1980|Elke maand ontvang jy jou deel van jou land se 49%-poel, gewys in jou Beursie.
+1981|Beskerm jou rekening
+1982|Open jou rekeninginstellings.
+1983|Skakel die tweede stap aan en skandeer die kode met 'n verifikasie-toep.
+1984|Van dan af vra aanmelding die sessyferkode ná jou wagwoord.
+1943|Regte USDC sal aangeskakel word sodra Econarca genoeg burgers het dat dit sin maak. Dan laai jy jou Econarca-beursie op vanaf jou eie USDC-beursie of 'n beurs, betaal deur trust soos vandag en onttrek na jou gestoorde adresse wanneer jy wil.
+1987|'n Sjabloon voeg jou eie velde by die advertensievorm, byvoorbeeld die spesifikasies van fone of die besonderhede van motors. Sy CSV het 'n kolom vir elke veld, sodat jy baie produkte in 'n sigblad kan invul en invoer.
+1988|Rekening
+1989|Sit regte USDC in
+1990|Altesaam ingesit
+1991|AliExpress en Alibaba: uitvoer van die produklys uit die verkopersentrum.
+1992|Alle transaksies met regte USDC op Econarca
+1993|Wys nuwe produkte ook in die hoofstroom (binne jou daaglikse limiet)
+1994|Amazon: Voorraad, Voorraadverslae, verslag Alle advertensies of 'n voorraadlêer.
+1995|Bedrag
+1996|Enige toestand
+1997|Enige sigblad met 'n kolom vir titel en een vir prys.
+1998|Pas toe
+1999|Terug
+2000|Blokketting
+2001|CarphaCom-winkels: Produkte, Voer uit na CSV, laai dit dan hier op.
+2002|Verander met persentasie, byvoorbeeld 10 of -15
+2003|Verander hoofkategorie
+2004|Verander prys met %
+2005|Gaan die kolomme na
+2006|Kies
+2007|Kies hoeveel jy wil byvoeg. Jy vul een vorm ná die ander op dieselfde bladsy in: foto's, titel, beskrywing, prys en waar dit gewys word. Stoor, en die volgende maak oop met dieselfde mark, kategorie en plek.
+2008|Kies later
+2009|Kies wat om te doen
+2010|Kode
+2011|Kleur / grootte
+2012|Kleure (geskei met kommas)
+2013|Toestand
+2014|Skep 'n paar
+2015|Skep 'n paar advertensies
+2016|Vee hierdie sjabloon uit?
+2017|Vee {n} advertensies permanent uit?
+2018|Besonderhede
+2019|Laai sy CSV af
+2020|Laai die voorbeeld-CSV af
+2021|Vorige invoere
+2022|Econarca-adres
+2023|Econarca het jou kolomme by sy velde gepas. Verander dié wat verkeerd is; net die titel en prys is verpligtend.
+2024|Wysig een vir een
+2025|Wysig sjabloon
+2026|Elke oordrag van regte USDC tussen Econarca en die blokketting, met 'n skakel om dit in die openbare verkenner na te gaan.
+2027|Voorbeeld vir sjabloon
+2028|Voer uit na CSV
+2029|Velde, een per reël
+2030|Lêer
+2031|Lêer (CSV, TSV, Excel .xlsx, JSON of XML, tot 5000 produkte)
+2032|Voltooi
+2033|Van
+2034|Google Merchant-produkstrome (XML) werk ook.
+2035|Het jy dit reeds in 'n sigblad?
+2036|Hoogste prys
+2037|Hoeveel advertensies
+2038|Ek gebruik by verstek
+2039|Voer in uit 'n lêer
+2040|Voer advertensies in
+2041|Voer advertensies uit 'n lêer in
+2042|Voer {n} produkte in
+2043|As jy dieselfde lêer weer invoer, word die prys, voorraad en teks van produkte met dieselfde kode opgedateer in plaas van om afskrifte te maak.
+2044|Advertensiesjablone
+2045|Laai meer
+2046|Hoofkategorie vir hierdie produkte (vir soek en die hoofstroom)
+2047|Hoofstroom vandag: {n} van {max} gebruik. Advertensies bo die limiet bly in jou winkel en in die soektog.
+2048|My USDC-adresse
+2049|My blokkettingoordragte
+2050|My winkelkategorieë
+2051|Naam
+2052|Nuut
+2053|Nuwe kategorie
+2054|Nuwe prys in USDC
+2055|Nuwe sjabloon
+2056|Nog geen oordragte nie.
+2057|Niks pas nie. Probeer ander woorde of 'n ander kategorie.
+2058|Oudste
+2059|Slegs USDC op hierdie netwerk. Ander munte of netwerke gaan verlore. Blokkettingoordragte kan nie ongedaan gemaak word nie.
+2060|Net in my winkel
+2061|Net myne
+2062|Aktief
+2063|Bladsye
+2064|Ingesit
+2065|Fone
+2066|Prente
+2067|Prente uit die lêer word in die agtergrond afgelaai; hulle verskyn binne 'n paar minute op die advertensies.
+2068|PrestaShop en OpenCart: uitvoer van die katalogus na CSV.
+2069|Voorskou
+2070|Vorige
+2071|Die pryse in die lêer is in {c}. Hoeveel USDC is 1 {c}?
+2072|Produkbesonderhede: kode, voorraad, toestand, kleure, groottes
+2073|Produkte verskyn altyd in jou winkel en in die soektog. Kategorieë uit die lêer word jou winkelkategorieë.
+2074|Sit in winkelkategorie
+2075|Vinnige wysiging
+2076|Lees die lêer
+2077|Regte USDC
+2078|Regte USDC is nog nie aangeskakel nie. Tans is alles op Econarca toets-USDC; hierdie bladsy vul wanneer regte USDC begin.
+2079|Reëls van die oplossingsentrum
+2080|Ry
+2081|Rye
+2082|Oorgeslaande rye
+2083|Rye wat oorgeslaan sal word
+2084|Stoor en voltooi
+2085|Stoor en volgende
+2086|Stoor eers hieronder een van jou eie USDC-adresse.
+2087|Stoor sjabloon
+2088|Soek op naam of kode
+2089|Sien my advertensies
+2090|Kies
+2091|Kies alles op hierdie bladsy
+2092|Verkoop vir regte USDC
+2093|Stuur USDC op die {net}-netwerk na hierdie adres vanaf een van die adresse wat hieronder gestoor is. Dit word ná 'n paar bevestigings by jou saldo gevoeg.
+2094|Stel prys
+2095|Stel voorraad
+2096|Winkelkategorie
+2097|Naam van winkelkategorie (leeg = geen)
+2098|Shopify: Products, Export.
+2099|Wys in die hoofstroom
+2100|Groottes (geskei met kommas)
+2101|Oorgeslaan
+2102|Uitverkoop
+2103|Begin
+2104|Voorraad
+2105|Voorraad (leeg = nie getel nie)
+2106|Stop hier
+2107|Hulp
+2108|Sjabloon (opsioneel)
+2109|Sjablone en kategorieë
+2110|Sjablone en winkelkategorieë
+2111|Toets-USDC
+2112|Die saldo van die Econarca-adres in die verkenner moet altyd die regte USDC van alle burgers dek; die grootboekkontrole op die Deursigtigheid-bladsy wys die binnekant van die boeke.
+2113|Die seël word elke keer oorgeteken wanneer 'n burger aansluit.
+2114|Hierdie invoer is gekanselleer.
+2115|Merk eers ten minste een advertensie.
+2116|Na my adres
+2117|Oordragte
+2118|Skakel eers die tweede stap (verifikasiekode) in jou rekening aan.
+2119|USDC-verkenner
+2120|Dateer die voorskou op
+2121|Opgedateer
+2122|Laai die produklêer uit jou ander winkel op of 'n tabel wat jy self ingevul het. Econarca herken die kolomme self; jy gaan dit na en sien 'n voorskou voordat enigiets gepubliseer word.
+2123|Gebruik al {n} resultate
+2124|Gebruik een van my sjablone
+2125|Wat
+2126|Wanneer
+2127|Wanneer (UTC)
+2128|Waar die lêer vandaan kan kom
+2129|Met kleure of groottes kies die koper een voordat hy betaal. Met voorraad wys die advertensie Uitverkoop by nul.
+2130|Altesaam onttrek
+2131|WooCommerce: Produkte, Voer uit (CSV).
+2132|Skryf een veldnaam op elke reël. Voeg 'n dubbelpunt en keuses geskei met kommas by vir 'n lys, (getal) vir getalle, en * aan die einde as dit verpligtend is. Voorbeeld: Kleur: Swart, Wit *
+2133|Jou kode (SKU)
+2134|Jou land word uit jou internetadres geraai sodat die webwerf in jou taal oopmaak; jy kan albei enige tyd verander.
+2135|Jou eie kategorieë, gewys op jou winkelbladsy. Econarca se hoofkategorieë bly dieselfde vir soek en die hoofstroom.
+2136|eBay: Seller Hub, Verslae, Aflaaie, aktiewe advertensies (CSV) of 'n File Exchange-lêer.
+2137|velde
+2138|advertensies
+2139|gemaak deur
+2140|nie in die lêer nie
+2141|nog nie gestel nie
+2142|bladsy {p} van {n}
+2143|voorgestel deur
+2144|regte
+2145|regte USDC
+2146|rondte
+2147|personeel
+2148|voorraad
+2149|toets-USDC
+2150|ja
+2151|{a} nuwe advertensies, {b} opgedateer, {c} oorgeslaan.
+2152|{a} produkte is gereed, {b} rye sal oorgeslaan word.
+2153|{n} advertensies
+2154|{n} rye
+2155|Bemarking en sosiale media
+2156|Regsdienste en papierwerk
+2157|Musiek en klank
+2158|Administrasie en kliëntediens
+2159|Verhuising en vervoer
+2160|Herstel van toestelle en fone
+2161|Hare en skoonheid
+2162|Versorging en kinderoppas
+2163|Geleenthede en spysenierdienste
+2164|Rekenaarhulp
+2165|Motorherstel
+2166|Fone en bykomstighede
+2167|Rekenaars en tablette
+2168|Huishoudelike toestelle
+2169|Tuin en doen-dit-self
+2170|Gereedskap
+2171|Babas en kinders
+2172|Speelgoed en speletjies
+2173|Skoene en sakke
+2174|Boeke, films en musiek
+2175|Kantoor en skool
+2176|Motoronderdele en bykomstighede
+2177|Kuns en versamelstukke
+2178|Nywerheid en sake
+2179|Partytjies en geskenke
+2180|Huis en tuin
+2181|Drankies
+2182|Vleis en vis
+2183|Plaaslike handwerk
+2184|Nuut, ander (oopgemaakte verpakking)
+2185|Opgeknap
+2186|Gebruik
+2187|Vir onderdele of stukkend
+2188|Jou deel
+2189|Alles wat tel vir jou deel van die bydraers se poel, en alles wat nie tel nie, met datums. Uitbetalings gaan na jou Econarca-saldo.
+2190|Hoe jou deel bereken word
+2191|Jou eie verkope: wanneer die koper se geld aan jou vrygestel word, hou Econarca sy kommissie. 70% van daardie kommissie tel as punte vir jou.
+2192|Mense wat jy genooi het: wanneer 'n burger wat jy genooi het en in jou land woon iets verkoop, tel die hele kommissie as punte vir jou gedurende daardie burger se eerste 24 maande.
+2193|Lojaliteit: jou punte word in jou eerste maand as burger met 1,0 vermenigvuldig en styg eweredig tot 2,0 ná 24 maande.
+2194|Die land se poel: elke maand word {p}% van die wins wat in jou land gemaak is onder sy burgers verdeel volgens hul punte. Met 20 of meer bydraers kry niemand meer as 5% van die poel nie.
+2195|Wanneer: 'n verkoop tel in die maand waarin die geld aan die verkoper vrygestel is. Daardie maand word {d} dae ná die einde uitbetaal, nadat Econarca dit nagegaan het. Terugbetaalde of gekanselleerde verkope tel nooit nie, en 'n verkoop wat nog in bewaring of in dispuut is, tel eers wanneer die geld vrygestel word.
+2196|Voorbeeld van begin tot einde
+2197|In Maart verkoop jy 'n produk vir 200 USDC. Die winkelkommissie is {r}%, dus hou Econarca {f} USDC: jy kry {p} punte (70%).
+2198|Ana, wat jy genooi het, verkoop in Maart vir 500 USDC. Econarca hou {f} USDC: jy kry {f} punte (100%, dit is haar 3de maand).
+2199|Jy is al 12 maande 'n burger, dus is die lojaliteit 1,5: ({a} + {b}) x 1,5 = {c} punte.
+2200|Al die burgers van jou land het saam {t} punte in Maart en die land se poel vir Maart is 1 000 USDC. Jou deel: {c} / {t} = 1%, dit is 10,00 USDC.
+2201|Maart eindig op 31 Maart; ná die wagtyd van {d} dae kan die maand vanaf 30 April uitbetaal word. Sodra Econarca dit nagegaan het, kom 10,00 USDC in jou saldo. As Ana se koper sy geld teruggekry het, sou haar verkoop nie tel nie en sou jy minder kry.
+2202|Econarca gaan elke uitbetaling na voordat dit gedoen word en kan 'n uitbetaling terughou, byvoorbeeld wanneer dit vals verkope tussen gekoppelde rekeninge sien. Niks word vir registrasies alleen betaal nie.
+2203|Maand vir maand
+2204|Maand
+2205|Jou verkope: kommissie
+2206|Genooide burgers: kommissie
+2207|Lojaliteit
+2208|Punte
+2209|Uitbetaling
+2210|niks hierdie maand nie
+2211|word nagegaan
+2212|vanaf
+2213|Nog geen punte nie. Hulle begin met jou eerste vrygestelde verkoop of die eerste verkoop van 'n burger wat jy genooi het.
+2214|Verkope wat vir jou tel
+2215|Verkoop
+2216|Kommissie
+2217|Stand
+2218|Tel in
+2219|jy
+2220|toets
+2221|in dispuut
+2222|uitbetaal vanaf
+2223|tel nie
+2224|wanneer die geld vrygestel word
+2225|Nog niks nie.
+2226|Aangesluit
+2227|Tel vir jou tot
+2228|Voltooide verkope
+2229|Kommissie van hulle
+2230|woon in 'n ander land: tel nie
+2231|Ontvangde uitbetalings
+2232|Betaal op
+2233|Netwerkfooie en Econarca se kommissies
+2234|Daar is twee verskillende koste, en hulle word nooit gemeng nie.
+2235|Econarca se kommissie
+2236|'n Persentasie van elke verkoop wat Econarca hou wanneer die geld aan die verkoper vrygestel word. Die tariewe is openbaar op die bladsy Deursigtigheid. 'n Deel van die wins uit kommissies word gedeel met die burgers wat bydra.
+2237|Die netwerkfooi
+2238|USDC bestaan op 'n blokketting. Elke oordrag op die blokketting kos 'n klein fooi wat aan die netwerk betaal word (nie aan Econarca nie). Op die netwerk wat Econarca gebruik, is dit gewoonlik 'n breukdeel van 'n sent; Econarca wys die fooi voordat jy bevestig.
+2239|Wat gebeur
+2240|Op die blokketting?
+2241|Netwerkfooi
+2242|Jy voeg USDC uit jou beursie of 'n beurs by jou Econarca-adres
+2243|Jou beursie of beurs betaal vir die oordrag na jou adres. Om dit na Econarca se bewaringsbeursie te skuif, kos 'n tweede klein fooi, wat van die ontvangde bedrag afgetrek word.
+2244|Jy koop iets: die geld gaan in bewaring
+2245|nee
+2246|geen: die USDC is reeds in Econarca se bewaringsbeursie; net die boeke verander
+2247|Die geld word aan die verkoper vrygestel
+2248|geen
+2249|Die koper kry sy geld terug
+2250|Jy ontvang jou deel van die bydraers se poel
+2251|geen: dit kom in jou Econarca-saldo
+2252|Jy stuur USDC uit: na jou eie beursie, 'n ander persoon of 'n beurs
+2253|deur jou betaal, gewys voordat jy bevestig en by die bedrag gevoeg
+2254|Econarca hou elke burger se USDC in sy eie bewaringsbeursie, dus skuif koop, verkoop, terugbetalings en uitbetalings binne Econarca geen munte op die blokketting nie en kos dit geen netwerkfooi nie. Die blokketting word net gebruik wanneer USDC inkom of uitgaan. Elke sulke oordrag word in die openbare verkenner gelys.
+2255|Ontvang USDC
+2256|Jou persoonlike USDC-adres. Stuur USDC daarheen uit enige beursie of beurs, slegs op die {net}-netwerk.
+2257|Netwerkfooi: die netwerk vra die sender vir die oordrag na hierdie adres. Daarna skuif Econarca die USDC na sy bewaringsbeursie, wat nou omtrent {f} USDC kos; dit word van die ontvangde bedrag afgetrek. Econarca hou niks daarvan nie.
+2258|Kry jou eie USDC-adres om geld uit enige beursie of beurs te ontvang.
+2259|Skep my USDC-adres
+2260|Stuur USDC
+2261|Na adres: jou eie beursie, 'n ander persoon se beursie of 'n beurs
+2262|Netwerkfooi nou: {f} USDC, by die bedrag gevoeg en aan die netwerk betaal, nie aan Econarca nie.
+2263|Totaal van jou saldo afgetrek
+2264|netwerkfooi
+2265|Niks word vir registrasies alleen betaal nie.
+2266|Jou deel: hoe dit bereken word, met 'n voorbeeld
+2267|Netwerkfooie
+2268|Jou persoonlike USDC-adres is gereed.
+2269|Persoonlike adresse is nog nie gereed nie. Probeer later weer.
+2270|Dit is 'n adres binne Econarca. Om 'n burger te betaal, gebruik Econarca self: dit kos geen netwerkfooi nie.
+2271|Die adres moet 0x wees, gevolg deur 40 letters en syfers.
+2272|Na die bewaringsbeursie geskuif
+2273|Netwerkfooi vir die skuif betaal
+2274|Jou saldo moet die bedrag en die netwerkfooi dek.
+2275|Geen verkoope-posse nie.
+2276|Ongevraagde aanbiedinge vir webdienste, SEO, bemarking en dies meer word outomaties op die swartlys geplaas en as gemorspos by die afsender se e-posverskaffer aangemeld.
+2277|Econarca bou en bestuur hierdie dienste self. As jy jou SEO- of bemarkingsvaardighede wil bewys, word 'n burger en bring regte mense wat hier handel dryf: jy verdien kommissie op hul transaksies, en dit is die enigste manier waarop dienste op Econarca betaal word.
+2278|Econarca is 'n innovasie wat jy kan help bou vir 'n beter lewe, of jy kan eenvoudig aanbeweeg.
+2279|Slegs burgers met 'n Econarca-rekening kan boodskappe en verslae stuur. Meld eers aan of word 'n burger.
+2280|Gemorspostoets: skryf die antwoord van die som
+2281|Die boodskap lyk outomaties en is nie gestuur nie.
+2282|Die toets het verval. Los die nuwe som op en stuur weer.
+2283|Die vorm is te vinnig gestuur. Wag 'n oomblik en stuur weer.
+2284|Die antwoord is verkeerd. Probeer die nuwe som.
+2285|Slegs regte mense.
+2286|Elke rekening behoort aan 'n regte persoon of maatskappy met 'n regte identiteit. Rekeninge wat geskep word om ons stelsels met gemorspos te oorstroom, word geskrap, lewenslank verban en by die owerhede aangemeld.
+2287|Totdat jy jou identiteit met 'n identiteitsdokument of maatskappydokumente bevestig, kan jy op gemeenskaplike bladsye soos die voer net een keer elke twee dae plaas.
+2288|Ek registreer met my ware identiteit en aanvaar hierdie reëls.
+2289|Bevestig dat jy met jou ware identiteit registreer en die reëls teen gemorspos aanvaar.
+2290|Gemorspos oor webdienste, SEO of bemarking word op die swartlys geplaas en outomaties aangemeld. Wil jy jou vaardighede bewys? Word 'n burger, bring regte mense wat handel dryf, en verdien kommissie.
+2291|Kennisgewings
+2292|Ketting-ID
+2293|Econarca stuur slegs op die {net}-netwerk. Maak seker dat die beursie of beurs waarheen jy stuur USDC op {net} aanvaar; anders kan die geld verlore gaan.
+2294|Die ontvangsadres aanvaar USDC op {net}.
+2295|Bevestig dat die ontvangsadres USDC op hierdie netwerk aanvaar.
+2296|Doeane in die spel en regte doeane is twee verskillende dinge.
+2297|Econarca se in- en uitvoerheffings is deel van die spel: die goewerneur van elke land, wat deur die burgers verkies word, bepaal die koers, en die geld gaan na daardie land se skatkis, wat tot almal se voordeel onder die burgers verdeel word.
+2298|Regte doeanereg, BTW en reëls vir fisiese goedere wat tussen regte lande gestuur word, is apart. Die regte lande bepaal dit buite Econarca, en koper en verkoper moet daaraan voldoen. Econarca hef dit nie, en die spelheffing vervang dit nie.
+2299|Die invoerheffing is die spelheffing van die koper se land. Regte doeanereg en belasting vir die stuur van fisiese goedere is apart en volg die reëls van die regte lande.
+2300|Meer
+2301|Dit is die spelheffing; dit gaan na jou land se skatkis. Regte doeane op fisiese goedere word deur die regte lande bepaal, nie hier nie.
+2302|in die spel, na die skatkis; regte doeane is apart
+2303|Wisselkoerse
+2304|Wat 1 USDC in regte geldeenhede werd is. USDC is 'n digitale dollar: 1 USDC kan vir 1 Amerikaanse dollar omgeruil word. Koerse verander elke dag; jou bank of beurs kan 'n effens ander koers gee.
+2305|Geldeenheid
+2306|jou land
+2307|Wat 1 USDC in euro, dollar, jen en alle ander geldeenhede werd is, daagliks bygewerk.
+2308|Bevestig jou identiteit
+2309|Econarca is vir regte mense en regte maatskappye. Bevestigde burgers plaas vrylik; tot dan kan jy op gemeenskaplike bladsye soos die voer en die plein een keer elke twee dae plaas.
+2310|Jou identiteit is bevestig.
+2311|Jou dokumente wag vir hersiening.
+2312|Jy kry 'n e-pos wanneer hulle nagegaan is.
+2313|Jou laaste dokumente is nie aanvaar nie.
+2314|Ek bevestig
+2315|myself, met 'n identiteitsdokument
+2316|my maatskappy, met sy registrasiedokumente
+2317|Volle wettige naam, of die maatskappy se geregistreerde naam
+2318|Dokument
+2319|Identiteitskaart
+2320|Rybewys
+2321|Maatskappyregistrasiesertifikaat
+2322|Maatskappyregistrasienommer (slegs maatskappye)
+2323|Foto's van die dokument: voorkant, agterkant en 'n foto van jou wat dit vashou (tot 3)
+2324|Net Econarca se hersieningspan sien hierdie foto's. Hulle word 30 dae ná die besluit geskrap; net die uitslag word bewaar.
+2325|Stuur vir hersiening
+2326|Identiteit bevestig
+2327|Dankie. Jou dokumente wag vir hersiening; jy kry 'n boodskap wanneer hulle nagegaan is.
+2328|Totdat jou identiteit bevestig is, kan jy hier een keer elke twee dae plaas. Bevestig jou identiteit om meer te plaas.
+2329|Jou identiteit is reeds bevestig.
+2330|Jou dokumente wag reeds vir hersiening.
+2331|Skryf jou volle wettige naam, of die maatskappy se geregistreerde naam.
+2332|Skryf die maatskappyregistrasienommer.
+2333|Voeg 'n foto van die dokument by.
+2334|Onttrekkings van jou rekening is gestaak terwyl Econarca dit nagaan. Skryf aan ondersteuning as jy hulp nodig het.
+2335|Beskikbaar om te onttrek: {a} USDC. Teruggehou van onlangse verkope: {h} USDC, vry op {d}.
+2336|Geld van 'n verkoping kan onttrek word {n} dae nadat die koper se geld aan jou vrygestel is. Nuwe verkopers wag 14 dae; ná 90 dae en 10 voltooide verkope sonder 'n verlore dispuut is die wagtyd 7 dae. Dit beskerm kopers en eerlike verkopers teen bedrog.
+2337|Deel van jou saldo kom van onlangse verkope en word nog teruggehou. Jy kan dit onttrek wanneer die terughouding verby is; die datum staan in jou beursie.
+2338|Betaal, wag vir die verkoper
+2339|Bestelling word voorberei
+2340|Gestuur
+2341|Afgelewer
+2342|Ontvang
+2343|Status by die koerier
+2344|Ek berei die bestelling voor
+2345|Vir pakkies, voer die naspoornommer van die koerier of poskantoor in. Econarca volg die pakkie en merk die bestelling as afgelewer wanneer die koerier dit doen.
+2346|Persoonlik oorhandig, sonder koerier
+2347|Merk as gestuur
+2348|Hierdie bestelling kan nie nou verander word nie.
+2349|Voer die naspoornommer van die koerier of poskantoor in, of kies persoonlike oorhandiging.
+2350|Die koper sien dat jy die bestelling voorberei.
+2351|Gemerk as gestuur. Die koper kan die pakkie volg.
+2352|Faktuur
+2353|Fakture
+2354|Wanneer 'n onderneming op Econarca verkoop, word 'n faktuur outomaties uitgereik wanneer die verkoping voltooi is, met albei partye se besonderhede en die bedrag in USDC en in elke party se plaaslike geldeenheid op daardie oomblik. Die verkoper en koper vind dit hier en kan dit druk of as PDF stoor.
+2355|Jou faktuurbesonderhede
+2356|Belasting- of BTW-nommer (opsioneel)
+2357|As jy dit leeg laat, gebruik Econarca jou bevestigde identiteit, die maatskappybesonderhede van jou winkelblad en jou stad en land.
+2358|Datum
+2359|Toets
+2360|Nog geen fakture nie. Hulle verskyn wanneer 'n onderneming se verkoping voltooi is.
+2361|Om fakture vir jou verkope uit te reik, open 'n winkelblad.
+2362|Winkelblad
+2363|Druk of stoor as PDF
+2364|Toets-USDC: geen regte geld is betaal nie. Dit is nie 'n belastingdokument nie.
+2365|Belasting- of BTW-nommer
+2366|Identiteit bevestig op Econarca
+2367|Hoev.
+2368|Waarde in plaaslike geldeenheid ten tyde van die verkoping
+2369|USDC is 'n digitale dollar (1 USDC = 1 Amerikaanse dollar). Koerse aangeteken op {at}, bron: {src}. Jou belastingowerheid kan sy eie amptelike koers vereis (byvoorbeeld die sentrale bank se koers van daardie dag).
+2370|Outomaties deur Econarca uitgereik volgens die besonderhede wat die verkoper en koper in hul profiele gegee het. Die verkoper is verantwoordelik om sy land se faktuur- en belastingreëls na te kom, soos nasionale e-faktuurstelsels.
+2371|Invoerheffing in die spel (skatkis van die land op Econarca, nie 'n regte belasting nie)
+2372|Gestoor. Nuwe fakture gebruik hierdie besonderhede.
+2373|'n Bedrag kan nie meer wees as wat die voorstel gevra het nie.
+2374|Die bedrae saam is meer as die rondte se begroting.
+2375|Plasing verander.
+2376|Kommentaar verander.
+2377|Kennisgewing verander.
+2378|Net die skrywer kan hierdie kennisgewing verander.

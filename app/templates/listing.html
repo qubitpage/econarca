@@ -1,0 +1,73 @@
+{% extends layout %}{% block title %}{{ l.title }}{% if l.city %}, {{ l.city|place }}{% endif %} - Econarca{% endblock %}{% block body %}
+<nav class="crumbs" aria-label="{{ t('You are here') }}"><a href="/">{{ t("Town") }}</a> <span aria-hidden="true">/</span>
+  <a href="/market/{{ l.market }}?c={{ l.nation_code }}">{{ t(MARKETS[l.market]) }}</a>{% if l.category and l.category in CATEGORIES[l.market] %} <span aria-hidden="true">/</span>
+  <a href="/feed?c={{ l.nation_code }}&m={{ l.market }}&cat={{ l.category }}">{{ t(CATEGORIES[l.market][l.category]) }}</a>{% endif %}
+  {% if l.city %}<span aria-hidden="true">/</span> <a href="/feed?c={{ l.nation_code }}&city={{ l.city|urlencode }}">{{ l.city|place }}</a>{% endif %}</nav>
+<div class="lgrid">
+<div class="lpics">
+{% if photos %}<div class="gallery" data-gallery>
+  <div class="g-stage"><img class="g-main" src="{{ photo(photos[0], 'l') }}" alt="{{ l.title }}" width="1280" height="960" data-i="0">
+  {% if photos|length > 1 %}<button type="button" class="g-nav g-prev" aria-label="{{ t('Previous photo') }}">&#8249;</button><button type="button" class="g-nav g-next" aria-label="{{ t('Next photo') }}">&#8250;</button>
+  <span class="g-count"><b data-gi>1</b> / {{ photos|length }}</span>{% endif %}
+  <button type="button" class="g-full" aria-label="{{ t('Full screen') }}">&#x26F6;</button></div>
+  {% if photos|length > 1 %}<div class="g-thumbs">{% for p in photos %}<button type="button" class="g-th{% if loop.first %} on{% endif %}" data-src="{{ photo(p, 'l') }}" data-i="{{ loop.index0 }}" aria-label="{{ t('Photo') }} {{ loop.index }}"><img src="{{ photo(p) }}" alt="" width="96" height="72" loading="lazy"></button>{% endfor %}</div>{% endif %}</div>
+{% else %}{% set ph = img(MARKET_IMG[l.market]) %}<figure class="lp-none">{% if ph %}<img src="{{ ph }}-800.webp" alt="" width="800" height="452">{% else %}<span data-seal="market-{{ l.market }}" data-layers="5" data-w="2"></span>{% endif %}
+<figcaption>{% if user and user.id == l.seller_id %}{{ t("No photos yet. Listings with photos sell better.") }} <a href="/listing/{{ l.id }}/edit">{{ t("Add photos") }}</a>{% else %}{{ t("The seller has not added photos.") }}{% endif %}</figcaption></figure>{% endif %}
+</div>
+<article class="plate lbuy">
+  <span class="note-market">{{ t(MARKETS[l.market]) }}{% if l.category and l.category in CATEGORIES[l.market] %}, {{ t(CATEGORIES[l.market][l.category]) }}{% endif %}{% if l.trade in TRADE %}, <a href="/feed?c={{ l.nation_code }}&s={{ TRADE[l.trade][1] }}">{{ t(TRADE[l.trade][0]) }}</a>{% endif %}</span>
+  <h1 class="l-title">{{ l.title }}</h1>
+  <p class="l-where"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22zm0-9.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>{{ l.city or l.seller_city or "" }}{% if l.city or l.seller_city %}, {% endif %}{{ l.nation_name }}</p>
+  <p class="l-price money">{{ l.price|usdc }} <small>{% if l.currency == "usdc" %}{{ t("real USDC") }}{% else %}USDC{% endif %}{% if (l.attrs or {}).get("deal") == "rent" %} / {{ t("month") }}{% endif %}</small>{% if fx %}<a class="fxp" href="/rates" title="{{ t('Exchange rates') }}">&asymp; {{ fxfmt(l.price, fx) }}</a>{% endif %}</p>
+  <p class="l-test">{{ t("Pilot: prices are in test USDC. No real money changes hands here; if you meet in person you may also agree to pay in local money.") }}</p>
+  <table class="l-fees">
+  <tr><td>{{ t("Platform fee") }}</td><td class="num">{{ platform_fee|usdc }}</td></tr>
+  <tr><td>{{ t("Nation tax") }}</td><td class="num">{{ nation_tax|usdc }}</td></tr>
+  {% if duty %}<tr><td>{{ t("Import duty") }} ({{ duty_to }})</td><td class="num">+ {{ duty|usdc }}</td></tr>{% endif %}
+  <tr><td>{{ t("Seller receives") }}</td><td class="num">{{ (l.price - platform_fee - nation_tax)|usdc }}</td></tr>
+  </table>
+{% if duty %}<p class="soft"><small>{{ t("The import duty is the in-game duty of the buyer's country. Real customs duties and taxes for shipping physical goods are separate and follow the real countries' rules.") }} <a href="/customs">{{ t("More") }}</a></small></p>{% endif %}
+  {% if l.stages %}<p class="l-sub"><b>{{ t("Paid in stages") }}</b></p>
+  <ol class="stages">{% for s in l.stages %}<li><span>{{ s.name }}</span><b class="num">{{ s.pct }}%</b></li>{% endfor %}</ol>{% endif %}
+  {% if user and user.id == l.seller_id %}
+  <a class="t-btn l-main" href="/listing/{{ l.id }}/edit">{{ t("Edit listing") }}</a>
+  <p class="l-sub"><a href="/my/listings">{{ t("My listings") }}</a></p>
+  <p class="thumbs own"><span class="th" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-up"/></svg></span><b>{{ votes.up }}</b><span class="th dn" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-up"/></svg></span><b>{{ votes.down }}</b></p>
+  {% elif user %}
+  {% if l.stock is not none and l.stock <= 0 %}<p class="l-main soldout">{{ t("Sold out") }}</p>{% else %}<form method="post" action="/listing/{{ l.id }}/buy"><input type="hidden" name="csrf" value="{{ csrf }}">
+  {% set opts = [] %}{% for v in (l.variants or []) %}{% set o = [v.colour, v.size]|select|join(" / ") %}{% if o %}{% set _ = opts.append(o) %}{% endif %}{% endfor %}
+  {% if opts %}<label for="b-var">{{ t("Colour / size") }}</label><select id="b-var" name="variant" required><option value="">{{ t("Choose") }}</option>{% for o in opts %}<option>{{ o }}</option>{% endfor %}</select>{% endif %}
+  <button class="l-main">{{ t("Buy now") }}</button></form>{% endif %}
+  {% if not l.seller_demo %}<a class="t-btn ghost l-main" href="/messages/{{ l.seller_id }}?l={{ l.id }}">{{ t("Ask the seller first") }}</a>{% endif %}
+  <form class="thumbs" method="post" action="/listing/{{ l.id }}/like"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <button class="th{% if mine == 1 %} on{% endif %}" name="v" value="{{ 'none' if mine == 1 else 'up' }}" aria-label="{{ t('Thumb up') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button><b>{{ votes.up }}</b>
+    <button class="th dn{% if mine == -1 %} on{% endif %}" name="v" value="{{ 'none' if mine == -1 else 'down' }}" aria-label="{{ t('Thumb down') }}"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button><b>{{ votes.down }}</b></form>
+  {% else %}<a class="t-btn l-main" href="/login">{{ t("Sign in to buy") }}</a>{% endif %}
+  <div class="l-seller">{% if l.shop_name %}<a href="/shop/{{ l.shop_id }}"><b>{{ l.shop_name }}</b></a><br>{% endif %}
+    <a href="/profile/{{ l.seller_id }}">{{ l.seller_name }}</a>{% if l.seller_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}{% if l.firm_name %}, {{ t("for") }} <a href="/firm/{{ l.firm_id }}">{{ l.firm_name }}</a>{% endif %}
+    <small>{{ t(st.rank) }}{% if st.reviews %} &middot; {{ "%.1f"|format(st.rating) }} / 5 ({{ st.reviews }}){% endif %}</small></div>
+</article>
+<div class="ldet">
+{% set at = (l.attrs or {}) %}{% set own = at.items()|selectattr(0, "ne", "t:_tpl")|list %}
+{% if (at and l.market in ATTRS) or l.cond or l.sku or l.stock is not none or own %}<h2>{{ t("Details") }}</h2><dl class="l-attrs">
+{% if l.cond %}<div><dt>{{ t("Condition") }}</dt><dd>{{ t(CONDITIONS[l.cond]) }}</dd></div>{% endif %}
+{% if l.stock is not none %}<div><dt>{{ t("Stock") }}</dt><dd>{% if l.stock > 0 %}{{ l.stock }}{% else %}{{ t("Sold out") }}{% endif %}</dd></div>{% endif %}
+{% if l.sku %}<div><dt>{{ t("Code") }}</dt><dd>{{ l.sku }}</dd></div>{% endif %}
+{% for key, label, choices in (ATTRS[l.market] if l.market in ATTRS else []) if at.get(key) %}<div><dt>{{ t(label) }}</dt><dd>{{ t(ATTR_WORDS[at[key]]) if choices else at[key] }}</dd></div>{% endfor %}
+{% for k, v in own if k in ("brand", "colour", "size", "weight", "ean") %}<div><dt>{{ t({"brand": "Brand", "colour": "Colour", "size": "Size", "weight": "Weight", "ean": "EAN / GTIN"}[k]) }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+{% for k, v in own if k.startswith("t:") %}<div><dt>{{ k[2:] }}</dt><dd>{{ v }}</dd></div>{% endfor %}
+</dl>{% endif %}
+{% if l.description %}<h2>{{ t("Description") }}</h2><div class="l-desc">{{ l.description|rich }}</div>{% endif %}
+<h2>{{ t("Share") }}</h2>
+{% set share_title = l.title ~ (', ' ~ l.city if l.city else '') %}{% include "_share.html" %}
+{% if user and groups %}<details class="l-group"><summary>{{ t("Share in one of your groups") }}</summary>
+  <form method="post" action="/listing/{{ l.id }}/group"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="lg-g">{{ t("Group") }}</label><select id="lg-g" name="group">{% for g in groups %}<option value="{{ g.id }}">{{ g.name }}</option>{% endfor %}</select>
+  <label for="lg-b">{{ t("A few words (optional)") }}</label><textarea id="lg-b" name="body" maxlength="1000" rows="2"></textarea><button class="small">{{ t("Share in the group") }}</button></form></details>{% endif %}
+{% if more %}<h2>{{ t("More from this seller") }}</h2>{% set rows = more %}{% include "_cards.html" %}{% endif %}
+<h2>{{ t("Reviews") }}</h2>
+{% for r in reviews %}<div class="rev"><span class="stars" aria-label="{{ r.rating }}/5">{{ "★" * r.rating }}<i>{{ "★" * (5 - r.rating) }}</i></span> <b>{{ r.display_name }}</b> <small>{{ r.created_at.strftime("%Y-%m-%d") }}</small>{% if r.body %}<p>{{ r.body }}</p>{% endif %}</div>
+{% else %}<p class="empty">{{ t("No reviews yet. Only buyers who completed an order can write one.") }}</p>{% endfor %}
+</div>
+</div>
+{% endblock %}

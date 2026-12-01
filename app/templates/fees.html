@@ -1,0 +1,17 @@
+{% extends layout %}{% block title %}{{ t("Network fees and Econarca commissions") }} - Econarca{% endblock %}{% block body %}
+<h1>{{ t("Network fees and Econarca commissions") }}</h1>
+<p>{{ t("Two different costs exist, and they are never mixed.") }}</p>
+<section class="plate" style="max-width:760px"><h2>{{ t("Econarca's commission") }}</h2>
+<p>{{ t("A percentage of each sale, kept by Econarca when the money is released to the seller. The rates are public on the Transparency page. Part of the profit from commissions is shared with the citizens who contribute.") }}</p></section>
+<section class="plate" style="max-width:760px"><h2>{{ t("The network fee") }}</h2>
+<p>{{ t("USDC lives on a blockchain. Every transfer on the blockchain costs a small fee, paid to the network (not to Econarca). On the network Econarca uses it is usually a fraction of a cent; Econarca shows the fee before you confirm.") }}</p>
+<table class="alist cards"><thead><tr><th>{{ t("What happens") }}</th><th>{{ t("On the blockchain?") }}</th><th>{{ t("Network fee") }}</th></tr></thead><tbody>
+<tr><td data-l="{{ t('What happens') }}">{{ t("You add USDC from your wallet or an exchange to your Econarca address") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("yes") }}</td><td data-l="{{ t('Network fee') }}">{{ t("Your wallet or exchange pays the transfer to your address. Moving it into Econarca's escrow wallet costs a second small fee, taken from the amount you receive.") }}</td></tr>
+<tr><td data-l="{{ t('What happens') }}">{{ t("You buy something: the money goes into escrow") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("no") }}</td><td data-l="{{ t('Network fee') }}">{{ t("none: the USDC is already in Econarca's escrow wallet; only the books change") }}</td></tr>
+<tr><td data-l="{{ t('What happens') }}">{{ t("The money is released to the seller") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("no") }}</td><td data-l="{{ t('Network fee') }}">{{ t("none") }}</td></tr>
+<tr><td data-l="{{ t('What happens') }}">{{ t("The buyer is refunded") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("no") }}</td><td data-l="{{ t('Network fee') }}">{{ t("none") }}</td></tr>
+<tr><td data-l="{{ t('What happens') }}">{{ t("You receive your share of the contributors' pool") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("no") }}</td><td data-l="{{ t('Network fee') }}">{{ t("none: it arrives in your Econarca balance") }}</td></tr>
+<tr><td data-l="{{ t('What happens') }}">{{ t("You send USDC out: to your own wallet, another person or an exchange") }}</td><td data-l="{{ t('On the blockchain?') }}">{{ t("yes") }}</td><td data-l="{{ t('Network fee') }}">{{ t("paid by you, shown before you confirm and added to the amount") }}</td></tr>
+</tbody></table>
+<p class="soft">{{ t("Econarca keeps every citizen's USDC in its own escrow wallet, so buying, selling, refunds and payouts inside Econarca move no coins on the blockchain and cost no network fee. The blockchain is used only when USDC comes in or goes out. Every such transfer is listed in the public explorer.") }} <a href="/explorer">{{ t("USDC explorer") }}</a></p></section>
+{% endblock %}

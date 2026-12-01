@@ -1,0 +1,5 @@
+{% set sg = l.stages if l is defined and l.stages else [] %}
+<details class="stagef"{% if sg %} open{% endif %}><summary>{{ t("Payment in stages (optional)") }}</summary>
+<small>{{ t("For work done in steps. The buyer pays everything into escrow and releases each stage when it is done.") }}</small>
+{% for i in range(4) %}<div class="sgrow"><input name="st_name{{ i + 1 }}" maxlength="60" aria-label="{{ t('Stage') }} {{ i + 1 }}" placeholder="{{ t('Stage') }} {{ i + 1 }}" value="{{ sg[i].name if sg|length > i else '' }}"><input name="st_pct{{ i + 1 }}" inputmode="numeric" maxlength="3" aria-label="{{ t('Share %') }} {{ i + 1 }}" placeholder="{{ t('Share %') }}" value="{{ sg[i].pct if sg|length > i else '' }}"></div>{% endfor %}
+</details>

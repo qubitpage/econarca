@@ -1,0 +1,29 @@
+{# city and the extra details asked by some markets; included by the new and edit listing forms #}
+{% set lc = (l.city if l is defined and l.city else (user.city or "")) %}
+<div class="placewrap"><label for="x-city">{{ t("City, town or village") }}</label>
+<input id="x-city" name="city" required maxlength="120" autocomplete="off" value="{{ lc }}" data-place="{{ user.nation_code }}">
+<input type="hidden" name="place_id" value="{{ l.place_id if l is defined and l.place_id else '' }}"><div class="plist" hidden></div>
+<small>{{ t("Where the work is done or where the item can be seen. Buyers search by city.") }}</small></div>
+{% for mk, fields in ATTRS.items() %}<fieldset class="attrs" data-attrs="{{ mk }}" hidden><legend>{{ t(MARKETS[mk]) }}: {{ t("details") }}</legend><div class="attrgrid">
+{% for key, label, choices in fields %}{% set v = (l.attrs or {}).get(key, "") if l is defined else "" %}<div><label for="a-{{ mk }}-{{ key }}">{{ t(label) }}</label>
+{% if choices %}<select id="a-{{ mk }}-{{ key }}" name="a_{{ key }}" disabled><option value="">-</option>{% for ch in choices %}<option value="{{ ch }}"{% if v == ch %} selected{% endif %}>{{ t(ATTR_WORDS[ch]) }}</option>{% endfor %}</select>
+{% else %}<input id="a-{{ mk }}-{{ key }}" name="a_{{ key }}" maxlength="60" value="{{ v }}" disabled{% if key in ("rooms", "area", "year", "km", "floor") %} inputmode="numeric"{% endif %}>{% endif %}</div>{% endfor %}
+</div></fieldset>{% endfor %}
+<script>(function(){var m=document.querySelector("select[name=market]");if(!m)return;function f(){document.querySelectorAll("[data-attrs]").forEach(function(s){var on=s.dataset.attrs===m.value;s.hidden=!on;s.querySelectorAll("input,select").forEach(function(i){i.disabled=!on;});});}m.addEventListener("change",f);f();})();</script>{# product details: code, stock, condition, colours and sizes, shop category, the owner's own template fields #}
+{% set lx = l if l is defined else none %}
+<details class="pdetails"{% if lx and (lx.sku or lx.stock is not none or lx.cond or lx.variants) %} open{% endif %}><summary>{{ t("Product details: code, stock, condition, colours, sizes") }}</summary>
+<div class="attrgrid">
+<div><label for="x-sku">{{ t("Your code (SKU)") }}</label><input id="x-sku" name="sku" maxlength="80" value="{{ lx.sku if lx else '' }}"></div>
+<div><label for="x-stock">{{ t("Stock (empty = not counted)") }}</label><input id="x-stock" name="stock" inputmode="numeric" value="{{ '' if not lx or lx.stock is none else lx.stock }}"></div>
+<div><label for="x-cond">{{ t("Condition") }}</label><select id="x-cond" name="cond"><option value="">-</option>{% for k, v in CONDITIONS.items() %}<option value="{{ k }}"{% if lx and lx.cond == k %} selected{% endif %}>{{ t(v) }}</option>{% endfor %}</select></div>
+<div><label for="x-shopcat">{{ t("Shop category") }}</label><input id="x-shopcat" name="shop_cat" maxlength="60" list="x-shopcats" value="{% if lx and lx.shop_cat_id %}{% for c in scats if c.id == lx.shop_cat_id %}{{ c.name }}{% endfor %}{% endif %}"><datalist id="x-shopcats">{% for c in scats %}<option value="{{ c.name }}">{% endfor %}</datalist></div>
+{% set vs = (lx.variants if lx else []) or [] %}
+<div><label for="x-col">{{ t("Colours (separated by commas)") }}</label><input id="x-col" name="colours" maxlength="400" value="{{ vs|map(attribute='colour')|select|unique|join(', ') }}"></div>
+<div><label for="x-siz">{{ t("Sizes (separated by commas)") }}</label><input id="x-siz" name="sizes" maxlength="400" value="{{ vs|map(attribute='size')|select|unique|join(', ') }}"></div>
+</div>
+<small>{{ t("With colours or sizes, the buyer chooses one before paying. With stock, the listing shows Sold out at zero.") }}</small>
+{% if tpls %}<label for="x-tpl">{{ t("Use one of my templates") }}</label><select id="x-tpl" name="template" data-tplsel><option value="">-</option>{% for tp in tpls %}<option value="{{ tp.id }}"{% if (lx and (lx.attrs or {}).get("t:_tpl") == tp.id|string) or (cq is defined and cq and cq.tpl == tp.id|string) %} selected{% endif %}>{{ tp.name }}</option>{% endfor %}</select>
+{% for tp in tpls %}<fieldset class="attrs" data-tpl="{{ tp.id }}" hidden><legend>{{ tp.name }}</legend><div class="attrgrid">{% for fd in tp.fields %}{% set cur = ((lx.attrs or {}).get('t:' ~ fd.label, '') if lx else '') %}
+<div><label for="t-{{ tp.id }}-{{ loop.index0 }}">{{ fd.label }}{% if fd.required %} *{% endif %}</label>{% if fd.choices %}<select id="t-{{ tp.id }}-{{ loop.index0 }}" name="t_{{ loop.index0 }}" disabled><option value="">-</option>{% for ch in fd.choices %}<option{% if cur == ch %} selected{% endif %}>{{ ch }}</option>{% endfor %}</select>{% else %}<input id="t-{{ tp.id }}-{{ loop.index0 }}" name="t_{{ loop.index0 }}" maxlength="200" value="{{ cur }}" disabled{% if fd.type == 'number' %} inputmode="decimal"{% endif %}>{% endif %}</div>{% endfor %}</div></fieldset>{% endfor %}
+<script>(function(){var s=document.querySelector("[data-tplsel]");if(!s)return;function f(){document.querySelectorAll("[data-tpl]").forEach(function(x){var on=x.dataset.tpl===s.value;x.hidden=!on;x.querySelectorAll("input,select").forEach(function(i){i.disabled=!on;});});}s.addEventListener("change",f);f();})();</script>{% endif %}
+</details>

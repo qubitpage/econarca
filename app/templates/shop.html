@@ -1,0 +1,21 @@
+{% extends layout %}{% block title %}{{ shop.name }}{% if shop.trade in TRADE %}, {{ t(TRADE[shop.trade][0]) }}{% endif %}{% if shop.city %}, {{ shop.city|place }}{% endif %} - Econarca{% endblock %}{% block body %}
+<header class="chead keep">
+  {% if shop.photo %}<img class="avatar big" src="{{ photo(shop.photo) }}" alt="" width="96" height="96">{% else %}<span class="acc-seal" data-seal="shop-{{ shop.id }}" data-layers="6" data-w="1.4"></span>{% endif %}
+  <div><h1>{{ shop.name }}{% if shop.verified_at %} <span class="ok-badge" title="{{ t('Confirmed by') }} {{ shop.verified_source }}">&#10003; {{ t("Verified company") }}</span>{% endif %}</h1>{% if shop.legal_name or shop.company_no or shop.vat_no %}<p class="legal-line">{{ shop.legal_name }}{% if shop.company_no %} &middot; {{ t("Company no.") }} {{ shop.company_no }}{% endif %}{% if shop.vat_no %} &middot; {{ t("VAT") }} {{ shop.vat_no }}{% endif %}{% if not shop.verified_at %} &middot; <small>{{ t("not checked") }}</small>{% endif %}</p>{% endif %}<p class="soft" style="margin:4px 0 0">{% if shop.trade in TRADE %}<a href="/businesses?c={{ shop.nation_code }}&tr={{ shop.trade }}">{{ t(TRADE[shop.trade][0]) }}</a>{% else %}{{ t(SHOP_KINDS[shop.kind]) }}{% endif %} · {% if shop.city %}{{ shop.city|place }}, {% endif %}<a href="/c/{{ shop.nation_code }}">{{ shop.nation_name }}</a><br>
+  <a href="/profile/{{ shop.owner_id }}">{{ shop.display_name }}</a>{% if shop.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %} · {{ t(st.rank) }}{% if st.reviews %} · {{ "%.1f"|format(st.rating) }} ★ ({{ st.reviews }}){% endif %}</p></div>
+  {% if user and user.id == shop.owner_id %}<a class="btn ghost switch" href="/shop/edit">{{ t("Edit") }}</a>
+  {% elif user and not shop.is_demo %}<a class="btn ghost switch" href="/messages/{{ shop.owner_id }}">{{ t("Message") }}</a>{% endif %}
+</header>
+<p class="sharel"><input id="share-link" readonly value="{{ seo.share }}" aria-label="{{ t('Link to share') }}"><button type="button" class="alt small" data-copy="share-link">{{ t("Copy") }}</button></p>
+{% if user and user.id == shop.owner_id %}<p class="owner-tools"><a class="btn" href="/listings/new">{{ t("Add a product or service") }}</a> <a class="btn ghost" href="/my/listings">{{ t("My listings") }}</a> <a class="btn ghost" href="/shop/edit">{{ t("Edit") }}</a></p>{% endif %}
+{% if shop.services %}<p style="margin-top:16px">{% for x in shop.services.split(",") if x.strip() %}<span class="tag">{{ x.strip() }}</span>{% endfor %}</p>{% endif %}
+{% if shop.about %}<p style="white-space:pre-wrap;max-width:60ch;margin-top:18px">{{ shop.about }}</p>{% endif %}
+<p style="margin-top:12px"><a href="/businesses?c={{ shop.nation_code }}{% if shop.city %}&city={{ shop.city|urlencode }}{% endif %}">{{ t("Businesses") }}{% if shop.city %}: {{ shop.city|place }}{% endif %}</a></p>
+<h2>{{ t("On offer") }}</h2>
+{% include "_browse.html" %}{% if rows %}{% include "_cards.html" %}{% include "_pages.html" %}{% elif b and (b.q or b.cat or b.cond) %}<p class="empty">{{ t("Nothing matches. Try other words or another category.") }}</p>{% elif user and user.id == shop.owner_id %}<p class="empty">{{ t("Nothing on offer yet. Add your first product or service: it appears here and can be found on Google.") }}</p>{% else %}<p class="empty">{{ t("Nothing on offer under this name yet.") }}</p>{% endif %}
+{% if f %}{% include "_team.html" %}
+{% elif user and user.id == shop.owner_id %}<section class="plate team" id="team"><h2>{{ t("Team") }}</h2>
+<p class="soft">{{ t("Work with others under this name? Make this page a company and invite them. Each person is still paid for their own listings.") }}</p>
+<form method="post" action="/firm"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="alt">{{ t("Make it a company") }}</button></form></section>{% endif %}
+<section class="share-sec"><h2>{{ t("Share") }}</h2>{% set share_url = SITE_URL ~ request.url.path %}{% set share_title = shop.name %}{% include "_share.html" %}</section>
+{% endblock %}

@@ -1,0 +1,2378 @@
+0|Tsena
+1|Kitapom-bola
+2|Baiko
+3|Firenena
+4|Mangarahara
+5|Hiditra
+6|Hisoratra anarana
+7|Hiala
+8|Ny mombamomba ahy
+9|Mivarotra
+10|Fitsapana: USDC fanandramana ihany. Tsy misy vola tena izy.
+11|Serivisy lavitra
+12|Asa an-toerana
+13|Fivarotana
+14|Entana manokana
+15|Eo an-toerana
+16|Filazana vao haingana
+17|Mbola tsy misy eto.
+18|Mailaka
+19|Teny miafina
+20|Anarana aseho
+21|Firenena
+22|Hamorona kaonty
+23|Vola ao
+24|Alaivo ny 1,000 USDC fanandramana
+25|Tantara
+26|Filazana vaovao
+27|Tsena
+28|Lohateny
+29|Fanazavana
+30|Vidiny (USDC)
+31|Haneho
+32|Vidio izao
+33|Mpivarotra
+34|Vidiny
+35|Hetra ho an'ny sehatra
+36|Hetran'ny firenena
+37|Azon'ny mpivarotra
+38|Mpividy
+39|Toetra
+40|Marihana ho voaray
+41|Ekeo fa voaray
+42|Avereno ny vola
+43|Mpitatitra
+44|Laharan'ny fanarahana
+45|Olom-pirenena
+46|Tahirim-pirenena
+47|Vokatra
+48|Hetra amin'ny serivisy
+49|Hetra amin'ny entana
+50|Tahirio
+51|Momba ahy
+52|Fahaizana sy asa
+53|Fahaiza-manao voamarina
+54|Ampio fahaiza-manao
+55|Nanome azy
+56|Taona
+57|Rohy porofo (https)
+58|nambara
+59|voamarina
+60|Baiko vita
+61|Filazana
+62|Akatony ny filazana
+63|voaloa
+64|nalefa
+65|vita
+66|naverina ny vola
+67|misy fifandirana
+68|Firenena ambolenao amin'ny asa.
+69|Manolora serivisy, mivarota ny vokatrao, mpanao asa nofaonina. Marina ny asa, USDC ny karama, ary ny olom-pirenena no mitantana ny firenena.
+71|Miditra
+72|Aho
+73|Firenena
+74|Olom-pirenena hatramin'ny
+75|Famolavolana, kaody, fandikana teny, fampianarana: asa vita an-tserasera.
+76|Mpanao trano, mpanamboatra fantsona, mpandrindra herinaratra, mpanadio: asa vita eo amin'ny adiresinao.
+77|Entana vaovao avy amin'ny fivarotan'ny olom-pirenena.
+78|Entana efa nampiasaina, amidy olom-pirenena amin'ny olom-pirenena.
+79|Sakafo, vokatra ary serivisy eo akaikinao.
+80|Mbola tsy misy filazana eto. Mety ho ny anao no voalohany.
+81|Mbola tsy misy fihetsehana. Alaivo ny USDC fanandramana hanombohana.
+82|Mbola tsy misy baiko. Mividiana na mivarota zavatra dia hiseho eto izany.
+83|Mbola tsy misy fahaiza-manao nampiana.
+84|Jereo ny pejiko ampahibemaso
+85|Miditra mba hividy
+86|porofo
+87|Famatsiam-bola
+88|Baiko voaloa
+89|Baiko navoaka
+90|Baiko naverina ny vola
+91|Fanamarinana ny bokim-bola
+92|USDC fanandramana navoaka
+93|Voatazona ao amin'ny kaonty rehetra
+94|Ao amin'ny kitapom-bolan'ny olom-pirenena
+95|Ao amin'ny kaontim-piantohana
+96|Ao amin'ny tahirim-pirenena
+97|Sarany voaangona ho an'ny sehatra
+98|Voatanisa ny singa rehetra navoaka.
+99|Tsy mitovy ny bokim-bola. Efa nampahafantarina ny mpandrindra.
+100|Tontolo
+101|Fidio izay hidiranao
+102|firenena misokatra
+103|hisokatra tsy ho ela
+104|Hiditra
+105|Renivohitra
+106|Fiteny
+107|Tanàna
+108|Firenena
+109|Hanova firenena
+110|Kontinanta manontolo
+111|Tsindrio ny firenena eo amin'ny sarintany na ao amin'ny lisitra.
+112|Tanàna na tanàna kely
+113|Inona no asanao?
+114|Asa
+115|Andrim-panjakana
+116|Antenimierana
+117|Eoropa
+118|Amerika Avaratra
+119|Amerika Atsimo
+120|Afrika
+121|Azia
+122|Oseania
+123|Asehoy ny firenena rehetra
+124|Asehoy ny fireneko ihany
+125|Hofidin'ny olom-pirenena eto ny governora ary hifidy ny hetran'ny firenena izy ireo.
+126|Mitahiry ny hetra avy amin'ny baiko vita rehetra. Ny olom-pirenena no mamaritra ny fampiasana azy.
+127|Samy manana olom-pirenena, tahirim-pirenena ary hetra ny firenena misokatra rehetra. Hisokatra bebe kokoa ny firenena rehefa mitombo ny fitsapana.
+128|Olom-pirenena
+129|Mpamboly
+130|Mpanao trano
+131|Mpandrindra herinaratra, mpanamboatra fantsona na mpametraka
+132|Mpanao asa tanana na mpamorona
+133|Mpamolavola, mpandray kaody na mpiasa an-tserasera
+134|Tompon-tsena
+135|Mpanao mofo, mpahandro na tompon'ny trano fisakafoanana
+136|Mpitatitra na mpamily
+137|Mpanafatra entana na mpamoaka entana
+138|Mpivarotra entana efa nampiasaina
+139|Ny kaontiko
+140|Antsipirian'ny pasipaoro
+141|Fiarovana
+142|Teny miafina ankehitriny
+143|Teny miafina vaovao
+144|Hanova teny miafina
+145|Farafahakeliny 8 ny litera.
+146|Esory
+147|Asehoy
+148|Afeno
+149|Olom-pirenena ve ianao?
+150|Vao tonga ve?
+151|Tsy azo ovaina ny firenenao rehefa vita ny fidirana.
+152|Miditra amin'ny anarana
+153|Laharan'ny olom-pirenena
+154|Ampio fahaiza-manao
+155|Miditra ho olom-pirenena amin'ny firenena fidiranao ianao. USDC fanandramana ihany no ampiasaina amin'ny fitsapana.
+156|Diso ny mailaka na ny teny miafina.
+157|Voatahiry ny mombamomba.
+158|Niova ny teny miafina.
+159|Diso ny teny miafina ankehitriny.
+160|Tsy maintsy farafahakeliny 8 ny litera ao amin'ny teny miafina
+161|Be loatra ny andrana. Miandrasa 15 minitra dia andramo indray.
+162|Tonga soa, olom-pirenena. Alaivo ny USDC fanandramana hanombohana.
+163|Mbola tsy misokatra ity firenena ity.
+164|Fidio firenena misokatra
+165|Tsy ampy USDC ao amin'ny kitapom-bolanao.
+166|Nampiana ho nambara ny fahaiza-manao.
+167|Voaaisotra ny fahaiza-manao.
+168|Efa voasoratra ity mailaka ity
+169|Nampiana tao amin'ny kitapom-bolanao ny 1,000 USDC fanandramana.
+170|Voaloa tao amin'ny kaontim-piantohana. Nampahafantarina ny mpivarotra mba handefa.
+171|Voamarika ho nalefa.
+172|Voamarina. Navoaka ho an'ny mpivarotra ny vola tao amin'ny kaontim-piantohana.
+173|Naverina tamin'ny mpividy ny vola.
+174|Mpitsara telo voafidy tamin'ny filokana ny olom-pirenena no mitsara ny fifandirana.
+175|Raharaha misokatra
+176|Raharaha notsarain'ny mpitsara
+177|Vato nafidin'ny mpitsara
+178|Raharaha miandry ny volanao
+179|Raharaha
+180|Nasaina
+181|Hoy ny mpividy
+182|Valin'ny mpivarotra
+183|Mbola tsy misy valiny.
+184|Ny fanapahan-kevitrao
+185|Avereno amin'ny mpividy ny vola
+186|Aloavy ny mpivarotra
+187|Ny antony
+188|Miafina amin'ny mpitsara ny anaran'ny mpividy sy ny mpivarotra. Vato roa no mamaritra ny raharaha.
+189|Alefaso ny volako
+190|Tsy misy raharaha miandry anao.
+191|Efa nitsara ianao tamin'ny
+192|Ny raharahanao
+193|Mpitsara telo olom-pirenena no mamaritra.
+194|no efa nifidy.
+195|Mbola tsy ampy olom-pirenena ho an'ny mpitsara: ny mpandrindra no hamaritra.
+196|Ny fiasan'ny fitsarana
+197|Ny mpividy no manokatra fifandirana. Mijanona ao amin'ny kaontim-piantohana ny vola.
+198|Olom-pirenena telo avy amin'ny firenena roa no voafidy tamin'ny filokana. Tsy afaka ho mpitsara ny roa tonta sy ny olom-pirenena demo.
+199|Afaka mamaly ny mpivarotra. Ny mpitsara tsirairay dia mamaky ny roa tonta ary mifidy miaraka amin'ny antony an-tsoratra.
+200|Vato roa no mamaritra: miverina amin'ny mpividy ny vola, na mankany amin'ny mpivarotra.
+201|Mbola afaka mamerina vola ny mpivarotra, na manaiky ny mpividy.
+202|Valio ny fifandirana
+203|raharaha miandry ny volanao.
+204|Fifandirana notsarain'ny mpitsara olom-pirenena.
+205|Voarakitra ny volanao. Misaotra anao nitsara.
+206|Ao amin'ny rakitry ny raharaha ny valinao.
+207|Biraon'ny statistika
+208|Statistika
+209|Marika
+210|ambony indrindra
+211|Isa ampahibemaso momba ny toe-karena iray manontolo, voaisa avy amin'ny bokim-bola. Tafiditra ao ny varotra an'ny olom-pirenena demo ary USDC fanandramana no ampiasaina.
+212|Varotra tao anatin'ny 30 andro
+213|Hafainganan'ny vola
+214|Fizarana ny harena (Gini)
+215|Varotra isan'andro
+216|Baiko vita isan'andro
+217|Olom-pirenena vaovao isan'andro
+218|olom-pirenena
+219|olom-pirenena demo
+220|Vidiny antonony isaky ny tsena
+221|Misy ny vola
+222|Hafainganan'ny vola: ny varotra tao anatin'ny 30 andro zaraina amin'ny USDC mivezivezy. Gini: 0 dia midika fa mitovy ny anananan'ny rehetra, 1 dia midika fa olom-pirenena iray no mihazona ny zava-drehetra.
+223|Isa ampahibemaso momba ny toe-karena iray manontolo.
+224|Varotra voalohany
+225|Fividianana voalohany
+226|Mpifidy
+227|Baiko folo
+228|Manana fahaiza-manao
+229|Miasa ho azy
+230|Nitazona toerana
+231|Mpitsara
+232|Tompon'orinasa
+233|Ny filazako
+234|Ovay ny pejin'orinasa
+235|baiko
+236|nakatona
+237|Akatony
+238|Sokafy indray
+239|Fafao
+240|Fafana tanteraka ve ity filazana ity?
+241|Mbola tsy manana filazana ianao.
+242|Ovay ny filazana
+243|Sary
+244|Sary fanalahidy
+245|Ampio sary
+246|mbola azo ampiana
+247|Raha hanolo sary, asio tick ny Esory eo amin'ny taloha dia ampio ny vaovao.
+248|Foanana ve ity baiko ity ary haverina ny vola?
+249|Foano ny baiko
+250|Fifandirana
+251|Mijanona ao amin'ny kaontim-piantohana ny vola. Afaka mamerina vola ny mpivarotra, na manaiky ny mpividy; ny fitsarana olom-pirenena no hamaritra ny sisa.
+252|Misy tsy mety
+253|Inona no tsy nety?
+254|Manokatra fifandirana
+255|Esory ny sary
+256|Fafana ve ny pejin'orinasa? Mijanona ny filazanao.
+257|Fafao ny pejin'orinasa
+258|Esory ny sary
+259|nofoanana
+260|Nofoanana ny baiko. Miverina ao amin'ny kitapom-bolanao ny USDC.
+261|Nisokatra ny fifandirana. Mijanona ao amin'ny kaontim-piantohana ny vola mandra-pahavitan'ny raharaha.
+262|Nesorina ny fanehoan-kevitra.
+263|Nohavaozina ny filazana.
+264|Nosokafana indray ny filazana.
+265|Nakatona ny filazana. Azonao sokafana indray amin'ny fotoana rehetra.
+266|Voafafa ny filazana.
+267|Nesorina ny sary.
+268|Nesorina ny sary.
+269|Voafafa ny pejin'orinasa. Mijanona ao amin'ny mombamombanao ny filazanao.
+270|Nofoanana ny baiko
+271|Gazety
+272|Laharana
+273|Hafatra
+274|Hafatra
+275|Firenena rehetra
+276|Faritra eo an-toerana
+277|Firenena manontolo
+278|Rehetra
+279|Baiko
+280|Vaovao indrindra
+281|Tena tiana indrindra
+282|Vidiny ambany indrindra
+283|Tiako
+284|Tsy tiako
+285|Fanehoan-kevitra
+286|Mbola tsy misy fanehoan-kevitra. Ny mpividy nahavita baiko ihany no afaka manoratra.
+287|Anontanio aloha ny mpivarotra
+288|Sary (hatramin'ny 6)
+289|Ovaina ho azy ny haben'ny sary. Ny voalohany no sary fanalahidy.
+290|Amboary ny pejin'orinasanao
+291|Mpitatitra (hita ho azy)
+292|Ny fanehoan-kevitrao
+293|Manorata fanehoan-kevitra
+294|Kintana
+295|Ahoana ny fahitanao azy?
+296|Hamarino izay vakintsika tao amin'ny CV-nao
+297|Tsy misy voatahiry raha tsy mbola nekenao. Ahitsio izay diso. Tsy tahirizina ny rakitra CV mihitsy.
+298|Lohateny fohy
+299|Tahirio ao amin'ny mombamomba ahy
+300|Hanafoana
+301|Ampio
+302|Ny pejin'orinasanao
+303|Anaran'ny orinasa
+304|Inona no atolotrao?
+305|Fivarotana, toeram-piasana, biraon'ny asa, tantsaha: pejy iray manangona izay atolotrao. Ny anarana ihany no ilaina; ampio ny sisa rehefa tianao.
+306|Momba ny orinasa (tsy voatery)
+307|Sary na logo (tsy voatery)
+308|Jereo ny pejy ampahibemaso
+309|Vokatra
+310|Serivisy
+311|Vokatra sy serivisy
+312|Sakafo sy vokatra eo an-toerana
+313|Ovay
+314|Atolotra
+315|Orinasa
+316|miandry valiny
+317|te hifandray aminao
+318|Mbola tsy misy resaka. Ampiasao ny Anontanio ny mpivarotra eo amin'ny filazana, na ny Hafatra eo amin'ny mombamomba.
+319|Momba
+320|Hafatra rehetra
+321|Olom-pirenena demo ity ka tsy afaka mamaly hafatra.
+322|Nakatona ity resaka ity.
+323|Miandry ny fangatahanao. Afaka manoratra indray ianao rehefa neken'ny iray hafa.
+324|Mampahafantara tena. Fangatahana fifandraisana ny hafatra voalohany.
+325|Manorata hafatra
+326|Alefaso
+327|Laharana sy statistika
+328|USDC mivezivezy
+329|Toerana
+330|Azo amin'ny baiko vita, fanehoan-kevitra tsara, fahaiza-manao voamarina, fifidianana ary fitazonana toerana. Mampihena izany ny famerenana vola.
+331|Mbola tsy misy manana isa.
+332|Fandraisana anjara ampahibemaso
+333|Hetra naloa tamin'ny tahirim-pirenena tamin'ny varotra vita.
+334|Mbola tsy misy hetra naloa.
+335|Ligin'ny firenena
+336|Varotra isaky ny tsena
+337|Vao tonga
+338|Mponina
+339|Olom-pirenena azo itokisana
+340|Matihanina
+341|Andry iankinan'ny firenena
+342|Ny sarinao
+343|Alefaso ny sary
+344|Fenoy ny mombamomba ahy avy amin'ny CV
+345|Rakitra CV (PDF, Word .docx na lahatsoratra)
+346|Vakio ny CV-ko
+347|Vakintsika izany, asehontsika izay hita ary ianao no manamarina. Tsy tahirizina ny rakitra.
+348|Mpandrafitra tsilo matihanina, 12 taona traikefa
+349|Rohy mankany amin'ny pejinao hafa
+350|Pejy ho an'ny fivarotanao, toeram-piasanao na biraonao. Miseho ao amin'ny mombamomba anao izy ary manangona izay atolotrao.
+351|Voatahiry ny sary.
+352|Voatahiry ny pejin'orinasanao.
+353|Misaotra. Ampahibemaso ny fanehoan-kevitrao.
+354|Feno avy amin'ny CV-nao ny mombamomba. Hamarino ary ahitsio izay diso.
+355|Pasipaoro
+356|Sokafy ny pasipaoronao
+357|Tsindrio hanokafana
+358|Demo
+359|Tonga soa, olom-pirenena. Ity ny pasipaoronao. Sokafy izy.
+360|Ovay ny antsipiriako
+361|Governora
+362|Mbola tsy misy governora
+363|Nifidy ianao.
+364|Mifidiana na mirotsaka ho kandidà.
+365|Ny firenenao, ny hetra ao aminy ary izay ao anatiny.
+366|Rejistra
+367|Ny antsipirianao sy ny fahaiza-manaonao.
+368|voatahiry
+369|Mividia serivisy, entana ary vokatra eo an-toerana.
+370|Toeram-piasana
+371|Manolora serivisy na vokatra.
+372|voalaza
+373|Paositra
+374|Baiko, fandefasana ary laharan'ny fanarahana.
+375|Ny USDC-nao, miaraka amin'ny fihetsehana rehetra voasoratra.
+376|Fitsarana
+377|Fifandirana notsarain'ny mpitsara olom-pirenena. Hisokatra tsy ho ela.
+378|Doana
+379|Varotra eo amin'ny firenena. Hisokatra tsy ho ela.
+380|Ny dingana voalohany
+381|Alaivo ny USDC fanandramana
+382|Lazao izay itoerana sy izay asanao
+383|Manolora serivisy na vokatra
+384|Mifidiana governora
+385|Mividiana na mivarota indray mandeha
+386|Nisy olom-pirenena nanolotra anao ho governora.
+387|Valio ao amin'ny Antenimierana
+388|Ny olom-pirenena no mifidy ny governora isam-bolana. Ny governora no mametra ny hetra ao anatin'ny fetra voafaritra.
+389|Ny fifidianana voalohany no hamaritra.
+390|Ovay ny hetra
+391|Fetra: serivisy 1 hatramin'ny 5%, entana 0.5 hatramin'ny 2%. Ny baiko vaovao ihany no iharan'izany.
+392|Fifidianana
+393|Hikatona amin'ny
+394|vato nafidy
+395|vato
+396|Nanolotra azy
+397|Ny volanao
+398|Mifidiana
+399|Mbola tsy misy kandidà. Mba ho voalohany.
+400|nanolotra anao ho governora.
+401|Ekeo
+402|Lavo
+403|Hesorina ny kandidatiko
+404|Mirotsaka ho kandidà
+405|Inona no hataonao ho governora?
+406|Manolora olom-pirenena hafa
+407|Eo amin'ny pasipaoro rehetra no misy ny laharana. Tsy maintsy manaiky ny olom-pirenena vao miseho ao amin'ny lisitra.
+408|Atolory
+409|Ny olom-pirenena ao amin'ity firenena ity ihany no afaka mifidy eto.
+410|Gazetim-panjakana
+411|Mbola tsy misy navoaka.
+412|Mirotsaka ho governora ianao.
+413|Lasa ny tolotra. Hiseho ao amin'ny lisitra rehefa manaiky ny olom-pirenena.
+414|Nolavina ny tolotra.
+415|Tsy kandidà intsony ianao.
+416|Voarakitra ny volanao. Azonao ovaina mandra-pikatonan'ny fifidianana.
+417|Nohavaozina ny hetra ary navoaka tao amin'ny gazetim-panjakana.
+418|nampiato
+419|Nampiato ity kaonty ity. Soraty ny support@econarca.com.
+420|Karohy
+421|Sokajy
+422|Sokajy rehetra
+423|Karohy filazana
+424|Famolavolana
+425|Fandrafetana kaody
+426|Fanoratana sy fandikana
+427|Fampianarana
+428|Orinasa sy fitantanana ny kaonty
+429|Sary sy video
+430|Fanamboarana sy fanarenana trano
+431|Fantsona
+432|Herinaratra
+433|Fanaovana loko
+434|Lakozia sy fametrahana
+435|Zaridaina
+436|Fanadiovana
+437|Trano
+438|Akanjo
+439|Asa tanana
+440|Sakafo sy zava-pisotro
+441|Elektronika
+442|Hatsaran-tarehy
+443|Moto-misy kodiarana sy fanatanjahantena
+444|Mozika
+445|Boky
+446|Fanaka
+447|Mofo
+448|Voankazo sy legioma
+449|Ronono sy atody
+450|Sakafo vita
+451|Tantely sy fitahirizana
+452|Hafa
+453|Manasa
+454|Ny rohy fanasanao
+455|Zarao ity rohy ity. Ireo olona miditra amin'izany no olom-pirenena nampidirinao.
+456|Olom-pirenena nampidirinao
+457|Mbola tsy misy.
+458|Isam-bolana, 49% ny tombombarotry ny sehatra no zaraina amin'ny olom-pirenena araka ny fandraisana anjara: ny komisiona avy amin'ny olom-pirenena nampidirinao (ny 24 volana voalohany) ampiana 70% ny komisiona amin'ny varotrao manokana, ampitomboina araka ny fahatokiana. Tsy misy aloa noho ny fisoratana anarana ihany.
+459|niditra
+460|Hetra fanafarana
+461|Ny entana novidiana avy any amin'ny firenena hafa dia mandoa hetra fanafarana any amin'ny firenen'ny mpividy. Samy mametra ny taha-hetra ny governemanta, manomboka amin'ny 0 hatramin'ny 5%.
+462|Fanondranana
+463|Fanafarana
+464|Varotra eo amin'ny firenena
+465|Havoaka ho an'ny mpivarotra ho azy amin'ny
+466|raha tsy manokatra fifandirana ianao.
+467|Fafao ny kaontiko
+468|Esorina ny mombamomba anao, ny filazana, ny hafatra ary ny pejin'orinasa. Mijanona tsy misy anaranao ny baiko sy ny fanehoan-kevitra. Tsy azo averina izany.
+469|Vitao na foano aloha ny baiko misokatra.
+470|Voafafa ny kaonty.
+471|Hetra fanafarana %
+472|varotra vita
+473|Adikao
+474|Fandoavana amin'ny dingana (tsy voatery)
+475|Ho an'ny asa vita tsikelikely. Mandoa ny zava-drehetra ao amin'ny kaontim-piantohana ny mpividy ary mamoaka ny dingana tsirairay rehefa vita izany.
+476|Dingana
+477|Anjara %
+478|Ny dingana tsirairay dia mila anarana sy anjara amin'ny isan-jato.
+479|Ny dingana dia ho an'ny serivisy sy ny asa an-toerana ihany.
+480|Mampiasà dingana roa hatramin'ny efatra, tsy latsaky ny 5% isaky ny dingana ary ny fitambarany 100%.
+481|Tsy azo navoaka ity dingana ity.
+482|Avoaho araka ny filaharana ny dingana.
+483|Voaloa amin'ny dingana
+484|Avoaho ity dingana ity
+485|navoaka
+486|ao amin'ny kaontim-piantohana
+487|Navoaka ho an'ny mpivarotra ny dingana.
+488|Naverina tamin'ny mpividy
+489|Gazety
+490|Filazana sy tolotra asa avy amin'ny olom-pirenena, ankoatra ny gazetim-panjakana.
+491|Filazana
+492|Tolotra asa
+493|Notadiavina
+494|Hetsika
+495|Rehetra
+496|Mamoaha filazana
+497|Karazana
+498|Lahatsoratra
+499|Ny olom-pirenena ao amin'ity firenena ity ihany no afaka manoratra ao amin'ny gazetiny.
+500|Omeo lohateny ny filazana.
+501|Fidio ny karazan'ny filazana.
+502|Telo isan'andro no fetra.
+503|Ao amin'ny gazety ny filazanao.
+504|Nesorina ny filazana.
+505|Mbola tsy misy filazana. Mba ho voalohany hamoaka.
+506|Vakio ny gazety
+507|Gazetim-panjakana
+508|Orinasa
+509|Ny orinasa dia anarana ampahibemaso sy ekipa iray. Mbola mahazo karama ho an'ny filazany manokana ny olona tsirairay.
+510|Fanasana
+511|manasa anao hiditra
+512|Manorina orinasa
+513|Anaran'ny orinasa
+514|Momba ny orinasa
+515|Anorina ny orinasa
+516|Olona
+517|Mpanorina
+518|Mpikambana
+519|nasaina
+520|Manasa olom-pirenena
+521|Ovay ny orinasa
+522|Hakatona ve ity orinasa ity? Mijanona amin'ny tompony ny filazany.
+523|Akatony ny orinasa
+524|Miala amin'ny orinasa
+525|Mbola tsy misy atolotra amin'ity anarana ity.
+526|Atolory amin'ny anaran'ny orinasa ity
+527|Natolotry ny
+528|Miasa ao amin'ny
+529|Asao hiditra amin'ny orinasako
+530|fanasana miandry ny valinao.
+531|Miaraha miasa amin'ny hafa amin'ny anarana iray.
+532|Voaorina ny orinasa. Asao ireo olona miara-miasa aminao.
+533|Voatahiry.
+534|Lasa ny fanasana. Miseho ao amin'ny pasipaoron'izy ireo izany.
+535|Tonga soa eto amin'ny orinasa.
+536|Nolavina ny fanasana.
+537|Niala tamin'ny orinasa ianao.
+538|Nesorina tamin'ny orinasa.
+539|Nakatona ny orinasa.
+540|Omeo anarana ny orinasa.
+541|Mpikambana ao amin'ny orinasa iray ianao. Miala aloha.
+542|Efa misy orinasa mitondra ity anarana ity.
+543|Ny mpanorina ihany no afaka manao izany.
+544|Tsy misy olom-pirenena manana io laharana io.
+545|Hatramin'ny 50 ny olona ao amin'ny orinasa iray amin'izao fotoana izao.
+546|Tsy misokatra intsony ity fanasana ity.
+547|Tsy afaka miala ny mpanorina. Akatony ny orinasa kosa.
+548|Ben'ny tanàna
+549|Mbola tsy misy ben'ny tanàna
+550|Ny ben'ny tanàna no mpitondra tenin'ny tanàna. Fidin'ny olom-pirenena monina eto isam-bolana.
+551|Mifidy ben'ny tanàna rehefa telo ny olom-pirenena monina eto.
+552|olom-pirenena monina eto
+553|Inona no hataonao ho ben'ny tanàna?
+554|Fenoy ny tanànanao ao amin'ny antsipirianao mba handraisana anjara eto.
+555|Mbola tsy misy monina eto.
+556|Filazana avy amin'ity tanàna ity
+557|Mbola tsy misy atolotra avy amin'ity tanàna ity.
+558|Ny olom-pirenena monina amin'ity tanàna ity ihany no afaka manao izany.
+559|Ao amin'ny lisitry ny kandidà ianao.
+560|Nesorina ny kandidatiko.
+561|Voarakitra ny volanao.
+562|Tsy ao amin'ny lisitra ity kandidà ity.
+563|Fanovana komisiona voatonona
+564|Ny taha vaovao dia mihatra amin'ny baiko novidiana avy amin'ny
+565|Androany
+566|Tanàna, tanàna kely na vohitra
+567|Soraty ny tanàna, tanàna kely na vohitra misy anao. Ampio ny kaominina na faritra mba hampihenana ny lisitra.
+568|Anaran'ny toerana: GeoNames, CC BY 4.0.
+569|Vondrona
+570|Mivondrona manodidina asa, zavatra tia na toerana. Mamoaha, manehoa hevitra ary mifankahalà amin'ny mpikambana hafa.
+571|fangatahana hiditra miandry ny valinao.
+572|Karohy vondrona
+573|Lohahevitra
+574|Lohahevitra rehetra
+575|Ny fireneko ihany
+576|Ny vondronako
+577|Eran-tany
+578|vondrona mihidy
+579|mpikambana
+580|nangatahana
+581|Tsy misy vondrona mifanaraka. Atombohy ny voalohany.
+582|Manomboka vondrona
+583|Anaran'ny vondrona
+584|Inona no hevitry ny vondrona?
+585|Ho an'iza izy?
+586|Vondrona mihidy: mangataka hiditra ny olona ary ny mpikambana ihany no mamaky ny lahatsoratra
+587|Atombohy ny vondrona
+588|Natombo ny
+589|Miditra mba hanatevina
+590|Mangataha hiditra
+591|Miditra amin'ny vondrona
+592|Esory ny fangatahana
+593|Miala amin'ny vondrona
+594|Vondrona rehetra
+595|Zarao zavatra amin'ny vondrona
+596|Sary (tsy voatery)
+597|Alefaso
+598|Vondrona mihidy ity. Ny mpikambana ihany no mamaky ny lahatsoratra ao.
+599|Manorata hevitra
+600|Esorina ve ity lahatsoratra ity?
+601|Esory ny lahatsoratra
+602|Mbola tsy misy navoaka. Mba ho voalohany.
+603|Mpikambana
+604|Tompony
+605|Ovay ny vondrona
+606|Fafana ve ity vondrona ity sy ny lahatsoratra ao aminy?
+607|Fafao ny vondrona
+608|vondrona misy anao.
+609|Mifankahalà amin'ny olona mitovy asa na zavatra tia aminao.
+610|Asa sy fanamboarana trano
+611|Fambolena sy zaridaina
+612|Sakafo sy fahandroana
+613|Teknolojia
+614|Asa tanana sy famokarana
+615|Fiainana eo an-toerana
+616|Kolontsaina sy zavakanto
+617|Fanatanjahantena sy ivelany
+618|Fianarana sy fiteny
+619|Voaforona ny vondrona. Zarao ny pejiny mba hitondra olona.
+620|Ao amin'ny vondrona ianao.
+621|Lasa ny fangatahana. Ny tompon'ny vondrona no mamaritra.
+622|Niala tamin'ny vondrona ianao.
+623|Nesorina tamin'ny vondrona.
+624|Voafafa ny vondrona.
+625|Omeo anarana ny vondrona.
+626|Efa misy vondrona mitondra ity anarana ity.
+627|Hatramin'ny dimy ny vondrona azonao tantanana.
+628|Ny tompon'ny vondrona ihany no afaka manao izany.
+629|Miditra aloha amin'ny vondrona.
+630|Tsy misy intsony ity vondrona ity.
+631|Tsy afaka miala ny tompony. Fafao ny vondrona kosa.
+632|Manorata zavatra na ampio sary.
+633|Roapolo isan'andro no fetra.
+634|Tsy misy intsony ity lahatsoratra ity.
+635|Manorata hevitra aloha.
+636|Tsy azonao esorina ity lahatsoratra ity.
+637|Tsy azonao esorina ity hevitra ity.
+638|Mividiana sy mivarota
+639|Ny fireneko
+640|Ny toe-karena manontolo
+641|Fanampiana
+642|Mividy
+643|Ny pejin'orinasako
+644|Fandraisana ny firenena
+645|Ny tanàna misy ahy
+646|Menio
+647|Ahoana no fiasany
+648|Asehoy ahy
+649|Izay rehetra atolotra: serivisy, asa an-toerana, entana amin'ny fivarotana, entana efa nampiasaina ary sakafo eo an-toerana. Sivano araka ny firenena, tanàna, tsena na sokajy.
+650|Manolora serivisy, asa azonao atao, vokatra na zavatra tsy ilainao intsony. Ianao no mametra ny vidiny; mandoa ao amin'ny kaontim-piantohana ny mpividy.
+651|Ovay, ampiato na fafao izay atolotrao, ary soloy ny sariny.
+652|Izay novidianao sy izay narotsakao. Eto no anamarihana ho nalefa, anamarinana, famoahana dingana, fanafoanana, famerenana vola na fanokafana fifandirana.
+653|Ny volanao ao sy ny fandoavana rehetra miditra sy mivoaka. Eto no alaina maimaim-poana ny USDC fanandramana amin'ny fitsapana.
+654|Resaka manokana. Ny vaovao mangataka aloha; ianao no manaiky na mandà.
+655|Pejy ampahibemaso ho an'ny fivarotanao, toeram-piasanao na serivisinao, miaraka amin'ny filazanao.
+656|Miaraha miasa amin'ny hafa amin'ny anarana iray. Asao ny olona; samy mahazo karama ho an'ny filazany manokana izy.
+657|Ny tsena dimy ao amin'ny firenenao, ny tahirim-pirenena, ny governora ary ny filazana vao haingana.
+658|Mifidiana governora isam-bolana, mirotsaha ho kandidà, ary jereo ny hetra apetraky ny governora.
+659|Filazana, tolotra asa ary hetsika avoakan'ny olom-pirenena, ankoatra ny gazetim-panjakana.
+660|Ny olona sy ny filazana ao amin'ny tanànanao na vohitrao, sy ny ben'ny tanàna voafidy.
+661|Ny fifandirana eo amin'ny mpividy sy ny mpivarotra dia notsarain'ny olom-pirenena telo voafidy tamin'ny filokana. Mety hantsoina hitsara ianao.
+662|Ny hetra fanafarana alain'ny firenena tsirairay amin'ny entana novidiana avy any ivelany, sy ny varotra eo amin'ny firenena.
+663|Ny olom-pirenena manana laharana tsara indrindra, ny mandray anjara betsaka indrindra, ary ny fampitahana ny firenena.
+664|Ny rohy fanasanao, sy ny onitra isam-bolana zaraina amin'ny olom-pirenena mitondra varotra tena izy.
+665|Ny tranonao: ny mombamomba, ny laharana, ny marika azonao ary ny varavarana mankany amin'ny andrim-panjakana rehetra.
+666|Sary, toerana, asa, fahaiza-manao, CV, rohy tambazotra sosialy ary teny miafina.
+667|Ny fahitan'ny olom-pirenena hafa anao.
+668|Ny sarintany: kontinanta, firenena ary tanàna. Midira amin'ny firenena misokatra rehetra hizaha.
+669|Ny firenena rehetra miaraka amin'ny olom-pirenena, ny vokatra ary ny taha-hetra.
+670|Porofo fa voatanisa ny singa rehetra amin'ny vola, ary ny fanovana komisiona voatonona rehetra.
+671|Izay rehetra ao amin'ny Econarca, sy ny anjara asan'ny tsirairay.
+672|Izay Econarca, ny folo minitra voalohany anao, ary ny fiasan'ny fividianana.
+673|Fitsangatsanganana fohy ao amin'ny menio. Antsasak'adiny fotsiny.
+674|Soraty anay rehefa tsy mazava na tsy mandeha ny zavatra.
+675|Ny fiasan'ny Econarca
+676|Ny Econarca dia firenena misy olona mifantakalo zavatra tena izy: serivisy, asa an-toerana, entana amin'ny fivarotana, entana efa nampiasaina ary sakafo eo an-toerana.
+677|Olom-pirenena ao amin'ny firenenao ianao. Ny olom-pirenena no mifidy governora, mandoa hetra kely amin'izay amidiny, ary mamarana ny fifandirana amin'ny fitsarany manokana.
+678|Mandritra ny fitsapana, USDC fanandramana avokoa ny vola rehetra. Mbola tsy misy lany na azo vola tena izy eto.
+679|Ny folo minitra voalohany anao
+680|Alaivo ny pasipaoronao
+681|Misorata anarana, fidio ny firenenao sy ny tanàna, tanàna kely na vohitra misy anao.
+682|Sokafy ny Kitapom-bola ary alaivo ny vola fanandramana maimaim-poana, mba hanaovanao fitsapana fividianana.
+683|Lazao izay asanao
+684|Ampio ny asanao, ny fahaizanao, ny sary ary ny fahaiza-manao voamarina, na alefaso ny CV-nao.
+685|Manolora zavatra
+686|Sokafy ny Mivarotra ary asio filazana serivisy, asa, vokatra na entana, miaraka amin'ny sary sy ny vidiny.
+687|Mividy zavatra
+688|Tadiavo ao amin'ny Mividy ary aloavy. Miandry ao amin'ny kaontim-piantohana ny vola mandra-pahazoanao izay nosoloanao.
+689|Mandraisa anjara
+690|Mifidiana ny governoranao, miditra amin'ny vondrona, mamaky ny gazety.
+691|Ny fiasan'ny fividianana
+692|Mandoa ianao. Miala ao amin'ny kitapom-bolanao ny vola ary miandry ao amin'ny kaontim-piantohana. Mbola tsy azon'ny mpivarotra tsapain'izany.
+693|Mandefa ny mpivarotra ary manamarika ny baiko ho nalefa, miaraka amin'ny laharan'ny fanarahana ho an'ny entana lasa an-paosiny.
+694|Manamarina ianao ary mahazo ny vola ny mpivarotra. Raha tsy manao na inona na inona ianao mandritra ny 7 andro, dia mivoaka ho azy ny baiko.
+695|Raha misy tsy mety, sokafy ny fifandirana. Afaka mamerina vola anao ny mpivarotra, na mpitsara olom-pirenena telo no mamaritra.
+696|Izay alehan'ny vola
+697|Mandoa ny vidiny voalaza ny mpividy. Ny mpivarotra no mahazo azy afa-tsy ny komisionan'ny sehatra sy ny hetran'ny firenena; samy aseho eo amin'ny filazana tsirairay izany alohan'ny fividianana.
+698|Mankany amin'ny tahirim-pirenena misy ny mpivarotra ny hetra. Ampahibemaso ny taha-hetra, ary ny governora dia afaka manova izany ao anatin'ny fetra voafaritra ihany.
+699|Ny anjara asan'ny menio tsirairay
+700|Misy fanontaniana? Soraty ho an'ny
+701|Tonga soa eto amin'ny Econarca
+702|Izay rehetra atolotry ny olom-pirenena, eo akaikinao na na aiza na aiza.
+703|Manolora ny asanao, ny vokatrao na ny zavatra tsy ilainao intsony.
+704|Arahaba izay novidianao sy izay narotsakao. Manamarina, na manokatra fifandirana.
+705|Ny mombamomba anao sy ny varavarana mankany amin'ny andrim-panjakan'ny firenenao.
+706|Ity ny volanao ao. Tsindrio hanokafana ny kitapom-bola.
+707|Ny ampahany rehetra amin'ny Econarca, miaraka amin'ny andalana momba ny fampiasana azy. Ao koa ny torolalana.
+708|Manaraka
+709|Esory
+710|Vita
+711|Inona ity pejy ity?
+712|Orinasa
+713|Orinasa sy matihanina
+714|Fivarotana, toeram-piasana, toeram-pambolena ary matihanina araka ny firenena, tanàna ary asa.
+715|Matihanina
+716|Sehatra
+717|Sehatra rehetra
+718|Asa
+719|Asa rehetra
+720|Anarana na serivisy
+721|manolotra
+722|Mbola tsy misy mifanaraka. Ovay ny sivana.
+723|Tsy misy orinasa mifanaraka. Ovay ny sivana na amboary ny anao.
+724|Asa na indostria
+725|Fidio ny akaiky indrindra
+726|Serivisy na vokatra, atokana amin'ny faingo (tsy voatery)
+727|Rehefa misy asa ny pejinao dia miseho ao amin'ny rakitry ny orinasa eo ambanin'io asa io sy ny tanànanao.
+728|Fanorenana sy fanavaozana
+729|Mpanao trano ankapobeny
+730|Mpandrafitra biriky sy fasika
+731|Mpanao kalitao sy fanaka
+732|Mpanao tafo
+733|Mpandrafitra tsilo
+734|Mpanao plastera
+735|Mpanao loko sy mpanaingo
+736|Mpametraka gorodona
+737|Mpametraka varavarankely sy varavarana
+738|Mpametraka fandrindrana hafanana sy fiarovana lafaoro
+739|Beton sy fototra
+740|Mpanao hazo fiankinana
+741|Fandravana sy fihoaram-pasika
+742|Mpanao lalana sy zaridaina
+743|Mpandrafitra tranobe
+744|Injeniera mpandrafitra
+745|Mpandrefy tany
+746|Mpitantana toeram-pitrandrahana
+747|Mpanao endrika anatiny
+748|Fametrahana sy fanamboarana trano
+749|Mpanamboatra fantsona
+750|Mpandrindra herinaratra
+751|Mpanamboatra fanafanana
+752|Mpametraka entona
+753|Fandriampahalemana rivotra sy fanaovana rivotra
+754|Mpametraka takelaka masoandro
+755|Mpanamboatra hidin-trano
+756|Fanamboarana fitaovana ao an-trano
+757|Mpanamboatra ankapobeny
+758|Mpanadio lafaoro
+759|Fanadiovana bibikely
+760|Mpametraka alarma sy fakan-tsary
+761|Fandavahana lava-drano sy rafi-drano
+762|Teknisianina ascenseur
+763|Fanadiovana, zaridaina ary asa an-trano
+764|Fanadiovana trano
+765|Fanadiovana birao sy orinasa
+766|Fanadiovana fitaratra
+767|Fanadiovana karipetra sy fanaka
+768|Fanasana lamba sy fanamainana
+769|Mpikarakara zaridaina
+770|Mpanapaka hazo
+771|Mpikarakara trano
+772|Fifindra trano
+773|Fanesorana fako sy potika
+774|Fanadiovana oram-panala
+775|Fiara sy fitaterana
+776|Mekanisianina fiara
+777|Mpandrindra herinaratra fiara
+778|Fanamboarana vatan'ny fiara sy loko
+779|Serivisy kodiarana
+780|Fanasana sy fikarakarana fiara
+781|Fisafoana fiara
+782|Fanamboarana moto
+783|Fanamboarana bisikileta
+784|Taxi sy mpamily manokana
+785|Mpitatitra sy fandefasana
+786|Fitaterana entana amin'ny kamiao
+787|Mpamily bus sy fiara fitaterana
+788|Fanalana fiara sy fanampiana an-dalana
+789|Mpampianatra mamily
+790|Fampanofana fiara sy kamiao kely
+791|Fanamboarana milina fambolena
+792|Fanamboarana sy serivisy sambo
+793|Fambolena, ala ary jono
+794|Mpamboly voly
+795|Mpamboly legioma
+796|Mpamboly voankazo
+797|Mpiompy biby
+798|Mpiompy omby mpamokatra ronono
+799|Akoho sy atody
+800|Mpiompy foza
+801|Mpamboly voaloboka
+802|Mpiandry ondry
+803|Mpanjono sy mpiompy trondro
+804|Mpiambina ala sy mpanapaka hazo
+805|Toeram-pamokarana zavamaniry
+806|Mpanao asa fambolena
+807|Mpamboly holatra
+808|Mpamboly anana sy voninkazo
+809|Injeniera agronomy
+810|Mofomamy sy mofo mamy
+811|Mpivarotra hena
+812|Mpanao fromazy
+813|Trano fisakafoanana
+814|Kafe
+815|Sakafo mafy sy entana entina
+816|Mpanome sakafo amin'ny fety
+817|Mpahandro
+818|Mpanao zava-pisotro sy kafe
+819|Mpanompo
+820|Fitahirizana sy sakafo vita an-trano
+821|Toeram-pamokarana labiera, divay na toaka
+822|Fivarotana entana ilaina
+823|Toerana eny an-tsena
+824|Mpitoto vary
+825|Gilasy sy mamy
+826|Fivarotana sy entana
+827|Akanjo sy kiraro
+828|Elektronika sy findainina
+829|Ordinatera sy fitaovana
+830|Entana ho an'ny trano sy zaridaina
+831|Fitaovana fanorenana
+832|Fitaovana sy vy
+833|Boky sy fitaovana birao
+834|Fanaova-mitaha sy entana ho an'ny ankizy
+835|Entana fanatanjahantena
+836|Kosmetika sy tsiranoka
+837|Firavaka sy famantaranandro
+838|Voninkazo sy zavamaniry
+839|Entana ho an'ny biby fiompy
+840|Farmasia sy vokatra ho an'ny fahasalamana
+841|Antikera sy zavatra angona
+842|Ampahany fiara
+843|Fivarotana entana efa nampiasaina
+844|Fanomezana sy fahatsiarovana
+845|Zava-maneno
+846|Fivarotana an-tserasera
+847|Asa tanana sy famokarana
+848|Mpanjaitra
+849|Mpanamboatra kiraro
+850|Mpanao fanaka
+851|Mpanefy vy sy mpanao metaly
+852|Mpanamory vy
+853|Mpanao tanimanga sy seramika
+854|Mpanao fitaratra
+855|Mpanefy volamena sy mpanao firavaka
+856|Mpanao hoditra
+857|Mpanao lamba fanaka
+858|Toeram-pamoahana
+859|Mpanapaka vato
+860|Fanalokaloka sy lamba
+861|Mpanao labozia sy savony
+862|Mpanao fanaova-mitaha
+863|Mpampiasa milina sy CNC
+864|Pirintina 3D
+865|Mpanao fonosana
+866|Mpiasa orinasa
+867|Fanamboarana famantaranandro sy famantaranandro lehibe
+868|Fanamboarana findainina sy elektronika
+869|Teknolojia sy rindrambaiko
+870|Mpandrafitra rindrambaiko
+871|Mpandrafitra tranonkala
+872|Mpandrafitra rindrambaiko finday
+873|Mpandrafitra lalao
+874|Mpandalina angona
+875|Injeniera AI sy fianarana milina
+876|Mpitantana rafitra
+877|Manam-pahaizana momba ny fiarovana ara-pitaovana
+878|Fanampiana IT sy fanamboarana ordinatera
+879|Mpametraka tambajotra
+880|Mpitantana tahiry angona
+881|Mpitsapa rindrambaiko
+882|Mpamolavola UX sy UI
+883|Injeniera elektronika sy rafitra voarindra
+884|Injeniera robotika
+885|Serivisy rahona sy fampiantranoana
+886|Famolavolana, haino aman-jery ary zavakanto
+887|Mpamolavola sary
+888|Mpanoratra sary
+889|Mpakasary
+890|Mpakavidéo sy mpanamboatra video
+891|Mpanao sary mihetsika sy 3D
+892|Mpitendry mozika
+893|Mpihira
+894|DJ sy teknisianina feo
+895|Mpilalao sy mpanao fampisehoana
+896|Mpanao sary an-tsoratra sy mpanao sary vita amin'ny vato
+897|Mpanoratra sy mpanoratra dokam-barotra
+898|Mpanao gazety
+899|Mpandika teny sy mpandika am-bava
+900|Mpanao feo
+901|Mpamolavola lamaody
+902|Mpanao tatoazy
+903|Mpanitsy lahatsoratra
+904|Marketing sy varotra
+905|Marketing nomerika
+906|Mpitantana tambazotra sosialy
+907|Manam-pahaizana SEO
+908|Dokam-barotra
+909|Fifandraisana amin'ny besinimaro
+910|Mpiasan'ny varotra
+911|Fanadihadiana tsena
+912|Mpandrindra hetsika
+913|Mpanolo-tsaina momba ny marika
+914|Foibe antso sy fanampiana mpanjifa
+915|Orinasa, fitantanam-bola ary lalàna
+916|Mpanao kaonty
+917|Mpitantana bokim-bola
+918|Mpanolo-tsaina momba ny hetra
+919|Mpanamarina kaonty
+920|Mpisolovava
+921|Notera
+922|Mpanolo-tsaina ara-bola
+923|Mpiasan'ny fiantohana
+924|Mpanolo-tsaina orinasa
+925|Fandraisana mpiasa sy loharanon-karena ara-tanana
+926|Mpitantana tetikasa
+927|Mpanampy mamaly an-tserasera
+928|Sekreteram-pitantanana sy mpitantana birao
+929|Mpiasan'ny trano sy tany
+930|Mpitantana fananana
+931|Mpanampy amin'ny doana
+932|Mpanera trosa sy trosa fananana
+933|Mpanorina na mpitantana orinasa
+934|Fampianarana sy fampiofanana
+935|Mpampianatra
+936|Mpampianatra manokana
+937|Mpampianatra fiteny
+938|Mpampianatra mozika
+939|Mpampianatra ankizy kely
+940|Mpampianatra amin'ny oniversite
+941|Mpampiofana ara-teknika
+942|Mpanazatra fanatanjahantena
+943|Mpampianatra dihy
+944|Fiomanana fanadinana
+945|Mpampianatra manokana ho an'ny ilaina manokana
+946|Mpiambina fivarotam-boky
+947|Mpamorona taranja an-tserasera
+948|Fahasalamana sy fitaizana
+949|Dokotera
+950|Dokotera nify
+951|Mpitsabo mpanampy
+952|Mpanao fanafody
+953|Mpanao fitsaboana amin'ny fihetsiketsehana
+954|Psikology sy mpitsabo saina
+955|Mpanao solomaso
+956|Mpandrafitra sakafo
+957|Mpampivelona
+958|Fikarakarana ny zokiolona
+959|Mpitaiza ankizy
+960|Mpanao tsindrimandry
+961|Dokotera mpitsabo biby
+962|Teknisianina nify
+963|Mpanao fanampiana voalohany
+964|Mpitsabo ny fiteny
+965|Teknisianina laboratoara fitsaboana
+966|Hatsaran-tarehy sy fahasalamana
+967|Mpanao volo
+968|Mpanao volombava
+969|Mpanao hatsaran-tarehy
+970|Mpikarakara tanana sy tongotra
+971|Mpanao fanamafisam-peo
+972|Spa sy sauna
+973|Mpampiofana manokana
+974|Mpampianatra yoga sy pilates
+975|Fizahan-tany, fandraisana vahiny ary hetsika
+976|Hotely na trano fandraisam-bahiny
+977|Fizahan-tany ambanivohitra
+978|Mpitari-dalana
+979|Masoivohon'ny dia
+980|Mpandrindra hetsika
+981|Serivisy fanambadiana
+982|Mpanao fialam-boly ho an'ny ankizy
+983|Fampanofana efitra
+984|Camping
+985|Mpitari-dalana tendrombohitra sy ski
+986|Mpandray vahiny
+987|Angovo, indostria ary tontolo iainana
+988|Injeniera herinaratra
+989|Injeniera mekanika
+990|Injeniera simika
+991|Injeniera sivily
+992|Teknisianina indostria
+993|Harena an-kibon'ny tany sy fitrandrahana vatolampy
+994|Solika sy entona
+995|Angovo azo havaozina
+996|Rano sy fidiovana ny rano maloto
+997|Fanodinana sy fitantanana fako
+998|Mpanolo-tsaina momba ny tontolo iainana
+999|Teknisianina laboratoara
+1000|Mpanara-maso kalitao
+1001|Mpiandraikitra ny fahasalamana sy fiarovana
+1002|Lojistika sy varotra
+1003|Mpiasa trano fanatobiana
+1004|Mpandefa entana
+1005|Mpivarotra an-tsinjara be
+1006|Mpanao fonosana
+1007|Mpandrindra fandefasana
+1008|Serivisy paositra
+1009|Serivisy fandefasana sy seranan-tsambo
+1010|Serivisy fiaramanidina
+1011|Serivisy lalamby
+1012|Mpamily forklift
+1013|Asa ho an'ny daholobe sy fiaraha-monina
+1014|Mpiasam-panjakana
+1015|Mpiasa sosialy
+1016|Mpiambina
+1017|Mpamono afo sy famonjena
+1018|Polisy
+1019|Miaramila
+1020|Mpitondra fivavahana
+1021|Mpiasa ao amin'ny fikambanana tsy miankina
+1022|Serivisy fandevenana
+1023|Mpandrindra fiaraha-monina
+1024|Biby sy biby fiompy
+1025|Mpampiofana alika
+1026|Mpikarakara biby fiompy
+1027|Mpitahiry biby fiompy sy mpitondra alika mandehandeha
+1028|Mpiompy biby
+1029|Sekoly mitaingina soavaly sy trano soavaly
+1030|Mpanao kitron-tongotra soavaly
+1031|Siansa sy fikarohana
+1032|Mpikaroka
+1033|Biolojista
+1034|Simika
+1035|Mpahay fizika
+1036|Matematisianina sy statistisianina
+1037|Jeolojista
+1038|Mpahay toe-karena
+1039|Mpahay tantara sy arkeolojista
+1040|Mpahay toetr'andro
+1041|Mpianatra
+1042|Mpisotro ronono
+1043|Mpikarakara trano
+1044|Mitady asa
+1045|Mpiasa ankapobeny
+1046|Mpiasa mandritra ny vanim-potoana
+1047|Mpiasa tsy miankina
+1048|Asa hafa
+1049|Asehoy ny pejin'orinasako ao amin'ny Google sy ny milina fikarohana hafa
+1050|Asehoy ny mombamomba ahy ao amin'ny Google sy ny milina fikarohana hafa
+1051|Asehoy ny filazako ao amin'ny Google sy ny milina fikarohana hafa
+1052|Ianao no mamaritra. Azonao vonoina na oviana na oviana; manala ny pejy ny milina fikarohana amin'ny fitsidihana manaraka.
+1053|Mandefa…
+1054|Mampakatra
+1055|Mihoatra ny 20 MB ny sary. Fidio kely kokoa.
+1056|Tsy lasa. Hamarino ny fifandraisanao ary andramo indray.
+1057|inona ity andrim-panjakana ity
+1058|Inona no ilàna azy
+1059|Iza no mitantana azy
+1060|Izay azonao atao eto
+1061|Ny vola
+1062|Ny tranon'ny firenenao: ny tsena, ny andrim-panjakana ary ny olona.
+1063|Ny olom-pirenena. Mifidy governora isam-bolana izy ireo; tsy misy tompon'ny firenena.
+1064|Jereo ny tsena dimy, sokafy ny andrim-panjakana, fantaro ny orinasa sy ny vondrona, vakio ny gazety.
+1065|Hetra kely amin'ny varotra tsirairay no mankany amin'ny tahirim-pirenena. Ny olom-pirenena no mamaritra ny fampiasana azy.
+1066|Ny toerana itondrana ny firenena: fifidianana, hetra ary gazetim-panjakana.
+1067|Ny governora, voafidin'ny olom-pirenena mandritra ny iray volana, vato iray isaky ny olona.
+1068|Mifidiana, mirotsaha ho kandidà, manolora olom-pirenena hafa, ary vakio ny fanapahan-kevitra rehetra ao amin'ny gazetim-panjakana.
+1069|Ny governora no mametra ny hetra amin'ny varotra (serivisy 1 hatramin'ny 5%, entana 0.5 hatramin'ny 2%) sy ny hetra fanafarana (0 hatramin'ny 5%). Mankany amin'ny tahirim-pirenena ny vola, tsy mankany amin'ny governora mihitsy.
+1070|Ny volam-bahoaka ao amin'ny firenena: ny vola voaangona rehetra sy ny vola lany rehetra, miharihary.
+1071|Ny governora no manolotra ny fandoavana tsirairay; ny olom-pirenena no manaiky na mandà amin'ny fifidianana.
+1072|Jereo izay niaviany ny vola, mifidiana amin'ny tolotra fandaniana, ary hamarino ny fandoavana rehetra.
+1073|Tanjona dimy ihany no avela: fanampiana ho an'ny vao tonga, fampandrosoana ny mpivarotra eo an-toerana, fampiofanana, loka fifaninanana ary asa ho an'ny daholobe. Tsy mahazo karama avy ao ny governora.
+1074|Ny toerana andamosina ny tsy fitovian-kevitra eo amin'ny mpividy sy ny mpivarotra.
+1075|Olom-pirenena telo voafidy tamin'ny filokana isaky ny raharaha. Tsy ny mpandrindra, tsy ny governora.
+1076|Raha antsoina ianao, vakio ny roa tonta ary mifidiana. Raha ao anaty fifandirana ianao, lazao ny raharahanao eo amin'ny baiko.
+1077|Mijanona ao amin'ny kaontim-piantohana ny vola ifandirana mandra-pamaritan'ny mpitsara izay handray azy. Mbola tsy mahazo karama ny mpitsara.
+1078|Ny sisin-tany eo amin'ny firenena: izay alain'ny tsirairay amin'ny entana novidiana avy any ivelany.
+1079|Ny governoran'ny firenena tsirairay no mametra ny hetra fanafarany, eo anelanelan'ny 0 sy 5%.
+1080|Ampitahao ny hetra ary jereo ny habetsahan'ny amidin'ny firenena tsirairay sy ividianany amin'ny hafa.
+1081|Ny mpividy no mandoa ny hetra ho fanampin'ny vidiny ary mankany amin'ny tahirim-pirenena misy ny mpividy izany. Maimaim-poana ny serivisy mita-tanindrazana.
+1082|Ny tabilao fanentanana ao amin'ny firenena: filazana, tolotra asa, fangatahana ary hetsika.
+1083|Ny olom-pirenena rehetra dia afaka mamoaka, hatramin'ny telo isan'andro. Ny gazetim-panjakana eo anilany no firaketana ofisialy.
+1084|Mamoaha filazana, valio amin'ny hafatra ny iray, ary arahaba izay nohamarinin'ny governemanta.
+1085|Maimaim-poana ny famoahana.
+1086|Ny isa ampahibemaso momba ny toe-karena iray manontolo, mitovy ho an'ny rehetra.
+1087|Tsy misy mamoaka azy: voaisa avy amin'ny bokim-bola sy ny baiko.
+1088|Jereo ny habetsahan'ny vokatra sy ny varotra, aiza, ary ny fampitahana ny firenena.
+1089|USDC fanandramana ny habetsaky ny vola rehetra aseho mandritra ny fitsapana.
+1090|Ny tanànanao, tanàna kely na vohitrao: ny olona, ny orinasa ary ny filazana.
+1091|Ben'ny tanàna voafidy isam-bolana, rehefa telo ny olom-pirenena monina eto.
+1092|Tadiavo ny orinasa sy ny mpifanolobodirindrina eo an-toerana, mirotsaha ho ben'ny tanàna, mifidiana.
+1093|Mbola tsy manana tetibola manokana ny tanàna; ny tahirim-pirenena no mitahiry ny volam-bahoaka.
+1094|Ny porofo fa mifanaraka ny vola.
+1095|Ny bokim-bola mihitsy: soratana indroa ny fandoavana tsirairay, ary tsy maintsy mitovy ny fitambarany.
+1096|Hamarino fa mitovy ny vola navoaka sy ny vola tazonina, ary jereo ny fanovana komisiona voatonona rehetra.
+1097|Ny komisionan'ny sehatra (1.5 hatramin'ny 5% araka ny tsena) no mandoa ny serivera, ny fampandrosoana ary ny fanampiana; 49% amin'ny tombombarotra no zaraina amin'ny olom-pirenena amin'ny onitra fandraisana anjara.
+1098|Ny firenena tsirairay dia mandany ny tahirim-pirenena amin'ny fifidianana ampahibemaso ihany: ny governora manolotra fandoavana ary ny olom-pirenena manaiky na mandà.
+1099|Ny volam-bahoaka ao amin'ny firenena: izay niaviany, ary ny fandaniana ifidianan'ny olom-pirenena.
+1100|Miandry fifidianana
+1101|Vola miditra araka ny loharano
+1102|Hetra amin'ny
+1103|Fitambaran'ny voaangona
+1104|Naloa
+1105|Tolotra fandaniana
+1106|Mandalo ny tolotra rehefa mihoatra ny tsia ny eny ary farafahakeliny telo ny mpifidy. Avy eo ho azy ny fandoavana.
+1107|ho an'ny
+1108|Hikatona ny fifidianana amin'ny
+1109|Eny
+1110|Tsia
+1111|Esory ny tolotra
+1112|Mbola tsy misy tolotra.
+1113|Manolora fandoavana
+1114|Tanjona
+1115|Habetsaky ny vola (USDC)
+1116|Mpandray (laharan'ny olom-pirenena)
+1117|Nahoana no aloa ity?
+1118|Tsy mihoatra ny 30% amin'ny tahirim-pirenena ny fandoavana iray.
+1119|Tsy afaka ho mpandray ny governora.
+1120|Tolotra voavaha
+1121|Mbola tsy misy fandoavana vita.
+1122|Fihetsehana vao haingana
+1123|Mbola tsy misy nihetsika.
+1124|Fanampiana ho an'ny vao tonga
+1125|Fampandrosoana ny mpivarotra eo an-toerana
+1126|Fampiofanana
+1127|Loka fifaninanana
+1128|Asa ho an'ny daholobe
+1129|nolavina
+1130|lany andro
+1131|nesorina
+1132|Ny governora ihany no afaka manolotra fandoavana.
+1133|Fidio ny tanjona.
+1134|Tsy maintsy olom-pirenena ao amin'ity firenena ity ny mpandray.
+1135|Hazavao amin'ny fehezanteny iray na roa ny fandoavana.
+1136|Ampidiro habetsaky ny vola azon'ny tahirim-pirenena aloa.
+1137|Hatramin'ny telo ny tolotra azo misokatra miaraka.
+1138|Mihidy ity tolotra ity.
+1139|Tsy afaka mifidy amin'ity fandoavana ity ny mpandray.
+1140|Navoaka ny tolotra. Afaka mifidy telo andro ny olom-pirenena.
+1141|Nesorina ny tolotra.
+1142|Adiresin'ny pejiko ampahibemaso
+1143|Adiresin'ny pejin'orinasako
+1144|Litera, isa ary tsipika. Ity no rohy zarainao.
+1145|Rohy hozarana
+1146|Ampio vokatra na serivisy
+1147|Ampiasao ny litera, isa na tsipika 3 hatramin'ny 30 ho an'ny adiresinao.
+1148|Efa nisy naka ity adiresy ity. Fidio hafa.
+1149|Ampiasao ny litera, isa na tsipika 3 hatramin'ny 40 ho an'ny adiresin'ny orinasanao.
+1150|Amerika Afovoany sy Karaiba
+1151|Vonona hiasa aho
+1152|Asa inona, rahoviana ary aiza
+1153|Fametrahana tsilo sy fanaovana loko, faran'ny herinandro, ao anatin'ny 30 km manodidina an'i Cluj
+1154|Tsy ilaina ny pejin'orinasa. Ny olom-pirenena mitady mpiasa dia mahita anao ao amin'ny Orinasa, Matihanina, Vonona hiasa.
+1155|Asehoy ao amin'ny pejiko ampahibemaso ny CV-ko
+1156|Asehoy ny mombamomba ahy sy ny CV-ko ao amin'ny Google sy ny milina fikarohana hafa
+1157|Ny CV-ko
+1158|Traikefa, fianarana ary fiteny. Ampio an-tanana na vakio avy amin'ny rakitra CV ao amin'ny Antsipirian'ny pasipaoro.
+1159|Traikefa amin'ny asa
+1160|Fianarana
+1161|Fiteny
+1162|Ampio traikefa amin'ny asa
+1163|Ampio fianarana
+1164|Ampio fiteny
+1165|Haavo
+1166|teraka, mahay tsara, B2
+1167|Anaran'ny asa
+1168|Taranja na diplaoma
+1169|Mpampiasa
+1170|Sekoly na oniversite
+1171|Tanàna sy firenena
+1172|Manomboka amin'ny taona
+1173|Hatramin'ny taona
+1174|foana = hatramin'izao
+1175|Izay nataonao
+1176|Izay nianaranao
+1177|Ampio ao amin'ny CV-ko
+1178|ankehitriny
+1179|Vonona hiasa
+1180|Ianao irery no mahita ny CV-nao eto. Alefaso ao amin'ny Ny antsipiriako mba hiseho amin'ny rehetra.
+1181|Tsy hitantsika ny andalana asa na fianarana misy daty ao amin'ity rakitra ity. Azonao ampiana an-tanana ao amin'ny CV-ko.
+1182|Soraty farafahakeliny ny lohateny.
+1183|Efa manana andalana 60 ny CV-nao. Esory aloha ny iray.
+1184|Nampiana tao amin'ny CV-nao.
+1185|Voatahiry ny andalana CV.
+1186|Nesorina tao amin'ny CV-nao.
+1187|Ao amin'ny tahirim-pirenena
+1188|Ny baiko vita rehetra dia mandoa hetra kely ho an'ny firenena, ary ny mpividy avy any ivelany dia mandoa hetra fanafarana. Miandry eto ny vola mandra-pamaritan'ny olom-pirenena ny fampiasana azy.
+1189|Izay niaviany
+1190|Naloa araka ny fanapahan-kevitry ny olom-pirenena
+1191|Ny fampiasana ny vola
+1192|Tsy misy mandany irery ny tahirim-pirenena. Ny fihodinana tsirairay dia mandalo dingana dimy, samy manana fe-potoana, ary ampahibemaso ny dingana rehetra.
+1193|Ankehitriny, hatramin'ny
+1194|Fihodinana
+1195|Vakio ny tolotra eto ambany ary tohano ireo tianao. Rehefa tapitra ny andro fanolorana, ny dimy tohanan'ny maro indrindra no mandroso.
+1196|Tetibolan'ity fihodinana ity
+1197|antsasan'ny tahirim-pirenena
+1198|Ny governora sy ny filankevitra no mamaritra ny habetsaky ny vola azon'ny dimy tsirairay amin'ny tetibolan'ny fihodinana. Mankany amin'ny fifidianan'ny olom-pirenena ny habetsaka rehefa nanasonia ny governora sy ny maro an'isa ao amin'ny filankevitra. Raha tsy mamaritra ara-potoana izy ireo, dia raisina araka ny fanohanana azon'ny tolotra tsirairay ny habetsaka.
+1199|Voafaritra hatreto
+1200|angatahana
+1201|Tahirio ary sonio ny habetsaka
+1202|Sonio ny fizarana
+1203|Nosoniavin'ny
+1204|/
+1205|Izao no fomba tolotry ny governora sy ny filankevitra hizarana ny vola. Mifidiana eny mba aloa, tsia mba hitazonana ny vola ao amin'ny tahirim-pirenena. Farafahakeliny 51% amin'ny vato voaisa no mamaritra; farafahakeliny olom-pirenena dimy no tsy maintsy mifidy.
+1206|Tsy nanapa-kevitra ara-potoana ny governora, ka nalaina araka ny fanohanana ny habetsaka.
+1207|Fitambarany
+1208|mpifidy
+1209|Eny, aloa
+1210|Tsia, tazony ny vola
+1211|Azonao ovaina mandra-pikatonan'ny fifidianana.
+1212|Manan-danja ny feonao
+1213|Mitombo araka ny laharanao izy, hatramin'ny in-telo.
+1214|Tolotra
+1215|Ireo dimy farany
+1216|Ny vola dia mankany amin'ny
+1217|fanohanana
+1218|Esory
+1219|Voatohana
+1220|Mbola tsy misy tolotra amin'ity fihodinana ity. Ny olom-pirenena rehetra manana laharana Mponina no afaka manao ny voalohany.
+1221|Manolora ny fampiasana ny vola
+1222|Inona no ilaina amin'ny vola?
+1223|Inona no aloan'ny vola, ary inona no azon'ny olom-pirenena?
+1224|Iza no handray ny vola?
+1225|Orinasa ao amin'ity firenena ity
+1226|Olom-pirenena
+1227|Habetsaky ny vola angatahana (USDC)
+1228|Hatramin'ny tetibolan'ny fihodinana
+1229|Tolotra iray isaky ny olom-pirenena isaky ny fihodinana. Tsy mahazo vola ny governora sy ny filankevitra.
+1230|Alefaso ny tolotra
+1231|Mba hanolotra, ilainao ny laharana Mponina (20 isa) sy 14 andro ho olom-pirenena. Raha tsy izany dia afaka manohana tolotra ianao.
+1232|Governora sy filankevitra
+1233|Ny governora voafidy dia mirotsaka mpanolo-tsaina hatramin'ny efatra. Miaraka dia mametra ny habetsaka amin'ny dingana faha-3; samy tsy mahazo vola avy amin'ny fihodinana na mifidy azy izy ireo.
+1234|jereo ny mombamomba
+1235|Mbola tsy misy governora: raisina araka ny fanohanana ny habetsaka.
+1236|mpanolo-tsaina
+1237|Tsy misy mpanolo-tsaina voatendry.
+1238|Mitendry mpanolo-tsaina
+1239|Manoloana ny kaonty sandoka
+1240|Ny feo tsirairay dia manana lanja araka ny laharan'ny olom-pirenena, 1 hatramin'ny in-3. Ny kaonty vaovao tsy manana baiko vita, fifidianana na asa fitsarana dia 0.
+1241|Ny kaonty dia isaina manomboka amin'ny andro faha-14.
+1242|Ny kaonty maromaro voasoratra avy amin'ny tambajotra iray ihany dia isaina indray mandeha.
+1243|Izay handray vola dia tsy afaka manohana na mifidy izany, na ny kaonty avy amin'ny tambajotrany.
+1244|Ny governora sy ny filankevitra dia tsy mahazo vola avy amin'ny fihodinana izay ankapobeniny.
+1245|Ny fandoavana tsirairay dia fampidirana ampahibemaso ao amin'ny bokim-bola, miaraka amin'ny anaran'ny nandray.
+1246|Ny dikan'ny tanjona tsirairay
+1247|Izay nalehan'ny vola
+1248|Fihodinana lasa
+1249|Fihetsehana vao haingana amin'ny kaontin'ny tahirim-pirenena
+1250|Lafaoro vaovao ho an'ny fanaovana mofon'ny vohitra
+1251|Laharan'ny olom-pirenena na adiresy ampahibemaso, ohatra EA00000012
+1252|Laharan'ny olom-pirenena na adiresy ampahibemaso
+1253|Fanampiana ho an'ny orinasa
+1254|Vola handraisana na hampitomboana ny orinasan'ny olom-pirenena: fitaovana, entana, toeram-piasana, tranonkala.
+1255|Fanampiana ho an'ny vao tonga
+1256|Fanosehana voalohany ho an'ny olom-pirenena vao tonga: ny fitaovana voalohany na ny filazana voalohany.
+1257|Asa vita ho an'ny rehetra ao amin'ny tanàna na vohitra, aloa ho an'ny olom-pirenena manao azy: fanadiovana, fanamboarana, fambolena.
+1258|Fampiofanana sy taranja
+1259|Taranja, lesona na taratasy fanamarinana ho an'ny olom-pirenena te hianatra asa.
+1260|Dokam-barotra mitondra mpividy ho an'ny mpivarotra amin'ny firenena.
+1261|Fifaninanana sy loka
+1262|Fifaninanana misy loka: fivarotana tsara indrindra, sary tsara indrindra, fanehoan-kevitra tsara indrindra amin'ny volana.
+1263|Fiaraha-monina sy kolontsaina
+1264|Hetsika, vondrona, gazety eo an-toerana ary zavatra hafa mampifandray ny olom-pirenena.
+1265|Ny olom-pirenena rehetra dia manolotra ny fampiasana ny vola sy izay handray azy. Ny olom-pirenena dia manohana ny tolotra tiany.
+1266|Dimy farany
+1267|Ny tolotra dimy tohanan'ny maro indrindra no mandroso.
+1268|Habetsaka
+1269|Ny governora sy ny filankevitra no mametra ny habetsaky ny vola azon'ny dimy tsirairay.
+1270|Fifidianan'ny olom-pirenena
+1271|Ny olom-pirenena rehetra dia mifidy ny fizarana. Farafahakeliny 51% amin'ny vato voaisa no mamaritra.
+1272|Fandoavana
+1273|Mivoaka avy ao amin'ny tahirim-pirenena ny vola ho an'ny olona tsirairay voatonona, ao amin'ny bokim-bola ampahibemaso.
+1274|Ny governora ihany no mitendry ny filankevitra.
+1275|Ny governora no efa mitarika ny filankevitra.
+1276|Efatra ny mpanolo-tsaina ao amin'ny filankevitra, farafahakeliny.
+1277|Tsy maintsy olom-pirenena ao amin'ity firenena ity manana laharana ny mpanolo-tsaina.
+1278|Tsy afaka voasoratra avy amin'ny tambajotran'ny governora ny mpanolo-tsaina.
+1279|Ny governora na ny mpanolo-tsaina ihany no afaka manao izany.
+1280|Mihidy ny tolotra amin'ity fihodinana ity. Hisokatra ny manaraka aorian'ny fifidianana.
+1281|Mba hanolotra, ilainao ny laharana Mponina (20 isa) sy 14 andro ho olom-pirenena.
+1282|Fidio izay ilana ny vola.
+1283|Omeo lohateny ny tolotra ary hazavao amin'ny fehezanteny vitsivitsy izay aloan'ny vola sy izay azon'ny olom-pirenena.
+1284|Efa manana tolotra amin'ity fihodinana ity ianao.
+1285|Tsy misy io pejin'orinasa io.
+1286|Tsy maintsy mankany amin'ny olom-pirenena na orinasa ao amin'ity firenena ity ny vola.
+1287|Ny governora sy ny filankevitra dia tsy mahazo vola avy amin'ny fihodinana izay ankapobeniny.
+1288|Mihidy ny fanohanana ity tolotra ity.
+1289|Tsy afaka manohana tolotra mandoa anao na ny tambajotranao ianao.
+1290|Ny mpanoratra ihany no afaka mamoaka, ary rehefa misokatra ny tolotra ihany.
+1291|Ny habetsaka dia raisina amin'ny dingana faha-3 amin'ny fihodinana ihany.
+1292|Ny governora ihany no mametra ny habetsaka.
+1293|Omeo habetsaka farafahakeliny ny tolotra iray.
+1294|Mbola tsy misy fizarana hosoniavina.
+1295|Ny mpikambana ao amin'ny filankevitra ihany no manasonia ny fizarana.
+1296|Tsy misy fizarana ifidianana ankehitriny.
+1297|Ny governora sy ny filankevitra no mametra ny habetsaka; ny olom-pirenena hafa no manana ny fifidianana.
+1298|Handray vola avy amin'ity fizarana ity ianao, ka tsy mifidy azy.
+1299|Ny olom-pirenena ao amin'ity firenena ity ihany no mandray anjara.
+1300|Tsy mandray anjara ity kaonty ity.
+1301|Manan-danja ny feonao manomboka amin'ny andro faha-14 ho olom-pirenena.
+1302|Manan-danja ny feonao rehefa manana laharana ianao: baiko vita, fifidianana na asa fitsarana.
+1303|Navoaka ny tolotra. Afaka manohana azy ny olom-pirenena mandra-pahatapitry ny andro fanolorana.
+1304|Naverina ny fanohanana.
+1305|Voatahiry ary nosonia ny habetsaka. Mankany amin'ny fifidianan'ny olom-pirenena rehefa nanasonia ny maro an'isa ao amin'ny filankevitra.
+1306|Nosoniavinao ny fizarana.
+1307|Voarakitra ny volanao. Azonao ovaina mandra-pikatonan'ny fifidianana.
+1308|Voatendry ny mpanolo-tsaina.
+1309|Nesorina tamin'ny filankevitra.
+1310|Ny olom-pirenena. Na iza na iza manolotra fampiasana, ny dimy tohanan'ny maro indrindra no mandroso, ny governora sy ny filankevitra no mametra ny habetsaka, ary ny olom-pirenena rehetra no mifidy ny fizarana.
+1311|Manolora fampiasana (fanampiana orinasa, asa ho an'ny daholobe, fampiofanana sns.), manohana tolotra, mifidiana amin'ny fizarana, ary hamarino ny fandoavana rehetra.
+1312|Tanjona fito, manomboka amin'ny fanampiana orinasa ka hatramin'ny fiaraha-monina sy kolontsaina. Tsy mahazo vola ny governora sy ny filankevitra, ary mahazo lanja araka ny laharana ny fifidianana ka tsy misy dikany ny kaonty sandoka.
+1313|Ny volam-bahoaka ao amin'ny firenena: izay niaviany, ny fomba ifidianan'ny olom-pirenena hanaovana ny fandaniana, ary izay nalehany.
+1314|Izay mila anao anio, ny volanao ary ny firenenao.
+1315|Salama
+1316|Mila anao
+1317|hatramin'ny
+1318|Ny volanao
+1319|Ny atolotrao
+1320|Baiko misokatra
+1321|Tsy misy miandry anao. Manolora zavatra, na jereo izay amidin'ny mpifanolobodirindrina aminao.
+1322|Baiko halefa
+1323|Fandefasana hamarinina
+1324|Raharaha miandry ny didinao
+1325|Hafatra tsy vakiana
+1326|Mifidiana amin'ny fizaran'ny tahirim-pirenena
+1327|Tohano tolotry ny tahirim-pirenena
+1328|Mbola tsy misy sary. Mivarotra tsara kokoa ny filazana misy sary.
+1329|Tsy nanampy sary ny mpivarotra.
+1330|Ny fiasan'ny fivarotana
+1331|Mamoaka ianao
+1332|Miseho ao amin'ny tsena fidianao, ao amin'ny firenenao ary ao amin'ny pejin'orinasanao ny atolotrao.
+1333|Mandoa ao amin'ny kaontim-piantohana ny mpividy
+1334|Voatahiry tsara ny vola mandra-pahatongan'ny asa na ny entana. Tsy misy afaka mandany azy anelanelan'izany.
+1335|Mandefa ianao
+1336|Marihana ho nalefa ny baiko. Ho an'ny asa lehibe, zarao amin'ny dingana ny vidiny; aloa ny dingana tsirairay rehefa vita.
+1337|Mahazo vola ianao
+1338|Rehefa manamarina ny mpividy, na ho azy aorian'ny 7 andro tsy misy fitarainana.
+1339|Sarany, araka ny tsena
+1340|Ny firenenao koa dia maka hetra kely amin'ny varotra vita tsirairay, voafaritry ny governora voafidy. Mankany amin'ny tahirim-pirenena izany.
+1341|Pejy fandraisana
+1342|Eo am-pikojana ny Econarca mandritra ny fotoana fohy. Afaka mijery ianao; mijanona ny fanovana.
+1343|Tanàna
+1344|Kianja
+1345|Endrika taloha
+1346|Mandefa.
+1347|Ny tanànan'i
+1348|Tsindrio trano hidirana.
+1349|Eo amin'ny kianjan'ny tanàna
+1350|Toerana eto an-tanàna
+1351|Fidio ny firenenao
+1352|Tadiavo firenena
+1353|Sarintanin'izao tontolo izao. Sintony hihetsika, roaha na tsindrio roa hanalehibe, tsindrio ny firenena.
+1354|Mampiditra ny sarintany
+1355|Hanakaiky
+1356|Hanalavitra
+1357|Izao tontolo izao
+1358|Firenena rehetra amin'ny lisitra
+1359|Inona no vaovao amin'ny asanao na ny tanànanao?
+1360|Sary
+1361|Mamoaha amin'ny anarana
+1362|mba hamoaka, hankasitraka ary hanehoan-kevitra.
+1363|fanehoan-kevitra
+1364|Mangina ny kianja. Mba ho voalohany hamoaka.
+1365|Lahatsoratra taloha
+1366|Manodidina ny tanàna
+1367|Ambarao koa eo amin'ny kianjan'ny tanàna
+1368|Teny vitsivitsy ho an'ny kianja (tsy voatery)
+1369|Tranom-pitantanana
+1370|Mifidiana governora, jereo ny filankevitra miasa ary ny hetra apetrany.
+1371|Ny volan'ny firenena: izay niditra, ary izay nofidian'ny olom-pirenena handaniana azy.
+1372|Tranom-pitsarana
+1373|Olom-pirenena telo voafidy tamin'ny filokana no mamaha ny fifandirana eo amin'ny mpividy sy ny mpivarotra.
+1374|Toerana dimy: asa an-tserasera, asa eo amin'ny adiresinao, fivarotana, entana efa nampiasaina, sakafo eo an-toerana.
+1375|Tranon'ny mpiasa
+1376|Ny orinasa sy matihanina rehetra ao amin'ny firenena, araka ny asa sy ny tanàna.
+1377|Kianjan'ny tanàna
+1378|Izay avoakan'ny olom-pirenena sy ny orinasa anio. Milaza zavatra, mankasitraka, manehoa hevitra.
+1379|Ny baiko: mandefa, manamarina, mamoaka dingana, manokatra fifandirana.
+1380|Banky
+1381|Ny kitapom-bolanao: vola ao, fandoavana rehetra, vola fanandramana maimaim-poana amin'ny fitsapana.
+1382|Filazana, asa ary hetsika, ankoatra ny gazetim-panjakana.
+1383|Trano fivoriana
+1384|Vondrona manodidina asa, zavatra tia na toerana.
+1385|Seranana
+1386|Varotra amin'ny firenena hafa sy ny hetra alain'ny tsirairay.
+1387|Toerana fanaraha-maso
+1388|Ny isa momba ny toe-karena iray manontolo, voaisa avy amin'ny bokim-bola.
+1389|Tsy afaka mamoaka ity kaonty ity.
+1390|Seza foana
+1391|Ny governora no mitendry mpanolo-tsaina hatramin'ny efatra avy amin'ny olom-pirenena manana laharana tsara. Miaraka dia mametra ny habetsaky ny vola azon'ny fampiasana tetibola tsirairay; avy eo mifidy ny olom-pirenena.
+1392|Fifidianana filankevitra
+1393|Seza efatra. Ny olom-pirenena tsirairay dia manana vato iray amin'ny filankevitra; ireo efatra manana vato betsaka indrindra no voafidy.
+1394|Mirotsaha ho kandidà amin'ny filankevitra
+1395|Iza no hiantsoanao ao amin'ny filankevitra?
+1396|Afaka mirotsaka amin'ny toerana iray ianao isaky ny fifidianana. Raha mirotsaka amin'ny filankevitra ianao dia miala amin'ny lisitry ny governora.
+1397|Mpikambana ao amin'ny filankevitra
+1398|Ny olom-pirenena no mifidy ny mpikambana efatra ao amin'ny filankevitra, vato iray isaky ny olona, ka ny filankevitra dia mitondra feo ho an'ny maro kokoa noho ny maro an'isa. Miaraka amin'ny governora dia mametra ny habetsaky ny vola azon'ny fampiasana tetibola tsirairay; avy eo mifidy ny olom-pirenena.
+1399|Ny olom-pirenena no mifidy ny governora sy ny mpikambana efatra ao amin'ny filankevitra isam-bolana. Miaraka dia mametra ny habetsaka amin'ny dingana faha-3; samy tsy mahazo vola avy amin'ny fihodinana na mifidy azy izy ireo.
+1400|Miala amin'ny toerana
+1401|Mbola tsy misy filankevitra voafidy. Ny fifidianana manaraka no hameno ny seza.
+1402|Mirotsaka ho kandidà amin'ny filankevitra ianao.
+1403|Niala tamin'ny filankevitra ianao.
+1404|Ny olom-pirenena no mifidy ny mpikambana ao amin'ny filankevitra. Ny mpikambana ihany no afaka miala.
+1405|Firenena hafa
+1406|Mamoaka eo amin'ny kianjan'ny firenena hafa ianao. Afaka manao izany intelo isan'andro.
+1407|Aza manao ratsy ary aza mivily amin'ny lohahevitra. Ny teny maloto, ny famoahana miverimberina ary ny rohy be loatra dia tsy avela ho azy.
+1408|nosoloana
+1409|Safidy
+1410|Fihetsika
+1411|Zarao
+1412|Voadika ny rohy.
+1413|Eto ianao
+1414|Sary teo aloha
+1415|Sary manaraka
+1416|Sehatra feno
+1417|volana
+1418|Fitsapana: USDC fanandramana ny vidiny. Tsy misy vola tena izy mifamadika eto; raha mihaona mivantana ianareo dia azonareo atao koa ny miaiky handoa amin'ny vola eo an-toerana.
+1419|orinasa:
+1420|antsipiriany
+1421|Zarao ao amin'ny iray amin'ireo vondronao
+1422|Vondrona
+1423|Teny vitsivitsy (tsy voatery)
+1424|Zarao ao amin'ny vondrona
+1425|Hafa avy amin'ity mpivarotra ity
+1426|Adikao ny rohy
+1427|Ny toerana anaovana ny asa na itazana ny entana. Mitady araka ny tanàna ny mpividy.
+1428|Soraty araka izay ilainao. Ny andalana foana dia manomboka fehintsoratra vaovao; ny andalana manomboka amin'ny - dia lasa singa lisitra.
+1429|Sary (hatramin'ny 12)
+1430|Tsy neken'ny rafitra ny teny sasany. Misy dikan-teny mahitsy kokoa ao anaty boaty: hamarino ary alefaso indray.
+1431|Rohy be loatra amin'ny lahatsoratra iray. Aza mihoatra ny telo.
+1432|Aza manoratra amin'ny litera lehibe rehetra azafady.
+1433|Aza mamerina ny litera na teny iray imbetsaka azafady.
+1434|Efa navoakanao ity lahatsoratra ity. Ovay izy na mamoaha zavatra vaovao.
+1435|Afaka mamoaka eo amin'ny kianjan'ny firenena hafa intelo isan'andro ianao.
+1436|Ny mpanoratra ihany no afaka manova ity lahatsoratra ity.
+1437|Efa nosoratanao teto ity hevitra ity.
+1438|Hevitra be loatra tao anatin'ny fotoana fohy. Miandrasa kely dia andramo indray.
+1439|Ny mpanoratra ihany no afaka manova ity hevitra ity.
+1440|Efa navoakanao tao amin'ity vondrona ity ity lahatsoratra ity.
+1441|Efa nozaraina tao amin'ity vondrona ity ity atolotra ity tao anatin'ny fito andro farany.
+1442|Ampidiro habetsaky ny vola marina
+1443|Tsy maintsy eo anelanelan'ny 0.01 sy 1,000,000 ny habetsaky ny vola
+1444|Ampidiro mailaka marina
+1445|Ampidiro anarana aseho
+1446|Tsy misy fifandirana ity baiko ity.
+1447|Mihidy vetivety ny birao USDC fanandramana.
+1448|Efa nalaina ho an'ity kaonty ity ny USDC fanandramana
+1449|Tsy azo fafana avy amin'ny tranonkala ny kaonty mpitantana.
+1450|Tsy hita ny filazana
+1451|Tsy azonao vidiana ny filazanao manokana
+1452|Tsy azo marihana ho nalefa ity baiko ity
+1453|Tsy azo hamarinina ity baiko ity
+1454|Tsy azo averina ny vola amin'ity baiko ity
+1455|Ny baiko mbola tsy nalefa ihany no azo foanana.
+1456|Lazao izay tsy nety, amin'ny fehezanteny iray na roa.
+1457|Tsy azo manokatra fifandirana amin'ity baiko ity.
+1458|Fidio ny tsena
+1459|Ampidiro lohateny
+1460|Ampidiro ny tanàna, tanàna kely na vohitra misy ity atolotra ity.
+1461|Tsy neken'ny rafitra ny teny sasany ao amin'ny lohateny na ny fanazavana. Avereno soratana azafady.
+1462|Tsy misy intsony ity atolotra ity.
+1463|Ampidiro ny laharan'ny olom-pirenena tolotrao.
+1464|Hetsika tsy fantatra.
+1465|Fidio aloha ny rakitra CV.
+1466|Tsy nahita zavatra azo ampiasaina tao amin'ity CV ity. Fenoy an-tanana ny saha, na andramo PDF misy lahatsoratra tena izy.
+1467|Diso ny teny miafina. Tsy nisy niova.
+1468|Soraty ny antony hanovana. Tsy nisy niova.
+1469|Tsy toa kaody fanamarinana Google izany.
+1470|Trano sy trano fonenana
+1471|Fiara sy fiara hafa
+1472|Trano fonenana, trano, tany ary birao, amidy na hofaina, avy amin'ny tompony sy ny masoivoho.
+1473|Fiara, moto, kamiao kely ary ampahany, avy amin'ny tompony sy mpivarotra.
+1474|Rindrambaiko sy aplikasiona
+1475|Fahazoan-dalana rindrambaiko
+1476|Trano fonenana
+1477|Trano
+1478|Tany
+1479|Birao sy fivarotana
+1480|Efitra
+1481|Trano fialan-tsasatra
+1482|Fiara
+1483|Moto
+1484|Kamiao kely sy kamiao
+1485|Milina fambolena
+1486|Ampahany sy fitaovana
+1487|Sambo
+1488|Amidy na hofaina
+1489|Velarana (m²)
+1490|Rihana
+1491|Taona nananganana
+1492|Fanafanana
+1493|Marika
+1494|Modely
+1495|Kilaometatra
+1496|Solika
+1497|Boaty fiovam-pandeha
+1498|Amidy
+1499|Hofaina, isam-bolana
+1500|Lasantsy
+1501|Gazoala
+1502|Hybrid
+1503|Elektrika
+1504|LPG
+1505|Manual
+1506|Automatic
+1507|Tiako
+1508|Tena tiako
+1509|Mahatsikaiky
+1510|Mahagaga
+1511|Mampalahelo
+1512|Tsara be
+1513|Foibe famahana fifandirana
+1514|Aiza ny raharaha
+1515|Mpiasa
+1516|Dingana manaraka amin'ny
+1517|Raha tsy mamaly amin'izay ny mpivarotra, dia miverina ho azy amin'ny mpividy ny vola.
+1518|Raha tsy misy mampakatra amin'izay, dia mihatra ny fanapahan-kevitra.
+1519|Raha tsy vita amin'izay ny mpitsara, dia ny mpiasan'ny Econarca no manapa-kevitra.
+1520|Manokatra raharaha
+1521|Soraty aloha ny mpivarotra: ny ankamaroan'ny olana dia mifarana any. Sokafy ny raharaha rehefa tsy nahomby ny resaka. Mijanona ao amin'ny kaontim-piantohana ny vola mandra-pahamarinana ny raharaha.
+1522|Karazana olana inona?
+1523|Izay nifanarahana
+1524|Ny atolotra, ny vidiny, ny daty, izay tafiditra.
+1525|Izay nangatahana na novaina taty aoriana
+1526|Izay tsy nety
+1527|Porofo: sary ny entana na ny asa, pikantsary ny hafatra (hatramin'ny 8)
+1528|Sokafy ny raharaha
+1529|Ny atolotra, araka ny tokony ho izy
+1530|Olana
+1531|Rakitry ny raharaha
+1532|Mpiasan'ny Econarca
+1533|Porofo
+1534|Mbola tsy misy ao amin'ny rakitra.
+1535|Ny valinao
+1536|Habetsaky ny vola hamerina (ho an'ny famerenana ampahany ihany)
+1537|Hazavao
+1538|Porofo (hatramin'ny 8 sary)
+1539|Alefaso ny valiko
+1540|Ny atolotry ny mpivarotra
+1541|Avereno ampahany amin'ny vola
+1542|Hamboarina ny olana amin'ny daty iray
+1543|Angataho ny fanapahan-kevitra
+1544|Azo atao aorian'ny valin'ny mpivarotra, na aorian'ny telo andro.
+1545|Mampakatra ny fanapahan-kevitra
+1546|Raha misy zava-baovao ihany. Hodinihin'ny mpiasan'ny Econarca ny raharaha manontolo.
+1547|Fampakarana
+1548|Ampio porofo
+1549|Ampio ao amin'ny rakitry ny raharaha
+1550|Manapaha-kevitra araka ny porofo sy izay nifanarahana. Miafina aminao ny anaran'ny mpividy sy ny mpivarotra.
+1551|Ny fomba itsarana ny raharaha, sy ny lalàna miaro anao
+1552|Raharaha voakatona
+1553|Nifanarahana teo amin'ny roa tonta
+1554|Mpitsara mahay
+1555|Ny fomba famahana olana
+1556|Mifampiresaha aloha
+1557|Soraty ny ankilany avy amin'ny baiko. Ny ankamaroan'ny olana dia mifarana any.
+1558|Sokafy ny raharaha miaraka amin'ny porofo
+1559|Lazao izay nifanarahana, izay nangatahana taty aoriana ary izay tsy nety; ampio sary. Mijanona ao amin'ny kaontim-piantohana ny vola.
+1560|Telo andro ny mpivarotra
+1561|Famerenana vola, famerenana ampahany, fanamboarana amin'ny daty iray, na ny ankiviny miaraka amin'ny porofo. Raha tsy misy valiny dia averina ho azy ny vola.
+1562|Mpitsara mahay no manapa-kevitra
+1563|Raha mbola tsy mitovy hevitra ianareo, mpitsara telo manana tantara lava sy madio no manapa-kevitra: famerenana vola, mandoa ny mpivarotra, na mizara. Tsy amin'ny filokana.
+1564|Mampakatra any amin'ny mpiasa
+1565|Anatin'ny roa andro, miaraka amin'ny zava-baovao. Ny baiko lafo vidy dia mankany amin'ny mpiasan'ny Econarca foana.
+1566|Ny raharahanao
+1567|Lasa mpitsara
+1568|Ny mpitsara dia olom-pirenena manana tantara lava sy madio. Voafidy isaky ny raharaha araka ny traikefa amin'ny tsena iray ihany sy ny faharetan'ny raharaha vitsy vao haingana izy ireo, tsy amin'ny filokana, ary tsy izay efa nivarotra tamin'ny iray amin'ireo roa tonta.
+1569|Olom-pirenena farafahakeliny 90 andro
+1570|Baiko vita farafahakeliny 10
+1571|Tsy nanaisotra raharaha tamin'ity taona farany
+1572|Ao amin'ny lisitry ny mpitsara ianao.
+1573|Miala amin'ny lisitra
+1574|Torolalana ho an'ny mpitsara
+1575|Manapaha-kevitra araka izay nifanarahana sy ny porofo ao amin'ny rakitra ihany.
+1576|Ny tsy fisian'ny porofon'ny fandefasana dia manohitra ny mpivarotra; ny tsy fisian'ny porofon'ny diso dia manohitra ny mpividy.
+1577|Fidio ny fizarana rehefa samy manana ampahany marina ny roa tonta.
+1578|Aza mifandray amin'ny roa tonta. Tatero ny fifanoherana tombontsoa rehetra ary aza mifidy.
+1579|Novakiko ny torolalana ary arahiko izany.
+1580|Miditra amin'ny mpitsara
+1581|Mbola tsy afaka mitsara raharaha ianao: jereo izay tsy mbola ampy.
+1582|Ny Econarca dia mampifandray ny mpividy sy ny mpivarotra. Ny fifanarahana ho an'ny baiko tsirairay dia eo amin'ny mpividy sy ny mpivarotra; tsy anisan'izany ny Econarca ary tsy tompon'andraikitra amin'ny entana na ny asa. Ny ataon'ny Econarca dia mitazona ny vola ao amin'ny kaontim-piantohana ary mitarika fizotran-javatra marina sy voarakitra hamaritana izay handray azy.
+1583|Ny dingana sy ny fe-potoana
+1584|Ny mpividy no manokatra raharaha miaraka amin'ny porofo. Voatahiry ao amin'ny rakitra ny atolotra araka ny toetrany rehefa naloa ny baiko.
+1585|Manana 3 andro hamaly ny mpivarotra. Raha tsy misy valiny dia averina ho azy ny vola ho an'ny mpividy.
+1586|Raha tsy misy fifanarahana, mpitsara mahay telo no manapa-kevitra anatin'ny 3 andro: famerenana vola, mandoa ny mpivarotra, na mizara.
+1587|Mihatra ny fanapahan-kevitra aorian'ny 2 andro raha tsy misy ampakarina miaraka amin'ny zava-baovao; avy eo ny mpiasan'ny Econarca no manapa-kevitra.
+1588|Ny baiko 500 USDC na mihoatra, sy ny raharaha tsy ampy mpitsara mahay, dia notapahin'ny mpiasan'ny Econarca.
+1589|Iza no afaka mitsara
+1590|Olom-pirenena farafahakeliny 90 andro, manana baiko vita farafahakeliny 10 ary tsy nanaisotra raharaha tamin'ity taona farany, izay namaky ny torolalana ho an'ny mpitsara. Tsy mba izay efa nivarotra tamin'ny iray amin'ireo roa tonta na voasoratra avy amin'ny tambajotra iray ihany. Ny mpitsara dia mahita ny raharaha tsy misy ny anaran'ny roa tonta.
+1591|Lalàna mihatra
+1592|Torolalana momba ny zon'ny mpanjifa EU 2011/83/EU: rehefa mividy lavitra amin'ny orinasa ianao dia matetika manana 14 andro hiala amin'izany.
+1593|Torolalana momba ny varotra entana EU (EU) 2019/771: ny entana novidiana tamin'ny orinasa dia tsy maintsy mifanaraka amin'ny fifanarahana, miaraka amin'ny antoka ara-dalàna farafahakeliny roa taona.
+1594|Lalàna momba ny serivisy nomerika EU (EU) 2022/2065: ny tsena dia tsy maintsy mamantatra ny mpivarotra orinasa (Andininy 30) ary manolotra rafi-pitarainana (Andininy 20) sy fidirana amin'ny fanamahana fifandirana ivelan'ny fitsarana voamarina ho an'ny fanapahan-kevitry ny sehatra (Andininy 21).
+1595|Ny varotra eo amin'ny olona tsy orinasa roa dia matetika tsy tafiditra amin'ny lalàna momba ny mpanjifa; ny fifanarahana eo aminy sy ny porofo no mamaritra.
+1596|Mihatra koa ny lalàna ara-pirenena momba ny mpanjifa: any Romania, ny ANPC sy ny Code Civil; any amin'ny firenena rehetra, ny fikambanana sy ny fitsarana ao aminy.
+1597|Nakatona ny sehatra EU hamahana fifandirana an-tserasera tamin'ny 20 Jolay 2025. Raha misy fifandirana amin'ny mpivarotra orinasa dia mbola azonao ampiasaina ny vondrona fanamahana fifandirana hafa voaaiky ao amin'ny firenenao, na ny Foibe Eoropeanina ho an'ny Mpanjifa raha mpivarotra any amin'ny firenena EU hafa.
+1598|Ny fanapahan-kevitra ao amin'ny Econarca dia tsy manala ny zonao handeha amin'ny fitsarana na ny fahefana momba ny mpanjifa.
+1599|Mandritra ny fitsapana, USDC fanandramana ny vola rehetra. Hodinihin'ny mpisolovava ireto fitsipika ireto alohan'ny hampandehanana vola tena izy.
+1600|Sokafy ny rakitry ny raharaha
+1601|Soraty ny mpivarotra
+1602|Misy tsy mety: sokafy ny raharaha
+1603|Inona ny Econarca?
+1604|Ny Econarca dia tsena sy firenenan'ny olom-pirenena: ny olona ao {country} dia manolotra serivisy, asa amin'ny adiresy, entana, trano ary fiara, ary mitantana ny tahirim-pirenena, ny tranom-pitantanana ary ny foibe famahana fifandirana ao aminy.
+1605|Ahoana no fitadiavana asa na mpanjifa ao {country}?
+1606|Lasa olom-pirenena, fidio ny asanao sy ny tanànanao, ary alefaso izay atolotrao. Mitady araka ny tsena, ny asa ary ny tanàna ny mpividy; ny pejin'orinasanao sy ny CV-nao dia manampy azy ireo hifidy anao.
+1607|Ahoana no fiarovana ny volako?
+1608|Mandoa ao amin'ny kaontim-piantohana ny mpividy. Tonga any amin'ny mpivarotra ny vola rehefa manamarina ny mpividy, aorian'ny fotoana famoahana, na aorian'ny fanapahan-kevitry ny foibe famahana fifandirana.
+1609|Hoatrinona ny vidiny?
+1610|Maimaim-poana ny famoahana. Komisiona kely no raisina amin'ny varotra vita ihany, ary ny hetran'ny firenena, voafaritry ny governora voafidy, dia mankany amin'ny tahirim-pirenena. Ampahibemaso ny taha rehetra ao amin'ny pejy fahitana mangarahara.
+1611|Vola tena izy ve?
+1612|Mbola tsy izany: USDC fanandramana no ampiasaina amin'ny fitsapana. Hovelomina ny USDC tena izy rehefa manana olom-pirenena ampy i Econarca mba hisian'ny dikany. Raha mihaona mivantana ianareo dia azonareo atao koa ny miaiky handoa amin'ny vola eo an-toerana ivelan'ny sehatra.
+1613|Iza no mitantana {country} ao amin'ny Econarca?
+1614|Ny olom-pirenena ao aminy: isam-bolana dia mifidy governora sy mpikambana efatra ao amin'ny filankevitra izy ireo, ary mifidy ny fampiasana ny tahirim-pirenena.
+1615|Fanontaniana momba ny Econarca ao {country}
+1616|USDC tena izy: mbola tsy izao
+1617|Ankehitriny ny vola rehetra ao amin'ny Econarca dia USDC fanandramana: tsy misy lanjany ary tsy azo alaina. Mbola azonao atao ny mamoaka, mividy, mivarotra ary mampiasa ny serivisy rehetra miaraka aminy. Raha mihaona mivantana amin'ny mpividy na mpivarotra ianao dia azonao atao ny miaiky handoa amin'ny vola eo an-toerana ivelan'ny sehatra; tsy mikarakara izany vola izany ny Econarca.
+1618|Hovelomina ny USDC tena izy rehefa manana olom-pirenena ampy i Econarca mba hisian'ny dikany. Avy eo dia ho azonao ny mandray fandoavana ao amin'ny kitapom-bolanao manokana. Azonao tahirizina eto izao ny adiresin'ny USDC-nao, maromaro raha tianao, ary azonao esorina na oviana na oviana. Tsy mangataka ny fanalahidiny manokana na ny teny fanarenana mihitsy ny Econarca.
+1619|Ampio adiresin'ny USDC
+1620|Tambajotra
+1621|Adiresy
+1622|Anarana (tsy voatery)
+1623|Ohatra: ny kitapom-bolan'ny findaiko
+1624|Tahirio ny adiresy
+1625|Angona ara-dalàna
+1626|Ny orinasa sy ny mpivarotra tsy miankina voasoratra dia afaka mampiseho ny angona ofisialy. Hamarinina avy hatrany amin'ny rejistra ampahibemaso izany: ANAF any Romania, VIES ho an'ny laharan'ny VAT EU.
+1627|Nohamarinin'ny
+1628|tamin'ny
+1629|Anarana ara-dalàna
+1630|Laharan'ny orinasa (CUI, laharan'ny fisoratana anarana)
+1631|Laharan'ny VAT
+1632|Tahirio ary hamarino
+1633|Orinasa voamarina
+1634|Laharana
+1635|VAT
+1636|tsy voamarina
+1637|Nanokatra ny raharaha
+1638|Nanampy porofo
+1639|Namerina ny vola
+1640|Nanolotra famerenana ampahany
+1641|Nanolotra hanamboatra izany
+1642|Namaly ary tsy nanaiky
+1643|Nanaiky ny atolotra
+1644|Nandà ny atolotra
+1645|Nangataka fanapahan-kevitra
+1646|Voafidy ny mpitsara
+1647|Nalefa tany amin'ny mpiasan'ny Econarca
+1648|Nanapa-kevitra ny mpitsara
+1649|Nampakatra
+1650|Nanapa-kevitra ny mpiasa
+1651|Fanapahan-kevitra ho azy
+1652|Nakatona ny raharaha
+1653|Nosokafana ny raharaha
+1654|Mifampiresaka ny mpividy sy ny mpivarotra
+1655|Manapa-kevitra ny mpitsara
+1656|Fotoana hampakarana
+1657|Nakatona
+1658|Avereno ny vola rehetra
+1659|Tsy manaiky aho: ity ny ankiviko
+1660|Ny mpiasan'ny Econarca no manapa-kevitra
+1661|Efa nakatona ity raharaha ity.
+1662|Ny mpividy sy ny mpivarotra ihany no afaka manampy ny rakitry ny raharaha.
+1663|Ny mpivarotra ihany no afaka mamaly ity raharaha ity.
+1664|Efa any amin'ny mpitsara ny raharaha.
+1665|Manolora ampahany amin'ny vidiny: mihoatra ny tsy misy ary latsaky ny rehetra.
+1666|Lazao izay hamboarinao sy rahoviana.
+1667|Hazavao ny ankivianao amin'ny fehezanteny iray na roa.
+1668|Ny mpividy ihany no afaka mamaly ny atolotry ny mpivarotra.
+1669|Tsy misy atolotra miandry valiny.
+1670|Vakio ny torolalana ho an'ny mpitsara ary asio tick aloha ny boaty.
+1671|Ny mpividy sy ny mpivarotra ihany no afaka mangataka fanapahan-kevitra.
+1672|Manana telo andro hamaly ny mpivarotra alohan'ny hangatahana fanapahan-kevitra.
+1673|Fidio iray amin'ireo fanapahan-kevitra.
+1674|Omeo ny antony amin'ny fehezanteny iray na roa.
+1675|Tsy miandry mpitsara ity raharaha ity.
+1676|Tsy mpitsara amin'ity raharaha ity ianao, na efa nifidy.
+1677|Ny mpividy sy ny mpivarotra ihany no afaka mampakatra.
+1678|Tsy misy fanapahan-kevitra hampakarina.
+1679|Ny fampakarana dia mila zava-baovao: hazavao amin'ny fehezanteny vitsivitsy izany.
+1680|Tsy misy orinasa manana io CUI io ao amin'ny rejistra ANAF.
+1681|Mpandoa hetra tsy mavitrika ao amin'ny rejistra ANAF.
+1682|Tsy mamaly amin'izao fotoana izao ny rejistra VAT amin'ity firenena ity. Andramo indray any aoriana.
+1683|Tsy tratra ny rejistra. Andramo indray any aoriana.
+1684|Mbola tsy misy rejistra ampahibemaso maimaim-poana mifandray amin'ity firenena ity. Aseho araka ny nampidirinao ny laharana.
+1685|Amboary aloha ny pejin'orinasanao.
+1686|Ampidiro ny laharan'ny orinasa na ny laharan'ny VAT.
+1687|Fidio ny tambajotran'ny adiresy.
+1688|Tsy toa adiresy amin'io tambajotra io izany. Adikao indray avy amin'ny aplikasionan'ny kitapom-bolanao.
+1689|Folo adiresy no fetra. Esory aloha ny iray.
+1690|Efa ao amin'ny lisitrao ity adiresy ity.
+1691|Tsy ao amin'ny lisitrao ity adiresy ity.
+1692|Navoaka eo amin'ny kianjan'ny tanàna.
+1693|Nozaraina tao amin'ny vondrona.
+1694|Tsy tonga
+1695|Tsy mitovy amin'ny nambara
+1696|Tsy vita ny asa
+1697|Kalitao ambany
+1698|Zavatra hafa
+1699|Zarao antsasany ny vola
+1700|Izay natolotry ny mpivarotra, araka ny toetrany rehefa nosokafana ny raharaha (mety hiova any aoriana ny filazana).
+1701|Tsena fito: asa an-tserasera, asa eo amin'ny adiresinao, fivarotana, entana efa nampiasaina, sakafo eo an-toerana, trano ary fiara.
+1702|Mpitsara
+1703|Ny fifandirana eo amin'ny mpividy sy ny mpivarotra dia amahana voalohany amin'ny fifampiresahana, avy eo amin'ny mpitsara mahay telo manana tantara lava sy madio. Tsy amin'ny filokana mihitsy.
+1704|Raha misy tsy mety, sokafy ny raharaha. Afaka mamerina vola anao ny mpivarotra, na mpitsara mahay telo no manapa-kevitra.
+1705|Mpitsara mahay telo manana tantara lava sy madio isaky ny raharaha. Tsy amin'ny filokana, tsy ny mpandrindra, tsy ny governora.
+1706|Mijanona ao amin'ny kaontim-piantohana ny vola ifandirana mandra-pahamarinana ny raharaha. Mbola tsy mahazo karama ny mpitsara.
+1707|Mpitsara mahay no mamarana ny fifandirana eo amin'ny mpividy sy ny mpivarotra, araka ny porofo.
+1708|Hadino ny teny miafinao?
+1709|Jereo ny mailakao.
+1710|Raha misy kaonty mampiasa ity adiresy ity, nandefa rohy hisafidianao teny miafina vaovao izahay. Mandeha mandritra ny adiny iray izany.
+1711|Raha tsy tonga afaka minitra vitsy, jereo ny lahatahiry spam.
+1712|Ampidiro ny mailaky ny kaontinao. Handefa rohy ho anao izahay hisafidianao teny miafina vaovao.
+1713|Alefaso ny rohy
+1714|Misafidiara teny miafina vaovao
+1715|Lany daty na efa nampiasaina ity rohy ity. Mangataha vaovao.
+1716|Alefaso rohy vaovao
+1717|Hivoaka ireo fitaovana hafa miditra amin'ity kaonty ity.
+1718|Tehirizo ny teny miafina vaovao
+1719|Kaody authenticator
+1720|Kaody 6 isa avy amin'ny aplikasiona authenticator-nao
+1721|Kaody diso dimy dia manidy ity dingana ity mandritra ny 15 minitra. Very ny findainao? Soraty any support@econarca.com.
+1722|Fifandraisana sy tatitra momba ny hadisoana
+1723|Misaotra. Voaray ny hafatrao.
+1724|Laharana
+1725|Vakinay ny tatitra rehetra. Raha mila fanazavana fanampiny izahay, havaly amin'ny mailakao; jereo koa ny lahatahiry spam.
+1726|Nahita zavatra tsy mandeha, na toa diso ve? Lazao anay ny nataonao sy ny zava-nitranga. Be fanampiana ny sary efijery.
+1727|Momba inona izany?
+1728|Misy tsy mandeha (hadisoana)
+1729|Fanontaniana
+1730|Hevitra
+1731|Ny mailakao
+1732|Pejy nitrangana izany (tsy voatery)
+1733|Inona no nitranga?
+1734|Sary efijery na sary (hatramin'ny 4)
+1735|Ny ekipanay ihany no mahita azy ireo. Afeno ny teny miafina sy ny mombamomba manokana alohan'ny handefasana.
+1736|voamarina
+1737|Hamarino ny mailakao: nandefa rohy izahay tany amin'ny
+1738|Raha tsy tonga, jereo ny lahatahiry spam.
+1739|Alefaso indray
+1740|Kaody authenticator (tsy voatery)
+1741|Mandeha
+1742|Mangataka kaody 6 isa avy amin'ny aplikasiona authenticator-nao ny fidirana aorian'ny teny miafina.
+1743|Vonoy ny authenticator
+1744|Kaody 6 isa amin'izao fotoana izao
+1745|Vonoy
+1746|Ny dingana faharoa dia miaro ny kaontinao na dia misy olona mahalala ny teny miafinao aza. Ampio ity fanalahidy ity ao amin'ny aplikasiona authenticator (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), avy eo hamarino amin'ny kaody.
+1747|Fanalahidy
+1748|Sokafy ao amin'ny aplikasiona authenticator amin'ity findaina ity
+1749|Kaody 6 isa aseho amin'ny aplikasiona
+1750|Tehirizo amin'ny toerana azo antoka ny kopian'ny fanalahidy. Raha very ny findainao, soraty any support@econarca.com ary hovaina izahay aorian'ny fanamarinana fa ianao izany.
+1751|Alefa
+1752|Hitatitra hadisoana
+1753|Efa nandefa mailaka telo izahay ity adiny ity. Miandrasa kely, ary jereo ny lahatahiry spam.
+1754|Hamarino aloha ny mailakao. Nandefa rohy ho anao izahay; raha tsy tonga, jereo ny lahatahiry spam na alefaso indray avy amin'ny mombamomba anao.
+1755|Fanandramana be loatra. Miandrasa adiny iray dia manandrama indray.
+1756|Efa mandeha ny authenticator.
+1757|Efa tsy mandeha ny authenticator.
+1758|Faritano amin'ny teny vitsy ny zava-nitranga.
+1759|Nandefa tatitra maro ianao androany. Misaotra; hovakinay izy ireo alohan'ny hahatongavan'ny hafa.
+1760|Midira indray: lany daty ny dingana kaody rehefa afaka 10 minitra.
+1761|Voamarina ny mailakao. Misaotra.
+1762|Nandefa ny mailaka indray izahay. Raha tsy tonga afaka minitra vitsy, jereo ny lahatahiry spam.
+1763|Voatahiry ny teny miafina vaovao. Midira miaraka aminy.
+1764|Mandeha ny authenticator. Hatramin'izao dia hangataka kaody ny fidirana.
+1765|Tsy mandeha ny authenticator.
+1766|Soraty any amin'i Econarca, na hitatitra hadisoana miaraka amin'ny sary efijery.
+1767|Nandefa mailaka izahay hanamarina ny adiresinao. Raha tsy tonga afaka minitra vitsy, jereo ny lahatahiry spam.
+1768|Hamarino ny mailakao ho an'i Econarca
+1769|Avereno apetraka ny teny miafinao Econarca
+1770|Soraty anay, na hitatitra hadisoana miaraka amin'ny sary efijery mba hahafahanay manitsy azy.
+1771|Salama {name},
+1772|Hamarino ny adiresy mailakao ho an'ny Econarca amin'ny fisokafana ity rohy ity:
+1773|Mandeha mandritra ny adiny 48 ny rohy. Raha tsy nanokatra kaonty ianao, tsarao ity mailaka ity.
+1774|Nisy olona nangataka ny hamerina ny teny miafin'ny kaontinao Econarca. Hisafidianana teny miafina vaovao, sokafy ity rohy ity:
+1775|Mandeha mandritra ny adiny iray ny rohy ary afaka ampiasaina indray mandeha monja. Raha tsy ianao, tsarao ity mailaka ity; tsy miova ny teny miafinao.
+1776|{country} ao amin'ny Econarca: serivisy, asa an-toerana, fivarotana, entana efa nampiasaina ary sakafo eo an-toerana avy amin'ny olom-pirenena.
+1777|{country} ao amin'ny Econarca: tanàna ampiorenanao amin'ny asa.
+1778|{country}: izay apetraky ny olom-pirenena sy ny orinasa ao amin'ny Econarca.
+1779|{country}: serivisy, asa ary entana atolotra ao amin'ny Econarca.
+1780|{city}, {country}: olom-pirenena, orinasa ary dokambarotra ao amin'ny Econarca.
+1781|{country}: ny vola ho an'ny daholobe ao amin'ny Econarca, avy aiza izy, ahoana no fanapahan-kevitry ny olom-pirenena hampiasa azy ary nankaiza izy.
+1782|Ahoana no famahan'ny Econarca ny olana eo amin'ny mpividy sy mpivarotra, ary ny lalàna miaro azy roa.
+1784|tsena an-tserasera, serivisy, asa tsy miankina, asa eo an-toerana, mividy sy mivarotra, entana efa nampiasaina, sakafo eo an-toerana, fivarotana, lalao toe-karena, olom-pirenena, fifidianana
+1785|{country}: serivisy, asa ary entana
+1786|Vonona ny pejin'orinasanao. Ampio izay atolotrao: hiseho eto ny filazana tsirairay ary hita ao amin'ny Google.
+1787|Orinasa ankehitriny ny pejin'orinasanao. Asaovy ireo olona miara-miasa aminao.
+1788|Nikatona ny orinasa. Mijanona ny pejin'orinasanao.
+1789|Asehoy ao amin'ny tsena koa, fa tsy ao amin'ny pejin'orinasako ihany
+1790|Na ahoana na ahoana dia eo amin'ny pejin'orinasanao izy ary hita ao amin'ny Google.
+1791|Navoaka tao amin'ny pejin'orinasanao izy
+1792|Ekipa
+1793|Mbola tsy misy atolotra. Ampio ny vokatra na ny serivisy voalohany: hiseho eto izy ary hita ao amin'ny Google.
+1794|Miara-miasa amin'ny hafa amin'ity anarana ity ve? Ataovy orinasa ity pejy ity ary asaovy izy ireo. Samy mahazo vola ho an'ny filazany avy ny tsirairay.
+1795|Ataovy orinasa
+1796|Ny orinasa dia ny pejin'orinasanao misy ekipa. Tsy ilainao izany raha hivarotra: ampy ny pejin'orinasanao. Ataovy orinasa rehefa miara-miasa amin'ny hafa amin'ny anarana iray ianao.
+1797|Foronina miaraka aminy ny pejin'orinasany.
+1798|Ny pejinao ho an'izay amidinao na atolotrao, hita ao amin'ny Google. Ampio ekipa mba hataonao orinasa.
+1799|ao amin'ny pejin'orinasanao ihany
+1800|Sakano
+1801|Esory ny fanakanana
+1802|Olom-pirenena voasakana
+1803|Voafafa ny hafatra
+1804|Nosakananao ity olom-pirenena ity. Tsy afaka manoratra aminao izy.
+1805|Tsy misy voasakana.
+1806|Voasakana. Tsy afaka manoratra aminao intsony izy.
+1807|Nesorina ny fanakanana.
+1808|Ny nandefa ihany no afaka manova hafatra.
+1809|Voafafa ity hafatra ity.
+1810|Voafidy ho governora i {name}.
+1811|Nikatona tsy nisy vato ny fifidianana. Mijanona toy ny teo ihany ny toerana.
+1812|Tsy nisy kandidà ho an'ny filankevitra nahazo vato. Mijanona toy ny teo ihany ny filankevitra.
+1813|Voafidy ho ao amin'ny filankevitra: {names}.
+1814|Mirotsaka ho governora i {name}.
+1815|Mirotsaka ho an'ny filankevitra i {name}.
+1816|Nanaiky tolo-kevitra i {name} ary mirotsaka ho governora.
+1817|Napetraka ho {duty}% ny haba fanafarana amin'ny entana vidiana any amin'ny firenena hafa. Baiko vaovao ihany.
+1818|Napetraka ho {services}% amin'ny tolotra sy {goods}% amin'ny entana ny hetra. Baiko vaovao ihany.
+1819|Ny mpandraharaha no nametraka ny hetra ho {services}% amin'ny tolotra sy {goods}% amin'ny entana. Baiko vaovao ihany.
+1820|Voafidy ho ben'ny tanànan'i {city} i {name}.
+1821|Mirotsaka ho ben'ny tanànan'i {city} i {name}.
+1822|Raharaha {case} nikatona: naverina tamin'ny mpividy ny vola.
+1823|Raharaha {case} nikatona: voaloa ny mpivarotra.
+1824|Raharaha {case} nikatona: nozaraina tamin'ny mpividy sy ny mpivarotra ny vola.
+1825|Voafidy ho governora i {name} (governemanta fampisehoana).
+1826|Niala tao amin'ny filankevitra i {name}.
+1827|Tolo-kevitra vaovao amin'ny fihodinana tetibola {round}: "{title}", {amount} USDC ho an'i {name}.
+1828|Fihodinana tetibola {round}: napetraka ho azy araka ny fanohanana ny fizarana {amount} USDC. Mifidy mandritra ny {days} andro ny olom-pirenena.
+1829|Fihodinana tetibola {round}: ny governora sy ny filankevitra no nametraka ny fizarana {amount} USDC. Mifidy mandritra ny {days} andro ny olom-pirenena.
+1830|Nikatona tsy nisy fanapahan-kevitra ny fihodinana tetibola {round}: tsy nisy tolo-kevitra nahazo fanohanana. Misy fihodinana vaovao misokatra.
+1831|Fihodinana tetibola {round}: tolo-kevitra {count} no mandroso. Ny governora sy ny filankevitra no mametraka ny vola ao anatin'ny {amount} USDC.
+1832|Lany daty ny fihodinana tetibola {round}: olom-pirenena latsaky ny {min} no nifidy. Mijanona ao amin'ny tahirim-bola ny vola.
+1833|Nolavina ny fihodinana tetibola {round}: {pct}% eny. Mijanona ao amin'ny tahirim-bola ny vola.
+1834|Lany ny fihodinana tetibola {round} tamin'ny {pct}% eny: {amount} USDC naloa avy amin'ny tahirim-bola.
+1835|Ny toekarena manontolo
+1836|Vidiny arakaraka ny fotoana
+1837|Tondro vidiny: vidiny antonony amin'ny tsena tsirairay raha oharina amin'ny herinandro voalohany nisy varotra (= 100), herinandro 12 farany.
+1838|Mbola tsy ampy ny varotra hanehoana ny vidiny arakaraka ny fotoana.
+1839|Tsy misy ity pejy ity
+1840|Mety diso ny adiresy, na nesorin'ny tompony ilay pejy.
+1841|Nisy olana teo aminay
+1842|Tsy nisy very ary tsy nisy vola nifindra. Miverena ary andramo indray; raha nandefa sary ianao, andramo sary kely kokoa.
+1843|Lehibe loatra ny rakitra
+1844|Mety hahatratra 20 MB ny sary. Mifidiana sary kely kokoa ary andramo indray.
+1845|Lany daty ny taratasy fenoina
+1846|Miverena, ampidiro indray ny pejy ary alefaso indray. Tsy nisy niova.
+1847|Tsy azo atao izany
+1848|Miverena ary andramo indray.
+1849|Hiverina
+1850|Raha mbola mitranga, soraty amin'ny {email} ary lazao izay nataonao. Kaody {code}.
+1851|Nosoloina ny mpandinika
+1852|Isaina isaky ny firenena ny tombony: ny azo ao amin'ny firenenao dia zaraina amin'ny olom-pireneny ihany, ary ho anao dia ny olom-pirenena nasainao tao amin'ny firenenao ihany no isaina.
+1853|nanolotra anao ho an'ny filankevitra.
+1854|Laharan'ny olom-pirenena na anarana feno
+1855|Tsy misy olom-pirenena eto amin'ity firenena ity manana io anarana na laharana io.
+1985|Fangatahana be loatra
+1986|Miandrasa iray minitra dia andramo indray.
+1856|Taratasy fotsy
+1857|Fanontaniana sy valiny
+1858|Ahoana no fampiasana ny Econarca
+1859|Kaomisiônan'ny sehatra isaky ny tsena
+1860|Fanavaozana farany
+1861|Fanontaniana apetraky ny olona momba ny Econarca: fiarovana, saram-pandraharahana, tambiny isam-bolana, fifidianana, disadisa, fanafenana ary USDC tena izy.
+1862|Dingana tsirairay: lasa olom-pirenena, mivarotra, mividy azo antoka, manokatra pejin'orinasa, mamaha olana, mifidy, mampiasa ny tahirim-bola, manasa olona ary miaro ny kaontinao.
+1863|Inona ny Econarca, olana inona no vahany, ahoana no fiasan'ny toekareny, ny fizarana tombony ary ny fitantanany, ny fiarovany ary ny drafitra USDC tena izy.
+1864|Inona ny Econarca
+1865|Ny Econarca dia tsena sy firenen'olom-pirenena any amin'ny firenena rehetra eto an-tany.
+1866|Manolotra tolotra, asa atao amin'ny adiresy, entana fivarotana, entana efa niasana, sakafo eo an-toerana, trano ary fiara ny olona, ary mandoa amin'ny alalan'ny kaontim-piantohana tsy miandany ny mpividy.
+1867|Ny olom-pirenena no mitantana ny firenena tsirairay ao amin'ny Econarca: isam-bolana izy ireo dia mifidy governora sy filankevitra, mifidy ny fomba handaniana ny tahirim-bola, ary mamaha disadisa amin'ny alalan'ny manam-pahaizana mahay.
+1868|Qubitpage no nanorina sy mitantana azy. Mandritra ny fitsapana, ny ambim-bola rehetra dia USDC fitsapana: amin'izao fotoana izao tsy misy mandany vola tena izy na mitondra vola tena izy.
+1869|Olana sedrain'ny olona ankehitriny
+1870|Sarotra ny mahita asa marina sy mpanjifa marina. Ny mpanao asa tanana, ny mpamboly ary ny fivarotana kely eo an-toerana dia miankina amin'ny sehatra lehibe izay maka sarany ambony, manafina ny fitsipiny ary afaka manidy kaonty tsy misy fanazavana.
+1871|Ny mpividy sy mpivarotra tsy mifankahalala dia tsy manana fomba azo antoka handoavana: ny andaniny iray dia mitondra loza foana amin'ny fandefasana vola na entana aloha.
+1872|Miadana sy lafo ny fandoavana eo amin'ny firenena, ary maro ny olona tsy manana kaonty amin'ny banky na karatra miasa any ivelany.
+1873|Ny hevitra sandoka, kaonty sandoka ary disadisa tsy mazava dia mahatonga ny varotra an-tserasera ho tsy azo antoka.
+1874|Mahalana ny olom-pirenena no mahita ny fomba anangonana sy handaniana ny volam-bahoaka, ary kely ny fiantraikany amin'izany.
+1875|Inona no vahan'ny Econarca
+1876|Fiantohana isaky ny kaomandy: ny volan'ny mpividy dia miandry ao amin'ny kaonty tsy miandany ary tonga amin'ny mpivarotra raha tsy ny mpividy manamafy, rehefa lany ny fe-potoana famotsorana na aorian'ny fanapahan-kevitry ny disadisa.
+1877|Sarany ambany sy mazava: kaomisiôna kely ihany no alaina amin'ny varotra vita, ary aseho alohan'ny hividiananao na hivarotanao ny tahan'ny tsena tsirairay.
+1878|Vola iray ho an'ny rehetra: ny vidiny sy ny fandoavana dia amin'ny USDC, dôlara nomerika, ka afaka mifanakalo varotra tsy misy fanakalozam-bola ny mpanorina any Romania sy ny mpanjifa any Brezila.
+1879|Disadisa ara-drariny: voalohany mifampiresaka ny andaniny roa; avy eo manapa-kevitra ireo manam-pahaizana manana tantara lava sy madio; ny raharaha be vidy sy ny fampakarana dia mankany amin'ny mpiasa. Tsy amin'ny filokana mihitsy.
+1880|Volam-bahoaka mangarahara: ny hetra kely amin'ny varotra isaky ny firenena dia miditra ao amin'ny tahirim-bolany, ary ny olom-pirenena no manapaka ny fomba handaniana azy amin'ny fihodinam-teti-bola mangarahara izay azon'ny rehetra arahina ao amin'ny boky.
+1881|Anjara tombony ho an'ireo manorina azy: ny 49% amin'ny tombony azon'ny sehatra dia zaraina isam-bolana amin'ny olom-pirenena mitondra varotra tena izy, araka ny firenena.
+1882|Ahoana no fiasan'ny toekarena
+1883|Ny fandoavana tsirairay dia soratana indroa ao amin'ny bokin'ny fanoratana roa sosona, ka mitovy foana ny fitambaran'ny kaonty rehetra. Afaka manamarina izany ao amin'ny pejy Fangaraharana ny rehetra.
+1884|Rehefa vita ny kaomandy, ny mpivarotra dia mahazo ny vidiny esorina ny kaomisiônan'ny sehatra sy ny hetran'ny firenena.
+1885|Ny kaomisiônan'ny sehatra no mandoa ny mpizara, ny fampandrosoana ary ny fanohanana. Izay sisa aorian'ny fandaniana no tombony.
+1886|Tazonina araka ny firenena ny kaonty. Ny 49% amin'ny tombony isaky ny firenena dia zaraina amin'ny olom-pirenen'io firenena io ihany; mitazona 51% ny mpandraharaha.
+1887|Miankina amin'ny kaomisiônan'ny olom-pirenena nentinao tao amin'ny firenenao (ny volana 24 voalohany nataon'izy ireo) sy ny 70% amin'ny kaomisiônan'ny varotrao ny anjaranao, ampitomboina amin'ny tsy fivadihana mitombo avy amin'ny 1,0 ka hatramin'ny 2,0 ao anatin'ny 24 volana.
+1888|Rehefa maro ny mpandray anjara dia tsy misy mahazo mihoatra ny 5% amin'ny tahirin'ny firenena; izay tsy azon'ny olom-pirenena tonga amin'ny fetra raisina dia mankany amin'ny hafa. Tsy manome na inona na inona ny fisoratana anarana fotsiny.
+1889|Ahoana no fitantanan'ny firenena ny tenany
+1890|Isam-bolana ny olom-pirenena dia mifidy governora sy filankevitra efatra mianadahy. Afaka milatsaka hofidiana ny rehetra, ary afaka manolotra olom-pirenena hafa ny rehetra, izay tsy miseho ao amin'ny lisitra raha tsy efa nanaiky.
+1891|Isaina olona iray isaky ny vato iray ny vato: ny kaonty voasoratra avy amin'ny tambajotra iray dia isaina miaraka indray mandeha.
+1892|Ny governora no mametraka ny hetran'ny firenena ao anatin'ny fetra voafaritra: tolotra avy amin'ny 1 ka hatramin'ny 5%, entana avy amin'ny 0,5 ka hatramin'ny 2%, haba amin'ny fanafarana avy amin'ny 0 ka hatramin'ny 5%. Ny kaomandy vaovao ihany no voakasiky ny fiovana ary avoaka ao amin'ny gazety izy ireo.
+1893|Lanina amin'ny fihodinam-teti-bola ny tahirim-bola: manolotra tanjona ny olom-pirenena, ireo dimy be mpanohana indrindra no mandroso, ny governora sy ny filankevitra no mametraka ny vola, ary mifidy ny fizarana manontolo ny olom-pirenena rehetra.
+1894|Lanjaina araka ny laza ny vaton'ny tahirim-bola, avy amin'ny 1,0 ka hatramin'ny 3,0, ka tsy misy vidiny ny kaonty sandoka ary tsy misy afaka mifidy ho tombontsoany manokana.
+1895|Fiarovana sy teknolojia
+1896|Mandeha amin'ny mpizara manokana azy ny Econarca miaraka amin'ny Python (FastAPI) sy ny banky angona PostgreSQL ao ambadiky ny mpizara tranonkala Caddy.
+1897|Mampiasa TLS 1.3 miaraka amin'ny fifanakalozana lakile mifangaro aorian'ny kuantika (X25519 sy ML-KEM-768) ny fifandraisana rehetra, ka mbola voaaro na dia amin'ny ordinatera kuantika amin'ny ho avy aza ny fifamoivoizana voarakitra.
+1898|Ny lakile Ed25519 ihany no ahafahana miditra amin'ny mpizara amin'ny alalan'ny SSH, izay manolotra voalohany fifanakalozana lakile aorian'ny kuantika; tsy azo atao ny miditra amin'ny tenimiafina.
+1899|Tehirizina amin'ny scrypt lafo ny tenimiafina ary tsy amin'ny endrika azo vakiana mihitsy. Mihidy ny fidirana aorian'ny fanandramana diso miverimberina, ary azo alefa ny dingana faharoa miaraka amin'ny fampiharana fanamarinana; ampiasain'ny mpitantana izany.
+1900|Voaaro amin'ny sandoka ny taratasy fenoina tsirairay, averina amboarina ny sary nalefa, ary tsy mamela ny tranokala hapetraka ao anaty rafitra na hampidirana script avy any ivelany ny loham-piarovana henjana.
+1901|Misokatra ho an'ny rehetra ny tahan'ny saram-pandraharahana mazava, ny fanamarinana ny boky ary ny antontan'isa.
+1902|USDC tena izy: ny drafitra
+1903|Halefa ny USDC tena izy rehefa manana olom-pirenena ampy ny Econarca mba hahatonga azy hisy dikany. Mandra-pahatongan'izany dia vola fitsapana daholo ny zava-drehetra.
+1904|Amin'izany fotoana izany dia hanana kitapom-bola manokana ao amin'ny Econarca ny olom-pirenena tsirairay. Fenoinao izany amin'ny fandefasana USDC avy amin'ny kitapom-bolanao na avy amin'ny tsenam-panakalozana amin'ny iray amin'ireo tambajotra tohanana.
+1905|Laninao ao amin'ny Econarca toy ny ankehitriny izany: miditra ao amin'ny fiantohana ny vidiny ary tonga amin'ny mpivarotra rehefa vita ny kaomandy.
+1906|Afaka misintona amin'ny fotoana rehetra ianao mankany amin'ireo adiresy USDC voatahiry ao amin'ny kitapom-bolanao. Avy eo dia afaka mitahiry azy ianao, mandefa azy amin'iza na iza, na manakalo azy ho vola eo an-toerana amin'ny tsenam-panakalozana na amin'ny karatra manaiky USDC amin'izay toerana avela.
+1907|Hotehirizina ao amin'ny kaonty roa-amin'ny-telo ao amin'ny blockchain ny vola fiantohana lehibe, hanaraka ny lalàna isaky ny firenena ny fanamarinana ny maha-izy azy, ary tsy hangataka ny lakile manokanao na ny teny famerenana anao mihitsy ny Econarca.
+1908|Azo antoka ve ny Econarca?
+1909|Miandry ao amin'ny fiantohana ny fandoavana mandra-pahavitan'ny kaomandy, hamarinina amin'ny bokin'ny fanoratana roa sosona ny ambim-bola tsirairay, mampiasa fanafenana aorian'ny kuantika ny fifandraisana, ary vahan'ny manam-pahaizana mahay na mpiasa ny disadisa. Mandritra ny fitsapana dia USDC fitsapana ihany no ampiasaina, ka tsy atahorana ny vola tena izy.
+1910|Maimaim-poana ve ny Econarca?
+1911|Maimaim-poana ny fidirana, ny fametrahana dokambarotra ary ny fitetezana. Kaomisiôna kely ihany no alaina amin'ny varotra vita; mazava ny tahan'ny tsena tsirairay.
+1912|Inona ny USDC?
+1913|Ny USDC dia dôlara nomerika: ny USDC iray dia tokony hitovy amin'ny dôlara amerikanina iray. Ampiasain'ny Econarca izy mba hahafahan'ny olona any amin'ny firenena samihafa mivarotra amin'ny vola iray. Amin'ny fitsapana dia vola fitsapana ny USDC rehetra.
+1914|Ahoana no ahazoako vola ao amin'ny Econarca?
+1915|Mivarotra tolotra, asa, entana na zavatra tsy ilainao intsony; miasa ho an'ny orinasa ao amin'ny Econarca; mandresy fanampiana avy amin'ny tahirim-bola; ary mahazo tambin'ny fandraisana anjara isam-bolana rehefa mitondra varotra tena izy any amin'ny firenenao.
+1916|Ahoana no fiasan'ny tambiny isam-bolana?
+1917|Isam-bolana ny 49% amin'ny tombony azon'ny sehatra ao amin'ny firenenao dia zaraina amin'ny olom-pireneny araka ny fandraisana anjara: isaina 70% ny kaomisiônan'ny varotrao, ary isaina feno mandritra ny volana 24 voalohany nataon'izy ireo ny kaomisiônan'ny olom-pirenena nentinao tao amin'ny firenenao. Ny tsy fivadihana dia mampitombo ny anjaranao hatramin'ny avo roa heny ao anatin'ny roa taona.
+1918|Nahoana no zaraina araka ny firenena ny tombony?
+1919|Mba hijanonan'izay azo tao amin'ny firenena iray ho an'ireo olona namorona azy. Tsy afaka maka ny anjaran'ny firenena kely kokoa ny firenena be mpikambana.
+1920|Inona no saram-pandraharahana haloako?
+1921|Ny mpividy no mandoa ny vidiny aseho. Ny mpivarotra no mahazo izany esorina ny kaomisiônan'ny sehatry ny tsena sy ny hetran'ny firenena. Aseho ao amin'ny dokambarotra tsirairay alohan'ny hividianana ny vola roa ireo.
+1922|Ahoana no fiarovana ny volako rehefa mividy aho?
+1923|Miandry ao amin'ny fiantohana ny fandoavanao. Ny mpivarotra no mahazo izany rehefa manamafy ny fandraisana ianao, rehefa lany tsy misy fitarainana ny fe-potoana famotsorana, na aorian'ny fanapahan-kevitry ny disadisa.
+1924|Inona no mitranga raha misy tsy mety amin'ny kaomandy?
+1925|Sokafy raharaha avy amin'ny kaomandinao. Manana telo andro hamaliana ny mpivarotra; raha tsy manaiky ianao dia manam-pahaizana mahay telo no manapa-kevitra; miaraka amin'ny zava-misy vaovao dia afaka mampakatra amin'ny mpiasa ianao.
+1926|Iza no mitantana ny fireneko ao amin'ny Econarca?
+1927|Ny olom-pireneny. Isam-bolana izy ireo dia mifidy governora sy filankevitra efatra mianadahy, izay mametraka ny hetra ao anatin'ny fetra voafaritra ary manapaka ny volan'ny tahirim-bola izay hifidian'ny olom-pirenena rehetra avy eo.
+1928|Afaka manolotra olona hafa ho governora na ho amin'ny filankevitra ve aho?
+1929|Eny. Ao amin'ny Fivoriambe, manolora olom-pirenena hafa amin'ny laharan'ny pasipaorony na ny anarany feno. Tsy miseho ao amin'ny lisitra izy raha tsy efa nanaiky.
+1930|Afaka mandresy fifidianana na latsa-bato ve ny kaonty sandoka?
+1931|Tsia. Isaina olona iray isaky ny vato iray ny vato, isaina miaraka indray mandeha ny kaonty avy amin'ny tambajotra iray, ary mitaky kaonty farafahakeliny 14 andro manana laza tena izy ny latsa-baton'ny tahirim-bola.
+1932|Ahoana no hidirako azo antoka kokoa?
+1933|Alefaso ao amin'ny kaontinao ny dingana faharoa: aorian'ny tenimiafina dia ampidirinao ny kaody avy amin'ny fampiharana fanamarinana.
+1934|Mampiasa fanafenana aorian'ny kuantika ve ny Econarca?
+1935|Eny. Mifampiraharaha amin'ny fifanakalozana lakile mifangaro X25519 sy ML-KEM-768 ny tranokala, ary manolotra voalohany fifanakalozana lakile aorian'ny kuantika ny SSH an'ny mpizara.
+1936|Teknolojia inona no mampandeha ny Econarca?
+1937|Python miaraka amin'ny FastAPI, banky angona PostgreSQL miaraka amin'ny bokin'ny fanoratana roa sosona, ary mpizara tranonkala Caddy amin'ny mpizara Ubuntu Linux.
+1938|Afaka mampiasa ny Econarca amin'ny fiteniko ve aho?
+1939|Eny. Misy amin'ny fiteny 77 ny Econarca ary misokatra amin'ny fitenin'ny firenenao; azonao ovaina eo ambanin'ny pejy tsirairay izany.
+1940|Afaka mivarotra amin'ny olona any amin'ny firenena hafa ve aho?
+1941|Eny. Azo vidiana na aiza na aiza ny tolotra. Ny entana avy amin'ny firenena hafa dia mety ho voakasiky ny haba amin'ny fanafarana napetraky ny firenen'ny mpividy, izay aseho alohan'ny fandoavana.
+1942|Ahoana no hiasan'ny USDC tena izy?
+1943|Halefa ny USDC tena izy rehefa manana olom-pirenena ampy ny Econarca mba hahatonga azy hisy dikany. Amin'izany fotoana izany dia hamenoinao ny kitapom-bolanao Econarca avy amin'ny kitapom-bola USDC anao na avy amin'ny tsenam-panakalozana, handoa amin'ny alalan'ny fiantohana toy ny ankehitriny ianao, ary hisintona any amin'ireo adiresy voatahiry isaky ny tianao.
+1944|Ahoana no handaniako USDC tena izy ivelan'ny Econarca?
+1945|Sintony mankany amin'ny kitapom-bolanao izany, avy eo alefaso amin'iza na iza, tehirizo, na takalo ho vola eo an-toerana amin'ny tsenam-panakalozana na amin'ny karatra manaiky USDC amin'izay toerana avelan'ny lalàna.
+1946|Hangataka ny lakile manokako ve ny Econarca indray andro any?
+1947|Tsy mihitsy. Tsy mangataka ny lakile manokanao na ny teny famerenana anao mihitsy ny Econarca.
+1948|Iza no ao ambadiky ny Econarca?
+1949|Qubitpage no nanorina sy mitantana ny Econarca. Fifandraisana: support@econarca.com.
+70|Lasa olom-pirenena
+1950|Tsindrio ny Lasa olom-pirenena.
+1951|Ampidiro ny anaranao, ny mailakao ary tenimiafina, safidio ny firenenao sy ny tanànanao, tanàna kely na vohitrao.
+1952|Mahazoa USDC fitsapana maimaim-poana ao amin'ny Kitapom-bola.
+1953|Mivarotra tolotra na vokatra
+1954|Sokafy ny Mivarotra.
+1955|Safidio ny tsena, manorata lohateny sy famaritana mazava, ampio sary ary apetraho ny vidiny.
+1956|Apetraho. Miseho ao amin'ny tsenan'ny firenenao sy ao amin'ny pejin'orinasanao ny dokambarotrao.
+1957|Mividy azo antoka
+1958|Tadiavo ao amin'ny Tsena na ao amin'ny Lisitry ny orinasa izay ilainao.
+1959|Vakio ny saram-pandraharahana aseho ao amin'ny dokambarotra ary tsindrio ny Mividy.
+1960|Miandry ao amin'ny fiantohana ny volanao. Hamafiso rehefa voaraisinao izay naloanao.
+1961|Manokatra pejin'orinasa
+1962|Sokafy ny Pejin'orinasako ary ampio ny asanao, ny tanànanao, ny tolotrao ary sary.
+1963|Ampio ny laharam-pisoratan'ny orinasa mba hohamarinina sy haseho ho orinasa voamarina.
+1964|Asao ny ekipanao mba hanova azy ho orinasa.
+1965|Mamaha olana
+1966|Sokafy ny kaomandy ary safidio ny Sokafy raharaha.
+1967|Soraty izay nifanarahana sy izay tsy nety, ary ampio sary.
+1968|Miandrasa ny valin'ny mpivarotra; raha tsy manaiky ianao dia angataho fanapahan-kevitra.
+1969|Mifidy sy milatsaka hofidiana
+1970|Sokafy ny Fivoriamben'ny firenenao.
+1971|Mifidiana governora iray sy mpikambana iray ao amin'ny filankevitra; azonao ovaina ny vatonao mandra-pikatonan'ny fifidianana.
+1972|Milatsaha hofidiana ianao na manolora olom-pirenena hafa amin'ny laharan'ny pasipaorony na ny anarany.
+1973|Mandray anjara amin'ny tahirim-bola
+1974|Sokafy ny Tahirim-bola.
+1975|Manolora tanjona: fanampiana ho an'ny orinasa, asa ho an'ny daholobe, fiofanana na loka, miaraka amin'ny mpandray sy ny vola.
+1976|Tohano ireo tolo-kevitra tianao ary mifidiana ny fizarana farany.
+1977|Manasa olona ary mahazoa tambiny
+1978|Sokafy ny Manasa ary adikao ny rohinao.
+1979|Zarao amin'ny olona ao amin'ny firenenao mivarotra zavatra tena izy izany.
+1980|Isam-bolana dia mahazo ny anjaranao avy amin'ny tahiry 49% an'ny firenenao ianao, izay aseho ao amin'ny Kitapom-bolanao.
+1981|Arovy ny kaontinao
+1982|Sokafy ny fikirakiran'ny kaonty.
+1983|Alefaso ny dingana faharoa ary scanneo ny kaody amin'ny fampiharana fanamarinana.
+1984|Manomboka eo dia mitaky kaody isa enina aorian'ny tenimiafina ny fidirana.
+1987|Ny modely dia manampy saha anao manokana ao amin'ny taratasy fenoina dokambarotra, ohatra ny mombamomba ny finday na ny antsipirian'ny fiara. Ny CSV-ny dia manana tsanganana iray ho an'ny saha tsirairay, ka afaka mameno vokatra maro ao anaty tabilao ianao ary manafatra azy ireo.
+1988|Kaonty
+1989|Ampio USDC tena izy
+1990|Fitambarany nampidirina
+1991|AliExpress sy Alibaba: fanondranana ny lisitry ny vokatra avy amin'ny foiben'ny mpivarotra.
+1992|Ny fifanakalozana rehetra amin'ny USDC tena izy ao amin'ny Econarca
+1993|Asehoy koa ao amin'ny fahana lehibe ny vokatra vaovao (ao anatin'ny fetra isan'andro)
+1994|Amazon: Tahiry, Tatitra momba ny tahiry, tatitra Dokambarotra rehetra na rakitra tahiry.
+1995|Vola
+1996|Toe-javatra rehetra
+1997|Tabilao rehetra misy tsanganana lohateny sy vidiny.
+1998|Ampiharo
+1999|Miverina
+2000|Blockchain
+2001|Fivarotana CarphaCom: Vokatra, Avoahy ho CSV, avy eo alefaso eto.
+2002|Ovay amin'ny isan-jato, ohatra 10 na -15
+2003|Ovay ny sokajy lehibe
+2004|Ovay ny vidiny %
+2005|Hamarino ny tsanganana
+2006|Safidio
+2007|Safidio hoe firy no tianao hampiana. Fenoinao tsirairay ny taratasy amin'ny pejy iray ihany: sary, lohateny, famaritana, vidiny ary toerana hisehoany. Tehirizo, dia misokatra ny manaraka miaraka amin'ny tsena, sokajy ary toerana mitovy.
+2008|Hisafidy aoriana aho
+2009|Safidio izay hatao
+2010|Kaody
+2011|Loko / habe
+2012|Loko (sarahina faingo)
+2013|Toe-javatra
+2014|Mamorona maromaro
+2015|Mamorona dokambarotra maromaro
+2016|Hofafana ve ity modely ity?
+2017|Hofafana mandrakizay ve ny dokambarotra {n}?
+2018|Antsipiriany
+2019|Ampidino ny CSV-ny
+2020|Ampidino ny CSV ohatra
+2021|Fanafarana teo aloha
+2022|Adiresin'ny Econarca
+2023|Nampifanaraka ny tsanganananao tamin'ny sahany ny Econarca. Ovay ireo diso; ny lohateny sy ny vidiny ihany no tsy maintsy.
+2024|Ovay tsirairay
+2025|Ovay ny modely
+2026|Ny famindrana USDC tena izy rehetra eo amin'ny Econarca sy ny blockchain, miaraka amin'ny rohy hanamarinana azy ao amin'ny mpikaroka ho an'ny daholobe.
+2027|Ohatra ho an'ny modely
+2028|Avoahy ho CSV
+2029|Saha, iray isaky ny andalana
+2030|Rakitra
+2031|Rakitra (CSV, TSV, Excel .xlsx, JSON na XML, hatramin'ny vokatra 5000)
+2032|Vita
+2033|Avy amin'i
+2034|Mandeha koa ny fahana vokatra Google Merchant (XML).
+2035|Efa ao anaty tabilao ve izy ireo?
+2036|Vidiny ambony indrindra
+2037|Dokambarotra firy
+2038|Ampiasaiko ho fanao
+2039|Manafatra avy amin'ny rakitra
+2040|Hanafatra dokambarotra
+2041|Hanafatra dokambarotra avy amin'ny rakitra
+2042|Hanafatra vokatra {n}
+2043|Ny fanafarana indray ny rakitra iray ihany dia manavao ny vidiny, ny tahiry ary ny lahatsoratry ny vokatra mitovy kaody fa tsy mamorona kopia.
+2044|Modelin'ny dokambarotra
+2045|Ampidiro bebe kokoa
+2046|Sokajy lehiben'ireo vokatra ireo (ho an'ny fikarohana sy ny fahana lehibe)
+2047|Fahana lehibe androany: {n} amin'ny {max} no lany. Ireo dokambarotra mihoatra ny fetra dia mijanona ao amin'ny fivarotanao sy ny fikarohana.
+2048|Ny adiresy USDC-ko
+2049|Ny famindrako amin'ny blockchain
+2050|Ny sokajin'ny fivarotako
+2051|Anarana
+2052|Vaovao
+2053|Sokajy vaovao
+2054|Vidiny vaovao amin'ny USDC
+2055|Modely vaovao
+2056|Mbola tsy misy famindrana.
+2057|Tsy misy mifanaraka. Andramo teny hafa na sokajy hafa.
+2058|Tranainy indrindra
+2059|USDC ihany amin'ity tambajotra ity. Very ny vola na tambajotra hafa. Tsy azo foanana ny famindrana amin'ny blockchain.
+2060|Ao amin'ny fivarotako ihany
+2061|Ahy ihany
+2062|Misokatra
+2063|Pejy
+2064|Napetraka
+2065|Finday
+2066|Sary
+2067|Alaina ao ambadika ny sary ao amin'ny rakitra; hiseho amin'ny dokambarotra izy ireo afaka minitra vitsivitsy.
+2068|PrestaShop sy OpenCart: fanondranana ny katalaogy ho CSV.
+2069|Topi-maso
+2070|Teo aloha
+2071|Ny vidiny ao amin'ny rakitra dia amin'ny {c}. USDC firy ny 1 {c}?
+2072|Antsipirian'ny vokatra: kaody, tahiry, toe-javatra, loko, habe
+2073|Miseho foana ao amin'ny fivarotanao sy ny fikarohana ny vokatra. Ny sokajy avy amin'ny rakitra dia lasa sokajin'ny fivarotanao.
+2074|Apetraho ao amin'ny sokajin'ny fivarotana
+2075|Fanovana haingana
+2076|Vakio ny rakitra
+2077|USDC tena izy
+2078|Mbola tsy alefa ny USDC tena izy. Amin'izao fotoana izao dia USDC fitsapana daholo ny ao amin'ny Econarca; ho feno ity pejy ity rehefa manomboka ny USDC tena izy.
+2079|Fitsipiky ny foibe famahana disadisa
+2080|Andalana
+2081|Andalana
+2082|Andalana nodinganina
+2083|Andalana hodinganina
+2084|Tehirizo ary vita
+2085|Tehirizo ary ny manaraka
+2086|Tehirizo aloha eto ambany ny iray amin'ireo adiresy USDC anao.
+2087|Tehirizo ny modely
+2088|Mitadiava amin'ny anarana na kaody
+2089|Jereo ny dokambaroko
+2090|Safidio
+2091|Safidio daholo ao amin'ity pejy ity
+2092|Mivarotra amin'ny USDC tena izy
+2093|Alefaso amin'ny tambajotra {net} ho any amin'ity adiresy ity ny USDC, avy amin'ny iray amin'ireo adiresy voatahiry eto ambany. Ampiana amin'ny ambim-bolanao izany aorian'ny fanamafisana vitsivitsy.
+2094|Apetraho ny vidiny
+2095|Apetraho ny tahiry
+2096|Sokajin'ny fivarotana
+2097|Anaran'ny sokajin'ny fivarotana (foana = tsy misy)
+2098|Shopify: Products, Export.
+2099|Asehoy ao amin'ny fahana lehibe
+2100|Habe (sarahina faingo)
+2101|Nodinganina
+2102|Lany
+2103|Fanombohana
+2104|Tahiry
+2105|Tahiry (foana = tsy isaina)
+2106|Mijanona eto
+2107|Fanohanana
+2108|Modely (tsy voatery)
+2109|Modely sy sokajy
+2110|Modely sy sokajin'ny fivarotana
+2111|USDC fitsapana
+2112|Ny ambim-bolan'ny adiresin'ny Econarca ao amin'ny mpikaroka dia tsy maintsy mandrakotra foana ny USDC tena izy an'ny olom-pirenena rehetra; ny fanamarinana ny boky ao amin'ny pejy Fangaraharana dia mampiseho ny ao anatin'ny kaonty.
+2113|Averina sarina ny tombo-kase isaky ny misy olom-pirenena miditra.
+2114|Nofoanana ity fanafarana ity.
+2115|Mariho aloha farafahakeliny dokambarotra iray.
+2116|Ho any amin'ny adiresiko
+2117|Famindrana
+2118|Alefaso aloha ao amin'ny kaontinao ny dingana faharoa (kaody fanamarinana).
+2119|Mpikaroka USDC
+2120|Havaozy ny topi-maso
+2121|Nohavaozina
+2122|Alefaso ny rakitra vokatra avy amin'ny fivarotanao hafa na tabilao nofenoinao. Fantatry ny Econarca irery ny tsanganana; hamarininao izy ireo ary hijery topi-maso alohan'ny hamoahana na inona na inona ianao.
+2123|Ampiasao ny vokatra {n} rehetra
+2124|Ampiasao ny iray amin'ireo modeliko
+2125|Inona
+2126|Rahoviana
+2127|Rahoviana (UTC)
+2128|Avy aiza ny rakitra
+2129|Raha misy loko na habe, ny mpividy dia misafidy iray alohan'ny handoavana. Raha misy tahiry, ny dokambarotra dia mampiseho Lany rehefa aotra.
+2130|Fitambarany nalaina
+2131|WooCommerce: Vokatra, Avoahy (CSV).
+2132|Soraty anaran-tsaha iray isaky ny andalana. Ho an'ny lisitra, ampio teboka roa sy safidy sarahina faingo, ho an'ny isa (isa), ary * amin'ny farany raha tsy maintsy. Ohatra: Loko: Mainty, Fotsy *
+2133|Ny kaodinao (SKU)
+2134|Tombanana avy amin'ny adiresy internet anao ny fireneanao mba hisokatra amin'ny fiteninao ny tranokala; azonao ovaina na oviana na oviana izy roa.
+2135|Ny sokajinao manokana, aseho ao amin'ny pejin'ny fivarotanao. Mijanona tsy miova ny sokajy lehiben'ny Econarca ho an'ny fikarohana sy ny fahana lehibe.
+2136|eBay: Seller Hub, Tatitra, Fampidinana, dokambarotra mavitrika (CSV) na rakitra File Exchange.
+2137|saha
+2138|dokambarotra
+2139|noforonin'i
+2140|tsy ao amin'ny rakitra
+2141|mbola tsy napetraka
+2142|pejy {p} amin'ny {n}
+2143|natolotr'i
+2144|tena izy
+2145|USDC tena izy
+2146|fihodinana
+2147|mpiasa
+2148|tahiry
+2149|USDC fitsapana
+2150|eny
+2151|Dokambarotra vaovao {a}, nohavaozina {b}, nodinganina {c}.
+2152|Vonona ny vokatra {a}, hodinganina ny andalana {b}.
+2153|Dokambarotra {n}
+2154|Andalana {n}
+2155|Varotra sy media sosialy
+2156|Lalàna sy taratasy
+2157|Mozika sy feo
+2158|Fitantanana sy fanohanana mpanjifa
+2159|Famindrana trano sy fitaterana
+2160|Fanamboarana fitaovana sy finday
+2161|Volo sy hatsarana
+2162|Fikarakarana sy fitazonana zaza
+2163|Hetsika sy sakafo
+2164|Fanampiana amin'ny solosaina
+2165|Fanamboarana fiara
+2166|Finday sy kojakoja
+2167|Solosaina sy takelaka
+2168|Fitaovana an-trano
+2169|Zaridaina sy ataovy irery
+2170|Fitaovana
+2171|Zazakely sy ankizy
+2172|Kilalao sy lalao
+2173|Kiraro sy kitapo
+2174|Boky, sarimihetsika sy mozika
+2175|Birao sy sekoly
+2176|Kojakojan'ny fiara
+2177|Zavakanto sy zavatra angonina
+2178|Indostria sy orinasa
+2179|Fety sy fanomezana
+2180|Trano sy zaridaina
+2181|Zava-pisotro
+2182|Hena sy trondro
+2183|Asa tanana eo an-toerana
+2184|Vaovao, hafa (boaty nosokafana)
+2185|Nohavaozina indray
+2186|Efa niasana
+2187|Ho an'ny kojakoja na simba
+2188|Ny anjaranao
+2189|Izay rehetra isaina amin'ny anjaranao avy amin'ny tahirin'ny mpandray anjara, sy izay tsy isaina, miaraka amin'ny daty. Miditra ao amin'ny volanao ao Econarca ny fandoavana.
+2190|Ahoana no anisana ny anjaranao
+2191|Ny varotrao manokana: rehefa avotsotra ho anao ny volan'ny mpividy, mitazona ny komisiônany i Econarca. Ny 70% amin'io komisiôna io dia isaina ho isa ho anao.
+2192|Ireo olona nasainao: rehefa mivarotra zavatra ny olom-pirenena nasainao, izay mipetraka ao amin'ny firenenao, dia isaina ho isa ho anao ny komisiôna rehetra mandritra ny 24 volana voalohan'io olom-pirenena io.
+2193|Tsy fivadihana: ampitomboina 1,0 ny isanao amin'ny volana voalohany maha-olom-pirenena anao, ary miakatra tsikelikely hatramin'ny 2,0 aorian'ny 24 volana.
+2194|Tahirin'ny firenena: isam-bolana, ny {p}% amin'ny tombom-barotra azo tao amin'ny firenenao dia zaraina amin'ny olom-pireneny araka ny isany. Raha 20 na mihoatra ny mpandray anjara, tsy misy mahazo mihoatra ny 5% amin'ny tahiry.
+2195|Rahoviana: isaina amin'ny volana nanafahana ny vola ho an'ny mpivarotra ny varotra iray. Aloa {d} andro aorian'ny fiafarany io volana io, rehefa nojeren'i Econarca. Tsy isaina mihitsy ny varotra naverina ny volany na nofoanana, ary ny varotra mbola ao anaty fitehirizana na fifanolanana dia isaina rehefa avotsotra ny vola ihany.
+2196|Ohatra manomboka hatramin'ny farany
+2197|Amin'ny Martsa ianao mivarotra entana 200 USDC. {r}% ny komisiônan'ny fivarotana, ka mitazona {f} USDC i Econarca: mahazo isa {p} ianao (70%).
+2198|I Ana, izay nasainao, mivarotra 500 USDC amin'ny Martsa. Mitazona {f} USDC i Econarca: mahazo isa {f} ianao (100%, volana faha-3 aminy izao).
+2199|Efa 12 volana ianao no olom-pirenena, ka 1,5 ny tsy fivadihana: ({a} + {b}) x 1,5 = isa {c}.
+2200|Manana isa {t} miaraka ny olom-pirenena rehetra ao amin'ny firenenao amin'ny Martsa, ary 1 000 USDC ny tahirin'ny firenena ho an'ny Martsa. Ny anjaranao: {c} / {t} = 1%, izany hoe 10,00 USDC.
+2201|Mifarana amin'ny 31 Martsa ny Martsa; aorian'ny fiandrasana {d} andro dia azo aloa manomboka amin'ny 30 Aprily ilay volana. Rehefa nojeren'i Econarca, miditra ao amin'ny volanao ny 10,00 USDC. Raha naverina ny volan'ny mpividin'i Ana, tsy ho nisaina ny varony ary ho nahazo kely kokoa ianao.
+2202|Mijery ny fandoavana tsirairay alohan'ny hanaovana azy i Econarca ary afaka mitana fandoavana, ohatra rehefa mahita varotra sandoka eo amin'ny kaonty mifandray. Tsy misy aloa noho ny fisoratana anarana fotsiny.
+2203|Isam-bolana
+2204|Volana
+2205|Ny varotrao: komisiôna
+2206|Olom-pirenena nasaina: komisiôna
+2207|Tsy fivadihana
+2208|Isa
+2209|Fandoavana
+2210|tsy misy amin'ity volana ity
+2211|jerena
+2212|manomboka
+2213|Mbola tsy manana isa ianao. Manomboka amin'ny varotra voalohany navotsotra anao na ny varotra voalohan'ny olom-pirenena nasainao izy ireo.
+2214|Varotra isaina ho anao
+2215|Varotra
+2216|Komisiôna
+2217|Toetra
+2218|Isaina amin'ny
+2219|ianao
+2220|fitsapana
+2221|ao anaty fifanolanana
+2222|aloa manomboka
+2223|tsy isaina
+2224|rehefa avotsotra ny vola
+2225|Mbola tsy misy.
+2226|Niditra
+2227|Isaina ho anao hatramin'ny
+2228|Varotra vita
+2229|Komisiôna avy amin'izy ireo
+2230|mipetraka any amin'ny firenena hafa: tsy isaina
+2231|Fandoavana voaray
+2232|Naloa ny
+2233|Saran'ny tambajotra sy komisiônan'i Econarca
+2234|Misy fandaniana roa samy hafa, ary tsy afangaro mihitsy.
+2235|Ny komisiônan'i Econarca
+2236|Isan-jaton'ny varotra tsirairay tazonin'i Econarca rehefa avotsotra ho an'ny mpivarotra ny vola. Ampahafantarina ampahibemaso ao amin'ny pejy Mangarahara ny tahan'ny sarany. Ampahany amin'ny tombom-barotra avy amin'ny komisiôna no zaraina amin'ireo olom-pirenena mandray anjara.
+2237|Ny saran'ny tambajotra
+2238|Misy ao amin'ny blockchain ny USDC. Ny famindrana tsirairay ao amin'ny blockchain dia mitaky sarany kely aloa amin'ny tambajotra (fa tsy amin'i Econarca). Ao amin'ny tambajotra ampiasain'i Econarca dia matetika ampahany kely amin'ny cent iray izany; asehon'i Econarca ny sarany alohan'ny hanamafisanao.
+2239|Inona no mitranga
+2240|Ao amin'ny blockchain?
+2241|Saran'ny tambajotra
+2242|Manampy USDC avy amin'ny kitaponao na tsenam-pifanakalozana mankany amin'ny adiresinao ao Econarca ianao
+2243|Ny kitaponao na ny tsenanao no mandoa ny famindrana mankany amin'ny adiresinao. Ny famindrana azy mankany amin'ny kitapom-pitehirizan'i Econarca dia mitaky sarany kely faharoa, esorina amin'ny vola voaray.
+2244|Mividy zavatra ianao: miditra amin'ny fitehirizana ny vola
+2245|tsia
+2246|tsy misy: efa ao amin'ny kitapom-pitehirizan'i Econarca ny USDC; ny firaketana ihany no miova
+2247|Avotsotra ho an'ny mpivarotra ny vola
+2248|tsy misy
+2249|Averina amin'ny mpividy ny volany
+2250|Mahazo ny anjaranao avy amin'ny tahirin'ny mpandray anjara ianao
+2251|tsy misy: miditra ao amin'ny volanao ao Econarca
+2252|Mandefa USDC mivoaka ianao: mankany amin'ny kitaponao, olona hafa na tsenam-pifanakalozana
+2253|ianao no mandoa, aseho alohan'ny hanamafisana ary ampiana amin'ny vola
+2254|Tazonin'i Econarca ao amin'ny kitapom-pitehirizany ny USDC an'ny olom-pirenena tsirairay, ka ny fividianana, ny fivarotana, ny famerenana vola ary ny fandoavana ao anatin'i Econarca dia tsy mamindra vola ao amin'ny blockchain ary tsy misy saran'ny tambajotra. Ampiasaina ihany ny blockchain rehefa miditra na mivoaka ny USDC. Voatanisa ao amin'ny mpikaroka ho an'ny daholobe ny famindrana tsirairay toy izany.
+2255|Mandray USDC
+2256|Ny adiresy USDC manokana anao. Andefaso USDC izy avy amin'ny kitapo na tsena rehetra, ao amin'ny tambajotra {net} ihany.
+2257|Saran'ny tambajotra: ny tambajotra no mampandoa ny mpandefa noho ny famindrana mankany amin'ity adiresy ity. Avy eo afindran'i Econarca mankany amin'ny kitapom-pitehirizany ny USDC, izay mitaky eo amin'ny {f} USDC eo ho eo amin'izao; esorina amin'ny vola voaray izany. Tsy mitazona na inona na inona amin'izany i Econarca.
+2258|Makà adiresy USDC manokana anao mba handraisana vola avy amin'ny kitapo na tsena rehetra.
+2259|Mamorona ny adiresy USDC-ko
+2260|Mandefa USDC
+2261|Mankany amin'ny adiresy: ny kitaponao, ny kitapon'olona hafa na tsenam-pifanakalozana
+2262|Saran'ny tambajotra izao: {f} USDC, ampiana amin'ny vola ary aloa amin'ny tambajotra, fa tsy amin'i Econarca.
+2263|Totaliny esorina amin'ny volanao
+2264|saran'ny tambajotra
+2265|Tsy misy aloa noho ny fisoratana anarana fotsiny.
+2266|Ny anjaranao: ahoana no anisana azy, misy ohatra
+2267|Saran'ny tambajotra
+2268|Vonona ny adiresy USDC manokana anao.
+2269|Mbola tsy vonona ny adiresy manokana. Andramo indray any aoriana.
+2270|Adiresy ao anatin'i Econarca io. Mba handoavana olom-pirenena, ampiasao i Econarca mihitsy: tsy misy saran'ny tambajotra.
+2271|Tsy maintsy 0x arahin'ny litera sy isa 40 ny adiresy.
+2272|Nafindra tany amin'ny kitapom-pitehirizana
+2273|Naloa ny saran'ny tambajotra ho an'ny famindrana
+2274|Tsy maintsy ampy ho an'ny vola sy ny saran'ny tambajotra ny volanao.
+2275|Tsy raisina ny mailaka fivarotana.
+2276|Ireo tolotra tsy nangatahina momba ny serivisy tranonkala, SEO, varotra ary ny toy izany dia ampidirina ho azy ao amin'ny lisitra mainty ary tatitraina ho spam amin'ny mpamatsy mailaka an'ny mpandefa.
+2277|Econarca no manorina sy mitantana ireo serivisy ireo. Raha te hanaporofo ny fahaizanao amin'ny SEO na varotra ianao, dia aoka ho olom-pirenena ary mitondrà olona tena izy mivarotra eto: mahazo komisiona amin'ny fifanakalozany ianao, ary izany no hany fomba andoavana ny serivisy ao amin'ny Econarca.
+2278|Econarca dia fanavaozana azonao ampiana hamboarina ho an'ny fiainana tsara kokoa, na afaka mandeha fotsiny ianao.
+2279|Ny olom-pirenena manana kaonty Econarca ihany no afaka mandefa hafatra sy tatitra. Midira aloha na aoka ho olom-pirenena.
+2280|Fanamarinana spam: soraty ny valin'ny fanampiana
+2281|Toa mandeha ho azy ilay hafatra ka tsy nalefa.
+2282|Lany daty ny fanamarinana. Vahao ilay fanampiana vaovao ary alefaso indray.
+2283|Haingana loatra ny nandefasana ny taratasy. Andraso kely ary alefaso indray.
+2284|Tsy marina ny valiny. Andramo ilay fanampiana vaovao.
+2285|Olona tena izy ihany.
+2286|Ny kaonty tsirairay dia an'ny olona na orinasa tena izy manana mombamomba marina. Ny kaonty noforonina hanaparitahana spam ao amin'ny rafitray dia fafana, raràna mandritra ny androm-piainana ary tatitraina amin'ny manampahefana.
+2287|Mandra-panamarinao ny mombamomba anao amin'ny kara-panondro na antontan-taratasin'ny orinasa, dia afaka mamoaka eo amin'ny pejy iombonana toy ny vaovao indray mandeha isaky ny roa andro ihany ianao.
+2288|Misoratra anarana amin'ny tena mombamomba ahy aho ary manaiky ireo fitsipika ireo.
+2289|Hamafiso fa misoratra anarana amin'ny tena mombamomba anao ianao ary manaiky ny fitsipika manohitra ny spam.
+2290|Ny mailaka spam momba ny serivisy tranonkala, SEO na varotra dia ampidirina ao amin'ny lisitra mainty ary tatitraina ho azy. Te hanaporofo ny fahaizanao ve ianao? Aoka ho olom-pirenena, mitondrà olona tena izy mivarotra, ary mahazoa komisiona.
+2291|Filazana
+2292|ID an'ny rojo
+2293|Econarca dia mandefa amin'ny tambajotra {net} ihany. Hamarino fa mandray USDC amin'ny {net} ny kitapom-bola na ny tsenam-bola alefanao; raha tsy izany dia mety ho very ny vola.
+2294|Mandray USDC amin'ny {net} ny adiresy mpandray.
+2295|Hamafiso fa mandray USDC amin'ity tambajotra ity ny adiresy mpandray.
+2296|Ny haba anatin'ny lalao sy ny ladoany tena izy dia zavatra roa samy hafa.
+2297|Ny haba fanafarana sy fanondranana ao amin'ny Econarca dia ampahany amin'ny lalao: ny governoran'ny firenena tsirairay, nofidian'ny olom-pirenena, no mamaritra ny tahany, ary miditra ao amin'ny tahirim-bolam-panjakan'io firenena io ny vola, izay zaraina amin'ny olom-pirenena ho tombontsoan'ny rehetra.
+2298|Ny haban'ny ladoany tena izy, ny TVA ary ny fitsipika ho an'ny entana ara-batana alefa eo amin'ny firenena tena izy dia misaraka. Ny firenena tena izy no mamaritra azy ireo ivelan'ny Econarca, ary tsy maintsy manaraka azy ireo ny mpividy sy ny mpivarotra. Tsy manangona azy ireo ny Econarca, ary tsy manolo azy ireo ny haba anatin'ny lalao.
+2299|Ny haba fanafarana dia ny haba anatin'ny lalao an'ny firenen'ny mpividy. Ny haban'ny ladoany sy ny hetra tena izy amin'ny fandefasana entana ara-batana dia misaraka ary manaraka ny fitsipiky ny firenena tena izy.
+2300|Bebe kokoa
+2301|Ity no haba anatin'ny lalao; miditra ao amin'ny tahirim-bolam-panjakan'ny firenenao izy. Ny firenena tena izy no mamaritra ny ladoany tena izy amin'ny entana ara-batana, fa tsy eto.
+2302|anatin'ny lalao, ho any amin'ny tahirim-bola; misaraka ny ladoany tena izy
+2303|Taham-pifanakalozana
+2304|Ny vidin'ny USDC 1 amin'ny vola tena izy. Dolara nomerika ny USDC: azo takalozina amin'ny dolara amerikana 1 ny USDC 1. Miova isan'andro ny taha; mety hanome taha somary hafa ny banky na ny tsenam-bolanao.
+2305|Vola
+2306|ny firenenao
+2307|Ny vidin'ny USDC 1 amin'ny euro, dolara, yen ary ny vola hafa rehetra, havaozina isan'andro.
+2308|Hamarino ny mombamomba anao
+2309|Econarca dia ho an'ny olona tena izy sy orinasa tena izy. Mamoaka malalaka ny olom-pirenena voamarina; mandra-pahatongan'izany dia afaka mamoaka eo amin'ny pejy iombonana toy ny vaovao sy ny kianja indray mandeha isaky ny roa andro ianao.
+2310|Voamarina ny mombamomba anao.
+2311|Miandry fandinihana ny antontan-taratasinao.
+2312|Hahazo mailaka ianao rehefa voadinika izy ireo.
+2313|Tsy nekena ny antontan-taratasinao farany.
+2314|Manamarina aho
+2315|ny tenako, amin'ny kara-panondro
+2316|ny orinasako, amin'ny antontan-taratasy fisoratana anarana
+2317|Anarana ara-dalàna feno, na anarana voasoratra an'ny orinasa
+2318|Antontan-taratasy
+2319|Kara-panondro
+2320|Fahazoan-dalana mitondra fiara
+2321|Taratasy fanamarinana fisoratana anaran'ny orinasa
+2322|Laharana fisoratana anaran'ny orinasa (orinasa ihany)
+2323|Sarin'ny antontan-taratasy: aloha, aoriana ary sary anao mitazona azy (hatramin'ny 3)
+2324|Ny ekipa mpandinika an'ny Econarca ihany no mahita ireo sary ireo. Fafana izy ireo 30 andro aorian'ny fanapahan-kevitra; ny vokatra ihany no tehirizina.
+2325|Alefaso handinihana
+2326|Mombamomba voamarina
+2327|Misaotra. Miandry fandinihana ny antontan-taratasinao; hahazo hafatra ianao rehefa voadinika izy ireo.
+2328|Mandra-panamarinana ny mombamomba anao, dia afaka mamoaka eto indray mandeha isaky ny roa andro ianao. Hamarino ny mombamomba anao mba hamoahana bebe kokoa.
+2329|Efa voamarina ny mombamomba anao.
+2330|Efa miandry fandinihana ny antontan-taratasinao.
+2331|Soraty ny anaranao ara-dalàna feno, na ny anarana voasoratra an'ny orinasa.
+2332|Soraty ny laharana fisoratana anaran'ny orinasa.
+2333|Ampidiro ny sarin'ny antontan-taratasy.
+2334|Ny fanesorana vola amin'ny kaontinao dia naato mandritra ny fanamarinan'ny Econarca azy. Manorata amin'ny fanohanana raha mila fanampiana ianao.
+2335|Azo esorina: {a} USDC. Tazonina avy amin'ny varotra vao haingana: {h} USDC, afaka amin'ny {d}.
+2336|Ny volan'ny varotra dia azo esorina {n} andro aorian'ny namoahana ny volan'ny mpividy ho anao. Miandry 14 andro ny mpivarotra vaovao; aorian'ny 90 andro sy varotra 10 vita tsy resy tamin'ny fifanolanana, 7 andro ny fiandrasana. Miaro ny mpividy sy ny mpivarotra marina amin'ny hosoka izany.
+2337|Ny ampahany amin'ny volanao dia avy amin'ny varotra vao haingana ary mbola tazonina. Azonao esorina rehefa tapitra ny fitazonana; ao amin'ny kitaponao ny daty.
+2338|Voaloa, miandry ny mpivarotra
+2339|Omanina ny baiko
+2340|Nalefa
+2341|Tonga
+2342|Voaray
+2343|Toe-javatra eo amin'ny mpitatitra
+2344|Manomana ny baiko aho
+2345|Ho an'ny fonosana, ampidiro ny laharana fanarahana avy amin'ny mpitatitra na ny paositra. Manaraka ny fonosana ny Econarca ary manamarika ny baiko ho tonga rehefa manao izany ny mpitatitra.
+2346|Natolotra mivantana, tsy nisy mpitatitra
+2347|Mariho ho nalefa
+2348|Tsy azo ovaina izao ity baiko ity.
+2349|Ampidiro ny laharana fanarahana avy amin'ny mpitatitra na ny paositra, na safidio ny fanolorana mivantana.
+2350|Hitan'ny mpividy fa manomana ny baiko ianao.
+2351|Voamarika ho nalefa. Afaka manaraka ny fonosana ny mpividy.
+2352|Faktiora
+2353|Faktiora
+2354|Rehefa mivarotra ao amin'ny Econarca ny orinasa iray, dia mivoaka ho azy ny faktiora rehefa vita ny varotra, misy ny mombamomba ny andaniny roa sy ny vola amin'ny USDC sy amin'ny volan'ny firenen'ny andaniny tsirairay tamin'izay fotoana izay. Hitan'ny mpivarotra sy ny mpividy eto izy ary azon'izy ireo atonta na tehirizina ho PDF.
+2355|Ny mombamomba ny faktiora anao
+2356|Laharana hetra na TVA (tsy voatery)
+2357|Raha avelanao ho foana, dia mampiasa ny mombamomba anao voamarina, ny mombamomba ny orinasa amin'ny pejin'ny fivarotanao ary ny tanàna sy firenenao ny Econarca.
+2358|Daty
+2359|Andrana
+2360|Mbola tsy misy faktiora. Miseho izy ireo rehefa vita ny varotry ny orinasa iray.
+2361|Mba hamoahana faktiora ho an'ny varotrao, sokafy ny pejin'ny fivarotana.
+2362|Pejin'ny fivarotana
+2363|Atonta na tehirizo ho PDF
+2364|USDC andrana: tsy nisy vola tena izy naloa. Tsy antontan-taratasy hetra ity.
+2365|Laharana hetra na TVA
+2366|Mombamomba voamarina ao amin'ny Econarca
+2367|Isa
+2368|Sanda amin'ny vola eo an-toerana tamin'ny fotoana nivarotana
+2369|Dolara nomerika ny USDC (1 USDC = dolara amerikana 1). Voasoratra tamin'ny {at} ny taha, loharano: {src}. Mety hangataka ny tahany ofisialy ny manampahefana hetra (ohatra ny tahan'ny banky foibe tamin'io andro io).
+2370|Navoakan'ny Econarca ho azy avy amin'ny mombamomba nomen'ny mpivarotra sy ny mpividy tao amin'ny mombamomban'izy ireo. Andraikitry ny mpivarotra ny manaraka ny fitsipiky ny faktiora sy hetra ao amin'ny fireneny, toy ny rafitra faktiora elektronika nasionaly.
+2371|Haba fanafarana anatin'ny lalao (tahirim-bolam-panjakan'ny firenena ao amin'ny Econarca, tsy hetra tena izy)
+2372|Voatahiry. Mampiasa ireo mombamomba ireo ny faktiora vaovao.
+2373|Tsy afaka mihoatra ny nangatahin'ny tolo-kevitra ny vola iray.
+2374|Mihoatra ny teti-bolan'ny fihodinana ny fitambaran'ny vola.
+2375|Voaova ny lahatsoratra.
+2376|Voaova ny hevitra.
+2377|Voaova ny filazana.
+2378|Ny mpanoratra ihany no afaka manova ity filazana ity.

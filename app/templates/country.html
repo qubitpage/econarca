@@ -1,0 +1,53 @@
+{% extends layout %}{% from "_pic.html" import pic %}{% block title %}{{ n.name }} - Econarca{% endblock %}{% block body %}
+{% if desk %}<h1 class="greet">{{ t("Hello") }}, {{ user.display_name.split()[0] }}</h1>{% endif %}
+{% macro nation_head() %}<header class="chead{% if desk %} small{% endif %}">
+  {% if flag(n.code) %}<img class="flagimg" src="{{ flag(n.code) }}" alt="" width="76" height="57">{% endif %}
+  {% set hx = "h2" if desk else "h1" %}<div>{% if k.native and lang == n.lang and lang != "en" %}<{{ hx }} class="cname">{{ cname(n.code, lang, k.native) }}</{{ hx }}>{% else %}<{{ hx }} class="cname">{{ cname(n.code, lang, n.name) }}</{{ hx }}>{% if k.native and k.native != n.name %}<p class="soft" style="margin:4px 0 0">{{ k.native }}</p>{% endif %}{% endif %}</div>
+  <a class="btn ghost switch" href="/world">{{ t("Change country") }}</a>
+</header>{% endmacro %}
+{% if not desk %}{{ nation_head() }}{% endif %}
+{% if desk %}<section class="desk" aria-labelledby="h-desk">
+  <div class="desk-todo"><h2 id="h-desk">{{ t("Needs you") }}</h2>
+  {% for label, value, url in desk.todo %}<a class="todo" href="{{ url }}"><span>{{ t(label) }}</span>{% if value %}<b>{% if value is string %}{{ t("until") }} {% endif %}{{ value }}</b>{% endif %}</a>
+  {% else %}<p class="soft">{{ t("Nothing is waiting for you. Offer something, or see what your neighbours sell.") }}</p>{% endfor %}</div>
+  <div class="desk-side">
+    <a class="desk-card" href="/wallet"><small>{{ t("Your money") }}</small><b class="money">{{ desk.balance|usdc }} <i>USDC</i></b></a>
+    <a class="desk-card" href="/my/listings"><small>{{ t("Your offers") }}</small><b>{{ desk.offers }}</b>{% if desk.shop %}<span>{{ desk.shop.name }}</span>{% endif %}</a>
+    <a class="desk-card" href="/orders"><small>{{ t("Open orders") }}</small><b>{{ desk.orders.open }}</b></a>
+  </div>
+  <p class="desk-act"><a class="btn" href="/listings/new">{{ t("Offer something") }}</a> <a class="btn ghost" href="/feed">{{ t("Buy") }}</a>{% if not desk.shop %} <a class="btn ghost" href="/shop">{{ t("Set up your business page") }}</a>{% endif %}</p>
+</section>
+{{ nation_head() }}{% endif %}
+{% include "_about.html" %}
+<dl class="census">
+  <div><dt>{{ t("Citizens") }}</dt><dd>{{ stats.citizens }}</dd></div>
+  <div><dt>{{ t("Listings") }}</dt><dd>{{ stats.listings }}</dd></div>
+  <div><dt>{{ t("Treasury") }}, USDC</dt><dd>{{ stats.treasury|usdc }}</dd></div>
+</dl>
+{% if not user %}<p style="margin:22px 0 0"><a class="btn" style="margin:0" href="/register">{{ t("Become a citizen") }}</a></p>
+{% elif user.nation_code == n.code and not desk %}<p style="margin:22px 0 0"><a class="btn" style="margin:0" href="/listings/new">{{ t("New listing") }}</a></p>{% endif %}
+<h2 id="markets">{{ t("Markets") }}</h2>
+{% for key, name in MARKETS.items() %}{% set p = img(MARKET_IMG[key]) %}
+<a class="sector m-{{ key }}{% if p %} pic{% endif %}" href="/market/{{ key }}?c={{ n.code }}">
+  {% if p %}<img class="sector-img" src="{{ p }}-800.webp" alt="" width="800" height="452" decoding="async">
+  {% else %}<span class="sector-seal" data-seal="market-{{ key }}" data-layers="4" data-w="3.4"></span>{% endif %}
+  <span><b>{{ t(name) }}</b><small>{{ t(MARKET_INFO[key]) }}</small></span>
+  {% if counts.get(key) %}<span class="count" aria-label="{{ t('Listings') }}">{{ counts.get(key) }}</span>{% endif %}
+</a>{% endfor %}
+<h2>{{ t("Institutions") }}</h2>
+<div class="inst">
+  <figure class="plate vig">{{ pic("chamber", "", "(min-width:760px) 560px, 100vw") }}
+    <figcaption><b><a href="/c/{{ n.code }}/assembly">{{ t("Assembly") }}</a></b><br>{% if governor %}{{ t("Governor") }}: <a href="/profile/{{ governor.id }}">{{ governor.display_name }}</a>{% if governor.is_demo %} <span class="demo">{{ t("Demo") }}</span>{% endif %}. {% endif %}{{ t("Citizens elect the governor every month. The governor sets the taxes inside fixed limits.") }}
+    <dl class="facts"><div><dt>{{ t("Tax on services") }}</dt><dd>{{ "%.1f"|format(n.tax_services_bp / 100) }}%</dd></div>
+    <div><dt>{{ t("Tax on goods") }}</dt><dd>{{ "%.1f"|format(n.tax_goods_bp / 100) }}%</dd></div></dl></figcaption></figure>
+  <figure class="plate vig">{{ pic("treasury", "", "(min-width:760px) 560px, 100vw") }}
+    <figcaption><b><a href="/c/{{ n.code }}/treasury">{{ t("Treasury") }}</a></b><br>{{ t("Holds the tax from every completed order. Citizens decide how it is spent.") }}
+    <dl class="facts"><div><dt>{{ t("Balance") }}</dt><dd class="money">{{ stats.treasury|usdc }}</dd></div>
+    <div><dt>{{ t("Output") }}</dt><dd class="money">{{ stats.output|usdc }}</dd></div></dl></figcaption></figure>
+</div>
+<p style="margin-top:16px"><a class="btn ghost" href="/c/{{ n.code }}/paper">{{ t("Read the newspaper") }}</a> <a class="btn ghost" href="/businesses?c={{ n.code }}">{{ t("Businesses") }}</a> <a class="btn ghost" href="/groups?c={{ n.code }}">{{ t("Groups") }}</a></p>
+{% if cities %}<h2>{{ t("Cities") }}</h2><p>{% for c in cities %}<a class="tag" href="/c/{{ n.code }}/city/{{ c|urlencode }}">{{ c }}</a>{% endfor %}</p>{% endif %}
+<h2>{{ t("Latest listings") }}</h2>
+{% with rows=latest %}{% include "_cards.html" %}{% endwith %}
+{% include "_faq.html" %}
+{% endblock %}

@@ -1,0 +1,2378 @@
+0|Trhy
+1|Peňaženka
+2|Objednávky
+3|Krajiny
+4|Transparentnosť
+5|Prihlásiť sa
+6|Registrovať sa
+7|Odhlásiť sa
+8|Môj profil
+9|Predať
+10|Pilot: iba testovacie USDC, nie skutočné peniaze.
+11|Služby na diaľku
+12|Práca na mieste
+13|Obchody
+14|Osobné veci
+15|Miestne
+16|Najnovšie inzeráty
+17|Zatiaľ tu nič nie je.
+18|E-mail
+19|Heslo
+20|Zobrazované meno
+21|Krajina
+22|Vytvoriť účet
+23|Zostatok
+24|Získať 1 000 testovacích USDC
+25|História
+26|Nový inzerát
+27|Trh
+28|Názov
+29|Popis
+30|Cena (USDC)
+31|Zverejniť
+32|Kúpiť teraz
+33|Predávajúci
+34|Cena
+35|Poplatok platformy
+36|Daň krajiny
+37|Predávajúci dostane
+38|Kupujúci
+39|Stav
+40|Označiť ako doručené
+41|Potvrdiť prevzatie
+42|Vrátiť peniaze kupujúcemu
+43|Prepravca
+44|Sledovacie číslo
+45|Občania
+46|Pokladnica
+47|Výkon
+48|Daň zo služieb
+49|Daň z tovaru
+50|Uložiť
+51|O mne
+52|Zručnosti a remeslá
+53|Kvalifikácie
+54|Pridať kvalifikáciu
+55|Vydavateľ
+56|Rok
+57|Odkaz na doklad (https)
+58|uvedené
+59|overené
+60|Dokončené objednávky
+61|Inzeráty
+62|Uzavrieť inzerát
+63|zaplatené
+64|doručené
+65|dokončené
+66|vrátené
+67|sporné
+68|Krajina, ktorú budujete prácou.
+69|Ponúknite službu, predávajte, čo vyrábate, najmite stavbára. Práca je skutočná, platí sa v USDC a krajinu riadia občania.
+71|Pridať sa
+72|Ja
+73|Krajina
+74|Občanom od
+75|Dizajn, kód, preklady, výučba: práca dodávaná online.
+76|Stavbári, inštalatéri, elektrikári, upratovači: práca na vašej adrese.
+77|Nový tovar z vlastných obchodov občanov.
+78|Použité veci, od občana občanovi.
+79|Jedlo, produkty a služby vo vašom okolí.
+80|Zatiaľ tu nie sú žiadne inzeráty. Ten váš môže byť prvý.
+81|Zatiaľ žiadne pohyby. Na začiatok si vyzdvihnite testovacie USDC.
+82|Zatiaľ žiadne objednávky. Niečo kúpte alebo predajte a objaví sa tu.
+83|Zatiaľ nie sú pridané žiadne kvalifikácie.
+84|Moja verejná stránka
+85|Na nákup sa prihláste
+86|doklad
+87|Výdajňa
+88|Objednávka zaplatená
+89|Objednávka uvoľnená
+90|Objednávka vrátená
+91|Kontrola účtovnej knihy
+92|Vydané testovacie USDC
+93|Na všetkých účtoch
+94|V peňaženkách občanov
+95|V úschove
+96|V pokladniciach krajín
+97|Vybrané poplatky platformy
+98|Každá vydaná jednotka je zaúčtovaná.
+99|Nesúlad v účtovnej knihe. Prevádzkovateľ bol upozornený.
+100|Svet
+101|Vyberte, kam vstúpite
+102|otvorených krajín
+103|otvorí sa neskôr
+104|Vstúpiť
+105|Hlavné mesto
+106|Jazyk
+107|Mestá
+108|Krajiny
+109|Zmeniť krajinu
+110|Celý kontinent
+111|Ťuknite na krajinu na mape alebo v zozname.
+112|Mesto alebo obec
+113|Čomu sa venujete?
+114|Povolanie
+115|Inštitúcie
+116|Zhromaždenie
+117|Európa
+118|Severná Amerika
+119|Južná Amerika
+120|Afrika
+121|Ázia
+122|Oceánia
+123|Zobraziť všetky krajiny
+124|Zobraziť iba moju krajinu
+125|Tu si občania zvolia guvernéra a hlasujú o daniach krajiny.
+126|Uchováva daň z každej dokončenej objednávky. Občania rozhodujú, ako sa minie.
+127|Každá otvorená krajina má vlastných občanov, pokladnicu a dane. S rastom pilotu sa otvoria ďalšie krajiny.
+128|Občan
+129|Poľnohospodár alebo pestovateľ
+130|Stavbár
+131|Elektrikár, inštalatér alebo montér
+132|Remeselník alebo výrobca
+133|Dizajnér, programátor alebo online profesionál
+134|Obchodník
+135|Pekár, kuchár alebo majiteľ reštaurácie
+136|Kuriér alebo vodič
+137|Dovozca alebo vývozca
+138|Predajca použitého tovaru
+139|Môj účet
+140|Údaje v pase
+141|Zabezpečenie
+142|Súčasné heslo
+143|Nové heslo
+144|Zmeniť heslo
+145|Aspoň 8 znakov.
+146|Odstrániť
+147|Zobraziť
+148|Skryť
+149|Už ste občan?
+150|Ste tu nový?
+151|Po vstupe sa krajina nedá zmeniť.
+152|Prihlásený ako
+153|Číslo občana
+154|Pridať kvalifikáciu
+155|Stávate sa občanom krajiny, ktorú si vyberiete. Pilot používa iba testovacie USDC.
+156|Nesprávny e-mail alebo heslo.
+157|Profil uložený.
+158|Heslo zmenené.
+159|Súčasné heslo nie je správne.
+160|Heslo musí mať aspoň 8 znakov
+161|Príliš veľa pokusov. Počkajte 15 minút a skúste to znova.
+162|Vitajte, občan. Na začiatok si vyzdvihnite testovacie USDC.
+163|Táto krajina ešte nie je otvorená.
+164|Vyberte otvorenú krajinu
+165|V peňaženke nemáte dosť USDC.
+166|Kvalifikácia pridaná ako uvedená.
+167|Kvalifikácia odstránená.
+168|Tento e-mail je už zaregistrovaný
+169|Do peňaženky bolo pridaných 1 000 testovacích USDC.
+170|Zaplatené do úschovy. Predávajúci bol vyzvaný na dodanie.
+171|Označené ako doručené.
+172|Potvrdené. Úschova uvoľnená predávajúcemu.
+173|Peniaze vrátené kupujúcemu.
+174|O sporoch rozhoduje porota troch občanov vybraných žrebom.
+175|Otvorené prípady
+176|Prípady prerokované porotami
+177|Odovzdané hlasy porotcov
+178|Prípady čakajúce na váš hlas
+179|Prípad
+180|Objednané
+181|Kupujúci uvádza
+182|Predávajúci odpovedá
+183|Zatiaľ bez odpovede.
+184|Vaše rozhodnutie
+185|Vrátiť peniaze kupujúcemu
+186|Zaplatiť predávajúcemu
+187|Vaše odôvodnenie
+188|Mená kupujúceho a predávajúceho sú pred porotou skryté. O prípade rozhodujú dva hlasy.
+189|Odovzdať hlas
+190|Žiadny prípad na vás nečaká.
+191|Slúžili ste v
+192|Vaše vlastné prípady
+193|Rozhoduje porota troch občanov.
+194|hlasovali.
+195|Pre porotu zatiaľ nie je dosť občanov: rozhodne prevádzkovateľ.
+196|Ako súd funguje
+197|Kupujúci otvorí spor. Peniaze zostávajú v úschove.
+198|Z dvoch krajín sa žrebom vyberú traja občania. Strany ani ukážkoví občania nemôžu byť porotcami.
+199|Predávajúci môže odpovedať. Každý porotca si prečíta obe strany a hlasuje s písomným odôvodnením.
+200|Rozhodujú dva hlasy: peniaze sa vrátia kupujúcemu, alebo idú predávajúcemu.
+201|Predávajúci môže stále vrátiť peniaze, alebo kupujúci môže potvrdiť.
+202|Odpovedať na spor
+203|prípadov čaká na váš hlas.
+204|Spory rozhodované porotami občanov.
+205|Váš hlas je zaznamenaný. Ďakujeme za službu.
+206|Vaša odpoveď je v spise.
+207|Štatistický úrad
+208|Štatistika
+209|Pečiatky
+210|najvyššie
+211|Verejné údaje celej ekonomiky, vypočítané z účtovnej knihy. Obchody ukážkových občanov sú zahrnuté a používajú testovacie USDC.
+212|Obchod za 30 dní
+213|Rýchlosť obehu peňazí
+214|Rozloženie bohatstva (Gini)
+215|Obchod za deň
+216|Dokončené objednávky za deň
+217|Noví občania za deň
+218|občanov
+219|ukážkových občanov
+220|Priemerná cena podľa trhu
+221|Kde sú peniaze
+222|Rýchlosť obehu peňazí: obchod za 30 dní delený USDC v obehu. Gini: 0 znamená, že všetci majú rovnako, 1, že jeden občan má všetko.
+223|Verejné údaje celej ekonomiky.
+224|Prvý predaj
+225|Prvý nákup
+226|Volič
+227|Desať objednávok
+228|Kvalifikovaný
+229|Podnikateľ
+230|Zastával úrad
+231|Porotca
+232|Majiteľ firmy
+233|Moje inzeráty
+234|Upraviť firemnú stránku
+235|objednávok
+236|uzavreté
+237|Uzavrieť
+238|Znova otvoriť
+239|Vymazať
+240|Natrvalo vymazať tento inzerát?
+241|Zatiaľ nemáte žiadne inzeráty.
+242|Upraviť inzerát
+243|Fotky
+244|Titulná
+245|Pridať fotky
+246|možno pridať
+247|Ak chcete fotku nahradiť, pri starej zaškrtnite Odstrániť a pridajte novú.
+248|Zrušiť túto objednávku a vrátiť peniaze?
+249|Zrušiť objednávku
+250|Spor
+251|Peniaze zostávajú v úschove. Predávajúci môže vrátiť peniaze alebo kupujúci potvrdiť; o zvyšku rozhodne občiansky súd.
+252|Niečo nie je v poriadku
+253|Čo sa stalo?
+254|Otvoriť spor
+255|Odstrániť obrázok
+256|Vymazať firemnú stránku? Vaše inzeráty zostanú.
+257|Vymazať firemnú stránku
+258|Odstrániť fotku
+259|zrušené
+260|Objednávka zrušená. Vaše USDC sú späť v peňaženke.
+261|Spor otvorený. Peniaze zostávajú v úschove, kým nebude vyriešený.
+262|Hodnotenie odstránené.
+263|Inzerát aktualizovaný.
+264|Inzerát znova otvorený.
+265|Inzerát uzavretý. Kedykoľvek ho môžete znova otvoriť.
+266|Inzerát vymazaný.
+267|Fotka odstránená.
+268|Obrázok odstránený.
+269|Firemná stránka vymazaná. Vaše inzeráty zostávajú na profile.
+270|Objednávka zrušená
+271|Prehľad
+272|Rebríčky
+273|Správy
+274|Správa
+275|Všetky krajiny
+276|Okolie
+277|Celá krajina
+278|Všetko
+279|Zoradenie
+280|Najnovšie
+281|Najobľúbenejšie
+282|Najnižšia cena
+283|Palec hore
+284|Palec dole
+285|Hodnotenia
+286|Zatiaľ bez hodnotení. Napísať ho môžu iba kupujúci s dokončenou objednávkou.
+287|Najprv sa opýtajte predávajúceho
+288|Fotky (až 6)
+289|Veľkosť fotiek sa upraví automaticky. Prvá je titulná.
+290|Založte si firemnú stránku
+291|Prepravca (rozpoznaný automaticky)
+292|Vaše hodnotenie
+293|Napísať hodnotenie
+294|Hviezdičky
+295|Aké to bolo?
+296|Skontrolujte, čo sme prečítali z vášho životopisu
+297|Nič sa neuloží, kým nepotvrdíte. Opravte všetko, čo je nesprávne. Samotný súbor životopisu sa neuchováva.
+298|Titulok
+299|Uložiť do profilu
+300|Zrušiť
+301|Pridať
+302|Vaša firemná stránka
+303|Názov firmy
+304|Čo ponúkate?
+305|Obchod, dielňa, ambulancia, farmársky stánok: jedna stránka, ktorá zhromaždí všetko, čo ponúkate. Stačí názov; zvyšok doplňte, kedy chcete.
+306|O firme (nepovinné)
+307|Obrázok alebo logo (nepovinné)
+308|Zobraziť verejnú stránku
+309|Produkty
+310|Služby
+311|Produkty a služby
+312|Jedlo a miestne produkty
+313|Upraviť
+314|V ponuke
+315|Firma
+316|čaká na odpoveď
+317|vás chce kontaktovať
+318|Zatiaľ žiadne konverzácie. Použite Opýtať sa predávajúceho pri inzeráte alebo Správu na profile.
+319|O používateľovi
+320|Všetky správy
+321|Toto je ukážkový občan a nemôže odpovedať na správy.
+322|Táto konverzácia je uzavretá.
+323|Vaša žiadosť čaká. Písať môžete znova, keď bude prijatá.
+324|Predstavte sa. Prvá správa je žiadosť o kontakt.
+325|Napísať správu
+326|Odoslať
+327|Rebríčky a štatistika
+328|USDC v obehu
+329|Reputácia
+330|Získava sa dokončenými objednávkami, dobrými hodnoteniami, overenými kvalifikáciami, hlasovaním a zastávaním úradu. Vrátenie peňazí ju znižuje.
+331|Zatiaľ nikto nemá body.
+332|Verejný prínos
+333|Daň odvedená do štátnej pokladnice z dokončených predajov.
+334|Zatiaľ nebola odvedená žiadna daň.
+335|Liga krajín
+336|Obchod podľa trhu
+337|Nováčik
+338|Obyvateľ
+339|Dôveryhodný občan
+340|Majster
+341|Pilier národa
+342|Vaša fotka
+343|Nahrať fotku
+344|Vyplniť profil z môjho životopisu
+345|Súbor životopisu (PDF, Word .docx alebo text)
+346|Prečítať životopis
+347|Prečítame ho, ukážeme vám, čo sme našli, a vy potvrdíte. Súbor sa neuchováva.
+348|Majster obkladač, 12 rokov praxe
+349|Odkazy na vaše ďalšie stránky
+350|Stránka pre váš obchod, dielňu alebo ambulanciu. Zobrazuje sa na profile a zhromažďuje všetko, čo ponúkate.
+351|Fotka uložená.
+352|Vaša firemná stránka je uložená.
+353|Ďakujeme. Vaše hodnotenie je verejné.
+354|Profil vyplnený zo životopisu. Skontrolujte ho a opravte všetko, čo je nesprávne.
+355|Pas
+356|Otvoriť pas
+357|Ťuknutím otvoríte
+358|Ukážka
+359|Vitajte, občan. Toto je váš pas. Otvorte ho.
+360|Upraviť údaje
+361|Guvernér
+362|Zatiaľ bez guvernéra
+363|Hlasovali ste.
+364|Hlasujte alebo kandidujte.
+365|Vaša krajina, jej dane a čo uchováva.
+366|Matrika
+367|Vaše údaje a kvalifikácie.
+368|evidované
+369|Kupujte služby, tovar a miestne produkty.
+370|Dielňa
+371|Ponúknite službu alebo produkt.
+372|zverejnené
+373|Pošta
+374|Objednávky, doručenia a sledovacie čísla.
+375|Vaše USDC so všetkými pohybmi.
+376|Súd
+377|Spory rozhodované porotami občanov. Otvorí sa neskôr.
+378|Colnica
+379|Obchod medzi krajinami. Otvorí sa neskôr.
+380|Vaše prvé kroky
+381|Vyzdvihnite si testovacie USDC
+382|Uveďte, kde žijete a čomu sa venujete
+383|Ponúknite službu alebo produkt
+384|Hlasujte za guvernéra
+385|Raz kúpte alebo predajte
+386|Občan vás navrhol za guvernéra.
+387|Odpovedať v Zhromaždení
+388|Občania volia guvernéra každý mesiac. Guvernér stanovuje dane v pevných medziach.
+389|Rozhodnú prvé voľby.
+390|Zmeniť dane
+391|Medze: služby 1 až 5 %, tovar 0,5 až 2 %. Platí len pre nové objednávky.
+392|Voľby
+393|Uzatvárajú sa
+394|odovzdaných hlasov
+395|hlasov
+396|Navrhol(-la)
+397|Váš hlas
+398|Hlasovať
+399|Zatiaľ žiadni kandidáti. Buďte prvý.
+400|vás navrhol(-la) za guvernéra.
+401|Prijať
+402|Odmietnuť
+403|Stiahnuť kandidatúru
+404|Kandidovať
+405|Čo urobíte ako guvernér?
+406|Navrhnúť iného občana
+407|Číslo je v každom pase. Občan musí návrh prijať, kým sa objaví na zozname.
+408|Navrhnúť
+409|Hlasovať tu môžu iba občania tejto krajiny.
+410|Vestník
+411|Zatiaľ nič nezverejnené.
+412|Kandidujete za guvernéra.
+413|Návrh odoslaný. Na zozname sa objaví, keď ho občan prijme.
+414|Návrh odmietnutý.
+415|Už nekandidujete.
+416|Váš hlas je zaznamenaný. Zmeniť ho môžete do uzavretia volieb.
+417|Dane aktualizované a zverejnené vo vestníku.
+418|pozastavené
+419|Tento účet je pozastavený. Napíšte na support@econarca.com.
+420|Hľadať
+421|Kategória
+422|Všetky kategórie
+423|Hľadať inzeráty
+424|Dizajn
+425|Programovanie
+426|Písanie a preklady
+427|Výučba
+428|Podnikanie a účtovníctvo
+429|Foto a video
+430|Stavby a opravy
+431|Inštalatérstvo
+432|Elektro
+433|Maľovanie
+434|Kuchyne a montáž
+435|Záhrada
+436|Upratovanie
+437|Domácnosť
+438|Oblečenie
+439|Ručné výrobky
+440|Jedlo a nápoje
+441|Elektronika
+442|Krása
+443|Bicykle a šport
+444|Hudba
+445|Knihy
+446|Nábytok
+447|Pekáreň
+448|Ovocie a zelenina
+449|Mliečne výrobky a vajcia
+450|Hotové jedlá
+451|Med a zaváraniny
+452|Ostatné
+453|Pozvať
+454|Váš pozývací odkaz
+455|Zdieľajte tento odkaz. Ľudia, ktorí sa cezeň pridajú, sú vami uvedení občania.
+456|Občania, ktorých ste uviedli
+457|Zatiaľ nikto.
+458|Každý mesiac sa 49 % zisku platformy delí medzi občanov podľa prínosu: provízie od občanov, ktorých ste uviedli (ich prvých 24 mesiacov), plus 70 % provízií z vašich vlastných predajov, navýšené za vernosť. Za samotné registrácie sa nič neplatí.
+459|pridal(a) sa
+460|Dovozné clo
+461|Tovar kúpený z inej krajiny platí dovozné clo krajine kupujúceho. Každá vláda si určí vlastnú sadzbu od 0 do 5 %.
+462|Vývoz
+463|Dovoz
+464|Obchod medzi krajinami
+465|Automaticky sa uvoľní predávajúcemu dňa
+466|ak neotvoríte spor.
+467|Vymazať môj účet
+468|Váš profil, inzeráty, správy a firemná stránka budú odstránené. Objednávky a hodnotenia zostanú bez vášho mena. Túto akciu nemožno vrátiť.
+469|Najprv dokončite alebo zrušte otvorené objednávky.
+470|Účet vymazaný.
+471|Dovozné clo %
+472|dokončených predajov
+473|Kopírovať
+474|Platba po etapách (nepovinné)
+475|Pre prácu po krokoch. Kupujúci zaplatí všetko do úschovy a každú etapu uvoľní, keď je hotová.
+476|Etapa
+477|Podiel %
+478|Každá etapa potrebuje názov a podiel v percentách.
+479|Etapy sú iba pre služby a prácu na mieste.
+480|Použite dve až štyri etapy po aspoň 5 %, ktoré dajú spolu 100 %.
+481|Túto etapu nemožno uvoľniť.
+482|Uvoľňujte etapy postupne.
+483|Platené po etapách
+484|Uvoľniť túto etapu
+485|uvoľnené
+486|v úschove
+487|Etapa uvoľnená predávajúcemu.
+488|Vrátené kupujúcemu
+489|Noviny
+490|Oznámenia a ponuky práce od občanov, vedľa úradného vestníka.
+491|Oznámenie
+492|Ponuka práce
+493|Dopyt
+494|Podujatie
+495|Všetko
+496|Zverejniť oznámenie
+497|Druh
+498|Text
+499|Do novín tejto krajiny môžu písať iba jej občania.
+500|Dajte oznámeniu názov.
+501|Vyberte druh oznámenia.
+502|Limit sú tri oznámenia denne.
+503|Vaše oznámenie je v novinách.
+504|Oznámenie odstránené.
+505|Zatiaľ žiadne oznámenia. Buďte prvý.
+506|Čítať noviny
+507|Úradný vestník
+508|Spoločnosť
+509|Spoločnosť je verejný názov a tím. Každý je stále platený za svoje vlastné inzeráty.
+510|Pozvánky
+511|vás pozýva, aby ste sa pridali
+512|Založiť spoločnosť
+513|Názov spoločnosti
+514|O spoločnosti
+515|Založiť spoločnosť
+516|Ľudia
+517|Zakladateľ
+518|Člen
+519|pozvaný(-á)
+520|Pozvať občana
+521|Upraviť spoločnosť
+522|Zrušiť túto spoločnosť? Jej inzeráty zostanú predávajúcim.
+523|Zrušiť spoločnosť
+524|Opustiť spoločnosť
+525|Pod týmto názvom sa zatiaľ nič neponúka.
+526|Ponúknuť pod názvom spoločnosti
+527|Ponúka
+528|Pracuje v
+529|Pozvať do mojej spoločnosti
+530|pozvánok čaká na vašu odpoveď.
+531|Pracujte s ostatnými pod jedným názvom.
+532|Spoločnosť založená. Pozvite ľudí, s ktorými pracujete.
+533|Uložené.
+534|Pozvánka odoslaná. Objaví sa v ich pase.
+535|Vitajte v spoločnosti.
+536|Pozvánka odmietnutá.
+537|Opustili ste spoločnosť.
+538|Odstránený(-á) zo spoločnosti.
+539|Spoločnosť zrušená.
+540|Dajte spoločnosti názov.
+541|Už patríte do spoločnosti. Najprv ju opustite.
+542|Spoločnosť s týmto názvom už existuje.
+543|To môže urobiť iba zakladateľ.
+544|Žiadny občan nemá toto číslo.
+545|Spoločnosť môže mať zatiaľ najviac 50 ľudí.
+546|Táto pozvánka už neplatí.
+547|Zakladateľ nemôže odísť. Namiesto toho spoločnosť zrušte.
+548|Starosta
+549|Zatiaľ bez starostu
+550|Starosta hovorí za mesto. Volia ho každý mesiac občania, ktorí tu žijú.
+551|Starosta sa volí, keď tu žijú traja občania.
+552|občanov tu žije
+553|Čo urobíte ako starosta?
+554|Ak sa chcete zúčastniť, nastavte si v údajoch svoje mesto.
+555|Zatiaľ tu nikto nežije.
+556|Inzeráty z tohto mesta
+557|Z tohto mesta sa zatiaľ nič neponúka.
+558|To môžu urobiť iba občania, ktorí žijú v tomto meste.
+559|Ste na zozname kandidátov.
+560|Kandidatúra stiahnutá.
+561|Váš hlas je zaznamenaný.
+562|Tento kandidát nie je na zozname.
+563|Oznámená zmena provízie
+564|Nové sadzby platia pre objednávky kúpené od
+565|Dnes
+566|Mesto alebo obec
+567|Napíšte svoje mesto alebo obec. Na zúženie zoznamu pridajte okres alebo kraj.
+568|Názvy miest: GeoNames, CC BY 4.0.
+569|Skupiny
+570|Stretnite sa okolo remesla, záujmu alebo miesta. Prispievajte, komentujte a spoznávajte ostatných členov.
+571|žiadostí o vstup čaká na vašu odpoveď.
+572|Hľadať skupiny
+573|Téma
+574|Všetky témy
+575|Iba moja krajina
+576|Moje skupiny
+577|Celý svet
+578|uzavretá skupina
+579|členov
+580|požiadané
+581|Žiadna skupina nezodpovedá. Založte prvú.
+582|Založiť skupinu
+583|Názov skupiny
+584|O čom je skupina?
+585|Pre koho je?
+586|Uzavretá skupina: ľudia žiadajú o vstup a príspevky čítajú iba členovia
+587|Založiť skupinu
+588|Založil(a)
+589|Na vstup sa prihláste
+590|Požiadať o vstup
+591|Vstúpiť do skupiny
+592|Stiahnuť žiadosť
+593|Opustiť skupinu
+594|Všetky skupiny
+595|Zdieľajte niečo so skupinou
+596|Fotka (nepovinné)
+597|Prispieť
+598|Toto je uzavretá skupina. Jej príspevky čítajú iba členovia.
+599|Napísať komentár
+600|Odstrániť tento príspevok?
+601|Odstrániť príspevok
+602|Zatiaľ tu nič nie je. Buďte prvý.
+603|Členovia
+604|Správca
+605|Upraviť skupinu
+606|Vymazať túto skupinu aj jej príspevky?
+607|Vymazať skupinu
+608|skupín, do ktorých patríte.
+609|Spoznajte ľudí s rovnakým remeslom alebo záujmom.
+610|Remeslá a stavebníctvo
+611|Poľnohospodárstvo a záhradníctvo
+612|Jedlo a varenie
+613|Technológie
+614|Ručná výroba
+615|Miestny život
+616|Kultúra a umenie
+617|Šport a príroda
+618|Vzdelávanie a jazyky
+619|Skupina vytvorená. Zdieľajte jej stránku a priveďte ľudí.
+620|Ste v skupine.
+621|Žiadosť odoslaná. Rozhodne správca skupiny.
+622|Opustili ste skupinu.
+623|Odstránený(-á) zo skupiny.
+624|Skupina vymazaná.
+625|Dajte skupine názov.
+626|Skupina s týmto názvom už existuje.
+627|Spravovať môžete najviac päť skupín.
+628|To môže urobiť iba správca skupiny.
+629|Najprv vstúpte do skupiny.
+630|Táto skupina už neexistuje.
+631|Správca nemôže odísť. Namiesto toho skupinu vymažte.
+632|Napíšte niečo alebo pridajte fotku.
+633|Limit je dvadsať príspevkov denne.
+634|Tento príspevok už neexistuje.
+635|Najprv napíšte komentár.
+636|Tento príspevok nemôžete odstrániť.
+637|Tento komentár nemôžete odstrániť.
+638|Nákup a predaj
+639|Moja krajina
+640|Celá ekonomika
+641|Pomoc
+642|Kúpiť
+643|Moja firemná stránka
+644|Domov krajiny
+645|Moje mesto
+646|Ponuka
+647|Ako to funguje
+648|Previesť ma
+649|Všetko, čo sa ponúka: služby, práca na mieste, tovar z obchodov, použité veci a miestne jedlo. Filtrujte podľa krajiny, mesta, trhu alebo kategórie.
+650|Ponúknite službu, prácu, ktorú viete, produkt alebo niečo, čo už nepotrebujete. Cenu určujete vy; kupujúci platí do úschovy.
+651|Upravte, pozastavte alebo vymažte, čo ponúkate, a vymeňte fotky.
+652|Čo ste kúpili a čo predali. Tu označíte doručenie, potvrdíte, uvoľníte etapu, zrušíte, vrátite peniaze alebo otvoríte spor.
+653|Váš zostatok a každá prijatá aj odoslaná platba. V pilote si tu vyzdvihnete bezplatné testovacie USDC.
+654|Súkromné konverzácie. Nový kontakt najprv žiada; vy prijmete alebo odmietnete.
+655|Verejná stránka pre váš obchod, dielňu alebo službu s vašimi inzerátmi.
+656|Pracujte s ostatnými pod jedným názvom. Pozvite ľudí; každý je stále platený za svoje vlastné inzeráty.
+657|Päť trhov vašej krajiny, jej pokladnica, guvernér a najnovšie inzeráty.
+658|Každý mesiac voľte guvernéra, kandidujte a sledujte dane, ktoré guvernér stanoví.
+659|Oznámenia, ponuky práce a podujatia od občanov, vedľa úradného vestníka.
+660|Ľudia a inzeráty vášho mesta alebo obce a jeho zvolený starosta.
+661|Spory medzi kupujúcim a predávajúcim posudzujú traja občania vybraní žrebom. Môžete byť povolaný.
+662|Dovozné clo, ktoré každá krajina účtuje za tovar kúpený zo zahraničia, a obchod medzi krajinami.
+663|Občania s najlepšou reputáciou, najväčší prispievatelia a porovnanie krajín.
+664|Váš pozývací odkaz a mesačný bonus zdieľaný s občanmi, ktorí prinášajú skutočný obchod.
+665|Váš domov: identita, reputácia, získané pečiatky a vstup do každej inštitúcie.
+666|Fotka, miesto, povolanie, kvalifikácie, životopis, sociálne odkazy a heslo.
+667|Ako vás vidia ostatní občania.
+668|Mapa: kontinenty, krajiny a mestá. Vstúpte do ktorejkoľvek otvorenej krajiny a rozhliadnite sa.
+669|Všetky krajiny s ich občanmi, výkonom a daňovými sadzbami.
+670|Dôkaz, že každá jednotka peňazí je zaúčtovaná, a každá oznámená zmena provízie.
+671|Všetko v Econarce a na čo ktorá časť slúži.
+672|Čo je Econarca, vašich prvých desať minút a ako prebieha nákup.
+673|Krátka prehliadka ponuky. Zaberie pol minúty.
+674|Napíšte nám, keď je niečo nejasné alebo nefunguje.
+675|Ako Econarca funguje
+676|Econarca je národ ľudí, ktorí spolu obchodujú so skutočnými vecami: službami, prácou na mieste, tovarom z obchodov, použitými vecami a miestnym jedlom.
+677|Ste občanom svojej krajiny. Občania volia guvernéra, platia malú daň z toho, čo predajú, a spory riešia vlastným súdom.
+678|Počas pilotu sú všetky peniaze testovacie USDC. Nič tu zatiaľ nestojí ani nezarába skutočné peniaze.
+679|Vašich prvých desať minút
+680|Získajte pas
+681|Zaregistrujte sa, vyberte krajinu a svoje mesto alebo obec.
+682|Otvorte Peňaženku a vezmite si bezplatné testovacie peniaze, aby ste si mohli vyskúšať nákup.
+683|Uveďte, čomu sa venujete
+684|Pridajte povolanie, zručnosti, fotku a kvalifikácie, alebo nahrajte životopis.
+685|Niečo ponúknite
+686|Otvorte Predať a zverejnite službu, prácu, produkt alebo vec s fotkami a cenou.
+687|Niečo kúpte
+688|Nájdite to v Kúpiť a zaplaťte. Peniaze čakajú v úschove, kým nedostanete, čo ste zaplatili.
+689|Zapojte sa
+690|Hlasujte za guvernéra, vstúpte do skupiny, čítajte noviny.
+691|Ako prebieha nákup
+692|Zaplatíte. Peniaze opustia peňaženku a čakajú v úschove. Predávajúci sa ich zatiaľ nemôže dotknúť.
+693|Predávajúci dodá a označí objednávku ako doručenú, pri balíkoch so sledovacím číslom.
+694|Potvrdíte a predávajúci dostane zaplatené. Ak 7 dní nič neurobíte, objednávka sa uvoľní sama.
+695|Ak niečo nie je v poriadku, otvorte spor. Predávajúci vám môže vrátiť peniaze, alebo rozhodne porota troch občanov.
+696|Kam idú peniaze
+697|Kupujúci platí uvedenú cenu. Predávajúci ju dostane po odpočítaní provízie platformy a dane krajiny; oboje je uvedené pri každom inzeráte pred nákupom.
+698|Daň ide do pokladnice krajiny predávajúceho. Sadzby sú verejné a guvernér ich môže meniť iba v pevných medziach.
+699|Čo robí ktorá položka ponuky
+700|Otázky? Napíšte na
+701|Vitajte v Econarce
+702|Všetko, čo občania ponúkajú, vo vašom okolí aj kdekoľvek inde.
+703|Ponúknite svoju prácu, produkty alebo veci, ktoré už nepotrebujete.
+704|Sledujte, čo ste kúpili a predali. Potvrďte, alebo otvorte spor.
+705|Vaša identita a vstup do inštitúcií vašej krajiny.
+706|Toto je váš zostatok. Ťuknutím otvoríte peňaženku.
+707|Každá časť Econarky s vetou o tom, na čo slúži. Je tu aj sprievodca.
+708|Ďalej
+709|Preskočiť
+710|Hotovo
+711|Čo je táto stránka?
+712|Firmy
+713|Firmy a odborníci
+714|Obchody, dielne, farmy a odborníci podľa krajiny, mesta a odboru.
+715|Odborníci
+716|Odbor
+717|Všetky odbory
+718|Remeslo
+719|Všetky remeslá
+720|Meno alebo služba
+721|ponúka
+722|Zatiaľ nikto nezodpovedá. Zmeňte filtre.
+723|Žiadna firma nezodpovedá. Zmeňte filtre alebo vytvorte svoju.
+724|Remeslo alebo odvetvie
+725|Vyberte najbližšie
+726|Služby alebo produkty oddelené čiarkami (nepovinné)
+727|S remeslom sa vaša stránka objaví v adresári firiem pod týmto remeslom a vaším mestom.
+728|Stavebníctvo a rekonštrukcie
+729|Stavebník
+730|Murár
+731|Tesár a stolár
+732|Pokrývač
+733|Obkladač
+734|Omietkar a sadrokartonista
+735|Maliar a natierač
+736|Podlahár
+737|Montér okien a dverí
+738|Izolácie a fasády
+739|Betón a základy
+740|Lešenár
+741|Demolácie a výkopy
+742|Dlažby a terénne úpravy
+743|Architekt
+744|Statik
+745|Geodet
+746|Stavbyvedúci
+747|Interiérový dizajnér
+748|Inštalácie a opravy v domácnosti
+749|Inštalatér
+750|Elektrikár
+751|Kúrenár
+752|Plynár
+753|Klimatizácia a vzduchotechnika
+754|Montér solárnych panelov
+755|Zámočník
+756|Opravy spotrebičov
+757|Údržbár
+758|Kominár
+759|Deratizácia a dezinsekcia
+760|Montér alarmov a kamier
+761|Vŕtanie studní a vodné systémy
+762|Technik výťahov
+763|Upratovanie, záhrada a domácnosť
+764|Upratovanie domácností
+765|Upratovanie kancelárií a prevádzok
+766|Umývanie okien
+767|Čistenie kobercov a čalúnenia
+768|Pranie a žehlenie
+769|Záhradník
+770|Arborista
+771|Gazdiná
+772|Sťahovanie
+773|Odvoz odpadu a sutiny
+774|Odpratávanie snehu
+775|Vozidlá a doprava
+776|Automechanik
+777|Autoelektrikár
+778|Karosáreň a lakovňa
+779|Pneuservis
+780|Umývanie a detailing áut
+781|Technická kontrola vozidiel
+782|Opravy motocyklov
+783|Opravy bicyklov
+784|Taxi a súkromný vodič
+785|Kuriér a rozvoz
+786|Nákladná doprava
+787|Vodič autobusu
+788|Odťahová služba a pomoc na ceste
+789|Autoškola
+790|Požičovňa áut a dodávok
+791|Opravy poľnohospodárskych strojov
+792|Opravy lodí a služby
+793|Poľnohospodárstvo, lesníctvo a rybárstvo
+794|Rastlinná výroba
+795|Pestovateľ zeleniny
+796|Ovocinár
+797|Chovateľ hospodárskych zvierat
+798|Chov dojníc
+799|Hydina a vajcia
+800|Včelár
+801|Vinár
+802|Bača
+803|Rybár a chov rýb
+804|Lesník a drevorubač
+805|Záhradníctvo a škôlka rastlín
+806|Poľnohospodárske služby
+807|Pestovateľ húb
+808|Pestovateľ byliniek a kvetov
+809|Agronóm
+810|Cukráreň a torty
+811|Mäsiar
+812|Syrár
+813|Reštaurácia
+814|Kaviareň
+815|Rýchle občerstvenie a jedlo so sebou
+816|Catering
+817|Kuchár
+818|Barman a barista
+819|Čašník
+820|Zaváraniny a domáce jedlo
+821|Pivovar, vinárstvo alebo pálenica
+822|Potraviny
+823|Stánok na trhu
+824|Mlynár
+825|Zmrzlina a sladkosti
+826|Obchody a tovar
+827|Oblečenie a obuv
+828|Elektronika a telefóny
+829|Počítače a príslušenstvo
+830|Potreby pre dom a záhradu
+831|Stavebný materiál
+832|Náradie a železiarstvo
+833|Knihy a papierníctvo
+834|Hračky a detský tovar
+835|Športové potreby
+836|Kozmetika a parfumy
+837|Šperky a hodinky
+838|Kvety a rastliny
+839|Potreby pre zvieratá
+840|Lekáreň a zdravotné potreby
+841|Starožitnosti a zberateľské predmety
+842|Autodiely
+843|Second hand
+844|Darčeky a suveníry
+845|Hudobné nástroje
+846|E-shop
+847|Remeslá a výroba
+848|Krajčír a krajčírka
+849|Obuvník
+850|Výrobca nábytku
+851|Kováč a kovovýrobca
+852|Zvárač
+853|Hrnčiar a keramika
+854|Sklár
+855|Zlatník a klenotník
+856|Koženkár
+857|Čalúnnik
+858|Tlačiareň
+859|Kamenár
+860|Pletenie a textil
+861|Výroba sviečok a mydiel
+862|Výrobca hračiek
+863|Strojník a operátor CNC
+864|3D tlač
+865|Výroba obalov
+866|Operátor výroby
+867|Hodinár
+868|Opravy telefónov a elektroniky
+869|Technológie a softvér
+870|Vývojár softvéru
+871|Webový vývojár
+872|Vývojár mobilných aplikácií
+873|Vývojár hier
+874|Dátový analytik
+875|Inžinier AI a strojového učenia
+876|Správca systémov
+877|Špecialista kybernetickej bezpečnosti
+878|IT podpora a opravy počítačov
+879|Montér sietí
+880|Správca databáz
+881|Tester softvéru
+882|UX a UI dizajnér
+883|Inžinier elektroniky a vstavaných systémov
+884|Inžinier robotiky
+885|Cloud a hostingové služby
+886|Dizajn, médiá a umenie
+887|Grafický dizajnér
+888|Ilustrátor
+889|Fotograf
+890|Kameraman a strihač
+891|Animátor a 3D umelec
+892|Hudobník
+893|Spevák
+894|DJ a zvukár
+895|Herec a performer
+896|Maliar a sochár
+897|Spisovateľ a copywriter
+898|Novinár
+899|Prekladateľ a tlmočník
+900|Dabér a hovorené slovo
+901|Módny návrhár
+902|Tetovač
+903|Redaktor a korektor
+904|Marketing a predaj
+905|Digitálny marketing
+906|Správca sociálnych sietí
+907|Špecialista SEO
+908|Reklama
+909|Public relations
+910|Obchodný zástupca
+911|Prieskum trhu
+912|Organizátor podujatí
+913|Konzultant značky
+914|Call centrum a zákaznícka podpora
+915|Podnikanie, financie a právo
+916|Účtovník
+917|Vedenie účtovníctva
+918|Daňový poradca
+919|Audítor
+920|Advokát
+921|Notár
+922|Finančný poradca
+923|Poisťovací agent
+924|Podnikový konzultant
+925|Nábor a ľudské zdroje
+926|Projektový manažér
+927|Virtuálny asistent
+928|Sekretariát a administratíva
+929|Realitný maklér
+930|Správca nehnuteľností
+931|Colný deklarant
+932|Sprostredkovateľ úverov a hypoték
+933|Zakladateľ alebo konateľ firmy
+934|Vzdelávanie a školenia
+935|Učiteľ
+936|Súkromný doučovateľ
+937|Učiteľ jazykov
+938|Učiteľ hudby
+939|Učiteľ v materskej škole
+940|Vysokoškolský pedagóg
+941|Odborný lektor
+942|Športový tréner
+943|Učiteľ tanca
+944|Príprava na skúšky
+945|Špeciálny pedagóg
+946|Knihovník
+947|Tvorca online kurzov
+948|Zdravie a starostlivosť
+949|Lekár
+950|Zubár
+951|Zdravotná sestra
+952|Lekárnik
+953|Fyzioterapeut
+954|Psychológ a terapeut
+955|Optik
+956|Nutričný terapeut
+957|Pôrodná asistentka
+958|Starostlivosť o seniorov
+959|Opatrovateľka detí
+960|Masér
+961|Veterinár
+962|Zubný technik
+963|Záchranár
+964|Logopéd
+965|Laborant zdravotníckeho laboratória
+966|Krása a pohoda
+967|Kaderník
+968|Holič
+969|Kozmetička
+970|Manikúra a pedikúra
+971|Vizážista
+972|Wellness a sauna
+973|Osobný tréner
+974|Lektor jogy a pilatesu
+975|Cestovný ruch, pohostinstvo a podujatia
+976|Hotel alebo penzión
+977|Agroturistika
+978|Sprievodca
+979|Cestovný agent
+980|Organizátor podujatí a osláv
+981|Svadobné služby
+982|Animátor pre deti
+983|Prenájom priestorov
+984|Kemp
+985|Horský a lyžiarsky sprievodca
+986|Recepčný
+987|Energetika, priemysel a životné prostredie
+988|Elektroinžinier
+989|Strojný inžinier
+990|Chemický inžinier
+991|Stavebný inžinier
+992|Priemyselný technik
+993|Ťažba a lomy
+994|Ropa a plyn
+995|Obnoviteľná energia
+996|Voda a kanalizácia
+997|Recyklácia a odpadové hospodárstvo
+998|Environmentálny poradca
+999|Laborant
+1000|Kontrolór kvality
+1001|Bezpečnostný technik BOZP
+1002|Logistika a obchod
+1003|Skladník
+1004|Špeditér
+1005|Veľkoobchodník
+1006|Balič
+1007|Dispečer
+1008|Poštové služby
+1009|Lodné a prístavné služby
+1010|Letecké služby
+1011|Železničné služby
+1012|Vodič vysokozdvižného vozíka
+1013|Verejná služba a komunita
+1014|Štátny úradník
+1015|Sociálny pracovník
+1016|Strážnik SBS
+1017|Hasič a záchranár
+1018|Policajt
+1019|Armáda
+1020|Duchovný
+1021|Pracovník charity a neziskovky
+1022|Pohrebné služby
+1023|Komunitný organizátor
+1024|Zvieratá a domáce zvieratá
+1025|Cvičiteľ psov
+1026|Strihač zvierat
+1027|Strážca zvierat a venčenie psov
+1028|Chovateľ zvierat
+1029|Jazdecká škola a stajne
+1030|Podkúvač
+1031|Veda a výskum
+1032|Výskumník
+1033|Biológ
+1034|Chemik
+1035|Fyzik
+1036|Matematik a štatistik
+1037|Geológ
+1038|Ekonóm
+1039|Historik a archeológ
+1040|Meteorológ
+1041|Študent
+1042|Dôchodca
+1043|V domácnosti
+1044|Uchádzač o zamestnanie
+1045|Pomocný robotník
+1046|Sezónny pracovník
+1047|Živnostník na voľnej nohe
+1048|Iné povolanie
+1049|Zobrazovať moju firemnú stránku v Googli a ďalších vyhľadávačoch
+1050|Zobrazovať môj profil v Googli a ďalších vyhľadávačoch
+1051|Zobrazovať moje inzeráty v Googli a ďalších vyhľadávačoch
+1052|Rozhodujete vy. Kedykoľvek môžete ktorúkoľvek voľbu vypnúť; vyhľadávače stránku odstránia pri ďalšej návšteve.
+1053|Odosiela sa…
+1054|Nahrávanie
+1055|Fotka je väčšia ako 20 MB. Vyberte menšiu.
+1056|Neodoslané. Skontrolujte pripojenie a skúste to znova.
+1057|čo je táto inštitúcia
+1058|Na čo slúži
+1059|Kto ju riadi
+1060|Čo tu môžete robiť
+1061|Peniaze
+1062|Domov vášho národa: jeho trhy, inštitúcie a ľudia.
+1063|Občania. Každý mesiac volia guvernéra; krajinu nikto nevlastní.
+1064|Prechádzajte päť trhov, vstúpte do inštitúcií, spoznajte firmy a skupiny, čítajte noviny.
+1065|Malá daň z každého predaja ide do pokladnice krajiny. Občania rozhodujú, ako sa minie.
+1066|Kde sa krajine vládne: voľby, dane a úradný vestník.
+1067|Guvernér, ktorého občania volia na jeden mesiac, každý jedným hlasom.
+1068|Hlasujte, kandidujte, navrhnite iného občana a čítajte každé rozhodnutie vo vestníku.
+1069|Guvernér stanovuje daň z predaja (služby 1 až 5 %, tovar 0,5 až 2 %) a dovozné clo (0 až 5 %). Peniaze idú do pokladnice, nikdy guvernérovi.
+1070|Verejné peniaze krajiny: každá vybraná aj minutá jednotka, otvorene.
+1071|Guvernér navrhuje každú platbu; občania ju hlasovaním schvália, alebo odmietnu.
+1072|Pozrite sa, odkiaľ peniaze prišli, hlasujte o návrhoch výdavkov a kontrolujte každú platbu.
+1073|Povolených je iba päť účelov: granty pre nováčikov, propagácia miestnych predajcov, školenia, ceny súťaží a verejné práce. Guvernér z nej nemôže byť platený.
+1074|Kde sa rieši nezhoda medzi kupujúcim a predávajúcim.
+1075|Traja občania vybraní žrebom pre každý prípad. Nie prevádzkovateľ, nie guvernér.
+1076|Ak ste povolaný, prečítajte si obe strany a hlasujte. Ak ste v spore, uveďte svoj prípad pri objednávke.
+1077|Sporná platba zostáva v úschove, kým porota nerozhodne, kto ju dostane. Porotcovia zatiaľ nie sú platení.
+1078|Hranica medzi krajinami: čo ktorá účtuje za tovar kúpený zo zahraničia.
+1079|Guvernér každej krajiny stanovuje dovozné clo medzi 0 a 5 %.
+1080|Porovnajte clá a pozrite sa, koľko ktorá krajina predáva ostatným a koľko od nich kupuje.
+1081|Clo platí kupujúci nad rámec ceny a ide do pokladnice krajiny kupujúceho. Služby prechádzajú hranicami bez cla.
+1082|Nástenka krajiny: oznámenia, ponuky práce, dopyty a podujatia.
+1083|Prispieť môže každý občan, najviac tri oznámenia denne. Vestník vedľa nich je úradný záznam.
+1084|Zverejnite oznámenie, odpovedzte naň správou a sledujte, čo rozhodla vláda.
+1085|Zverejnenie je bezplatné.
+1086|Verejné údaje celej ekonomiky, pre všetkých rovnaké.
+1087|Nikto ich neupravuje: počítajú sa z účtovnej knihy a objednávok.
+1088|Pozrite sa, koľko sa vyrába a obchoduje, kde a ako sa krajiny porovnávajú.
+1089|Všetky uvedené sumy sú počas pilotu testovacie USDC.
+1090|Vaše mesto alebo obec: ľudia, firmy a inzeráty.
+1091|Starosta volený každý mesiac, keď tu žijú traja občania.
+1092|Nájdite miestne firmy a susedov, kandidujte za starostu, hlasujte.
+1093|Mesto zatiaľ nemá vlastný rozpočet; verejné peniaze drží pokladnica krajiny.
+1094|Dôkaz, že peniaze sedia.
+1095|Samotná účtovná kniha: každá platba je zapísaná dvakrát a súčty musia súhlasiť.
+1096|Overte, že vydané peniaze sa rovnajú drženým, a pozrite si každú oznámenú zmenu provízie.
+1097|Provízia platformy (1,5 až 5 % podľa trhu) platí servery, vývoj a podporu; 49 % zisku sa delí s občanmi prostredníctvom bonusu za prínos.
+1098|Každá krajina míňa svoju pokladnicu iba verejným hlasovaním: guvernér navrhne platbu a občania ju schvália, alebo odmietnu.
+1099|Verejné peniaze krajiny: odkiaľ prišli a výdavky, o ktorých občania hlasujú.
+1100|Čaká na hlasovanie
+1101|Príjmy podľa zdroja
+1102|Daň z
+1103|Spolu vybrané
+1104|Vyplatené
+1105|Návrhy výdavkov
+1106|Návrh prejde, ak má viac hlasov za ako proti a aspoň troch hlasujúcich. Potom sa platba vykoná automaticky.
+1107|komu
+1108|Hlasovanie končí
+1109|Áno
+1110|Nie
+1111|Stiahnuť návrh
+1112|Zatiaľ žiadne návrhy.
+1113|Navrhnúť platbu
+1114|Účel
+1115|Suma (USDC)
+1116|Príjemca (číslo občana)
+1117|Prečo táto platba?
+1118|Jedna platba môže byť najviac 30 % pokladnice.
+1119|Guvernér nemôže byť príjemcom.
+1120|Rozhodnuté návrhy
+1121|Zatiaľ nebola vykonaná žiadna platba.
+1122|Posledné pohyby
+1123|Zatiaľ sa nič nepohlo.
+1124|Granty pre nováčikov
+1125|Propagácia miestnych predajcov
+1126|Školenia
+1127|Ceny súťaží
+1128|Verejné práce
+1129|zamietnuté
+1130|prepadlo
+1131|stiahnuté
+1132|Platbu môže navrhnúť iba guvernér.
+1133|Vyberte účel.
+1134|Príjemca musí byť občanom tejto krajiny.
+1135|Vysvetlite platbu jednou-dvoma vetami.
+1136|Zadajte sumu, ktorú pokladnica pokryje.
+1137|Otvorené môžu byť najviac tri návrhy naraz.
+1138|Tento návrh je uzavretý.
+1139|Príjemca nemôže o tejto platbe hlasovať.
+1140|Návrh zverejnený. Občania môžu hlasovať tri dni.
+1141|Návrh stiahnutý.
+1142|Adresa mojej verejnej stránky
+1143|Adresa mojej firemnej stránky
+1144|Písmená, číslice a pomlčky. Toto je odkaz, ktorý zdieľate.
+1145|Odkaz na zdieľanie
+1146|Pridať produkt alebo službu
+1147|Na adresu použite 3 až 30 písmen, číslic alebo pomlčiek.
+1148|Táto adresa je obsadená. Vyberte inú.
+1149|Na adresu firmy použite 3 až 40 písmen, číslic alebo pomlčiek.
+1150|Stredná Amerika a Karibik
+1151|Som k dispozícii na prácu
+1152|Aká práca, kedy a kde
+1153|Obklady a maľovanie, cez víkendy, do 30 km od Košíc
+1154|Firemnú stránku nepotrebujete. Občania, ktorí hľadajú pracovníkov, vás uvidia vo Firmy, Odborníci, K dispozícii na prácu.
+1155|Zobraziť životopis na mojej verejnej stránke
+1156|Zobrazovať môj profil a životopis v Googli a ďalších vyhľadávačoch
+1157|Môj životopis
+1158|Pracovné skúsenosti, vzdelanie a jazyky. Pridajte ich ručne alebo ich načítajte zo súboru životopisu v Údajoch v pase.
+1159|Pracovné skúsenosti
+1160|Vzdelanie
+1161|Jazyky
+1162|Pridať pracovnú skúsenosť
+1163|Pridať vzdelanie
+1164|Pridať jazyk
+1165|Úroveň
+1166|materinský, plynulo, B2
+1167|Pracovná pozícia
+1168|Kurz alebo titul
+1169|Zamestnávateľ
+1170|Škola alebo univerzita
+1171|Mesto a krajina
+1172|Od roku
+1173|Do roku
+1174|prázdne = doteraz
+1175|Čo ste robili
+1176|Čo ste študovali
+1177|Pridať do životopisu
+1178|teraz
+1179|K dispozícii na prácu
+1180|Váš životopis tu vidíte iba vy. Zapnite ho v Mojich údajoch, aby ho videli všetci.
+1181|V tomto súbore sme nenašli datované riadky o práci ani vzdelaní. Môžete ich pridať ručne v Mojom životopise.
+1182|Napíšte aspoň názov.
+1183|Váš životopis už má 60 riadkov. Najprv jeden odstráňte.
+1184|Pridané do životopisu.
+1185|Riadok životopisu uložený.
+1186|Odstránené zo životopisu.
+1187|V pokladnici
+1188|Každá dokončená objednávka platí krajine malú daň a kupujúci zo zahraničia platia dovozné clo. Tieto peniaze tu čakajú, kým občania nerozhodnú, ako ich minúť.
+1189|Odkiaľ pochádzajú
+1190|Vyplatené rozhodnutím občanov
+1191|Ako sa peniaze míňajú
+1192|Nikto nemíňa pokladnicu sám. Každé kolo prechádza piatimi krokmi, každý s termínom, a každý krok je verejný.
+1193|Teraz, do
+1194|Kolo
+1195|Prečítajte si návrhy nižšie a podporte tie, ktoré chcete. Po skončení dní na návrhy postupuje päť najpodporovanejších.
+1196|Rozpočet tohto kola
+1197|polovica pokladnice
+1198|Guvernér a rada rozhodnú, koľko z rozpočtu kola dostane každý z piatich. Sumy idú na hlasovanie občanov, keď ich podpíše guvernér a väčšina rady. Ak nerozhodnú včas, sumy sa stanovia v pomere k podpore, ktorú každý návrh získal.
+1199|Zatiaľ stanovené
+1200|požadované
+1201|Uložiť a podpísať sumy
+1202|Podpísať rozdelenie
+1203|Podpísal(a)
+1204|z
+1205|Takto guvernér a rada navrhujú rozdeliť peniaze. Hlasujte áno za vyplatenie, nie za ponechanie peňazí v pokladnici. Rozhoduje aspoň 51 % vážených hlasov; hlasovať musí aspoň päť občanov.
+1206|Guvernér nerozhodol včas, takže sumy boli stanovené v pomere k podpore.
+1207|Spolu
+1208|hlasujúcich
+1209|Áno, vyplatiť
+1210|Nie, ponechať peniaze
+1211|Zmeniť ho môžete do uzavretia hlasovania.
+1212|Váš hlas má váhu
+1213|Rastie s vašou reputáciou, až trojnásobne.
+1214|Návrhy
+1215|Finálna päťka
+1216|Peniaze idú
+1217|podpora
+1218|Stiahnuť
+1219|Podporené
+1220|V tomto kole zatiaľ žiadny návrh. Prvý môže podať ktorýkoľvek občan s hodnosťou Obyvateľ.
+1221|Navrhnúť využitie peňazí
+1222|Na čo sú peniaze?
+1223|Čo peniaze zaplatia a čo občania získajú?
+1224|Kto peniaze dostane?
+1225|Firma tejto krajiny
+1226|Občan
+1227|Požadovaná suma (USDC)
+1228|Až do výšky rozpočtu kola
+1229|Jeden návrh na občana a kolo. Guvernér a rada nemôžu peniaze dostať.
+1230|Zverejniť návrh
+1231|Na podanie návrhu potrebujete hodnosť Obyvateľ (20 bodov reputácie) a 14 dní občianstva. Dovtedy môžete návrhy podporovať.
+1232|Guvernér a rada
+1233|Zvolený guvernér menuje až štyroch poradcov. Spolu stanovujú sumy v kroku 3; žiadny z nich nesmie z kola dostať peniaze ani o ňom hlasovať.
+1234|zobraziť profil
+1235|Zatiaľ bez guvernéra: sumy sa stanovia v pomere k podpore.
+1236|poradca
+1237|Nie sú vymenovaní žiadni poradcovia.
+1238|Vymenovať poradcu
+1239|Proti falošným účtom
+1240|Každý hlas sa počíta podľa reputácie občana, 1 až 3-krát. Nový účet bez dokončenej objednávky, hlasu alebo služby v porote sa počíta 0.
+1241|Účty sa počítajú od 14. dňa.
+1242|Viacero účtov registrovaných z rovnakej siete sa počíta spolu raz.
+1243|Kto by peniaze dostal, nemôže ich podporiť ani za ne hlasovať, rovnako ako účty z jeho siete.
+1244|Guvernér a rada nemôžu dostať peniaze z kôl, o ktorých rozhodujú.
+1245|Každá platba je verejný zápis v účtovnej knihe s menom príjemcu.
+1246|Čo znamená ktorý účel
+1247|Kam peniaze išli
+1248|Minulé kolá
+1249|Posledné pohyby na účte pokladnice
+1250|Nová pec pre obecnú pekáreň
+1251|Číslo občana alebo verejná adresa, napríklad EA00000012
+1252|Číslo občana alebo verejná adresa
+1253|Granty pre firmy
+1254|Peniaze na založenie alebo rozvoj firmy občana: náradie, zásoby, dielňa, web.
+1255|Pomoc pre nováčikov
+1256|Prvá pomoc pre občanov, ktorí práve prišli: ich prvé náradie alebo prvý inzerát.
+1257|Práca pre všetkých v meste alebo obci, zaplatená občanovi, ktorý ju vykoná: upratovanie, opravy, výsadba.
+1258|Školenia a kurzy
+1259|Kurz, lekcia alebo certifikát pre občanov, ktorí sa chcú naučiť remeslo.
+1260|Reklama, ktorá privádza kupujúcich k predajcom krajiny.
+1261|Súťaže a ceny
+1262|Súťaž s cenami: najlepší obchod, najlepšia fotka, najlepšie hodnotenie mesiaca.
+1263|Komunita a kultúra
+1264|Podujatia, skupiny, miestne noviny a ďalšie veci, ktoré spájajú občanov.
+1265|Každý občan navrhne, ako peniaze využiť a kto ich dostane. Občania podporujú návrhy, ktoré sa im páčia.
+1266|Finálna päťka
+1267|Päť najpodporovanejších návrhov postupuje.
+1268|Sumy
+1269|Guvernér a rada stanovia, koľko dostane každý z piatich.
+1270|Hlasovanie občanov
+1271|Každý občan hlasuje o rozdelení. Rozhoduje aspoň 51 % vážených hlasov.
+1272|Platba
+1273|Peniaze idú z pokladnice každému menovanému, vo verejnej účtovnej knihe.
+1274|Radu menuje iba guvernér.
+1275|Guvernér už radu vedie.
+1276|Rada má najviac štyroch poradcov.
+1277|Poradca musí byť občanom tejto krajiny s reputáciou.
+1278|Poradca nemôže byť registrovaný z rovnakej siete ako guvernér.
+1279|To môže urobiť iba guvernér alebo poradca.
+1280|Návrhy sú pre toto kolo uzavreté. Ďalšie kolo sa otvorí po hlasovaní.
+1281|Na podanie návrhu potrebujete hodnosť Obyvateľ (20 bodov reputácie) a 14 dní občianstva.
+1282|Vyberte, na čo sú peniaze.
+1283|Dajte návrhu názov a niekoľkými vetami vysvetlite, čo peniaze zaplatia a čo občania získajú.
+1284|V tomto kole už návrh máte.
+1285|Táto firemná stránka neexistuje.
+1286|Peniaze musia ísť občanovi alebo firme tejto krajiny.
+1287|Guvernér a rada nemôžu dostať peniaze z kola, o ktorom rozhodujú.
+1288|Podpora tohto návrhu je uzavretá.
+1289|Nemôžete podporiť návrh, ktorý platí vám alebo vašej vlastnej sieti.
+1290|Stiahnuť môže iba autor, a iba kým sú návrhy otvorené.
+1291|Sumy sa stanovujú iba v kroku 3 kola.
+1292|Sumy stanovuje iba guvernér.
+1293|Prideľte sumu aspoň jednému návrhu.
+1294|Zatiaľ nie je čo podpísať.
+1295|Rozdelenie podpisujú iba členovia rady.
+1296|Teraz nie je o čom hlasovať.
+1297|Guvernér a rada stanovujú sumy; hlasovanie patrí ostatným občanom.
+1298|Z tohto rozdelenia by ste dostali peniaze, preto o ňom nehlasujete.
+1299|Zúčastňujú sa iba občania tejto krajiny.
+1300|Tento účet sa nezúčastňuje.
+1301|Váš hlas sa počíta od 14. dňa občianstva.
+1302|Váš hlas sa počíta, keď máte reputáciu: dokončenú objednávku, hlas alebo službu v porote.
+1303|Návrh zverejnený. Občania ho môžu podporovať do konca dní na návrhy.
+1304|Podpora vzatá späť.
+1305|Sumy uložené a podpísané. Na hlasovanie občanov idú, keď podpíše väčšina rady.
+1306|Podpísali ste rozdelenie.
+1307|Váš hlas je zaznamenaný. Zmeniť ho môžete do uzavretia hlasovania.
+1308|Poradca vymenovaný.
+1309|Odstránený(-á) z rady.
+1310|Občania. Ktokoľvek navrhne využitie, päť najpodporovanejších postupuje, guvernér a jeho rada stanovia sumy a všetci občania hlasujú o rozdelení.
+1311|Navrhnite využitie (grant pre firmu, verejné práce, školenia a ďalšie), podporujte návrhy, hlasujte o rozdelení a kontrolujte každú platbu.
+1312|Sedem účelov, od grantov pre firmy po komunitu a kultúru. Guvernér a rada nemôžu dostať peniaze a hlasy sú vážené reputáciou, takže falošné účty sa nepočítajú.
+1313|Verejné peniaze krajiny: odkiaľ pochádzajú, ako o ich míňaní rozhodujú občania a kam išli.
+1314|Čo na vás dnes čaká, vaše peniaze a vaša krajina.
+1315|Dobrý deň
+1316|Čaká na vás
+1317|do
+1318|Vaše peniaze
+1319|Vaše ponuky
+1320|Otvorené objednávky
+1321|Nič na vás nečaká. Niečo ponúknite, alebo sa pozrite, čo predávajú susedia.
+1322|Objednávky na doručenie
+1323|Doručenia na potvrdenie
+1324|Prípady čakajúce na váš verdikt
+1325|Neprečítané správy
+1326|Hlasujte o rozdelení pokladnice
+1327|Podporte návrh pre pokladnicu
+1328|Zatiaľ bez fotiek. Inzeráty s fotkami sa predávajú lepšie.
+1329|Predávajúci nepridal fotky.
+1330|Ako funguje predaj
+1331|Zverejníte
+1332|Vaša ponuka sa objaví na trhu, ktorý zvolíte, vo vašej krajine a na vašej firemnej stránke.
+1333|Kupujúci platí do úschovy
+1334|Peniaze sú bezpečne držané, kým nie je práca alebo tovar dodaný. Medzitým ich nikto nemôže minúť.
+1335|Dodáte
+1336|Označte objednávku ako doručenú. Pri veľkých zákazkách rozdeľte cenu na etapy; každá etapa sa zaplatí, keď je hotová.
+1337|Dostanete zaplatené
+1338|Keď kupujúci potvrdí, alebo automaticky po 7 dňoch bez sťažnosti.
+1339|Poplatky podľa trhu
+1340|Vaša krajina si tiež berie malú daň z každého dokončeného predaja, ktorú stanovuje zvolený guvernér. Ide do pokladnice.
+1341|Domovská stránka
+1342|Econarca je krátko v údržbe. Môžete sa rozhliadať; zmeny sú pozastavené.
+1343|Mesto
+1344|Námestie
+1345|Starý dizajn
+1346|Odosiela sa.
+1347|Mesto
+1348|Ťuknite na budovu a vstúpte.
+1349|Na námestí
+1350|Miesta v meste
+1351|Vyberte svoju krajinu
+1352|Nájsť krajinu
+1353|Mapa sveta. Ťahaním posuniete, kolieskom alebo zovretím priblížite, ťuknutím vyberiete krajinu.
+1354|Načítava sa mapa
+1355|Priblížiť
+1356|Oddialiť
+1357|Celý svet
+1358|Všetky krajiny ako zoznam
+1359|Čo je nové vo vašej práci alebo vo vašom meste?
+1360|Fotka
+1361|Prispieť ako
+1362|aby ste mohli prispievať, dávať lajky a komentovať.
+1363|komentárov
+1364|Na námestí je ticho. Prispejte ako prvý.
+1365|Staršie príspevky
+1366|Po meste
+1367|Oznámiť to aj na námestí
+1368|Pár slov pre námestie (nepovinné)
+1369|Radnica
+1370|Voľte guvernéra, sledujte prácu rady a dane, ktoré stanovuje.
+1371|Peniaze krajiny: čo prišlo a na čo sa ich občania rozhodli minúť.
+1372|Súdna budova
+1373|Traja občania vybraní žrebom riešia spory medzi kupujúcim a predávajúcim.
+1374|Päť stánkov: práca online, práca na vašej adrese, obchody, použité veci, miestne jedlo.
+1375|Cechový dom
+1376|Každá firma a každý odborník krajiny, podľa remesla a mesta.
+1377|Námestie
+1378|Čo dnes zverejňujú občania a firmy. Povedzte niečo, dajte lajk, okomentujte.
+1379|Vaše objednávky: doručiť, potvrdiť, uvoľniť etapu, otvoriť spor.
+1380|Banka
+1381|Vaša peňaženka: zostatok, každá platba, v pilote bezplatné testovacie peniaze.
+1382|Oznámenia, práca a podujatia, vedľa úradného vestníka.
+1383|Klubovne
+1384|Skupiny okolo remesla, koníčka alebo miesta.
+1385|Prístav
+1386|Obchod s inými krajinami a clo, ktoré každá účtuje.
+1387|Hvezdáreň
+1388|Údaje celej ekonomiky, vypočítané z účtovnej knihy.
+1389|Tento účet nemôže prispievať.
+1390|Voľné miesto
+1391|Guvernér menuje až štyroch poradcov z občanov s dobrou reputáciou. Spolu stanovia, koľko dostane každé využitie rozpočtu; občania potom hlasujú.
+1392|Voľby do rady
+1393|Štyri miesta. Každý občan má jeden hlas do rady; zvolení sú štyria s najviac hlasmi.
+1394|Kandidovať do rady
+1395|Za koho budete v rade hovoriť?
+1396|V každých voľbách môžete kandidovať na jeden úrad. Kandidatúra do rady vás odstráni zo zoznamu kandidátov na guvernéra.
+1397|Člen rady
+1398|Občania volia štyroch členov rady, každý jedným hlasom, aby rada hovorila za viac než len za väčšinu. S guvernérom stanovia, koľko dostane každé využitie rozpočtu; občania potom hlasujú.
+1399|Občania každý mesiac volia guvernéra a štyroch členov rady. Spolu stanovujú sumy v kroku 3; žiadny z nich nesmie z kola dostať peniaze ani o ňom hlasovať.
+1400|Odstúpiť
+1401|Zatiaľ nebola zvolená žiadna rada. Miesta obsadia nasledujúce voľby.
+1402|Kandidujete do rady.
+1403|Odstúpili ste z rady.
+1404|Členov rady volia občania. Odstúpiť môže iba samotný člen.
+1405|Iná krajina
+1406|Prispievate na námestie inej krajiny. Môžete to urobiť trikrát denne.
+1407|Buďte milí a držte sa témy. Hrubé slová, opakované príspevky a záplavy odkazov sa zastavia automaticky.
+1408|upravené
+1409|Možnosti
+1410|Reakcie
+1411|Zdieľať
+1412|Odkaz skopírovaný.
+1413|Ste tu
+1414|Predchádzajúca fotka
+1415|Ďalšia fotka
+1416|Celá obrazovka
+1417|mesiac
+1418|Pilot: ceny sú v testovacích USDC. Nemenia sa tu žiadne skutočné peniaze; ak sa stretnete osobne, môžete sa dohodnúť aj na platbe v miestnej mene.
+1419|pre
+1420|podrobnosti
+1421|Zdieľať v jednej z vašich skupín
+1422|Skupina
+1423|Pár slov (nepovinné)
+1424|Zdieľať v skupine
+1425|Ďalšie od tohto predávajúceho
+1426|Kopírovať odkaz
+1427|Kde sa práca vykonáva alebo kde si možno vec pozrieť. Kupujúci hľadajú podľa mesta.
+1428|Píšte, koľko potrebujete. Prázdny riadok začína nový odsek; riadok začínajúci - sa stane položkou zoznamu.
+1429|Fotky (až 12)
+1430|Niektoré slová neboli prijaté. Pokojnejšia verzia je v poli: skontrolujte ju a odošlite znova.
+1431|Príliš veľa odkazov v jednom príspevku. Ponechajte najviac tri.
+1432|Prosíme, nepíšte všetko veľkými písmenami.
+1433|Prosíme, neopakujte rovnaký znak alebo slovo mnohokrát.
+1434|Tento text ste už zverejnili. Zmeňte ho, alebo napíšte niečo nové.
+1435|Na námestí inej krajiny môžete prispieť trikrát denne.
+1436|Tento príspevok môže zmeniť iba autor.
+1437|Tento komentár ste sem už napísali.
+1438|Príliš veľa komentárov za krátky čas. Chvíľu počkajte a skúste to znova.
+1439|Tento komentár môže zmeniť iba autor.
+1440|Tento text ste už v tejto skupine zverejnili.
+1441|Táto ponuka bola v tejto skupine zdieľaná za posledných sedem dní.
+1442|Zadajte platnú sumu
+1443|Suma musí byť medzi 0,01 a 1 000 000
+1444|Zadajte platnú e-mailovú adresu
+1445|Zadajte zobrazované meno
+1446|Táto objednávka nie je v spore.
+1447|Výdajňa testovacích USDC je zatiaľ zatvorená.
+1448|Testovacie USDC už boli pre tento účet vyzdvihnuté
+1449|Účet správcu nemožno vymazať z webu.
+1450|Inzerát sa nenašiel
+1451|Nemôžete kúpiť vlastný inzerát
+1452|Túto objednávku nemožno označiť ako doručenú
+1453|Túto objednávku nemožno potvrdiť
+1454|Pri tejto objednávke nemožno vrátiť peniaze
+1455|Zrušiť možno iba objednávku, ktorá ešte nebola doručená.
+1456|Napíšte jednou-dvoma vetami, čo sa pokazilo.
+1457|Pri tejto objednávke nemožno otvoriť spor.
+1458|Vyberte trh
+1459|Zadajte názov
+1460|Zadajte mesto alebo obec, kde sa to ponúka.
+1461|Niektoré slová v názve alebo popise neboli prijaté. Prepíšte ich, prosím.
+1462|Táto ponuka už nie je k dispozícii.
+1463|Zadajte číslo občana, ktorého navrhujete.
+1464|Neznáma akcia.
+1465|Najprv vyberte súbor životopisu.
+1466|V tomto životopise sme nenašli nič použiteľné. Vyplňte polia ručne, alebo skúste PDF so skutočným textom.
+1467|Nesprávne heslo. Nič sa nezmenilo.
+1468|Napíšte dôvod tejto zmeny. Nič sa nezmenilo.
+1469|Toto nevyzerá ako overovací kód Google.
+1470|Domy a byty
+1471|Autá a vozidlá
+1472|Byty, domy, pozemky a kancelárie na predaj alebo na prenájom, od majiteľov aj realitných kancelárií.
+1473|Autá, motorky, dodávky a diely, od majiteľov aj predajcov.
+1474|Softvér a aplikácie
+1475|Softvérové licencie
+1476|Byty
+1477|Domy
+1478|Pozemky
+1479|Kancelárie a obchody
+1480|Izby
+1481|Rekreačné domy
+1482|Autá
+1483|Motorky
+1484|Dodávky a nákladné autá
+1485|Poľnohospodárske stroje
+1486|Diely a príslušenstvo
+1487|Lode
+1488|Predaj alebo prenájom
+1489|Plocha (m²)
+1490|Poschodie
+1491|Rok výstavby
+1492|Vykurovanie
+1493|Značka
+1494|Model
+1495|Najazdené km
+1496|Palivo
+1497|Prevodovka
+1498|Na predaj
+1499|Na prenájom, za mesiac
+1500|Benzín
+1501|Nafta
+1502|Hybrid
+1503|Elektro
+1504|LPG
+1505|Manuálna
+1506|Automatická
+1507|Páči sa mi
+1508|Super
+1509|Vtipné
+1510|Prekvapivé
+1511|Smutné
+1512|Výborne
+1513|Centrum riešenia sporov
+1514|Kde sa prípad nachádza
+1515|Personál
+1516|Ďalší krok dňa
+1517|Ak predávajúci dovtedy neodpovie, peniaze sa automaticky vrátia kupujúcemu.
+1518|Ak sa dovtedy nikto neodvolá, rozhodnutie nadobudne účinnosť.
+1519|Ak posudzovatelia dovtedy neskončia, rozhodne personál Econarky.
+1520|Otvoriť prípad
+1521|Najprv napíšte predávajúcemu: väčšina problémov sa tým skončí. Prípad otvorte, keď rozhovor nepomohol. Peniaze zostávajú v úschove, kým nie je prípad vyriešený.
+1522|O aký problém ide?
+1523|Čo bolo dohodnuté
+1524|Ponuka, cena, termín, čo bolo zahrnuté.
+1525|Čo bolo neskôr požadované alebo zmenené
+1526|Čo sa pokazilo
+1527|Dôkazy: fotky tovaru alebo práce, snímky obrazovky so správami (až 8)
+1528|Otvoriť prípad
+1529|Ponuka, ako bola
+1530|Problém
+1531|Spis prípadu
+1532|Personál Econarky
+1533|Dôkazy
+1534|V spise zatiaľ nič nie je.
+1535|Vaša odpoveď
+1536|Suma na vrátenie (iba pri čiastočnom vrátení)
+1537|Vysvetlite
+1538|Dôkazy (až 8 fotiek)
+1539|Odoslať odpoveď
+1540|Ponuka predávajúceho
+1541|Vrátiť časť peňazí
+1542|Opraviť problém do termínu
+1543|Požiadať o rozhodnutie
+1544|Možné po odpovedi predávajúceho, alebo po troch dňoch.
+1545|Odvolať sa proti rozhodnutiu
+1546|Iba s novými skutočnosťami. Personál Econarky preskúma celý prípad.
+1547|Odvolať sa
+1548|Pridať dôkazy
+1549|Pridať do spisu
+1550|Rozhodujte podľa dôkazov a podľa toho, čo bolo dohodnuté. Mená kupujúceho a predávajúceho sú pred vami skryté.
+1551|Ako sa o prípadoch rozhoduje a zákony, ktoré vás chránia
+1552|Uzavreté prípady
+1553|Vyriešené medzi stranami
+1554|Kvalifikovaní posudzovatelia
+1555|Ako sa problém rieši
+1556|Najprv rozhovor
+1557|Napíšte druhej strane z objednávky. Väčšina problémov sa tým skončí.
+1558|Otvorte prípad s dôkazmi
+1559|Uveďte, čo bolo dohodnuté, čo bolo požadované neskôr a čo sa pokazilo; pridajte fotky. Peniaze zostávajú v úschove.
+1560|Predávajúci má tri dni
+1561|Vrátenie peňazí, čiastočné vrátenie, oprava do termínu, alebo jeho stanovisko s dôkazmi. Bez odpovede nasleduje automatické vrátenie peňazí.
+1562|Rozhodujú kvalifikovaní posudzovatelia
+1563|Ak stále nesúhlasíte, rozhodnú traja posudzovatelia s dlhou a čistou históriou: vrátenie peňazí, zaplatenie predávajúcemu, alebo rozdelenie. Nie žrebom.
+1564|Odvolanie k personálu
+1565|Do dvoch dní, s novými skutočnosťami. Objednávky vysokej hodnoty idú vždy k personálu Econarky.
+1566|Vaše prípady
+1567|Stať sa posudzovateľom
+1568|Posudzovatelia sú občania s dlhou a čistou históriou. Pre každý prípad sa vyberajú podľa skúseností na rovnakom trhu a podľa toho, ako málo prípadov v poslednom čase mali, nikdy žrebom a nikdy, ak obchodovali s niektorou zo strán.
+1569|Občanom aspoň 90 dní
+1570|Aspoň 10 dokončených objednávok
+1571|Žiadny prehratý prípad za posledný rok
+1572|Ste na zozname posudzovateľov.
+1573|Opustiť zoznam
+1574|Príručka posudzovateľa
+1575|Rozhodujte iba podľa toho, čo bolo dohodnuté, a podľa dôkazov v spise.
+1576|Chýbajúci doklad o doručení ide na ťarchu predávajúceho; chýbajúci dôkaz vady ide na ťarchu kupujúceho.
+1577|Zvoľte rozdelenie, keď majú obe strany čiastočne pravdu.
+1578|Nikdy nekontaktujte strany. Nahláste akýkoľvek konflikt záujmov a nehlasujte.
+1579|Prečítal(a) som príručku a budem sa ňou riadiť.
+1580|Pridať sa k posudzovateľom
+1581|Zatiaľ nemôžete posudzovať prípady: pozrite sa, čo ešte chýba.
+1582|Econarca spája kupujúcich a predávajúcich. Zmluva pri každej objednávke je medzi kupujúcim a predávajúcim; Econarca nie je jej stranou a nezodpovedá za tovar ani prácu. Econarca drží peniaze v úschove a vedie spravodlivý, zdokumentovaný postup, ktorý rozhodne, kto ich dostane.
+1583|Kroky a ich lehoty
+1584|Kupujúci otvorí prípad s dôkazmi. Ponuka v stave, v akom bola pri zaplatení objednávky, sa uchová v spise.
+1585|Predávajúci má 3 dni na odpoveď. Bez odpovede sa kupujúcemu peniaze vrátia automaticky.
+1586|Ak nedôjde k dohode, traja kvalifikovaní posudzovatelia rozhodnú do 3 dní: vrátenie peňazí, zaplatenie predávajúcemu, alebo rozdelenie.
+1587|Rozhodnutie nadobudne účinnosť po 2 dňoch, ak sa jedna strana neodvolá s novými skutočnosťami; potom rozhodne personál Econarky.
+1588|O objednávkach od 500 USDC a o prípadoch bez dostatku kvalifikovaných posudzovateľov rozhoduje personál Econarky.
+1589|Kto môže posudzovať
+1590|Občan aspoň 90 dní, s aspoň 10 dokončenými objednávkami a bez prehratého prípadu za posledný rok, ktorý si prečítal príručku posudzovateľa. Nikdy nikto, kto obchodoval s niektorou zo strán alebo sa registroval z rovnakej siete. Posudzovatelia vidia prípad bez mien strán.
+1591|Platné zákony
+1592|Smernica EÚ o právach spotrebiteľov 2011/83/EÚ: keď kupujete na diaľku od podnikateľa, máte zvyčajne 14 dní na odstúpenie od zmluvy.
+1593|Smernica EÚ o predaji tovaru (EÚ) 2019/771: tovar kúpený od podnikateľa musí zodpovedať zmluve, so zákonnou zárukou aspoň dva roky.
+1594|Akt EÚ o digitálnych službách (EÚ) 2022/2065: trhoviská musia identifikovať obchodníkov (čl. 30) a ponúkať systém vybavovania sťažností (čl. 20) a prístup k certifikovanému mimosúdnemu riešeniu sporov o rozhodnutiach platformy (čl. 21).
+1595|Predaje medzi dvoma súkromnými osobami zvyčajne nespadajú pod spotrebiteľské právo; rozhoduje dohoda medzi nimi a dôkazy.
+1596|Platí aj vnútroštátne spotrebiteľské právo: v Rumunsku spotrebiteľský úrad ANPC a občiansky zákonník; v každej krajine jej vlastný spotrebiteľský orgán a súdy.
+1597|Platforma EÚ na riešenie sporov online bola zatvorená 20. júla 2025. V spotrebiteľskom spore s podnikateľom môžete stále využiť schválený subjekt alternatívneho riešenia sporov vo svojej krajine, alebo Európske spotrebiteľské centrum pri predajcovi z inej krajiny EÚ.
+1598|Rozhodnutie na Econarce vám neberie právo obrátiť sa na súd alebo spotrebiteľský úrad.
+1599|Počas pilotu sú všetky peniaze testovacie USDC. Tieto pravidlá preskúma právnik predtým, ako budú povolené skutočné peniaze.
+1600|Otvoriť spis prípadu
+1601|Napísať predávajúcemu
+1602|Niečo nie je v poriadku: otvoriť prípad
+1603|Čo je Econarca?
+1604|Econarca je trhovisko a národ občanov: ľudia v krajine {country} ponúkajú služby, prácu na adrese, tovar, domy a autá a spravujú vlastnú pokladnicu, radnicu a centrum riešenia sporov.
+1605|Ako nájdem prácu alebo zákazníkov v krajine {country}?
+1606|Staňte sa občanom, vyberte remeslo a mesto a zverejnite, čo ponúkate. Kupujúci hľadajú podľa trhu, remesla a mesta; vaša firemná stránka a životopis im pomôžu vybrať si vás.
+1607|Ako sú moje peniaze chránené?
+1608|Kupujúci platí do úschovy. Peniaze dostane predávajúci, keď kupujúci potvrdí, po uplynutí lehoty na uvoľnenie, alebo po rozhodnutí centra riešenia sporov.
+1609|Koľko to stojí?
+1610|Zverejnenie je bezplatné. Malá provízia sa strháva iba z dokončených predajov a daň krajiny, ktorú stanovuje jej zvolený guvernér, ide do jej pokladnice. Všetky sadzby sú verejné na stránke transparentnosti.
+1611|Sú to skutočné peniaze?
+1612|Zatiaľ nie: pilot beží s testovacími USDC. Skutočné USDC sa zapnú, keď bude mať Econarca dosť občanov, aby to dávalo zmysel. Ak sa stretnete osobne, môžete sa dohodnúť aj na platbe v miestnej mene mimo platformy.
+1613|Kto riadi krajinu {country} na Econarce?
+1614|Jej občania: každý mesiac volia guvernéra a štyroch členov rady a hlasujú o tom, ako sa míňa pokladnica.
+1615|Otázky o Econarce v krajine {country}
+1616|Skutočné USDC: zatiaľ nie
+1617|Dnes je každý zostatok na Econarce v testovacích USDC: nemá žiadnu hodnotu a nedá sa vybrať. Napriek tomu s ním môžete zverejňovať, kupovať, predávať a používať každú službu. Ak sa s kupujúcim alebo predávajúcim stretnete osobne, môžete sa dohodnúť na platbe v miestnej mene mimo platformy; Econarca s týmito peniazmi nepracuje.
+1618|Skutočné USDC sa zapnú, keď bude mať Econarca dosť občanov, aby to dávalo zmysel. Potom budete môcť prijímať výplaty do vlastných peňaženiek. Svoje adresy USDC si sem môžete uložiť už teraz, pokojne niekoľko, a kedykoľvek ich odstrániť. Econarca nikdy nežiada vaše súkromné kľúče ani obnovovacie slová.
+1619|Pridať adresu USDC
+1620|Sieť
+1621|Adresa
+1622|Názov (nepovinné)
+1623|Napríklad: peňaženka v telefóne
+1624|Uložiť adresu
+1625|Právne údaje
+1626|Spoločnosti a registrovaní živnostníci môžu zobraziť svoje úradné údaje. Hneď sa overia vo verejnom registri: ANAF v Rumunsku, VIES pre IČ DPH v EÚ.
+1627|Potvrdil
+1628|dňa
+1629|Obchodné meno
+1630|Identifikačné číslo (IČO, registračné číslo)
+1631|IČ DPH
+1632|Uložiť a overiť
+1633|Overená spoločnosť
+1634|IČO
+1635|DPH
+1636|neoverené
+1637|Otvoril(a) prípad
+1638|Pridal(a) dôkazy
+1639|Vrátil(a) peniaze
+1640|Ponúkol(-la) čiastočné vrátenie
+1641|Ponúkol(-la) opravu
+1642|Odpovedal(a) a nesúhlasil(a)
+1643|Prijal(a) ponuku
+1644|Odmietol(-la) ponuku
+1645|Požiadal(a) o rozhodnutie
+1646|Posudzovatelia vybraní
+1647|Odovzdané personálu Econarky
+1648|Posudzovatelia rozhodli
+1649|Odvolal(a) sa
+1650|Personál rozhodol
+1651|Automatické rozhodnutie
+1652|Prípad uzavretý
+1653|Prípad otvorený
+1654|Kupujúci a predávajúci rokujú
+1655|Rozhodujú posudzovatelia
+1656|Lehota na odvolanie
+1657|Uzavreté
+1658|Vrátiť všetky peniaze
+1659|Nesúhlasím: tu je moje stanovisko
+1660|Rozhodne personál Econarky
+1661|Tento prípad je už uzavretý.
+1662|Do spisu môžu pridávať iba kupujúci a predávajúci.
+1663|Na tento prípad môže odpovedať iba predávajúci.
+1664|Prípad je už u posudzovateľov.
+1665|Ponúknite časť ceny: viac ako nič a menej ako celok.
+1666|Uveďte, čo opravíte a do kedy.
+1667|Vysvetlite svoje stanovisko jednou-dvoma vetami.
+1668|Na ponuku predávajúceho môže odpovedať iba kupujúci.
+1669|Žiadna ponuka nečaká na odpoveď.
+1670|Najprv si prečítajte príručku posudzovateľa a zaškrtnite políčko.
+1671|O rozhodnutie môžu požiadať iba kupujúci a predávajúci.
+1672|Predávajúci má tri dni na odpoveď, kým možno požiadať o rozhodnutie.
+1673|Vyberte jedno z rozhodnutí.
+1674|Uveďte dôvod jednou-dvoma vetami.
+1675|Tento prípad nečaká na posudzovateľov.
+1676|Nie ste posudzovateľom tohto prípadu, alebo ste už hlasovali.
+1677|Odvolať sa môžu iba kupujúci a predávajúci.
+1678|Nie je proti čomu sa odvolať.
+1679|Odvolanie potrebuje nové skutočnosti: vysvetlite ich niekoľkými vetami.
+1680|V registri ANAF nie je žiadna spoločnosť s týmto CUI.
+1681|Neaktívny platiteľ v registri ANAF.
+1682|Register DPH tejto krajiny teraz neodpovedá. Skúste to neskôr.
+1683|Register je nedostupný. Skúste to neskôr.
+1684|Pre túto krajinu zatiaľ nie je pripojený žiadny bezplatný verejný register. Čísla sa zobrazujú tak, ako ste ich zadali.
+1685|Najprv si založte firemnú stránku.
+1686|Zadajte identifikačné číslo alebo IČ DPH.
+1687|Vyberte sieť adresy.
+1688|Toto nevyzerá ako adresa v tejto sieti. Skopírujte ju znova z aplikácie peňaženky.
+1689|Najviac desať adries. Najprv jednu odstráňte.
+1690|Táto adresa už je vo vašom zozname.
+1691|Táto adresa nie je vo vašom zozname.
+1692|Zverejnené na námestí.
+1693|Zdieľané v skupine.
+1694|Nedoručené
+1695|Nezodpovedá popisu
+1696|Práca nedokončená
+1697|Zlá kvalita
+1698|Niečo iné
+1699|Rozdeliť peniaze napoly
+1700|Čo predávajúci ponúkal v stave pri otvorení prípadu (inzerát sa môže neskôr zmeniť).
+1701|Sedem trhov: práca online, práca na vašej adrese, obchody, použité veci, miestne jedlo, domy a autá.
+1702|Posudzovateľ
+1703|Spory medzi kupujúcim a predávajúcim sa riešia najprv rozhovorom, potom tromi kvalifikovanými posudzovateľmi s dlhou a čistou históriou. Nikdy žrebom.
+1704|Ak niečo nie je v poriadku, otvorte prípad. Predávajúci vám môže vrátiť peniaze, alebo rozhodnú traja kvalifikovaní posudzovatelia.
+1705|Traja kvalifikovaní posudzovatelia s dlhou a čistou históriou pre každý prípad. Nie žrebom, nie prevádzkovateľ, nie guvernér.
+1706|Sporná platba zostáva v úschove, kým nie je prípad rozhodnutý. Posudzovatelia zatiaľ nie sú platení.
+1707|Kvalifikovaní posudzovatelia riešia spory medzi kupujúcim a predávajúcim podľa dôkazov.
+1708|Zabudli ste heslo?
+1709|Skontrolujte e-mail.
+1710|Ak je k tejto adrese priradený účet, poslali sme odkaz na výber nového hesla. Platí jednu hodinu.
+1711|Ak nepríde do niekoľkých minút, skontrolujte priečinok so spamom.
+1712|Zadajte e-mail svojho účtu. Pošleme vám odkaz na výber nového hesla.
+1713|Poslať odkaz
+1714|Zvoľte nové heslo
+1715|Odkaz vypršal alebo už bol použitý. Požiadajte o nový.
+1716|Poslať nový odkaz
+1717|Ostatné zariadenia prihlásené v tomto účte budú odhlásené.
+1718|Uložiť nové heslo
+1719|Kód z autentifikátora
+1720|6-miestny kód z vašej autentifikačnej aplikácie
+1721|Päť nesprávnych kódov zablokuje tento krok na 15 minút. Stratili ste telefón? Napíšte na support@econarca.com.
+1722|Kontakt a hlásenia chýb
+1723|Ďakujeme. Vašu správu sme prijali.
+1724|Číslo
+1725|Čítame každé hlásenie. Ak budeme potrebovať ďalšie podrobnosti, odpovieme na váš e-mail; skontrolujte aj priečinok so spamom.
+1726|Našli ste niečo, čo nefunguje alebo vyzerá zle? Napíšte nám, čo ste urobili a čo sa stalo. Snímky obrazovky veľmi pomáhajú.
+1727|O čo ide?
+1728|Niečo nefunguje (chyba)
+1729|Otázka
+1730|Nápad
+1731|Váš e-mail
+1732|Stránka, kde sa to stalo (nepovinné)
+1733|Čo sa stalo?
+1734|Snímky obrazovky alebo fotky (najviac 4)
+1735|Uvidí ich len náš tím. Pred odoslaním skryte heslá a súkromné údaje.
+1736|potvrdené
+1737|Potvrďte e-mail: poslali sme odkaz na adresu
+1738|Ak nepríde, skontrolujte priečinok so spamom.
+1739|Poslať znova
+1740|Kód z autentifikátora (nepovinné)
+1741|Zapnuté
+1742|Prihlásenie po zadaní hesla vyžaduje 6-miestny kód z vašej autentifikačnej aplikácie.
+1743|Vypnúť autentifikátor
+1744|Aktuálny 6-miestny kód
+1745|Vypnúť
+1746|Druhý krok chráni váš účet, aj keby niekto zistil vaše heslo. Pridajte tento kľúč do autentifikačnej aplikácie (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) a potvrďte kódom.
+1747|Kľúč
+1748|Otvoriť v autentifikačnej aplikácii v tomto telefóne
+1749|6-miestny kód zobrazený v aplikácii
+1750|Uložte si kópiu kľúča na bezpečné miesto. Ak stratíte telefón, napíšte na support@econarca.com a po overení, že ste to vy, kľúč resetujeme.
+1751|Zapnúť
+1752|Nahlásiť chybu
+1753|V tejto hodine sme už poslali tri e-maily. Chvíľu počkajte a skontrolujte priečinok so spamom.
+1754|Najprv potvrďte e-mail. Poslali sme vám odkaz; ak nepríde, skontrolujte priečinok so spamom alebo si ho pošlite znova zo svojho profilu.
+1755|Príliš veľa pokusov. Počkajte hodinu a skúste to znova.
+1756|Autentifikátor je už zapnutý.
+1757|Autentifikátor je už vypnutý.
+1758|Opíšte niekoľkými slovami, čo sa stalo.
+1759|Dnes ste poslali veľa hlásení. Ďakujeme; prečítame ich, než prídu ďalšie.
+1760|Prihláste sa znova: krok s kódom vypršal po 10 minútach.
+1761|Váš e-mail je potvrdený. Ďakujeme.
+1762|E-mail sme poslali znova. Ak nepríde do niekoľkých minút, skontrolujte priečinok so spamom.
+1763|Nové heslo je uložené. Prihláste sa s ním.
+1764|Autentifikátor je zapnutý. Prihlásenie odteraz vyžaduje kód.
+1765|Autentifikátor je vypnutý.
+1766|Napíšte tímu Econarca alebo nahláste chybu so snímkami obrazovky.
+1767|Poslali sme vám e-mail na potvrdenie adresy. Ak nepríde do niekoľkých minút, skontrolujte priečinok so spamom.
+1768|Potvrďte svoj e-mail pre Econarca
+1769|Obnovte heslo pre Econarca
+1770|Napíšte nám alebo nahláste chybu so snímkami obrazovky, aby sme ju mohli opraviť.
+1771|Dobrý deň, {name},
+1772|Potvrďte svoju e-mailovú adresu pre Econarca otvorením tohto odkazu:
+1773|Odkaz platí 48 hodín. Ak ste účet nevytvorili, tento e-mail ignorujte.
+1774|Niekto požiadal o obnovu hesla k vášmu účtu Econarca. Nové heslo zvolíte otvorením tohto odkazu:
+1775|Odkaz platí jednu hodinu a dá sa použiť len raz. Ak ste to neboli vy, e-mail ignorujte; vaše heslo zostane rovnaké.
+1776|{country}: služby, práca na mieste, tovar z obchodov, použité veci a miestne jedlo od občanov na Econarca.
+1777|{country}: mesto, ktoré budujete prácou, na Econarca.
+1778|{country}: čo občania a firmy zverejňujú na Econarca.
+1779|{country}: služby, práca a tovar na Econarca.
+1780|{city}, {country}: občania, firmy a inzeráty na Econarca.
+1781|{country}: verejné peniaze na Econarca. Odkiaľ prichádzajú, ako občania rozhodujú o ich výdavkoch a kam išli.
+1782|Ako Econarca rieši spory medzi kupujúcimi a predávajúcimi a aké zákony chránia obe strany.
+1784|online trhovisko, služby, freelance práca, práca v okolí, kúpa a predaj, použité veci, miestne jedlo, obchody, ekonomická hra, občania, voľby
+1785|{country}: služby, práca a tovar
+1786|Vaša firemná stránka je pripravená. Pridajte, čo ponúkate: každá ponuka sa zobrazí tu a dá sa nájsť cez Google.
+1787|Vaša firemná stránka je teraz spoločnosť. Pozvite ľudí, s ktorými pracujete.
+1788|Spoločnosť bola zatvorená. Vaša firemná stránka zostáva.
+1789|Zobraziť aj na trhu, nielen na mojej firemnej stránke
+1790|V každom prípade je na vašej firemnej stránke a dá sa nájsť cez Google.
+1791|Je zverejnená na vašej firemnej stránke
+1792|Tím
+1793|Zatiaľ nič neponúkate. Pridajte svoj prvý produkt alebo službu: zobrazí sa tu a dá sa nájsť cez Google.
+1794|Pracujete s inými pod jedným názvom? Zmeňte túto stránku na spoločnosť a pozvite ich. Každý človek dostane zaplatené za svoje vlastné ponuky.
+1795|Vytvoriť spoločnosť
+1796|Spoločnosť je vaša firemná stránka s tímom. Na predaj ju nepotrebujete: stačí firemná stránka. Vytvorte spoločnosť, keď pracujete s inými pod jedným názvom.
+1797|Jej firemná stránka sa vytvorí spolu s ňou.
+1798|Vaša stránka pre to, čo predávate alebo ponúkate, nájdete ju cez Google. Pridajte tím a stane sa spoločnosťou.
+1799|iba na vašej firemnej stránke
+1800|Zablokovať
+1801|Odblokovať
+1802|Zablokovaní občania
+1803|Správa vymazaná
+1804|Tohto občana ste zablokovali. Nemôže vám písať.
+1805|Nikto nie je zablokovaný.
+1806|Zablokované. Už vám nemôže písať.
+1807|Odblokované.
+1808|Správu môže zmeniť len odosielateľ.
+1809|Táto správa bola vymazaná.
+1810|{name} bol zvolený za guvernéra.
+1811|Voľby sa skončili bez hlasov. Úrad zostáva bez zmeny.
+1812|Žiadny kandidát do rady nezískal hlasy. Rada zostáva bez zmeny.
+1813|Zvolení do rady: {names}.
+1814|{name} kandiduje na guvernéra.
+1815|{name} kandiduje do rady.
+1816|{name} prijal návrh a kandiduje na guvernéra.
+1817|Dovozné clo stanovené na {duty} % na tovar z iných krajín. Len nové objednávky.
+1818|Dane stanovené na {services} % zo služieb a {goods} % z tovaru. Len nové objednávky.
+1819|Prevádzkovateľ stanovil dane na {services} % zo služieb a {goods} % z tovaru. Len nové objednávky.
+1820|{name} bol zvolený za starostu obce {city}.
+1821|{name} kandiduje na starostu obce {city}.
+1822|Prípad {case} uzavretý: peniaze vrátené kupujúcemu.
+1823|Prípad {case} uzavretý: predávajúci zaplatený.
+1824|Prípad {case} uzavretý: peniaze rozdelené medzi kupujúceho a predávajúceho.
+1825|{name} bol zvolený za guvernéra (ukážková vláda).
+1826|{name} opustil radu.
+1827|Nový návrh v rozpočtovom kole {round}: „{title}“, {amount} USDC pre {name}.
+1828|Rozpočtové kolo {round}: rozdelenie {amount} USDC bolo stanovené automaticky podľa podpory. Občania hlasujú {days} dní.
+1829|Rozpočtové kolo {round}: rozdelenie {amount} USDC stanovili guvernér a rada. Občania hlasujú {days} dní.
+1830|Rozpočtové kolo {round} skončilo bez rozhodnutia: žiadny návrh nemal podporu. Otvorené nové kolo.
+1831|Rozpočtové kolo {round}: postupuje návrhov: {count}. Guvernér a rada stanovia sumy v rámci {amount} USDC.
+1832|Rozpočtové kolo {round} prepadlo: hlasovalo menej ako {min} občanov. Peniaze zostávajú v pokladnici.
+1833|Rozpočtové kolo {round} zamietnuté: {pct} % za. Peniaze zostávajú v pokladnici.
+1834|Rozpočtové kolo {round} schválené s {pct} % za: z pokladnice vyplatených {amount} USDC.
+1835|Celá ekonomika
+1836|Ceny v čase
+1837|Cenový index: priemerná cena každého trhu oproti jeho prvému týždňu obchodu (= 100), posledných 12 týždňov.
+1838|Zatiaľ nie je dosť obchodov na zobrazenie cien v čase.
+1839|Táto stránka neexistuje
+1840|Adresa je možno preklepnutá alebo stránku odstránil jej vlastník.
+1841|Na našej strane sa niečo pokazilo
+1842|Nič sa nestratilo a žiadne peniaze sa nepohli. Vráťte sa a skúste to znova; ak ste posielali fotku, skúste menšiu.
+1843|Súbor je príliš veľký
+1844|Fotky môžu mať až 20 MB. Vyberte menšiu a skúste to znova.
+1845|Platnosť formulára vypršala
+1846|Vráťte sa, znova načítajte stránku a odošlite ho. Nič sa nezmenilo.
+1847|To sa nedá urobiť
+1848|Vráťte sa a skúste to znova.
+1849|Späť
+1850|Ak sa to opakuje, napíšte na {email} a popíšte, čo ste robili. Kód {code}.
+1851|Posudzovateľ nahradený
+1852|Zisk sa počíta krajinu po krajine: čo sa zarobí vo vašej krajine, delí sa len medzi jej občanov, a vám sa počítajú len občania, ktorých ste pozvali vo vlastnej krajine.
+1853|vás navrhol do rady.
+1854|Číslo občana alebo celé meno
+1855|Žiadny občan tejto krajiny nemá toto meno ani číslo.
+1985|Príliš veľa požiadaviek
+1986|Počkajte minútu a skúste to znova.
+1856|Biela kniha
+1857|Otázky a odpovede
+1858|Ako používať Econarcu
+1859|Provízia platformy podľa trhu
+1860|Naposledy aktualizované
+1861|Otázky, ktoré ľudia kladú o Econarce: bezpečnosť, poplatky, mesačný bonus, voľby, spory, šifrovanie a skutočné USDC.
+1862|Krok za krokom: staňte sa občanom, predávajte, nakupujte bezpečne, otvorte firemnú stránku, vyriešte problém, hlasujte, využite pokladnicu, pozvite ľudí a chráňte svoj účet.
+1863|Čo je Econarca, aké problémy rieši, ako funguje jej ekonomika, delenie zisku a vláda, jej bezpečnosť a plán pre skutočné USDC.
+1864|Čo je Econarca
+1865|Econarca je trhovisko a občiansky národ v každej krajine sveta.
+1866|Ľudia ponúkajú služby, prácu na mieste, tovar z obchodu, použité veci, miestne potraviny, bývanie a vozidlá, a kupujúci platia cez úschovu.
+1867|Každú krajinu na Econarce riadia jej vlastní občania: každý mesiac volia guvernéra a radu, hlasujú o tom, ako sa míňa ich pokladnica, a riešia spory prostredníctvom kvalifikovaných posudzovateľov.
+1868|Vytvorila ju a prevádzkuje spoločnosť Qubitpage. Počas pilotu je každý zostatok testovací USDC: nič zatiaľ nestojí ani nezarába skutočné peniaze.
+1869|Problémy, ktorým ľudia dnes čelia
+1870|Nájsť poctivú prácu a poctivých zákazníkov je ťažké. Miestni remeselníci, farmári a malé obchody závisia od veľkých platforiem, ktoré berú vysoké poplatky, skrývajú pravidlá a môžu zrušiť účet bez vysvetlenia.
+1871|Kupujúci a predávajúci, ktorí sa nepoznajú, nemajú bezpečný spôsob platby: jedna strana vždy nesie riziko, že pošle peniaze alebo tovar ako prvá.
+1872|Platby cez hranice sú pomalé a drahé a mnoho ľudí nemá bankový účet ani kartu, ktorá funguje v zahraničí.
+1873|Falošné recenzie, falošné účty a nejasné spory spôsobujú, že obchod na internete pôsobí nebezpečne.
+1874|Občania len zriedka vidia, ako sa verejné peniaze vyberajú a míňajú, a majú do toho málo čo povedať.
+1875|Čo Econarca rieši
+1876|Úschova pri každej objednávke: peniaze kupujúceho čakajú na neutrálnom účte a k predávajúcemu sa dostanú, až keď kupujúci potvrdí, keď uplynie doba uvoľnenia, alebo po rozhodnutí sporu.
+1877|Nízke, verejné poplatky: malá provízia sa berie iba z dokončených predajov a sadzba každého trhu sa zobrazí skôr, ako nakúpite alebo predáte.
+1878|Jedna mena pre všetkých: ceny a platby v USDC, digitálnom dolári, takže stavbár v Rumunsku a zákazník v Brazílii môžu obchodovať bez zmenární.
+1879|Spravodlivé spory: najprv sa rozprávajú obe strany; potom rozhodujú posudzovatelia s dlhou a čistou históriou; prípady vysokej hodnoty a odvolania idú k personálu. Nikdy žrebom.
+1880|Priehľadné verejné peniaze: malá daň z predaja každej krajiny ide do jej vlastnej pokladnice a občania rozhodujú o jej využití vo verejných rozpočtových kolách, ktoré môže ktokoľvek sledovať v účtovnej knihe.
+1881|Podiel na zisku pre tých, ktorí ju budujú: 49 % zisku platformy sa každý mesiac delí s občanmi, ktorí prinášajú skutočný obchod, krajinu po krajine.
+1882|Ako funguje ekonomika
+1883|Každá platba sa zapisuje dvakrát v podvojnom účtovníctve, takže súčet všetkých účtov vždy sedí. Ktokoľvek to môže overiť na stránke Transparentnosť.
+1884|Keď sa objednávka dokončí, predávajúci dostane cenu po odpočítaní provízie platformy a dane krajiny.
+1885|Provízia platformy platí servery, vývoj a podporu. Čo zostane po nákladoch, je zisk.
+1886|Účty sa vedú krajinu po krajine. 49 % zisku každej krajiny sa delí iba medzi občanov tejto krajiny; prevádzkovateľ si ponecháva 51 %.
+1887|Váš podiel závisí od provízií od občanov, ktorých ste priviedli vo vlastnej krajine (ich prvých 24 mesiacov), plus 70 % provízií z vašich vlastných predajov, vynásobené vernosťou, ktorá rastie z 1,0 na 2,0 počas 24 mesiacov.
+1888|Nikto nezíska viac ako 5 % fondu krajiny, keď je prispievateľov veľa; čo občan na strope nemôže získať, pripadne ostatným. Samotné registrácie neprinášajú nič.
+1889|Ako sa krajina sama riadi
+1890|Každý mesiac občania volia guvernéra a štvorčlennú radu. Kandidovať môže ktokoľvek a ktokoľvek môže navrhnúť iného občana, ktorý sa na zozname objaví až potom, čo návrh prijme.
+1891|Hlasy sa počítajú jeden na osobu: účty registrované z rovnakej siete sa počítajú spolu raz.
+1892|Guvernér stanovuje dane krajiny v pevných medziach: služby 1 až 5 %, tovar 0,5 až 2 %, dovozné clo 0 až 5 %. Zmeny platia iba pre nové objednávky a zverejňujú sa vo vestníku.
+1893|Pokladnica sa míňa v rozpočtových kolách: občania navrhujú využitie, päť s najväčšou podporou postupuje, guvernér a rada stanovia sumy a všetci občania hlasujú o celom rozdelení.
+1894|Hlasy o pokladnici sa vážia podľa postavenia, od 1,0 do 3,0, takže falošné účty sú bezcenné a nikto nemôže hlasovať vo svoj vlastný prospech.
+1895|Bezpečnosť a technológie
+1896|Econarca beží na vlastných dedikovaných serveroch s Pythonom (FastAPI) a databázou PostgreSQL za webovým serverom Caddy.
+1897|Všetky spojenia používajú TLS 1.3 s hybridnou postkvantovou výmenou kľúčov (X25519 s ML-KEM-768), takže zaznamenaná prevádzka zostáva chránená aj pred budúcimi kvantovými počítačmi.
+1898|K serverom sa dá dostať iba kľúčmi Ed25519 cez SSH, ktoré ponúka najprv postkvantovú výmenu kľúčov; heslá sa nedajú použiť na prihlásenie.
+1899|Heslá sa ukladajú pomocou scrypt s vysokou náročnosťou a nikdy v čitateľnej podobe. Prihlásenie sa po opakovaných chybných pokusoch zablokuje a dá sa zapnúť druhý krok s overovacou aplikáciou; správcovia ho používajú.
+1900|Každý formulár je chránený proti falšovaniu, nahrané fotografie sa prekódujú a prísne bezpečnostné hlavičky bránia vloženiu webu do rámu alebo načítaniu cudzích skriptov.
+1901|Verejné sadzby poplatkov, kontrola účtovnej knihy a štatistiky sú otvorené všetkým.
+1902|Skutočné USDC: plán
+1903|Skutočné USDC sa zapnú, keď bude mať Econarca dosť občanov, aby to dávalo zmysel. Dovtedy sú všetko testovacie peniaze.
+1904|Potom bude mať každý občan na Econarce osobnú peňaženku. Dobijete ju zaslaním USDC z vlastnej peňaženky alebo burzy na jednej z podporovaných sietí.
+1905|Míňate ju na Econarce ako dnes: cena ide do úschovy a k predávajúcemu sa dostane po dokončení objednávky.
+1906|Kedykoľvek môžete vybrať na adresy USDC uložené vo svojej peňaženke. Odtiaľ si ich môžete ponechať, poslať komukoľvek alebo zameniť za miestne peniaze na burze či kartou, ktorá prijíma USDC, tam, kde je to povolené.
+1907|Veľké úschovy budú držané na účtoch dva z troch na blockchaine, overenie totožnosti sa bude riadiť zákonmi každej krajiny a Econarca vás nikdy nepožiada o súkromné kľúče ani obnovovacie slová.
+1908|Je Econarca bezpečná?
+1909|Platby čakajú v úschove, kým objednávka nie je hotová, každý zostatok kontroluje podvojné účtovníctvo, spojenia používajú postkvantové šifrovanie a spory rozhodujú kvalifikovaní posudzovatelia alebo personál. Počas pilotu sa používajú iba testovacie USDC, takže žiadne skutočné peniaze nie sú v ohrození.
+1910|Je Econarca zadarmo?
+1911|Registrácia, zverejňovanie a prehliadanie sú zadarmo. Malá provízia sa berie iba z dokončených predajov; sadzba každého trhu je verejná.
+1912|Čo je USDC?
+1913|USDC je digitálny dolár: jeden USDC má mať hodnotu jedného amerického dolára. Econarca ho používa, aby ľudia v rôznych krajinách mohli obchodovať v jednej mene. V pilote sú všetky USDC testovacie peniaze.
+1914|Ako na Econarce zarobím peniaze?
+1915|Predávajte služby, prácu, tovar alebo veci, ktoré už nepotrebujete; pracujte pre firmu na Econarce; získajte granty z pokladnice; a dostávajte mesačný bonus za prínos, keď do svojej krajiny prinesiete skutočný obchod.
+1916|Ako funguje mesačný bonus?
+1917|Každý mesiac sa 49 % zisku platformy vo vašej krajine delí medzi jej občanov podľa prínosu: provízie z vašich vlastných predajov sa počítajú zo 70 % a provízie od občanov, ktorých ste priviedli vo svojej krajine, sa počítajú plne počas ich prvých 24 mesiacov. Vernosť zvyšuje váš podiel až na dvojnásobok počas dvoch rokov.
+1918|Prečo sa zisk delí krajinu po krajine?
+1919|Aby to, čo sa zarobí v krajine, zostalo ľuďom, ktorí to vytvorili. Krajina s mnohými členmi nemôže vziať podiel menšej krajiny.
+1920|Aké poplatky zaplatím?
+1921|Kupujúci platí uvedenú cenu. Predávajúci ju dostane po odpočítaní provízie platformy daného trhu a dane krajiny. Obe sumy sa zobrazujú pri každej ponuke pred nákupom.
+1922|Ako sú moje peniaze chránené, keď nakupujem?
+1923|Vaša platba čaká v úschove. Predávajúci ju dostane, keď potvrdíte doručenie, keď uplynie doba uvoľnenia bez sťažnosti, alebo po rozhodnutí sporu.
+1924|Čo sa stane, keď sa s objednávkou niečo pokazí?
+1925|Otvorte prípad zo svojej objednávky. Predávajúci má tri dni na odpoveď; ak sa nedohodnete, rozhodnú traja kvalifikovaní posudzovatelia; s novými skutočnosťami sa môžete odvolať k personálu.
+1926|Kto riadi moju krajinu na Econarce?
+1927|Jej občania. Každý mesiac volia guvernéra a štvorčlennú radu, ktorí stanovujú dane v pevných medziach a rozhodujú o sumách z pokladnice, o ktorých potom hlasujú všetci občania.
+1928|Môžem navrhnúť niekoho iného za guvernéra alebo do rady?
+1929|Áno. V Zhromaždení navrhnite iného občana podľa čísla pasu alebo celého mena. Na zozname sa objaví až potom, čo návrh prijme.
+1930|Môžu falošné účty vyhrať voľby alebo hlasovania?
+1931|Nie. Hlasy sa počítajú jeden na osobu, účty z rovnakej siete sa počítajú spolu raz a hlasovanie o pokladnici vyžaduje účet starý aspoň 14 dní so skutočným postavením.
+1932|Ako sa prihlásiť bezpečnejšie?
+1933|Zapnite vo svojom účte druhý krok: po hesle zadáte kód z overovacej aplikácie.
+1934|Používa Econarca postkvantové šifrovanie?
+1935|Áno. Web vyjednáva hybridnú výmenu kľúčov X25519 s ML-KEM-768 a SSH serverov ponúka najprv postkvantovú výmenu kľúčov.
+1936|Aká technológia poháňa Econarcu?
+1937|Python s FastAPI, databáza PostgreSQL s podvojným účtovníctvom a webový server Caddy na serveroch s Ubuntu Linux.
+1938|Môžem Econarcu používať vo svojom jazyku?
+1939|Áno. Econarca je dostupná v 77 jazykoch a otvára sa v jazyku vašej krajiny; zmeniť ho môžete dole na každej stránke.
+1940|Môžem obchodovať s ľuďmi v iných krajinách?
+1941|Áno. Služby sa dajú kupovať odkiaľkoľvek. Na tovar z inej krajiny sa môže vzťahovať dovozné clo stanovené krajinou kupujúceho, ktoré sa zobrazí pred platbou.
+1942|Ako budú fungovať skutočné USDC?
+1944|Ako môžem míňať skutočné USDC mimo Econarcu?
+1945|Vyberte ich do vlastnej peňaženky a potom ich pošlite komukoľvek, ponechajte si ich alebo ich zameňte za miestne peniaze na burze či kartou, ktorá prijíma USDC, tam, kde to zákon dovoľuje.
+1946|Požiada ma Econarca niekedy o súkromné kľúče?
+1947|Nikdy. Econarca nikdy nežiada vaše súkromné kľúče ani obnovovacie slová.
+1948|Kto stojí za Econarcou?
+1949|Econarcu vytvorila a prevádzkuje spoločnosť Qubitpage. Kontakt: support@econarca.com.
+70|Staňte sa občanom
+1950|Stlačte Stať sa občanom.
+1951|Zadajte svoje meno, e-mail a heslo a vyberte svoju krajinu a mesto, obec alebo dedinu.
+1952|Vyzdvihnite si zadarmo testovacie USDC v Peňaženke.
+1953|Predajte službu alebo produkt
+1954|Otvorte Predať.
+1955|Vyberte trh, napíšte jasný názov a popis, pridajte fotografie a nastavte cenu.
+1956|Zverejnite. Vaša ponuka sa objaví na trhu vašej krajiny a na vašej firemnej stránke.
+1957|Nakupujte bezpečne
+1958|Nájdite, čo potrebujete, na Trhu alebo v Adresári firiem.
+1959|Prečítajte si poplatky uvedené pri ponuke a stlačte Kúpiť.
+1960|Vaše peniaze čakajú v úschove. Potvrďte, keď dostanete, za čo ste zaplatili.
+1961|Otvorte firemnú stránku
+1962|Otvorte Moja firemná stránka a pridajte svoje remeslo, mesto, služby a fotografie.
+1963|Pridajte IČO, aby bola firma overená a zobrazená ako overená.
+1964|Pozvite svoj tím, aby sa z nej stala firma.
+1965|Vyriešte problém
+1966|Otvorte objednávku a zvoľte Otvoriť prípad.
+1967|Napíšte, čo bolo dohodnuté a čo sa pokazilo, a pridajte fotografie.
+1968|Počkajte na odpoveď predávajúceho; ak nesúhlasíte, požiadajte o rozhodnutie.
+1969|Hlasujte a kandidujte
+1970|Otvorte Zhromaždenie svojej krajiny.
+1971|Hlasujte za jedného guvernéra a jedného člena rady; svoj hlas môžete meniť až do uzavretia volieb.
+1972|Kandidujte alebo navrhnite iného občana podľa čísla pasu alebo mena.
+1973|Zapojte sa do pokladnice
+1974|Otvorte Pokladnicu.
+1975|Navrhnite využitie: grant pre firmu, verejné práce, školenie alebo ceny, s príjemcom a sumou.
+1976|Podporte návrhy, ktoré sa vám páčia, a hlasujte o konečnom rozdelení.
+1977|Pozvite ľudí a získajte bonus
+1978|Otvorte Pozvať a skopírujte svoj odkaz.
+1979|Zdieľajte ho s ľuďmi vo svojej krajine, ktorí predávajú skutočné veci.
+1980|Každý mesiac dostanete svoj podiel zo 49 % fondu svojej krajiny, zobrazený v Peňaženke.
+1981|Chráňte svoj účet
+1982|Otvorte nastavenia účtu.
+1983|Zapnite druhý krok a naskenujte kód overovacou aplikáciou.
+1984|Odvtedy prihlásenie po hesle požaduje šesťmiestny kód.
+1943|Skutočné USDC sa zapnú, keď bude mať Econarca dosť občanov, aby to dávalo zmysel. Potom si dobijete peňaženku na Econarce z vlastnej peňaženky USDC alebo burzy, budete platiť cez úschovu ako dnes a vyberať na uložené adresy, kedykoľvek budete chcieť.
+1987|Šablóna pridá do formulára inzerátu vaše vlastné polia, napríklad parametre telefónov alebo údaje o autách. Jej CSV má stĺpec pre každé pole, takže môžete vyplniť veľa produktov v tabuľke a importovať ich.
+1988|Účet
+1989|Vložiť skutočné USDC
+1990|Spolu vložené
+1991|AliExpress a Alibaba: export zoznamu produktov z centra predajcu.
+1992|Všetky transakcie so skutočnými USDC na Econarca
+1993|Zobraziť nové produkty aj v hlavnom kanáli (v rámci denného limitu)
+1994|Amazon: Zásoby, Prehľady zásob, prehľad Všetky ponuky alebo súbor zásob.
+1995|Suma
+1996|Akýkoľvek stav
+1997|Akákoľvek tabuľka so stĺpcom názvu a ceny.
+1998|Použiť
+1999|Späť
+2000|Blockchain
+2001|Obchody CarphaCom: Produkty, Export do CSV, potom ho nahrajte sem.
+2002|Zmeniť o percento, napríklad 10 alebo -15
+2003|Zmeniť hlavnú kategóriu
+2004|Zmeniť cenu o %
+2005|Skontrolujte stĺpce
+2006|Vybrať
+2007|Vyberte, koľko chcete pridať. Vypĺňate jeden formulár za druhým na tej istej stránke: fotky, názov, popis, cenu a kde sa zobrazí. Uložte a ďalší sa otvorí s rovnakým trhom, kategóriou a miestom.
+2008|Vyberiem neskôr
+2009|Vyberte akciu
+2010|Kód
+2011|Farba / veľkosť
+2012|Farby (oddelené čiarkou)
+2013|Stav
+2014|Vytvoriť viacero
+2015|Vytvoriť viacero inzerátov
+2016|Zmazať túto šablónu?
+2017|Natrvalo zmazať {n} inzerátov?
+2018|Podrobnosti
+2019|Stiahnuť jej CSV
+2020|Stiahnuť ukážkové CSV
+2021|Predchádzajúce importy
+2022|Adresa Econarca
+2023|Econarca priradila vaše stĺpce k svojim poliam. Opravte nesprávne; povinný je len názov a cena.
+2024|Upraviť jeden po druhom
+2025|Upraviť šablónu
+2026|Každý prevod skutočných USDC medzi Econarca a blockchainom s odkazom na kontrolu vo verejnom prieskumníkovi.
+2027|Ukážka pre šablónu
+2028|Export do CSV
+2029|Polia, jedno na riadok
+2030|Súbor
+2031|Súbor (CSV, TSV, Excel .xlsx, JSON alebo XML, až 5000 produktov)
+2032|Dokončiť
+2033|Od
+2034|Fungujú aj produktové feedy Google Merchant (XML).
+2035|Máte ich už v tabuľke?
+2036|Najvyššia cena
+2037|Koľko inzerátov
+2038|Štandardne používam
+2039|Import zo súboru
+2040|Importovať inzeráty
+2041|Importovať inzeráty zo súboru
+2042|Importovať {n} produktov
+2043|Opätovný import toho istého súboru aktualizuje cenu, zásobu a text produktov s rovnakým kódom namiesto vytvárania kópií.
+2044|Šablóny inzerátov
+2045|Načítať ďalšie
+2046|Hlavná kategória pre tieto produkty (pre vyhľadávanie a hlavný kanál)
+2047|Hlavný kanál dnes: využité {n} z {max}. Inzeráty nad limit zostávajú vo vašom obchode a vo vyhľadávaní.
+2048|Moje adresy USDC
+2049|Moje prevody na blockchaine
+2050|Kategórie môjho obchodu
+2051|Názov
+2052|Nové
+2053|Nová kategória
+2054|Nová cena v USDC
+2055|Nová šablóna
+2056|Zatiaľ žiadne prevody.
+2057|Nič sa nenašlo. Skúste iné slová alebo inú kategóriu.
+2058|Najstaršie
+2059|Iba USDC v tejto sieti. Iné mince alebo siete sa stratia. Prevody na blockchaine nemožno vrátiť.
+2060|Len v mojom obchode
+2061|Len moje
+2062|Aktívne
+2063|Stránky
+2064|Vložené
+2065|Telefóny
+2066|Obrázky
+2067|Obrázky zo súboru sa sťahujú na pozadí; pri inzerátoch sa objavia o pár minút.
+2068|PrestaShop a OpenCart: export katalógu do CSV.
+2069|Náhľad
+2070|Predchádzajúca
+2071|Ceny v súbore sú v {c}. Koľko USDC je 1 {c}?
+2072|Údaje o produkte: kód, zásoba, stav, farby, veľkosti
+2073|Produkty sa vždy zobrazujú vo vašom obchode a vo vyhľadávaní. Kategórie zo súboru sa stanú kategóriami vášho obchodu.
+2074|Zaradiť do kategórie obchodu
+2075|Rýchla úprava
+2076|Načítať súbor
+2077|Skutočné USDC
+2078|Skutočné USDC zatiaľ nie sú zapnuté. Zatiaľ je všetko na Econarca testovacie USDC; táto stránka sa zaplní, keď skutočné USDC začnú.
+2079|Pravidlá centra riešenia sporov
+2080|Riadok
+2081|Riadky
+2082|Preskočené riadky
+2083|Riadky, ktoré sa preskočia
+2084|Uložiť a dokončiť
+2085|Uložiť a ďalší
+2086|Najprv nižšie uložte jednu zo svojich adries USDC.
+2087|Uložiť šablónu
+2088|Hľadať podľa názvu alebo kódu
+2089|Zobraziť moje inzeráty
+2090|Vybrať
+2091|Vybrať všetko na tejto stránke
+2092|Predávať za skutočné USDC
+2093|Pošlite USDC v sieti {net} na túto adresu z jednej z nižšie uložených adries. Po niekoľkých potvrdeniach sa pripíše k zostatku.
+2094|Nastaviť cenu
+2095|Nastaviť zásobu
+2096|Kategória obchodu
+2097|Názov kategórie obchodu (prázdne = žiadna)
+2098|Shopify: Products, Export.
+2099|Zobraziť v hlavnom kanáli
+2100|Veľkosti (oddelené čiarkou)
+2101|Preskočené
+2102|Vypredané
+2103|Začiatok
+2104|Zásoba
+2105|Zásoba (prázdne = nepočíta sa)
+2106|Zastaviť tu
+2107|Podpora
+2108|Šablóna (nepovinné)
+2109|Šablóny a kategórie
+2110|Šablóny a kategórie obchodu
+2111|Testovacie USDC
+2112|Zostatok adresy Econarca v prieskumníkovi musí vždy pokrývať skutočné USDC všetkých občanov; kontrola účtovnej knihy na stránke Transparentnosť ukazuje vnútro účtovníctva.
+2113|Pečať sa prekreslí zakaždým, keď sa pripojí občan.
+2114|Tento import bol zrušený.
+2115|Najprv označte aspoň jeden inzerát.
+2116|Na moju adresu
+2117|Prevody
+2118|Najprv si v účte zapnite druhý krok (overovací kód).
+2119|Prieskumník USDC
+2120|Aktualizovať náhľad
+2121|Aktualizované
+2122|Nahrajte súbor produktov z vášho iného obchodu alebo tabuľku, ktorú ste vyplnili. Econarca sama rozpozná stĺpce; vy ich skontrolujete a uvidíte náhľad skôr, než sa čokoľvek zverejní.
+2123|Použiť všetkých {n} výsledkov
+2124|Použiť jednu z mojich šablón
+2125|Čo
+2126|Kedy
+2127|Kedy (UTC)
+2128|Odkiaľ môže súbor pochádzať
+2129|Pri farbách alebo veľkostiach kupujúci jednu vyberie pred zaplatením. So zásobou inzerát pri nule ukáže Vypredané.
+2130|Spolu vybraté
+2131|WooCommerce: Produkty, Export (CSV).
+2132|Na každý riadok napíšte názov poľa. Pre zoznam pridajte dvojbodku a možnosti oddelené čiarkou, pre čísla (číslo) a na koniec *, ak je povinné. Príklad: Farba: Čierna, Biela *
+2133|Váš kód (SKU)
+2134|Vaša krajina sa odhaduje z internetovej adresy, aby sa web otvoril vo vašom jazyku; obe môžete kedykoľvek zmeniť.
+2135|Vaše vlastné kategórie zobrazené na stránke obchodu. Hlavné kategórie Econarca zostávajú pre vyhľadávanie a hlavný kanál rovnaké.
+2136|eBay: Seller Hub, Prehľady, Stiahnuté súbory, aktívne ponuky (CSV) alebo súbor File Exchange.
+2137|polia
+2138|inzeráty
+2139|vytvoril
+2140|nie je v súbore
+2141|zatiaľ nenastavené
+2142|strana {p} z {n}
+2143|navrhol
+2144|skutočné
+2145|skutočné USDC
+2146|kolo
+2147|tím
+2148|zásoba
+2149|testovacie USDC
+2150|áno
+2151|Nových inzerátov: {a}, aktualizované: {b}, preskočené: {c}.
+2152|Pripravených produktov: {a}, preskočí sa riadkov: {b}.
+2153|Inzerátov: {n}
+2154|Riadkov: {n}
+2155|Marketing a sociálne siete
+2156|Právo a papierovanie
+2157|Hudba a zvuk
+2158|Administratíva a zákaznícka podpora
+2159|Sťahovanie a doprava
+2160|Opravy spotrebičov a telefónov
+2161|Vlasy a krása
+2162|Starostlivosť a stráženie detí
+2163|Podujatia a catering
+2164|Pomoc s počítačom
+2165|Opravy áut
+2166|Telefóny a príslušenstvo
+2167|Počítače a tablety
+2168|Domáce spotrebiče
+2169|Záhrada a kutilstvo
+2170|Náradie
+2171|Bábätká a deti
+2172|Hračky a hry
+2173|Topánky a tašky
+2174|Knihy, filmy a hudba
+2175|Kancelária a škola
+2176|Autodiely a príslušenstvo
+2177|Umenie a zberateľské predmety
+2178|Priemysel a firmy
+2179|Oslavy a darčeky
+2180|Dom a záhrada
+2181|Nápoje
+2182|Mäso a ryby
+2183|Miestne remeslá
+2184|Nové, iné (otvorené balenie)
+2185|Repasované
+2186|Použité
+2187|Na diely alebo nefunkčné
+2188|Tvoj podiel
+2189|Všetko, čo sa počíta do tvojho podielu z fondu prispievateľov, a všetko, čo nie, s dátumami. Výplaty prichádzajú na tvoj zostatok v Econarca.
+2190|Ako sa počíta tvoj podiel
+2191|Tvoje vlastné predaje: keď sú peniaze kupujúceho uvoľnené tebe, Econarca si ponechá svoju províziu. 70 % tejto provízie sa ti počíta ako body.
+2192|Ľudia, ktorých si pozval: keď občan, ktorého si pozval a ktorý žije v tvojej krajine, niečo predá, celá provízia sa ti počíta ako body, počas prvých 24 mesiacov tohto občana.
+2193|Vernosť: tvoje body sa v prvom mesiaci občianstva násobia 1,0 a rovnomerne rastú až na 2,0 po 24 mesiacoch.
+2194|Fond krajiny: každý mesiac sa {p} % zisku vytvoreného v tvojej krajine rozdelí medzi jej občanov podľa ich bodov. Pri 20 a viac prispievateľoch nikto nedostane viac ako 5 % fondu.
+2195|Kedy: predaj sa počíta v mesiaci, keď boli peniaze uvoľnené predávajúcemu. Tento mesiac sa vypláca {d} dní po jeho skončení, potom čo ho Econarca skontroluje. Vrátené alebo zrušené predaje sa nikdy nepočítajú a predaj, ktorý je ešte v úschove alebo v spore, sa počíta až po uvoľnení peňazí.
+2196|Príklad od začiatku do konca
+2197|V marci predáš výrobok za 200 USDC. Provízia v obchodoch je {r} %, takže Econarca si ponechá {f} USDC: dostaneš {p} bodov (70 %).
+2198|Ana, ktorú si pozval, predá v marci za 500 USDC. Econarca si ponechá {f} USDC: dostaneš {f} bodov (100 %, je to jej 3. mesiac).
+2199|Si občanom 12 mesiacov, takže vernosť je 1,5: ({a} + {b}) x 1,5 = {c} bodov.
+2200|Všetci občania tvojej krajiny majú v marci spolu {t} bodov a fond krajiny za marec je 1 000 USDC. Tvoj diel: {c} / {t} = 1 %, teda 10,00 USDC.
+2201|Marec končí 31. marca; po čakacej dobe {d} dní sa mesiac dá vyplatiť od 30. apríla. Keď ho Econarca skontroluje, príde na tvoj zostatok 10,00 USDC. Keby kupujúci od Any dostal peniaze späť, jej predaj by sa nepočítal a dostal by si menej.
+2202|Econarca kontroluje každú výplatu predtým, ako ju vykoná, a môže výplatu zadržať, napríklad keď vidí falošné predaje medzi prepojenými účtami. Za samotné registrácie sa nič neplatí.
+2203|Mesiac po mesiaci
+2204|Mesiac
+2205|Tvoje predaje: provízia
+2206|Pozvaní občania: provízia
+2207|Vernosť
+2208|Body
+2209|Výplata
+2210|tento mesiac nič
+2211|kontroluje sa
+2212|od
+2213|Zatiaľ žiadne body. Začnú tvojím prvým uvoľneným predajom alebo prvým predajom občana, ktorého si pozval.
+2214|Predaje, ktoré sa ti počítajú
+2215|Predaj
+2216|Provízia
+2217|Stav
+2218|Počíta sa v
+2219|ty
+2220|test
+2221|v spore
+2222|výplata od
+2223|nepočíta sa
+2224|keď budú peniaze uvoľnené
+2225|Zatiaľ nič.
+2226|Pripojil sa
+2227|Počíta sa ti do
+2228|Dokončené predaje
+2229|Provízia od nich
+2230|žije v inej krajine: nepočíta sa
+2231|Prijaté výplaty
+2232|Vyplatené
+2233|Sieťové poplatky a provízie Econarca
+2234|Existujú dva rôzne náklady a nikdy sa nemiešajú.
+2235|Provízia Econarca
+2236|Percento z každého predaja, ktoré si Econarca ponechá, keď sú peniaze uvoľnené predávajúcemu. Sadzby sú verejné na stránke Transparentnosť. Časť zisku z provízií sa delí s občanmi, ktorí prispievajú.
+2237|Sieťový poplatok
+2238|USDC existuje na blockchaine. Každý prevod na blockchaine stojí malý poplatok platený sieti (nie Econarca). V sieti, ktorú Econarca používa, je to zvyčajne zlomok centu; Econarca ukáže poplatok skôr, ako potvrdíš.
+2239|Čo sa deje
+2240|Na blockchaine?
+2241|Sieťový poplatok
+2242|Pridáš USDC zo svojej peňaženky alebo burzy na svoju adresu v Econarca
+2243|Tvoja peňaženka alebo burza zaplatí prevod na tvoju adresu. Presun do úschovnej peňaženky Econarca stojí druhý malý poplatok, ktorý sa odpočíta z prijatej sumy.
+2244|Niečo kúpiš: peniaze idú do úschovy
+2245|nie
+2246|žiadny: USDC sú už v úschovnej peňaženke Econarca; menia sa len záznamy
+2247|Peniaze sú uvoľnené predávajúcemu
+2248|žiadny
+2249|Kupujúci dostane peniaze späť
+2250|Dostaneš svoj podiel z fondu prispievateľov
+2251|žiadny: príde na tvoj zostatok v Econarca
+2252|Posielaš USDC von: do svojej peňaženky, inej osobe alebo na burzu
+2253|platíš ty, zobrazí sa pred potvrdením a pripočíta sa k sume
+2254|Econarca drží USDC každého občana vo svojej vlastnej úschovnej peňaženke, takže nákupy, predaje, vrátenia peňazí a výplaty v Econarca nepresúvajú mince na blockchaine a nestoja žiadny sieťový poplatok. Blockchain sa používa len vtedy, keď USDC prichádzajú alebo odchádzajú. Každý taký prevod je uvedený vo verejnom prieskumníku.
+2255|Prijať USDC
+2256|Tvoja osobná adresa USDC. Posielaj na ňu USDC z akejkoľvek peňaženky alebo burzy, iba v sieti {net}.
+2257|Sieťový poplatok: sieť účtuje odosielateľovi prevod na túto adresu. Potom Econarca presunie USDC do svojej úschovnej peňaženky, čo teraz stojí asi {f} USDC; odpočíta sa to z prijatej sumy. Econarca si z toho nič neponechá.
+2258|Získaj vlastnú adresu USDC, aby si mohol prijímať peniaze z akejkoľvek peňaženky alebo burzy.
+2259|Vytvoriť moju adresu USDC
+2260|Poslať USDC
+2261|Na adresu: tvoja vlastná peňaženka, peňaženka inej osoby alebo burza
+2262|Sieťový poplatok teraz: {f} USDC, pripočíta sa k sume a platí sa sieti, nie Econarca.
+2263|Spolu odpočítané z tvojho zostatku
+2264|sieťový poplatok
+2265|Za samotné registrácie sa nič neplatí.
+2266|Tvoj podiel: ako sa počíta, s príkladom
+2267|Sieťové poplatky
+2268|Tvoja osobná adresa USDC je pripravená.
+2269|Osobné adresy ešte nie sú pripravené. Skús to neskôr.
+2270|To je adresa vnútri Econarca. Ak chceš zaplatiť občanovi, použi priamo Econarca: nestojí to žiadny sieťový poplatok.
+2271|Adresa musí mať tvar 0x a 40 písmen a číslic.
+2272|Presunuté do úschovnej peňaženky
+2273|Zaplatený sieťový poplatok za presun
+2274|Tvoj zostatok musí pokryť sumu aj sieťový poplatok.
+2275|Žiadne obchodné e-maily.
+2276|Nevyžiadané ponuky webových služieb, SEO, marketingu a podobne sa automaticky zaraďujú na čiernu listinu a hlásia ako spam poskytovateľovi e-mailu odosielateľa.
+2277|Econarca tieto služby vytvára a prevádzkuje sama. Ak chcete dokázať svoje schopnosti v SEO alebo marketingu, staňte sa občanom a priveďte skutočných ľudí, ktorí tu obchodujú: z ich transakcií dostanete províziu, a len tak sa na Econarca platí za služby.
+2278|Econarca je inovácia, ktorú môžete pomôcť budovať pre lepší život, alebo môžete jednoducho ísť ďalej.
+2279|Správy a hlásenia môžu posielať len občania s účtom Econarca. Najprv sa prihláste alebo sa staňte občanom.
+2280|Kontrola proti spamu: napíšte výsledok súčtu
+2281|Správa vyzerá ako automatická a nebola odoslaná.
+2282|Kontrola vypršala. Vyriešte nový súčet a odošlite znova.
+2283|Formulár bol odoslaný príliš rýchlo. Chvíľu počkajte a odošlite znova.
+2284|Výsledok nie je správny. Skúste nový súčet.
+2285|Len skutoční ľudia.
+2286|Každý účet patrí skutočnej osobe alebo firme so skutočnou identitou. Účty založené na spamovanie našich systémov mažeme, doživotne blokujeme a hlásime úradom.
+2287|Kým neoveríte svoju totožnosť dokladom totožnosti alebo dokumentmi firmy, môžete na spoločných stránkach, ako je kanál, prispievať len raz za dva dni.
+2288|Registrujem sa pod svojou skutočnou identitou a prijímam tieto pravidlá.
+2289|Potvrďte, že sa registrujete pod svojou skutočnou identitou a prijímate pravidlá proti spamu.
+2290|Spamové e-maily o webových službách, SEO alebo marketingu idú na čiernu listinu a hlásia sa automaticky. Chcete dokázať, čo viete? Staňte sa občanom, priveďte skutočných ľudí, ktorí obchodujú, a zarábajte provízie.
+2291|Oznámenia
+2292|ID siete
+2293|Econarca posiela len v sieti {net}. Overte, či peňaženka alebo burza, kam posielate, prijíma USDC v sieti {net}; inak sa peniaze môžu stratiť.
+2294|Prijímajúca adresa prijíma USDC v sieti {net}.
+2295|Potvrďte, že prijímajúca adresa prijíma USDC v tejto sieti.
+2296|Clo v hre a skutočné clo sú dve rôzne veci.
+2297|Dovozné a vývozné clá v Econarca sú súčasťou hry: guvernér každej krajiny, zvolený jej občanmi, určuje sadzbu a peniaze idú do pokladnice tej krajiny, ktorá sa delí medzi občanov pre dobro všetkých.
+2298|Skutočné clá, DPH a pravidlá pre fyzický tovar posielaný medzi skutočnými krajinami sú oddelené. Určujú ich skutočné štáty mimo Econarca a kupujúci aj predávajúci ich musia dodržiavať. Econarca ich nevyberá a clo v hre ich nenahrádza.
+2299|Dovozné clo je clo v hre v krajine kupujúceho. Skutočné clá a dane za zasielanie fyzického tovaru sú zvlášť a riadia sa pravidlami skutočných krajín.
+2300|Viac
+2301|Toto je clo v hre; ide do pokladnice vašej krajiny. Skutočné clo na fyzický tovar určujú skutočné štáty, nie my.
+2302|v hre, do pokladnice; skutočné clo je zvlášť
+2303|Výmenné kurzy
+2304|Koľko je 1 USDC v skutočných menách. USDC je digitálny dolár: 1 USDC možno vymeniť za 1 americký dolár. Kurzy sa menia každý deň; vaša banka alebo burza môže ponúknuť mierne iný kurz.
+2305|Mena
+2306|vaša krajina
+2307|Koľko je 1 USDC v eurách, dolároch, jenoch a všetkých ostatných menách, aktualizované denne.
+2308|Overte svoju totožnosť
+2309|Econarca je pre skutočných ľudí a skutočné firmy. Overení občania prispievajú voľne; dovtedy môžete na spoločných stránkach, ako je kanál a námestie, prispievať raz za dva dni.
+2310|Vaša totožnosť je overená.
+2311|Vaše doklady čakajú na kontrolu.
+2312|Keď budú skontrolované, dostanete e-mail.
+2313|Vaše posledné doklady neboli prijaté.
+2314|Overujem
+2315|seba, dokladom totožnosti
+2316|svoju firmu, jej registračnými dokumentmi
+2317|Celé úradné meno, alebo zapísaný názov firmy
+2318|Doklad
+2319|Občiansky preukaz
+2320|Vodičský preukaz
+2321|Výpis z obchodného registra
+2322|IČO firmy (len firmy)
+2323|Fotky dokladu: predná strana, zadná strana a fotka, na ktorej doklad držíte (najviac 3)
+2324|Tieto fotky vidí len kontrolný tím Econarca. Mažú sa 30 dní po rozhodnutí; uchováva sa len výsledok.
+2325|Odoslať na kontrolu
+2326|Overená totožnosť
+2327|Ďakujeme. Vaše doklady čakajú na kontrolu; keď budú skontrolované, dostanete správu.
+2328|Kým nebude vaša totožnosť overená, môžete sem prispievať raz za dva dni. Overte svoju totožnosť a prispievajte viac.
+2329|Vaša totožnosť už je overená.
+2330|Vaše doklady už čakajú na kontrolu.
+2331|Napíšte svoje celé úradné meno, alebo zapísaný názov firmy.
+2332|Napíšte IČO firmy.
+2333|Pridajte fotku dokladu.
+2334|Výbery z vášho účtu sú pozastavené, kým ho Econarca kontroluje. Ak potrebujete pomoc, napíšte podpore.
+2335|Na výber: {a} USDC. Zadržané z nedávnych predajov: {h} USDC, uvoľní sa {d}.
+2336|Peniaze z predaja možno vybrať {n} dní po tom, ako vám boli uvoľnené peniaze kupujúceho. Noví predávajúci čakajú 14 dní; po 90 dňoch a 10 dokončených predajoch bez prehraného sporu je to 7 dní. Chráni to kupujúcich aj poctivých predávajúcich pred podvodmi.
+2337|Časť vášho zostatku pochádza z nedávnych predajov a je stále zadržaná. Vyberiete ju po skončení zadržania; dátum nájdete v peňaženke.
+2338|Zaplatené, čaká na predávajúceho
+2339|Objednávka sa pripravuje
+2340|Odoslané
+2341|Doručené
+2342|Prevzaté
+2343|Stav u prepravcu
+2344|Pripravujem objednávku
+2345|Pri balíkoch zadajte sledovacie číslo od prepravcu alebo pošty. Econarca balík sleduje a označí objednávku ako doručenú, keď to urobí prepravca.
+2346|Odovzdané osobne, bez prepravcu
+2347|Označiť ako odoslané
+2348|Túto objednávku teraz nemožno zmeniť.
+2349|Zadajte sledovacie číslo od prepravcu alebo pošty, alebo zvoľte osobné odovzdanie.
+2350|Kupujúci vidí, že objednávku pripravujete.
+2351|Označené ako odoslané. Kupujúci môže balík sledovať.
+2352|Faktúra
+2353|Faktúry
+2354|Keď firma predáva na Econarca, po dokončení predaja sa automaticky vystaví faktúra s údajmi oboch strán a sumou v USDC aj v miestnej mene každej strany v tej chvíli. Predávajúci a kupujúci ju nájdu tu a môžu ju vytlačiť alebo uložiť ako PDF.
+2355|Vaše fakturačné údaje
+2356|DIČ alebo IČ DPH (nepovinné)
+2357|Ak pole necháte prázdne, Econarca použije vašu overenú totožnosť, firemné údaje z vašej stránky obchodu a vaše mesto a krajinu.
+2358|Dátum
+2359|Test
+2360|Zatiaľ žiadne faktúry. Objavia sa, keď sa dokončí predaj firmy.
+2361|Ak chcete vystavovať faktúry za svoje predaje, založte si stránku obchodu.
+2362|Stránka obchodu
+2363|Vytlačiť alebo uložiť ako PDF
+2364|Testovacie USDC: neboli zaplatené skutočné peniaze. Toto nie je daňový doklad.
+2365|DIČ alebo IČ DPH
+2366|Totožnosť overená na Econarca
+2367|Množ.
+2368|Hodnota v miestnej mene v čase predaja
+2369|USDC je digitálny dolár (1 USDC = 1 americký dolár). Kurzy zaznamenané {at}, zdroj: {src}. Daňový úrad môže vyžadovať vlastný oficiálny kurz (napríklad kurz centrálnej banky z toho dňa).
+2370|Vystavené automaticky Econarca z údajov, ktoré predávajúci a kupujúci uviedli vo svojich profiloch. Predávajúci zodpovedá za dodržanie pravidiel fakturácie a daní svojej krajiny, napríklad národných systémov elektronickej fakturácie.
+2371|Herné dovozné clo (pokladnica krajiny na Econarca, nie skutočná daň)
+2372|Uložené. Nové faktúry použijú tieto údaje.
+2373|Suma nemôže byť vyššia, než o koľko návrh žiadal.
+2374|Sumy spolu presahujú rozpočet kola.
+2375|Príspevok zmenený.
+2376|Komentár zmenený.
+2377|Oznam zmenený.
+2378|Tento oznam môže zmeniť len autor.

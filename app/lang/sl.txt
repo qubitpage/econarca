@@ -1,0 +1,2378 @@
+0|Tržnice
+1|Denarnica
+2|Naročila
+3|Narodi
+4|Preglednost
+5|Prijava
+6|Registracija
+7|Odjava
+8|Moj profil
+9|Prodaj
+10|Pilot: samo testni USDC. Brez pravega denarja.
+11|Storitve na daljavo
+12|Delo na terenu
+13|Trgovine
+14|Osebne stvari
+15|Lokalno
+16|Najnovejši oglasi
+17|Tu še ni ničesar.
+18|E-pošta
+19|Geslo
+20|Prikazno ime
+21|Narod
+22|Ustvari račun
+23|Stanje
+24|Prevzemi 1.000 testnih USDC
+25|Zgodovina
+26|Nov oglas
+27|Tržnica
+28|Naslov
+29|Opis
+30|Cena (USDC)
+31|Objavi
+32|Kupi zdaj
+33|Prodajalec
+34|Cena
+35|Provizija platforme
+36|Davek naroda
+37|Prodajalec prejme
+38|Kupec
+39|Stanje naročila
+40|Označi kot dostavljeno
+41|Potrdi prejem
+42|Vrni denar kupcu
+43|Prevoznik
+44|Številka za sledenje
+45|Državljani
+46|Zakladnica
+47|Proizvodnja
+48|Davek na storitve
+49|Davek na blago
+50|Shrani
+51|O meni
+52|Spretnosti in obrti
+53|Kvalifikacije
+54|Dodaj kvalifikacijo
+55|Izdajatelj
+56|Leto
+57|Povezava do dokazila (https)
+58|navedeno
+59|preverjeno
+60|Zaključena naročila
+61|Oglasi
+62|Zapri oglas
+63|plačano
+64|dostavljeno
+65|zaključeno
+66|vrnjeno
+67|sporno
+68|Država, ki jo gradiš z delom.
+69|Ponudi storitev, prodaj, kar izdeluješ, najemi gradbenika. Delo je resnično, plačilo je v USDC, narod pa vodijo državljani.
+71|Pridruži se
+72|Jaz
+73|Država
+74|Državljan od
+75|Oblikovanje, programiranje, prevodi, poučevanje: delo, oddano prek spleta.
+76|Gradbeniki, vodovodarji, električarji, čistilci: delo na tvojem naslovu.
+77|Novo blago iz trgovin samih državljanov.
+78|Rabljene stvari, od državljana do državljana.
+79|Hrana, pridelki in storitve v tvoji bližini.
+80|Tu še ni oglasov. Tvoj je lahko prvi.
+81|Še ni gibanj. Za začetek prevzemi testne USDC.
+82|Še ni naročil. Kaj kupi ali prodaj in prikazalo se bo tukaj.
+83|Kvalifikacij še ni.
+84|Moja javna stran
+85|Za nakup se prijavi
+86|dokazilo
+87|Delilnica
+88|Naročilo plačano
+89|Naročilo sproščeno
+90|Naročilo vrnjeno
+91|Preverjanje glavne knjige
+92|Izdani testni USDC
+93|Na vseh računih
+94|V denarnicah državljanov
+95|Na skrbniškem računu
+96|V zakladnicah narodov
+97|Pobrane provizije platforme
+98|Vsaka izdana enota je evidentirana.
+99|Neskladje v glavni knjigi. Upravljavec je obveščen.
+100|Svet
+101|Izberi, kam vstopiš
+102|odprtih držav
+103|odpre se pozneje
+104|Vstopi
+105|Glavno mesto
+106|Jezik
+107|Mesta
+108|Države
+109|Zamenjaj državo
+110|Vsa celina
+111|Tapni državo na zemljevidu ali na seznamu.
+112|Mesto ali kraj
+113|S čim se ukvarjaš?
+114|Poklic
+115|Ustanove
+116|Skupščina
+117|Evropa
+118|Severna Amerika
+119|Južna Amerika
+120|Afrika
+121|Azija
+122|Oceanija
+123|Prikaži vse države
+124|Prikaži samo mojo državo
+125|Tu državljani volijo guvernerja in glasujejo o davkih države.
+126|Hrani davek od vsakega zaključenega naročila. Državljani odločajo, kako ga porabiti.
+127|Vsaka odprta država ima svoje državljane, zakladnico in davke. Ko bo pilot rasel, se bodo odpirale nove države.
+128|Državljan
+129|Kmet ali pridelovalec
+130|Gradbenik
+131|Električar, vodovodar ali monter
+132|Obrtnik ali proizvajalec
+133|Oblikovalec, programer ali spletni strokovnjak
+134|Trgovec
+135|Pek, kuhar ali gostinec
+136|Kurir ali voznik
+137|Uvoznik ali izvoznik
+138|Prodajalec rabljenega blaga
+139|Moj račun
+140|Podatki v potnem listu
+141|Varnost
+142|Trenutno geslo
+143|Novo geslo
+144|Spremeni geslo
+145|Vsaj 8 znakov.
+146|Odstrani
+147|Prikaži
+148|Skrij
+149|Že državljan?
+150|Nov tukaj?
+151|Države po pridružitvi ni mogoče spremeniti.
+152|Prijavljen kot
+153|Številka državljana
+154|Dodaj kvalifikacijo
+155|Postaneš državljan države, ki jo izbereš. Pilot uporablja samo testni USDC.
+156|Napačen e-poštni naslov ali geslo.
+157|Profil je shranjen.
+158|Geslo je spremenjeno.
+159|Trenutno geslo ni pravilno.
+160|Geslo mora imeti vsaj 8 znakov
+161|Preveč poskusov. Počakaj 15 minut in poskusi znova.
+162|Dobrodošel, državljan. Za začetek prevzemi testne USDC.
+163|Ta država še ni odprta.
+164|Izberi odprto državo
+165|V denarnici nimaš dovolj USDC.
+166|Kvalifikacija je dodana kot navedena.
+167|Kvalifikacija je odstranjena.
+168|Ta e-poštni naslov je že registriran
+169|V denarnico je dodanih 1.000 testnih USDC.
+170|Plačano na skrbniški račun. Prodajalec je pozvan k dostavi.
+171|Označeno kot dostavljeno.
+172|Potrjeno. Denar s skrbniškega računa je izplačan prodajalcu.
+173|Denar je vrnjen kupcu.
+174|O sporih odloča porota treh državljanov, izžrebanih naključno.
+175|Odprte zadeve
+176|Zadeve, ki so jih obravnavale porote
+177|Oddani glasovi porotnikov
+178|Zadeve, ki čakajo na tvoj glas
+179|Zadeva
+180|Naročeno
+181|Kupec pravi
+182|Prodajalec odgovarja
+183|Še brez odgovora.
+184|Tvoja odločitev
+185|Vrni denar kupcu
+186|Plačaj prodajalcu
+187|Tvoja utemeljitev
+188|Imeni kupca in prodajalca sta poroti skriti. O zadevi odločata dva glasova.
+189|Oddaj glas
+190|Nobena zadeva te ne čaka.
+191|Sodeloval si v
+192|Tvoje zadeve
+193|Odloča porota treh državljanov.
+194|so glasovali.
+195|Za poroto še ni dovolj državljanov: odloči upravljavec.
+196|Kako deluje sodišče
+197|Kupec odpre spor. Denar ostane na skrbniškem računu.
+198|Trije državljani iz obeh držav so izžrebani. Stranki in demo državljani ne morejo biti porotniki.
+199|Prodajalec lahko odgovori. Vsak porotnik prebere obe strani in glasuje s pisno utemeljitvijo.
+200|Odločata dva glasova: denar se vrne kupcu ali gre prodajalcu.
+201|Prodajalec lahko še vedno vrne denar ali kupec potrdi.
+202|Odgovori na spor
+203|zadev čaka na tvoj glas.
+204|Spori, o katerih odločajo porote državljanov.
+205|Tvoj glas je zabeležen. Hvala za sodelovanje.
+206|Tvoj odgovor je v spisu.
+207|Statistični urad
+208|Statistika
+209|Žigi
+210|najvišje
+211|Javni podatki celotnega gospodarstva, izračunani iz glavne knjige. Vključeni so posli demo državljanov, ki uporabljajo testni USDC.
+212|Promet v 30 dneh
+213|Hitrost denarja
+214|Porazdelitev premoženja (Gini)
+215|Promet na dan
+216|Zaključena naročila na dan
+217|Novi državljani na dan
+218|državljanov
+219|demo državljanov
+220|Povprečna cena po tržnici
+221|Kje je denar
+222|Hitrost denarja: promet v 30 dneh, deljen z USDC v obtoku. Gini: 0 pomeni, da imajo vsi enako, 1 pa, da ima en državljan vse.
+223|Javni podatki celotnega gospodarstva.
+224|Prva prodaja
+225|Prvi nakup
+226|Volivec
+227|Deset naročil
+228|Usposobljen
+229|V poslu
+230|Opravljal funkcijo
+231|Porotnik
+232|Lastnik podjetja
+233|Moji oglasi
+234|Uredi stran podjetja
+235|naročil
+236|zaprto
+237|Zapri
+238|Znova odpri
+239|Izbriši
+240|Trajno izbrisati ta oglas?
+241|Še nimaš oglasov.
+242|Uredi oglas
+243|Fotografije
+244|Naslovna
+245|Dodaj fotografije
+246|še dovoljenih
+247|Za zamenjavo fotografije pri stari označi Odstrani in dodaj novo.
+248|Preklicati to naročilo in vrniti denar?
+249|Prekliči naročilo
+250|Spor
+251|Denar ostane na skrbniškem računu. Prodajalec lahko vrne denar ali kupec potrdi; o ostalem odloči sodišče državljanov.
+252|Nekaj ni v redu
+253|Kaj je šlo narobe?
+254|Odpri spor
+255|Odstrani sliko
+256|Izbrisati stran podjetja? Tvoji oglasi ostanejo.
+257|Izbriši stran podjetja
+258|Odstrani fotografijo
+259|preklicano
+260|Naročilo je preklicano. Tvoji USDC so spet v denarnici.
+261|Spor je odprt. Denar ostane na skrbniškem računu, dokler ni rešen.
+262|Ocena je odstranjena.
+263|Oglas je posodobljen.
+264|Oglas je znova odprt.
+265|Oglas je zaprt. Kadar koli ga lahko znova odpreš.
+266|Oglas je izbrisan.
+267|Fotografija je odstranjena.
+268|Slika je odstranjena.
+269|Stran podjetja je izbrisana. Tvoji oglasi ostanejo na profilu.
+270|Naročilo preklicano
+271|Objave
+272|Lestvice
+273|Sporočila
+274|Sporočilo
+275|Vse države
+276|Okolica
+277|Vsa država
+278|Vse
+279|Razvrsti
+280|Najnovejše
+281|Najbolj všečno
+282|Najnižja cena
+283|Palec gor
+284|Palec dol
+285|Ocene
+286|Še ni ocen. Oceno lahko napišejo le kupci z zaključenim naročilom.
+287|Najprej vprašaj prodajalca
+288|Fotografije (do 6)
+289|Velikost fotografij se prilagodi samodejno. Prva je naslovna.
+290|Ustvari stran svojega podjetja
+291|Prevoznik (prepozna se samodejno)
+292|Tvoja ocena
+293|Napiši oceno
+294|Zvezdice
+295|Kako je bilo?
+296|Preveri, kaj smo prebrali iz tvojega življenjepisa
+297|Nič se ne shrani, dokler ne potrdiš. Popravi vse, kar ni pravilno. Same datoteke življenjepisa ne hranimo.
+298|Naslov
+299|Shrani v moj profil
+300|Prekliči
+301|Dodaj
+302|Stran tvojega podjetja
+303|Ime podjetja
+304|Kaj ponujaš?
+305|Trgovina, delavnica, ordinacija, kmečka stojnica: ena stran, ki zbere vse, kar ponujaš. Potrebno je le ime; ostalo dodaj, kadar želiš.
+306|O podjetju (neobvezno)
+307|Slika ali logotip (neobvezno)
+308|Poglej javno stran
+309|Izdelki
+310|Storitve
+311|Izdelki in storitve
+312|Hrana in lokalni pridelki
+313|Uredi
+314|V ponudbi
+315|Podjetje
+316|čaka na odgovor
+317|želi stopiti v stik s tabo
+318|Še ni pogovorov. Uporabi Vprašaj prodajalca pri oglasu ali Sporočilo na profilu.
+319|O uporabniku
+320|Vsa sporočila
+321|To je demo državljan, ki ne more odgovarjati na sporočila.
+322|Ta pogovor je zaprt.
+323|Tvoja prošnja čaka. Znova lahko pišeš, ko bo sprejeta.
+324|Predstavi se. Prvo sporočilo je prošnja za stik.
+325|Napiši sporočilo
+326|Pošlji
+327|Lestvice in statistika
+328|USDC v obtoku
+329|Ugled
+330|Pridobiš ga z zaključenimi naročili, dobrimi ocenami, preverjenimi kvalifikacijami, glasovanjem in opravljanjem funkcij. Vračila denarja ga znižajo.
+331|Nihče še nima točk.
+332|Javni prispevek
+333|Davek, plačan v državno zakladnico z zaključenimi prodajami.
+334|Še ni plačanih davkov.
+335|Liga držav
+336|Promet po tržnici
+337|Novinec
+338|Prebivalec
+339|Zaupanja vreden državljan
+340|Mojster
+341|Steber naroda
+342|Tvoja fotografija
+343|Naloži fotografijo
+344|Izpolni profil iz mojega življenjepisa
+345|Datoteka življenjepisa (PDF, Word .docx ali besedilo)
+346|Preberi moj življenjepis
+347|Prebrali ga bomo, pokazali, kaj smo našli, ti pa potrdiš. Datoteke ne hranimo.
+348|Mojster keramičar, 12 let izkušenj
+349|Povezave do tvojih drugih strani
+350|Stran za tvojo trgovino, delavnico ali ordinacijo. Prikaže se na tvojem profilu in zbere vse, kar ponujaš.
+351|Fotografija je shranjena.
+352|Stran tvojega podjetja je shranjena.
+353|Hvala. Tvoja ocena je javna.
+354|Profil je izpolnjen iz tvojega življenjepisa. Preveri ga in popravi vse, kar ni pravilno.
+355|Potni list
+356|Odpri potni list
+357|Tapni za odpiranje
+358|Demo
+359|Dobrodošel, državljan. To je tvoj potni list. Odpri ga.
+360|Uredi moje podatke
+361|Guverner
+362|Še ni guvernerja
+363|Glasoval si.
+364|Glasuj ali kandidiraj.
+365|Tvoja država, njeni davki in kaj hrani.
+366|Matični urad
+367|Tvoji podatki in kvalifikacije.
+368|v evidenci
+369|Kupuj storitve, blago in lokalne pridelke.
+370|Delavnica
+371|Ponudi storitev ali izdelek.
+372|objavljeno
+373|Pošta
+374|Naročila, dostave in številke za sledenje.
+375|Tvoji USDC z vsemi gibanji.
+376|Sodišče
+377|Spori, o katerih odločajo porote državljanov. Odpre se pozneje.
+378|Carina
+379|Trgovina med državami. Odpre se pozneje.
+380|Tvoji prvi koraki
+381|Prevzemi testne USDC
+382|Povej, kje živiš in s čim se ukvarjaš
+383|Ponudi storitev ali izdelek
+384|Glasuj za guvernerja
+385|Enkrat kupi ali prodaj
+386|Državljan te je predlagal za guvernerja.
+387|Odgovori v Skupščini
+388|Državljani vsak mesec volijo guvernerja. Guverner določa davke znotraj trdnih meja.
+389|Odločile bodo prve volitve.
+390|Spremeni davke
+391|Meje: storitve od 1 do 5 %, blago od 0,5 do 2 %. Velja samo za nova naročila.
+392|Volitve
+393|Zaprejo se
+394|oddanih glasov
+395|glasov
+396|Predlagal
+397|Tvoj glas
+398|Glasuj
+399|Še ni kandidatov. Bodi prvi.
+400|te je predlagal za guvernerja.
+401|Sprejmi
+402|Zavrni
+403|Umakni kandidaturo
+404|Kandidiraj
+405|Kaj boš naredil kot guverner?
+406|Predlagaj drugega državljana
+407|Številka je v vsakem potnem listu. Državljan mora predlog sprejeti, preden se pojavi na seznamu.
+408|Predlagaj
+409|Tu lahko glasujejo samo državljani te države.
+410|Uradni list
+411|Še ni ničesar objavljenega.
+412|Kandidiraš za guvernerja.
+413|Predlog je poslan. Na seznamu se bo pojavil, ko ga državljan sprejme.
+414|Predlog je zavrnjen.
+415|Nisi več kandidat.
+416|Tvoj glas je zabeležen. Spremeniš ga lahko do zaprtja volitev.
+417|Davki so posodobljeni in objavljeni v uradnem listu.
+418|začasno onemogočen
+419|Ta račun je začasno onemogočen. Piši na support@econarca.com.
+420|Iskanje
+421|Kategorija
+422|Vse kategorije
+423|Išči oglase
+424|Oblikovanje
+425|Programiranje
+426|Pisanje in prevajanje
+427|Poučevanje
+428|Posel in računovodstvo
+429|Foto in video
+430|Gradnja in popravila
+431|Vodovod
+432|Elektrika
+433|Slikopleskarstvo
+434|Kuhinje in montaža
+435|Vrt
+436|Čiščenje
+437|Dom
+438|Oblačila
+439|Rokodelstvo
+440|Hrana in pijača
+441|Elektronika
+442|Lepota
+443|Kolesa in šport
+444|Glasba
+445|Knjige
+446|Pohištvo
+447|Pekarna
+448|Sadje in zelenjava
+449|Mlečni izdelki in jajca
+450|Obroki
+451|Med in marmelade
+452|Drugo
+453|Povabi
+454|Tvoja povezava za povabilo
+455|Deli to povezavo. Ljudje, ki se pridružijo prek nje, so državljani, ki si jih pripeljal ti.
+456|Državljani, ki si jih pripeljal
+457|Še nihče.
+458|Vsak mesec se 49 % dobička platforme razdeli med državljane glede na prispevek: provizije od državljanov, ki si jih pripeljal (njihovih prvih 24 mesecev), in 70 % provizij od tvoje lastne prodaje, povečano za zvestobo. Za same registracije se ne plača nič.
+459|se je pridružil
+460|Uvozna carina
+461|Za blago, kupljeno iz druge države, se plača uvozna carina državi kupca. Vsaka vlada določi svojo stopnjo, od 0 do 5 %.
+462|Izvoz
+463|Uvoz
+464|Trgovina med državami
+465|Samodejno se izplača prodajalcu dne
+466|razen če odpreš spor.
+467|Izbriši moj račun
+468|Tvoj profil, oglasi, sporočila in stran podjetja bodo odstranjeni. Naročila in ocene ostanejo brez tvojega imena. Tega ni mogoče razveljaviti.
+469|Najprej zaključi ali prekliči odprta naročila.
+470|Račun je izbrisan.
+471|Uvozna carina %
+472|zaključenih prodaj
+473|Kopiraj
+474|Plačilo po fazah (neobvezno)
+475|Za delo po korakih. Kupec vse plača na skrbniški račun in vsako fazo sprosti, ko je končana.
+476|Faza
+477|Delež %
+478|Vsaka faza potrebuje ime in delež v odstotkih.
+479|Faze so samo za storitve in delo na terenu.
+480|Uporabi dve do štiri faze po vsaj 5 %, ki skupaj dajo 100 %.
+481|Te faze ni mogoče sprostiti.
+482|Faze sproščaj po vrsti.
+483|Plačano po fazah
+484|Sprosti to fazo
+485|sproščeno
+486|na skrbniškem računu
+487|Faza je sproščena prodajalcu.
+488|Vrnjeno kupcu
+489|Časopis
+490|Obvestila in ponudbe dela državljanov, ob uradnem listu.
+491|Obvestilo
+492|Ponudba dela
+493|Iščem
+494|Dogodek
+495|Vse
+496|Objavi obvestilo
+497|Vrsta
+498|Besedilo
+499|V časopisu te države lahko objavljajo samo njeni državljani.
+500|Daj obvestilu naslov.
+501|Izberi vrsto obvestila.
+502|Omejitev so tri obvestila na dan.
+503|Tvoje obvestilo je v časopisu.
+504|Obvestilo je odstranjeno.
+505|Še ni obvestil. Objavi prvo.
+506|Beri časopis
+507|Uradni list
+508|Družba
+509|Družba je javno ime in ekipa. Vsak še vedno prejme plačilo za svoje oglase.
+510|Povabila
+511|te vabi, da se pridružiš
+512|Ustanovi družbo
+513|Ime družbe
+514|O družbi
+515|Ustanovi družbo
+516|Ljudje
+517|Ustanovitelj
+518|Član
+519|povabljen
+520|Povabi državljana
+521|Uredi družbo
+522|Zapreti to družbo? Njeni oglasi ostanejo prodajalcem.
+523|Zapri družbo
+524|Zapusti družbo
+525|Pod tem imenom se še nič ne ponuja.
+526|Ponudi pod imenom družbe
+527|Ponuja
+528|Dela pri
+529|Povabi v mojo družbo
+530|povabil čaka na tvoj odgovor.
+531|Delaj z drugimi pod enim imenom.
+532|Družba je ustanovljena. Povabi ljudi, s katerimi delaš.
+533|Shranjeno.
+534|Povabilo je poslano. Prikazalo se bo v njihovem potnem listu.
+535|Dobrodošel v družbi.
+536|Povabilo je zavrnjeno.
+537|Zapustil si družbo.
+538|Odstranjen iz družbe.
+539|Družba je zaprta.
+540|Daj družbi ime.
+541|Že pripadaš družbi. Najprej jo zapusti.
+542|Družba s tem imenom že obstaja.
+543|To lahko stori samo ustanovitelj.
+544|Noben državljan nima te številke.
+545|Družba ima lahko zaenkrat do 50 ljudi.
+546|To povabilo ni več odprto.
+547|Ustanovitelj ne more oditi. Namesto tega zapri družbo.
+548|Župan
+549|Še ni župana
+550|Župan govori v imenu mesta. Vsak mesec ga izvolijo državljani, ki tu živijo.
+551|Župana izvolijo, ko tu živijo trije državljani.
+552|državljanov živi tu
+553|Kaj boš naredil kot župan?
+554|Za sodelovanje tukaj vpiši svoje mesto v podatke.
+555|Tu še nihče ne živi.
+556|Oglasi iz tega mesta
+557|Iz tega mesta se še nič ne ponuja.
+558|To lahko storijo samo državljani, ki živijo v tem mestu.
+559|Na seznamu kandidatov si.
+560|Kandidatura je umaknjena.
+561|Tvoj glas je zabeležen.
+562|Ta kandidat ni na seznamu.
+563|Napovedana sprememba provizije
+564|Nove stopnje veljajo za naročila, kupljena od
+565|Danes
+566|Mesto, trg ali vas
+567|Vpiši svoje mesto, trg ali vas. Za zožitev seznama dodaj občino ali regijo.
+568|Imena krajev: GeoNames, CC BY 4.0.
+569|Skupine
+570|Zberite se okoli obrti, zanimanja ali kraja. Objavljaj, komentiraj in spoznaj druge člane.
+571|prošenj za včlanitev čaka na tvoj odgovor.
+572|Išči skupine
+573|Tema
+574|Vse teme
+575|Samo moja država
+576|Moje skupine
+577|Ves svet
+578|zaprta skupina
+579|članov
+580|zaprošeno
+581|Nobena skupina se ne ujema. Ustanovi prvo.
+582|Ustanovi skupino
+583|Ime skupine
+584|O čem je skupina?
+585|Za koga je?
+586|Zaprta skupina: ljudje zaprosijo za včlanitev in objave berejo samo člani
+587|Ustanovi skupino
+588|Ustanovil
+589|Za včlanitev se prijavi
+590|Zaprosi za včlanitev
+591|Pridruži se skupini
+592|Umakni prošnjo
+593|Zapusti skupino
+594|Vse skupine
+595|Deli nekaj s skupino
+596|Fotografija (neobvezno)
+597|Objavi
+598|To je zaprta skupina. Njene objave berejo samo člani.
+599|Napiši komentar
+600|Odstraniti to objavo?
+601|Odstrani objavo
+602|Še nič ni objavljeno. Bodi prvi.
+603|Člani
+604|Lastnik
+605|Uredi skupino
+606|Izbrisati to skupino in njene objave?
+607|Izbriši skupino
+608|skupin, ki jim pripadaš.
+609|Spoznaj ljudi z isto obrtjo ali zanimanjem.
+610|Obrti in gradbeništvo
+611|Kmetijstvo in vrtnarjenje
+612|Hrana in kuhanje
+613|Tehnologija
+614|Rokodelstvo in ustvarjanje
+615|Lokalno življenje
+616|Kultura in umetnost
+617|Šport in narava
+618|Učenje in jeziki
+619|Skupina je ustvarjena. Deli njeno stran, da pripelješ ljudi.
+620|V skupini si.
+621|Prošnja je poslana. Odloči lastnik skupine.
+622|Zapustil si skupino.
+623|Odstranjen iz skupine.
+624|Skupina je izbrisana.
+625|Daj skupini ime.
+626|Skupina s tem imenom že obstaja.
+627|Vodiš lahko do pet skupin.
+628|To lahko stori samo lastnik skupine.
+629|Najprej se pridruži skupini.
+630|Ta skupina ne obstaja več.
+631|Lastnik ne more oditi. Namesto tega izbriši skupino.
+632|Napiši kaj ali dodaj fotografijo.
+633|Omejitev je dvajset objav na dan.
+634|Ta objava ne obstaja več.
+635|Najprej napiši komentar.
+636|Te objave ne moreš odstraniti.
+637|Tega komentarja ne moreš odstraniti.
+638|Nakup in prodaja
+639|Moja država
+640|Celotno gospodarstvo
+641|Pomoč
+642|Kupi
+643|Stran mojega podjetja
+644|Domača stran države
+645|Moje mesto
+646|Meni
+647|Kako deluje
+648|Popelji me naokoli
+649|Vse, kar se ponuja: storitve, delo na terenu, blago iz trgovin, rabljene stvari in lokalna hrana. Filtriraj po državi, mestu, tržnici ali kategoriji.
+650|Ponudi storitev, delo, ki ga znaš opraviti, izdelek ali nekaj, česar ne potrebuješ več. Ceno določiš ti; kupci plačajo na skrbniški račun.
+651|Uredi, začasno ustavi ali izbriši, kar ponujaš, in zamenjaj fotografije.
+652|Kaj si kupil in kaj prodal. Tu označiš dostavo, potrdiš, sprostiš fazo, prekličeš, vrneš denar ali odpreš spor.
+653|Tvoje stanje in vsako plačilo noter in ven. V pilotu tu prevzameš brezplačne testne USDC.
+654|Zasebni pogovori. Nov stik najprej vpraša; ti sprejmeš ali zavrneš.
+655|Javna stran za tvojo trgovino, delavnico ali storitev, s tvojimi oglasi.
+656|Delaj z drugimi pod enim imenom. Povabi ljudi; vsak še vedno prejme plačilo za svoje oglase.
+657|Pet tržnic tvoje države, njena zakladnica, guverner in najnovejši oglasi.
+658|Vsak mesec voli guvernerja, kandidiraj in poglej davke, ki jih določi guverner.
+659|Obvestila, ponudbe dela in dogodki državljanov, ob uradnem listu.
+660|Ljudje in oglasi tvojega mesta ali vasi in izvoljeni župan.
+661|O sporih med kupcem in prodajalcem odločajo trije izžrebani državljani. Lahko si poklican.
+662|Uvozna carina, ki jo vsaka država zaračuna za blago, kupljeno v tujini, in trgovina med državami.
+663|Državljani z najboljšim ugledom, največji prispevkarji in primerjava držav.
+664|Tvoja povezava za povabilo in mesečni bonus, ki se deli z državljani, ki prinašajo resnično trgovino.
+665|Tvoj dom: identiteta, ugled, pridobljeni žigi in vrata do vsake ustanove.
+666|Fotografija, kraj, poklic, kvalifikacije, življenjepis, družbena omrežja in geslo.
+667|Kako te vidijo drugi državljani.
+668|Zemljevid: celine, države in mesta. Vstopi v katero koli odprto državo in se razglej.
+669|Vse države z njihovimi državljani, proizvodnjo in davčnimi stopnjami.
+670|Dokaz, da je vsaka enota denarja evidentirana, in vsaka napovedana sprememba provizije.
+671|Vse v Econarci in čemu služi vsak del.
+672|Kaj je Econarca, tvojih prvih deset minut in kako poteka nakup.
+673|Kratek ogled menija. Traja pol minute.
+674|Piši nam, ko kaj ni jasno ali ne deluje.
+675|Kako deluje Econarca
+676|Econarca je narod ljudi, ki med seboj trgujejo z resničnimi stvarmi: storitvami, delom na terenu, blagom iz trgovin, rabljenimi stvarmi in lokalno hrano.
+677|Si državljan svoje države. Državljani volijo guvernerja, plačajo majhen davek od tega, kar prodajo, in spore rešujejo na svojem sodišču.
+678|Med pilotom je ves denar testni USDC. Tu še nič ne stane in ne prinaša pravega denarja.
+679|Tvojih prvih deset minut
+680|Pridobi potni list
+681|Registriraj se, izberi državo in svoje mesto, trg ali vas.
+682|Odpri Denarnico in vzemi brezplačni testni denar, da preizkusiš nakup.
+683|Povej, s čim se ukvarjaš
+684|Dodaj poklic, spretnosti, fotografijo in kvalifikacije ali naloži življenjepis.
+685|Ponudi nekaj
+686|Odpri Prodaj in objavi storitev, delo, izdelek ali predmet, s fotografijami in ceno.
+687|Kupi nekaj
+688|Poišči ga v Kupi in plačaj. Denar čaka na skrbniškem računu, dokler ne dobiš tistega, za kar si plačal.
+689|Sodeluj
+690|Glasuj za guvernerja, pridruži se skupini, beri časopis.
+691|Kako poteka nakup
+692|Plačaš. Denar zapusti denarnico in čaka na skrbniškem računu. Prodajalec ga še ne more uporabiti.
+693|Prodajalec dostavi in naročilo označi kot dostavljeno, za pakete s številko za sledenje.
+694|Potrdiš in prodajalec dobi plačilo. Če 7 dni ne narediš ničesar, se naročilo sprosti samo.
+695|Če kaj ni v redu, odpri spor. Prodajalec ti lahko vrne denar ali pa odloči porota treh državljanov.
+696|Kam gre denar
+697|Kupec plača navedeno ceno. Prodajalec jo prejme, zmanjšano za provizijo platforme in davek države; oboje je prikazano pri vsakem oglasu pred nakupom.
+698|Davek gre v zakladnico države prodajalca. Stopnje so javne, guverner pa jih lahko spreminja le znotraj trdnih meja.
+699|Kaj počne vsak meni
+700|Vprašanja? Piši na
+701|Dobrodošel v Econarci
+702|Vse, kar ponujajo državljani, v tvoji bližini ali kjer koli.
+703|Ponudi svoje delo, izdelke ali stvari, ki jih ne potrebuješ več.
+704|Spremljaj, kaj si kupil in prodal. Potrdi ali odpri spor.
+705|Tvoja identiteta in vrata do ustanov tvoje države.
+706|To je tvoje stanje. Tapni, da odpreš denarnico.
+707|Vsak del Econarce z vrstico o tem, čemu služi. Tu je tudi vodič.
+708|Naprej
+709|Preskoči
+710|Končano
+711|Kaj je ta stran?
+712|Podjetja
+713|Podjetja in strokovnjaki
+714|Trgovine, delavnice, kmetije in strokovnjaki po državi, mestu in obrti.
+715|Strokovnjaki
+716|Področje
+717|Vsa področja
+718|Obrt
+719|Vse obrti
+720|Ime ali storitev
+721|ponuja
+722|Še nihče se ne ujema. Spremeni filtre.
+723|Nobeno podjetje se ne ujema. Spremeni filtre ali ustvari svoje.
+724|Obrt ali dejavnost
+725|Izberi najbližje
+726|Storitve ali izdelki, ločeni z vejicami (neobvezno)
+727|Z obrtjo se tvoja stran prikaže v imeniku podjetij pod to obrtjo in tvojim mestom.
+728|Gradnja in prenova
+729|Gradbenik
+730|Zidar
+731|Tesar in mizar
+732|Krovec
+733|Keramičar
+734|Fasader in suhomontažer
+735|Slikopleskar
+736|Polagalec talnih oblog
+737|Monter oken in vrat
+738|Izolacije in fasade
+739|Beton in temelji
+740|Postavljavec odrov
+741|Rušenje in izkopi
+742|Tlakovanje in urejanje okolice
+743|Arhitekt
+744|Statik
+745|Geodet
+746|Vodja gradbišča
+747|Notranji oblikovalec
+748|Inštalacije in popravila na domu
+749|Vodovodar
+750|Električar
+751|Inštalater ogrevanja
+752|Plinski inštalater
+753|Klimatizacija in prezračevanje
+754|Monter sončnih panelov
+755|Ključavničar
+756|Popravila gospodinjskih aparatov
+757|Hišnik za vse
+758|Dimnikar
+759|Zatiranje škodljivcev
+760|Monter alarmov in kamer
+761|Vrtanje vodnjakov in vodovodni sistemi
+762|Serviser dvigal
+763|Čiščenje, vrt in gospodinjstvo
+764|Čiščenje stanovanj
+765|Čiščenje pisarn in poslovnih prostorov
+766|Pranje oken
+767|Čiščenje preprog in oblazinjenega pohištva
+768|Pranje in likanje
+769|Vrtnar
+770|Arborist
+771|Gospodinjska pomočnica
+772|Selitve
+773|Odvoz odpadkov in gradbenega materiala
+774|Pluženje snega
+775|Vozila in prevoz
+776|Avtomehanik
+777|Avtoelektričar
+778|Kleparstvo in ličarstvo
+779|Vulkanizer
+780|Avtopralnica in poglobljeno čiščenje
+781|Tehnični pregled
+782|Popravila motorjev
+783|Popravila koles
+784|Taksi in zasebni voznik
+785|Kurirska dostava
+786|Tovorni prevoz
+787|Voznik avtobusa
+788|Vleka in pomoč na cesti
+789|Učitelj vožnje
+790|Najem avtomobilov in kombijev
+791|Popravila kmetijskih strojev
+792|Popravila in servis plovil
+793|Kmetijstvo, gozdarstvo in ribištvo
+794|Poljedelec
+795|Zelenjadar
+796|Sadjar
+797|Živinorejec
+798|Mlečna živinoreja
+799|Perutnina in jajca
+800|Čebelar
+801|Vinogradnik
+802|Pastir
+803|Ribič in ribogojec
+804|Gozdar in sekač
+805|Drevesnica
+806|Kmetijske storitve
+807|Gojitelj gob
+808|Gojitelj zelišč in cvetja
+809|Agronom
+810|Slaščičarna in torte
+811|Mesar
+812|Sirar
+813|Restavracija
+814|Kavarna
+815|Hitra hrana in hrana za s seboj
+816|Catering
+817|Kuhar
+818|Natakar za šankom in barist
+819|Natakar
+820|Ozimnica in domača hrana
+821|Pivovarna, vinarna ali žganjarna
+822|Trgovina z živili
+823|Stojnica na tržnici
+824|Mlinar
+825|Sladoled in sladkarije
+826|Trgovine in blago
+827|Oblačila in obutev
+828|Elektronika in telefoni
+829|Računalniki in dodatki
+830|Izdelki za dom in vrt
+831|Gradbeni material
+832|Orodje in železnina
+833|Knjige in pisarniški material
+834|Igrače in otroška oprema
+835|Športna oprema
+836|Kozmetika in parfumi
+837|Nakit in ure
+838|Cvetje in rastline
+839|Oprema za hišne ljubljenčke
+840|Lekarna in zdravstveni izdelki
+841|Starine in zbirateljski predmeti
+842|Avtodeli
+843|Trgovina z rabljenim blagom
+844|Darila in spominki
+845|Glasbila
+846|Spletna trgovina
+847|Obrt in proizvodnja
+848|Krojač in šivilja
+849|Čevljar
+850|Izdelovalec pohištva
+851|Kovač in kovinar
+852|Varilec
+853|Lončar in keramika
+854|Steklar
+855|Zlatar
+856|Usnjar
+857|Tapetnik
+858|Tiskarna
+859|Kamnosek
+860|Pletenje in tekstil
+861|Izdelava sveč in mila
+862|Izdelovalec igrač
+863|Strojnik in operater CNC
+864|3D-tisk
+865|Proizvodnja embalaže
+866|Tovarniški delavec
+867|Urar
+868|Popravila telefonov in elektronike
+869|Tehnologija in programska oprema
+870|Razvijalec programske opreme
+871|Spletni razvijalec
+872|Razvijalec mobilnih aplikacij
+873|Razvijalec iger
+874|Analitik podatkov
+875|Inženir umetne inteligence in strojnega učenja
+876|Sistemski skrbnik
+877|Strokovnjak za kibernetsko varnost
+878|Računalniška podpora in popravila
+879|Monter omrežij
+880|Skrbnik podatkovnih zbirk
+881|Preizkuševalec programske opreme
+882|Oblikovalec UX in UI
+883|Inženir elektronike in vgrajenih sistemov
+884|Inženir robotike
+885|Storitve v oblaku in gostovanje
+886|Oblikovanje, mediji in umetnost
+887|Grafični oblikovalec
+888|Ilustrator
+889|Fotograf
+890|Snemalec in montažer
+891|Animator in 3D-umetnik
+892|Glasbenik
+893|Pevec
+894|DJ in tonski tehnik
+895|Igralec in izvajalec
+896|Slikar in kipar
+897|Pisec in tekstopisec
+898|Novinar
+899|Prevajalec in tolmač
+900|Govorec za sinhronizacijo
+901|Modni oblikovalec
+902|Tetovator
+903|Urednik in lektor
+904|Trženje in prodaja
+905|Digitalni marketing
+906|Upravljavec družbenih omrežij
+907|Strokovnjak za SEO
+908|Oglaševanje
+909|Odnosi z javnostmi
+910|Prodajni zastopnik
+911|Tržne raziskave
+912|Organizator dogodkov
+913|Svetovalec za blagovne znamke
+914|Klicni center in podpora strankam
+915|Posel, finance in pravo
+916|Računovodja
+917|Knjigovodja
+918|Davčni svetovalec
+919|Revizor
+920|Odvetnik
+921|Notar
+922|Finančni svetovalec
+923|Zavarovalni zastopnik
+924|Poslovni svetovalec
+925|Zaposlovanje in kadri
+926|Vodja projektov
+927|Virtualni asistent
+928|Tajnik in pisarniška administracija
+929|Nepremičninski posrednik
+930|Upravnik nepremičnin
+931|Carinski posrednik
+932|Kreditni posrednik
+933|Ustanovitelj ali direktor podjetja
+934|Izobraževanje in usposabljanje
+935|Učitelj
+936|Zasebni inštruktor
+937|Učitelj jezikov
+938|Učitelj glasbe
+939|Vzgojitelj v vrtcu
+940|Visokošolski predavatelj
+941|Poklicni predavatelj
+942|Športni trener
+943|Učitelj plesa
+944|Priprava na izpite
+945|Specialni pedagog
+946|Knjižničar
+947|Avtor spletnih tečajev
+948|Zdravje in oskrba
+949|Zdravnik
+950|Zobozdravnik
+951|Medicinska sestra
+952|Farmacevt
+953|Fizioterapevt
+954|Psiholog in terapevt
+955|Optik
+956|Dietetik
+957|Babica
+958|Oskrba starejših
+959|Varuška
+960|Maser
+961|Veterinar
+962|Zobotehnik
+963|Reševalec
+964|Logoped
+965|Laborant v medicinskem laboratoriju
+966|Lepota in dobro počutje
+967|Frizer
+968|Brivec
+969|Kozmetičarka
+970|Manikura in pedikura
+971|Vizažist
+972|Wellness in savna
+973|Osebni trener
+974|Inštruktor joge in pilatesa
+975|Turizem, gostinstvo in dogodki
+976|Hotel ali penzion
+977|Turistična kmetija
+978|Turistični vodnik
+979|Turistična agencija
+980|Načrtovalec dogodkov
+981|Poročne storitve
+982|Animator za otroke
+983|Najem prostorov
+984|Kamp
+985|Gorski in smučarski vodnik
+986|Receptor
+987|Energetika, industrija in okolje
+988|Inženir elektrotehnike
+989|Inženir strojništva
+990|Kemijski inženir
+991|Gradbeni inženir
+992|Industrijski tehnik
+993|Rudarstvo in kamnolomi
+994|Nafta in plin
+995|Obnovljiva energija
+996|Voda in kanalizacija
+997|Recikliranje in ravnanje z odpadki
+998|Okoljski svetovalec
+999|Laborant
+1000|Kontrolor kakovosti
+1001|Strokovnjak za varnost pri delu
+1002|Logistika in trgovina
+1003|Skladiščnik
+1004|Špediter
+1005|Trgovec na debelo
+1006|Pakirec
+1007|Dispečer
+1008|Poštne storitve
+1009|Ladijske in pristaniške storitve
+1010|Letalske storitve
+1011|Železniške storitve
+1012|Voznik viličarja
+1013|Javna služba in skupnost
+1014|Javni uslužbenec
+1015|Socialni delavec
+1016|Varnostnik
+1017|Gasilec in reševalec
+1018|Policist
+1019|Vojska
+1020|Duhovnik
+1021|Delavec v dobrodelni ali nevladni organizaciji
+1022|Pogrebne storitve
+1023|Organizator skupnosti
+1024|Živali in hišni ljubljenčki
+1025|Šolanje psov
+1026|Striženje živali
+1027|Varstvo živali in sprehajanje psov
+1028|Vzreditelj živali
+1029|Jahalna šola in hlev
+1030|Podkovač
+1031|Znanost in raziskave
+1032|Raziskovalec
+1033|Biolog
+1034|Kemik
+1035|Fizik
+1036|Matematik in statistik
+1037|Geolog
+1038|Ekonomist
+1039|Zgodovinar in arheolog
+1040|Meteorolog
+1041|Študent
+1042|Upokojenec
+1043|Gospodinja ali gospodinjec
+1044|Iskalec zaposlitve
+1045|Pomožni delavec
+1046|Sezonski delavec
+1047|Samostojni delavec
+1048|Drug poklic
+1049|Prikaži stran mojega podjetja v Googlu in drugih iskalnikih
+1050|Prikaži moj profil v Googlu in drugih iskalnikih
+1051|Prikaži moje oglase v Googlu in drugih iskalnikih
+1052|Odločaš ti. Vsako možnost lahko kadar koli izklopiš; iskalniki stran odstranijo ob naslednjem obisku.
+1053|Pošiljanje …
+1054|Nalaganje
+1055|Fotografija je večja od 20 MB. Izberi manjšo.
+1056|Ni poslano. Preveri povezavo in poskusi znova.
+1057|kaj je ta ustanova
+1058|Čemu služi
+1059|Kdo jo vodi
+1060|Kaj lahko počneš tukaj
+1061|Denar
+1062|Dom tvojega naroda: njegove tržnice, ustanove in ljudje.
+1063|Državljani. Vsak mesec izvolijo guvernerja; države nihče ne poseduje.
+1064|Prebrskaj pet tržnic, vstopi v ustanove, spoznaj podjetja in skupine, beri časopis.
+1065|Majhen davek od vsake prodaje gre v zakladnico države. Državljani odločajo, kako ga porabiti.
+1066|Kjer se vlada državi: volitve, davki in uradni list.
+1067|Guverner, ki ga državljani izvolijo za en mesec, vsak z enim glasom.
+1068|Glasuj, kandidiraj, predlagaj drugega državljana in beri vsako odločitev v uradnem listu.
+1069|Guverner določi davek na prodajo (storitve od 1 do 5 %, blago od 0,5 do 2 %) in uvozno carino (od 0 do 5 %). Denar gre v zakladnico, nikoli guvernerju.
+1070|Javni denar države: vsaka pobrana in vsaka porabljena enota, odprto.
+1071|Guverner predlaga vsako plačilo; državljani ga z glasovanjem odobrijo ali zavrnejo.
+1072|Poglej, od kod je prišel denar, glasuj o predlogih porabe in preveri vsako plačilo.
+1073|Dovoljenih je samo pet namenov: podpore novincem, promocija lokalnih prodajalcev, usposabljanje, nagrade natečajev in javna dela. Guverner iz nje ne more biti plačan.
+1074|Kjer se rešuje nesoglasje med kupcem in prodajalcem.
+1075|Trije izžrebani državljani za vsako zadevo. Ne upravljavec, ne guverner.
+1076|Če si poklican, preberi obe strani in glasuj. Če si v sporu, predstavi svoje stališče pri naročilu.
+1077|Sporno plačilo ostane na skrbniškem računu, dokler porota ne odloči, kdo ga dobi. Porotniki še niso plačani.
+1078|Meja med državami: koliko vsaka zaračuna za blago, kupljeno v tujini.
+1079|Guverner vsake države določi njeno uvozno carino, med 0 in 5 %.
+1080|Primerjaj carine in poglej, koliko vsaka država prodaja drugim in od njih kupuje.
+1081|Carino plača kupec poleg cene in gre v zakladnico države kupca. Storitve prosto prečkajo meje.
+1082|Oglasna deska države: obvestila, ponudbe dela, povpraševanja in dogodki.
+1083|Vsak državljan lahko objavi do tri obvestila na dan. Uradni list ob njih je uradni zapis.
+1084|Objavi obvestilo, odgovori nanj s sporočilom in spremljaj, kaj je odločila vlada.
+1085|Objava je brezplačna.
+1086|Javni podatki celotnega gospodarstva, enaki za vse.
+1087|Nihče jih ne ureja: izračunani so iz glavne knjige in naročil.
+1088|Poglej, koliko se proizvede in proda, kje in kako se države primerjajo.
+1089|Vsak prikazani znesek je med pilotom v testnih USDC.
+1090|Tvoje mesto, trg ali vas: ljudje, podjetja in oglasi.
+1091|Župan, ki ga izvolijo vsak mesec, ko tu živijo trije državljani.
+1092|Poišči lokalna podjetja in sosede, kandidiraj za župana, glasuj.
+1093|Mesto še nima svojega proračuna; javni denar hrani zakladnica države.
+1094|Dokaz, da se denar ujema.
+1095|Sama glavna knjiga: vsako plačilo je zapisano dvakrat in vsote se morajo ujemati.
+1096|Preveri, da je izdani denar enak hranjenemu, in poglej vsako napovedano spremembo provizije.
+1097|Provizija platforme (od 1,5 do 5 % glede na tržnico) plača strežnike, razvoj in podporo; 49 % dobička se deli z državljani prek bonusa za prispevek.
+1098|Vsaka država porablja zakladnico samo z javnim glasovanjem: guverner predlaga plačilo, državljani pa ga odobrijo ali zavrnejo.
+1099|Javni denar države: od kod je prišel in poraba, o kateri glasujejo državljani.
+1100|Čaka na glasovanje
+1101|Prihodki po viru
+1102|Davek na
+1103|Skupaj pobrano
+1104|Izplačano
+1105|Predlogi porabe
+1106|Predlog je sprejet z več glasovi za kot proti in vsaj tremi glasujočimi. Takrat se plačilo izvede samodejno.
+1107|za
+1108|Glasovanje se zapre
+1109|Za
+1110|Proti
+1111|Umakni predlog
+1112|Še ni predlogov.
+1113|Predlagaj plačilo
+1114|Namen
+1115|Znesek (USDC)
+1116|Prejemnik (številka državljana)
+1117|Zakaj to plačilo?
+1118|Eno plačilo je lahko največ 30 % zakladnice.
+1119|Guverner ne more biti prejemnik.
+1120|Odločeni predlogi
+1121|Še ni bilo nobenega plačila.
+1122|Zadnja gibanja
+1123|Še se ni nič premaknilo.
+1124|Podpore novincem
+1125|Promocija lokalnih prodajalcev
+1126|Usposabljanje
+1127|Nagrade natečajev
+1128|Javna dela
+1129|zavrnjeno
+1130|poteklo
+1131|umaknjeno
+1132|Plačilo lahko predlaga samo guverner.
+1133|Izberi namen.
+1134|Prejemnik mora biti državljan te države.
+1135|Pojasni plačilo v enem ali dveh stavkih.
+1136|Vpiši znesek, ki ga zakladnica lahko pokrije.
+1137|Hkrati so lahko odprti največ trije predlogi.
+1138|Ta predlog je zaprt.
+1139|Prejemnik ne more glasovati o tem plačilu.
+1140|Predlog je objavljen. Državljani lahko glasujejo tri dni.
+1141|Predlog je umaknjen.
+1142|Naslov moje javne strani
+1143|Naslov strani mojega podjetja
+1144|Črke, številke in vezaji. To je povezava, ki jo deliš.
+1145|Povezava za deljenje
+1146|Dodaj izdelek ali storitev
+1147|Za naslov uporabi 3 do 30 črk, številk ali vezajev.
+1148|Ta naslov je zaseden. Izberi drugega.
+1149|Za naslov podjetja uporabi 3 do 40 črk, številk ali vezajev.
+1150|Srednja Amerika in Karibi
+1151|Na voljo sem za delo
+1152|Kakšno delo, kdaj in kje
+1153|Polaganje ploščic in slikopleskarstvo, ob vikendih, do 30 km od Maribora
+1154|Strani podjetja ne potrebuješ. Državljani, ki iščejo delavce, te vidijo pod Podjetja, Strokovnjaki, Na voljo za delo.
+1155|Prikaži moj življenjepis na javni strani
+1156|Prikaži moj profil in življenjepis v Googlu in drugih iskalnikih
+1157|Moj življenjepis
+1158|Delovne izkušnje, izobrazba in jeziki. Dodaj jih ročno ali jih preberi iz datoteke življenjepisa v Podatkih v potnem listu.
+1159|Delovne izkušnje
+1160|Izobrazba
+1161|Jeziki
+1162|Dodaj delovne izkušnje
+1163|Dodaj izobrazbo
+1164|Dodaj jezik
+1165|Raven
+1166|materni, tekoče, B2
+1167|Delovno mesto
+1168|Tečaj ali naziv
+1169|Delodajalec
+1170|Šola ali univerza
+1171|Mesto in država
+1172|Od leta
+1173|Do leta
+1174|prazno = do zdaj
+1175|Kaj si delal
+1176|Kaj si študiral
+1177|Dodaj v življenjepis
+1178|zdaj
+1179|Na voljo za delo
+1180|Tvoj življenjepis tu vidiš samo ti. Vklopi ga v Mojih podatkih, da ga vidijo vsi.
+1181|V tej datoteki nismo našli datiranih vrstic o delu ali izobrazbi. Dodaš jih lahko ročno pod Moj življenjepis.
+1182|Napiši vsaj naslov.
+1183|Tvoj življenjepis ima že 60 vrstic. Najprej odstrani eno.
+1184|Dodano v življenjepis.
+1185|Vrstica življenjepisa je shranjena.
+1186|Odstranjeno iz življenjepisa.
+1187|V zakladnici
+1188|Vsako zaključeno naročilo plača državi majhen davek, kupci iz tujine pa plačajo uvozno carino. Ta denar tu čaka, dokler državljani ne odločijo, kako ga porabiti.
+1189|Od kod prihaja
+1190|Izplačano z odločitvijo državljanov
+1191|Kako se porabi denar
+1192|Nihče ne porablja zakladnice sam. Vsak krog gre skozi pet korakov, vsak z rokom, in vsak korak je javen.
+1193|Zdaj, do
+1194|Krog
+1195|Preberi spodnje predloge in podpri tiste, ki jih želiš. Ko se dnevi za predloge končajo, gre naprej pet najbolj podprtih.
+1196|Proračun tega kroga
+1197|polovica zakladnice
+1198|Guverner in svet odločita, koliko proračuna kroga dobi vsak od petih. Zneski gredo na glasovanje državljanov, ko jih podpišeta guverner in večina sveta. Če ne odločijo pravočasno, se zneski določijo sorazmerno s podporo, ki jo je dobil vsak predlog.
+1199|Doslej določeno
+1200|zaprošeno
+1201|Shrani in podpiši zneske
+1202|Podpiši razdelitev
+1203|Podpisal
+1204|od
+1205|Tako guverner in svet predlagata razdelitev denarja. Glasuj za izplačilo ali proti, da denar ostane v zakladnici. Odloča vsaj 51 % uteženih glasov; glasovati mora vsaj pet državljanov.
+1206|Guverner ni odločil pravočasno, zato so bili zneski določeni sorazmerno s podporo.
+1207|Skupaj
+1208|glasujočih
+1209|Za, izplačaj
+1210|Proti, obdrži denar
+1211|Spremeniš ga lahko do zaprtja glasovanja.
+1212|Tvoj glas ima težo
+1213|Raste s tvojim ugledom, do trikrat.
+1214|Predlogi
+1215|Zadnjih pet
+1216|Denar gre za
+1217|podpora
+1218|Umakni
+1219|Podprto
+1220|V tem krogu še ni predlogov. Prvega lahko vloži vsak državljan z nazivom Prebivalec.
+1221|Predlagaj, kako porabiti denar
+1222|Za kaj je denar?
+1223|Kaj bo denar plačal in kaj dobijo državljani?
+1224|Kdo dobi denar?
+1225|Podjetje iz te države
+1226|Državljan
+1227|Zaprošeni znesek (USDC)
+1228|Do proračuna kroga
+1229|En predlog na državljana na krog. Guverner in svet ne moreta prejeti denarja.
+1230|Objavi predlog
+1231|Za predlaganje potrebuješ naziv Prebivalec (20 točk ugleda) in 14 dni državljanstva. Do takrat lahko predloge podpiraš.
+1232|Guverner in svet
+1233|Izvoljeni guverner imenuje do štiri svetovalce. Skupaj določijo zneske v 3. koraku; nihče od njih ne sme prejeti denarja iz kroga niti o njem glasovati.
+1234|poglej profil
+1235|Še ni guvernerja: zneski se določijo sorazmerno s podporo.
+1236|svetovalec
+1237|Ni imenovanih svetovalcev.
+1238|Imenuj svetovalca
+1239|Proti lažnim računom
+1240|Vsak glas šteje glede na ugled državljana, od 1 do 3-krat. Nov račun brez zaključenega naročila, glasu ali porotniške službe šteje 0.
+1241|Računi štejejo od svojega 14. dne.
+1242|Več računov, registriranih iz istega omrežja, šteje skupaj enkrat.
+1243|Kdor bi prejel denar, ga ne more podpreti niti zanj glasovati, prav tako ne računi iz njegovega omrežja.
+1244|Guverner in svet ne moreta prejeti denarja iz krogov, o katerih odločata.
+1245|Vsako plačilo je javni zapis v glavni knjigi z imenom prejemnika.
+1246|Kaj pomeni vsak namen
+1247|Kam je šel denar
+1248|Pretekli krogi
+1249|Zadnja gibanja na računu zakladnice
+1250|Nova peč za vaško pekarno
+1251|Številka državljana ali javni naslov, na primer EA00000012
+1252|Številka državljana ali javni naslov
+1253|Podpore podjetjem
+1254|Denar za ustanovitev ali rast podjetja državljana: orodje, zaloga, delavnica, spletna stran.
+1255|Pomoč novincem
+1256|Prva spodbuda za državljane, ki so pravkar prišli: njihovo prvo orodje ali prvi oglas.
+1257|Delo, opravljeno za vse v mestu ali vasi, plačano državljanu, ki ga opravi: čiščenje, popravila, sajenje.
+1258|Usposabljanja in tečaji
+1259|Tečaj, ura ali potrdilo za državljane, ki se želijo naučiti obrti.
+1260|Oglaševanje, ki pripelje kupce k prodajalcem države.
+1261|Natečaji in nagrade
+1262|Natečaj z nagradami: najboljša trgovina, najboljša fotografija, najboljša ocena meseca.
+1263|Skupnost in kultura
+1264|Dogodki, skupine, lokalni časopisi in drugo, kar povezuje državljane.
+1265|Vsak državljan predlaga, kako porabiti denar in kdo ga dobi. Državljani podpirajo predloge, ki so jim všeč.
+1266|Zadnjih pet
+1267|Naprej gre pet najbolj podprtih predlogov.
+1268|Zneski
+1269|Guverner in svet določita, koliko dobi vsak od petih.
+1270|Glasovanje državljanov
+1271|Vsak državljan glasuje o razdelitvi. Odloča vsaj 51 % uteženih glasov.
+1272|Plačilo
+1273|Denar gre iz zakladnice vsaki navedeni osebi, v javni glavni knjigi.
+1274|Svet imenuje samo guverner.
+1275|Guverner že vodi svet.
+1276|Svet ima največ štiri svetovalce.
+1277|Svetovalec mora biti državljan te države z ugledom.
+1278|Svetovalec ne sme biti registriran iz guvernerjevega omrežja.
+1279|To lahko stori samo guverner ali svetovalec.
+1280|Predlogi za ta krog so zaprti. Naslednji krog se odpre po glasovanju.
+1281|Za predlaganje potrebuješ naziv Prebivalec (20 točk ugleda) in 14 dni državljanstva.
+1282|Izberi, za kaj je denar.
+1283|Daj predlogu naslov in v nekaj stavkih pojasni, kaj denar plača in kaj dobijo državljani.
+1284|V tem krogu že imaš predlog.
+1285|Ta stran podjetja ne obstaja.
+1286|Denar mora iti državljanu ali podjetju iz te države.
+1287|Guverner in svet ne moreta prejeti denarja iz kroga, o katerem odločata.
+1288|Podpora temu predlogu je zaprta.
+1289|Ne moreš podpreti predloga, ki plača tebi ali tvojemu omrežju.
+1290|Umakne ga lahko samo avtor, in to le, dokler so predlogi odprti.
+1291|Zneski se določajo samo v 3. koraku kroga.
+1292|Zneske določa samo guverner.
+1293|Dodeli znesek vsaj enemu predlogu.
+1294|Še ni razdelitve za podpis.
+1295|Razdelitev podpišejo samo člani sveta.
+1296|Trenutno ni razdelitve za glasovanje.
+1297|Guverner in svet določita zneske; glasovanje pripada drugim državljanom.
+1298|Iz te razdelitve bi prejel denar, zato o njej ne glasuješ.
+1299|Sodelujejo samo državljani te države.
+1300|Ta račun ne sodeluje.
+1301|Tvoj glas šteje od tvojega 14. dne državljanstva.
+1302|Tvoj glas šteje, ko imaš ugled: zaključeno naročilo, glas ali porotniško službo.
+1303|Predlog je objavljen. Državljani ga lahko podpirajo do konca dni za predloge.
+1304|Podpora je umaknjena.
+1305|Zneski so shranjeni in podpisani. Na glasovanje državljanov gredo, ko jih podpiše večina sveta.
+1306|Podpisal si razdelitev.
+1307|Tvoj glas je zabeležen. Spremeniš ga lahko do zaprtja glasovanja.
+1308|Svetovalec je imenovan.
+1309|Odstranjen iz sveta.
+1310|Državljani. Kdor koli predlaga namen, pet najbolj podprtih gre naprej, guverner in njegov svet določita zneske, vsi državljani pa glasujejo o razdelitvi.
+1311|Predlagaj namen (podpora podjetju, javna dela, usposabljanje in drugo), podpiraj predloge, glasuj o razdelitvi in preveri vsako plačilo.
+1312|Sedem namenov, od podpor podjetjem do skupnosti in kulture. Guverner in svet ne moreta prejeti denarja, glasovi pa so uteženi z ugledom, zato lažni računi ne štejejo.
+1313|Javni denar države: od kod prihaja, kako se državljani odločijo, da ga porabijo, in kam je šel.
+1314|Kaj te danes čaka, tvoj denar in tvoja država.
+1315|Živijo
+1316|Te čaka
+1317|do
+1318|Tvoj denar
+1319|Tvoje ponudbe
+1320|Odprta naročila
+1321|Nič te ne čaka. Ponudi kaj ali poglej, kaj prodajajo sosedje.
+1322|Naročila za dostavo
+1323|Dostave za potrditev
+1324|Zadeve, ki čakajo na tvojo razsodbo
+1325|Neprebrana sporočila
+1326|Glasuj o razdelitvi zakladnice
+1327|Podpri predlog za zakladnico
+1328|Še ni fotografij. Oglasi s fotografijami se bolje prodajajo.
+1329|Prodajalec ni dodal fotografij.
+1330|Kako deluje prodaja
+1331|Objaviš
+1332|Tvoja ponudba se prikaže na tržnici, ki jo izbereš, v tvoji državi in na strani tvojega podjetja.
+1333|Kupec plača na skrbniški račun
+1334|Denar je varno shranjen, dokler delo ali blago ni dostavljeno. Medtem ga nihče ne more porabiti.
+1335|Dostaviš
+1336|Naročilo označi kot dostavljeno. Pri velikih delih ceno razdeli na faze; vsaka faza se plača, ko je končana.
+1337|Prejmeš plačilo
+1338|Ko kupec potrdi ali samodejno po 7 dneh brez pritožbe.
+1339|Provizije po tržnici
+1340|Tvoja država vzame tudi majhen davek od vsake zaključene prodaje, ki ga določi izvoljeni guverner. Gre v zakladnico.
+1341|Domača stran
+1342|Econarca je za kratek čas v vzdrževanju. Lahko si ogleduješ; spremembe so začasno ustavljene.
+1343|Mesto
+1344|Trg
+1345|Stari videz
+1346|Pošiljanje.
+1347|Mesto
+1348|Tapni stavbo, da vstopiš.
+1349|Na mestnem trgu
+1350|Kraji v mestu
+1351|Izberi svojo državo
+1352|Poišči državo
+1353|Zemljevid sveta. Povleci za premik, pomikaj ali stisni za povečavo, tapni državo.
+1354|Nalaganje zemljevida
+1355|Povečaj
+1356|Pomanjšaj
+1357|Ves svet
+1358|Vse države kot seznam
+1359|Kaj je novega pri tvojem delu ali v tvojem mestu?
+1360|Fotografija
+1361|Objavi kot
+1362|da lahko objavljaš, všečkaš in komentiraš.
+1363|komentarjev
+1364|Na trgu je tiho. Objavi prvi.
+1365|Starejše objave
+1366|Po mestu
+1367|Oznani to tudi na mestnem trgu
+1368|Nekaj besed za trg (neobvezno)
+1369|Mestna hiša
+1370|Voli guvernerja, spremljaj delo sveta in davke, ki jih določa.
+1371|Denar države: kaj je prišlo in za kaj so se ga državljani odločili porabiti.
+1372|Sodna palača
+1373|Trije izžrebani državljani rešujejo spore med kupcem in prodajalcem.
+1374|Pet stojnic: delo na spletu, delo na tvojem naslovu, trgovine, rabljeno, lokalna hrana.
+1375|Cehovski dom
+1376|Vsako podjetje in vsak strokovnjak v državi, po obrti in mestu.
+1377|Mestni trg
+1378|Kaj danes objavljajo državljani in podjetja. Povej kaj, všečkaj, komentiraj.
+1379|Tvoja naročila: dostavi, potrdi, sprosti fazo, odpri spor.
+1380|Banka
+1381|Tvoja denarnica: stanje, vsako plačilo, brezplačni testni denar v pilotu.
+1382|Obvestila, delo in dogodki, ob uradnem listu.
+1383|Klubi
+1384|Skupine okoli obrti, konjička ali kraja.
+1385|Pristanišče
+1386|Trgovina z drugimi državami in carina, ki jo zaračuna vsaka.
+1387|Observatorij
+1388|Podatki celotnega gospodarstva, izračunani iz glavne knjige.
+1389|Ta račun ne more objavljati.
+1390|Prosto mesto
+1391|Guverner imenuje do štiri svetovalce izmed državljanov z dobrim ugledom. Skupaj določijo, koliko dobi vsak namen proračuna; nato glasujejo državljani.
+1392|Volitve v svet
+1393|Štiri mesta. Vsak državljan ima en glas za svet; izvoljeni so štirje z največ glasovi.
+1394|Kandidiraj za svet
+1395|V čigavem imenu boš govoril v svetu?
+1396|Na vsakih volitvah lahko kandidiraš za eno funkcijo. Kandidatura za svet te odstrani s seznama kandidatov za guvernerja.
+1397|Član sveta
+1398|Državljani izvolijo štiri člane sveta, vsak z enim glasom, da svet govori v imenu več ljudi kot le večine. Z guvernerjem določijo, koliko dobi vsak namen proračuna; nato glasujejo državljani.
+1399|Državljani vsak mesec izvolijo guvernerja in štiri člane sveta. Skupaj določijo zneske v 3. koraku; nihče od njih ne sme prejeti denarja iz kroga niti o njem glasovati.
+1400|Odstopi
+1401|Svet še ni izvoljen. Naslednje volitve bodo zapolnile mesta.
+1402|Kandidiraš za svet.
+1403|Odstopil si iz sveta.
+1404|Člane sveta izvolijo državljani. Odstopi lahko samo član sam.
+1405|Druga država
+1406|Objavljaš na trgu druge države. To lahko storiš trikrat na dan.
+1407|Bodi prijazen in ostani pri temi. Grobe besede, ponavljajoče se objave in poplave povezav se ustavijo samodejno.
+1408|urejeno
+1409|Možnosti
+1410|Odzivi
+1411|Deli
+1412|Povezava je kopirana.
+1413|Tukaj si
+1414|Prejšnja fotografija
+1415|Naslednja fotografija
+1416|Celozaslonski način
+1417|mesec
+1418|Pilot: cene so v testnih USDC. Pravi denar tu ne menja lastnika; če se dobite v živo, se lahko dogovorite tudi za plačilo v lokalni valuti.
+1419|za
+1420|podrobnosti
+1421|Deli v eni od svojih skupin
+1422|Skupina
+1423|Nekaj besed (neobvezno)
+1424|Deli v skupini
+1425|Več od tega prodajalca
+1426|Kopiraj povezavo
+1427|Kje se delo opravlja ali kje si je predmet mogoče ogledati. Kupci iščejo po mestu.
+1428|Piši, kolikor potrebuješ. Prazna vrstica začne nov odstavek; vrstica, ki se začne z -, postane točka seznama.
+1429|Fotografije (do 12)
+1430|Nekatere besede niso bile sprejete. Mirnejša različica je v polju: preveri jo in objavi znova.
+1431|Preveč povezav v eni objavi. Obdrži največ tri.
+1432|Prosimo, ne piši vsega z velikimi črkami.
+1433|Prosimo, ne ponavljaj istega znaka ali besede velikokrat.
+1434|To besedilo si že objavil. Spremeni ga ali objavi kaj novega.
+1435|Na trgu druge države lahko objaviš trikrat na dan.
+1436|To objavo lahko spremeni samo avtor.
+1437|Ta komentar si tu že napisal.
+1438|Preveč komentarjev v kratkem času. Malo počakaj in poskusi znova.
+1439|Ta komentar lahko spremeni samo avtor.
+1440|To besedilo si že objavil v tej skupini.
+1441|Ta ponudba je bila v tej skupini deljena v zadnjih sedmih dneh.
+1442|Vpiši veljaven znesek
+1443|Znesek mora biti med 0,01 in 1.000.000
+1444|Vpiši veljaven e-poštni naslov
+1445|Vpiši prikazno ime
+1446|To naročilo ni v sporu.
+1447|Delilnica testnih USDC je zaenkrat zaprta.
+1448|Testni USDC so za ta račun že prevzeti
+1449|Skrbniškega računa ni mogoče izbrisati s spletne strani.
+1450|Oglasa ni mogoče najti
+1451|Ne moreš kupiti svojega oglasa
+1452|Tega naročila ni mogoče označiti kot dostavljeno
+1453|Tega naročila ni mogoče potrditi
+1454|Za to naročilo ni mogoče vrniti denarja
+1455|Preklicati je mogoče samo naročilo, ki še ni dostavljeno.
+1456|V enem ali dveh stavkih povej, kaj je šlo narobe.
+1457|Za to naročilo ni mogoče odpreti spora.
+1458|Izberi tržnico
+1459|Vpiši naslov
+1460|Vpiši mesto, trg ali vas, kjer se to ponuja.
+1461|Nekatere besede v naslovu ali opisu niso bile sprejete. Prosimo, napiši jih drugače.
+1462|Ta ponudba ni več na voljo.
+1463|Vpiši številko državljana osebe, ki jo predlagaš.
+1464|Neznano dejanje.
+1465|Najprej izberi datoteko življenjepisa.
+1466|V tem življenjepisu nismo našli nič uporabnega. Izpolni polja ročno ali poskusi s PDF-jem s pravim besedilom.
+1467|Napačno geslo. Nič ni bilo spremenjeno.
+1468|Napiši razlog za to spremembo. Nič ni bilo spremenjeno.
+1469|To ni videti kot Googlova potrditvena koda.
+1470|Hiše in stanovanja
+1471|Avtomobili in vozila
+1472|Stanovanja, hiše, zemljišča in pisarne za prodajo ali najem, od lastnikov in agencij.
+1473|Avtomobili, motorji, kombiji in deli, od lastnikov in trgovcev.
+1474|Programska oprema in aplikacije
+1475|Licence za programsko opremo
+1476|Stanovanja
+1477|Hiše
+1478|Zemljišča
+1479|Pisarne in lokali
+1480|Sobe
+1481|Počitniške hiše
+1482|Avtomobili
+1483|Motorji
+1484|Kombiji in tovornjaki
+1485|Kmetijski stroji
+1486|Deli in oprema
+1487|Plovila
+1488|Prodaja ali najem
+1489|Površina (m²)
+1490|Nadstropje
+1491|Leto gradnje
+1492|Ogrevanje
+1493|Znamka
+1494|Model
+1495|Prevoženi kilometri
+1496|Gorivo
+1497|Menjalnik
+1498|Naprodaj
+1499|Za najem, na mesec
+1500|Bencin
+1501|Dizel
+1502|Hibrid
+1503|Električni
+1504|Avtoplin (LPG)
+1505|Ročni
+1506|Samodejni
+1507|Všeč mi je
+1508|Obožujem
+1509|Smešno
+1510|Presenetljivo
+1511|Žalostno
+1512|Bravo
+1513|Center za reševanje sporov
+1514|Kje je zadeva
+1515|Osebje
+1516|Naslednji korak
+1517|Če prodajalec do takrat ne odgovori, se denar samodejno vrne kupcu.
+1518|Če se do takrat nihče ne pritoži, odločitev začne veljati.
+1519|Če ocenjevalci do takrat ne končajo, odloči osebje Econarce.
+1520|Odpri zadevo
+1521|Najprej piši prodajalcu: večina težav se tam konča. Zadevo odpri, ko pogovor ni pomagal. Denar ostane na skrbniškem računu, dokler zadeva ni rešena.
+1522|Kakšna je težava?
+1523|Kaj je bilo dogovorjeno
+1524|Ponudba, cena, datum, kaj je bilo vključeno.
+1525|Kaj je bilo pozneje zahtevano ali spremenjeno
+1526|Kaj je šlo narobe
+1527|Dokazila: fotografije blaga ali dela, posnetki zaslona sporočil (do 8)
+1528|Odpri zadevo
+1529|Ponudba, kakršna je bila
+1530|Težava
+1531|Spis zadeve
+1532|Osebje Econarce
+1533|Dokazila
+1534|V spisu še ni ničesar.
+1535|Tvoj odgovor
+1536|Znesek za vračilo (samo pri delnem vračilu)
+1537|Pojasni
+1538|Dokazila (do 8 fotografij)
+1539|Pošlji odgovor
+1540|Prodajalčeva ponudba
+1541|Vrni del denarja
+1542|Odpravi težavo do datuma
+1543|Zahtevaj odločitev
+1544|Mogoče po odgovoru prodajalca ali po treh dneh.
+1545|Pritoži se na odločitev
+1546|Samo z novimi dejstvi. Osebje Econarce bo pregledalo celotno zadevo.
+1547|Pritoži se
+1548|Dodaj dokazila
+1549|Dodaj v spis
+1550|Odloči na podlagi dokazil in dogovorjenega. Imeni kupca in prodajalca sta ti skriti.
+1551|Kako se odloča o zadevah in zakoni, ki te ščitijo
+1552|Zaključene zadeve
+1553|Rešeno med strankama
+1554|Usposobljeni ocenjevalci
+1555|Kako se reši težava
+1556|Najprej pogovor
+1557|Piši drugi strani iz naročila. Večina težav se tam konča.
+1558|Odpri zadevo z dokazili
+1559|Povej, kaj je bilo dogovorjeno, kaj je bilo pozneje zahtevano in kaj je šlo narobe; dodaj fotografije. Denar ostane na skrbniškem računu.
+1560|Prodajalec ima tri dni
+1561|Vračilo, delno vračilo, odprava do datuma ali svoje stališče z dokazili. Brez odgovora sledi samodejno vračilo.
+1562|Odločajo usposobljeni ocenjevalci
+1563|Če se še vedno ne strinjata, odločijo trije ocenjevalci z dolgo in čisto zgodovino: vračilo, plačilo prodajalcu ali delitev. Ne z žrebom.
+1564|Pritožba osebju
+1565|V dveh dneh, z novimi dejstvi. Naročila visoke vrednosti gredo vedno k osebju Econarce.
+1566|Tvoje zadeve
+1567|Postani ocenjevalec
+1568|Ocenjevalci so državljani z dolgo in čisto zgodovino. Za vsako zadevo so izbrani po izkušnjah na isti tržnici in po tem, kako malo zadev so imeli v zadnjem času, nikoli z žrebom in nikoli, če so trgovali s katero od strank.
+1569|Državljan vsaj 90 dni
+1570|Vsaj 10 zaključenih naročil
+1571|Nobene izgubljene zadeve v zadnjem letu
+1572|Na seznamu ocenjevalcev si.
+1573|Zapusti seznam
+1574|Vodnik za ocenjevalce
+1575|Odloči samo na podlagi dogovorjenega in dokazil v spisu.
+1576|Manjkajoče dokazilo o dostavi je v škodo prodajalca; manjkajoče dokazilo o napaki je v škodo kupca.
+1577|Izberi delitev, ko imata obe strani delno prav.
+1578|Nikoli ne stopaj v stik s strankama. Prijavi vsako navzkrižje interesov in ne glasuj.
+1579|Prebral sem vodnik in ga bom upošteval.
+1580|Pridruži se ocenjevalcem
+1581|Zadev še ne moreš ocenjevati: poglej, kaj še manjka.
+1582|Econarca povezuje kupce in prodajalce. Pogodba za vsako naročilo je med kupcem in prodajalcem; Econarca ni njena stranka in ne odgovarja za blago ali delo. Econarca hrani denar na skrbniškem računu in vodi pošten, dokumentiran postopek, s katerim se odloči, kdo ga dobi.
+1583|Koraki in njihovi roki
+1584|Kupec odpre zadevo z dokazili. Ponudba, kakršna je bila ob plačilu naročila, se hrani v spisu.
+1585|Prodajalec ima 3 dni za odgovor. Brez odgovora se kupcu denar samodejno vrne.
+1586|Če ni dogovora, trije usposobljeni ocenjevalci odločijo v 3 dneh: vračilo, plačilo prodajalcu ali delitev.
+1587|Odločitev začne veljati po 2 dneh, razen če se ena stran pritoži z novimi dejstvi; takrat odloči osebje Econarce.
+1588|O naročilih za 500 USDC ali več in o zadevah brez dovolj usposobljenih ocenjevalcev odloča osebje Econarce.
+1589|Kdo lahko ocenjuje
+1590|Državljan vsaj 90 dni, z vsaj 10 zaključenimi naročili in brez izgubljene zadeve v zadnjem letu, ki je prebral vodnik za ocenjevalce. Nikoli nekdo, ki je trgoval s katero od strank ali se registriral iz istega omrežja. Ocenjevalci vidijo zadevo brez imen strank.
+1591|Veljavni zakoni
+1592|Direktiva EU o pravicah potrošnikov 2011/83/EU: ko kupuješ na daljavo od podjetja, imaš običajno 14 dni za odstop od pogodbe.
+1593|Direktiva EU o prodaji blaga (EU) 2019/771: blago, kupljeno od podjetja, mora biti skladno s pogodbo, z zakonsko garancijo vsaj dve leti.
+1594|Akt EU o digitalnih storitvah (EU) 2022/2065: spletne tržnice morajo identificirati trgovce (čl. 30) ter ponuditi sistem za pritožbe (čl. 20) in dostop do certificiranega izvensodnega reševanja sporov glede odločitev platforme (čl. 21).
+1595|Prodaje med dvema zasebnikoma običajno ne spadajo pod potrošniško pravo; odločata dogovor med njima in dokazila.
+1596|Velja tudi nacionalno potrošniško pravo: v Romuniji organ za varstvo potrošnikov ANPC in civilni zakonik; v vsaki državi njen organ za varstvo potrošnikov in sodišča.
+1597|Platforma EU za spletno reševanje sporov je bila zaprta 20. julija 2025. V potrošniškem sporu s trgovcem se lahko še vedno obrneš na odobren organ za alternativno reševanje sporov v svoji državi ali na Evropski potrošniški center, če je prodajalec v drugi državi EU.
+1598|Odločitev na Econarci ti ne odvzame pravice, da se obrneš na sodišče ali organ za varstvo potrošnikov.
+1599|Med pilotom je ves denar testni USDC. Ta pravila bo pregledal odvetnik, preden bo vklopljen pravi denar.
+1600|Odpri spis zadeve
+1601|Piši prodajalcu
+1602|Nekaj ni v redu: odpri zadevo
+1603|Kaj je Econarca?
+1604|Econarca je tržnica in narod državljanov: ljudje v državi {country} ponujajo storitve, delo na naslovu, blago, nepremičnine in avtomobile ter vodijo svojo zakladnico, mestno hišo in center za reševanje sporov.
+1605|Kako najdem delo ali stranke v državi {country}?
+1606|Postani državljan, izberi obrt in mesto ter objavi, kaj ponujaš. Kupci iščejo po tržnici, obrti in mestu; stran tvojega podjetja in življenjepis jim pomagata, da izberejo tebe.
+1607|Kako je moj denar zaščiten?
+1608|Kupec plača na skrbniški račun. Denar pride do prodajalca, ko kupec potrdi, po izteku roka za sprostitev ali po odločitvi centra za reševanje sporov.
+1609|Koliko stane?
+1610|Objava je brezplačna. Majhna provizija se vzame le od zaključenih prodaj, davek države, ki ga določi njen izvoljeni guverner, pa gre v njeno zakladnico. Vse stopnje so javne na strani o preglednosti.
+1611|Je to pravi denar?
+1612|Še ne: pilot deluje s testnim USDC. Pravi USDC bo vklopljen, ko bo imela Econarca dovolj državljanov, da bo to smiselno. Če se dobite v živo, se lahko dogovorite tudi za plačilo v lokalni valuti zunaj platforme.
+1613|Kdo vodi državo {country} na Econarci?
+1614|Njeni državljani: vsak mesec izvolijo guvernerja in štiri člane sveta ter glasujejo o tem, kako se porablja zakladnica.
+1615|Vprašanja o Econarci v državi {country}
+1616|Pravi USDC: še ne
+1617|Danes je vsako stanje na Econarci v testnih USDC: nima vrednosti in ga ni mogoče izplačati. Kljub temu lahko z njim objavljaš, kupuješ, prodajaš in uporabljaš vsako storitev. Če se s kupcem ali prodajalcem dobiš v živo, se lahko dogovorita za plačilo v lokalni valuti zunaj platforme; Econarca s tem denarjem ne upravlja.
+1618|Pravi USDC bo vklopljen, ko bo imela Econarca dovolj državljanov, da bo to smiselno. Takrat boš lahko prejemal izplačila v svoje denarnice. Že zdaj lahko tukaj shraniš svoje naslove USDC, tudi več, in jih kadar koli odstraniš. Econarca nikoli ne zahteva tvojih zasebnih ključev ali obnovitvenih besed.
+1619|Dodaj naslov USDC
+1620|Omrežje
+1621|Naslov
+1622|Ime (neobvezno)
+1623|Na primer: denarnica v telefonu
+1624|Shrani naslov
+1625|Pravni podatki
+1626|Podjetja in registrirani samostojni podjetniki lahko prikažejo svoje uradne podatke. Takoj se preverijo v javnem registru: ANAF v Romuniji, VIES za ID za DDV v EU.
+1627|Potrdil
+1628|dne
+1629|Pravno ime
+1630|Matična številka (CUI, registrska številka)
+1631|ID za DDV
+1632|Shrani in preveri
+1633|Preverjeno podjetje
+1634|Mat. št.
+1635|DDV
+1636|ni preverjeno
+1637|Odprl zadevo
+1638|Dodal dokazila
+1639|Vrnil denar
+1640|Ponudil delno vračilo
+1641|Ponudil odpravo
+1642|Odgovoril in se ni strinjal
+1643|Sprejel ponudbo
+1644|Zavrnil ponudbo
+1645|Zahteval odločitev
+1646|Ocenjevalci izbrani
+1647|Poslano osebju Econarce
+1648|Ocenjevalci so odločili
+1649|Vložil pritožbo
+1650|Osebje je odločilo
+1651|Samodejna odločitev
+1652|Zadeva zaključena
+1653|Zadeva odprta
+1654|Kupec in prodajalec se pogovarjata
+1655|Ocenjevalci odločajo
+1656|Rok za pritožbo
+1657|Zaključeno
+1658|Vrni ves denar
+1659|Ne strinjam se: to je moje stališče
+1660|Odloči osebje Econarce
+1661|Ta zadeva je že zaključena.
+1662|V spis lahko dodajata samo kupec in prodajalec.
+1663|Na to zadevo lahko odgovori samo prodajalec.
+1664|Zadeva je že pri ocenjevalcih.
+1665|Ponudi del cene: več kot nič in manj kot vse.
+1666|Povej, kaj boš odpravil in do kdaj.
+1667|Pojasni svoje stališče v enem ali dveh stavkih.
+1668|Na prodajalčevo ponudbo lahko odgovori samo kupec.
+1669|Nobena ponudba ne čaka na odgovor.
+1670|Najprej preberi vodnik za ocenjevalce in označi polje.
+1671|Odločitev lahko zahtevata samo kupec in prodajalec.
+1672|Prodajalec ima tri dni za odgovor, preden je mogoče zahtevati odločitev.
+1673|Izberi eno od odločitev.
+1674|Navedi utemeljitev v enem ali dveh stavkih.
+1675|Ta zadeva ne čaka na ocenjevalce.
+1676|Nisi ocenjevalec te zadeve ali pa si že glasoval.
+1677|Pritožita se lahko samo kupec in prodajalec.
+1678|Ni odločitve, na katero bi se lahko pritožil.
+1679|Pritožba potrebuje nova dejstva: pojasni jih v nekaj stavkih.
+1680|V registru ANAF ni podjetja s to številko CUI.
+1681|Neaktiven davčni zavezanec v registru ANAF.
+1682|Register DDV te države se trenutno ne odziva. Poskusi pozneje.
+1683|Registra ni bilo mogoče doseči. Poskusi pozneje.
+1684|Za to državo še ni povezan noben brezplačen javni register. Številke so prikazane tako, kot si jih vpisal.
+1685|Najprej ustvari stran svojega podjetja.
+1686|Vpiši matično številko ali ID za DDV.
+1687|Izberi omrežje naslova.
+1688|To ni videti kot naslov v tem omrežju. Znova ga kopiraj iz aplikacije denarnice.
+1689|Največ deset naslovov. Najprej odstrani enega.
+1690|Ta naslov je že na tvojem seznamu.
+1691|Tega naslova ni na tvojem seznamu.
+1692|Objavljeno na mestnem trgu.
+1693|Deljeno v skupini.
+1694|Ni dostavljeno
+1695|Ne ustreza opisu
+1696|Delo ni dokončano
+1697|Slaba kakovost
+1698|Nekaj drugega
+1699|Razdeli denar na pol
+1700|Kaj je prodajalec ponujal, kakršno je bilo ob odprtju zadeve (oglas se lahko pozneje spremeni).
+1701|Sedem tržnic: delo na spletu, delo na tvojem naslovu, trgovine, rabljeno, lokalna hrana, nepremičnine in avtomobili.
+1702|Ocenjevalec
+1703|Spori med kupcem in prodajalcem se najprej rešujejo s pogovorom, nato pa jih rešijo trije usposobljeni ocenjevalci z dolgo in čisto zgodovino. Nikoli z žrebom.
+1704|Če kaj ni v redu, odpri zadevo. Prodajalec ti lahko vrne denar ali pa odločijo trije usposobljeni ocenjevalci.
+1705|Trije usposobljeni ocenjevalci z dolgo in čisto zgodovino za vsako zadevo. Ne z žrebom, ne upravljavec, ne guverner.
+1706|Sporno plačilo ostane na skrbniškem računu, dokler zadeva ni odločena. Ocenjevalci še niso plačani.
+1707|Usposobljeni ocenjevalci rešujejo spore med kupcem in prodajalcem na podlagi dokazil.
+1708|Si pozabil geslo?
+1709|Preveri e-pošto.
+1710|Če z naslovom obstaja račun, smo poslali povezavo za izbiro novega gesla. Velja eno uro.
+1711|Če ne prispe v nekaj minutah, preveri mapo z neželeno pošto.
+1712|Vnesi e-pošto svojega računa. Poslali ti bomo povezavo za izbiro novega gesla.
+1713|Pošlji povezavo
+1714|Izberi novo geslo
+1715|Ta povezava je potekla ali je že bila uporabljena. Zahtevaj novo.
+1716|Pošlji novo povezavo
+1717|Druge naprave, prijavljene v ta račun, bodo odjavljene.
+1718|Shrani novo geslo
+1719|Koda iz aplikacije za overjanje
+1720|6-mestna koda iz tvoje aplikacije za overjanje
+1721|Pet napačnih kod zaklene ta korak za 15 minut. Si izgubil telefon? Piši na support@econarca.com.
+1722|Stik in prijave napak
+1723|Hvala. Tvoje sporočilo je prejeto.
+1724|Številka
+1725|Beremo vsako prijavo. Če potrebujemo več podrobnosti, bomo odgovorili na tvojo e-pošto; preveri tudi mapo z neželeno pošto.
+1726|Si našel kaj, kar ne deluje ali izgleda narobe? Povej nam, kaj si naredil in kaj se je zgodilo. Posnetki zaslona zelo pomagajo.
+1727|Za kaj gre?
+1728|Nekaj ne deluje (napaka)
+1729|Vprašanje
+1730|Zamisel
+1731|Tvoja e-pošta
+1732|Stran, kjer se je zgodilo (neobvezno)
+1733|Kaj se je zgodilo?
+1734|Posnetki zaslona ali fotografije (do 4)
+1735|Vidi jih samo naša ekipa. Pred pošiljanjem skrij gesla in zasebne podatke.
+1736|potrjeno
+1737|Potrdi e-pošto: povezavo smo poslali na
+1738|Če ni prispela, preveri mapo z neželeno pošto.
+1739|Pošlji znova
+1740|Koda iz aplikacije za overjanje (neobvezno)
+1741|Vklopljeno
+1742|Prijava po geslu zahteva 6-mestno kodo iz tvoje aplikacije za overjanje.
+1743|Izklopi overjanje
+1744|Trenutna 6-mestna koda
+1745|Izklopi
+1746|Drugi korak varuje račun, tudi če kdo izve tvoje geslo. Dodaj ta ključ v aplikacijo za overjanje (Google Authenticator, Aegis, Microsoft Authenticator, 1Password), nato potrdi s kodo.
+1747|Ključ
+1748|Odpri v aplikaciji za overjanje na tem telefonu
+1749|6-mestna koda, ki jo prikaže aplikacija
+1750|Kopijo ključa shrani na varno mesto. Če izgubiš telefon, piši na support@econarca.com in ga bomo ponastavili, ko preverimo, da si to ti.
+1751|Vklopi
+1752|Prijavi napako
+1753|V tej uri smo že poslali tri e-sporočila. Počakaj malo in preveri mapo z neželeno pošto.
+1754|Najprej potrdi e-pošto. Poslali smo ti povezavo; če ni prispela, preveri mapo z neželeno pošto ali jo znova pošlji iz profila.
+1755|Preveč poskusov. Počakaj eno uro in poskusi znova.
+1756|Overjanje je že vklopljeno.
+1757|Overjanje je že izklopljeno.
+1758|V nekaj besedah opiši, kaj se je zgodilo.
+1759|Danes si poslal veliko prijav. Hvala; prebrali jih bomo, preden prispejo nove.
+1760|Prijavi se znova: korak s kodo je potekel po 10 minutah.
+1761|Tvoja e-pošta je potrjena. Hvala.
+1762|E-sporočilo smo poslali znova. Če ne prispe v nekaj minutah, preveri mapo z neželeno pošto.
+1763|Tvoje novo geslo je shranjeno. Prijavi se z njim.
+1764|Overjanje je vklopljeno. Od zdaj prijava zahteva kodo.
+1765|Overjanje je izklopljeno.
+1766|Piši Econarci ali prijavi napako s posnetki zaslona.
+1767|Poslali smo ti e-sporočilo za potrditev naslova. Če ne prispe v nekaj minutah, preveri mapo z neželeno pošto.
+1768|Potrdi e-pošto za Econarca
+1769|Ponastavi geslo za Econarca
+1770|Piši nam ali prijavi napako s posnetki zaslona, da jo odpravimo.
+1771|Živjo, {name},
+1772|Potrdi svoj e-poštni naslov za Econarca z odprtjem te povezave:
+1773|Povezava velja 48 ur. Če nisi ustvaril računa, prezri to e-sporočilo.
+1774|Nekdo je zahteval ponastavitev gesla tvojega računa v Econarci. Za izbiro novega gesla odpri to povezavo:
+1775|Povezava velja eno uro in jo je mogoče uporabiti enkrat. Če nisi bil ti, prezri e-sporočilo; geslo ostane enako.
+1776|{country}: storitve, delo na terenu, blago iz trgovin, rabljene stvari in lokalna hrana, ki jih ponujajo državljani na Econarca.
+1777|{country}: mesto, ki ga zgradiš z delom, na Econarca.
+1778|{country}: kaj državljani in podjetja objavljajo na Econarca.
+1779|{country}: storitve, delo in blago na Econarca.
+1780|{city}, {country}: državljani, podjetja in oglasi na Econarca.
+1781|{country}: javni denar na Econarca. Od kod prihaja, kako državljani odločajo o porabi in kam je šel.
+1782|Kako Econarca rešuje spore med kupci in prodajalci ter katere zakone varujejo obe strani.
+1784|spletna tržnica, storitve, delo na svoje, lokalna dela, nakup in prodaja, rabljene stvari, lokalna hrana, trgovine, ekonomska igra, državljani, volitve
+1785|{country}: storitve, delo in blago
+1786|Stran tvojega podjetja je pripravljena. Dodaj, kar ponujaš: vsak oglas se prikaže tukaj in ga je mogoče najti na Googlu.
+1787|Stran tvojega podjetja je zdaj družba. Povabi ljudi, s katerimi delaš.
+1788|Družba je zaprta. Stran tvojega podjetja ostane.
+1789|Prikaži tudi na tržnici, ne samo na strani mojega podjetja
+1790|Tako ali tako je na strani tvojega podjetja in ga je mogoče najti na Googlu.
+1791|Objavljeno je na strani tvojega podjetja
+1792|Ekipa
+1793|Zaenkrat se še nič ne ponuja. Dodaj svoj prvi izdelek ali storitev: prikaže se tukaj in jo je mogoče najti na Googlu.
+1794|Delaš z drugimi pod enim imenom? To stran spremeni v družbo in jih povabi. Vsak še vedno prejme plačilo za svoje oglase.
+1795|Ustvari družbo
+1796|Družba je stran tvojega podjetja z ekipo. Za prodajo je ne potrebuješ: stran podjetja zadostuje. Ustvari družbo, ko delaš z drugimi pod enim imenom.
+1797|Njena stran podjetja se ustvari z njo.
+1798|Tvoja stran za to, kar prodajaš ali ponujaš, najdljiva na Googlu. Dodaj ekipo, da postane družba.
+1799|samo na strani tvojega podjetja
+1800|Blokiraj
+1801|Odblokiraj
+1802|Blokirani državljani
+1803|Sporočilo izbrisano
+1804|Tega državljana ste blokirali. Ne more vam pisati.
+1805|Nihče ni blokiran.
+1806|Blokirano. Ne more vam več pisati.
+1807|Odblokirano.
+1808|Sporočilo lahko spremeni samo pošiljatelj.
+1809|To sporočilo je bilo izbrisano.
+1810|{name} je bil izvoljen za guvernerja.
+1811|Volitve so se končale brez glasov. Funkcija ostaja nespremenjena.
+1812|Noben kandidat za svet ni prejel glasov. Svet ostaja nespremenjen.
+1813|Izvoljeni v svet: {names}.
+1814|{name} kandidira za guvernerja.
+1815|{name} kandidira za svet.
+1816|{name} je sprejel predlog in kandidira za guvernerja.
+1817|Uvozna carina določena na {duty} % za blago, kupljeno v drugih državah. Samo nova naročila.
+1818|Davki določeni na {services} % za storitve in {goods} % za blago. Samo nova naročila.
+1819|Upravljavec je določil davke na {services} % za storitve in {goods} % za blago. Samo nova naročila.
+1820|{name} je bil izvoljen za župana kraja {city}.
+1821|{name} kandidira za župana kraja {city}.
+1822|Zadeva {case} zaključena: denar vrnjen kupcu.
+1823|Zadeva {case} zaključena: prodajalec plačan.
+1824|Zadeva {case} zaključena: denar razdeljen med kupca in prodajalca.
+1825|{name} je bil izvoljen za guvernerja (predstavitvena vlada).
+1826|{name} je zapustil svet.
+1827|Nov predlog v proračunskem krogu {round}: »{title}«, {amount} USDC za {name}.
+1828|Proračunski krog {round}: razdelitev {amount} USDC je bila določena samodejno glede na podporo. Državljani glasujejo {days} dni.
+1829|Proračunski krog {round}: razdelitev {amount} USDC sta določila guverner in svet. Državljani glasujejo {days} dni.
+1830|Proračunski krog {round} se je končal brez odločitve: noben predlog ni imel podpore. Odprt je nov krog.
+1831|Proračunski krog {round}: naprej gre predlogov: {count}. Guverner in svet določita zneske v okviru {amount} USDC.
+1832|Proračunski krog {round} je zapadel: glasovalo je manj kot {min} državljanov. Denar ostaja v zakladnici.
+1833|Proračunski krog {round} je zavrnjen: {pct} % za. Denar ostaja v zakladnici.
+1834|Proračunski krog {round} sprejet s {pct} % za: iz zakladnice izplačanih {amount} USDC.
+1835|Celotno gospodarstvo
+1836|Cene skozi čas
+1837|Indeks cen: povprečna cena vsakega trga glede na njegov prvi teden trgovanja (= 100), zadnjih 12 tednov.
+1838|Za prikaz cen skozi čas še ni dovolj trgovanja.
+1839|Ta stran ne obstaja
+1840|Naslov je morda napačno vpisan ali pa je lastnik stran odstranil.
+1841|Pri nas je šlo nekaj narobe
+1842|Nič se ni izgubilo in denar se ni premaknil. Vrnite se in poskusite še enkrat; če ste pošiljali fotografijo, poskusite z manjšo.
+1843|Datoteka je prevelika
+1844|Fotografije imajo lahko do 20 MB. Izberite manjšo in poskusite znova.
+1845|Obrazec je potekel
+1846|Vrnite se, znova naložite stran in pošljite znova. Nič ni bilo spremenjeno.
+1847|Tega ni mogoče narediti
+1848|Vrnite se in poskusite znova.
+1849|Nazaj
+1850|Če se ponavlja, pišite na {email} in povejte, kaj ste počeli. Koda {code}.
+1851|Ocenjevalec zamenjan
+1852|Dobiček se šteje država za državo: kar se zasluži v vaši državi, se deli le med njene državljane, vam pa se štejejo le državljani, ki ste jih povabili v svoji državi.
+1853|vas je predlagal za svet.
+1854|Številka državljana ali polno ime
+1855|Noben državljan te države nima tega imena ali številke.
+1985|Preveč zahtev
+1986|Počakajte minuto in poskusite znova.
+1856|Bela knjiga
+1857|Vprašanja in odgovori
+1858|Kako uporabljati Econarco
+1859|Provizija platforme po trgih
+1860|Nazadnje posodobljeno
+1861|Vprašanja, ki jih ljudje postavljajo o Econarci: varnost, pristojbine, mesečni bonus, volitve, spori, šifriranje in pravi USDC.
+1862|Korak za korakom: postanite državljan, prodajajte, kupujte varno, odprite poslovno stran, rešite težavo, glasujte, uporabite zakladnico, povabite ljudi in zaščitite svoj račun.
+1863|Kaj je Econarca, katere težave rešuje, kako delujejo njeno gospodarstvo, delitev dobička in upravljanje, njena varnost in načrt za pravi USDC.
+1864|Kaj je Econarca
+1865|Econarca je tržnica in narod državljanov v vsaki državi sveta.
+1866|Ljudje ponujajo storitve, delo na naslovu, blago iz trgovin, rabljene stvari, lokalno hrano, nepremičnine in vozila, kupci pa plačajo prek skrbniškega računa.
+1867|Vsako državo na Econarci vodijo njeni državljani: vsak mesec izvolijo guvernerja in svet, glasujejo o porabi svoje zakladnice in rešujejo spore prek usposobljenih presojevalcev.
+1868|Zgradil jo je in jo upravlja Qubitpage. Med pilotom je vsako stanje testni USDC: nič še ne stane in ne prinaša pravega denarja.
+1869|Težave, s katerimi se ljudje soočajo danes
+1870|Težko je najti pošteno delo in poštene stranke. Lokalni obrtniki, kmetje in majhne trgovine so odvisni od velikih platform, ki zaračunavajo visoke pristojbine, skrivajo pravila in lahko račun zaprejo brez pojasnila.
+1871|Kupci in prodajalci, ki se ne poznajo, nimajo varnega načina plačila: ena stran vedno tvega, da prva pošlje denar ali blago.
+1872|Plačevanje čez meje je počasno in drago, mnogi pa nimajo bančnega računa ali kartice, ki bi delovala v tujini.
+1873|Lažne ocene, lažni računi in nejasni spori povzročajo, da se spletna trgovina zdi nevarna.
+1874|Državljani le redko vidijo, kako se javni denar zbira in porablja, in imajo pri tem malo besede.
+1875|Kaj Econarca rešuje
+1876|Skrbniški račun za vsako naročilo: denar kupca čaka na nevtralnem računu in pride do prodajalca šele, ko kupec potrdi, ko poteče čas sprostitve, ali po odločitvi v sporu.
+1877|Nizke, javne pristojbine: majhna provizija se vzame le od zaključenih prodaj, stopnja vsakega trga pa je prikazana, preden kupite ali prodate.
+1878|Ena valuta za vse: cene in plačila v USDC, digitalnem dolarju, tako da lahko gradbenik v Romuniji in stranka v Braziliji trgujeta brez menjalnic.
+1879|Pošteni spori: najprej se pogovorita obe strani; nato odločijo presojevalci z dolgo in čisto zgodovino; primeri visoke vrednosti in pritožbe gredo k osebju. Nikoli z žrebom.
+1880|Pregleden javni denar: majhen davek na promet vsake države gre v njeno zakladnico, državljani pa odločajo o porabi v javnih proračunskih krogih, ki jih lahko vsakdo spremlja v glavni knjigi.
+1881|Delež dobička za ljudi, ki jo gradijo: 49 % dobička platforme se vsak mesec razdeli med državljane, ki prinašajo resnično trgovino, državo za državo.
+1882|Kako deluje gospodarstvo
+1883|Vsako plačilo se zapiše dvakrat v dvostavnem knjigovodstvu, zato se vsota vseh računov vedno ujema. Vsakdo lahko to preveri na strani Preglednost.
+1884|Ko je naročilo zaključeno, prodajalec prejme ceno, zmanjšano za provizijo platforme in davek države.
+1885|Provizija platforme plačuje strežnike, razvoj in podporo. Kar ostane po stroških, je dobiček.
+1886|Računi se vodijo državo za državo. 49 % dobička vsake države se deli samo med državljane te države; upravljavec obdrži 51 %.
+1887|Vaš delež je odvisen od provizij državljanov, ki ste jih pripeljali v svoji državi (njihovih prvih 24 mesecev), in 70 % provizij od vaše lastne prodaje, pomnoženo z zvestobo, ki v 24 mesecih zraste z 1,0 na 2,0.
+1888|Nihče ne dobi več kot 5 % sklada države, ko je prispevkov veliko; kar državljan na meji ne more dobiti, gre drugim. Same registracije ne prinesejo ničesar.
+1889|Kako se država upravlja sama
+1890|Vsak mesec državljani izvolijo guvernerja in štiričlanski svet. Kandidira lahko vsakdo in vsakdo lahko predlaga drugega državljana, ki se na seznamu pojavi šele, ko predlog sprejme.
+1891|Glasovi se štejejo eden na osebo: računi, registrirani iz istega omrežja, se štejejo skupaj enkrat.
+1892|Guverner določa davke države znotraj stalnih meja: storitve od 1 do 5 %, blago od 0,5 do 2 %, uvozna carina od 0 do 5 %. Spremembe veljajo le za nova naročila in se objavijo v uradnem listu.
+1893|Zakladnica se porablja v proračunskih krogih: državljani predlagajo namene, pet z največ podpore gre naprej, guverner in svet določita zneske, vsi državljani pa glasujejo o celotni razdelitvi.
+1894|Glasovi o zakladnici se tehtajo po ugledu, od 1,0 do 3,0, zato so lažni računi brez vrednosti in nihče ne more glasovati sebi v korist.
+1895|Varnost in tehnologija
+1896|Econarca teče na lastnih namenskih strežnikih, s Pythonom (FastAPI) in podatkovno bazo PostgreSQL za spletnim strežnikom Caddy.
+1897|Vse povezave uporabljajo TLS 1.3 s hibridno postkvantno izmenjavo ključev (X25519 z ML-KEM-768), zato posneti promet ostane zaščiten tudi pred prihodnjimi kvantnimi računalniki.
+1898|Do strežnikov se dostopa samo s ključi Ed25519 prek SSH, ki najprej ponudi postkvantno izmenjavo ključev; z gesli se nanje ni mogoče prijaviti.
+1899|Gesla se shranjujejo s scrypt pri visoki zahtevnosti in nikoli v berljivi obliki. Prijava se po ponavljajočih napačnih poskusih zaklene, vklopiti pa je mogoče drugi korak z aplikacijo za preverjanje pristnosti; skrbniki ga uporabljajo.
+1900|Vsak obrazec je zaščiten pred ponarejanjem, naložene fotografije se ponovno kodirajo, stroge varnostne glave pa preprečujejo vgradnjo strani v okvir ali nalaganje tujih skript.
+1901|Javne stopnje pristojbin, preverjanje glavne knjige in statistika so odprti za vse.
+1902|Pravi USDC: načrt
+1903|Pravi USDC bo vklopljen, ko bo imela Econarca dovolj državljanov, da bo to smiselno. Do takrat je vse testni denar.
+1904|Takrat bo imel vsak državljan na Econarci osebno denarnico. Napolnite jo tako, da pošljete USDC iz lastne denarnice ali z borze po enem od podprtih omrežij.
+1905|Na Econarci ga porabite kot danes: cena gre na skrbniški račun in pride do prodajalca, ko je naročilo zaključeno.
+1906|Kadar koli lahko dvignete na naslove USDC, shranjene v denarnici. Od tam ga lahko obdržite, pošljete komur koli ali zamenjate za lokalni denar na borzi ali s kartico, ki sprejema USDC, kjer je to dovoljeno.
+1907|Veliki skrbniški zneski bodo na računih dva-od-treh v verigi blokov, preverjanje identitete bo sledilo zakonu vsake države, Econarca pa nikoli ne bo zahtevala vaših zasebnih ključev ali besed za obnovitev.
+1908|Je Econarca varna?
+1909|Plačila čakajo na skrbniškem računu, dokler naročilo ni končano, vsako stanje preverja dvostavno knjigovodstvo, povezave uporabljajo postkvantno šifriranje, o sporih pa odločajo usposobljeni presojevalci ali osebje. Med pilotom se uporablja samo testni USDC, zato pravi denar ni ogrožen.
+1910|Je Econarca brezplačna?
+1911|Včlanitev, objavljanje in brskanje so brezplačni. Majhna provizija se vzame le od zaključenih prodaj; stopnja vsakega trga je javna.
+1912|Kaj je USDC?
+1913|USDC je digitalni dolar: en USDC naj bi bil vreden en ameriški dolar. Econarca ga uporablja, da lahko ljudje v različnih državah trgujejo v eni valuti. V pilotu je ves USDC testni denar.
+1914|Kako zaslužim denar na Econarci?
+1915|Prodajajte storitve, delo, blago ali stvari, ki jih ne potrebujete več; delajte za podjetje na Econarci; pridobite nepovratna sredstva iz zakladnice; in prejemajte mesečni bonus za prispevek, ko v svojo državo prinesete resnično trgovino.
+1916|Kako deluje mesečni bonus?
+1917|Vsak mesec se 49 % dobička platforme v vaši državi razdeli med njene državljane glede na prispevek: provizije od vaše lastne prodaje štejejo 70 %, provizije državljanov, ki ste jih pripeljali v svoji državi, pa v celoti v njihovih prvih 24 mesecih. Zvestoba v dveh letih poveča vaš delež do dvakratnika.
+1918|Zakaj se dobiček deli državo za državo?
+1919|Da tisto, kar se zasluži v državi, ostane ljudem, ki so to ustvarili. Država z veliko člani ne more vzeti deleža manjše države.
+1920|Katere pristojbine bom plačal?
+1921|Kupec plača navedeno ceno. Prodajalec jo prejme, zmanjšano za provizijo platforme tega trga in davek države. Oba zneska sta prikazana na vsakem oglasu pred nakupom.
+1922|Kako je moj denar zaščiten, ko kupujem?
+1923|Vaše plačilo čaka na skrbniškem računu. Prodajalec ga dobi, ko potrdite dostavo, ko poteče čas sprostitve brez pritožbe, ali po odločitvi v sporu.
+1924|Kaj se zgodi, če gre pri naročilu kaj narobe?
+1925|Odprite primer iz svojega naročila. Prodajalec ima tri dni za odgovor; če se ne strinjate, odločijo trije usposobljeni presojevalci; z novimi dejstvi se lahko pritožite osebju.
+1926|Kdo vodi mojo državo na Econarci?
+1927|Njeni državljani. Vsak mesec izvolijo guvernerja in štiričlanski svet, ki določata davke znotraj stalnih meja in odločata o zneskih iz zakladnice, o katerih nato glasujejo vsi državljani.
+1928|Ali lahko za guvernerja ali v svet predlagam nekoga drugega?
+1929|Da. V Skupščini predlagajte drugega državljana s številko potnega lista ali polnim imenom. Na seznamu se pojavi šele, ko sprejme.
+1930|Ali lahko lažni računi zmagajo na volitvah ali glasovanjih?
+1931|Ne. Glasovi se štejejo eden na osebo, računi iz istega omrežja se štejejo skupaj enkrat, glasovanja o zakladnici pa zahtevajo vsaj 14 dni star račun z resničnim ugledom.
+1932|Kako se prijavim varneje?
+1933|Na svojem računu vklopite drugi korak: po geslu vnesete kodo iz aplikacije za preverjanje pristnosti.
+1934|Ali Econarca uporablja postkvantno šifriranje?
+1935|Da. Spletno mesto se dogovori za hibridno izmenjavo ključev X25519 z ML-KEM-768, SSH strežnikov pa najprej ponudi postkvantno izmenjavo ključev.
+1936|Katera tehnologija poganja Econarco?
+1937|Python s FastAPI, podatkovna baza PostgreSQL z dvostavnim knjigovodstvom in spletni strežnik Caddy na strežnikih z Ubuntu Linux.
+1938|Ali lahko Econarco uporabljam v svojem jeziku?
+1939|Da. Econarca je na voljo v 77 jezikih in se odpre v jeziku vaše države; spremenite ga lahko na dnu vsake strani.
+1940|Ali lahko trgujem z ljudmi v drugih državah?
+1941|Da. Storitve je mogoče kupiti od kjer koli. Za blago iz druge države lahko velja uvozna carina, ki jo je določila država kupca, in je prikazana pred plačilom.
+1942|Kako bo deloval pravi USDC?
+1944|Kako lahko porabim pravi USDC zunaj Econarce?
+1945|Dvignite ga v lastno denarnico, nato ga pošljite komur koli, ga obdržite ali zamenjajte za lokalni denar na borzi ali s kartico, ki sprejema USDC, kjer zakon to dovoljuje.
+1946|Ali bo Econarca kdaj zahtevala moje zasebne ključe?
+1947|Nikoli. Econarca nikoli ne zahteva vaših zasebnih ključev ali besed za obnovitev.
+1948|Kdo stoji za Econarco?
+1949|Econarco je zgradil in jo upravlja Qubitpage. Stik: support@econarca.com.
+70|Postanite državljan
+1950|Pritisnite Postani državljan.
+1951|Vpišite ime, e-pošto in geslo ter izberite svojo državo in mesto, kraj ali vas.
+1952|Prevzemite brezplačni testni USDC v Denarnici.
+1953|Prodajte storitev ali izdelek
+1954|Odprite Prodaj.
+1955|Izberite trg, napišite jasen naslov in opis, dodajte fotografije in določite ceno.
+1956|Objavite. Vaš oglas se pojavi na trgu vaše države in na vaši poslovni strani.
+1957|Kupujte varno
+1958|Poiščite, kar potrebujete, na Tržnici ali v Imeniku podjetij.
+1959|Preberite pristojbine na oglasu in pritisnite Kupi.
+1960|Vaš denar čaka na skrbniškem računu. Potrdite, ko prejmete, kar ste plačali.
+1961|Odprite poslovno stran
+1962|Odprite Moja poslovna stran in dodajte svojo obrt, mesto, storitve in fotografije.
+1963|Dodajte matično številko podjetja, da se preveri in prikaže kot potrjeno podjetje.
+1964|Povabite svojo ekipo, da postane podjetje.
+1965|Rešite težavo
+1966|Odprite naročilo in izberite Odpri primer.
+1967|Povejte, kaj je bilo dogovorjeno in kaj je šlo narobe, ter dodajte fotografije.
+1968|Počakajte na odgovor prodajalca; če se ne strinjate, zahtevajte odločitev.
+1969|Glasujte in kandidirajte
+1970|Odprite Skupščino svoje države.
+1971|Glasujte za enega guvernerja in enega člana sveta; glas lahko spremenite, dokler se volitve ne zaprejo.
+1972|Kandidirajte ali predlagajte drugega državljana s številko potnega lista ali imenom.
+1973|Sodelujte pri zakladnici
+1974|Odprite Zakladnico.
+1975|Predlagajte namen: nepovratna sredstva za podjetje, javna dela, usposabljanje ali nagrade, s prejemnikom in zneskom.
+1976|Podprite predloge, ki so vam všeč, in glasujte o končni razdelitvi.
+1977|Povabite ljudi in zaslužite bonus
+1978|Odprite Povabi in kopirajte svojo povezavo.
+1979|Delite jo z ljudmi v svoji državi, ki prodajajo resnične stvari.
+1980|Vsak mesec prejmete svoj delež iz 49-odstotnega sklada svoje države, prikazan v Denarnici.
+1981|Zaščitite svoj račun
+1982|Odprite nastavitve računa.
+1983|Vklopite drugi korak in skenirajte kodo z aplikacijo za preverjanje pristnosti.
+1984|Od takrat prijava po geslu zahteva šestmestno kodo.
+1943|Pravi USDC bo vklopljen, ko bo imela Econarca dovolj državljanov, da bo to smiselno. Takrat boste denarnico na Econarci polnili iz lastne denarnice USDC ali z borze, plačevali prek skrbniškega računa kot danes in dvigovali na shranjene naslove, kadar koli boste želeli.
+1987|Predloga obrazcu oglasa doda vaša lastna polja, na primer tehnične podatke telefonov ali podatke o avtomobilih. Njen CSV ima stolpec za vsako polje, zato lahko v preglednici izpolnite veliko izdelkov in jih uvozite.
+1988|Račun
+1989|Vplačaj pravi USDC
+1990|Skupaj vplačano
+1991|AliExpress in Alibaba: izvoz seznama izdelkov iz centra prodajalca.
+1992|Vse transakcije s pravim USDC na Econarci
+1993|Nove izdelke pokaži tudi v glavnem viru (v okviru dnevne omejitve)
+1994|Amazon: Zaloga, Poročila o zalogi, poročilo Vsi oglasi ali datoteka zaloge.
+1995|Znesek
+1996|Katero koli stanje
+1997|Katera koli preglednica s stolpcem za naslov in ceno.
+1998|Uporabi
+1999|Nazaj
+2000|Veriga blokov
+2001|Trgovine CarphaCom: Izdelki, Izvoz v CSV, nato ga naložite sem.
+2002|Spremeni za odstotek, na primer 10 ali -15
+2003|Spremeni glavno kategorijo
+2004|Spremeni ceno za %
+2005|Preverite stolpce
+2006|Izberi
+2007|Izberite, koliko jih želite dodati. Na isti strani izpolnjujete obrazec za obrazcem: fotografije, naslov, opis, ceno in kje se prikaže. Shranite in naslednji se odpre z istim trgom, kategorijo in krajem.
+2008|Izberem pozneje
+2009|Izberite dejanje
+2010|Koda
+2011|Barva / velikost
+2012|Barve (ločene z vejico)
+2013|Stanje
+2014|Ustvari več
+2015|Ustvari več oglasov
+2016|Izbrišem to predlogo?
+2017|Trajno izbrišem {n} oglasov?
+2018|Podrobnosti
+2019|Prenesi njen CSV
+2020|Prenesi vzorčni CSV
+2021|Prejšnji uvozi
+2022|Naslov Econarca
+2023|Econarca je vaše stolpce povezala s svojimi polji. Popravite napačne; obvezna sta le naslov in cena.
+2024|Urejaj enega za drugim
+2025|Uredi predlogo
+2026|Vsak prenos pravega USDC med Econarco in verigo blokov, s povezavo za preverjanje v javnem raziskovalcu.
+2027|Primer za predlogo
+2028|Izvozi v CSV
+2029|Polja, eno na vrstico
+2030|Datoteka
+2031|Datoteka (CSV, TSV, Excel .xlsx, JSON ali XML, do 5000 izdelkov)
+2032|Zaključi
+2033|Od
+2034|Delujejo tudi viri izdelkov Google Merchant (XML).
+2035|Jih že imate v preglednici?
+2036|Najvišja cena
+2037|Koliko oglasov
+2038|Privzeto uporabljam
+2039|Uvoz iz datoteke
+2040|Uvozi oglase
+2041|Uvozi oglase iz datoteke
+2042|Uvozi {n} izdelkov
+2043|Ponovni uvoz iste datoteke posodobi ceno, zalogo in besedilo izdelkov z isto kodo, namesto da bi ustvaril kopije.
+2044|Predloge oglasov
+2045|Naloži več
+2046|Glavna kategorija teh izdelkov (za iskanje in glavni vir)
+2047|Glavni vir danes: porabljenih {n} od {max}. Oglasi nad omejitvijo ostanejo v vaši trgovini in v iskanju.
+2048|Moji naslovi USDC
+2049|Moji prenosi v verigi blokov
+2050|Kategorije moje trgovine
+2051|Ime
+2052|Novo
+2053|Nova kategorija
+2054|Nova cena v USDC
+2055|Nova predloga
+2056|Še ni prenosov.
+2057|Ni zadetkov. Poskusite z drugimi besedami ali drugo kategorijo.
+2058|Najstarejši
+2059|Samo USDC v tem omrežju. Drugi kovanci ali omrežja se izgubijo. Prenosov v verigi blokov ni mogoče razveljaviti.
+2060|Samo v moji trgovini
+2061|Samo moji
+2062|Aktivni
+2063|Strani
+2064|Vplačano
+2065|Telefoni
+2066|Slike
+2067|Slike iz datoteke se prenašajo v ozadju; pri oglasih se pojavijo v nekaj minutah.
+2068|PrestaShop in OpenCart: izvoz kataloga v CSV.
+2069|Predogled
+2070|Prejšnja
+2071|Cene v datoteki so v {c}. Koliko USDC je 1 {c}?
+2072|Podatki o izdelku: koda, zaloga, stanje, barve, velikosti
+2073|Izdelki se vedno prikažejo v vaši trgovini in v iskanju. Kategorije iz datoteke postanejo kategorije vaše trgovine.
+2074|Uvrsti v kategorijo trgovine
+2075|Hitro urejanje
+2076|Preberi datoteko
+2077|Pravi USDC
+2078|Pravi USDC še ni vklopljen. Zaenkrat je vse na Econarci testni USDC; ta stran se bo napolnila, ko se pravi USDC začne.
+2079|Pravila centra za reševanje sporov
+2080|Vrstica
+2081|Vrstice
+2082|Preskočene vrstice
+2083|Vrstice, ki bodo preskočene
+2084|Shrani in zaključi
+2085|Shrani in naprej
+2086|Najprej spodaj shranite enega od svojih naslovov USDC.
+2087|Shrani predlogo
+2088|Iskanje po imenu ali kodi
+2089|Moji oglasi
+2090|Izberi
+2091|Izberi vse na tej strani
+2092|Prodajaj za pravi USDC
+2093|Pošljite USDC v omrežju {net} na ta naslov z enega od spodaj shranjenih naslovov. Po nekaj potrditvah se doda vašemu stanju.
+2094|Nastavi ceno
+2095|Nastavi zalogo
+2096|Kategorija trgovine
+2097|Ime kategorije trgovine (prazno = brez)
+2098|Shopify: Products, Export.
+2099|Pokaži v glavnem viru
+2100|Velikosti (ločene z vejico)
+2101|Preskočeno
+2102|Razprodano
+2103|Začetek
+2104|Zaloga
+2105|Zaloga (prazno = se ne šteje)
+2106|Ustavi tukaj
+2107|Pomoč
+2108|Predloga (neobvezno)
+2109|Predloge in kategorije
+2110|Predloge in kategorije trgovine
+2111|Testni USDC
+2112|Stanje naslova Econarca v raziskovalcu mora vedno pokrivati pravi USDC vseh državljanov; preverjanje knjige na strani Preglednost pokaže notranjost knjig.
+2113|Pečat se nariše na novo vsakič, ko se pridruži državljan.
+2114|Ta uvoz je bil preklican.
+2115|Najprej označite vsaj en oglas.
+2116|Na moj naslov
+2117|Prenosi
+2118|Najprej v računu vklopite drugi korak (koda za preverjanje).
+2119|Raziskovalec USDC
+2120|Posodobi predogled
+2121|Posodobljeno
+2122|Naložite datoteko izdelkov iz vaše druge trgovine ali tabelo, ki ste jo izpolnili. Econarca sama prepozna stolpce; vi jih preverite in vidite predogled, preden se kar koli objavi.
+2123|Uporabi vseh {n} zadetkov
+2124|Uporabi eno od mojih predlog
+2125|Kaj
+2126|Kdaj
+2127|Kdaj (UTC)
+2128|Od kod lahko pride datoteka
+2129|Pri barvah ali velikostih kupec pred plačilom izbere eno. Z zalogo oglas pri nič pokaže Razprodano.
+2130|Skupaj dvignjeno
+2131|WooCommerce: Izdelki, Izvoz (CSV).
+2132|V vsako vrstico napišite ime polja. Za seznam dodajte dvopičje in možnosti, ločene z vejico, za števila (število) in na koncu *, če je obvezno. Primer: Barva: Črna, Bela *
+2133|Vaša koda (SKU)
+2134|Vaša država se oceni iz internetnega naslova, da se stran odpre v vašem jeziku; oboje lahko kadar koli spremenite.
+2135|Vaše lastne kategorije, prikazane na strani trgovine. Glavne kategorije Econarce ostanejo enake za iskanje in glavni vir.
+2136|eBay: Seller Hub, Poročila, Prenosi, aktivni oglasi (CSV) ali datoteka File Exchange.
+2137|polja
+2138|oglasi
+2139|ustvaril
+2140|ni v datoteki
+2141|še ni nastavljeno
+2142|stran {p} od {n}
+2143|predlagal
+2144|pravi
+2145|pravi USDC
+2146|krog
+2147|ekipa
+2148|zaloga
+2149|testni USDC
+2150|da
+2151|Novih oglasov: {a}, posodobljenih: {b}, preskočenih: {c}.
+2152|Pripravljenih izdelkov: {a}, preskočenih vrstic: {b}.
+2153|Oglasov: {n}
+2154|Vrstic: {n}
+2155|Trženje in družbena omrežja
+2156|Pravo in papirologija
+2157|Glasba in zvok
+2158|Administracija in podpora strankam
+2159|Selitve in prevozi
+2160|Popravila naprav in telefonov
+2161|Lasje in lepota
+2162|Nega in varstvo otrok
+2163|Dogodki in catering
+2164|Računalniška pomoč
+2165|Popravila avtomobilov
+2166|Telefoni in dodatki
+2167|Računalniki in tablice
+2168|Gospodinjski aparati
+2169|Vrt in naredi sam
+2170|Orodje
+2171|Dojenčki in otroci
+2172|Igrače in igre
+2173|Čevlji in torbe
+2174|Knjige, filmi in glasba
+2175|Pisarna in šola
+2176|Avtodeli in dodatki
+2177|Umetnost in zbirke
+2178|Industrija in podjetja
+2179|Zabave in darila
+2180|Dom in vrt
+2181|Pijače
+2182|Meso in ribe
+2183|Lokalna obrt
+2184|Novo, drugo (odprta embalaža)
+2185|Obnovljeno
+2186|Rabljeno
+2187|Za dele ali pokvarjeno
+2188|Tvoj delež
+2189|Vse, kar šteje za tvoj delež iz sklada prispevkov, in vse, kar ne šteje, z datumi. Izplačila pridejo na tvoje stanje v Econarci.
+2190|Kako se izračuna tvoj delež
+2191|Tvoje lastne prodaje: ko se kupčev denar sprosti tebi, Econarca obdrži svojo provizijo. 70 % te provizije šteje kot točke zate.
+2192|Ljudje, ki si jih povabil: ko državljan, ki si ga povabil in živi v tvoji državi, kaj proda, cela provizija šteje kot točke zate, v prvih 24 mesecih tega državljana.
+2193|Zvestoba: tvoje točke se v prvem mesecu državljanstva pomnožijo z 1,0 in enakomerno naraščajo do 2,0 po 24 mesecih.
+2194|Sklad države: vsak mesec se {p} % dobička, ustvarjenega v tvoji državi, razdeli med njene državljane sorazmerno z njihovimi točkami. Pri 20 ali več prispevajočih nihče ne dobi več kot 5 % sklada.
+2195|Kdaj: prodaja šteje v mesecu, ko je bil denar sproščen prodajalcu. Ta mesec se izplača {d} dni po koncu, ko ga Econarca preveri. Vrnjene ali preklicane prodaje nikoli ne štejejo, prodaja, ki je še v hrambi ali v sporu, pa šteje šele, ko se denar sprosti.
+2196|Primer od začetka do konca
+2197|Marca prodaš izdelek za 200 USDC. Provizija v trgovinah je {r} %, zato Econarca obdrži {f} USDC: dobiš {p} točk (70 %).
+2198|Ana, ki si jo povabil, marca proda za 500 USDC. Econarca obdrži {f} USDC: dobiš {f} točk (100 %, to je njen 3. mesec).
+2199|Državljan si 12 mesecev, zato je zvestoba 1,5: ({a} + {b}) x 1,5 = {c} točk.
+2200|Vsi državljani tvoje države imajo marca skupaj {t} točk, sklad države za marec pa je 1.000 USDC. Tvoj del: {c} / {t} = 1 %, torej 10,00 USDC.
+2201|Marec se konča 31. marca; po čakanju {d} dni se mesec lahko izplača od 30. aprila. Ko ga Econarca preveri, pride na tvoje stanje 10,00 USDC. Če bi Aninemu kupcu vrnili denar, njena prodaja ne bi štela in bi dobil manj.
+2202|Econarca preveri vsako izplačilo, preden ga izvede, in lahko izplačilo zadrži, na primer ko vidi lažne prodaje med povezanimi računi. Za same prijave se nič ne plača.
+2203|Mesec za mesecem
+2204|Mesec
+2205|Tvoje prodaje: provizija
+2206|Povabljeni državljani: provizija
+2207|Zvestoba
+2208|Točke
+2209|Izplačilo
+2210|ta mesec nič
+2211|v preverjanju
+2212|od
+2213|Točk še ni. Začnejo se s tvojo prvo sproščeno prodajo ali s prvo prodajo državljana, ki si ga povabil.
+2214|Prodaje, ki štejejo zate
+2215|Prodaja
+2216|Provizija
+2217|Stanje
+2218|Šteje v
+2219|ti
+2220|test
+2221|v sporu
+2222|izplačilo od
+2223|ne šteje
+2224|ko se denar sprosti
+2225|Še nič.
+2226|Pridružil se je
+2227|Šteje zate do
+2228|Zaključene prodaje
+2229|Provizija od njih
+2230|živi v drugi državi: ne šteje
+2231|Prejeta izplačila
+2232|Izplačano
+2233|Omrežnine in provizije Econarce
+2234|Obstajata dva različna stroška in nikoli se ne mešata.
+2235|Provizija Econarce
+2236|Odstotek vsake prodaje, ki ga Econarca obdrži, ko se denar sprosti prodajalcu. Stopnje so javne na strani Preglednost. Del dobička od provizij se deli z državljani, ki prispevajo.
+2237|Omrežnina
+2238|USDC obstaja na verigi blokov. Vsak prenos na verigi blokov stane majhno pristojbino, plačano omrežju (ne Econarci). V omrežju, ki ga uporablja Econarca, je to običajno delček centa; Econarca pokaže pristojbino, preden potrdiš.
+2239|Kaj se zgodi
+2240|Na verigi blokov?
+2241|Omrežnina
+2242|Dodaš USDC iz svoje denarnice ali z menjalnice na svoj naslov v Econarci
+2243|Tvoja denarnica ali menjalnica plača prenos na tvoj naslov. Premik v hranilno denarnico Econarce stane drugo majhno pristojbino, ki se odšteje od prejetega zneska.
+2244|Nekaj kupiš: denar gre v hrambo
+2245|ne
+2246|nobena: USDC je že v hranilni denarnici Econarce; spremenijo se samo evidence
+2247|Denar se sprosti prodajalcu
+2248|nobena
+2249|Kupcu se denar vrne
+2250|Prejmeš svoj delež iz sklada prispevkov
+2251|nobena: pride na tvoje stanje v Econarci
+2252|Pošlješ USDC ven: v svojo denarnico, drugi osebi ali na menjalnico
+2253|plačaš ti, prikazana pred potrditvijo in prišteta znesku
+2254|Econarca hrani USDC vsakega državljana v lastni hranilni denarnici, zato nakupi, prodaje, vračila in izplačila v Econarci ne premikajo kovancev na verigi blokov in ne stanejo omrežnine. Veriga blokov se uporablja le, ko USDC pride ali odide. Vsak tak prenos je naveden v javnem pregledovalniku.
+2255|Prejmi USDC
+2256|Tvoj osebni naslov USDC. Pošlji nanj USDC iz katere koli denarnice ali menjalnice, samo v omrežju {net}.
+2257|Omrežnina: omrežje zaračuna pošiljatelju prenos na ta naslov. Nato Econarca premakne USDC v svojo hranilno denarnico, kar zdaj stane približno {f} USDC; to se odšteje od prejetega zneska. Econarca od tega ne obdrži ničesar.
+2258|Pridobi svoj naslov USDC, da prejemaš denar iz katere koli denarnice ali menjalnice.
+2259|Ustvari moj naslov USDC
+2260|Pošlji USDC
+2261|Na naslov: tvoja denarnica, denarnica druge osebe ali menjalnica
+2262|Omrežnina zdaj: {f} USDC, prišteta znesku in plačana omrežju, ne Econarci.
+2263|Skupaj odšteto od tvojega stanja
+2264|omrežnina
+2265|Za same prijave se nič ne plača.
+2266|Tvoj delež: kako se izračuna, s primerom
+2267|Omrežnine
+2268|Tvoj osebni naslov USDC je pripravljen.
+2269|Osebni naslovi še niso pripravljeni. Poskusi pozneje.
+2270|To je naslov v Econarci. Če želiš plačati državljanu, uporabi kar Econarco: ne stane omrežnine.
+2271|Naslov mora biti 0x in 40 črk in številk.
+2272|Premaknjeno v hranilno denarnico
+2273|Plačana omrežnina za premik
+2274|Tvoje stanje mora pokriti znesek in omrežnino.
+2275|Brez prodajnih e-poštnih sporočil.
+2276|Nezaželene ponudbe spletnih storitev, SEO, trženja in podobnega se samodejno uvrstijo na črni seznam in prijavijo kot neželena pošta ponudniku e-pošte pošiljatelja.
+2277|Econarca te storitve gradi in vodi sama. Če želite dokazati svoje znanje SEO ali trženja, postanite državljan in pripeljite resnične ljudi, ki tu trgujejo: zaslužite provizijo od njihovih transakcij, in samo tako se na Econarci plačujejo storitve.
+2278|Econarca je inovacija, ki jo lahko pomagate graditi za boljše življenje, ali pa preprosto greste naprej.
+2279|Sporočila in prijave lahko pošiljajo samo državljani z računom Econarca. Najprej se prijavite ali postanite državljan.
+2280|Preverjanje neželene pošte: vpišite rezultat seštevanja
+2281|Sporočilo je videti samodejno in ni bilo poslano.
+2282|Preverjanje je poteklo. Rešite novo seštevanje in pošljite znova.
+2283|Obrazec je bil poslan prehitro. Počakajte trenutek in pošljite znova.
+2284|Rezultat ni pravilen. Poskusite novo seštevanje.
+2285|Samo resnični ljudje.
+2286|Vsak račun pripada resnični osebi ali podjetju z resnično identiteto. Računi, odprti za pošiljanje neželene pošte v naše sisteme, se izbrišejo, dosmrtno prepovejo in prijavijo oblastem.
+2287|Dokler ne potrdite istovetnosti z osebnim dokumentom ali dokumenti podjetja, lahko na skupnih straneh, kot je vir, objavljate le enkrat na dva dni.
+2288|Registriram se s svojo resnično identiteto in sprejemam ta pravila.
+2289|Potrdite, da se registrirate s svojo resnično identiteto in sprejemate pravila proti neželeni pošti.
+2290|Neželena pošta o spletnih storitvah, SEO ali trženju gre na črni seznam in se samodejno prijavi. Želite dokazati svoje znanje? Postanite državljan, pripeljite resnične ljudi, ki trgujejo, in služite provizije.
+2291|Obvestila
+2292|ID verige
+2293|Econarca pošilja samo v omrežju {net}. Preverite, ali denarnica ali borza, kamor pošiljate, sprejema USDC v omrežju {net}; sicer se denar lahko izgubi.
+2294|Prejemni naslov sprejema USDC v omrežju {net}.
+2295|Potrdite, da prejemni naslov sprejema USDC v tem omrežju.
+2296|Carina v igri in prava carina sta dve različni stvari.
+2297|Uvozne in izvozne dajatve v Econarci so del igre: guverner vsake države, ki ga izvolijo državljani, določi stopnjo, denar pa gre v zakladnico te države, ki se deli med državljane v korist vseh.
+2298|Prave carine, DDV in pravila za fizično blago, poslano med resničnimi državami, so ločena. Določajo jih resnične države zunaj Econarce, kupec in prodajalec pa jih morata upoštevati. Econarca jih ne pobira, carina v igri pa jih ne nadomešča.
+2299|Uvozna dajatev je dajatev v igri države kupca. Prave carine in davki za pošiljanje fizičnega blaga so ločeni in sledijo pravilom resničnih držav.
+2300|Več
+2301|To je dajatev v igri; gre v zakladnico vaše države. Pravo carino za fizično blago določajo resnične države, ne mi.
+2302|v igri, v zakladnico; prava carina je ločena
+2303|Menjalni tečaji
+2304|Koliko je vreden 1 USDC v resničnih valutah. USDC je digitalni dolar: 1 USDC je mogoče zamenjati za 1 ameriški dolar. Tečaji se spreminjajo vsak dan; vaša banka ali borza lahko ponudi nekoliko drugačen tečaj.
+2305|Valuta
+2306|vaša država
+2307|Koliko je vreden 1 USDC v evrih, dolarjih, jenih in vseh drugih valutah, posodobljeno vsak dan.
+2308|Potrdite svojo istovetnost
+2309|Econarca je za resnične ljudi in resnična podjetja. Potrjeni državljani objavljajo prosto; do takrat lahko na skupnih straneh, kot sta vir in trg, objavljate enkrat na dva dni.
+2310|Vaša istovetnost je potrjena.
+2311|Vaši dokumenti čakajo na pregled.
+2312|Ko bodo pregledani, boste prejeli e-pošto.
+2313|Vaši zadnji dokumenti niso bili sprejeti.
+2314|Potrjujem
+2315|sebe, z osebnim dokumentom
+2316|svoje podjetje, z njegovimi registracijskimi dokumenti
+2317|Polno uradno ime, ali registrirano ime podjetja
+2318|Dokument
+2319|Osebna izkaznica
+2320|Vozniško dovoljenje
+2321|Izpisek iz poslovnega registra
+2322|Matična številka podjetja (samo podjetja)
+2323|Fotografije dokumenta: sprednja stran, zadnja stran in fotografija, na kateri ga držite (največ 3)
+2324|Te fotografije vidi samo ekipa za pregled Econarce. Izbrišejo se 30 dni po odločitvi; ohrani se samo rezultat.
+2325|Pošlji v pregled
+2326|Potrjena istovetnost
+2327|Hvala. Vaši dokumenti čakajo na pregled; ko bodo pregledani, boste prejeli sporočilo.
+2328|Dokler vaša istovetnost ni potrjena, lahko tu objavljate enkrat na dva dni. Potrdite istovetnost, da boste lahko objavljali več.
+2329|Vaša istovetnost je že potrjena.
+2330|Vaši dokumenti že čakajo na pregled.
+2331|Vpišite svoje polno uradno ime, ali registrirano ime podjetja.
+2332|Vpišite matično številko podjetja.
+2333|Dodajte fotografijo dokumenta.
+2334|Dvigi z vašega računa so ustavljeni, dokler ga Econarca preverja. Če potrebujete pomoč, pišite podpori.
+2335|Na voljo za dvig: {a} USDC. Zadržano iz nedavnih prodaj: {h} USDC, sprosti se {d}.
+2336|Denar od prodaje lahko dvignete {n} dni po tem, ko vam je bil sproščen denar kupca. Novi prodajalci čakajo 14 dni; po 90 dneh in 10 zaključenih prodajah brez izgubljenega spora je čakanje 7 dni. To ščiti kupce in poštene prodajalce pred goljufijami.
+2337|Del vašega stanja izvira iz nedavnih prodaj in je še zadržan. Dvignete ga lahko, ko se zadržanje konča; datum je v vaši denarnici.
+2338|Plačano, čaka na prodajalca
+2339|Naročilo se pripravlja
+2340|Poslano
+2341|Dostavljeno
+2342|Prejeto
+2343|Stanje pri dostavljavcu
+2344|Pripravljam naročilo
+2345|Za pakete vnesite številko za sledenje od dostavljavca ali pošte. Econarca sledi paketu in označi naročilo kot dostavljeno, ko to stori dostavljavec.
+2346|Predano osebno, brez dostavljavca
+2347|Označi kot poslano
+2348|Tega naročila zdaj ni mogoče spremeniti.
+2349|Vnesite številko za sledenje od dostavljavca ali pošte ali izberite osebno predajo.
+2350|Kupec vidi, da pripravljate naročilo.
+2351|Označeno kot poslano. Kupec lahko sledi paketu.
+2352|Račun
+2353|Računi
+2354|Ko podjetje prodaja na Econarci, se ob zaključku prodaje samodejno izda račun s podatki obeh strani in zneskom v USDC ter v lokalni valuti vsake strani v tistem trenutku. Prodajalec in kupec ga najdeta tukaj ter ga lahko natisneta ali shranita kot PDF.
+2355|Vaši podatki za račune
+2356|Davčna številka ali ID za DDV (neobvezno)
+2357|Če pustite prazno, Econarca uporabi vašo potrjeno istovetnost, podatke podjetja z vaše strani trgovine ter vaše mesto in državo.
+2358|Datum
+2359|Preizkus
+2360|Računov še ni. Prikažejo se, ko se zaključi prodaja podjetja.
+2361|Če želite izdajati račune za svoje prodaje, odprite stran trgovine.
+2362|Stran trgovine
+2363|Natisni ali shrani kot PDF
+2364|Preizkusni USDC: plačan ni bil pravi denar. To ni davčni dokument.
+2365|Davčna številka ali ID za DDV
+2366|Istovetnost potrjena na Econarci
+2367|Kol.
+2368|Vrednost v lokalni valuti ob prodaji
+2369|USDC je digitalni dolar (1 USDC = 1 ameriški dolar). Tečaji zabeleženi {at}, vir: {src}. Davčni organ lahko zahteva svoj uradni tečaj (na primer tečaj centralne banke tistega dne).
+2370|Samodejno izdala Econarca iz podatkov, ki sta jih prodajalec in kupec navedla v svojih profilih. Prodajalec je odgovoren za upoštevanje pravil izdajanja računov in davkov svoje države, na primer nacionalnih sistemov e-računov.
+2371|Uvozna dajatev v igri (zakladnica države na Econarci, ni pravi davek)
+2372|Shranjeno. Novi računi uporabljajo te podatke.
+2373|Znesek ne more biti večji od tistega, ki ga je predlog zahteval.
+2374|Zneski skupaj presegajo proračun kroga.
+2375|Objava spremenjena.
+2376|Komentar spremenjen.
+2377|Obvestilo spremenjeno.
+2378|To obvestilo lahko spremeni samo avtor.

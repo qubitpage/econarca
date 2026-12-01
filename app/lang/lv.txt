@@ -1,0 +1,2378 @@
+0|Tirgi
+1|Maciņš
+2|Pasūtījumi
+3|Valstis
+4|Atklātība
+5|Pieteikties
+6|Reģistrēties
+7|Iziet
+8|Mans profils
+9|Pārdot
+10|Pilotprojekts: tikai testa USDC. Īsta nauda netiek izmantota.
+11|Attālināti pakalpojumi
+12|Darbs uz vietas
+13|Veikali
+14|Lietotas lietas
+15|Vietējais
+16|Jaunākie sludinājumi
+17|Šeit vēl nekā nav.
+18|E-pasts
+19|Parole
+20|Redzamais vārds
+21|Valsts
+22|Izveidot kontu
+23|Atlikums
+24|Saņemt 1000 testa USDC
+25|Vēsture
+26|Jauns sludinājums
+27|Tirgus
+28|Nosaukums
+29|Apraksts
+30|Cena (USDC)
+31|Publicēt
+32|Pirkt tagad
+33|Pārdevējs
+34|Cena
+35|Platformas maksa
+36|Valsts nodoklis
+37|Pārdevējs saņem
+38|Pircējs
+39|Statuss
+40|Atzīmēt kā piegādātu
+41|Apstiprināt saņemšanu
+42|Atmaksāt pircējam
+43|Pārvadātājs
+44|Izsekošanas numurs
+45|Pilsoņi
+46|Valsts kase
+47|Apgrozījums
+48|Nodoklis pakalpojumiem
+49|Nodoklis precēm
+50|Saglabāt
+51|Par mani
+52|Prasmes un amati
+53|Kvalifikācijas
+54|Pievienot kvalifikāciju
+55|Izdevējs
+56|Gads
+57|Pierādījuma saite (https)
+58|deklarēta
+59|pārbaudīta
+60|Pabeigtie pasūtījumi
+61|Sludinājumi
+62|Slēgt sludinājumu
+63|apmaksāts
+64|piegādāts
+65|pabeigts
+66|atmaksāts
+67|strīdā
+68|Valsts, ko tu veido ar savu darbu.
+69|Piedāvā pakalpojumu, pārdod to, ko radi, nolīgsti celtnieku. Darbs ir īsts, samaksa ir USDC, un valsti pārvalda tās pilsoņi.
+71|Pievienoties
+72|Es
+73|Valsts
+74|Pilsonis kopš
+75|Dizains, kods, tulkojumi, mācīšana: darbs, kas tiek nodots tiešsaistē.
+76|Celtnieki, santehniķi, elektriķi, uzkopēji: darbs tavā adresē.
+77|Jaunas preces no pilsoņu pašu veikaliem.
+78|Lietotas lietas, ko pilsoņi pārdod viens otram.
+79|Pārtika, produkti un pakalpojumi tavā tuvumā.
+80|Šeit vēl nav sludinājumu. Tavējais var būt pirmais.
+81|Vēl nav kustību. Saņem savus testa USDC, lai sāktu.
+82|Vēl nav pasūtījumu. Pērc vai pārdod ko, un tas parādīsies šeit.
+83|Vēl nav pievienotu kvalifikāciju.
+84|Skatīt manu publisko lapu
+85|Piesakies, lai pirktu
+86|pierādījums
+87|Testa USDC izsniegšana
+88|Pasūtījums apmaksāts
+89|Pasūtījuma nauda izmaksāta
+90|Pasūtījums atmaksāts
+91|Virsgrāmatas pārbaude
+92|Izsniegtie testa USDC
+93|Visos kontos
+94|Pilsoņu maciņos
+95|Garantijas kontā
+96|Valstu kasēs
+97|Iekasētās platformas maksas
+98|Katra izsniegtā vienība ir uzskaitīta.
+99|Virsgrāmatas neatbilstība. Operators ir brīdināts.
+100|Pasaule
+101|Izvēlies, kur ienākt
+102|valstis atvērtas
+103|atvērsies vēlāk
+104|Ienākt
+105|Galvaspilsēta
+106|Valoda
+107|Pilsētas
+108|Valstis
+109|Mainīt valsti
+110|Viss kontinents
+111|Pieskaries valstij kartē vai sarakstā.
+112|Pilsēta vai ciems
+113|Ar ko tu nodarbojies?
+114|Profesija
+115|Iestādes
+116|Asambleja
+117|Eiropa
+118|Ziemeļamerika
+119|Dienvidamerika
+120|Āfrika
+121|Āzija
+122|Okeānija
+123|Rādīt visas valstis
+124|Rādīt tikai manu valsti
+125|Šeit pilsoņi ievēlēs gubernatoru un balsos par valsts nodokļiem.
+126|Glabā nodokli no katra pabeigtā pasūtījuma. Pilsoņi lemj, kā to tērēt.
+127|Katrai atvērtajai valstij ir savi pilsoņi, kase un nodokļi. Pilotprojektam augot, atveras vairāk valstu.
+128|Pilsonis
+129|Zemnieks vai audzētājs
+130|Celtnieks
+131|Elektriķis, santehniķis vai montētājs
+132|Amatnieks vai meistars
+133|Dizainers, programmētājs vai tiešsaistes speciālists
+134|Veikalnieks
+135|Maiznieks, pavārs vai restorāna īpašnieks
+136|Kurjers vai šoferis
+137|Importētājs vai eksportētājs
+138|Lietotu lietu pārdevējs
+139|Mans konts
+140|Pases dati
+141|Drošība
+142|Pašreizējā parole
+143|Jaunā parole
+144|Mainīt paroli
+145|Vismaz 8 rakstzīmes.
+146|Noņemt
+147|Rādīt
+148|Slēpt
+149|Jau esi pilsonis?
+150|Esi šeit jauns?
+151|Pēc pievienošanās valsti mainīt nevar.
+152|Pieteicies kā
+153|Pilsoņa numurs
+154|Pievienot kvalifikāciju
+155|Tu pievienojies kā izvēlētās valsts pilsonis. Pilotprojektā izmanto tikai testa USDC.
+156|Nepareizs e-pasts vai parole.
+157|Profils saglabāts.
+158|Parole nomainīta.
+159|Pašreizējā parole ir nepareiza.
+160|Parolei jābūt vismaz 8 rakstzīmes garai
+161|Pārāk daudz mēģinājumu. Pagaidi 15 minūtes un mēģini vēlreiz.
+162|Laipni lūdzam, pilson. Saņem savus testa USDC, lai sāktu.
+163|Šī valsts vēl nav atvērta.
+164|Izvēlies atvērtu valsti
+165|Tavā maciņā nepietiek USDC.
+166|Kvalifikācija pievienota kā deklarēta.
+167|Kvalifikācija noņemta.
+168|Šis e-pasts jau ir reģistrēts
+169|Tavam maciņam pievienoti 1000 testa USDC.
+170|Samaksāts garantijas kontā. Pārdevējam ir paziņots, ka jāpiegādā.
+171|Atzīmēts kā piegādāts.
+172|Apstiprināts. Nauda no garantijas konta izmaksāta pārdevējam.
+173|Atmaksāts pircējam.
+174|Strīdus izšķir trīs pilsoņu žūrija, kas izvēlēta izlozes kārtībā.
+175|Atvērtās lietas
+176|Žūriju izskatītās lietas
+177|Žūrijas balsis
+178|Lietas, kas gaida tavu balsi
+179|Lieta
+180|Pasūtīts
+181|Pircējs saka
+182|Pārdevējs atbild
+183|Atbildes vēl nav.
+184|Tavs lēmums
+185|Atdot naudu pircējam
+186|Samaksāt pārdevējam
+187|Tavs pamatojums
+188|Pircēja un pārdevēja vārdi žūrijai ir slēpti. Lietu izšķir divas balsis.
+189|Nodot manu balsi
+190|Neviena lieta tevi negaida.
+191|Tu esi bijis žūrijā
+192|Tavas lietas
+193|Lemj trīs pilsoņu žūrija.
+194|ir nobalsojuši.
+195|Vēl nav pietiekami daudz pilsoņu žūrijai: lems operators.
+196|Kā darbojas tiesa
+197|Pircējs atver strīdu. Nauda paliek garantijas kontā.
+198|No abām valstīm izlozē trīs pilsoņus. Puses un demonstrācijas pilsoņi nevar būt zvērinātie.
+199|Pārdevējs var atbildēt. Katrs zvērinātais izlasa abas puses un balso ar rakstisku pamatojumu.
+200|Izšķir divas balsis: nauda atgriežas pircējam vai nonāk pie pārdevēja.
+201|Pārdevējs joprojām var atmaksāt, vai pircējs var apstiprināt.
+202|Atbildēt uz strīdu
+203|lieta(s) gaida tavu balsi.
+204|Strīdus izšķir pilsoņu žūrijas.
+205|Tava balss ir reģistrēta. Paldies par dalību.
+206|Tava atbilde ir lietas materiālos.
+207|Statistikas birojs
+208|Statistika
+209|Zīmogi
+210|augstākais
+211|Visas ekonomikas publiskie rādītāji, aprēķināti no virsgrāmatas. Demonstrācijas pilsoņu darījumi ir iekļauti un izmanto testa USDC.
+212|Tirdzniecība 30 dienās
+213|Naudas aprites ātrums
+214|Bagātības sadalījums (Džini)
+215|Tirdzniecība dienā
+216|Pabeigtie pasūtījumi dienā
+217|Jauni pilsoņi dienā
+218|pilsoņi
+219|demonstrācijas pilsoņi
+220|Vidējā cena pa tirgiem
+221|Kur ir nauda
+222|Naudas aprites ātrums: tirdzniecība 30 dienās, dalīta ar apgrozībā esošajiem USDC. Džini: 0 nozīmē, ka visiem ir vienādi, 1 nozīmē, ka vienam pilsonim pieder viss.
+223|Visas ekonomikas publiskie rādītāji.
+224|Pirmā pārdošana
+225|Pirmais pirkums
+226|Vēlētājs
+227|Desmit pasūtījumi
+228|Kvalificēts
+229|Uzņēmējs
+230|Ieņēmis amatu
+231|Zvērinātais
+232|Uzņēmuma īpašnieks
+233|Mani sludinājumi
+234|Rediģēt uzņēmuma lapu
+235|pasūtījumi
+236|slēgts
+237|Slēgt
+238|Atvērt atkārtoti
+239|Dzēst
+240|Dzēst šo sludinājumu pavisam?
+241|Tev vēl nav sludinājumu.
+242|Rediģēt sludinājumu
+243|Fotoattēli
+244|Vāka attēls
+245|Pievienot fotoattēlus
+246|vēl atļauts
+247|Lai aizstātu fotoattēlu, atzīmē Noņemt pie vecā un pievieno jauno.
+248|Atcelt šo pasūtījumu un paņemt naudu atpakaļ?
+249|Atcelt pasūtījumu
+250|Strīds
+251|Nauda paliek garantijas kontā. Pārdevējs var atmaksāt, vai pircējs var apstiprināt; par pārējo lems pilsoņu tiesa.
+252|Kaut kas nav kārtībā
+253|Kas nogāja greizi?
+254|Atvērt strīdu
+255|Noņemt attēlu
+256|Dzēst uzņēmuma lapu? Tavi sludinājumi paliek.
+257|Dzēst uzņēmuma lapu
+258|Noņemt fotoattēlu
+259|atcelts
+260|Pasūtījums atcelts. Tavi USDC ir atpakaļ tavā maciņā.
+261|Strīds atvērts. Nauda paliek garantijas kontā, līdz tas tiek atrisināts.
+262|Atsauksme noņemta.
+263|Sludinājums atjaunināts.
+264|Sludinājums atvērts atkārtoti.
+265|Sludinājums slēgts. To var atvērt atkārtoti jebkurā laikā.
+266|Sludinājums dzēsts.
+267|Fotoattēls noņemts.
+268|Attēls noņemts.
+269|Uzņēmuma lapa dzēsta. Tavi sludinājumi paliek tavā profilā.
+270|Pasūtījums atcelts
+271|Plūsma
+272|Reitingi
+273|Ziņas
+274|Ziņa
+275|Visas valstis
+276|Apkārtne
+277|Visa valsts
+278|Viss
+279|Pasūtīt
+280|Jaunākie
+281|Visvairāk patīk
+282|Zemākā cena
+283|Patīk
+284|Nepatīk
+285|Atsauksmes
+286|Vēl nav atsauksmju. Rakstīt var tikai pircēji, kas pabeiguši pasūtījumu.
+287|Vispirms pajautā pārdevējam
+288|Fotoattēli (līdz 6)
+289|Fotoattēlu izmērs tiek mainīts automātiski. Pirmais ir vāka attēls.
+290|Izveido savu uzņēmuma lapu
+291|Pārvadātājs (noteikts automātiski)
+292|Tava atsauksme
+293|Uzrakstīt atsauksmi
+294|Zvaigznes
+295|Kāda bija pieredze?
+296|Pārbaudi, ko nolasījām no tava CV
+297|Nekas netiek saglabāts, kamēr neapstiprini. Izlabo visu, kas ir nepareizi. Pats CV fails netiek glabāts.
+298|Virsraksts
+299|Saglabāt manā profilā
+300|Atcelt
+301|Pievienot
+302|Tava uzņēmuma lapa
+303|Uzņēmuma nosaukums
+304|Ko tu piedāvā?
+305|Veikals, darbnīca, prakse, lauku stends: viena lapa, kurā apkopots tavs piedāvājums. Vajag tikai nosaukumu; pārējo pievieno, kad vēlies.
+306|Par uzņēmumu (nav obligāti)
+307|Attēls vai logotips (nav obligāti)
+308|Skatīt publisko lapu
+309|Produkti
+310|Pakalpojumi
+311|Produkti un pakalpojumi
+312|Pārtika un vietējie produkti
+313|Rediģēt
+314|Piedāvājumā
+315|Uzņēmums
+316|gaida atbildi
+317|vēlas ar tevi sazināties
+318|Vēl nav sarunu. Izmanto pogu Pajautāt pārdevējam sludinājumā vai Ziņa profilā.
+319|Par
+320|Visas ziņas
+321|Šis ir demonstrācijas pilsonis un nevar atbildēt uz ziņām.
+322|Šī saruna ir slēgta.
+323|Tavs pieprasījums gaida. Varēsi rakstīt vēlreiz, kad tas būs pieņemts.
+324|Iepazīstini ar sevi. Pirmā ziņa ir kontakta pieprasījums.
+325|Rakstīt ziņu
+326|Sūtīt
+327|Reitingi un statistika
+328|USDC apgrozībā
+329|Reputācija
+330|Iegūstama ar pabeigtiem pasūtījumiem, labām atsauksmēm, pārbaudītām kvalifikācijām, balsošanu un amatu ieņemšanu. Atmaksas to samazina.
+331|Vēl nevienam nav punktu.
+332|Ieguldījums sabiedrībā
+333|Nodoklis, kas samaksāts valsts kasē ar pabeigtiem pārdevumiem.
+334|Vēl nav samaksātu nodokļu.
+335|Valstu līga
+336|Tirdzniecība pa tirgiem
+337|Jaunpienācējs
+338|Iedzīvotājs
+339|Uzticams pilsonis
+340|Meistars
+341|Nācijas balsts
+342|Tavs fotoattēls
+343|Augšupielādēt fotoattēlu
+344|Aizpildīt profilu no mana CV
+345|CV fails (PDF, Word .docx vai teksts)
+346|Nolasīt manu CV
+347|Mēs to nolasām, parādām, ko atradām, un tu apstiprini. Fails netiek glabāts.
+348|Flīzētājs meistars, 12 gadu pieredze
+349|Saites uz tavām citām lapām
+350|Lapa tavam veikalam, darbnīcai vai praksei. Tā redzama tavā profilā un apkopo tavu piedāvājumu.
+351|Fotoattēls saglabāts.
+352|Tava uzņēmuma lapa ir saglabāta.
+353|Paldies. Tava atsauksme ir publiska.
+354|Profils aizpildīts no tava CV. Pārbaudi to un izlabo visu, kas ir nepareizi.
+355|Pase
+356|Atvērt savu pasi
+357|Pieskaries, lai atvērtu
+358|Demo
+359|Laipni lūdzam, pilson. Šī ir tava pase. Atver to.
+360|Rediģēt manus datus
+361|Gubernators
+362|Gubernatora vēl nav
+363|Tu nobalsoji.
+364|Balso vai kandidē.
+365|Tava valsts, tās nodokļi un tas, kas tajā ir.
+366|Reģistrs
+367|Tavi dati un kvalifikācijas.
+368|reģistrēts
+369|Pērc pakalpojumus, preces un vietējos produktus.
+370|Darbnīca
+371|Piedāvā pakalpojumu vai produktu.
+372|sludinājumos
+373|Pasts
+374|Pasūtījumi, piegādes un izsekošanas numuri.
+375|Tavi USDC, ar katru kustību sarakstā.
+376|Tiesa
+377|Strīdus izšķir pilsoņu žūrijas. Atvērsies vēlāk.
+378|Muita
+379|Tirdzniecība starp valstīm. Atvērsies vēlāk.
+380|Tavi pirmie soļi
+381|Saņem savus testa USDC
+382|Norādi, kur dzīvo un ar ko nodarbojies
+383|Piedāvā pakalpojumu vai produktu
+384|Nobalso par gubernatoru
+385|Pērc vai pārdod vienreiz
+386|Kāds pilsonis tevi izvirzīja gubernatora amatam.
+387|Atbildēt Asamblejā
+388|Pilsoņi katru mēnesi ievēlē gubernatoru. Gubernators nosaka nodokļus noteiktās robežās.
+389|Izšķirs pirmās vēlēšanas.
+390|Mainīt nodokļus
+391|Robežas: pakalpojumi 1 līdz 5%, preces 0,5 līdz 2%. Attiecas tikai uz jauniem pasūtījumiem.
+392|Vēlēšanas
+393|Noslēdzas
+394|nodotās balsis
+395|balsis
+396|Izvirzīja
+397|Tava balss
+398|Balsot
+399|Kandidātu vēl nav. Esi pirmais.
+400|tevi izvirzīja gubernatora amatam.
+401|Pieņemt
+402|Noraidīt
+403|Atsaukt manu kandidatūru
+404|Kandidēt
+405|Ko tu darīsi kā gubernators?
+406|Izvirzīt citu pilsoni
+407|Numurs ir katrā pasē. Pilsonim jāpiekrīt, pirms viņš parādās sarakstā.
+408|Izvirzīt
+409|Šeit var balsot tikai šīs valsts pilsoņi.
+410|Vēstnesis
+411|Vēl nekas nav publicēts.
+412|Tu kandidē uz gubernatora amatu.
+413|Izvirzījums nosūtīts. Tas parādīsies sarakstā, kad pilsonis piekritīs.
+414|Izvirzījums noraidīts.
+415|Tu vairs neesi kandidāts.
+416|Tava balss ir reģistrēta. To var mainīt līdz vēlēšanu noslēgumam.
+417|Nodokļi atjaunināti un publicēti vēstnesī.
+418|apturēts
+419|Šis konts ir apturēts. Raksti uz support@econarca.com.
+420|Meklēt
+421|Kategorija
+422|Visas kategorijas
+423|Meklēt sludinājumos
+424|Dizains
+425|Programmēšana
+426|Rakstīšana un tulkošana
+427|Mācīšana
+428|Bizness un grāmatvedība
+429|Foto un video
+430|Celtniecība un remonts
+431|Santehnika
+432|Elektrība
+433|Krāsošana
+434|Virtuves un montāža
+435|Dārzs
+436|Uzkopšana
+437|Māja
+438|Apģērbs
+439|Rokdarbi
+440|Ēdiens un dzērieni
+441|Elektronika
+442|Skaistumkopšana
+443|Velosipēdi un sports
+444|Mūzika
+445|Grāmatas
+446|Mēbeles
+447|Maiznīca
+448|Augļi un dārzeņi
+449|Piena produkti un olas
+450|Maltītes
+451|Medus un konservi
+452|Cits
+453|Ielūgt
+454|Tava ielūguma saite
+455|Dalies ar šo saiti. Cilvēki, kas pievienojas caur to, ir tevis ieteiktie pilsoņi.
+456|Tevis ieteiktie pilsoņi
+457|Vēl neviena.
+458|Katru mēnesi 49% no platformas peļņas tiek sadalīti starp pilsoņiem pēc ieguldījuma: komisijas no tevis ieteiktajiem pilsoņiem (viņu pirmajos 24 mēnešos) plus 70% no komisijām par taviem pārdevumiem, palielinātas par lojalitāti. Par reģistrācijām vien nekas netiek maksāts.
+459|pievienojās
+460|Ievedmuita
+461|Par precēm, kas pirktas no citas valsts, maksā ievedmuitu pircēja valstij. Katra valdība nosaka savu likmi no 0 līdz 5%.
+462|Eksports
+463|Imports
+464|Tirdzniecība starp valstīm
+465|Automātiski tiks izmaksāts pārdevējam
+466|ja vien tu neatver strīdu.
+467|Dzēst manu kontu
+468|Tavs profils, sludinājumi, ziņas un uzņēmuma lapa tiek dzēsti. Pasūtījumi un atsauksmes paliek bez tava vārda. To nevar atsaukt.
+469|Vispirms pabeidz vai atcel savus atvērtos pasūtījumus.
+470|Konts dzēsts.
+471|Ievedmuita %
+472|pabeigtie pārdevumi
+473|Kopēt
+474|Maksājums posmos (nav obligāti)
+475|Darbam, kas tiek veikts pa soļiem. Pircējs iemaksā visu garantijas kontā un izmaksā katru posmu, kad tas ir pabeigts.
+476|Posms
+477|Daļa %
+478|Katram posmam vajag nosaukumu un daļu procentos.
+479|Posmi ir tikai pakalpojumiem un darbam uz vietas.
+480|Izmanto divus līdz četrus posmus, katru vismaz 5%, kopā 100%.
+481|Šo posmu nevar izmaksāt.
+482|Izmaksā posmus pēc kārtas.
+483|Apmaksāts posmos
+484|Izmaksāt šo posmu
+485|izmaksāts
+486|garantijas kontā
+487|Posms izmaksāts pārdevējam.
+488|Atdots pircējam
+489|Avīze
+490|Pilsoņu paziņojumi un darba piedāvājumi blakus oficiālajam vēstnesim.
+491|Paziņojums
+492|Darba piedāvājums
+493|Meklē
+494|Pasākums
+495|Visi
+496|Publicēt paziņojumu
+497|Veids
+498|Teksts
+499|Šīs valsts avīzē var publicēt tikai tās pilsoņi.
+500|Piešķir paziņojumam virsrakstu.
+501|Izvēlies paziņojuma veidu.
+502|Ierobežojums ir trīs paziņojumi dienā.
+503|Tavs paziņojums ir avīzē.
+504|Paziņojums noņemts.
+505|Vēl nav paziņojumu. Esi pirmais, kas publicē.
+506|Lasīt avīzi
+507|Oficiālais vēstnesis
+508|Uzņēmums
+509|Uzņēmums ir publisks nosaukums un komanda. Katrs joprojām saņem samaksu par saviem sludinājumiem.
+510|Ielūgumi
+511|aicina tevi pievienoties
+512|Dibināt uzņēmumu
+513|Uzņēmuma nosaukums
+514|Par uzņēmumu
+515|Dibināt uzņēmumu
+516|Cilvēki
+517|Dibinātājs
+518|Dalībnieks
+519|ielūgts
+520|Ielūgt pilsoni
+521|Rediģēt uzņēmumu
+522|Slēgt šo uzņēmumu? Tā sludinājumi paliek pie pārdevējiem.
+523|Slēgt uzņēmumu
+524|Pamest uzņēmumu
+525|Ar šo nosaukumu vēl nekas netiek piedāvāts.
+526|Piedāvāt šo ar uzņēmuma nosaukumu
+527|Piedāvā
+528|Strādā
+529|Ielūgt manā uzņēmumā
+530|ielūgums(i) gaida tavu atbildi.
+531|Strādā kopā ar citiem ar vienu nosaukumu.
+532|Uzņēmums dibināts. Ielūdz cilvēkus, ar kuriem strādā.
+533|Saglabāts.
+534|Ielūgums nosūtīts. Tas parādās viņu pasē.
+535|Laipni lūdzam uzņēmumā.
+536|Ielūgums noraidīts.
+537|Tu pameti uzņēmumu.
+538|Noņemts no uzņēmuma.
+539|Uzņēmums slēgts.
+540|Piešķir uzņēmumam nosaukumu.
+541|Tu jau esi kāda uzņēmuma dalībnieks. Vispirms to pamet.
+542|Uzņēmums ar šādu nosaukumu jau pastāv.
+543|To var izdarīt tikai dibinātājs.
+544|Nevienam pilsonim nav šāda numura.
+545|Pagaidām uzņēmumā var būt līdz 50 cilvēkiem.
+546|Šis ielūgums vairs nav spēkā.
+547|Dibinātājs nevar aiziet. Tā vietā slēdz uzņēmumu.
+548|Mērs
+549|Mēra vēl nav
+550|Mērs runā pilsētas vārdā. Viņu katru mēnesi ievēlē pilsoņi, kas šeit dzīvo.
+551|Mēru ievēlē, kad šeit dzīvo trīs pilsoņi.
+552|pilsoņi šeit dzīvo
+553|Ko tu darīsi kā mērs?
+554|Norādi savu pilsētu savos datos, lai šeit piedalītos.
+555|Šeit vēl neviens nedzīvo.
+556|Sludinājumi no šīs pilsētas
+557|No šīs pilsētas vēl nekas netiek piedāvāts.
+558|To var izdarīt tikai pilsoņi, kas dzīvo šajā pilsētā.
+559|Tu esi kandidātu sarakstā.
+560|Kandidatūra atsaukta.
+561|Tava balss ir reģistrēta.
+562|Šis kandidāts nav sarakstā.
+563|Izziņotās komisijas izmaiņas
+564|Jaunās likmes attiecas uz pasūtījumiem, kas pirkti no
+565|Šodien
+566|Pilsēta vai ciems
+567|Ieraksti savu pilsētu vai ciemu. Pievieno novadu vai pagastu, lai sašaurinātu sarakstu.
+568|Vietu nosaukumi: GeoNames, CC BY 4.0.
+569|Grupas
+570|Pulcējies ap amatu, interesi vai vietu. Publicē, komentē un iepazīsti citus dalībniekus.
+571|pieprasījums(i) pievienoties gaida tavu atbildi.
+572|Meklēt grupas
+573|Tēma
+574|Visas tēmas
+575|Tikai mana valsts
+576|Manas grupas
+577|Visā pasaulē
+578|slēgta grupa
+579|dalībnieki
+580|pieprasīts
+581|Neviena grupa neatbilst. Izveido pirmo.
+582|Izveidot grupu
+583|Grupas nosaukums
+584|Par ko ir grupa?
+585|Kam tā domāta?
+586|Slēgta grupa: cilvēki lūdz pievienoties, un ierakstus lasa tikai dalībnieki
+587|Izveidot grupu
+588|Izveidoja
+589|Piesakies, lai pievienotos
+590|Lūgt pievienoties
+591|Pievienoties grupai
+592|Atsaukt pieprasījumu
+593|Pamest grupu
+594|Visas grupas
+595|Dalies ar kaut ko grupā
+596|Fotoattēls (nav obligāti)
+597|Publicēt
+598|Šī ir slēgta grupa. Tās ierakstus lasa tikai dalībnieki.
+599|Rakstīt komentāru
+600|Noņemt šo ierakstu?
+601|Noņemt ierakstu
+602|Vēl nekas nav publicēts. Esi pirmais.
+603|Dalībnieki
+604|Īpašnieks
+605|Rediģēt grupu
+606|Dzēst šo grupu un tās ierakstus?
+607|Dzēst grupu
+608|grupa(s), kurās esi.
+609|Iepazīsti cilvēkus, kuriem ir tavs amats vai interese.
+610|Amati un celtniecība
+611|Lauksaimniecība un dārzkopība
+612|Ēdiens un gatavošana
+613|Tehnoloģijas
+614|Rokdarbi un meistarošana
+615|Vietējā dzīve
+616|Kultūra un māksla
+617|Sports un daba
+618|Mācības un valodas
+619|Grupa izveidota. Dalies ar tās lapu, lai piesaistītu cilvēkus.
+620|Tu esi grupā.
+621|Pieprasījums nosūtīts. Lemj grupas īpašnieks.
+622|Tu pameti grupu.
+623|Noņemts no grupas.
+624|Grupa dzēsta.
+625|Piešķir grupai nosaukumu.
+626|Grupa ar šādu nosaukumu jau pastāv.
+627|Tu vari vadīt līdz piecām grupām.
+628|To var izdarīt tikai grupas īpašnieks.
+629|Vispirms pievienojies grupai.
+630|Šī grupa vairs nepastāv.
+631|Īpašnieks nevar aiziet. Tā vietā dzēs grupu.
+632|Uzraksti kaut ko vai pievieno fotoattēlu.
+633|Ierobežojums ir divdesmit ieraksti dienā.
+634|Šis ieraksts vairs nepastāv.
+635|Vispirms uzraksti komentāru.
+636|Tu nevari noņemt šo ierakstu.
+637|Tu nevari noņemt šo komentāru.
+638|Pirkt un pārdot
+639|Mana valsts
+640|Visa ekonomika
+641|Palīdzība
+642|Pirkt
+643|Mana uzņēmuma lapa
+644|Valsts sākumlapa
+645|Mana pilsēta
+646|Izvēlne
+647|Kā tas darbojas
+648|Parādi man
+649|Viss piedāvājums: pakalpojumi, darbs uz vietas, veikalu preces, lietotas lietas un vietējā pārtika. Filtrē pēc valsts, pilsētas, tirgus vai kategorijas.
+650|Piedāvā pakalpojumu, darbu, ko vari paveikt, produktu vai kaut ko, kas tev vairs nav vajadzīgs. Cenu nosaki tu; pircēji maksā garantijas kontā.
+651|Rediģē, aptur vai dzēs savu piedāvājumu un nomaini tā fotoattēlus.
+652|Ko tu nopirki un ko pārdevi. Šeit atzīmē piegādi, apstiprini, izmaksā posmu, atcel, atmaksā vai atver strīdu.
+653|Tavs atlikums un katrs ienākošais un izejošais maksājums. Pilotprojektā šeit saņem bezmaksas testa USDC.
+654|Privātas sarunas. Jauns kontakts vispirms jautā; tu pieņem vai noraidi.
+655|Publiska lapa tavam veikalam, darbnīcai vai pakalpojumam ar taviem sludinājumiem.
+656|Strādā kopā ar citiem ar vienu nosaukumu. Ielūdz cilvēkus; katrs joprojām saņem samaksu par saviem sludinājumiem.
+657|Tavas valsts pieci tirgi, tās kase, gubernators un jaunākie sludinājumi.
+658|Katru mēnesi ievēlē gubernatoru, kandidē un skaties, kādus nodokļus nosaka gubernators.
+659|Pilsoņu paziņojumi, darba piedāvājumi un pasākumi blakus oficiālajam vēstnesim.
+660|Tavas pilsētas vai ciema cilvēki un sludinājumi un tā ievēlētais mērs.
+661|Pircēja un pārdevēja strīdus izšķir trīs izlozēti pilsoņi. Tevi var aicināt piedalīties.
+662|Ievedmuita, ko katra valsts iekasē par precēm no ārzemēm, un tirdzniecība starp valstīm.
+663|Pilsoņi ar labāko reputāciju, lielākie devēji un valstu salīdzinājums.
+664|Tava ielūguma saite un ikmēneša prēmija, ko sadala pilsoņiem, kuri piesaista īstu tirdzniecību.
+665|Tavas mājas: identitāte, reputācija, nopelnītie zīmogi un durvis uz katru iestādi.
+666|Fotoattēls, vieta, profesija, kvalifikācijas, CV, sociālās saites un parole.
+667|Kā tevi redz citi pilsoņi.
+668|Karte: kontinenti, valstis un pilsētas. Ieej jebkurā atvērtā valstī, lai paskatītos apkārt.
+669|Visas valstis ar to pilsoņiem, apgrozījumu un nodokļu likmēm.
+670|Pierādījums, ka katra naudas vienība ir uzskaitīta, un jebkuras izziņotās komisijas izmaiņas.
+671|Viss Econarca un kam katra daļa paredzēta.
+672|Kas ir Econarca, tavas pirmās desmit minūtes un kā notiek pirkums.
+673|Īsa izvēlnes apskate. Tā aizņem pusminūti.
+674|Raksti mums, ja kaut kas nav skaidrs vai nedarbojas.
+675|Kā darbojas Econarca
+676|Econarca ir cilvēku nācija, kas savā starpā tirgojas ar īstām lietām: pakalpojumiem, darbu uz vietas, veikalu precēm, lietotām lietām un vietējo pārtiku.
+677|Tu esi savas valsts pilsonis. Pilsoņi ievēlē gubernatoru, maksā nelielu nodokli par to, ko pārdod, un risina strīdus savā tiesā.
+678|Pilotprojekta laikā visa nauda ir testa USDC. Šeit vēl nekas nemaksā un nenes īstu naudu.
+679|Tavas pirmās desmit minūtes
+680|Saņem savu pasi
+681|Reģistrējies, izvēlies savu valsti un pilsētu vai ciemu.
+682|Atver Maciņu un paņem bezmaksas testa naudu, lai varētu izmēģināt pirkšanu.
+683|Pastāsti, ar ko nodarbojies
+684|Pievieno savu profesiju, prasmes, fotoattēlu un kvalifikācijas vai augšupielādē CV.
+685|Piedāvā kaut ko
+686|Atver Pārdot un ievieto pakalpojumu, darbu, produktu vai lietu ar fotoattēliem un cenu.
+687|Nopērc kaut ko
+688|Atrodi to sadaļā Pirkt un samaksā. Nauda gaida garantijas kontā, līdz saņem to, par ko samaksāji.
+689|Piedalies
+690|Balso par savu gubernatoru, pievienojies grupai, lasi avīzi.
+691|Kā notiek pirkums
+692|Tu maksā. Nauda atstāj tavu maciņu un gaida garantijas kontā. Pārdevējs to vēl nevar aiztikt.
+693|Pārdevējs piegādā un atzīmē pasūtījumu kā piegādātu, sūtījumiem ar izsekošanas numuru.
+694|Tu apstiprini, un pārdevējs saņem samaksu. Ja 7 dienas neko nedari, pasūtījuma nauda tiek izmaksāta automātiski.
+695|Ja kaut kas nav kārtībā, atver strīdu. Pārdevējs var tev atmaksāt, vai lemj trīs pilsoņu žūrija.
+696|Kur nonāk nauda
+697|Pircējs maksā norādīto cenu. Pārdevējs to saņem, atskaitot platformas komisiju un valsts nodokli; abi ir redzami katrā sludinājumā pirms pirkuma.
+698|Nodoklis nonāk pārdevēja valsts kasē. Likmes ir publiskas, un gubernators tās var mainīt tikai noteiktās robežās.
+699|Ko dara katra izvēlne
+700|Jautājumi? Raksti uz
+701|Laipni lūdzam Econarca
+702|Viss, ko piedāvā pilsoņi, tuvumā vai jebkur.
+703|Piedāvā savu darbu, savus produktus vai lietas, kas tev vairs nav vajadzīgas.
+704|Seko tam, ko nopirki un pārdevi. Apstiprini vai atver strīdu.
+705|Tava identitāte un durvis uz tavas valsts iestādēm.
+706|Šis ir tavs atlikums. Pieskaries tam, lai atvērtu maciņu.
+707|Katra Econarca daļa ar rindu par to, kam tā paredzēta. Tur ir arī ceļvedis.
+708|Tālāk
+709|Izlaist
+710|Gatavs
+711|Kas ir šī lapa?
+712|Uzņēmumi
+713|Uzņēmumi un speciālisti
+714|Veikali, darbnīcas, saimniecības un speciālisti pa valstīm, pilsētām un nozarēm.
+715|Speciālisti
+716|Joma
+717|Visas jomas
+718|Nozare
+719|Visas nozares
+720|Vārds vai pakalpojums
+721|piedāvā
+722|Vēl neviens neatbilst. Maini filtrus.
+723|Neviens uzņēmums neatbilst. Maini filtrus vai izveido savu.
+724|Nozare vai joma
+725|Izvēlies tuvāko
+726|Pakalpojumi vai produkti, atdalīti ar komatiem (nav obligāti)
+727|Ja norādīsi nozari, tava lapa parādīsies uzņēmumu katalogā šajā nozarē un tavā pilsētā.
+728|Celtniecība un renovācija
+729|Vispārējais celtnieks
+730|Mūrnieks
+731|Galdnieks un namdaris
+732|Jumiķis
+733|Flīzētājs
+734|Apmetējs un ģipškartona montētājs
+735|Krāsotājs un apdares meistars
+736|Grīdu ieklājējs
+737|Logu un durvju montētājs
+738|Siltināšanas un fasāžu montētājs
+739|Betons un pamati
+740|Sastatņu montētājs
+741|Demontāža un zemes darbi
+742|Bruģēšana un labiekārtošana
+743|Arhitekts
+744|Būvkonstrukciju inženieris
+745|Mērnieks
+746|Būvdarbu vadītājs
+747|Interjera dizainers
+748|Inženiertīkli un mājas remonts
+749|Santehniķis
+750|Elektriķis
+751|Apkures inženieris
+752|Gāzes iekārtu montētājs
+753|Gaisa kondicionēšana un ventilācija
+754|Saules paneļu uzstādītājs
+755|Atslēdznieks
+756|Sadzīves tehnikas remonts
+757|Meistars visām lietām
+758|Skursteņslauķis
+759|Kaitēkļu apkarošana
+760|Signalizāciju un kameru uzstādītājs
+761|Aku urbšana un ūdens sistēmas
+762|Liftu tehniķis
+763|Uzkopšana, dārzs un mājsaimniecība
+764|Māju uzkopšana
+765|Biroju un komerctelpu uzkopšana
+766|Logu mazgāšana
+767|Paklāju un mīksto mēbeļu tīrīšana
+768|Veļas mazgāšana un gludināšana
+769|Dārznieks
+770|Koku kopējs
+771|Mājkalpotājs
+772|Pārvākšanās
+773|Atkritumu un būvgružu izvešana
+774|Sniega tīrīšana
+775|Transportlīdzekļi un transports
+776|Automehāniķis
+777|Autoelektriķis
+778|Virsbūves remonts un krāsošana
+779|Riepu serviss
+780|Automazgātava un detalizēta tīrīšana
+781|Tehniskā apskate
+782|Motociklu remonts
+783|Velosipēdu remonts
+784|Taksometrs un privātais šoferis
+785|Kurjers un piegāde
+786|Kravu pārvadājumi
+787|Autobusa šoferis
+788|Evakuācija un palīdzība uz ceļa
+789|Autovadīšanas instruktors
+790|Automašīnu un busiņu noma
+791|Lauksaimniecības tehnikas remonts
+792|Laivu remonts un pakalpojumi
+793|Lauksaimniecība, mežsaimniecība un zvejniecība
+794|Graudkopis
+795|Dārzeņu audzētājs
+796|Augļkopis
+797|Lopkopis
+798|Piena lopkopis
+799|Mājputni un olas
+800|Biškopis
+801|Vīnkopis
+802|Gans
+803|Zvejnieks un zivjaudzētājs
+804|Mežsargs un mežizstrādātājs
+805|Kokaudzētava
+806|Lauksaimniecības darbu pakalpojumi
+807|Sēņu audzētājs
+808|Garšaugu un ziedu audzētājs
+809|Agronoms
+810|Konditoreja un tortes
+811|Miesnieks
+812|Siera meistars
+813|Restorāns
+814|Kafejnīca
+815|Ātrās ēdināšanas un līdzņemamie ēdieni
+816|Ēdināšanas pakalpojumi
+817|Pavārs
+818|Bārmenis un barista
+819|Viesmīlis
+820|Konservi un mājas ēdieni
+821|Alus darītava, vīna darītava vai spirta brūzis
+822|Pārtikas veikals
+823|Tirgus stends
+824|Dzirnavnieks
+825|Saldējums un saldumi
+826|Veikali un preces
+827|Apģērbi un apavi
+828|Elektronika un telefoni
+829|Datori un piederumi
+830|Mājas un dārza preces
+831|Būvmateriāli
+832|Instrumenti un saimniecības preces
+833|Grāmatas un kancelejas preces
+834|Rotaļlietas un bērnu preces
+835|Sporta preces
+836|Kosmētika un smaržas
+837|Rotaslietas un pulksteņi
+838|Ziedi un augi
+839|Mājdzīvnieku preces
+840|Aptieka un veselības preces
+841|Antikvariāts un kolekcionējami priekšmeti
+842|Auto rezerves daļas
+843|Lietotu preču veikals
+844|Dāvanas un suvenīri
+845|Mūzikas instrumenti
+846|Interneta veikals
+847|Amatniecība un ražošana
+848|Drēbnieks un šuvēja
+849|Kurpnieks
+850|Mēbeļu galdnieks
+851|Kalējs un metālapstrādātājs
+852|Metinātājs
+853|Podnieks un keramika
+854|Stikla meistars
+855|Zeltkalis un juvelieris
+856|Ādas meistars
+857|Mēbeļu polsterētājs
+858|Tipogrāfija
+859|Akmeņkalis
+860|Adīšana un tekstils
+861|Sveču un ziepju gatavotājs
+862|Rotaļlietu meistars
+863|Virpotājs un CNC operators
+864|3D drukāšana
+865|Iepakojuma ražotājs
+866|Rūpnīcas operators
+867|Pulksteņu remonts
+868|Telefonu un elektronikas remonts
+869|Tehnoloģijas un programmatūra
+870|Programmatūras izstrādātājs
+871|Tīmekļa izstrādātājs
+872|Mobilo lietotņu izstrādātājs
+873|Spēļu izstrādātājs
+874|Datu analītiķis
+875|MI un mašīnmācīšanās inženieris
+876|Sistēmu administrators
+877|Kiberdrošības speciālists
+878|IT atbalsts un datoru remonts
+879|Tīklu montētājs
+880|Datubāzu administrators
+881|Programmatūras testētājs
+882|UX un UI dizainers
+883|Elektronikas un iegulto sistēmu inženieris
+884|Robotikas inženieris
+885|Mākoņa un mitināšanas pakalpojumi
+886|Dizains, mediji un māksla
+887|Grafiskais dizainers
+888|Ilustrators
+889|Fotogrāfs
+890|Videogrāfs un video montāžists
+891|Animators un 3D mākslinieks
+892|Mūziķis
+893|Dziedātājs
+894|DJ un skaņu tehniķis
+895|Aktieris un izpildītājs
+896|Gleznotājs un tēlnieks
+897|Rakstnieks un tekstu autors
+898|Žurnālists
+899|Tulkotājs un tulks
+900|Ierunātājs
+901|Modes dizainers
+902|Tetovētājs
+903|Redaktors un korektors
+904|Mārketings un pārdošana
+905|Digitālais mārketings
+906|Sociālo mediju vadītājs
+907|SEO speciālists
+908|Reklāma
+909|Sabiedriskās attiecības
+910|Tirdzniecības aģents
+911|Tirgus izpēte
+912|Pasākumu rīkotājs
+913|Zīmola konsultants
+914|Zvanu centrs un klientu atbalsts
+915|Bizness, finanses un tiesības
+916|Grāmatvedis
+917|Uzskaitvedis
+918|Nodokļu konsultants
+919|Revidents
+920|Jurists
+921|Notārs
+922|Finanšu konsultants
+923|Apdrošināšanas aģents
+924|Biznesa konsultants
+925|Personāla atlase un personāla vadība
+926|Projektu vadītājs
+927|Virtuālais asistents
+928|Sekretārs un biroja administrācija
+929|Nekustamo īpašumu aģents
+930|Īpašuma pārvaldnieks
+931|Muitas brokeris
+932|Kredītu un hipotēku brokeris
+933|Uzņēmuma dibinātājs vai vadītājs
+934|Izglītība un apmācība
+935|Skolotājs
+936|Privātskolotājs
+937|Valodu skolotājs
+938|Mūzikas skolotājs
+939|Bērnudārza skolotājs
+940|Augstskolas pasniedzējs
+941|Profesionālās apmācības pasniedzējs
+942|Sporta treneris
+943|Deju skolotājs
+944|Sagatavošana eksāmeniem
+945|Speciālais pedagogs
+946|Bibliotekārs
+947|Tiešsaistes kursu veidotājs
+948|Veselība un aprūpe
+949|Ārsts
+950|Zobārsts
+951|Medmāsa
+952|Farmaceits
+953|Fizioterapeits
+954|Psihologs un terapeits
+955|Optometrists
+956|Uztura speciālists
+957|Vecmāte
+958|Senioru aprūpe
+959|Auklīte
+960|Masieris
+961|Veterinārārsts
+962|Zobu tehniķis
+963|Neatliekamās palīdzības mediķis
+964|Logopēds
+965|Medicīnas laborants
+966|Skaistums un labsajūta
+967|Frizieris
+968|Bārddzinis
+969|Kosmetologs
+970|Manikīrs un pedikīrs
+971|Grima mākslinieks
+972|Spa un pirts
+973|Personīgais treneris
+974|Jogas un pilates instruktors
+975|Tūrisms, viesmīlība un pasākumi
+976|Viesnīca vai viesu nams
+977|Lauku tūrisms
+978|Gids
+979|Ceļojumu aģents
+980|Pasākumu plānotājs
+981|Kāzu pakalpojumi
+982|Bērnu izklaidētājs
+983|Telpu noma
+984|Kempings
+985|Kalnu un slēpošanas gids
+986|Administrators reģistratūrā
+987|Enerģētika, rūpniecība un vide
+988|Elektroinženieris
+989|Mašīnbūves inženieris
+990|Ķīmijas inženieris
+991|Būvinženieris
+992|Rūpniecības tehniķis
+993|Ieguves rūpniecība un karjeri
+994|Nafta un gāze
+995|Atjaunojamā enerģija
+996|Ūdensapgāde un kanalizācija
+997|Pārstrāde un atkritumu apsaimniekošana
+998|Vides konsultants
+999|Laborants
+1000|Kvalitātes inspektors
+1001|Darba aizsardzības speciālists
+1002|Loģistika un tirdzniecība
+1003|Noliktavas darbinieks
+1004|Kravu ekspeditors
+1005|Vairumtirgotājs
+1006|Pakotājs
+1007|Dispečers
+1008|Pasta pakalpojumi
+1009|Kuģniecības un ostas pakalpojumi
+1010|Aviācijas pakalpojumi
+1011|Dzelzceļa pakalpojumi
+1012|Iekrāvēja vadītājs
+1013|Valsts dienests un kopiena
+1014|Valsts ierēdnis
+1015|Sociālais darbinieks
+1016|Apsargs
+1017|Ugunsdzēsējs un glābējs
+1018|Policists
+1019|Militārpersona
+1020|Garīdznieks
+1021|Labdarības un NVO darbinieks
+1022|Apbedīšanas pakalpojumi
+1023|Kopienas organizators
+1024|Dzīvnieki un mājdzīvnieki
+1025|Suņu dresētājs
+1026|Mājdzīvnieku frizieris
+1027|Mājdzīvnieku pieskatītājs un suņu pastaigātājs
+1028|Dzīvnieku audzētājs
+1029|Jāšanas skola un staļļi
+1030|Kalējs zirgu pakavošanai
+1031|Zinātne un pētniecība
+1032|Pētnieks
+1033|Biologs
+1034|Ķīmiķis
+1035|Fiziķis
+1036|Matemātiķis un statistiķis
+1037|Ģeologs
+1038|Ekonomists
+1039|Vēsturnieks un arheologs
+1040|Meteorologs
+1041|Students
+1042|Pensionārs
+1043|Mājsaimnieks
+1044|Darba meklētājs
+1045|Palīgstrādnieks
+1046|Sezonas strādnieks
+1047|Ārštata darbinieks
+1048|Cita nodarbošanās
+1049|Rādīt manu uzņēmuma lapu Google un citās meklētājprogrammās
+1050|Rādīt manu profilu Google un citās meklētājprogrammās
+1051|Rādīt manus sludinājumus Google un citās meklētājprogrammās
+1052|Tu izlem. Izslēdz jebkuru jebkurā laikā; meklētājprogrammas noņem lapu nākamajā apmeklējumā.
+1053|Sūta…
+1054|Augšupielādē
+1055|Fotoattēls ir lielāks par 20 MB. Izvēlies mazāku.
+1056|Tas netika nosūtīts. Pārbaudi savienojumu un mēģini vēlreiz.
+1057|kas ir šī iestāde
+1058|Kam tā paredzēta
+1059|Kas to vada
+1060|Ko tu šeit vari darīt
+1061|Nauda
+1062|Tavas nācijas mājas: tās tirgi, iestādes un cilvēki.
+1063|Pilsoņi. Viņi katru mēnesi ievēlē gubernatoru; nevienam nepieder valsts.
+1064|Pārlūko piecus tirgus, atver iestādes, iepazīsti uzņēmumus un grupas, lasi avīzi.
+1065|Neliels nodoklis no katra pārdevuma nonāk valsts kasē. Pilsoņi lemj, kā to tērēt.
+1066|Vieta, kur valsti pārvalda: vēlēšanas, nodokļi un oficiālais vēstnesis.
+1067|Gubernators, ko pilsoņi ievēlē uz vienu mēnesi, katram viena balss.
+1068|Balso, kandidē, izvirzi citu pilsoni un lasi katru lēmumu vēstnesī.
+1069|Gubernators nosaka pārdošanas nodokli (pakalpojumi 1 līdz 5%, preces 0,5 līdz 2%) un ievedmuitu (0 līdz 5%). Nauda nonāk kasē, nekad ne gubernatoram.
+1070|Valsts publiskā nauda: katra iekasētā un katra iztērētā vienība, atklāti.
+1071|Gubernators ierosina katru maksājumu; pilsoņi to apstiprina vai noraida balsojot.
+1072|Skaties, no kurienes nāca nauda, balso par izdevumu priekšlikumiem un pārbaudi katru maksājumu.
+1073|Atļauti tikai pieci mērķi: atbalsts jaunpienācējiem, vietējo pārdevēju popularizēšana, apmācība, konkursu balvas un sabiedriskie darbi. Gubernatoram no tās maksāt nevar.
+1074|Vieta, kur tiek atrisinātas pircēja un pārdevēja domstarpības.
+1075|Katrai lietai trīs izlozēti pilsoņi. Ne operators, ne gubernators.
+1076|Ja tevi aicina, izlasi abas puses un balso. Ja esi strīdā, izklāsti savu viedokli pie pasūtījuma.
+1077|Apstrīdētais maksājums paliek garantijas kontā, līdz žūrija izlemj, kas to saņem. Zvērinātajiem vēl nemaksā.
+1078|Robeža starp valstīm: ko katra iekasē par precēm, kas pirktas ārzemēs.
+1079|Katras valsts gubernators nosaka tās ievedmuitu no 0 līdz 5%.
+1080|Salīdzini muitas un skaties, cik katra valsts pārdod citām un cik no tām pērk.
+1081|Muitu maksā pircējs papildus cenai, un tā nonāk pircēja valsts kasē. Pakalpojumi šķērso robežas bez maksas.
+1082|Valsts ziņojumu dēlis: paziņojumi, darba piedāvājumi, meklējumi un pasākumi.
+1083|Jebkurš pilsonis var publicēt līdz trim paziņojumiem dienā. Blakus esošais vēstnesis ir oficiālais ieraksts.
+1084|Publicē paziņojumu, atbildi uz kādu ar ziņu un seko tam, ko nolēma valdība.
+1085|Publicēšana ir bez maksas.
+1086|Visas ekonomikas publiskie rādītāji, vienādi visiem.
+1087|Neviens tos nerediģē: tie tiek aprēķināti no virsgrāmatas un pasūtījumiem.
+1088|Skaties, cik tiek saražots un tirgots, kur, un kā valstis salīdzināmas.
+1089|Pilotprojekta laikā katra norādītā summa ir testa USDC.
+1090|Tava pilsēta vai ciems: tās cilvēki, uzņēmumi un sludinājumi.
+1091|Mērs, ko ievēlē katru mēnesi, kad šeit dzīvo trīs pilsoņi.
+1092|Atrodi vietējos uzņēmumus un kaimiņus, kandidē uz mēra amatu, balso.
+1093|Pilsētai vēl nav sava budžeta; publiskā nauda glabājas valsts kasē.
+1094|Pierādījums, ka nauda sakrīt.
+1095|Pati virsgrāmata: katrs maksājums tiek ierakstīts divreiz, un kopsummām jāsakrīt.
+1096|Pārbaudi, ka izsniegtā nauda ir vienāda ar glabāto, un skaties jebkuras izziņotās komisijas izmaiņas.
+1097|Platformas komisija (1,5 līdz 5% atkarībā no tirgus) sedz serverus, izstrādi un atbalstu; 49% no peļņas tiek sadalīti ar pilsoņiem ar ieguldījuma prēmiju.
+1098|Katra valsts tērē savu kasi tikai ar publisku balsojumu: gubernators ierosina maksājumu, un pilsoņi to apstiprina vai noraida.
+1099|Valsts publiskā nauda: no kurienes tā nāca un izdevumi, par kuriem balso pilsoņi.
+1100|Gaida balsojumu
+1101|Ienākumi pēc avota
+1102|Nodoklis:
+1103|Kopā iekasēts
+1104|Izmaksāts
+1105|Izdevumu priekšlikumi
+1106|Priekšlikums tiek pieņemts, ja "par" ir vairāk nekā "pret" un balsojuši vismaz trīs. Tad maksājums tiek veikts automātiski.
+1107|saņēmējam
+1108|Balsošana noslēdzas
+1109|Par
+1110|Pret
+1111|Atsaukt priekšlikumu
+1112|Priekšlikumu vēl nav.
+1113|Ierosināt maksājumu
+1114|Mērķis
+1115|Summa (USDC)
+1116|Saņēmējs (pilsoņa numurs)
+1117|Kāpēc šis maksājums?
+1118|Viens maksājums var būt ne vairāk kā 30% no kases.
+1119|Gubernators nevar būt saņēmējs.
+1120|Izlemtie priekšlikumi
+1121|Neviens maksājums vēl nav veikts.
+1122|Jaunākās kustības
+1123|Vēl nekas nav kustējies.
+1124|Atbalsts jaunpienācējiem
+1125|Vietējo pārdevēju popularizēšana
+1126|Apmācība
+1127|Konkursu balvas
+1128|Sabiedriskie darbi
+1129|noraidīts
+1130|beidzies termiņš
+1131|atsaukts
+1132|Maksājumu var ierosināt tikai gubernators.
+1133|Izvēlies mērķi.
+1134|Saņēmējam jābūt šīs valsts pilsonim.
+1135|Paskaidro maksājumu vienā vai divos teikumos.
+1136|Ievadi summu, ko kase var segt.
+1137|Vienlaikus var būt atvērti līdz trim priekšlikumiem.
+1138|Šis priekšlikums ir slēgts.
+1139|Saņēmējs nevar balsot par šo maksājumu.
+1140|Priekšlikums publicēts. Pilsoņi var balsot trīs dienas.
+1141|Priekšlikums atsaukts.
+1142|Manas publiskās lapas adrese
+1143|Manas uzņēmuma lapas adrese
+1144|Burti, cipari un defises. Šī ir saite, ar kuru dalies.
+1145|Saite dalīšanai
+1146|Pievienot produktu vai pakalpojumu
+1147|Adresei izmanto 3 līdz 30 burtus, ciparus vai defises.
+1148|Šī adrese ir aizņemta. Izvēlies citu.
+1149|Uzņēmuma adresei izmanto 3 līdz 40 burtus, ciparus vai defises.
+1150|Centrālamerika un Karību jūras reģions
+1151|Esmu pieejams darbam
+1152|Kāds darbs, kad un kur
+1153|Flīzēšana un krāsošana, nedēļas nogalēs, līdz 30 km no Rīgas
+1154|Tev nav vajadzīga uzņēmuma lapa. Pilsoņi, kas meklē darbiniekus, tevi redz sadaļā Uzņēmumi, Speciālisti, Pieejami darbam.
+1155|Rādīt manu CV manā publiskajā lapā
+1156|Rādīt manu profilu un CV Google un citās meklētājprogrammās
+1157|Mans CV
+1158|Darba pieredze, izglītība un valodas. Pievieno tās manuāli vai nolasi no sava CV faila sadaļā Pases dati.
+1159|Darba pieredze
+1160|Izglītība
+1161|Valodas
+1162|Pievienot darba pieredzi
+1163|Pievienot izglītību
+1164|Pievienot valodu
+1165|Līmenis
+1166|dzimtā, brīvi, B2
+1167|Amats
+1168|Kurss vai grāds
+1169|Darba devējs
+1170|Skola vai universitāte
+1171|Pilsēta un valsts
+1172|No gada
+1173|Līdz gadam
+1174|tukšs = līdz šim
+1175|Ko tu darīji
+1176|Ko tu studēji
+1177|Pievienot manam CV
+1178|tagad
+1179|Pieejams darbam
+1180|Šeit tavu CV redzi tikai tu. Ieslēdz to sadaļā Mani dati, lai to rādītu visiem.
+1181|Šajā failā neatradām datētas darba vai izglītības rindas. Tās var pievienot manuāli sadaļā Mans CV.
+1182|Uzraksti vismaz nosaukumu.
+1183|Tavā CV jau ir 60 rindas. Vispirms noņem vienu.
+1184|Pievienots tavam CV.
+1185|CV rinda saglabāta.
+1186|Noņemts no tava CV.
+1187|Kasē
+1188|Katrs pabeigtais pasūtījums samaksā valstij nelielu nodokli, un pircēji no ārzemēm maksā ievedmuitu. Šī nauda gaida šeit, līdz pilsoņi izlemj, kā to tērēt.
+1189|No kurienes tā nāk
+1190|Izmaksāts pēc pilsoņu lēmuma
+1191|Kā tiek tērēta nauda
+1192|Neviens netērē kasi viens pats. Katra kārta iet cauri pieciem soļiem, katram ir termiņš, un katrs solis ir publisks.
+1193|Tagad, līdz
+1194|Kārta
+1195|Izlasi zemāk esošos priekšlikumus un atbalsti tos, kurus vēlies. Kad priekšlikumu dienas beidzas, pieci visvairāk atbalstītie virzās tālāk.
+1196|Šīs kārtas budžets
+1197|puse no kases
+1198|Gubernators un padome lemj, cik no kārtas budžeta saņem katrs no pieciem. Summas nonāk pilsoņu balsojumā, kad tās parakstījis gubernators un padomes vairākums. Ja viņi neizlemj laikā, summas nosaka proporcionāli katra priekšlikuma saņemtajam atbalstam.
+1199|Līdz šim noteikts
+1200|prasīts
+1201|Saglabāt un parakstīt summas
+1202|Parakstīt sadalījumu
+1203|Parakstījis
+1204|/
+1205|Šādi gubernators un padome ierosina sadalīt naudu. Balso "par", lai to izmaksātu, "pret", lai paturētu naudu kasē. Izšķir vismaz 51% no svērtajām balsīm; jābalso vismaz pieciem pilsoņiem.
+1206|Gubernators neizlēma laikā, tāpēc summas tika noteiktas proporcionāli atbalstam.
+1207|Kopā
+1208|balsotāji
+1209|Jā, izmaksāt
+1210|Nē, paturēt naudu
+1211|To var mainīt līdz balsojuma noslēgumam.
+1212|Tava balss ir svarīga
+1213|Tā aug līdz ar tavu reputāciju, līdz trīs reizēm.
+1214|Priekšlikumi
+1215|Pēdējie pieci
+1216|Nauda nonāk pie
+1217|atbalsts
+1218|Atsaukt
+1219|Atbalstīts
+1220|Šajā kārtā vēl nav priekšlikumu. Pirmo var iesniegt jebkurš pilsonis ar Iedzīvotāja rangu.
+1221|Ierosini, kā izmantot naudu
+1222|Kam paredzēta nauda?
+1223|Par ko nauda tiks maksāta, un ko saņems pilsoņi?
+1224|Kas saņem naudu?
+1225|Šīs valsts uzņēmums
+1226|Pilsonis
+1227|Prasītā summa (USDC)
+1228|Līdz kārtas budžetam
+1229|Viens priekšlikums no pilsoņa katrā kārtā. Gubernators un padome nevar saņemt naudu.
+1230|Publicēt priekšlikumu
+1231|Lai ierosinātu, vajag Iedzīvotāja rangu (20 reputācijas punkti) un 14 dienas pilsonībā. Līdz tam vari atbalstīt priekšlikumus.
+1232|Gubernators un padome
+1233|Ievēlētais gubernators ieceļ līdz četriem padomniekiem. Kopā viņi nosaka summas 3. solī; neviens no viņiem nevar saņemt naudu no kārtas vai balsot par to.
+1234|skatīt profilu
+1235|Gubernatora vēl nav: summas nosaka proporcionāli atbalstam.
+1236|padomnieks
+1237|Padomnieki nav iecelti.
+1238|Iecelt padomnieku
+1239|Pret viltus kontiem
+1240|Katra balss tiek skaitīta ar pilsoņa reputāciju, no 1 līdz 3 reizēm. Jauns konts bez pabeigta pasūtījuma, balsojuma vai žūrijas pienākuma skaitās 0.
+1241|Konti tiek skaitīti no to 14. dienas.
+1242|Vairāki konti, kas reģistrēti no viena tīkla, kopā skaitās vienreiz.
+1243|Tas, kurš saņemtu naudu, nevar to atbalstīt vai par to balsot, tāpat kā konti no viņa tīkla.
+1244|Gubernators un padome nevar saņemt naudu no kārtām, par kurām viņi lemj.
+1245|Katrs maksājums ir publisks ieraksts virsgrāmatā ar saņēmēja vārdu.
+1246|Ko nozīmē katrs mērķis
+1247|Kur aizgāja nauda
+1248|Iepriekšējās kārtas
+1249|Kases konta jaunākās kustības
+1250|Jauna krāsns ciema maiznīcai
+1251|Pilsoņa numurs vai publiskā adrese, piemēram, EA00000012
+1252|Pilsoņa numurs vai publiskā adrese
+1253|Atbalsts uzņēmumiem
+1254|Nauda pilsoņa uzņēmuma izveidei vai attīstībai: instrumenti, krājumi, darbnīca, tīmekļa vietne.
+1255|Palīdzība jaunpienācējiem
+1256|Pirmais grūdiens tikko ieradušamies pilsoņiem: viņu pirmie instrumenti vai pirmais sludinājums.
+1257|Darbs, kas paveikts visiem pilsētā vai ciemā, samaksāts pilsonim, kurš to dara: uzkopšana, remonts, stādīšana.
+1258|Apmācība un kursi
+1259|Kurss, nodarbība vai sertifikāts pilsoņiem, kas vēlas apgūt amatu.
+1260|Reklāma, kas piesaista pircējus valsts pārdevējiem.
+1261|Konkursi un balvas
+1262|Konkurss ar balvām: labākais veikals, labākais foto, labākā mēneša atsauksme.
+1263|Kopiena un kultūra
+1264|Pasākumi, grupas, vietējās avīzes un citas lietas, kas pulcē pilsoņus.
+1265|Jebkurš pilsonis ierosina, kā izmantot naudu un kas to saņem. Pilsoņi atbalsta priekšlikumus, kas viņiem patīk.
+1266|Pēdējie pieci
+1267|Pieci visvairāk atbalstītie priekšlikumi virzās tālāk.
+1268|Summas
+1269|Gubernators un padome nosaka, cik saņem katrs no pieciem.
+1270|Pilsoņu balsojums
+1271|Katrs pilsonis balso par sadalījumu. Izšķir vismaz 51% no svērtajām balsīm.
+1272|Maksājums
+1273|Nauda no kases nonāk pie katras nosauktās personas, publiskajā virsgrāmatā.
+1274|Padomi ieceļ tikai gubernators.
+1275|Gubernators jau vada padomi.
+1276|Padomē ir ne vairāk kā četri padomnieki.
+1277|Padomniekam jābūt šīs valsts pilsonim ar reputāciju.
+1278|Padomnieks nevar būt reģistrēts no paša gubernatora tīkla.
+1279|To var izdarīt tikai gubernators vai padomnieks.
+1280|Priekšlikumi šajā kārtā ir slēgti. Nākamā kārta atveras pēc balsojuma.
+1281|Lai ierosinātu, vajag Iedzīvotāja rangu (20 reputācijas punkti) un 14 dienas pilsonībā.
+1282|Izvēlies, kam paredzēta nauda.
+1283|Piešķir priekšlikumam nosaukumu un dažos teikumos paskaidro, par ko nauda tiks maksāta un ko saņems pilsoņi.
+1284|Tev šajā kārtā jau ir priekšlikums.
+1285|Šāda uzņēmuma lapa nepastāv.
+1286|Naudai jānonāk pie šīs valsts pilsoņa vai uzņēmuma.
+1287|Gubernators un padome nevar saņemt naudu no kārtas, par kuru viņi lemj.
+1288|Šim priekšlikumam atbalsts ir slēgts.
+1289|Tu nevari atbalstīt priekšlikumu, kas maksā tev vai tavam tīklam.
+1290|Atsaukt var tikai autors un tikai, kamēr priekšlikumi ir atvērti.
+1291|Summas nosaka tikai kārtas 3. solī.
+1292|Summas nosaka tikai gubernators.
+1293|Piešķir summu vismaz vienam priekšlikumam.
+1294|Vēl nav sadalījuma, ko parakstīt.
+1295|Sadalījumu paraksta tikai padomes locekļi.
+1296|Pašlaik nav sadalījuma, par ko balsot.
+1297|Gubernators un padome nosaka summas; balsojums pieder pārējiem pilsoņiem.
+1298|Tu saņemtu naudu no šī sadalījuma, tāpēc par to nebalso.
+1299|Piedalās tikai šīs valsts pilsoņi.
+1300|Šis konts nepiedalās.
+1301|Tava balss tiek skaitīta no 14. pilsonības dienas.
+1302|Tava balss tiek skaitīta, kad tev ir reputācija: pabeigts pasūtījums, balsojums vai žūrijas pienākums.
+1303|Priekšlikums publicēts. Pilsoņi to var atbalstīt, līdz beidzas priekšlikumu dienas.
+1304|Atbalsts atsaukts.
+1305|Summas saglabātas un parakstītas. Tās nonāk pilsoņu balsojumā, kad tās parakstījis padomes vairākums.
+1306|Tu parakstīji sadalījumu.
+1307|Tava balss ir reģistrēta. To var mainīt līdz balsojuma noslēgumam.
+1308|Padomnieks iecelts.
+1309|Noņemts no padomes.
+1310|Pilsoņi. Jebkurš ierosina izmantojumu, pieci visvairāk atbalstītie virzās tālāk, gubernators un viņa padome nosaka summas, un visi pilsoņi balso par sadalījumu.
+1311|Ierosini izmantojumu (atbalsts uzņēmumam, sabiedriskie darbi, apmācība un citi), atbalsti priekšlikumus, balso par sadalījumu un pārbaudi katru maksājumu.
+1312|Septiņi mērķi, no atbalsta uzņēmumiem līdz kopienai un kultūrai. Gubernators un padome nevar saņemt naudu, un balsis tiek svērtas pēc reputācijas, tāpēc viltus konti neskaitās.
+1313|Valsts publiskā nauda: no kurienes tā nāk, kā pilsoņi lemj to tērēt un kur tā aizgāja.
+1314|Kas šodien gaida tevi, tava nauda un tava valsts.
+1315|Sveiki
+1316|Gaida tevi
+1317|līdz
+1318|Tava nauda
+1319|Tavi piedāvājumi
+1320|Atvērtie pasūtījumi
+1321|Nekas tevi negaida. Piedāvā kaut ko vai paskaties, ko pārdod kaimiņi.
+1322|Pasūtījumi piegādei
+1323|Piegādes apstiprināšanai
+1324|Lietas, kas gaida tavu spriedumu
+1325|Nelasītās ziņas
+1326|Balso par kases sadalījumu
+1327|Atbalsti kases priekšlikumu
+1328|Vēl nav fotoattēlu. Sludinājumi ar fotoattēliem pārdodas labāk.
+1329|Pārdevējs nav pievienojis fotoattēlus.
+1330|Kā notiek pārdošana
+1331|Tu publicē
+1332|Tavs piedāvājums parādās izvēlētajā tirgū, tavā valstī un tavā uzņēmuma lapā.
+1333|Pircējs maksā garantijas kontā
+1334|Nauda tiek droši glabāta, līdz darbs vai preces ir piegādātas. Starplaikā neviens to nevar iztērēt.
+1335|Tu piegādā
+1336|Atzīmē pasūtījumu kā piegādātu. Lieliem darbiem sadali cenu posmos; katrs posms tiek apmaksāts, kad tas ir pabeigts.
+1337|Tu saņem samaksu
+1338|Kad pircējs apstiprina vai automātiski pēc 7 dienām bez sūdzības.
+1339|Maksas pa tirgiem
+1340|Tava valsts arī ņem nelielu nodokli no katra pabeigtā pārdevuma, ko nosaka ievēlētais gubernators. Tas nonāk kasē.
+1341|Sākumlapa
+1342|Econarca uz īsu brīdi ir apkopē. Vari paskatīties apkārt; izmaiņas ir apturētas.
+1343|Pilsēta
+1344|Laukums
+1345|Vecais dizains
+1346|Sūta.
+1347|Pilsēta:
+1348|Pieskaries ēkai, lai ieietu.
+1349|Pilsētas laukumā
+1350|Vietas pilsētā
+1351|Izvēlies savu valsti
+1352|Atrodi valsti
+1353|Pasaules karte. Velc, lai pārvietotu, ritini vai saspied, lai tālinātu, pieskaries valstij.
+1354|Ielādē karti
+1355|Pietuvināt
+1356|Attālināt
+1357|Visa pasaule
+1358|Visas valstis sarakstā
+1359|Kas jauns tavā darbā vai tavā pilsētā?
+1360|Foto
+1361|Publicēt kā
+1362|lai publicētu, atzīmētu "patīk" un komentētu.
+1363|komentāri
+1364|Laukumā ir kluss. Esi pirmais, kas publicē.
+1365|Vecāki ieraksti
+1366|Pa pilsētu
+1367|Paziņot to arī pilsētas laukumā
+1368|Daži vārdi laukumam (nav obligāti)
+1369|Rātsnams
+1370|Ievēlē gubernatoru, skaties padomes darbu un nodokļus, ko tā nosaka.
+1371|Valsts nauda: kas ienāca un kam pilsoņi nolēma to tērēt.
+1372|Tiesas nams
+1373|Trīs izlozēti pilsoņi risina pircēja un pārdevēja strīdus.
+1374|Pieci stendi: tiešsaistes darbs, darbs tavā adresē, veikali, lietotas lietas, vietējā pārtika.
+1375|Ģildes nams
+1376|Katrs valsts uzņēmums un speciālists pa nozarēm un pilsētām.
+1377|Pilsētas laukums
+1378|Ko šodien publicē pilsoņi un uzņēmumi. Saki kaut ko, atzīmē "patīk", komentē.
+1379|Tavi pasūtījumi: piegādā, apstiprini, izmaksā posmu, atver strīdu.
+1380|Banka
+1381|Tavs maciņš: atlikums, katrs maksājums, bezmaksas testa nauda pilotprojektā.
+1382|Paziņojumi, darbs un pasākumi blakus oficiālajam vēstnesim.
+1383|Klubu nami
+1384|Grupas ap amatu, hobiju vai vietu.
+1385|Osta
+1386|Tirdzniecība ar citām valstīm un muita, ko katra iekasē.
+1387|Observatorija
+1388|Visas ekonomikas rādītāji, aprēķināti no virsgrāmatas.
+1389|Šis konts nevar publicēt.
+1390|Brīva vieta
+1391|Gubernators no pilsoņiem ar labu reputāciju ieceļ līdz četriem padomniekiem. Kopā viņi nosaka, cik saņem katrs budžeta izmantojums; pēc tam balso pilsoņi.
+1392|Padomes vēlēšanas
+1393|Četras vietas. Katram pilsonim ir viena balss padomes vēlēšanās; tiek ievēlēti četri ar visvairāk balsīm.
+1394|Kandidēt padomē
+1395|Kā vārdā tu runāsi padomē?
+1396|Katrās vēlēšanās vari kandidēt uz vienu amatu. Kandidējot padomē, tevi izņem no gubernatora kandidātu saraksta.
+1397|Padomes loceklis
+1398|Pilsoņi ievēlē četrus padomes locekļus, katram viena balss, lai padome runātu ne tikai vairākuma vārdā. Kopā ar gubernatoru viņi nosaka, cik saņem katrs budžeta izmantojums; pēc tam balso pilsoņi.
+1399|Pilsoņi katru mēnesi ievēlē gubernatoru un četrus padomes locekļus. Kopā viņi nosaka summas 3. solī; neviens no viņiem nevar saņemt naudu no kārtas vai balsot par to.
+1400|Atkāpties
+1401|Padome vēl nav ievēlēta. Nākamās vēlēšanas aizpildīs vietas.
+1402|Tu kandidē padomē.
+1403|Tu atkāpies no padomes.
+1404|Padomes locekļus ievēlē pilsoņi. Atkāpties var tikai pats loceklis.
+1405|Cita valsts
+1406|Tu publicē citas valsts laukumā. To var darīt trīs reizes dienā.
+1407|Esi laipns un runā par tēmu. Rupji vārdi, atkārtoti ieraksti un saišu plūdi tiek apturēti automātiski.
+1408|rediģēts
+1409|Iespējas
+1410|Reakcijas
+1411|Dalīties
+1412|Saite nokopēta.
+1413|Tu esi šeit
+1414|Iepriekšējais foto
+1415|Nākamais foto
+1416|Pilnekrāns
+1417|mēnesī
+1418|Pilotprojekts: cenas ir testa USDC. Šeit netiek apmainīta īsta nauda; ja satiekaties klātienē, varat arī vienoties par samaksu vietējā valūtā.
+1419|par
+1420|sīkāk
+1421|Dalīties kādā no tavām grupām
+1422|Grupa
+1423|Daži vārdi (nav obligāti)
+1424|Dalīties grupā
+1425|Vairāk no šī pārdevēja
+1426|Kopēt saiti
+1427|Kur darbs tiek veikts vai kur lietu var apskatīt. Pircēji meklē pēc pilsētas.
+1428|Raksti tik daudz, cik vajag. Tukša rinda sāk jaunu rindkopu; rinda, kas sākas ar -, kļūst par saraksta punktu.
+1429|Fotoattēli (līdz 12)
+1430|Daži vārdi netika pieņemti. Mierīgāka versija ir lodziņā: pārbaudi to un publicē vēlreiz.
+1431|Pārāk daudz saišu vienā ierakstā. Atstāj ne vairāk kā trīs.
+1432|Lūdzu, neraksti visu ar lielajiem burtiem.
+1433|Lūdzu, neatkārto vienu un to pašu rakstzīmi vai vārdu daudzas reizes.
+1434|Tu jau publicēji šo tekstu. Maini to vai publicē ko jaunu.
+1435|Citas valsts laukumā var publicēt trīs reizes dienā.
+1436|Šo ierakstu var mainīt tikai autors.
+1437|Tu jau uzrakstīji šo komentāru šeit.
+1438|Pārāk daudz komentāru īsā laikā. Pagaidi mazliet un mēģini vēlreiz.
+1439|Šo komentāru var mainīt tikai autors.
+1440|Tu jau publicēji šo tekstu šajā grupā.
+1441|Šis piedāvājums šajā grupā tika kopīgots pēdējo septiņu dienu laikā.
+1442|Ievadi derīgu summu
+1443|Summai jābūt no 0,01 līdz 1 000 000
+1444|Ievadi derīgu e-pasta adresi
+1445|Ievadi redzamo vārdu
+1446|Šis pasūtījums nav strīdā.
+1447|Testa USDC izsniegšana pagaidām ir slēgta.
+1448|Šim kontam testa USDC jau ir saņemti
+1449|Administratora kontu nevar dzēst no tīmekļa vietnes.
+1450|Sludinājums nav atrasts
+1451|Tu nevari pirkt savu sludinājumu
+1452|Šo pasūtījumu nevar atzīmēt kā piegādātu
+1453|Šo pasūtījumu nevar apstiprināt
+1454|Šo pasūtījumu nevar atmaksāt
+1455|Atcelt var tikai pasūtījumu, kas vēl nav piegādāts.
+1456|Pastāsti, kas nogāja greizi, vienā vai divos teikumos.
+1457|Par šo pasūtījumu nevar atvērt strīdu.
+1458|Izvēlies tirgu
+1459|Ievadi nosaukumu
+1460|Ievadi pilsētu vai ciemu, kur tas tiek piedāvāts.
+1461|Daži vārdi nosaukumā vai aprakstā netika pieņemti. Lūdzu, pārraksti tos.
+1462|Šis piedāvājums vairs nav pieejams.
+1463|Ievadi izvirzītās personas pilsoņa numuru.
+1464|Nezināma darbība.
+1465|Vispirms izvēlies savu CV failu.
+1466|Šajā CV netika atrasts nekas izmantojams. Aizpildi laukus manuāli vai mēģini PDF ar īstu tekstu.
+1467|Nepareiza parole. Nekas netika mainīts.
+1468|Uzraksti šīs izmaiņas iemeslu. Nekas netika mainīts.
+1469|Tas neizskatās pēc Google verifikācijas koda.
+1470|Mājas un dzīvokļi
+1471|Automašīnas un transportlīdzekļi
+1472|Dzīvokļi, mājas, zeme un biroji pārdošanai vai īrei no īpašniekiem un aģentūrām.
+1473|Automašīnas, motocikli, busi un rezerves daļas no īpašniekiem un tirgotājiem.
+1474|Programmatūra un lietotnes
+1475|Programmatūras licences
+1476|Dzīvokļi
+1477|Mājas
+1478|Zeme
+1479|Biroji un veikali
+1480|Istabas
+1481|Brīvdienu mājas
+1482|Automašīnas
+1483|Motocikli
+1484|Busi un kravas automašīnas
+1485|Lauksaimniecības tehnika
+1486|Rezerves daļas un piederumi
+1487|Laivas
+1488|Pārdošanai vai īrei
+1489|Platība (m²)
+1490|Stāvs
+1491|Būvniecības gads
+1492|Apkure
+1493|Marka
+1494|Modelis
+1495|Kilometri
+1496|Degviela
+1497|Ātrumkārba
+1498|Pārdod
+1499|Izīrē, mēnesī
+1500|Benzīns
+1501|Dīzelis
+1502|Hibrīds
+1503|Elektriskais
+1504|Autogāze
+1505|Manuālā
+1506|Automātiskā
+1507|Patīk
+1508|Mīlu
+1509|Smieklīgi
+1510|Pārsteidzoši
+1511|Skumji
+1512|Labi padarīts
+1513|Strīdu risināšanas centrs
+1514|Kur atrodas lieta
+1515|Darbinieki
+1516|Nākamais solis
+1517|Ja pārdevējs līdz tam neatbild, nauda automātiski atgriežas pircējam.
+1518|Ja līdz tam neviens nepārsūdz, lēmums stājas spēkā.
+1519|Ja vērtētāji līdz tam nepabeidz, lemj Econarca darbinieki.
+1520|Atvērt lietu
+1521|Vispirms uzraksti pārdevējam: lielākā daļa problēmu beidzas tur. Atver lietu, ja saruna nepalīdzēja. Nauda paliek garantijas kontā, līdz lieta ir atrisināta.
+1522|Kāda veida problēma?
+1523|Par ko bija vienošanās
+1524|Piedāvājums, cena, datums, kas bija iekļauts cenā.
+1525|Ko vēlāk lūdza vai mainīja
+1526|Kas nogāja greizi
+1527|Pierādījumi: preces vai darba fotoattēli, ziņu ekrānuzņēmumi (līdz 8)
+1528|Atvērt lietu
+1529|Piedāvājums, kāds tas bija
+1530|Problēma
+1531|Lietas materiāli
+1532|Econarca darbinieki
+1533|Pierādījumi
+1534|Lietas materiālos vēl nekā nav.
+1535|Tava atbilde
+1536|Atmaksājamā summa (tikai daļējai atmaksai)
+1537|Paskaidro
+1538|Pierādījumi (līdz 8 fotoattēliem)
+1539|Sūtīt atbildi
+1540|Pārdevēja piedāvājums
+1541|Atmaksāt daļu naudas
+1542|Novērst problēmu līdz datumam
+1543|Lūgt lēmumu
+1544|Iespējams pēc pārdevēja atbildes vai pēc trim dienām.
+1545|Pārsūdzēt lēmumu
+1546|Tikai ar jauniem faktiem. Econarca darbinieki pārskata visu lietu.
+1547|Pārsūdzēt
+1548|Pievienot pierādījumus
+1549|Pievienot lietas materiāliem
+1550|Lem, balstoties uz pierādījumiem un to, par ko bija vienošanās. Pircēja un pārdevēja vārdi tev ir slēpti.
+1551|Kā tiek izlemtas lietas un likumi, kas tevi aizsargā
+1552|Slēgtās lietas
+1553|Atrisinātas starp pusēm
+1554|Kvalificēti vērtētāji
+1555|Kā tiek atrisināta problēma
+1556|Vispirms saruna
+1557|Raksti otrai pusei no pasūtījuma. Lielākā daļa problēmu beidzas tur.
+1558|Atver lietu ar pierādījumiem
+1559|Pastāsti, par ko bija vienošanās, ko vēlāk lūdza un kas nogāja greizi; pievieno fotoattēlus. Nauda paliek garantijas kontā.
+1560|Pārdevējam ir trīs dienas
+1561|Atmaksa, daļēja atmaksa, novēršana līdz datumam vai savs viedoklis ar pierādījumiem. Atbildes neesamība nozīmē automātisku atmaksu.
+1562|Lemj kvalificēti vērtētāji
+1563|Ja joprojām nepiekrītat, lemj trīs vērtētāji ar ilgu un tīru vēsturi: atmaksa, samaksa pārdevējam vai sadalīšana. Ne ar izlozi.
+1564|Pārsūdzība darbiniekiem
+1565|Divu dienu laikā, ar jauniem faktiem. Lielas vērtības pasūtījumi vienmēr nonāk pie Econarca darbiniekiem.
+1566|Tavas lietas
+1567|Kļūt par vērtētāju
+1568|Vērtētāji ir pilsoņi ar ilgu un tīru vēsturi. Katrai lietai viņus izvēlas pēc pieredzes tajā pašā tirgū un pēc tā, cik maz lietu viņiem nesen bijis, nekad ne ar izlozi un nekad, ja viņi ir tirgojušies ar kādu no pusēm.
+1569|Pilsonis vismaz 90 dienas
+1570|Vismaz 10 pabeigti pasūtījumi
+1571|Pēdējā gadā neviena zaudēta lieta
+1572|Tu esi vērtētāju sarakstā.
+1573|Izstāties no saraksta
+1574|Vērtētāja vadlīnijas
+1575|Lem tikai pēc tā, par ko bija vienošanās, un pierādījumiem lietas materiālos.
+1576|Piegādes pierādījuma trūkums ir pret pārdevēju; defekta pierādījuma trūkums ir pret pircēju.
+1577|Izvēlies sadalīšanu, ja abām pusēm daļēji ir taisnība.
+1578|Nekad nesazinies ar pusēm. Paziņo par jebkuru interešu konfliktu un nebalso.
+1579|Esmu izlasījis vadlīnijas un tās ievērošu.
+1580|Pievienoties vērtētājiem
+1581|Tu vēl nevari vērtēt lietas: skaties, kas vēl trūkst.
+1582|Econarca savieno pircējus un pārdevējus. Katra pasūtījuma līgums ir starp pircēju un pārdevēju; Econarca nav tā puse un neatbild par precēm vai darbu. Econarca glabā naudu garantijas kontā un vada godīgu, dokumentētu procesu, lai izlemtu, kas to saņem.
+1583|Soļi un to termiņi
+1584|Pircējs atver lietu ar pierādījumiem. Piedāvājums, kāds tas bija pasūtījuma apmaksas brīdī, tiek saglabāts lietas materiālos.
+1585|Pārdevējam ir 3 dienas atbildei. Ja atbildes nav, pircējam nauda tiek atmaksāta automātiski.
+1586|Ja vienošanās netiek panākta, trīs kvalificēti vērtētāji 3 dienu laikā lemj: atmaksa, samaksa pārdevējam vai sadalīšana.
+1587|Lēmums stājas spēkā pēc 2 dienām, ja neviena puse to nepārsūdz ar jauniem faktiem; tad lemj Econarca darbinieki.
+1588|Pasūtījumus no 500 USDC un lietas, kurām nav pietiekami daudz kvalificētu vērtētāju, izlemj Econarca darbinieki.
+1589|Kas var vērtēt
+1590|Pilsonis vismaz 90 dienas, ar vismaz 10 pabeigtiem pasūtījumiem un bez zaudētas lietas pēdējā gadā, kurš izlasījis vērtētāja vadlīnijas. Nekad neviens, kas tirgojies ar kādu no pusēm vai reģistrējies no tā paša tīkla. Vērtētāji redz lietu bez pušu vārdiem.
+1591|Piemērojamie likumi
+1592|ES Patērētāju tiesību direktīva 2011/83/ES: ja pērc no tirgotāja attālināti, tev parasti ir 14 dienas, lai atkāptos no līguma.
+1593|ES Preču pārdošanas direktīva (ES) 2019/771: no tirgotāja pirktai precei jāatbilst līgumam, ar vismaz divu gadu likumisko garantiju.
+1594|ES Digitālo pakalpojumu akts (ES) 2022/2065: tirdzniecības platformām jāidentificē tirgotāji (30. pants) un jānodrošina sūdzību sistēma (20. pants) un piekļuve sertificētai ārpustiesas strīdu izšķiršanai par platformas lēmumiem (21. pants).
+1595|Pārdevumi starp divām privātpersonām parasti neietilpst patērētāju tiesībās; izšķir viņu vienošanās un pierādījumi.
+1596|Piemēro arī valsts patērētāju tiesības: Rumānijā patērētāju aizsardzības iestāde ANPC un Civilkodekss; katrā valstī tās patērētāju aizsardzības iestāde un tiesas.
+1597|ES strīdu izšķiršanas tiešsaistes platforma tika slēgta 2025. gada 20. jūlijā. Patērētāju strīdā ar tirgotāju joprojām vari vērsties savas valsts apstiprinātā ārpustiesas strīdu izšķiršanas iestādē vai Eiropas Patērētāju centrā, ja pārdevējs ir citā ES valstī.
+1598|Econarca lēmums neatņem tev tiesības vērsties tiesā vai patērētāju aizsardzības iestādē.
+1599|Pilotprojekta laikā visa nauda ir testa USDC. Jurists pārskatīs šos noteikumus pirms īstas naudas ieslēgšanas.
+1600|Atvērt lietas materiālus
+1601|Rakstīt pārdevējam
+1602|Kaut kas nav kārtībā: atvērt lietu
+1603|Kas ir Econarca?
+1604|Econarca ir tirgus un pilsoņu nācija: cilvēki valstī {country} piedāvā pakalpojumus, darbu adresē, preces, nekustamos īpašumus un automašīnas un pārvalda savu kasi, rātsnamu un strīdu risināšanas centru.
+1605|Kā atrast darbu vai klientus valstī {country}?
+1606|Kļūsti par pilsoni, izvēlies savu profesiju un pilsētu un publicē, ko piedāvā. Pircēji meklē pēc tirgus, profesijas un pilsētas; tava uzņēmuma lapa un CV palīdz viņiem izvēlēties tevi.
+1607|Kā tiek aizsargāta mana nauda?
+1608|Pircējs maksā garantijas kontā. Nauda nonāk pie pārdevēja, kad pircējs apstiprina, pēc izmaksas termiņa vai pēc strīdu risināšanas centra lēmuma.
+1609|Cik tas maksā?
+1610|Publicēšana ir bez maksas. Neliela komisija tiek ņemta tikai no pabeigtiem pārdevumiem, un valsts nodoklis, ko nosaka tās ievēlētais gubernators, nonāk tās kasē. Visas likmes ir publiskas atklātības lapā.
+1611|Vai tā ir īsta nauda?
+1612|Vēl nē: pilotprojekts izmanto testa USDC. Īsti USDC tiks ieslēgti, kad Econarca būs pietiekami daudz pilsoņu, lai tam būtu jēga. Ja satiekaties klātienē, varat arī vienoties par samaksu vietējā valūtā ārpus platformas.
+1613|Kas pārvalda valsti {country} Econarca?
+1614|Tās pilsoņi: katru mēnesi viņi ievēlē gubernatoru un četrus padomes locekļus un balso, kā tērēt kasi.
+1615|Jautājumi par Econarca valstī {country}
+1616|Īstie USDC: vēl ne
+1617|Šodien katrs Econarca atlikums ir testa USDC: tam nav vērtības, un to nevar izņemt. Tomēr ar to vari publicēt, pirkt, pārdot un izmantot visus pakalpojumus. Ja satiec pircēju vai pārdevēju klātienē, varat vienoties par samaksu vietējā valūtā ārpus platformas; Econarca šo naudu neapstrādā.
+1618|Īsti USDC tiks ieslēgti, kad Econarca būs pietiekami daudz pilsoņu, lai tam būtu jēga. Tad varēsi saņemt izmaksas savos maciņos. Jau tagad šeit vari saglabāt savas USDC adreses, arī vairākas, un tās jebkurā laikā noņemt. Econarca nekad neprasīs tavas privātās atslēgas vai atkopšanas frāzes.
+1619|Pievienot USDC adresi
+1620|Tīkls
+1621|Adrese
+1622|Nosaukums (nav obligāti)
+1623|Piemēram: telefona maciņš
+1624|Saglabāt adresi
+1625|Juridiskie dati
+1626|Uzņēmumi un reģistrēti pašnodarbinātie var parādīt savus oficiālos datus. Tie tiek nekavējoties pārbaudīti publiskajā reģistrā: ANAF Rumānijā, VIES ES PVN numuriem.
+1627|Apstiprinājis
+1628|datums
+1629|Juridiskais nosaukums
+1630|Reģistrācijas numurs (CUI, reģistrācijas numurs)
+1631|PVN numurs
+1632|Saglabāt un pārbaudīt
+1633|Pārbaudīts uzņēmums
+1634|Reģ. nr.
+1635|PVN
+1636|nepārbaudīts
+1637|Atvēra lietu
+1638|Pievienoja pierādījumus
+1639|Atmaksāja naudu
+1640|Piedāvāja daļēju atmaksu
+1641|Piedāvāja novēršanu
+1642|Atbildēja un nepiekrita
+1643|Pieņēma piedāvājumu
+1644|Noraidīja piedāvājumu
+1645|Lūdza lēmumu
+1646|Vērtētāji izvēlēti
+1647|Nosūtīts Econarca darbiniekiem
+1648|Vērtētāji izlēma
+1649|Pārsūdzēja
+1650|Darbinieki izlēma
+1651|Automātisks lēmums
+1652|Lieta slēgta
+1653|Lieta atvērta
+1654|Pircējs un pārdevējs sarunājas
+1655|Lemj vērtētāji
+1656|Pārsūdzības laiks
+1657|Slēgta
+1658|Atmaksāt visu naudu
+1659|Es nepiekrītu: lūk, mans viedoklis
+1660|Lemj Econarca darbinieki
+1661|Šī lieta jau ir slēgta.
+1662|Lietas materiāliem var pievienot tikai pircējs un pārdevējs.
+1663|Uz šo lietu var atbildēt tikai pārdevējs.
+1664|Lieta jau ir pie vērtētājiem.
+1665|Piedāvā daļu cenas: vairāk nekā neko un mazāk nekā visu cenu.
+1666|Pastāsti, ko novērsīsi un līdz kuram datumam.
+1667|Paskaidro savu viedokli vienā vai divos teikumos.
+1668|Uz pārdevēja piedāvājumu var atbildēt tikai pircējs.
+1669|Neviens piedāvājums negaida atbildi.
+1670|Vispirms izlasi vērtētāja vadlīnijas un atzīmē lodziņu.
+1671|Lēmumu var lūgt tikai pircējs un pārdevējs.
+1672|Pārdevējam ir trīs dienas atbildei, pirms var lūgt lēmumu.
+1673|Izvēlies vienu no lēmumiem.
+1674|Pamato vienā vai divos teikumos.
+1675|Šī lieta negaida vērtētājus.
+1676|Tu neesi šīs lietas vērtētājs vai jau esi nobalsojis.
+1677|Pārsūdzēt var tikai pircējs un pārdevējs.
+1678|Nav lēmuma, ko pārsūdzēt.
+1679|Pārsūdzībai vajag jaunus faktus: paskaidro tos dažos teikumos.
+1680|ANAF reģistrā nav uzņēmuma ar šo CUI.
+1681|Neaktīvs nodokļu maksātājs ANAF reģistrā.
+1682|Šīs valsts PVN reģistrs pašlaik neatbild. Mēģini vēlāk vēlreiz.
+1683|Reģistru neizdevās sasniegt. Mēģini vēlāk vēlreiz.
+1684|Šai valstij vēl nav pievienots bezmaksas publisks reģistrs. Numuri ir parādīti tā, kā tu tos ievadīji.
+1685|Vispirms izveido savu uzņēmuma lapu.
+1686|Ievadi reģistrācijas numuru vai PVN numuru.
+1687|Izvēlies adreses tīklu.
+1688|Tas neizskatās pēc šī tīkla adreses. Nokopē to vēlreiz no savas maciņa lietotnes.
+1689|Līdz desmit adresēm. Vispirms noņem vienu.
+1690|Šī adrese jau ir tavā sarakstā.
+1691|Šīs adreses nav tavā sarakstā.
+1692|Publicēts pilsētas laukumā.
+1693|Kopīgots grupā.
+1694|Nav piegādāts
+1695|Neatbilst aprakstam
+1696|Darbs nav pabeigts
+1697|Slikta kvalitāte
+1698|Kaut kas cits
+1699|Sadalīt naudu uz pusēm
+1700|Ko pārdevējs piedāvāja, kāds tas bija lietas atvēršanas brīdī (sludinājums vēlāk var mainīties).
+1701|Septiņi tirgi: darbs tiešsaistē, darbs tavā adresē, veikali, lietotas lietas, vietējā pārtika, nekustamais īpašums un automašīnas.
+1702|Vērtētājs
+1703|Pircēja un pārdevēja strīdus vispirms risina sarunā, pēc tam trīs kvalificēti vērtētāji ar ilgu un tīru vēsturi. Nekad ne ar izlozi.
+1704|Ja kaut kas nav kārtībā, atver lietu. Pārdevējs var atmaksāt naudu, vai lemj trīs kvalificēti vērtētāji.
+1705|Katrai lietai trīs kvalificēti vērtētāji ar ilgu un tīru vēsturi. Ne ar izlozi, ne operators, ne gubernators.
+1706|Apstrīdētais maksājums paliek garantijas kontā, līdz lieta ir izlemta. Vērtētājiem vēl nemaksā.
+1707|Kvalificēti vērtētāji risina pircēja un pārdevēja strīdus, balstoties uz pierādījumiem.
+1708|Aizmirsi paroli?
+1709|Pārbaudi e-pastu.
+1710|Ja ar šo adresi ir saistīts konts, mēs nosūtījām saiti jaunas paroles izvēlei. Tā darbojas vienu stundu.
+1711|Ja tā nav atnākusi dažu minūšu laikā, pārbaudi surogātpasta mapi.
+1712|Ievadi sava konta e-pasta adresi. Mēs nosūtīsim tev saiti jaunas paroles izvēlei.
+1713|Nosūtīt saiti
+1714|Izvēlies jaunu paroli
+1715|Šī saite ir novecojusi vai jau izmantota. Pieprasi jaunu.
+1716|Nosūtīt jaunu saiti
+1717|Pārējās ierīces, kurās šis konts ir pieteikts, tiks atteiktas.
+1718|Saglabāt jauno paroli
+1719|Autentifikatora kods
+1720|6 ciparu kods no tavas autentifikatora lietotnes
+1721|Pieci nepareizi kodi bloķē šo soli uz 15 minūtēm. Pazaudēji tālruni? Raksti uz support@econarca.com.
+1722|Kontakti un kļūdu ziņojumi
+1723|Paldies. Tavs ziņojums ir saņemts.
+1724|Numurs
+1725|Mēs izlasām katru ziņojumu. Ja būs vajadzīga papildu informācija, atbildēsim uz tavu e-pastu; pārbaudi arī surogātpasta mapi.
+1726|Atradi kaut ko, kas nedarbojas vai izskatās nepareizi? Uzraksti, ko darīji un kas notika. Ekrānuzņēmumi ļoti palīdz.
+1727|Par ko ir runa?
+1728|Kaut kas nedarbojas (kļūda)
+1729|Jautājums
+1730|Ideja
+1731|Tavs e-pasts
+1732|Lapa, kurā tas notika (nav obligāti)
+1733|Kas notika?
+1734|Ekrānuzņēmumi vai fotoattēli (līdz 4)
+1735|Tos redz tikai mūsu komanda. Pirms sūtīšanas paslēp paroles un privāto informāciju.
+1736|apstiprināts
+1737|Apstiprini savu e-pastu: mēs nosūtījām saiti uz adresi
+1738|Ja tā nav atnākusi, pārbaudi surogātpasta mapi.
+1739|Nosūtīt vēlreiz
+1740|Autentifikatora kods (nav obligāti)
+1741|Ieslēgts
+1742|Pieteikšanās pēc paroles prasa 6 ciparu kodu no tavas autentifikatora lietotnes.
+1743|Izslēgt autentifikatoru
+1744|Pašreizējais 6 ciparu kods
+1745|Izslēgt
+1746|Otrais solis pasargā tavu kontu arī tad, ja kāds uzzina tavu paroli. Pievieno šo atslēgu autentifikatora lietotnei (Google Authenticator, Aegis, Microsoft Authenticator, 1Password) un apstiprini ar kodu.
+1747|Atslēga
+1748|Atvērt autentifikatora lietotnē šajā tālrunī
+1749|Lietotnē redzamais 6 ciparu kods
+1750|Saglabā atslēgas kopiju drošā vietā. Ja pazaudē tālruni, raksti uz support@econarca.com, un mēs to atiestatīsim pēc tam, kad pārliecināsimies, ka tas esi tu.
+1751|Ieslēgt
+1752|Ziņot par kļūdu
+1753|Šajā stundā jau nosūtījām trīs e-pastus. Pagaidi mazliet un pārbaudi surogātpasta mapi.
+1754|Vispirms apstiprini savu e-pastu. Mēs nosūtījām tev saiti; ja tā nav atnākusi, pārbaudi surogātpasta mapi vai nosūti to vēlreiz no sava profila.
+1755|Pārāk daudz mēģinājumu. Pagaidi stundu un mēģini vēlreiz.
+1756|Autentifikators jau ir ieslēgts.
+1757|Autentifikators jau ir izslēgts.
+1758|Dažos vārdos apraksti, kas notika.
+1759|Šodien no tevis ir saņemts daudz ziņojumu. Paldies; mēs tos izlasīsim, pirms nāk jauni.
+1760|Piesakies vēlreiz: koda solis beidzās pēc 10 minūtēm.
+1761|Tavs e-pasts ir apstiprināts. Paldies.
+1762|Mēs nosūtījām e-pastu vēlreiz. Ja tas nav atnācis dažu minūšu laikā, pārbaudi surogātpasta mapi.
+1763|Tava jaunā parole ir saglabāta. Piesakies ar to.
+1764|Autentifikators ir ieslēgts. Turpmāk pieteikšanās prasīs kodu.
+1765|Autentifikators ir izslēgts.
+1766|Raksti Econarca komandai vai ziņo par kļūdu ar ekrānuzņēmumiem.
+1767|Mēs nosūtījām tev e-pastu adreses apstiprināšanai. Ja tas nav atnācis dažu minūšu laikā, pārbaudi surogātpasta mapi.
+1768|Apstiprini savu e-pastu Econarca lietošanai
+1769|Atiestati savu Econarca paroli
+1770|Raksti mums vai ziņo par kļūdu ar ekrānuzņēmumiem, lai mēs to varētu labot.
+1771|Sveiki, {name}!
+1772|Apstiprini savu e-pasta adresi Econarca lietošanai, atverot šo saiti:
+1773|Saite darbojas 48 stundas. Ja neveidoji kontu, ignorē šo e-pastu.
+1774|Kāds pieprasīja atiestatīt tava Econarca konta paroli. Lai izvēlētos jaunu paroli, atver šo saiti:
+1775|Saite darbojas vienu stundu, un to var izmantot tikai vienu reizi. Ja tas nebiji tu, ignorē šo e-pastu; tava parole paliek nemainīga.
+1776|{country}: Econarca pilsoņu piedāvātie pakalpojumi, darbs uz vietas, veikalu preces, lietotas lietas un vietējā pārtika.
+1777|{country}: pilsēta, ko veido, strādājot, vietnē Econarca.
+1778|{country}: ko pilsoņi un uzņēmumi publicē vietnē Econarca.
+1779|{country}: pakalpojumi, darbs un preces vietnē Econarca.
+1780|{city}, {country}: pilsoņi, uzņēmumi un sludinājumi vietnē Econarca.
+1781|{country}: valsts nauda vietnē Econarca. No kurienes tā nāk, kā pilsoņi lemj to tērēt un kur tā palikusi.
+1782|Kā Econarca risina strīdus starp pircējiem un pārdevējiem un kādi likumi aizsargā abas puses.
+1784|tiešsaistes tirgus, pakalpojumi, brīvmākslinieka darbs, darbs vietējā apkaimē, pirkt un pārdot, lietotas lietas, vietējā pārtika, veikali, ekonomikas spēle, pilsoņi, vēlēšanas
+1785|{country}: pakalpojumi, darbs un preces
+1786|Tava uzņēmuma lapa ir gatava. Pievieno, ko piedāvā: katrs sludinājums parādās šeit un ir atrodams Google.
+1787|Tava uzņēmuma lapa tagad ir uzņēmums. Uzaicini cilvēkus, ar kuriem strādā.
+1788|Uzņēmums aizvērts. Tava uzņēmuma lapa paliek.
+1789|Rādīt arī tirgū, ne tikai manā uzņēmuma lapā
+1790|Jebkurā gadījumā tas ir tavā uzņēmuma lapā un ir atrodams Google.
+1791|Publicēts tavā uzņēmuma lapā
+1792|Komanda
+1793|Pagaidām nekas netiek piedāvāts. Pievieno pirmo preci vai pakalpojumu: tas parādīsies šeit un būs atrodams Google.
+1794|Strādā ar citiem zem viena nosaukuma? Padari šo lapu par uzņēmumu un uzaicini viņus. Katrs cilvēks joprojām saņem samaksu par saviem sludinājumiem.
+1795|Padarīt par uzņēmumu
+1796|Uzņēmums ir tava uzņēmuma lapa ar komandu. Lai pārdotu, tas nav vajadzīgs: pietiek ar uzņēmuma lapu. Padari to par uzņēmumu, kad strādā ar citiem zem viena nosaukuma.
+1797|Kopā ar to tiek izveidota arī tā uzņēmuma lapa.
+1798|Tava lapa tam, ko pārdod vai piedāvā, atrodama Google. Pievieno komandu, lai tā kļūtu par uzņēmumu.
+1799|tikai tavā uzņēmuma lapā
+1800|Bloķēt
+1801|Atbloķēt
+1802|Bloķētie pilsoņi
+1803|Ziņa izdzēsta
+1804|Tu esi bloķējis šo pilsoni. Viņš nevar tev rakstīt.
+1805|Neviens nav bloķēts.
+1806|Bloķēts. Viņš vairs nevar tev rakstīt.
+1807|Atbloķēts.
+1808|Ziņu var mainīt tikai sūtītājs.
+1809|Šī ziņa ir izdzēsta.
+1810|{name} ievēlēts par gubernatoru.
+1811|Vēlēšanas noslēdzās bez balsīm. Amats paliek nemainīgs.
+1812|Neviens padomes kandidāts nesaņēma balsis. Padome paliek nemainīga.
+1813|Ievēlēti padomē: {names}.
+1814|{name} kandidē uz gubernatora amatu.
+1815|{name} kandidē padomē.
+1816|{name} pieņēma piedāvājumu un kandidē uz gubernatora amatu.
+1817|Ievedmuita noteikta {duty}% apmērā precēm, kas pirktas citās valstīs. Tikai jauniem pasūtījumiem.
+1818|Nodokļi noteikti {services}% pakalpojumiem un {goods}% precēm. Tikai jauniem pasūtījumiem.
+1819|Operators noteica nodokļus {services}% pakalpojumiem un {goods}% precēm. Tikai jauniem pasūtījumiem.
+1820|{name} ievēlēts par {city} mēru.
+1821|{name} kandidē uz {city} mēra amatu.
+1822|Lieta {case} slēgta: nauda atgriezta pircējam.
+1823|Lieta {case} slēgta: pārdevējam samaksāts.
+1824|Lieta {case} slēgta: nauda sadalīta starp pircēju un pārdevēju.
+1825|{name} ievēlēts par gubernatoru (demonstrācijas valdība).
+1826|{name} atstāja padomi.
+1827|Jauns priekšlikums budžeta kārtā {round}: “{title}”, {amount} USDC saņēmējam {name}.
+1828|Budžeta kārta {round}: {amount} USDC sadalījums noteikts automātiski pēc atbalsta. Pilsoņi balso {days} dienas.
+1829|Budžeta kārta {round}: {amount} USDC sadalījumu noteica gubernators un padome. Pilsoņi balso {days} dienas.
+1830|Budžeta kārta {round} noslēdzās bez lēmuma: nevienam priekšlikumam nebija atbalsta. Atvērta jauna kārta.
+1831|Budžeta kārta {round}: tālāk virzās {count} priekšlikumi. Gubernators un padome nosaka summas {amount} USDC robežās.
+1832|Budžeta kārta {round} zaudēja spēku: nobalsoja mazāk nekā {min} pilsoņi. Nauda paliek valsts kasē.
+1833|Budžeta kārta {round} noraidīta: {pct}% par. Nauda paliek valsts kasē.
+1834|Budžeta kārta {round} pieņemta ar {pct}% par: no valsts kases izmaksāti {amount} USDC.
+1835|Visa ekonomika
+1836|Cenas laikā
+1837|Cenu indekss: katra tirgus vidējā cena salīdzinājumā ar tā pirmo tirdzniecības nedēļu (= 100), pēdējās 12 nedēļas.
+1838|Vēl nav pietiekami daudz tirdzniecības, lai parādītu cenas laikā.
+1839|Šī lapa neeksistē
+1840|Adrese, iespējams, uzrakstīta kļūdaini, vai īpašnieks lapu ir noņēmis.
+1841|Mūsu pusē kaut kas nogāja greizi
+1842|Nekas netika zaudēts, un nauda netika pārvietota. Atgriezieties un mēģiniet vēlreiz; ja sūtījāt fotoattēlu, mēģiniet mazāku.
+1843|Fails ir pārāk liels
+1844|Fotoattēli var būt līdz 20 MB. Izvēlieties mazāku un mēģiniet vēlreiz.
+1845|Veidlapas derīgums beidzies
+1846|Atgriezieties, pārlādējiet lapu un nosūtiet vēlreiz. Nekas netika mainīts.
+1847|To nevar izdarīt
+1848|Atgriezieties un mēģiniet vēlreiz.
+1849|Atpakaļ
+1850|Ja tas atkārtojas, rakstiet uz {email} un pastāstiet, ko darījāt. Kods {code}.
+1851|Vērtētājs nomainīts
+1852|Peļņu skaita valsti pa valstij: tavā valstī nopelnītais tiek dalīts tikai starp tās pilsoņiem, un tev skaitās tikai pilsoņi, kurus esi uzaicinājis savā valstī.
+1853|tevi izvirzīja padomei.
+1854|Pilsoņa numurs vai pilns vārds
+1855|Nevienam šīs valsts pilsonim nav šāda vārda vai numura.
+1985|Pārāk daudz pieprasījumu
+1986|Pagaidiet minūti un mēģiniet vēlreiz.
+1856|Baltā grāmata
+1857|Jautājumi un atbildes
+1858|Kā lietot Econarca
+1859|Platformas komisija pa tirgiem
+1860|Pēdējoreiz atjaunināts
+1861|Jautājumi, ko cilvēki uzdod par Econarca: drošība, maksas, ikmēneša bonuss, vēlēšanas, strīdi, šifrēšana un īsti USDC.
+1862|Soli pa solim: kļūstiet par pilsoni, pārdodiet, pērciet droši, atveriet uzņēmuma lapu, atrisiniet problēmu, balsojiet, izmantojiet valsts kasi, uzaiciniet cilvēkus un aizsargājiet savu kontu.
+1863|Kas ir Econarca, kādas problēmas tā risina, kā darbojas tās ekonomika, peļņas sadale un pārvaldība, tās drošība un plāns īstiem USDC.
+1864|Kas ir Econarca
+1865|Econarca ir tirgus un pilsoņu nācija katrā pasaules valstī.
+1866|Cilvēki piedāvā pakalpojumus, darbu uz vietas, veikalu preces, lietotas mantas, vietējo pārtiku, mājokļus un transportlīdzekļus, un pircēji maksā caur darījuma kontu.
+1867|Katru valsti Econarca pārvalda tās pilsoņi: katru mēnesi viņi ievēl gubernatoru un padomi, balso par to, kā tērēt valsts kasi, un risina strīdus ar kvalificētu vērtētāju palīdzību.
+1868|To ir izveidojis un uztur Qubitpage. Izmēģinājuma laikā katrs atlikums ir testa USDC: nekas vēl nemaksā un nenes īstu naudu.
+1869|Problēmas, ar kurām cilvēki saskaras šodien
+1870|Grūti atrast godīgu darbu un godīgus klientus. Vietējie amatnieki, zemnieki un mazi veikali ir atkarīgi no lielām platformām, kas ņem augstas maksas, slēpj noteikumus un var slēgt kontu bez paskaidrojuma.
+1871|Pircējiem un pārdevējiem, kas viens otru nepazīst, nav droša maksāšanas veida: viena puse vienmēr riskē, sūtot naudu vai preci pirmā.
+1872|Maksājumi starp valstīm ir lēni un dārgi, un daudziem nav bankas konta vai kartes, kas darbojas ārzemēs.
+1873|Viltotas atsauksmes, viltoti konti un neskaidri strīdi padara tirdzniecību internetā nedrošu.
+1874|Pilsoņi reti redz, kā publiskā nauda tiek iekasēta un tērēta, un viņiem par to ir maz teikšanas.
+1875|Ko Econarca risina
+1876|Darījuma konts katram pasūtījumam: pircēja nauda gaida neitrālā kontā un sasniedz pārdevēju tikai tad, kad pircējs apstiprina, kad paiet izmaksas laiks vai pēc lēmuma strīdā.
+1877|Zemas, publiskas maksas: neliela komisija tiek ņemta tikai no pabeigtiem pārdevumiem, un katra tirgus likme tiek parādīta pirms pirkšanas vai pārdošanas.
+1878|Viena valūta visiem: cenas un maksājumi USDC, digitālā dolārā, lai celtnieks Rumānijā un klients Brazīlijā varētu tirgoties bez valūtas maiņas punktiem.
+1879|Godīgi strīdi: vispirms runā abas puses; tad lemj vērtētāji ar ilgu un tīru vēsturi; augstas vērtības lietas un pārsūdzības nonāk pie personāla. Nekad ar izlozi.
+1880|Caurskatāma publiskā nauda: katras valsts nelielais pārdošanas nodoklis nonāk tās valsts kasē, un pilsoņi lemj par tā izlietojumu publiskās budžeta kārtās, kuras ikviens var sekot virsgrāmatā.
+1881|Daļa peļņas cilvēkiem, kas to veido: 49 % platformas peļņas katru mēnesi tiek sadalīti pilsoņiem, kuri nes īstu tirdzniecību, valsti pa valstij.
+1882|Kā darbojas ekonomika
+1883|Katrs maksājums tiek ierakstīts divreiz divkāršā grāmatvedībā, tāpēc visu kontu summa vienmēr sakrīt. Ikviens to var pārbaudīt lapā Caurskatāmība.
+1884|Kad pasūtījums ir pabeigts, pārdevējs saņem cenu, atskaitot platformas komisiju un valsts nodokli.
+1885|Platformas komisija apmaksā serverus, izstrādi un atbalstu. Tas, kas paliek pēc izmaksām, ir peļņa.
+1886|Uzskaite tiek vesta valsti pa valstij. 49 % katras valsts peļņas tiek sadalīti tikai šīs valsts pilsoņiem; operators patur 51 %.
+1887|Jūsu daļa ir atkarīga no komisijām no pilsoņiem, kurus esat atvedis savā valstī (viņu pirmajos 24 mēnešos), plus 70 % no jūsu pašu pārdevumu komisijām, reizinot ar lojalitāti, kas 24 mēnešu laikā pieaug no 1,0 līdz 2,0.
+1888|Neviens nesaņem vairāk par 5 % no valsts fonda, ja dalībnieku ir daudz; ko pilsonis, kas sasniedzis griestus, nevar saņemt, nonāk pie citiem. Reģistrācijas vien neko nedod.
+1889|Kā valsts pārvalda sevi
+1890|Katru mēnesi pilsoņi ievēl gubernatoru un četru locekļu padomi. Kandidēt var ikviens, un ikviens var izvirzīt citu pilsoni, kurš sarakstā parādās tikai pēc piekrišanas.
+1891|Balsis tiek skaitītas pa vienai uz cilvēku: konti, kas reģistrēti no viena tīkla, tiek skaitīti kopā vienu reizi.
+1892|Gubernators nosaka valsts nodokļus fiksētās robežās: pakalpojumi no 1 līdz 5 %, preces no 0,5 līdz 2 %, importa muita no 0 līdz 5 %. Izmaiņas attiecas tikai uz jauniem pasūtījumiem un tiek publicētas oficiālajā izdevumā.
+1893|Valsts kase tiek tērēta budžeta kārtās: pilsoņi ierosina izlietojumu, piecas ar lielāko atbalstu virzās tālāk, gubernators un padome nosaka summas, un visi pilsoņi balso par visu sadalījumu.
+1894|Balsis par valsts kasi tiek svērtas pēc reputācijas no 1,0 līdz 3,0, tāpēc viltoti konti ir bezvērtīgi, un neviens nevar balsot sev par labu.
+1895|Drošība un tehnoloģijas
+1896|Econarca darbojas savos īpašos serveros ar Python (FastAPI) un PostgreSQL datubāzi aiz tīmekļa servera Caddy.
+1897|Visi savienojumi izmanto TLS 1.3 ar hibrīdu pēckvantu atslēgu apmaiņu (X25519 ar ML-KEM-768), tāpēc ierakstītā datplūsma paliek aizsargāta pat pret nākotnes kvantu datoriem.
+1898|Serveriem var piekļūt tikai ar Ed25519 atslēgām caur SSH, kas vispirms piedāvā pēckvantu atslēgu apmaiņu; ar parolēm tajos pieteikties nevar.
+1899|Paroles tiek glabātas ar scrypt ar augstām izmaksām un nekad lasāmā veidā. Pieteikšanās tiek bloķēta pēc atkārtotiem nepareiziem mēģinājumiem, un var ieslēgt otro soli ar autentifikācijas lietotni; administratori to izmanto.
+1900|Katra veidlapa ir aizsargāta pret viltošanu, augšupielādētie foto tiek pārkodēti, un stingras drošības galvenes neļauj vietni ievietot rāmī vai ielādēt svešus skriptus.
+1901|Publiskās maksu likmes, virsgrāmatas pārbaude un statistika ir atvērta visiem.
+1902|Īsti USDC: plāns
+1903|Īsti USDC tiks ieslēgti, kad Econarca būs pietiekami daudz pilsoņu, lai tam būtu jēga. Līdz tam viss ir testa nauda.
+1904|Tad katram pilsonim Econarca būs personīgs maciņš. To papildināsiet, sūtot USDC no sava maciņa vai biržas kādā no atbalstītajiem tīkliem.
+1905|Tērēsiet to Econarca kā šodien: cena nonāk darījuma kontā un sasniedz pārdevēju, kad pasūtījums ir pabeigts.
+1906|Jebkurā laikā varēsiet izņemt uz USDC adresēm, kas saglabātas maciņā. No turienes varat tos paturēt, nosūtīt jebkuram vai apmainīt pret vietējo naudu biržā vai ar karti, kas pieņem USDC, kur tas ir atļauts.
+1907|Lielas darījuma summas tiks turētas blokķēdes kontos divi-no-trim, identitātes pārbaudes atbildīs katras valsts likumiem, un Econarca nekad neprasīs jūsu privātās atslēgas vai atkopšanas vārdus.
+1908|Vai Econarca ir droša?
+1909|Maksājumi gaida darījuma kontā, līdz pasūtījums ir pabeigts, katru atlikumu pārbauda divkāršā grāmatvedība, savienojumi izmanto pēckvantu šifrēšanu, un strīdus izlemj kvalificēti vērtētāji vai personāls. Izmēģinājuma laikā tiek izmantoti tikai testa USDC, tāpēc īsta nauda netiek apdraudēta.
+1910|Vai Econarca ir bez maksas?
+1911|Pievienošanās, publicēšana un pārlūkošana ir bez maksas. Neliela komisija tiek ņemta tikai no pabeigtiem pārdevumiem; katra tirgus likme ir publiska.
+1912|Kas ir USDC?
+1913|USDC ir digitāls dolārs: viens USDC ir paredzēts kā viena ASV dolāra vērtībā. Econarca to izmanto, lai cilvēki dažādās valstīs varētu tirgoties vienā valūtā. Izmēģinājumā visi USDC ir testa nauda.
+1914|Kā nopelnīt naudu Econarca?
+1915|Pārdodiet pakalpojumus, darbu, preces vai mantas, kas vairs nav vajadzīgas; strādājiet uzņēmumam Econarca; laimējiet valsts kases dotācijas; un saņemiet ikmēneša ieguldījuma bonusu, kad nesat īstu tirdzniecību savā valstī.
+1916|Kā darbojas ikmēneša bonuss?
+1917|Katru mēnesi 49 % platformas peļņas jūsu valstī tiek sadalīti tās pilsoņiem pēc ieguldījuma: komisijas no jūsu pārdevumiem skaitās 70 % apmērā, un komisijas no pilsoņiem, kurus esat atvedis savā valstī, skaitās pilnībā viņu pirmajos 24 mēnešos. Lojalitāte divu gadu laikā palielina jūsu daļu līdz divkāršai.
+1918|Kāpēc peļņa tiek dalīta valsti pa valstij?
+1919|Lai tas, kas nopelnīts valstī, paliktu cilvēkiem, kuri to radīja. Valsts ar daudz dalībniekiem nevar paņemt mazākas valsts daļu.
+1920|Kādas maksas es maksāšu?
+1921|Pircējs maksā norādīto cenu. Pārdevējs to saņem, atskaitot tirgus platformas komisiju un valsts nodokli. Abas summas tiek rādītas katrā sludinājumā pirms pirkšanas.
+1922|Kā mana nauda ir aizsargāta, kad pērku?
+1923|Jūsu maksājums gaida darījuma kontā. Pārdevējs to saņem, kad apstiprināt piegādi, kad bez sūdzības paiet izmaksas laiks vai pēc lēmuma strīdā.
+1924|Kas notiek, ja ar pasūtījumu kaut kas noiet greizi?
+1925|Atveriet lietu no sava pasūtījuma. Pārdevējam ir trīs dienas atbildēt; ja nevienojaties, lemj trīs kvalificēti vērtētāji; ar jauniem faktiem varat pārsūdzēt personālam.
+1926|Kas pārvalda manu valsti Econarca?
+1927|Tās pilsoņi. Katru mēnesi viņi ievēl gubernatoru un četru locekļu padomi, kas nosaka nodokļus fiksētās robežās un lemj par valsts kases summām, par kurām pēc tam balso visi pilsoņi.
+1928|Vai varu izvirzīt kādu citu par gubernatoru vai padomē?
+1929|Jā. Asamblejā izvirziet citu pilsoni pēc pases numura vai pilna vārda. Sarakstā viņš parādās tikai pēc piekrišanas.
+1930|Vai viltoti konti var uzvarēt vēlēšanās vai balsojumos?
+1931|Nē. Balsis tiek skaitītas pa vienai uz cilvēku, konti no viena tīkla tiek skaitīti kopā vienu reizi, un balsojumiem par valsts kasi vajag vismaz 14 dienas vecu kontu ar īstu reputāciju.
+1932|Kā pieteikties drošāk?
+1933|Ieslēdziet otro soli savā kontā: pēc paroles ievadāt kodu no autentifikācijas lietotnes.
+1934|Vai Econarca izmanto pēckvantu šifrēšanu?
+1935|Jā. Vietne vienojas par hibrīdu atslēgu apmaiņu X25519 ar ML-KEM-768, un serveru SSH vispirms piedāvā pēckvantu atslēgu apmaiņu.
+1936|Kāda tehnoloģija darbina Econarca?
+1937|Python ar FastAPI, PostgreSQL datubāze ar divkāršo grāmatvedību un tīmekļa serveris Caddy uz Ubuntu Linux serveriem.
+1938|Vai varu lietot Econarca savā valodā?
+1939|Jā. Econarca ir pieejama 77 valodās un atveras jūsu valsts valodā; to var mainīt katras lapas apakšā.
+1940|Vai varu tirgoties ar cilvēkiem citās valstīs?
+1941|Jā. Pakalpojumus var pirkt no jebkuras vietas. Precēm no citas valsts var piemērot pircēja valsts noteikto importa muitu, kas tiek parādīta pirms maksāšanas.
+1942|Kā darbosies īsti USDC?
+1944|Kā varu tērēt īstus USDC ārpus Econarca?
+1945|Izņemiet tos savā maciņā, tad nosūtiet jebkuram, paturiet vai apmainiet pret vietējo naudu biržā vai ar karti, kas pieņem USDC, kur to atļauj likums.
+1946|Vai Econarca kādreiz prasīs manas privātās atslēgas?
+1947|Nekad. Econarca nekad neprasa jūsu privātās atslēgas vai atkopšanas vārdus.
+1948|Kas stāv aiz Econarca?
+1949|Econarca ir izveidojis un uztur Qubitpage. Kontakti: support@econarca.com.
+70|Kļūstiet par pilsoni
+1950|Nospiediet Kļūt par pilsoni.
+1951|Ievadiet vārdu, e-pastu un paroli, izvēlieties savu valsti un pilsētu, ciemu vai sādžu.
+1952|Saņemiet bezmaksas testa USDC Maciņā.
+1953|Pārdodiet pakalpojumu vai produktu
+1954|Atveriet Pārdot.
+1955|Izvēlieties tirgu, uzrakstiet skaidru nosaukumu un aprakstu, pievienojiet foto un nosakiet cenu.
+1956|Publicējiet. Jūsu sludinājums parādās jūsu valsts tirgū un jūsu uzņēmuma lapā.
+1957|Pērciet droši
+1958|Atrodiet vajadzīgo Tirgū vai Uzņēmumu katalogā.
+1959|Izlasiet sludinājumā norādītās maksas un nospiediet Pirkt.
+1960|Jūsu nauda gaida darījuma kontā. Apstipriniet, kad saņemat to, par ko samaksājāt.
+1961|Atveriet uzņēmuma lapu
+1962|Atveriet Mana uzņēmuma lapa un pievienojiet savu amatu, pilsētu, pakalpojumus un foto.
+1963|Pievienojiet uzņēmuma reģistrācijas numuru, lai to pārbaudītu un rādītu kā apstiprinātu uzņēmumu.
+1964|Uzaiciniet savu komandu, lai tas kļūtu par uzņēmumu.
+1965|Atrisiniet problēmu
+1966|Atveriet pasūtījumu un izvēlieties Atvērt lietu.
+1967|Pastāstiet, par ko vienojāties un kas nogāja greizi, un pievienojiet foto.
+1968|Gaidiet pārdevēja atbildi; ja nepiekrītat, lūdziet lēmumu.
+1969|Balsojiet un kandidējiet
+1970|Atveriet savas valsts Asambleju.
+1971|Balsojiet par vienu gubernatoru un vienu padomes locekli; balsi varat mainīt, līdz vēlēšanas noslēdzas.
+1972|Kandidējiet paši vai izvirziet citu pilsoni pēc pases numura vai vārda.
+1973|Piedalieties valsts kasē
+1974|Atveriet Valsts kasi.
+1975|Ierosiniet izlietojumu: dotāciju uzņēmumam, sabiedriskos darbus, apmācību vai balvas, ar saņēmēju un summu.
+1976|Atbalstiet ierosinājumus, kas jums patīk, un balsojiet par galīgo sadalījumu.
+1977|Uzaiciniet cilvēkus un nopelniet bonusu
+1978|Atveriet Uzaicināt un nokopējiet savu saiti.
+1979|Dalieties ar to ar cilvēkiem savā valstī, kuri pārdod īstas lietas.
+1980|Katru mēnesi saņemat savu daļu no savas valsts 49 % fonda, kas redzama Maciņā.
+1981|Aizsargājiet savu kontu
+1982|Atveriet konta iestatījumus.
+1983|Ieslēdziet otro soli un noskenējiet kodu ar autentifikācijas lietotni.
+1984|Kopš tā brīža pieteikšanās pēc paroles prasa sešciparu kodu.
+1943|Īsti USDC tiks ieslēgti, kad Econarca būs pietiekami daudz pilsoņu, lai tam būtu jēga. Tad jūs papildināsiet savu Econarca maciņu no sava USDC maciņa vai biržas, maksāsiet caur darījuma kontu kā šodien un izņemsiet uz saglabātajām adresēm, kad vien vēlaties.
+1987|Veidne pievieno sludinājuma veidlapai jūsu pašu laukus, piemēram, telefonu specifikācijas vai automašīnu datus. Tās CSV ir kolonna katram laukam, tāpēc varat aizpildīt daudz produktu izklājlapā un tos importēt.
+1988|Konts
+1989|Iemaksāt īstus USDC
+1990|Kopā iemaksāts
+1991|AliExpress un Alibaba: produktu saraksta eksports no pārdevēja centra.
+1992|Visi īsto USDC darījumi Econarca
+1993|Rādīt jaunos produktus arī galvenajā plūsmā (dienas limita ietvaros)
+1994|Amazon: Krājumi, Krājumu pārskati, pārskats Visi sludinājumi vai krājumu fails.
+1995|Summa
+1996|Jebkurš stāvoklis
+1997|Jebkura izklājlapa ar virsraksta un cenas kolonnu.
+1998|Lietot
+1999|Atpakaļ
+2000|Blokķēde
+2001|CarphaCom veikali: Produkti, Eksportēt uz CSV, pēc tam augšupielādējiet to šeit.
+2002|Mainīt par procentiem, piemēram, 10 vai -15
+2003|Mainīt galveno kategoriju
+2004|Mainīt cenu par %
+2005|Pārbaudiet kolonnas
+2006|Izvēlēties
+2007|Izvēlieties, cik vēlaties pievienot. Jūs aizpildāt vienu veidlapu pēc otras tajā pašā lapā: fotoattēlus, virsrakstu, aprakstu, cenu un kur tas tiek rādīts. Saglabājiet, un nākamā atveras ar to pašu tirgu, kategoriju un vietu.
+2008|Izvēlēšos vēlāk
+2009|Izvēlieties darbību
+2010|Kods
+2011|Krāsa / izmērs
+2012|Krāsas (atdalītas ar komatu)
+2013|Stāvoklis
+2014|Izveidot vairākus
+2015|Izveidot vairākus sludinājumus
+2016|Dzēst šo veidni?
+2017|Neatgriezeniski dzēst {n} sludinājumus?
+2018|Sīkāka informācija
+2019|Lejupielādēt tās CSV
+2020|Lejupielādēt parauga CSV
+2021|Iepriekšējie importi
+2022|Econarca adrese
+2023|Econarca savienoja jūsu kolonnas ar saviem laukiem. Labojiet nepareizās; obligāti ir tikai virsraksts un cena.
+2024|Rediģēt pa vienam
+2025|Rediģēt veidni
+2026|Katrs īsto USDC pārskaitījums starp Econarca un blokķēdi ar saiti, lai to pārbaudītu publiskajā pārlūkā.
+2027|Veidnes piemērs
+2028|Eksportēt uz CSV
+2029|Lauki, viens katrā rindā
+2030|Fails
+2031|Fails (CSV, TSV, Excel .xlsx, JSON vai XML, līdz 5000 produktiem)
+2032|Pabeigt
+2033|No
+2034|Darbojas arī Google Merchant produktu plūsmas (XML).
+2035|Vai tie jau ir izklājlapā?
+2036|Augstākā cena
+2037|Cik sludinājumu
+2038|Pēc noklusējuma izmantoju
+2039|Importēt no faila
+2040|Importēt sludinājumus
+2041|Importēt sludinājumus no faila
+2042|Importēt {n} produktus
+2043|Atkārtoti importējot to pašu failu, tiek atjaunināta produktu ar to pašu kodu cena, krājums un teksts, nevis izveidotas kopijas.
+2044|Sludinājumu veidnes
+2045|Ielādēt vairāk
+2046|Šo produktu galvenā kategorija (meklēšanai un galvenajai plūsmai)
+2047|Galvenā plūsma šodien: izmantoti {n} no {max}. Sludinājumi virs limita paliek jūsu veikalā un meklēšanā.
+2048|Manas USDC adreses
+2049|Mani blokķēdes pārskaitījumi
+2050|Mana veikala kategorijas
+2051|Nosaukums
+2052|Jauns
+2053|Jauna kategorija
+2054|Jauna cena USDC
+2055|Jauna veidne
+2056|Pārskaitījumu vēl nav.
+2057|Nekas netika atrasts. Izmēģiniet citus vārdus vai citu kategoriju.
+2058|Vecākie
+2059|Tikai USDC šajā tīklā. Citas monētas vai tīkli tiek zaudēti. Blokķēdes pārskaitījumus nevar atsaukt.
+2060|Tikai manā veikalā
+2061|Tikai mani
+2062|Aktīvie
+2063|Lapas
+2064|Iemaksāts
+2065|Telefoni
+2066|Attēli
+2067|Faila attēli tiek lejupielādēti fonā; tie parādīsies sludinājumos pēc dažām minūtēm.
+2068|PrestaShop un OpenCart: kataloga eksports uz CSV.
+2069|Priekšskatījums
+2070|Iepriekšējā
+2071|Cenas failā ir {c}. Cik USDC ir 1 {c}?
+2072|Produkta dati: kods, krājums, stāvoklis, krāsas, izmēri
+2073|Produkti vienmēr tiek rādīti jūsu veikalā un meklēšanā. Faila kategorijas kļūst par jūsu veikala kategorijām.
+2074|Ievietot veikala kategorijā
+2075|Ātrā rediģēšana
+2076|Nolasīt failu
+2077|Īsti USDC
+2078|Īstie USDC vēl nav ieslēgti. Pagaidām viss Econarca ir testa USDC; šī lapa aizpildīsies, kad sāksies īstie USDC.
+2079|Strīdu risināšanas centra noteikumi
+2080|Rinda
+2081|Rindas
+2082|Izlaistās rindas
+2083|Rindas, kas tiks izlaistas
+2084|Saglabāt un pabeigt
+2085|Saglabāt un nākamais
+2086|Vispirms zemāk saglabājiet vienu no savām USDC adresēm.
+2087|Saglabāt veidni
+2088|Meklēt pēc nosaukuma vai koda
+2089|Skatīt manus sludinājumus
+2090|Atlasīt
+2091|Atlasīt visu šajā lapā
+2092|Pārdot par īstiem USDC
+2093|Nosūtiet USDC tīklā {net} uz šo adresi no kādas zemāk saglabātās adreses. Pēc dažiem apstiprinājumiem tie tiek pievienoti jūsu atlikumam.
+2094|Iestatīt cenu
+2095|Iestatīt krājumu
+2096|Veikala kategorija
+2097|Veikala kategorijas nosaukums (tukšs = nav)
+2098|Shopify: Products, Export.
+2099|Rādīt galvenajā plūsmā
+2100|Izmēri (atdalīti ar komatu)
+2101|Izlaists
+2102|Izpārdots
+2103|Sākums
+2104|Krājums
+2105|Krājums (tukšs = netiek skaitīts)
+2106|Apstāties šeit
+2107|Atbalsts
+2108|Veidne (neobligāti)
+2109|Veidnes un kategorijas
+2110|Veidnes un veikala kategorijas
+2111|Testa USDC
+2112|Econarca adreses atlikumam pārlūkā vienmēr jāsedz visu pilsoņu īstie USDC; virsgrāmatas pārbaude lapā Pārredzamība parāda grāmatvedības iekšpusi.
+2113|Zīmogs tiek uzzīmēts no jauna katru reizi, kad pievienojas pilsonis.
+2114|Šis imports tika atcelts.
+2115|Vispirms atzīmējiet vismaz vienu sludinājumu.
+2116|Uz manu adresi
+2117|Pārskaitījumi
+2118|Vispirms kontā ieslēdziet otro soli (autentifikācijas kodu).
+2119|USDC pārlūks
+2120|Atjaunināt priekšskatījumu
+2121|Atjaunināts
+2122|Augšupielādējiet produktu failu no sava cita veikala vai paša aizpildītu tabulu. Econarca pati atpazīst kolonnas; jūs tās pārbaudāt un redzat priekšskatījumu, pirms kaut kas tiek publicēts.
+2123|Izmantot visus {n} rezultātus
+2124|Izmantot vienu no manām veidnēm
+2125|Kas
+2126|Kad
+2127|Kad (UTC)
+2128|No kurienes var nākt fails
+2129|Ar krāsām vai izmēriem pircējs pirms maksāšanas izvēlas vienu. Ar krājumu sludinājums pie nulles rāda Izpārdots.
+2130|Kopā izņemts
+2131|WooCommerce: Produkti, Eksportēt (CSV).
+2132|Katrā rindā uzrakstiet lauka nosaukumu. Sarakstam pievienojiet kolu un ar komatu atdalītas izvēles, skaitļiem (skaitlis), un beigās *, ja tas ir obligāts. Piemērs: Krāsa: Melna, Balta *
+2133|Jūsu kods (SKU)
+2134|Jūsu valsts tiek uzminēta pēc interneta adreses, lai vietne atvērtos jūsu valodā; abus varat mainīt jebkurā laikā.
+2135|Jūsu pašu kategorijas, kas redzamas veikala lapā. Econarca galvenās kategorijas meklēšanai un galvenajai plūsmai paliek nemainīgas.
+2136|eBay: Seller Hub, Pārskati, Lejupielādes, aktīvie sludinājumi (CSV) vai File Exchange fails.
+2137|lauki
+2138|sludinājumi
+2139|izveidoja
+2140|nav failā
+2141|vēl nav iestatīts
+2142|lapa {p} no {n}
+2143|ierosināja
+2144|īsts
+2145|īsti USDC
+2146|kārta
+2147|personāls
+2148|krājums
+2149|testa USDC
+2150|jā
+2151|Jauni sludinājumi: {a}, atjaunināti: {b}, izlaisti: {c}.
+2152|Gatavi produkti: {a}, izlaistas rindas: {b}.
+2153|Sludinājumi: {n}
+2154|Rindas: {n}
+2155|Mārketings un sociālie mediji
+2156|Juridiskie jautājumi un dokumenti
+2157|Mūzika un audio
+2158|Administrācija un klientu atbalsts
+2159|Pārvākšanās un transports
+2160|Ierīču un telefonu remonts
+2161|Mati un skaistums
+2162|Aprūpe un bērnu pieskatīšana
+2163|Pasākumi un ēdināšana
+2164|Datoru palīdzība
+2165|Auto remonts
+2166|Telefoni un piederumi
+2167|Datori un planšetdatori
+2168|Sadzīves tehnika
+2169|Dārzs un dari pats
+2170|Instrumenti
+2171|Zīdaiņi un bērni
+2172|Rotaļlietas un spēles
+2173|Apavi un somas
+2174|Grāmatas, filmas un mūzika
+2175|Birojs un skola
+2176|Auto detaļas un piederumi
+2177|Māksla un kolekcionējami priekšmeti
+2178|Rūpniecība un bizness
+2179|Svētki un dāvanas
+2180|Māja un dārzs
+2181|Dzērieni
+2182|Gaļa un zivis
+2183|Vietējie amatniecības izstrādājumi
+2184|Jauns, cits (atvērts iepakojums)
+2185|Atjaunots
+2186|Lietots
+2187|Detaļām vai bojāts
+2188|Tava daļa
+2189|Viss, kas tiek ieskaitīts tavā daļā no ieguldītāju fonda, un viss, kas netiek, ar datumiem. Izmaksas nonāk tavā Econarca bilancē.
+2190|Kā tiek aprēķināta tava daļa
+2191|Tavi pārdevumi: kad pircēja nauda tiek atbrīvota tev, Econarca patur savu komisiju. 70% no šīs komisijas tiek ieskaitīti tev kā punkti.
+2192|Tevis uzaicinātie cilvēki: kad tevis uzaicināts pilsonis, kurš dzīvo tavā valstī, kaut ko pārdod, visa komisija tiek ieskaitīta tev kā punkti šī pilsoņa pirmo 24 mēnešu laikā.
+2193|Lojalitāte: tavi punkti pirmajā pilsonības mēnesī tiek reizināti ar 1,0 un vienmērīgi pieaug līdz 2,0 pēc 24 mēnešiem.
+2194|Valsts fonds: katru mēnesi {p}% no tavā valstī gūtās peļņas tiek sadalīti starp tās pilsoņiem proporcionāli viņu punktiem. Ja ieguldītāju ir 20 vai vairāk, neviens nesaņem vairāk par 5% no fonda.
+2195|Kad: pārdevums tiek ieskaitīts mēnesī, kad nauda tika atbrīvota pārdevējam. Šis mēnesis tiek izmaksāts {d} dienas pēc tā beigām, kad Econarca to ir pārbaudījusi. Atmaksāti vai atcelti pārdevumi netiek ieskaitīti nekad, un pārdevums, kas vēl ir glabāšanā vai strīdā, tiek ieskaitīts tikai tad, kad nauda tiek atbrīvota.
+2196|Piemērs no sākuma līdz beigām
+2197|Martā tu pārdod preci par 200 USDC. Komisija veikalos ir {r}%, tāpēc Econarca patur {f} USDC: tu saņem {p} punktus (70%).
+2198|Ana, kuru tu uzaicināji, martā pārdod par 500 USDC. Econarca patur {f} USDC: tu saņem {f} punktus (100%, tas ir viņas 3. mēnesis).
+2199|Tu esi pilsonis 12 mēnešus, tāpēc lojalitāte ir 1,5: ({a} + {b}) x 1,5 = {c} punkti.
+2200|Visiem tavas valsts pilsoņiem kopā martā ir {t} punkti, un valsts fonds par martu ir 1000 USDC. Tava daļa: {c} / {t} = 1%, tas ir, 10,00 USDC.
+2201|Marts beidzas 31. martā; pēc {d} dienu gaidīšanas mēnesi var izmaksāt no 30. aprīļa. Kad Econarca to ir pārbaudījusi, tavā bilancē nonāk 10,00 USDC. Ja Anas pircējam nauda būtu atmaksāta, viņas pārdevums netiktu ieskaitīts un tu saņemtu mazāk.
+2202|Econarca pārbauda katru izmaksu pirms tās veikšanas un var izmaksu aizturēt, piemēram, ja redz viltus pārdevumus starp saistītiem kontiem. Par reģistrēšanos vien netiek maksāts nekas.
+2203|Mēnesi pa mēnesim
+2204|Mēnesis
+2205|Tavi pārdevumi: komisija
+2206|Uzaicinātie pilsoņi: komisija
+2207|Lojalitāte
+2208|Punkti
+2209|Izmaksa
+2210|šomēnes nekas
+2211|tiek pārbaudīts
+2212|no
+2213|Punktu vēl nav. Tie sākas ar tavu pirmo atbrīvoto pārdevumu vai ar pirmo tevis uzaicināta pilsoņa pārdevumu.
+2214|Pārdevumi, kas tiek ieskaitīti tev
+2215|Pārdevums
+2216|Komisija
+2217|Stāvoklis
+2218|Ieskaitīts mēnesī
+2219|tu
+2220|tests
+2221|strīdā
+2222|izmaksa no
+2223|netiek ieskaitīts
+2224|kad nauda tiek atbrīvota
+2225|Vēl nekā.
+2226|Pievienojās
+2227|Tiek ieskaitīts tev līdz
+2228|Pabeigti pārdevumi
+2229|Komisija no viņiem
+2230|dzīvo citā valstī: netiek ieskaitīts
+2231|Saņemtās izmaksas
+2232|Izmaksāts
+2233|Tīkla maksas un Econarca komisijas
+2234|Ir divas dažādas izmaksas, un tās nekad netiek jauktas.
+2235|Econarca komisija
+2236|Procents no katra pārdevuma, ko Econarca patur, kad nauda tiek atbrīvota pārdevējam. Likmes ir publiskas lapā Pārredzamība. Daļa no komisiju peļņas tiek dalīta ar pilsoņiem, kuri iegulda.
+2237|Tīkla maksa
+2238|USDC pastāv blokķēdē. Katrs pārskaitījums blokķēdē maksā nelielu maksu, kas tiek maksāta tīklam (nevis Econarca). Tīklā, ko izmanto Econarca, tā parasti ir centa daļa; Econarca parāda maksu, pirms tu apstiprini.
+2239|Kas notiek
+2240|Blokķēdē?
+2241|Tīkla maksa
+2242|Tu pievieno USDC no sava maka vai biržas savai Econarca adresei
+2243|Tavs maks vai birža samaksā par pārskaitījumu uz tavu adresi. Pārvietošana uz Econarca glabāšanas maku maksā otru nelielu maksu, ko atskaita no saņemtās summas.
+2244|Tu kaut ko pērc: nauda nonāk glabāšanā
+2245|nē
+2246|nekāda: USDC jau ir Econarca glabāšanas makā; mainās tikai ieraksti
+2247|Nauda tiek atbrīvota pārdevējam
+2248|nekāda
+2249|Pircējam atmaksā naudu
+2250|Tu saņem savu daļu no ieguldītāju fonda
+2251|nekāda: tā nonāk tavā Econarca bilancē
+2252|Tu sūti USDC ārā: uz savu maku, citai personai vai uz biržu
+2253|maksā tu, tiek parādīta pirms apstiprināšanas un pieskaitīta summai
+2254|Econarca glabā katra pilsoņa USDC savā glabāšanas makā, tāpēc pirkumi, pārdevumi, atmaksas un izmaksas Econarca iekšienē nepārvieto monētas blokķēdē un nemaksā tīkla maksu. Blokķēde tiek izmantota tikai tad, kad USDC ienāk vai iziet. Katrs šāds pārskaitījums ir redzams publiskajā pārlūkā.
+2255|Saņemt USDC
+2256|Tava personīgā USDC adrese. Sūti uz to USDC no jebkura maka vai biržas, tikai tīklā {net}.
+2257|Tīkla maksa: tīkls iekasē no sūtītāja maksu par pārskaitījumu uz šo adresi. Pēc tam Econarca pārvieto USDC uz savu glabāšanas maku, kas tagad maksā aptuveni {f} USDC; to atskaita no saņemtās summas. Econarca no tā neko nepatur.
+2258|Iegūsti savu USDC adresi, lai saņemtu naudu no jebkura maka vai biržas.
+2259|Izveidot manu USDC adresi
+2260|Sūtīt USDC
+2261|Uz adresi: tavs maks, citas personas maks vai birža
+2262|Tīkla maksa tagad: {f} USDC, pieskaitīta summai un samaksāta tīklam, nevis Econarca.
+2263|Kopā atskaitīts no tavas bilances
+2264|tīkla maksa
+2265|Par reģistrēšanos vien netiek maksāts nekas.
+2266|Tava daļa: kā tā tiek aprēķināta, ar piemēru
+2267|Tīkla maksas
+2268|Tava personīgā USDC adrese ir gatava.
+2269|Personīgās adreses vēl nav gatavas. Mēģini vēlāk.
+2270|Šī ir adrese Econarca iekšienē. Lai samaksātu pilsonim, izmanto pašu Econarca: tas nemaksā tīkla maksu.
+2271|Adresei jābūt 0x un tam sekojošiem 40 burtiem un cipariem.
+2272|Pārvietots uz glabāšanas maku
+2273|Samaksāta tīkla maksa par pārvietošanu
+2274|Tavai bilancei jāsedz summa un tīkla maksa.
+2275|Bez pārdošanas e-pastiem.
+2276|Nepieprasīti tīmekļa pakalpojumu, SEO, mārketinga un līdzīgi piedāvājumi automātiski nonāk melnajā sarakstā un tiek ziņoti kā surogātpasts sūtītāja e-pasta pakalpojumu sniedzējam.
+2277|Econarca šos pakalpojumus veido un uztur pati. Ja vēlies pierādīt savas SEO vai mārketinga prasmes, kļūsti par pilsoni un atved īstus cilvēkus, kas šeit tirgojas: tu nopelni komisiju no viņu darījumiem, un tikai tā Econarca tiek maksāts par pakalpojumiem.
+2278|Econarca ir jauninājums, ko vari palīdzēt veidot labākai dzīvei, vai vari vienkārši doties tālāk.
+2279|Ziņas un ziņojumus var sūtīt tikai pilsoņi ar Econarca kontu. Vispirms pieslēdzies vai kļūsti par pilsoni.
+2280|Surogātpasta pārbaude: uzraksti saskaitīšanas rezultātu
+2281|Ziņa izskatās automātiska un netika nosūtīta.
+2282|Pārbaudes laiks beidzās. Atrisini jauno saskaitīšanu un sūti vēlreiz.
+2283|Veidlapa tika nosūtīta pārāk ātri. Pagaidi mirkli un sūti vēlreiz.
+2284|Rezultāts nav pareizs. Mēģini jauno saskaitīšanu.
+2285|Tikai īsti cilvēki.
+2286|Katrs konts pieder īstam cilvēkam vai uzņēmumam ar īstu identitāti. Konti, kas izveidoti mūsu sistēmu piesārņošanai ar surogātpastu, tiek dzēsti, aizliegti uz mūžu un ziņoti iestādēm.
+2287|Kamēr neesi apstiprinājis savu identitāti ar personu apliecinošu dokumentu vai uzņēmuma dokumentiem, kopīgajās lapās, piemēram, plūsmā, vari publicēt tikai reizi divās dienās.
+2288|Reģistrējos ar savu īsto identitāti un piekrītu šiem noteikumiem.
+2289|Apstiprini, ka reģistrējies ar savu īsto identitāti un piekrīti noteikumiem pret surogātpastu.
+2290|Surogātpasts par tīmekļa pakalpojumiem, SEO vai mārketingu nonāk melnajā sarakstā un tiek ziņots automātiski. Gribi pierādīt prasmes? Kļūsti par pilsoni, atved īstus cilvēkus, kas tirgojas, un pelni komisijas.
+2291|Paziņojumi
+2292|Ķēdes ID
+2293|Econarca sūta tikai tīklā {net}. Pārbaudi, vai maks vai birža, uz kuru sūti, pieņem USDC tīklā {net}; citādi nauda var pazust.
+2294|Saņēmēja adrese pieņem USDC tīklā {net}.
+2295|Apstiprini, ka saņēmēja adrese pieņem USDC šajā tīklā.
+2296|Spēles muita un īstā muita ir divas dažādas lietas.
+2297|Econarca importa un eksporta nodevas ir daļa no spēles: katras valsts pilsoņu ievēlēts gubernators nosaka likmi, un nauda nonāk šīs valsts kasē, ko visu labā sadala starp pilsoņiem.
+2298|Īstās muitas nodevas, PVN un noteikumi fiziskām precēm, ko sūta starp īstām valstīm, ir atsevišķi. Tos nosaka īstās valstis ārpus Econarca, un pircējam un pārdevējam tie jāievēro. Econarca tos neiekasē, un spēles muita tos neaizstāj.
+2299|Importa nodeva ir pircēja valsts spēles nodeva. Īstās muitas nodevas un nodokļi par fizisku preču sūtīšanu ir atsevišķi un atbilst īsto valstu noteikumiem.
+2300|Vairāk
+2301|Šī ir spēles nodeva; tā nonāk tavas valsts kasē. Īsto muitu fiziskām precēm nosaka īstās valstis, nevis šeit.
+2302|spēlē, valsts kasē; īstā muita ir atsevišķi
+2303|Valūtas kursi
+2304|Cik vērts ir 1 USDC īstās valūtās. USDC ir digitāls dolārs: 1 USDC var apmainīt pret 1 ASV dolāru. Kursi mainās katru dienu; tava banka vai birža var piedāvāt nedaudz citādu kursu.
+2305|Valūta
+2306|tava valsts
+2307|Cik vērts ir 1 USDC eiro, dolāros, jenās un visās citās valūtās, atjaunots katru dienu.
+2308|Apstiprini savu identitāti
+2309|Econarca ir īstiem cilvēkiem un īstiem uzņēmumiem. Apstiprināti pilsoņi publicē brīvi; līdz tam kopīgajās lapās, piemēram, plūsmā un laukumā, vari publicēt reizi divās dienās.
+2310|Tava identitāte ir apstiprināta.
+2311|Tavi dokumenti gaida pārbaudi.
+2312|Saņemsi e-pastu, kad tie būs pārbaudīti.
+2313|Tavi pēdējie dokumenti netika pieņemti.
+2314|Es apstiprinu
+2315|sevi, ar personu apliecinošu dokumentu
+2316|savu uzņēmumu, ar tā reģistrācijas dokumentiem
+2317|Pilns juridiskais vārds, vai uzņēmuma reģistrētais nosaukums
+2318|Dokuments
+2319|Personas apliecība
+2320|Vadītāja apliecība
+2321|Uzņēmuma reģistrācijas apliecība
+2322|Uzņēmuma reģistrācijas numurs (tikai uzņēmumiem)
+2323|Dokumenta foto: priekšpuse, aizmugure un foto, kurā tu to turi (līdz 3)
+2324|Šos foto redz tikai Econarca pārbaudes komanda. Tie tiek dzēsti 30 dienas pēc lēmuma; saglabā tikai rezultātu.
+2325|Sūtīt pārbaudei
+2326|Apstiprināta identitāte
+2327|Paldies. Tavi dokumenti gaida pārbaudi; saņemsi ziņu, kad tie būs pārbaudīti.
+2328|Kamēr tava identitāte nav apstiprināta, šeit vari publicēt reizi divās dienās. Apstiprini identitāti, lai publicētu vairāk.
+2329|Tava identitāte jau ir apstiprināta.
+2330|Tavi dokumenti jau gaida pārbaudi.
+2331|Uzraksti savu pilno juridisko vārdu, vai uzņēmuma reģistrēto nosaukumu.
+2332|Uzraksti uzņēmuma reģistrācijas numuru.
+2333|Pievieno dokumenta foto.
+2334|Izmaksas no tava konta ir apturētas, kamēr Econarca to pārbauda. Raksti atbalstam, ja vajadzīga palīdzība.
+2335|Pieejams izmaksai: {a} USDC. Aizturēts no nesenām pārdošanām: {h} USDC, atbrīvosies {d}.
+2336|Naudu no pārdošanas var izmaksāt {n} dienas pēc tam, kad pircēja nauda tev atbrīvota. Jaunie pārdevēji gaida 14 dienas; pēc 90 dienām un 10 pabeigtiem pārdevumiem bez zaudēta strīda gaidīšana ir 7 dienas. Tas aizsargā pircējus un godīgus pārdevējus no krāpšanas.
+2337|Daļa tava atlikuma nāk no nesenām pārdošanām un vēl ir aizturēta. To varēsi izmaksāt, kad aizturēšana beigsies; datums ir tavā makā.
+2338|Apmaksāts, gaida pārdevēju
+2339|Pasūtījums tiek sagatavots
+2340|Nosūtīts
+2341|Piegādāts
+2342|Saņemts
+2343|Statuss pie kurjera
+2344|Gatavoju pasūtījumu
+2345|Sūtījumiem ievadi kurjera vai pasta izsekošanas numuru. Econarca seko sūtījumam un atzīmē pasūtījumu kā piegādātu, kad to izdara kurjers.
+2346|Nodots personīgi, bez kurjera
+2347|Atzīmēt kā nosūtītu
+2348|Šo pasūtījumu pašlaik nevar mainīt.
+2349|Ievadi kurjera vai pasta izsekošanas numuru vai izvēlies personīgu nodošanu.
+2350|Pircējs redz, ka tu gatavo pasūtījumu.
+2351|Atzīmēts kā nosūtīts. Pircējs var izsekot sūtījumam.
+2352|Rēķins
+2353|Rēķini
+2354|Kad uzņēmums pārdod Econarca, pārdošanas noslēgumā automātiski tiek izrakstīts rēķins ar abu pušu datiem un summu USDC un katras puses vietējā valūtā tajā brīdī. Pārdevējs un pircējs to atrod šeit un var to izdrukāt vai saglabāt kā PDF.
+2355|Tavi rēķinu dati
+2356|Reģistrācijas vai PVN numurs (nav obligāts)
+2357|Ja atstāsi tukšu, Econarca izmantos tavu apstiprināto identitāti, uzņēmuma datus no tava veikala lapas un tavu pilsētu un valsti.
+2358|Datums
+2359|Tests
+2360|Rēķinu vēl nav. Tie parādās, kad uzņēmuma pārdošana tiek pabeigta.
+2361|Lai izrakstītu rēķinus par saviem pārdevumiem, atver veikala lapu.
+2362|Veikala lapa
+2363|Drukāt vai saglabāt kā PDF
+2364|Testa USDC: īsta nauda netika samaksāta. Tas nav nodokļu dokuments.
+2365|Reģistrācijas vai PVN numurs
+2366|Identitāte apstiprināta Econarca
+2367|Daudz.
+2368|Vērtība vietējā valūtā pārdošanas brīdī
+2369|USDC ir digitāls dolārs (1 USDC = 1 ASV dolārs). Kursi reģistrēti {at}, avots: {src}. Nodokļu iestāde var prasīt savu oficiālo kursu (piemēram, centrālās bankas kursu tajā dienā).
+2370|Econarca izrakstīja automātiski pēc datiem, ko pārdevējs un pircējs norādīja savos profilos. Pārdevējs atbild par savas valsts rēķinu un nodokļu noteikumu, piemēram, valsts e-rēķinu sistēmu, ievērošanu.
+2371|Spēles importa nodeva (valsts kase Econarca, nav īsts nodoklis)
+2372|Saglabāts. Jaunie rēķini izmanto šos datus.
+2373|Summa nevar būt lielāka par to, ko lūdza priekšlikums.
+2374|Summas kopā pārsniedz kārtas budžetu.
+2375|Ieraksts mainīts.
+2376|Komentārs mainīts.
+2377|Paziņojums mainīts.
+2378|Šo paziņojumu var mainīt tikai autors.
