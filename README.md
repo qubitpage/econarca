@@ -2,6 +2,8 @@
 
 **A life simulation where the economy is real.** Play it at **https://econarca.com**
 
+Demo video (5 min): https://youtu.be/rUcV172XHZ4
+
 Econarca is a nation-building life sim, played mostly on phones. You get a passport, enter your real country and town, and live inside a working economy run by the players: you open a shop, sell real products and real services (web design, building work, farm produce, cleaning, programming), take jobs, pay taxes, vote, stand for the council, take disputes to a citizen court and watch your town's treasury grow or shrink.
 
 The game is surviving a changing world: the players who survive and climb are the ones who offer better services and better products. Nothing is scripted: prices, taxes, governors and reputations all come from what citizens actually do.
